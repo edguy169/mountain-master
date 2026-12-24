@@ -1,0 +1,868 @@
+{
+ "ziel": "OBJ_HIMALAYA_GANESH_HIMAL_PALDOR",
+ "name": "Paldor",
+ "hoehe": 5896,
+ "lat": 28.27694,
+ "lon": 85.18611,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Paldor Basislager",
+   "lat": 28.24311,
+   "lon": 85.17917,
+   "z": 4280,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://nepalsocialtreks.com/trip/paldor-peak-climbing/"
+  },
+  {
+   "art": "lager",
+   "name": "Paldor Hochlager",
+   "lat": 28.26959,
+   "lon": 85.19684,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://nepalsocialtreks.com/trip/paldor-peak-climbing/"
+  },
+  {
+   "art": "markant",
+   "name": "Paldor-See",
+   "lat": 28.24932,
+   "lon": 85.18233,
+   "z": 4726,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+  },
+  {
+   "art": "gipfel",
+   "name": "Paldor",
+   "lat": 28.27694,
+   "lon": 85.18611,
+   "z": 5896,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/peak/PALD"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PALDOR_NORTHEAST_RIDGE",
+   "name": "Nordostgrat (Tilmans Route, heutiger Trekkingweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": "H. W. Tilman, Peter Lloyd, Tenzing und Da Namgyal Sherpa (Besteigung umstritten)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4280 m)",
+     "lat": 28.24278,
+     "lon": 85.17861,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paldor-See",
+     "lat": 28.24944,
+     "lon": 85.18222,
+     "z": 4726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Ostgletscher (5300 m)",
+     "lat": 28.27,
+     "lon": 85.19667,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordostgrat",
+     "lat": 28.27972,
+     "lon": 85.19472,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe am Grat",
+     "lat": 28.27861,
+     "lon": 85.19,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paldor",
+     "lat": 28.27694,
+     "lon": 85.18611,
+     "z": 5896,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg entlang der Moräne",
+     "von_z": 4280,
+     "bis_z": 4726,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Flacher Paldor-Ostgletscher",
+     "von_z": 4726,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Randkluft und steiler Schneehang",
+     "von_z": 5300,
+     "bis_z": 5567,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Lose Felstürme und schmaler Schneegrat",
+     "von_z": 5567,
+     "bis_z": 5784,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "150 m hohe Gipfelstufe",
+     "von_z": 5784,
+     "bis_z": 5896,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpineadventureclub.com/paldor-peak-climbing.html",
+    "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm",
+    "https://himalayan-database.climbing-history.org/peak/PALD",
+    "https://himalayan-database.climbing-history.org/expedition/PALD49201/1949",
+    "https://explorersweb.com/forgotten-7000ers-yangra-kangri/"
+   ],
+   "offen": "Tilmans Gipfel war wahrscheinlich ein namenloser Nachbarberg. Der Grat stößt oben auf den Südostgrat. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpineadventureclub.com/paldor-peak-climbing.html (Nordostgrat)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/PALD49201/1949 (1949)",
+    "Paldor 5896 Ganesh Himal first ascent Tilman 1949 1950s routes southeast ridge northeast ridge",
+    "Paldor peak climbing northeast ridge base camp high camp normal route grade PD+"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PALDOR_SOUTHEAST_RIDGE_NORMAL_ROUTE",
+   "name": "Südostgrat (Cleare und Howell 1974)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "John Cleare, Ian Howell, Anfang November",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4280 m)",
+     "lat": 28.24278,
+     "lon": 85.17861,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paldor-See",
+     "lat": 28.24944,
+     "lon": 85.18222,
+     "z": 4726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Ostgletscher (5300 m)",
+     "lat": 28.27,
+     "lon": 85.19667,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südostgrat",
+     "lat": 28.27333,
+     "lon": 85.18972,
+     "z": 5460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel",
+     "lat": 28.27583,
+     "lon": 85.18722,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paldor",
+     "lat": 28.27694,
+     "lon": 85.18611,
+     "z": 5896,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg entlang der Moräne",
+     "von_z": 4280,
+     "bis_z": 4726,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Paldor-Ostgletscher",
+     "von_z": 4726,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Steiler Schnee und Eishang zum Grat",
+     "von_z": 5300,
+     "bis_z": 5460,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Langer Schnee und Eisgrat",
+     "von_z": 5460,
+     "bis_z": 5700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Steiler oberer Grat",
+     "von_z": 5700,
+     "bis_z": 5896,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/PALD74301/1974",
+    "https://alpineadventureclub.com/paldor-peak-climbing.html",
+    "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm"
+   ],
+   "offen": "Vermutlich die erste sichere Besteigung des Berges. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/PALD74301/1974 (1974)",
+    "Seite geöffnet https://alpineadventureclub.com/paldor-peak-climbing.html (Südostgrat)",
+    "Paldor 5896 Ganesh Himal first ascent Tilman 1949 1950s routes southeast ridge northeast ridge",
+    "Paldor peak climbing northeast ridge base camp high camp normal route grade PD+"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PALDOR_WEST_RIDGE",
+   "name": "Westgrat (Briten 1986)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Nick Yardley, Gareth Yardley, Tony Lyons, Dave O Dowd, John Bull (Oktober und November)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager West (4600 m)",
+     "lat": 28.26944,
+     "lon": 85.15972,
+     "z": 4640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Westgrat",
+     "lat": 28.27194,
+     "lon": 85.17194,
+     "z": 5187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grataufschwung",
+     "lat": 28.27639,
+     "lon": 85.17861,
+     "z": 5571,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paldor",
+     "lat": 28.27694,
+     "lon": 85.18611,
+     "z": 5896,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf den Grat",
+     "von_z": 4640,
+     "bis_z": 5187,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/paldor-ganesh-himal"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5187,
+     "bis_z": 5571,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/paldor-ganesh-himal"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5571,
+     "bis_z": 5896,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/paldor-ganesh-himal"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/expeditions/paldor-ganesh-himal",
+    "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm"
+   ],
+   "offen": "Verlauf im Einzelnen nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/expeditions/paldor-ganesh-himal (1986)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PALDOR_SW_BUTTRESS",
+   "name": "Südwestpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestseite",
+     "lat": 28.26111,
+     "lon": 85.17472,
+     "z": 4913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler",
+     "lat": 28.26778,
+     "lon": 85.18028,
+     "z": 5263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paldor",
+     "lat": 28.27694,
+     "lon": 85.18611,
+     "z": 5896,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 4913,
+     "bis_z": 5263,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 5263,
+     "bis_z": 5896,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm"
+   ],
+   "offen": "Nur der Name ist belegt.",
+   "gesucht": [
+    "Seite geöffnet https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm (Routenliste)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PALDOR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Nordostgrat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4280 m)",
+     "lat": 28.24278,
+     "lon": 85.17861,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paldor-See",
+     "lat": 28.24944,
+     "lon": 85.18222,
+     "z": 4726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Ostgletscher (5300 m)",
+     "lat": 28.27,
+     "lon": 85.19667,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordostgrat",
+     "lat": 28.27972,
+     "lon": 85.19472,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe am Grat",
+     "lat": 28.27861,
+     "lon": 85.19,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paldor",
+     "lat": 28.27694,
+     "lon": 85.18611,
+     "z": 5896,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg entlang der Moräne",
+     "von_z": 4280,
+     "bis_z": 4726,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Flacher Paldor-Ostgletscher",
+     "von_z": 4726,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Randkluft und steiler Schneehang",
+     "von_z": 5300,
+     "bis_z": 5567,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Lose Felstürme und schmaler Schneegrat",
+     "von_z": 5567,
+     "bis_z": 5784,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "150 m hohe Gipfelstufe",
+     "von_z": 5784,
+     "bis_z": 5896,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpineadventureclub.com/paldor-peak-climbing.html",
+    "https://adventuresnepal.com/nepal/peak-climbing/paldor-peakclimbing.htm"
+   ],
+   "offen": "Auch der Südostgrat dient als üblicher Weg, beide werden als Überschreitung verbunden.",
+   "gesucht": [
+    "Seite geöffnet https://alpineadventureclub.com/paldor-peak-climbing.html (Vergleich)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_PALDOR_NORTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_PALDOR_ABSTIEG",
+   "name": "Abstieg über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4280 m)",
+     "lat": 28.24278,
+     "lon": 85.17861,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paldor-See",
+     "lat": 28.24944,
+     "lon": 85.18222,
+     "z": 4726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Ostgletscher (5300 m)",
+     "lat": 28.27,
+     "lon": 85.19667,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordostgrat",
+     "lat": 28.27972,
+     "lon": 85.19472,
+     "z": 5567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe am Grat",
+     "lat": 28.27861,
+     "lon": 85.19,
+     "z": 5784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Paldor",
+     "lat": 28.27694,
+     "lon": 85.18611,
+     "z": 5896,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg hinaus",
+     "von_z": 4280,
+     "bis_z": 4726,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Gletscher hinaus",
+     "von_z": 4726,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Vom Sattel zum Gletscher abseilen",
+     "von_z": 5300,
+     "bis_z": 5567,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html",
+     "abseilen": true,
+     "hoehe_m": 100
+    },
+    {
+     "name": "Schneegrat und Felstürme",
+     "von_z": 5567,
+     "bis_z": 5784,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    },
+    {
+     "name": "Gipfelstufe zurück",
+     "von_z": 5784,
+     "bis_z": 5896,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineadventureclub.com/paldor-peak-climbing.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpineadventureclub.com/paldor-peak-climbing.html",
+    "https://himalayan-database.climbing-history.org/expedition/PALD74301/1974"
+   ],
+   "offen": "Cleare und Howell seilten 1974 durch die Ostwand zum Ostgrat ab.",
+   "gesucht": [
+    "Seite geöffnet https://alpineadventureclub.com/paldor-peak-climbing.html (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
