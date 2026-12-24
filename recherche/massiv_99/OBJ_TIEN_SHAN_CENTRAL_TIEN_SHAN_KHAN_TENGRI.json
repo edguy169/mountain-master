@@ -71,7 +71,7 @@
    "frei_bis_1962": true,
    "grad_original": "5A (russisch)",
    "grad_uiaa": "IV",
-   "wert_fels": 4,
+   "wert_fels": 5,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
@@ -128,10 +128,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Westsattel: Semjonow-Gletscher",
+     "name": "Semjonow-Gletscher in den Westsattel, Schneehöhle unter dem Sattel bei 5850 m",
      "von_z": 4000,
      "bis_z": 5900,
-     "baustein": "Gletscherbruch",
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
      "steil_grad": 35,
@@ -139,70 +139,71 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
     },
     {
-     "name": "Westrippe vom Sattel",
+     "name": "Westrippe vom Sattel, überwiegend 1. bis 3. Kategorie",
      "von_z": 5900,
-     "bis_z": 6400,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 4,
-     "haken": 1,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
-    },
-    {
-     "name": "Felsstufen",
-     "von_z": 6400,
-     "bis_z": 6750,
+     "bis_z": 6100,
      "baustein": "Felsgrat",
-     "fels": 4,
+     "fels": 3,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
     },
     {
-     "name": "Gipfelhang",
-     "von_z": 6750,
+     "name": "Westrippe mit Fixseilen (6100 bis 6850 m), kurze Stellen der 4. und 5. Kategorie",
+     "von_z": 6100,
+     "bis_z": 6850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
+    },
+    {
+     "name": "Oberster Gipfelhang",
+     "von_z": 6850,
      "bis_z": 7010,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://alpfederation.ru/mountainroute/4135/",
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
-    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html",
+    "https://summitx.info/en/routes/58848992/materials?mode=best"
    ],
-   "offen": "Erstbesteigung. Russische Gesamtnote, UIAA geschätzt. Heute durchgehend mit Fixseilen. Gefahr durch Eisschlag und Lawinen im Gletscher.",
+   "offen": "Nach dem Routenpass: 3000 m Länge, im Mittel 40 Grad, 5. Kategorie nur 50 m, 9 Stunden in 2 Tagen ab Sattel. Die Lage der einzelnen Stellen nennt er nicht.",
    "gesucht": [
+    "Хан-Тенгри классический маршрут 5А западный гребень описание участков высоты крутизна перильные веревки",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   },
   {
@@ -217,8 +218,8 @@
    "frei_bis_1962": null,
    "grad_original": "5A (russisch)",
    "grad_uiaa": "IV",
-   "wert_fels": 4,
-   "wert_eis": 4,
+   "wert_fels": 5,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -230,11 +231,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordostrippe zur Tschapajew-Schulter (5200 m)",
+     "name": "Lager 1 auf der Nordostrippe (4500 m)",
      "lat": 42.22194,
      "lon": 80.13833,
-     "z": 5200,
-     "genau": "geschätzt"
+     "z": 4500,
+     "genau": false
+    },
+    {
+     "name": "Lager 2 auf der Nordostrippe (5500 m)",
+     "lat": 42.22194,
+     "lon": 80.13833,
+     "z": 5500,
+     "genau": false
     },
     {
      "name": "Tschapajew-Schulter (6100 m)",
@@ -244,11 +252,11 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westsattel (5900 m)",
+     "name": "Lager 3 im Westsattel (5850 m)",
      "lat": 42.20833,
      "lon": 80.14611,
-     "z": 5900,
-     "genau": "geschätzt"
+     "z": 5850,
+     "genau": false
     },
     {
      "name": "Westrippe auf 6400 m",
@@ -258,11 +266,11 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westrippe auf 6750 m",
+     "name": "Einstieg in die Gipfelrinne (6600 m)",
      "lat": 42.21111,
      "lon": 80.17139,
-     "z": 6750,
-     "genau": "geschätzt"
+     "z": 6600,
+     "genau": false
     },
     {
      "name": "Gipfel Khan Tengri",
@@ -274,96 +282,129 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zur Rippe",
+     "name": "Vom Nordlager auf Schnee und Eis (40 Grad) zum Lager 1 (4500 m), Fixseile ab 4300 m, senkrechte Stufen von 5 bis 7 m",
      "von_z": 4000,
-     "bis_z": 5200,
-     "baustein": "Fels mit Schnee und Eis",
+     "bis_z": 4500,
+     "baustein": "Firnhang",
      "fels": 3,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64780932"
     },
     {
-     "name": "Nordostrippe zur Schulter",
-     "von_z": 5200,
-     "bis_z": 6100,
+     "name": "Nordostrippe mit Gendarmen und Eiswänden, im Mittel 45 Grad, zum Lager 2 (5500 m)",
+     "von_z": 4500,
+     "bis_z": 5500,
      "baustein": "Firngrat",
-     "fels": 1,
+     "fels": 3,
      "eis": 4,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
-    },
-    {
-     "name": "Abstieg in den Westsattel",
-     "von_z": 6100,
-     "bis_z": 5900,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
-    },
-    {
-     "name": "Westrippe",
-     "von_z": 5900,
-     "bis_z": 6750,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 3,
      "steil_grad": 45,
-     "griffe": 4,
+     "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+     "quelle": "https://summitx.info/en/articles/64780932"
     },
     {
-     "name": "Gipfelhang",
-     "von_z": 6750,
-     "bis_z": 7010,
-     "baustein": "Firnhang",
-     "fels": 1,
+     "name": "Weites Plateau und Flanke des Tschapajew, Stufen von 10 bis 20 m mit 60 bis 70 Grad",
+     "von_z": 5500,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780932"
+    },
+    {
+     "name": "Abstieg in den Westsattel mit Randkluft, Lager 3 bei 5850 m",
+     "von_z": 6100,
+     "bis_z": 5850,
+     "baustein": "Randkluft",
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+     "quelle": "https://summitx.info/en/articles/64780932"
+    },
+    {
+     "name": "Grat mit senkrechten Stufen, Zeltplatz bei 6400 m",
+     "von_z": 5850,
+     "bis_z": 6600,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780932"
+    },
+    {
+     "name": "Rechts in eine breite Rinne: 15 m Wand, dann 45 Grad Schnee",
+     "von_z": 6600,
+     "bis_z": 6800,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780932"
+    },
+    {
+     "name": "Einige hundert Meter Schnee mit 20 bis 30 Grad und Gendarmen zum Gipfel",
+     "von_z": 6800,
+     "bis_z": 7010,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780932"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
-    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html",
+    "https://summitx.info/en/articles/64780932"
    ],
-   "offen": "Geht vor dem Gipfelaufbau runter in den Westsattel. Russische Gesamtnote, UIAA geschätzt. Ohne Fixseile eher 5B.",
+   "offen": "Nach einem Bericht über die Route von Solomatow (summitx, 3500 m Länge, im Mittel 40 Grad). Vom Tschapajew geht es runter in den Sattel.",
    "gesucht": [
+    "Хан-Тенгри с севера через плечо пика Чапаева 5А описание маршрута лагеря высоты участки крутизна",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   },
   {
@@ -378,7 +419,7 @@
    "frei_bis_1962": null,
    "grad_original": "6A bis 6B (russisch)",
    "grad_uiaa": "VI A1",
-   "wert_fels": 6,
+   "wert_fels": 7,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "pfeiler",
@@ -391,25 +432,39 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Marmorrippe (4900 m)",
+     "name": "Fuß der Marmorrippe (4500 m)",
      "lat": 42.19278,
      "lon": 80.17083,
-     "z": 4900,
-     "genau": "geschätzt"
+     "z": 4500,
+     "genau": false
     },
     {
-     "name": "Marmorrippe auf 5700 m",
+     "name": "Lager auf der Marmorrippe (5150 m)",
      "lat": 42.2,
      "lon": 80.17333,
-     "z": 5700,
-     "genau": "geschätzt"
+     "z": 5150,
+     "genau": false
     },
     {
-     "name": "Marmorgürtel (6400 m)",
+     "name": "Biwak unter der Eiskappe (5450 m)",
+     "lat": 42.2,
+     "lon": 80.17333,
+     "z": 5450,
+     "genau": false
+    },
+    {
+     "name": "Schneegrat unter dem Felsfinger (6150 m)",
      "lat": 42.20556,
      "lon": 80.175,
-     "z": 6400,
-     "genau": "geschätzt"
+     "z": 6150,
+     "genau": false
+    },
+    {
+     "name": "Oberer Grat (6700 m)",
+     "lat": 42.20556,
+     "lon": 80.175,
+     "z": 6700,
+     "genau": false
     },
     {
      "name": "Gipfel Khan Tengri",
@@ -421,81 +476,114 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Fuß",
+     "name": "Gletscher zum Fuß der Rippe (4500 m)",
      "von_z": 4000,
-     "bis_z": 4900,
-     "baustein": "Gletscherbruch",
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64780963"
+     "quelle": "https://summitx.info/en/articles/64781063"
     },
     {
-     "name": "Untere Rippe",
-     "von_z": 4900,
-     "bis_z": 5700,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
+     "name": "Untere Rippe mit Wechten, Lager 5150 und 5280 m, im Mittel 25 bis 30 Grad",
+     "von_z": 4500,
+     "bis_z": 5450,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781063"
+    },
+    {
+     "name": "Eiskappe und Schneeflanken mit 45 bis 55 Grad",
+     "von_z": 5450,
+     "bis_z": 6150,
+     "baustein": "Eiswand",
+     "fels": 2,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64780963"
-    },
-    {
-     "name": "Mittlere Rippe",
-     "von_z": 5700,
-     "bis_z": 6400,
-     "baustein": "Felsgrat",
-     "fels": 6,
-     "eis": 3,
-     "steil_grad": 60,
-     "griffe": 2,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64780963"
-    },
-    {
-     "name": "Marmorgürtel und Gipfelaufbau",
-     "von_z": 6400,
-     "bis_z": 7010,
-     "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 4,
-     "steil_grad": 65,
-     "griffe": 2,
-     "haken": 3,
-     "fest": "brüchig",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64780963"
+     "quelle": "https://summitx.info/en/articles/64781063"
+    },
+    {
+     "name": "Marmorgrat, rund 900 m lang, um 40 bis 50 Grad",
+     "von_z": 6150,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781063"
+    },
+    {
+     "name": "Vorgipfelturm, rund 200 m mit 70 bis 75 Grad",
+     "von_z": 6500,
+     "bis_z": 6700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781063"
+    },
+    {
+     "name": "Flacher werdender oberer Grat zum Gipfel",
+     "von_z": 6700,
+     "bis_z": 7010,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781063"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://summitx.info/en/articles/64780963",
     "https://wiki.risk.ru/index.php/%D0%A5%D0%B0%D0%BD-%D0%A2%D0%B5%D0%BD%D0%B3%D1%80%D0%B8",
-    "https://summitx.info/en/objects/ranges/12449297/materials?page=5"
+    "https://summitx.info/en/objects/ranges/12449297/materials?page=5",
+    "https://summitx.info/en/articles/64781063"
    ],
-   "offen": "Auch Südrippe genannt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht der Romanow Mannschaft, die die Route mit 6B bewertete. Lagerhöhen aus dem Bericht, Lage des Vorgipfelturms geschätzt.",
    "gesucht": [
+    "Хан-Тенгри мраморное ребро маршрут Романова 1964 6А описание участков длина крутизна категория трудности",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   },
   {
@@ -510,7 +598,7 @@
    "frei_bis_1962": null,
    "grad_original": "6A (russisch)",
    "grad_uiaa": "VI A1",
-   "wert_fels": 6,
+   "wert_fels": 7,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
@@ -523,25 +611,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Südwestwand (4900 m)",
+     "name": "Fuß der Südwestwand (4340 m)",
      "lat": 42.1925,
      "lon": 80.16,
-     "z": 4900,
-     "genau": "geschätzt"
+     "z": 4340,
+     "genau": false
     },
     {
-     "name": "Südwestwand auf 5800 m",
-     "lat": 42.19944,
-     "lon": 80.16917,
-     "z": 5800,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Südwestwand auf 6500 m",
+     "name": "Ende des steilen Wandteils (6130 m)",
      "lat": 42.20667,
      "lon": 80.17139,
-     "z": 6500,
-     "genau": "geschätzt"
+     "z": 6130,
+     "genau": false
     },
     {
      "name": "Gipfel Khan Tengri",
@@ -555,78 +636,63 @@
     {
      "name": "Gletscher zum Wandfuß",
      "von_z": 4000,
-     "bis_z": 4900,
-     "baustein": "Gletscherbruch",
+     "bis_z": 4340,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
-    },
-    {
-     "name": "Untere Wand",
-     "von_z": 4900,
-     "bis_z": 5800,
-     "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 4,
-     "steil_grad": 65,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64781758"
     },
     {
-     "name": "Mittlere Wand",
-     "von_z": 5800,
-     "bis_z": 6500,
-     "baustein": "Verschneidung",
-     "fels": 6,
+     "name": "Steiler Hauptteil (4336 bis 6130 m), im Mittel 62 Grad, mehrere Stellen 6. Grades mit 80 bis 95 Grad",
+     "von_z": 4340,
+     "bis_z": 6130,
+     "baustein": "Steile Wand",
+     "fels": 7,
      "eis": 4,
-     "steil_grad": 70,
+     "steil_grad": 62,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": null,
-     "markant": false,
-     "gefahr": null,
+     "markant": true,
+     "gefahr": "steinschlag",
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64781758"
     },
     {
-     "name": "Ausstieg am Marmorband",
-     "von_z": 6500,
+     "name": "Oberer Teil zum Gipfel auf Schnee, Eis und Fels",
+     "von_z": 6130,
      "bis_z": 7010,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 5,
      "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 3,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": null,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
      "alle_tage": null,
-     "quelle": "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+     "quelle": "https://summitx.info/en/articles/64781758"
     }
    ],
-   "stufe": "C",
+   "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
-    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html",
+    "https://summitx.info/en/articles/64781758"
    ],
-   "offen": "2010 als Zmeyka wiederholt. Russische Gesamtnote, UIAA geschätzt. Verlauf in der Wand geschätzt.",
+   "offen": "Nach dem Routenpass: 2660 Höhenmeter, 3448 m Länge, 1134 m im 5. und 6. Grad, 15 Tage. Die Reihenfolge der Seillängen ist im Text nicht sicher lesbar.",
    "gesucht": [
+    "Хан-Тенгри юго-западная стена 1982 украинская команда Сивцов Бершов описание маршрута участки",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   },
   {
@@ -641,8 +707,8 @@
    "frei_bis_1962": null,
    "grad_original": "6B (russisch)",
    "grad_uiaa": "VI+ A2",
-   "wert_fels": 7,
-   "wert_eis": 4,
+   "wert_fels": 8,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "pfeiler",
    "wegpunkte": [
@@ -654,25 +720,32 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Südwestpfeilers (4600 m)",
+     "name": "Fuß des Südwestpfeilers (4500 m)",
      "lat": 42.18972,
      "lon": 80.16389,
-     "z": 4600,
-     "genau": "geschätzt"
+     "z": 4500,
+     "genau": false
     },
     {
-     "name": "Südwestpfeiler auf 5500 m",
+     "name": "Biwak über dem unteren Felsriegel (5760 m)",
      "lat": 42.19639,
      "lon": 80.16778,
-     "z": 5500,
-     "genau": "geschätzt"
+     "z": 5760,
+     "genau": false
     },
     {
-     "name": "Südwestpfeiler auf 6400 m",
+     "name": "Biwak am Pfeiler (5950 m)",
+     "lat": 42.19639,
+     "lon": 80.16778,
+     "z": 5950,
+     "genau": false
+    },
+    {
+     "name": "Biwak am Pfeiler (6300 m)",
      "lat": 42.20611,
      "lon": 80.17,
-     "z": 6400,
-     "genau": "geschätzt"
+     "z": 6300,
+     "genau": false
     },
     {
      "name": "Gipfel Khan Tengri",
@@ -684,80 +757,114 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Pfeiler",
+     "name": "Gletscher zum Pfeilerfuß",
      "von_z": 4000,
-     "bis_z": 4600,
-     "baustein": "Gletscherbruch",
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64781788"
     },
     {
-     "name": "Unterer Pfeiler",
-     "von_z": 4600,
-     "bis_z": 5500,
-     "baustein": "Felsgrat",
-     "fels": 6,
+     "name": "Unterer Felsriegel aus brüchigem Marmor, um 72 Grad",
+     "von_z": 4500,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 8,
      "eis": 4,
-     "steil_grad": 60,
+     "steil_grad": 72,
      "griffe": 2,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
+     "haken": "wenige",
+     "fest": "brüchig",
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64781808"
     },
     {
-     "name": "Steilstück",
-     "von_z": 5500,
-     "bis_z": 6400,
-     "baustein": "Steile Wand",
+     "name": "Schneidiger Schnee und Eisgrat (das Messer)",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781808"
+    },
+    {
+     "name": "Obere schwarze Felsen, um 71 Grad, vereister Kamin (A2)",
+     "von_z": 5950,
+     "bis_z": 6300,
+     "baustein": "Kamin",
      "fels": 7,
-     "eis": 4,
-     "steil_grad": 75,
+     "eis": 5,
+     "steil_grad": 71,
      "griffe": 2,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64781808"
     },
     {
-     "name": "Oberer Pfeiler",
-     "von_z": 6400,
-     "bis_z": 7010,
+     "name": "Felswände im Wechsel mit Rinnen",
+     "von_z": 6300,
+     "bis_z": 6500,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 6,
      "eis": 4,
      "steil_grad": 60,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64781808"
+    },
+    {
+     "name": "Grat mit Schneepilzen, Firnhang und Marmorkante zum Gipfel",
+     "von_z": 6500,
+     "bis_z": 7010,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781808"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
-    "https://www.alpfederation.ru/blog/stranitsy-istorii/spisok-voskhoditelei-na-pik-khan-tengri-6995-m/"
+    "https://www.alpfederation.ru/blog/stranitsy-istorii/spisok-voskhoditelei-na-pik-khan-tengri-6995-m/",
+    "https://summitx.info/en/articles/64781808",
+    "https://summitx.info/en/articles/64781788"
    ],
-   "offen": "Rund 3000 m. Russische Gesamtnote, UIAA geschätzt. Verlauf geschätzt.",
+   "offen": "Nach den Berichten der zweiten Begehungen (1984 und 1990, 6B, 6A bis 6B auf 120 bis 480 m). Biwakhöhen 1984, Höhen der Abschnitte daraus geschätzt.",
    "gesucht": [
+    "Хан-Тенгри юго-западный контрфорс Свириденко 1982 6Б описание маршрута участки высоты",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   },
   {
@@ -884,11 +991,11 @@
     "https://www.mountain.ru/eng/climb/2000/5013/shamalo_korabelnikov.shtml",
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
    ],
-   "offen": "Zweierseilschaft. Russische Gesamtnote, UIAA geschätzt. Verlauf geschätzt.",
+   "offen": "Die Quelle nennt nur: Mitte der Bastion der Südwestwand und Südwestgrat, 6B, zu zweit. Keine Abschnitte.",
    "gesucht": [
+    "Shamalo Korabelnikov Khan Tengri southwest face 1999 route description pitches meters grade mountain.ru",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   },
   {
@@ -903,8 +1010,8 @@
    "frei_bis_1962": null,
    "grad_original": "5B (russisch)",
    "grad_uiaa": "V",
-   "wert_fels": 5,
-   "wert_eis": 4,
+   "wert_fels": 7,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -916,25 +1023,32 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Nordrippe (4800 m)",
+     "name": "Biwak auf der Sichel (4700 m)",
      "lat": 42.22972,
      "lon": 80.17556,
-     "z": 4800,
-     "genau": "geschätzt"
+     "z": 4700,
+     "genau": false
     },
     {
-     "name": "Nordrippe auf 5900 m",
+     "name": "Biwak auf der Nordrippe (5200 m)",
+     "lat": 42.22972,
+     "lon": 80.17556,
+     "z": 5200,
+     "genau": false
+    },
+    {
+     "name": "Höhle am Plateau (6200 m)",
      "lat": 42.21833,
      "lon": 80.17222,
-     "z": 5900,
-     "genau": "geschätzt"
+     "z": 6200,
+     "genau": false
     },
     {
-     "name": "Nordrippe auf 6500 m",
+     "name": "Mulde über den roten Felsen (6700 m)",
      "lat": 42.215,
      "lon": 80.17222,
-     "z": 6500,
-     "genau": "geschätzt"
+     "z": 6700,
+     "genau": false
     },
     {
      "name": "Gipfel Khan Tengri",
@@ -946,81 +1060,113 @@
    ],
    "abschnitte": [
     {
-     "name": "Nördlicher Gletscher zum Fuß",
+     "name": "Offener Nordgletscher, rund 2500 m mit 3 bis 10 Grad",
      "von_z": 4000,
-     "bis_z": 4800,
-     "baustein": "Gletscherbruch",
+     "bis_z": 4300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
+    },
+    {
+     "name": "Lawinenkegel und Eisfirnhang, 25 bis 45 Grad",
+     "von_z": 4300,
+     "bis_z": 4700,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64781139"
+     "quelle": "https://summitx.info/en/articles/64780963"
     },
     {
-     "name": "Untere Nordrippe",
-     "von_z": 4800,
-     "bis_z": 5900,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 50,
+     "name": "Blankeis 30 bis 55 Grad mit einer Stufe von 65 bis 70 Grad",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
      "griffe": 0,
      "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64781139"
-    },
-    {
-     "name": "Felsige Nordrippe",
-     "von_z": 5900,
-     "bis_z": 6500,
-     "baustein": "Felsgrat",
-     "fels": 5,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64781139"
+     "quelle": "https://summitx.info/en/articles/64780963"
     },
     {
-     "name": "Gipfelaufbau",
-     "von_z": 6500,
-     "bis_z": 7010,
-     "baustein": "Fels mit Schnee und Eis",
+     "name": "Rippe mit Felswand (80 bis 85 Grad, 85 m) und glatten Platten (60 bis 65 Grad)",
+     "von_z": 5200,
+     "bis_z": 6200,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
+    },
+    {
+     "name": "Höhle am Plateau, dann rote Felsen",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Felsgrat",
      "fels": 5,
-     "eis": 3,
-     "steil_grad": 55,
+     "eis": 4,
+     "steil_grad": 50,
      "griffe": 3,
-     "haken": 2,
+     "haken": "wenige",
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri"
+     "quelle": "https://summitx.info/en/articles/64780963"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6700,
+     "bis_z": 7010,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64780963"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
     "https://summitx.info/en/articles/64781139",
-    "https://Www.Wikipedia.org/wiki/Khan_Tengri"
+    "https://Www.Wikipedia.org/wiki/Khan_Tengri",
+    "https://summitx.info/en/articles/64780963"
    ],
-   "offen": "Russische Gesamtnote, UIAA geschätzt. Verlauf geschätzt.",
+   "offen": "Abschnitte aus dem Bericht einer Begehung von 1971 auf dieser Route (3000 Höhenmeter, im Mittel 50 Grad). Die Quelle nennt für die Route 6B, nicht 5B.",
    "gesucht": [
-    "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри северное ребро Кузьмина 1964 5Б описание маршрута участки крутизна веревки",
+    "Хан-Тенгри с севера по северному ребру Кузьмина 1964 отчет участки R1 крутизна высота 7.9 паспорт восхождения"
    ]
   },
   {
@@ -1798,7 +1944,7 @@
    "frei_bis_1962": true,
    "grad_original": "5A (russisch)",
    "grad_uiaa": "IV",
-   "wert_fels": 4,
+   "wert_fels": 5,
    "wert_eis": 3,
    "mixed": null,
    "linie_art": "grat",
@@ -1855,10 +2001,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Westsattel: Semjonow-Gletscher",
+     "name": "Semjonow-Gletscher in den Westsattel, Schneehöhle unter dem Sattel bei 5850 m",
      "von_z": 4000,
      "bis_z": 5900,
-     "baustein": "Gletscherbruch",
+     "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 3,
      "steil_grad": 35,
@@ -1866,70 +2012,71 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
     },
     {
-     "name": "Westrippe vom Sattel",
+     "name": "Westrippe vom Sattel, überwiegend 1. bis 3. Kategorie",
      "von_z": 5900,
-     "bis_z": 6400,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 4,
-     "haken": 1,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
-    },
-    {
-     "name": "Felsstufen",
-     "von_z": 6400,
-     "bis_z": 6750,
+     "bis_z": 6100,
      "baustein": "Felsgrat",
-     "fels": 4,
+     "fels": 3,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
     },
     {
-     "name": "Gipfelhang",
-     "von_z": 6750,
+     "name": "Westrippe mit Fixseilen (6100 bis 6850 m), kurze Stellen der 4. und 5. Kategorie",
+     "von_z": 6100,
+     "bis_z": 6850,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
+    },
+    {
+     "name": "Oberster Gipfelhang",
+     "von_z": 6850,
      "bis_z": 7010,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/4135/"
+     "quelle": "https://summitx.info/en/routes/58848992/materials?mode=best"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://alpfederation.ru/mountainroute/4135/",
     "https://snowleopards.ru/spisok_voskhoditieliei_na_pik_khantienghri",
-    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html"
+    "https://alpindustria.ru/articles/han-tengri-chto-nozno-znat.html",
+    "https://summitx.info/en/routes/58848992/materials?mode=best"
    ],
    "offen": "Gilt als einfachster Weg, 5A. Russische Gesamtnote, UIAA geschätzt.",
    "gesucht": [
+    "Хан-Тенгри классический маршрут 5А западный гребень описание участков высоты крутизна перильные веревки",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ],
    "gleich_wie": "ROUTE_KHAN_TENGRI_WEST_RIDGE_NORMAL_ROUTE_FROM_SOUTH"
   },
@@ -2059,9 +2206,9 @@
    ],
    "offen": "Abseilhöhe geschätzt.",
    "gesucht": [
+    "Хан-Тенгри классический маршрут 5А западный гребень описание участков высоты крутизна перильные веревки",
     "Хан-Тенгри классические маршруты категория сложности с юга западное ребро 5А, с севера 5Б, мраморное ребро, южная стена 6А",
-    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список",
-    "Хан-Тенгри список маршрутов классификатор Кузьмин 1964 Студенин 1968 Мысловский 1974 Горбенко 1987 Шустов 1987 Худяков 1970 стена высоты"
+    "Хан-Тенгри классификатор маршрутов 6Б северная стена Мысловского Захаров Студенин первопрохождения список"
    ]
   }
  ]
