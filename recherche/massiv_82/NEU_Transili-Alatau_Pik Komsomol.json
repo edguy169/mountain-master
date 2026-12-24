@@ -1,0 +1,485 @@
+{
+ "ziel": "NEU|Transili-Alatau|Pik Komsomol",
+ "name": "Pik Komsomol",
+ "hoehe": 4330,
+ "lat": 43.08605,
+ "lon": 77.12012,
+ "gestein": [
+  {
+   "was": "Gipfelfelsen",
+   "gestein": "nicht genannt",
+   "fest": "normal",
+   "quelle": "https://summitx.info/en/articles/64775485"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pik Komsomol",
+   "lat": 43.08605,
+   "lon": 77.12012,
+   "z": 4330,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf der Moräne des Bogdanowitsch-Gletschers (3650 m)",
+   "lat": 43.08167,
+   "lon": 77.13,
+   "z": 3650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64775485"
+  },
+  {
+   "art": "sattel",
+   "name": "Komsomol-Pass (4000 m)",
+   "lat": 43.08056,
+   "lon": 77.12,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KOMSOMOL_SUEDGRAT",
+   "name": "Südgrat vom Komsomol-Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2A (russisch), im AAJ auch 2B",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf der Moräne des Bogdanowitsch-Gletschers (3650 m)",
+     "lat": 43.08167,
+     "lon": 77.13,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komsomol-Pass (4000 m)",
+     "lat": 43.08056,
+     "lon": 77.12,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 4150 m",
+     "lat": 43.084,
+     "lon": 77.12,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Komsomol",
+     "lat": 43.08605,
+     "lon": 77.12012,
+     "z": 4330,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Gletscher zum Pass",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    },
+    {
+     "name": "Geröll und linkes Kuloir",
+     "von_z": 4000,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    },
+    {
+     "name": "Anstieg und Quergang zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm",
+    "https://publications.americanalpineclub.org/articles/13201212554.pdf"
+   ],
+   "offen": "Viel begangener Weg. Die letzten 70 m gehen ohne Sicherung. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Комсомол Заилийский Алатау 4330 маршрут восхождения Туюк-Су ледник категория первовосхождение",
+    "пик Комсомола 4330 восхождение из Чимбулака через ледник Богдановича перевал Комсомола скальный гребень 2А описание, другие маршруты 3А 4А северная стена",
+    "Komsomol peak 4376 Nursultan peak Almaty first ascent north face route Bogdanovich glacier climbing grade"
+   ]
+  },
+  {
+   "id": "MM_NEU_KOMSOMOL_NORDGRAT_1936",
+   "name": "Nordgrat über den Sattel zum Fiskulturnik",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "I. Tjutjunikow, A. Alexejew, P. Komolow, L. Kibardin, T. Rossowa, D. Salanow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3B (russisch)",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf der Moräne des Bogdanowitsch-Gletschers (3650 m)",
+     "lat": 43.08167,
+     "lon": 77.13,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Fiskulturnik (3900 m)",
+     "lat": 43.09,
+     "lon": 77.12111,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat auf 4150 m",
+     "lat": 43.0878,
+     "lon": 77.1204,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Komsomol",
+     "lat": 43.08605,
+     "lon": 77.12012,
+     "z": 4330,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechter Gletscherast in den Sattel",
+     "von_z": 3650,
+     "bis_z": 3900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64775485"
+    },
+    {
+     "name": "Eisrinnen, Platten und Türme",
+     "von_z": 3900,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64775485"
+    },
+    {
+     "name": "Grat und Schlusshang bis 45 Grad",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64775485"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64775485",
+    "https://publications.americanalpineclub.org/articles/13201212554.pdf"
+   ],
+   "offen": "Zuordnung der Beschreibung zum Nordgrat ist angenommen. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Комсомол Заилийский Алатау 4330 маршрут восхождения Туюк-Су ледник категория первовосхождение",
+    "пик Комсомола 4330 восхождение из Чимбулака через ледник Богдановича перевал Комсомола скальный гребень 2А описание, другие маршруты 3А 4А северная стена",
+    "Komsomol peak 4376 Nursultan peak Almaty first ascent north face route Bogdanovich glacier climbing grade"
+   ]
+  },
+  {
+   "id": "MM_NEU_KOMSOMOL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2A (russisch), im AAJ auch 2B",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf der Moräne des Bogdanowitsch-Gletschers (3650 m)",
+     "lat": 43.08167,
+     "lon": 77.13,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komsomol-Pass (4000 m)",
+     "lat": 43.08056,
+     "lon": 77.12,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 4150 m",
+     "lat": 43.084,
+     "lon": 77.12,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Komsomol",
+     "lat": 43.08605,
+     "lon": 77.12012,
+     "z": 4330,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Gletscher zum Pass",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    },
+    {
+     "name": "Geröll und linkes Kuloir",
+     "von_z": 4000,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    },
+    {
+     "name": "Anstieg und Quergang zum Gipfel",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm",
+    "https://publications.americanalpineclub.org/articles/13201212554.pdf"
+   ],
+   "offen": "Niedrigster Grad am Berg. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Комсомол Заилийский Алатау 4330 маршрут восхождения Туюк-Су ледник категория первовосхождение",
+    "пик Комсомола 4330 восхождение из Чимбулака через ледник Богдановича перевал Комсомола скальный гребень 2А описание, другие маршруты 3А 4А северная стена",
+    "Komsomol peak 4376 Nursultan peak Almaty first ascent north face route Bogdanovich glacier climbing grade"
+   ],
+   "gleich_wie": "MM_NEU_KOMSOMOL_SUEDGRAT"
+  },
+  {
+   "id": "MM_NEU_KOMSOMOL_ABSTIEG",
+   "name": "Abstieg: Südgrat zum Komsomol-Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "üblicher Abstieg",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern",
+   "grad_uiaa": "II+",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf der Moräne des Bogdanowitsch-Gletschers (3650 m)",
+     "lat": 43.08167,
+     "lon": 77.13,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komsomol-Pass (4000 m)",
+     "lat": 43.08056,
+     "lon": 77.12,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat auf 4150 m",
+     "lat": 43.084,
+     "lon": 77.12,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Komsomol",
+     "lat": 43.08605,
+     "lon": 77.12012,
+     "z": 4330,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zurück zum Lager",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    },
+    {
+     "name": "Abklettern im Kuloir",
+     "von_z": 4000,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    },
+    {
+     "name": "Abklettern vom Gipfel",
+     "von_z": 4150,
+     "bis_z": 4330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flat.ru/kalmyk/kazakh/treks/komsomol.htm",
+    "https://publications.americanalpineclub.org/articles/13201212555.pdf"
+   ],
+   "offen": "Wie im Aufstieg.",
+   "gesucht": [
+    "пик Комсомол Заилийский Алатау 4330 маршрут восхождения Туюк-Су ледник категория первовосхождение",
+    "пик Комсомола 4330 восхождение из Чимбулака через ледник Богдановича перевал Комсомола скальный гребень 2А описание, другие маршруты 3А 4А северная стена",
+    "Komsomol peak 4376 Nursultan peak Almaty first ascent north face route Bogdanovich glacier climbing grade"
+   ]
+  }
+ ]
+}
