@@ -70,6 +70,8 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Zweite Runde RED (24.12.2026, vom Auftraggeber).** Sind S4 und S5.1 fertig, gibt es wieder zwei Prüfungen, eine für Fehler im Code, eine Konzept gegen Code.
 
+**Dritte Kartenwelle vorbereitet (24.12.2026).** Der Rest der Welt sind 270 Karten in 17 Paketen, Aufteilung in `verfahren/LISTE_KARTEN_WELT.md`. Noch nicht freigegeben. Vorher werden die Kopien der Musterkarten ein gemeinsames Bauprogramm.
+
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 
 **Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht mit drei Fragen in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v1.jpg`. Offen bleibt, dass Spiel und Ansicht Abenteuerkarten noch nicht laden können.
