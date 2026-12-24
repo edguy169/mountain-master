@@ -516,7 +516,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 180.1 Cornwall (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Land’s End, 0, `recherche/massiv_146/NEU_Cornwall_Land’s End.json`
+- [x] Land’s End, 0, `recherche/massiv_146/NEU_Cornwall_Land’s End.json`
 - [x] Bosigran, 0, `recherche/massiv_146/NEU_Cornwall_Bosigran.json`
 
 ### Stück 191.1 Peak District (3 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
