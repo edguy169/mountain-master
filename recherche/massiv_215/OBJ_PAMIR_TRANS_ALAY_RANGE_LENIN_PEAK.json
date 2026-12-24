@@ -1,0 +1,5896 @@
+{
+ "ziel": "OBJ_PAMIR_TRANS_ALAY_RANGE_LENIN_PEAK",
+ "name": "Lenin Peak",
+ "hoehe": 7134,
+ "lat": 39.34368,
+ "lon": 72.8779,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Lenin Peak",
+   "lat": 39.34368,
+   "lon": 72.8779,
+   "z": 7134,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 39.34368,
+   "lon": 72.8779,
+   "z": 7134,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 auf dem Lenin-Gletscher",
+   "lat": 39.39361,
+   "lon": 72.86861,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 (5300)",
+   "lat": 39.37333,
+   "lon": 72.84972,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 (6100)",
+   "lat": 39.35611,
+   "lon": 72.83722,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Rasdelnaja",
+   "lat": 39.35444,
+   "lon": 72.83639,
+   "z": 6148,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager 4 (6400)",
+   "lat": 39.35194,
+   "lon": 72.84194,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Das Messer",
+   "lat": 39.34778,
+   "lon": 72.86278,
+   "z": 6850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Östlicher Lenin-Gletscher",
+   "lat": 39.39056,
+   "lon": 72.91639,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Krylenko-Pass",
+   "lat": 39.35583,
+   "lon": 72.91361,
+   "z": 5820,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.centralasia-travel.com/ru/expeditions/lenin/history"
+  },
+  {
+   "art": "markant",
+   "name": "Nordostschulter 6200",
+   "lat": 39.35722,
+   "lon": 72.90722,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ostgrat 6550",
+   "lat": 39.35389,
+   "lon": 72.89194,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Großer Saukdara-Gletscher",
+   "lat": 39.305,
+   "lon": 72.945,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://risk.ru/blog/10672"
+  },
+  {
+   "art": "lager",
+   "name": "Kleiner Saukdara-Gletscher",
+   "lat": 39.285,
+   "lon": 72.86,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765761"
+  },
+  {
+   "art": "markant",
+   "name": "Lipkin-Felsen: Plateau 5200",
+   "lat": 39.37444,
+   "lon": 72.87444,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765754"
+  },
+  {
+   "art": "lager",
+   "name": "1934: Lager 5700",
+   "lat": 39.36861,
+   "lon": 72.88167,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/lenin-peak-historic-climbs-and-tragedies-on-this-easiest-7000er/"
+  },
+  {
+   "art": "markant",
+   "name": "1934: Ausstieg auf den Ostgrat",
+   "lat": 39.35222,
+   "lon": 72.88806,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+  },
+  {
+   "art": "lager",
+   "name": "1934: Lager 7000",
+   "lat": 39.34639,
+   "lon": 72.88194,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/lenin-peak-historic-climbs-and-tragedies-on-this-easiest-7000er/"
+  },
+  {
+   "art": "lager",
+   "name": "Lipkin-Spitze: Fuß 4200",
+   "lat": 39.39194,
+   "lon": 72.87389,
+   "z": 4450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765754"
+  },
+  {
+   "art": "lager",
+   "name": "Sporn: Fuß 6000",
+   "lat": 39.36194,
+   "lon": 72.87972,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765754"
+  },
+  {
+   "art": "lager",
+   "name": "Sporn: Schulter 6150",
+   "lat": 39.35944,
+   "lon": 72.87944,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765754"
+  },
+  {
+   "art": "lager",
+   "name": "Sporn: Mulde 6800",
+   "lat": 39.35028,
+   "lon": 72.87944,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765754"
+  },
+  {
+   "art": "lager",
+   "name": "Arkin: Schneehöhle 5400",
+   "lat": 39.3725,
+   "lon": 72.85972,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199130301"
+  },
+  {
+   "art": "lager",
+   "name": "Arkin: Schneehöhle 6100",
+   "lat": 39.36083,
+   "lon": 72.86556,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199130301"
+  },
+  {
+   "art": "markant",
+   "name": "Arkin: Wandende 6900",
+   "lat": 39.34944,
+   "lon": 72.87306,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199130301"
+  },
+  {
+   "art": "markant",
+   "name": "Südostwand: Fuß",
+   "lat": 39.33444,
+   "lon": 72.91639,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südostwand: Mitte",
+   "lat": 39.33917,
+   "lon": 72.89556,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südostwand: oben",
+   "lat": 39.34222,
+   "lon": 72.88694,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Oberes Saukdara-Becken",
+   "lat": 39.335,
+   "lon": 72.93194,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ostgrat: Schulter 6100 (1928)",
+   "lat": 39.35806,
+   "lon": 72.90889,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Eisbruch westlich der Lipkin-Felsen",
+   "lat": 39.36944,
+   "lon": 72.86944,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager über dem Eisbruch",
+   "lat": 39.36,
+   "lon": 72.875,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Razek: Ostgrat erreicht",
+   "lat": 39.35194,
+   "lon": 72.88944,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Hang unter dem Krylenko-Pass",
+   "lat": 39.36444,
+   "lon": 72.91861,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Komplexny-Gendarm",
+   "lat": 39.38306,
+   "lon": 72.89306,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766213"
+  },
+  {
+   "art": "markant",
+   "name": "Nordrippe 5900",
+   "lat": 39.37056,
+   "lon": 72.89056,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordrippe trifft Ostgrat",
+   "lat": 39.35472,
+   "lon": 72.89194,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Östlicher Gletscherast",
+   "lat": 39.39111,
+   "lon": 72.91,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766213"
+  },
+  {
+   "art": "lager",
+   "name": "Penjajew: Biwak am Grat",
+   "lat": 39.37194,
+   "lon": 72.89111,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766213"
+  },
+  {
+   "art": "markant",
+   "name": "Fallschirmspringer-Plateau Ost 6700",
+   "lat": 39.35111,
+   "lon": 72.88611,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Dserschinski",
+   "lat": 39.34,
+   "lon": 72.77611,
+   "z": 6713,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+  },
+  {
+   "art": "markant",
+   "name": "Aufstieg zum Dserschinski von Norden",
+   "lat": 39.36472,
+   "lon": 72.78333,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel Dserschinski Rasdelnaja",
+   "lat": 39.35056,
+   "lon": 72.81083,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Oktjabrski",
+   "lat": 39.32333,
+   "lon": 72.97667,
+   "z": 6780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://risk.ru/blog/10672"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Edinstwa",
+   "lat": 39.33611,
+   "lon": 72.96306,
+   "z": 6673,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager südlich des Oktjabrski",
+   "lat": 39.30139,
+   "lon": 72.98139,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Oktjabrski: Südwestgrat",
+   "lat": 39.30806,
+   "lon": 72.96806,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Westrippe: Biwak 5700",
+   "lat": 39.31528,
+   "lon": 72.96278,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766363"
+  },
+  {
+   "art": "lager",
+   "name": "Westrippe: Sattel 6500",
+   "lat": 39.32056,
+   "lon": 72.97306,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766363"
+  },
+  {
+   "art": "lager",
+   "name": "ZSKA: Lager 6400",
+   "lat": 39.35556,
+   "lon": 72.89861,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766363"
+  },
+  {
+   "art": "lager",
+   "name": "Moräne Taschkungei",
+   "lat": 39.40139,
+   "lon": 72.80056,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766066"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik 5100 (Westkamm)",
+   "lat": 39.3875,
+   "lon": 72.81583,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766066"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Jegorow 5689",
+   "lat": 39.36833,
+   "lon": 72.82083,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64766066"
+  },
+  {
+   "art": "markant",
+   "name": "Franzosenrippe: Fuß",
+   "lat": 39.37583,
+   "lon": 72.90667,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Franzosenrippe: Mitte",
+   "lat": 39.36639,
+   "lon": 72.89556,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Briten-Rippe: Fuß",
+   "lat": 39.375,
+   "lon": 72.91611,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Briten-Rippe: Mitte",
+   "lat": 39.36306,
+   "lon": 72.91111,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Österreicher: Rippenfuß",
+   "lat": 39.31917,
+   "lon": 72.91472,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Österreicher: Rippe 6000",
+   "lat": 39.32333,
+   "lon": 72.89667,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südgrat erreicht",
+   "lat": 39.33444,
+   "lon": 72.88306,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Juschin: Depot 4900",
+   "lat": 39.30083,
+   "lon": 72.85639,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765761"
+  },
+  {
+   "art": "lager",
+   "name": "Juschin: Lager 5400",
+   "lat": 39.32194,
+   "lon": 72.85694,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765761"
+  },
+  {
+   "art": "lager",
+   "name": "Juschin: Lager 6200",
+   "lat": 39.33194,
+   "lon": 72.865,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765761"
+  },
+  {
+   "art": "lager",
+   "name": "Juschin: Lager 6800",
+   "lat": 39.33944,
+   "lon": 72.87194,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765761"
+  },
+  {
+   "art": "lager",
+   "name": "Lebedew: Basislager 5425",
+   "lat": 39.31917,
+   "lon": 72.915,
+   "z": 5425,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765769"
+  },
+  {
+   "art": "lager",
+   "name": "Das Schneemesser 5950",
+   "lat": 39.32139,
+   "lon": 72.89889,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765769"
+  },
+  {
+   "art": "lager",
+   "name": "Lebedew: Eisstufen 6600",
+   "lat": 39.33139,
+   "lon": 72.88583,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765769"
+  },
+  {
+   "art": "lager",
+   "name": "Südschulter 7050",
+   "lat": 39.34056,
+   "lon": 72.87889,
+   "z": 7050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765769"
+  },
+  {
+   "art": "lager",
+   "name": "Lebedew: Lager 5908",
+   "lat": 39.33667,
+   "lon": 72.84639,
+   "z": 5908,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765800"
+  },
+  {
+   "art": "markant",
+   "name": "Gendarm der Südwestrippe",
+   "lat": 39.33889,
+   "lon": 72.84917,
+   "z": 6222,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765800"
+  },
+  {
+   "art": "lager",
+   "name": "Lebedew: Biwak 6500",
+   "lat": 39.34667,
+   "lon": 72.85278,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765800"
+  },
+  {
+   "art": "markant",
+   "name": "Fallschirmspringer-Plateau 6900",
+   "lat": 39.34806,
+   "lon": 72.865,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Schukow (6852)",
+   "lat": 39.31806,
+   "lon": 72.885,
+   "z": 6842,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://risk.ru/blog/10672"
+  },
+  {
+   "art": "markant",
+   "name": "Schukow: Südwestkante unten",
+   "lat": 39.29972,
+   "lon": 72.87167,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schukow: Südwestkante oben",
+   "lat": 39.31167,
+   "lon": 72.87611,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel Schukow Lenin",
+   "lat": 39.33028,
+   "lon": 72.88056,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Juchin",
+   "lat": 39.39611,
+   "lon": 72.83611,
+   "z": 5112,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik 30 Jahre Usbekische Republik",
+   "lat": 39.37139,
+   "lon": 72.82667,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/"
+  },
+  {
+   "art": "markant",
+   "name": "Pik 6260 (Lage unbekannt)",
+   "lat": 39.32389,
+   "lon": 72.83667,
+   "z": 6260,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kamm zum Lenin 6500",
+   "lat": 39.33861,
+   "lon": 72.86,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Dserschinski-Gletscher",
+   "lat": 39.30444,
+   "lon": 72.81139,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://risk.ru/blog/10672"
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel unter der Rasdelnaja von Süden",
+   "lat": 39.34694,
+   "lon": 72.82222,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "1956: Rippenfuß",
+   "lat": 39.33806,
+   "lon": 72.92806,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "1956: Rippe 6000",
+   "lat": 39.35,
+   "lon": 72.9075,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schulter 6601",
+   "lat": 39.35472,
+   "lon": 72.89417,
+   "z": 6601,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Korschenewski-Gletscher",
+   "lat": 39.37444,
+   "lon": 72.9675,
+   "z": 5000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Spartak",
+   "lat": 39.36444,
+   "lon": 72.93972,
+   "z": 6183,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+  },
+  {
+   "art": "lager",
+   "name": "Lukowaja-Wiese",
+   "lat": 39.42444,
+   "lon": 72.915,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765198"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik XIX. Parteitag (Südgipfel)",
+   "lat": 39.38833,
+   "lon": 72.94389,
+   "z": 5920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765198"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Spartak (Kamm)",
+   "lat": 39.36444,
+   "lon": 72.93972,
+   "z": 6183,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Felsinsel 7000",
+   "lat": 39.34639,
+   "lon": 72.88194,
+   "z": 7000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64765198"
+  },
+  {
+   "art": "markant",
+   "name": "Linke Nordwand: 5400",
+   "lat": 39.37361,
+   "lon": 72.88139,
+   "z": 5400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Linke Nordwand: 6100",
+   "lat": 39.36278,
+   "lon": 72.88306,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Linke Nordwand: 6600",
+   "lat": 39.35417,
+   "lon": 72.88111,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LENIN_PEAK_RAZDELNAYA_NORMAL_ROUTE",
+   "name": "Über Pik Rasdelnaja und den Nordwestgrat (Normalweg, 1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "W. Kowaljow, P. Karpow, E. Nagel, W. Naryschkin, W. Nosdrjuchin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5300)",
+     "lat": 39.37333,
+     "lon": 72.84972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6100)",
+     "lat": 39.35611,
+     "lon": 72.83722,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Messer",
+     "lat": 39.34778,
+     "lon": 72.86278,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltengletscher",
+     "von_z": 4400,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Hang zur Rasdelnaja",
+     "von_z": 5300,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Pik_Lenin"
+    },
+    {
+     "name": "Gipfel Rasdelnaja",
+     "von_z": 6100,
+     "bis_z": 6148,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Messer",
+     "von_z": 6400,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765824"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 6850,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://risk.ru/blog/10672",
+    "https://summitx.info/en/articles/64765824",
+    "https://en.wikipedia.org/wiki/Pik_Lenin"
+   ],
+   "offen": "3. September 1954, W. Kowaljow, P. Karpow, E. Nagel, W. Naryschkin, W. Nosdrjuchin, 5A, im Rahmen der ersten Überschreitung. Die Spieldatenbank nennt 1928, das war die Erstbesteigung über den Ostgrat, die unten eigens steht. Lage der Lager geschätzt.",
+   "gesucht": [
+    "пик Ленина 1954 Ковалев Ноздрюхин через вершину Раздельная по западному гребню классический маршрут первопрохождение",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64765824",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LENIN_PEAK_LIPKIN_ROCKS_ROUTE",
+   "name": "Über die Lipkin-Felsen (1934)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": "K. Tschernucha, W. Abalakow, I. Lukin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lipkin-Felsen: Plateau 5200",
+     "lat": 39.37444,
+     "lon": 72.87444,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1934: Lager 5700",
+     "lat": 39.36861,
+     "lon": 72.88167,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1934: Ausstieg auf den Ostgrat",
+     "lat": 39.35222,
+     "lon": 72.88806,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1934: Lager 7000",
+     "lat": 39.34639,
+     "lon": 72.88194,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Schneehänge",
+     "von_z": 4400,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Terrasse",
+     "von_z": 5200,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    },
+    {
+     "name": "Hang zum Ostgrat",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6500,
+     "bis_z": 7000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/lenin-peak-historic-climbs-and-tragedies-on-this-easiest-7000er/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 7000,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/lenin-peak-historic-climbs-and-tragedies-on-this-easiest-7000er/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://en.wikipedia.org/wiki/Pik_Lenin",
+    "https://explorersweb.com/lenin-peak-historic-climbs-and-tragedies-on-this-easiest-7000er/",
+    "https://summitx.info/en/articles/64765754"
+   ],
+   "offen": "Erstbegehung am 8. September 1934 durch K. Tschernucha, W. Abalakow und I. Lukin, 5A. Die Spieldatenbank nennt 1955, die Quellen nennen 1934. Laut einem Bericht von 1967 ging die Gruppe 1934 über eine Terrasse und nicht über den Sporn. Lage der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1934 Абалаков Чернуха Лукин маршрут через скалы Липкина контрфорс лагеря высоты",
+    "Seite geöffnet https://summitx.info/en/articles/64765754",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Pik_Lenin",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_LIPKIN_SPORN_IWANOW_1967",
+   "name": "Über den Felssporn von der Lipkin-Spitze (1967)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "W. Iwanow, W. Bobrow, W. Krawtschenko, E. Kussow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": 3,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lipkin-Spitze: Fuß 4200",
+     "lat": 39.39194,
+     "lon": 72.87389,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lipkin-Felsen: Plateau 5200",
+     "lat": 39.37444,
+     "lon": 72.87444,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn: Fuß 6000",
+     "lat": 39.36194,
+     "lon": 72.87972,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn: Schulter 6150",
+     "lat": 39.35944,
+     "lon": 72.87944,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn: Mulde 6800",
+     "lat": 39.35028,
+     "lon": 72.87944,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4400,
+     "bis_z": 4450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    },
+    {
+     "name": "Schneehänge zur Lipkin-Spitze",
+     "von_z": 4450,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    },
+    {
+     "name": "Schneeterrasse",
+     "von_z": 5200,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    },
+    {
+     "name": "Sporn unten",
+     "von_z": 6000,
+     "bis_z": 6150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    },
+    {
+     "name": "Sporn oben",
+     "von_z": 6150,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6800,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765754"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64765754"
+   ],
+   "offen": "Juli 1967, Gipfel vermutlich am 29. Juli, W. Iwanow, W. Bobrow, W. Krawtschenko, E. Kussow (Burewestnik Moskau). Der Bericht nennt den Sporn bisher unbegangen, ein Versuch von 1936 scheiterte. Kein Grad angegeben. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1967 по отрогу от пика Липкина на восточный гребень Иванов Буревестник первовосхождение",
+    "Seite geöffnet https://summitx.info/en/articles/64765754",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LENIN_PEAK_NORTH_FACE",
+   "name": "Mitte der Nordwand (Arkin 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "J. Arkin, W. Abalakow und sechs weitere",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arkin: Schneehöhle 5400",
+     "lat": 39.3725,
+     "lon": 72.85972,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arkin: Schneehöhle 6100",
+     "lat": 39.36083,
+     "lon": 72.86556,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arkin: Wandende 6900",
+     "lat": 39.34944,
+     "lon": 72.87306,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4400,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199130301"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 5400,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 44,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 6100,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199130301"
+    },
+    {
+     "name": "Linker Ausstieg",
+     "von_z": 6900,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199130301"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://publications.americanalpineclub.org/articles/12199130301",
+    "https://summitx.info/en/articles/64766213",
+    "https://en.wikipedia.org/wiki/Pik_Lenin"
+   ],
+   "offen": "15. August 1960, J. Arkin, W. Abalakow und sechs weitere, 5A. Ab 1988 im Winter wiederholt. Die Spieldatenbank nennt 1955. Lage der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Pik Lenin Arkin route direct north face 1960 camps 5400 6100 line description",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Pik_Lenin",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LENIN_PEAK_SOUTH_FACE_DIRECT_PROJECT",
+   "name": "Mitte der Südostwand (Borisenok 1969)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "O. Borisenok, J. Ustinow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Großer Saukdara-Gletscher",
+     "lat": 39.305,
+     "lon": 72.945,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand: Fuß",
+     "lat": 39.33444,
+     "lon": 72.91639,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand: Mitte",
+     "lat": 39.33917,
+     "lon": 72.89556,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand: oben",
+     "lat": 39.34222,
+     "lon": 72.88694,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6500,
+     "bis_z": 7134,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/10672",
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "offen": "Im Spiel ist diese Route als freies Neutourenprojekt angelegt. Hier auf die Mitte der Südostwand vom Großen Saukdara-Gletscher gelegt (Zuordnung von mir, bitte prüfen). O. Borisenok und J. Ustinow, 4. August 1969, 5B. Verlauf in der Wand, Höhen und Werte geschätzt.",
+   "gesucht": [
+    "Борисенок Устинов 1969 пик Ленина центр юго-восточной стены с ледника Большая Саукдара",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Seite geöffnet https://summitx.info/en/articles/64765761"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_OSTGRAT_1928",
+   "name": "Ostgrat vom Saukdara-Gletscher (Erstbesteigung 1928)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1928,
+   "erstbegeher": "E. Schneider, E. Allwein, K. Wien",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Großer Saukdara-Gletscher",
+     "lat": 39.305,
+     "lon": 72.945,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Saukdara-Becken",
+     "lat": 39.335,
+     "lon": 72.93194,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat: Schulter 6100 (1928)",
+     "lat": 39.35806,
+     "lon": 72.90889,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.centralasia-travel.com/ru/expeditions/lenin/history"
+    },
+    {
+     "name": "Hang zum Pass",
+     "von_z": 5200,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.centralasia-travel.com/ru/expeditions/lenin/history"
+    },
+    {
+     "name": "Grat bis zur Schulter",
+     "von_z": 5820,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.centralasia-travel.com/ru/expeditions/lenin/history"
+    },
+    {
+     "name": "Langer Ostgrat",
+     "von_z": 6100,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://risk.ru/blog/10672",
+    "https://www.centralasia-travel.com/ru/expeditions/lenin/history",
+    "https://en.wikipedia.org/wiki/Pik_Lenin",
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "offen": "25. September 1928, E. Schneider, E. Allwein, K. Wien, 5A. Am Gipfel blieb kein Zeichen zurück, daran gab es Zweifel. Die Stilklasse ist geschätzt. Lage der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1928 Аллвайн Вин Шнайдер восточный гребень с ледника Большая Саукдара перевал Крыленко маршрут описание",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Seite geöffnet https://www.centralasia-travel.com/ru/expeditions/lenin/history",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Pik_Lenin",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_LIPKIN_OSTGRAT_RAZEK_1950",
+   "name": "An den Lipkin-Felsen vorbei über den Eisbruch zum Ostgrat (1950)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "erstbegeher": "W. Razek und elf weitere",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch westlich der Lipkin-Felsen",
+     "lat": 39.36944,
+     "lon": 72.86944,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager über dem Eisbruch",
+     "lat": 39.36,
+     "lon": 72.875,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Razek: Ostgrat erreicht",
+     "lat": 39.35194,
+     "lon": 72.88944,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4400,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Über dem Eisbruch",
+     "von_z": 5500,
+     "bis_z": 6050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 6050,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6600,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://en.wikipedia.org/wiki/Pik_Lenin",
+    "https://summitx.info/en/articles/64766213"
+   ],
+   "offen": "14. August 1950, W. Razek und elf weitere, etwa 5A. Verlauf, Höhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1950 Рацек мимо скал Липкина выше ледопада на восточный гребень туркестанский военный округ",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Pik_Lenin",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_OSTGRAT_PASS_TSCHEREDOWA_1960",
+   "name": "Ostgrat vom Krylenko-Pass, von Norden (1960)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "W. Tscheredowa, W. Abalakow und sechs weitere",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Östlicher Lenin-Gletscher",
+     "lat": 39.39056,
+     "lon": 72.91639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Krylenko-Pass",
+     "lat": 39.36444,
+     "lon": 72.91861,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostschulter 6200",
+     "lat": 39.35722,
+     "lon": 72.90722,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Passhang",
+     "von_z": 5300,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 5820,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Gipfelgrat mit Felsen",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://summitx.info/en/articles/64766213"
+   ],
+   "offen": "6. August 1960, W. Tscheredowa, W. Abalakow und sechs weitere, etwa 5A. Verlauf und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1960 Чередова восточный гребень с перевала Крыленко первопрохождение Абалаков",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_NORDRIPPE_SKURLATOW_1967",
+   "name": "Nordrippe über den Gendarmen (Skurlatow 1967)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "J. Skurlatow und fünf weitere",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": 3,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komplexny-Gendarm",
+     "lat": 39.38306,
+     "lon": 72.89306,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe 5900",
+     "lat": 39.37056,
+     "lon": 72.89056,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrippe trifft Ostgrat",
+     "lat": 39.35472,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Gendarmen",
+     "von_z": 4400,
+     "bis_z": 5200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    },
+    {
+     "name": "Rippe unten",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    },
+    {
+     "name": "Rippe oben",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://summitx.info/en/articles/64766213"
+   ],
+   "offen": "30. Juli 1967, J. Skurlatow und fünf weitere, 5A. Verlauf und Werte geschätzt, die Beschreibung stammt teils von der Begehung 2023.",
+   "gesucht": [
+    "пик Ленина 1967 Скурлатов по северному ребру через жандарм первопрохождение",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_OSTRIPPE_KOMPLEXNY_2023",
+   "name": "Ostrippe des Komplexny und Nordrippe (2023)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": "I. Penjajew, A. Gagarinow, L. Maximowa",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": 3,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Östlicher Gletscherast",
+     "lat": 39.39111,
+     "lon": 72.91,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Komplexny-Gendarm",
+     "lat": 39.38306,
+     "lon": 72.89306,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Penjajew: Biwak am Grat",
+     "lat": 39.37194,
+     "lon": 72.89111,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fallschirmspringer-Plateau Ost 6700",
+     "lat": 39.35111,
+     "lon": 72.88611,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostrippe des Komplexny",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    },
+    {
+     "name": "Querung im Eis",
+     "von_z": 5200,
+     "bis_z": 5850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    },
+    {
+     "name": "Schneegrat",
+     "von_z": 5850,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 6700,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766213"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64766213"
+   ],
+   "offen": "4. bis 6. August 2023, I. Penjajew, A. Gagarinow, L. Maximowa aus Woronesch, vorgeschlagen 5A. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "пик Ленина 2023 Пеняев первопроход восточное ребро пика Комплексный Воронеж",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_DSERSCHINSKI_1960",
+   "name": "Überschreitung vom Pik Dserschinski (1960)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "W. Abalakow und Mannschaft (Spartak)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Dserschinski von Norden",
+     "lat": 39.36472,
+     "lon": 72.78333,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Dserschinski",
+     "lat": 39.34,
+     "lon": 72.77611,
+     "z": 6713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Dserschinski Rasdelnaja",
+     "lat": 39.35056,
+     "lon": 72.81083,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Messer",
+     "lat": 39.34778,
+     "lon": 72.86278,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Dserschinski",
+     "von_z": 4400,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    },
+    {
+     "name": "Gipfelhang Dserschinski",
+     "von_z": 5600,
+     "bis_z": 6713,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6713,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    },
+    {
+     "name": "Zur Rasdelnaja",
+     "von_z": 5700,
+     "bis_z": 6148,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Messer",
+     "von_z": 6400,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 6850,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://summitx.info/en/articles/64765215"
+   ],
+   "offen": "1. bis 12. August 1960, Spartak unter W. Abalakow, 5B, weiter über Pik 6852 zum Pik XIX. Parteitag. Runter in den Sattel nach dem Dserschinski. Verlauf im Einzelnen und Werte geschätzt. Unterwegs geht es kurz runter in einen Sattel.",
+   "gesucht": [
+    "траверс пик Дзержинского пик Ленина пик XIX партсъезда 1960 Абалаков 5Б описание",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64765215",
+    "1960 грузинские альпинисты Ахвледиани траверс Октябрьский Ленина Дзержинского первенство СССР",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_OKTJABRSKI_KUSMIN_1955",
+   "name": "Überschreitung vom Pik Oktjabrski (1955)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "K. Kusmin, A. Goschew, B. Dmitrijew, E. Iwanow, A. Kowyrkow, P. Skorobogatow, A. Ugarow",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": 4,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager südlich des Oktjabrski",
+     "lat": 39.30139,
+     "lon": 72.98139,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Oktjabrski",
+     "lat": 39.32333,
+     "lon": 72.97667,
+     "z": 6780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Edinstwa",
+     "lat": 39.33611,
+     "lon": 72.96306,
+     "z": 6673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostschulter 6200",
+     "lat": 39.35722,
+     "lon": 72.90722,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Oktjabrski",
+     "von_z": 5300,
+     "bis_z": 6780,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Kamm nach Norden",
+     "von_z": 6780,
+     "bis_z": 6673,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Abstieg zum Pass",
+     "von_z": 6673,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 5820,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/10672",
+    "https://publications.americanalpineclub.org/articles/12195614503"
+   ],
+   "offen": "21. August 1955, K. Kusmin, A. Goschew, B. Dmitrijew, E. Iwanow, A. Kowyrkow, P. Skorobogatow, A. Ugarow, 5B. Nach dem Oktjabrski geht es runter zum Krylenko-Pass. Aufstieg zum Oktjabrski und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1955 траверс пика Октябрьский Кузьмин Угаров 5Б первопрохождение",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_GEORGIEN_1960",
+   "name": "Überschreitung Oktjabrski, Lenin, Dserschinski (Georgier 1960)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "L. Achwlediani und Mannschaft (Georgien)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Großer Saukdara-Gletscher",
+     "lat": 39.305,
+     "lon": 72.945,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oktjabrski: Südwestgrat",
+     "lat": 39.30806,
+     "lon": 72.96806,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Oktjabrski",
+     "lat": 39.32333,
+     "lon": 72.97667,
+     "z": 6780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Edinstwa",
+     "lat": 39.33611,
+     "lon": 72.96306,
+     "z": 6673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766356"
+    },
+    {
+     "name": "Südwestlicher Schneegrat",
+     "von_z": 5900,
+     "bis_z": 6780,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766356"
+    },
+    {
+     "name": "Kamm nach Norden",
+     "von_z": 6780,
+     "bis_z": 6673,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    },
+    {
+     "name": "Abstieg zum Pass",
+     "von_z": 6673,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5820,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765215"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64765215",
+    "https://summitx.info/en/articles/64766356"
+   ],
+   "offen": "9. bis 19. August 1960, Georgier unter L. Achwlediani, erster Platz bei der Meisterschaft der UdSSR, weiter zum Dserschinski. Auf den Oktjabrski über den südwestlichen Schneegrat. Nach dem Oktjabrski geht es runter zum Pass. Verlauf im Einzelnen und Werte geschätzt.",
+   "gesucht": [
+    "1960 грузинские альпинисты Ахвледиани траверс Октябрьский Ленина Дзержинского первенство СССР",
+    "Seite geöffnet https://summitx.info/en/articles/64765215",
+    "Seite geöffnet https://summitx.info/en/articles/64766356",
+    "траверс пик Дзержинского пик Ленина пик XIX партсъезда 1960 Абалаков 5Б описание",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_OKTJABRSKI_WESTRIPPE_1964",
+   "name": "Westrippe des Oktjabrski und Überschreitung (ZSKA 1964)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "erstbegeher": "W. Nekrasow und Mannschaft (ZSKA)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": 4,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Großer Saukdara-Gletscher",
+     "lat": 39.305,
+     "lon": 72.945,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe: Biwak 5700",
+     "lat": 39.31528,
+     "lon": 72.96278,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrippe: Sattel 6500",
+     "lat": 39.32056,
+     "lon": 72.97306,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Oktjabrski",
+     "lat": 39.32333,
+     "lon": 72.97667,
+     "z": 6780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Edinstwa",
+     "lat": 39.33611,
+     "lon": 72.96306,
+     "z": 6673,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "ZSKA: Lager 6400",
+     "lat": 39.35556,
+     "lon": 72.89861,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe unten",
+     "von_z": 4600,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    },
+    {
+     "name": "Rippe oben",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    },
+    {
+     "name": "Zum Gipfel Oktjabrski",
+     "von_z": 6500,
+     "bis_z": 6780,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    },
+    {
+     "name": "Kamm nach Norden",
+     "von_z": 6780,
+     "bis_z": 6673,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    },
+    {
+     "name": "Abstieg zum Pass",
+     "von_z": 6673,
+     "bis_z": 5820,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5820,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6400,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766363"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64766363",
+    "https://summitx.info/en/articles/64766356"
+   ],
+   "offen": "8. bis 16. August 1964, Zentraler Armeesportklub unter W. Nekrasow, Rippe 1680 m mit 55 bis 60 Grad, 5B, Gipfel Lenin am 16. August. Nach dem Oktjabrski geht es runter zum Pass. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "траверс пик Октябрьский по западному ребру пик Ленина 1964 ЦСКА Некрасов 5Б",
+    "Seite geöffnet https://summitx.info/en/articles/64766363",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Seite geöffnet https://summitx.info/en/articles/64766356",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_PIK5100_SCHABANOWA_1970",
+   "name": "Westkamm über Pik 5100 und Rasdelnaja (1970)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "N. Schabanowa, P. Prokasow, T. Mumdschy, W. Kornilow, W. Nespowity",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moräne Taschkungei",
+     "lat": 39.40139,
+     "lon": 72.80056,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik 5100 (Westkamm)",
+     "lat": 39.3875,
+     "lon": 72.81583,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Jegorow 5689",
+     "lat": 39.36833,
+     "lon": 72.82083,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Messer",
+     "lat": 39.34778,
+     "lon": 72.86278,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Hang",
+     "von_z": 4200,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766066"
+    },
+    {
+     "name": "Kamm mit mehreren Gipfeln",
+     "von_z": 5100,
+     "bis_z": 5650,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766066"
+    },
+    {
+     "name": "Zur Rasdelnaja",
+     "von_z": 5650,
+     "bis_z": 6148,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64766066"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Messer",
+     "von_z": 6400,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 6850,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64766066",
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "offen": "N. Schabanowa, P. Prokasow, T. Mumdschy, W. Kornilow, W. Nespowity (Spartak Usbekistan). Die Liste nennt den Gipfel am 14. August 1970 und 5A, der Bericht 6. bis 10. August und 5B. Unterwegs geht es mehrmals kurz runter. Lage der Kammpunkte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1970 траверс 5100 Раздельная Шабанова Проказов маршрут",
+    "Seite geöffnet https://summitx.info/en/articles/64766066",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_FRANZOSENRIPPE_1974",
+   "name": "Oberste Rippe über dem Krylenko-Pass (Franzosen 1974)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "R. Benoit, Y. Morin, M. Berque, B. Germain",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Östlicher Lenin-Gletscher",
+     "lat": 39.39056,
+     "lon": 72.91639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Franzosenrippe: Fuß",
+     "lat": 39.37583,
+     "lon": 72.90667,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Franzosenrippe: Mitte",
+     "lat": 39.36639,
+     "lon": 72.89556,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Rippe unten",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Rippe oben",
+     "von_z": 5900,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://summitx.info/en/articles/64766213"
+   ],
+   "offen": "1. August 1974, R. Benoit, Y. Morin, M. Berque, B. Germain, etwa 5A. Lage, Höhen und Werte geschätzt.",
+   "gesucht": [
+    "Scott Braithwaite 1974 Pik Lenin new route north-east face Lenin Glacier French route Benoit Krylenko pass",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_ENGLAENDERRIPPE_1974",
+   "name": "Zweite Rippe über dem Krylenko-Pass (Briten 1974)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "D. Scott, P. Braithwaite, L. Guy, R. Clyfe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Östlicher Lenin-Gletscher",
+     "lat": 39.39056,
+     "lon": 72.91639,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Briten-Rippe: Fuß",
+     "lat": 39.375,
+     "lon": 72.91611,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Briten-Rippe: Mitte",
+     "lat": 39.36306,
+     "lon": 72.91111,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostschulter 6200",
+     "lat": 39.35722,
+     "lon": 72.90722,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Rippe",
+     "von_z": 5150,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ausstieg zur Schulter",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://summitx.info/en/articles/64766213"
+   ],
+   "offen": "3. August 1974, D. Scott, P. Braithwaite, L. Guy, R. Clyfe, etwa 5A. Lage, Höhen und Werte geschätzt.",
+   "gesucht": [
+    "Scott Braithwaite 1974 Pik Lenin new route north-east face Lenin Glacier French route Benoit Krylenko pass",
+    "Seite geöffnet https://summitx.info/en/articles/64766213",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Pik_Lenin",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_SUEDOSTRIPPE_OESTERREICHER_1967",
+   "name": "Eisrippe der Südostwand (Österreicher 1967)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "R. Hoyer, E. Weilguny, K. Kosa",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Großer Saukdara-Gletscher",
+     "lat": 39.305,
+     "lon": 72.945,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Österreicher: Rippenfuß",
+     "lat": 39.31917,
+     "lon": 72.91472,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Österreicher: Rippe 6000",
+     "lat": 39.32333,
+     "lon": 72.89667,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat erreicht",
+     "lat": 39.33444,
+     "lon": 72.88306,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf"
+    },
+    {
+     "name": "Eisrippe unten",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf"
+    },
+    {
+     "name": "Eisrippe oben",
+     "von_z": 6000,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6650,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf",
+    "https://risk.ru/blog/10672"
+   ],
+   "offen": "12. bis 14. August 1967, R. Hoyer, E. Weilguny, K. Kosa, rund 1800 m hohe Eisrippe, 5A. Die Quellen nennen Ostwand oder linken Rand der Südostwand. Lage, Höhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1967 Хойер австрийцы восточная стена ледовое ребро первопрохождение Weilguny Kosa Ostwand Pik Lenin 1967",
+    "Pik Lenin 1967 Austrian expedition Hoyer east face ice rib first ascent American Alpine Journal",
+    "Seite geöffnet https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_230b.pdf",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_SW_GRAT_JUSCHIN_1969",
+   "name": "Südwestgrat vom Kleinen Saukdara (Juschin 1969)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "N. Juschin, I. Bogatschew, Sassezki, E. Sacharow, K. Kusmin, W. Sustin, A. Schindjaikin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kleiner Saukdara-Gletscher",
+     "lat": 39.285,
+     "lon": 72.86,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Juschin: Depot 4900",
+     "lat": 39.30083,
+     "lon": 72.85639,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Juschin: Lager 5400",
+     "lat": 39.32194,
+     "lon": 72.85694,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Juschin: Lager 6200",
+     "lat": 39.33194,
+     "lon": 72.865,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Juschin: Lager 6800",
+     "lat": 39.33944,
+     "lon": 72.87194,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4300,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765761"
+    },
+    {
+     "name": "Schnee und Eishang",
+     "von_z": 4900,
+     "bis_z": 5400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765761"
+    },
+    {
+     "name": "Grat mit Schutt",
+     "von_z": 5400,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765761"
+    },
+    {
+     "name": "Langer Schneehang",
+     "von_z": 6200,
+     "bis_z": 6800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765761"
+    },
+    {
+     "name": "Querung zum Gipfel",
+     "von_z": 6800,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765761"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64765761",
+    "https://risk.ru/blog/10672",
+    "https://summitx.info/en/objects/peaks/12782458/materials"
+   ],
+   "offen": "August 1969, N. Juschin mit I. Bogatschew, Sassezki, E. Sacharow, K. Kusmin, W. Sustin, A. Schindjaikin, Gipfel am 12. August. Eine Liste nennt 1967, der Bericht gehört zu 1969. 5A laut Liste, im Bericht etwa 5B. Lage der Lager geschätzt.",
+   "gesucht": [
+    "пик Ленина 1969 Юшин юго-западному гребню с ледника Малая Саукдара первопрохождение парашютисты",
+    "Seite geöffnet https://summitx.info/en/articles/64765761",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_SUEDOSTRIPPE_LEBEDEW_2001",
+   "name": "Rippe am Südrand der Südostwand (Lebedew 2001)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "A. Lebedew, W. Lwow, I. Nistratow, P. Rykalow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lebedew: Basislager 5425",
+     "lat": 39.31917,
+     "lon": 72.915,
+     "z": 5425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Schneemesser 5950",
+     "lat": 39.32139,
+     "lon": 72.89889,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lebedew: Eisstufen 6600",
+     "lat": 39.33139,
+     "lon": 72.88583,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südschulter 7050",
+     "lat": 39.34056,
+     "lon": 72.87889,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Scharfer Grat aus Eis",
+     "von_z": 5425,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765769"
+    },
+    {
+     "name": "Wand mit Eisstufen",
+     "von_z": 5950,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765769"
+    },
+    {
+     "name": "Zur Südschulter",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765769"
+    },
+    {
+     "name": "Südgipfel",
+     "von_z": 7050,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765769"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64765769"
+   ],
+   "offen": "11. bis 13. August 2001, A. Lebedew, W. Lwow, I. Nistratow, P. Rykalow, vorgeschlagen 5B. Abstieg über den Westgrat. Liegt nahe der Route der Österreicher von 1967. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "пик Ленина 2001 Лебедев юго-восточной стены первопрохождение с Большой Саукдары южная вершина",
+    "Seite geöffnet https://summitx.info/en/articles/64765769",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_SW_RIPPE_WESTGRAT_LEBEDEW_2012",
+   "name": "Südwestrippe des Westgrats (Lebedew 2012)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "A. Lebedew, M. Babitsch, I. Schdanow, J. Maximowitsch, W. Lawrenenko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lebedew: Lager 5908",
+     "lat": 39.33667,
+     "lon": 72.84639,
+     "z": 5908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm der Südwestrippe",
+     "lat": 39.33889,
+     "lon": 72.84917,
+     "z": 6222,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lebedew: Biwak 6500",
+     "lat": 39.34667,
+     "lon": 72.85278,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fallschirmspringer-Plateau 6900",
+     "lat": 39.34806,
+     "lon": 72.865,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee und Schutt",
+     "von_z": 5908,
+     "bis_z": 6222,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765800"
+    },
+    {
+     "name": "Felsgendarm",
+     "von_z": 6222,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765800"
+    },
+    {
+     "name": "Tiefschnee",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765800"
+    },
+    {
+     "name": "Plateau und Gipfel",
+     "von_z": 6900,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765800"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64765800",
+    "https://summitx.info/en/articles/64765795"
+   ],
+   "offen": "31. August bis 3. September 2012, A. Lebedew, M. Babitsch, I. Schdanow, J. Maximowitsch, W. Lawrenenko, vorgeschlagen 5A. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "пик Ленина Лебедев 2012 ЮЗ ребру западного гребня первопрохождение МАИ Жданов",
+    "Seite geöffnet https://summitx.info/en/articles/64765800",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Seite geöffnet https://risk.ru/blog/10672"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_SCHUKOW_POPOW_1967",
+   "name": "Überschreitung vom Pik Schukow (1967)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "W. Popow, S. Artjuchin, J. Golodow, W. Sapeka, E. Iljinski, I. Kondraschow, A. Putinzew, A. Toporkow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": 4,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kleiner Saukdara-Gletscher",
+     "lat": 39.285,
+     "lon": 72.86,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schukow: Südwestkante unten",
+     "lat": 39.29972,
+     "lon": 72.87167,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schukow: Südwestkante oben",
+     "lat": 39.31167,
+     "lon": 72.87611,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Schukow (6852)",
+     "lat": 39.31806,
+     "lon": 72.885,
+     "z": 6842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Schukow Lenin",
+     "lat": 39.33028,
+     "lon": 72.88056,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Kante",
+     "von_z": 4300,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Südwestkante",
+     "von_z": 5500,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Zum Schukow",
+     "von_z": 6300,
+     "bis_z": 6842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6842,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Südgrat zum Lenin",
+     "von_z": 6400,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/10672"
+   ],
+   "offen": "8. August 1967, W. Popow, S. Artjuchin, J. Golodow, W. Sapeka, E. Iljinski, I. Kondraschow, A. Putinzew, A. Toporkow (Militärbezirk Turkestan), 5B, Abstieg weiter über die Rasdelnaja. Nach dem Schukow geht es runter. Verlauf im Einzelnen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина траверс с пика Жукова 1967 Попов Путинцев Ильинский 5Б",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Seite geöffnet https://summitx.info/en/articles/64765761"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_WESTOST_JUCHIN_GSCHWENDT_2017",
+   "name": "Von Westen über Pik Juchin und den Pik 30 Jahre Usbekistan (2017)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "M. Gschwendt, A. Scharobaiko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Juchin",
+     "lat": 39.39611,
+     "lon": 72.83611,
+     "z": 5112,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik 30 Jahre Usbekische Republik",
+     "lat": 39.37139,
+     "lon": 72.82667,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Messer",
+     "lat": 39.34778,
+     "lon": 72.86278,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostwand des Pik Juchin",
+     "von_z": 4400,
+     "bis_z": 5112,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/"
+    },
+    {
+     "name": "Schmaler Kamm nach Süden",
+     "von_z": 5112,
+     "bis_z": 5700,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/"
+    },
+    {
+     "name": "Zur Rasdelnaja",
+     "von_z": 5700,
+     "bis_z": 6148,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/"
+    },
+    {
+     "name": "Messer",
+     "von_z": 6400,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 6850,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/",
+    "https://summitpost.org/lenin-traverse-yukhin-peak-lipkin-rocks/1004340"
+   ],
+   "offen": "Gipfel am 25. Juli 2017, M. Gschwendt und A. Scharobaiko. Abstieg über den Nordostgrat und eine Rinne südwestlich der Lipkin-Felsen zur Arkin-Route. Unterwegs geht es kurz runter. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "Pik Lenin 2017 Gschwendt Sharobayko traverse Yukhin 60th October Pass Razdelnaya",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/pik-lenin-west-east-traverse/",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_6260_PJANKOW_1967",
+   "name": "Überschreitung von einem Sechstausender (Pjankow 1967)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": "A. Pjankow, W. Woronin, G. Kalinin, A. Ljabin, W. Pawlenko, Ch. Jachin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kleiner Saukdara-Gletscher",
+     "lat": 39.285,
+     "lon": 72.86,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik 6260 (Lage unbekannt)",
+     "lat": 39.32389,
+     "lon": 72.83667,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm zum Lenin 6500",
+     "lat": 39.33861,
+     "lon": 72.86,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Pik 6260",
+     "von_z": 4300,
+     "bis_z": 6260,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Kamm",
+     "von_z": 6260,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 6500,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/10672"
+   ],
+   "offen": "8. August 1967, weiter zum Pik XIX. Parteitag, 5B. Wo der erste Gipfel liegt, steht nirgends. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1967 траверс пик XIX партсъезда Пьянков Воронин Калинин 5Б",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "пик Ленина траверс с пика Жукова 1967 Попов Путинцев Ильинский 5Б"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_WESTGRAT_DSERSCHINSKI_GLETSCHER_1970",
+   "name": "Westgrat vom Dserschinski-Gletscher (1970)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": "I. Britarow, O. Dozenko, J. Schesko, A. Sawjalow, A. Kulikow, I. Ostrouchow, J. Stankewitsch",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Dserschinski-Gletscher",
+     "lat": 39.30444,
+     "lon": 72.81139,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter der Rasdelnaja von Süden",
+     "lat": 39.34694,
+     "lon": 72.82222,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Zur Rasdelnaja",
+     "von_z": 5700,
+     "bis_z": 6148,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 6400,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/10672"
+   ],
+   "offen": "16. August 1970, 5A. Ein Autor ordnet die Begehung einer Leningrader Mannschaft zu. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1970 по западному гребню с ледника Дзержинского Бритаров Доценко первопрохождение",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_SUEDOSTRIPPE_OSTGRAT_1956",
+   "name": "Südostrippe des Ostgrats (1956, unsicher)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1956,
+   "erstbegeher": "W. Nosdrjuchin (nicht gesichert)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Großer Saukdara-Gletscher",
+     "lat": 39.305,
+     "lon": 72.945,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1956: Rippenfuß",
+     "lat": 39.33806,
+     "lon": 72.92806,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "1956: Rippe 6000",
+     "lat": 39.35,
+     "lon": 72.9075,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter 6601",
+     "lat": 39.35472,
+     "lon": 72.89417,
+     "z": 6601,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Rippe",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Zur Schulter",
+     "von_z": 6000,
+     "bis_z": 6601,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6601,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/10672"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://risk.ru/blog/10672"
+   ],
+   "offen": "Die Begehung ist nicht belegt, die Einzelheiten sind verloren. 5A. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1956 Ноздрюхин юго-восточное ребро восточного гребня с Саукдары через плечо 6601",
+    "Seite geöffnet https://risk.ru/blog/10672",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "пик Ленина 1928 Аллвайн Вин Шнайдер восточный гребень с ледника Большая Саукдара перевал Крыленко маршрут описание"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_SPARTAK_KORSCHENEWSKI_1991",
+   "name": "Über Pik Spartak vom Korschenewski-Gletscher (1991)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "erstbegeher": "W. Kaschafutdinow und sechs weitere",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Korschenewski-Gletscher",
+     "lat": 39.37444,
+     "lon": 72.9675,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Spartak",
+     "lat": 39.36444,
+     "lon": 72.93972,
+     "z": 6183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostschulter 6200",
+     "lat": 39.35722,
+     "lon": 72.90722,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Spartak",
+     "von_z": 5000,
+     "bis_z": 6183,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Abstieg zum Pass",
+     "von_z": 6183,
+     "bis_z": 5820,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 5820,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6550,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+   ],
+   "offen": "17. August 1991, etwa 5A. Nach dem Spartak geht es runter zum Pass. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "пик Ленина 1991 траверс с пика Спартак с ледника Корженевского Кашафутдинов",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "траверс пик Дзержинского пик Ленина пик XIX партсъезда 1960 Абалаков 5Б описание"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_TRAVERSE_XIX_SPARTAK_1982",
+   "name": "Über Pik XIX. Parteitag und Spartak (1982)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "J. Krasnouchow, S. Kowal, A. Terechow, W. Jamajew (Leningrad)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lukowaja-Wiese",
+     "lat": 39.42444,
+     "lon": 72.915,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik XIX. Parteitag (Südgipfel)",
+     "lat": 39.38833,
+     "lon": 72.94389,
+     "z": 5920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Spartak (Kamm)",
+     "lat": 39.36444,
+     "lon": 72.93972,
+     "z": 6183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krylenko-Pass",
+     "lat": 39.35583,
+     "lon": 72.91361,
+     "z": 5820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat 6550",
+     "lat": 39.35389,
+     "lon": 72.89194,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel 7000",
+     "lat": 39.34639,
+     "lon": 72.88194,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westgrat des Pik XIX",
+     "von_z": 3700,
+     "bis_z": 5920,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765198"
+    },
+    {
+     "name": "Kamm zum Spartak",
+     "von_z": 5920,
+     "bis_z": 6183,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765198"
+    },
+    {
+     "name": "Abstieg zum Pass",
+     "von_z": 6183,
+     "bis_z": 5820,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765198"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 5820,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765198"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6550,
+     "bis_z": 7000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765198"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 7000,
+     "bis_z": 7134,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765198"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64765198"
+   ],
+   "offen": "20. bis 25. August 1982, 5B. Zwischendurch geht es runter. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "траверс пик Дзержинского пик Ленина пик XIX партсъезда 1960 Абалаков 5Б описание",
+    "Seite geöffnet https://summitx.info/en/articles/64765198",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла",
+    "Lenin Peak routes list south side Saukdara first ascents traverse history 1928 1934 1954 north face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_NORDWAND_LINKS_2001",
+   "name": "Linker Teil der Nordwand (2001, nur Bildunterschrift)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "erstbegeher": "Tschechen und Slowaken (Namen nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Nordwand: 5400",
+     "lat": 39.37361,
+     "lon": 72.88139,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Nordwand: 6100",
+     "lat": 39.36278,
+     "lon": 72.88306,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Nordwand: 6600",
+     "lat": 39.35417,
+     "lon": 72.88111,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4400,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/august-2001-new-route/64328"
+    },
+    {
+     "name": "Wand",
+     "von_z": 5400,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/august-2001-new-route/64328"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/august-2001-new-route/64328"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 6600,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/august-2001-new-route/64328"
+   ],
+   "offen": "Nur eine Bildunterschrift meldet im August 2001 eine neue Route mit Skiabfahrt durch den linken Teil der Nordwand. Verlauf, Zwischenhöhen und Werte geschätzt.",
+   "gesucht": [
+    "2001 Czech Slovak ski descent Pik Lenin new route left part of north face August",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Pik Lenin Arkin route direct north face 1960 camps 5400 6100 line description",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Über Pik Rasdelnaja und den Nordwestgrat (Normalweg, 1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "W. Kowaljow, P. Karpow, E. Nagel, W. Naryschkin, W. Nosdrjuchin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5300)",
+     "lat": 39.37333,
+     "lon": 72.84972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6100)",
+     "lat": 39.35611,
+     "lon": 72.83722,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Messer",
+     "lat": 39.34778,
+     "lon": 72.86278,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltengletscher",
+     "von_z": 4400,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Hang zur Rasdelnaja",
+     "von_z": 5300,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Pik_Lenin"
+    },
+    {
+     "name": "Gipfel Rasdelnaja",
+     "von_z": 6100,
+     "bis_z": 6148,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Messer",
+     "von_z": 6400,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765824"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 6850,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://risk.ru/blog/10672",
+    "https://summitx.info/en/articles/64765824",
+    "https://en.wikipedia.org/wiki/Pik_Lenin"
+   ],
+   "offen": "Der Weg über die Rasdelnaja ist der heutige Normalweg. Gleiche Linie wie die Route, auf die gleich_wie zeigt. 3. September 1954, W. Kowaljow, P. Karpow, E. Nagel, W. Naryschkin, W. Nosdrjuchin, 5A, im Rahmen der ersten Überschreitung. Die Spieldatenbank nennt 1928, das war die Erstbesteigung über den Ostgrat, die unten eigens steht. Lage der Lager geschätzt.",
+   "gesucht": [
+    "пик Ленина 1954 Ковалев Ноздрюхин через вершину Раздельная по западному гребню классический маршрут первопрохождение",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64765824",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LENIN_PEAK_RAZDELNAYA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LENIN_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg: Über Pik Rasdelnaja und den Nordwestgrat (Normalweg, 1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "W. Kowaljow, P. Karpow, E. Nagel, W. Naryschkin, W. Nosdrjuchin",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 auf dem Lenin-Gletscher",
+     "lat": 39.39361,
+     "lon": 72.86861,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5300)",
+     "lat": 39.37333,
+     "lon": 72.84972,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6100)",
+     "lat": 39.35611,
+     "lon": 72.83722,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Rasdelnaja",
+     "lat": 39.35444,
+     "lon": 72.83639,
+     "z": 6148,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6400)",
+     "lat": 39.35194,
+     "lon": 72.84194,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Das Messer",
+     "lat": 39.34778,
+     "lon": 72.86278,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 39.34368,
+     "lon": 72.8779,
+     "z": 7134,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltengletscher",
+     "von_z": 4400,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Hang zur Rasdelnaja",
+     "von_z": 5300,
+     "bis_z": 6100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Pik_Lenin"
+    },
+    {
+     "name": "Gipfel Rasdelnaja",
+     "von_z": 6100,
+     "bis_z": 6148,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Breiter Grat",
+     "von_z": 6148,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    },
+    {
+     "name": "Messer",
+     "von_z": 6400,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64765824"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 6850,
+     "bis_z": 7134,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "https://risk.ru/blog/10672",
+    "https://summitx.info/en/articles/64765824",
+    "https://en.wikipedia.org/wiki/Pik_Lenin"
+   ],
+   "offen": "Der Weg über die Rasdelnaja ist der heutige Normalweg. Gleiche Linie wie die Route, auf die gleich_wie zeigt. 3. September 1954, W. Kowaljow, P. Karpow, E. Nagel, W. Naryschkin, W. Nosdrjuchin, 5A, im Rahmen der ersten Überschreitung. Die Spieldatenbank nennt 1928, das war die Erstbesteigung über den Ostgrat, die unten eigens steht. Lage der Lager geschätzt.",
+   "gesucht": [
+    "пик Ленина 1954 Ковалев Ноздрюхин через вершину Раздельная по западному гребню классический маршрут первопрохождение",
+    "Seite geöffnet https://wiki.risk.ru/index.php/%D0%9F%D0%B8%D0%BA_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0,_%D0%BC%D0%B0%D1%80%D1%88%D1%80%D1%83%D1%82%D1%8B_%D1%81_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0",
+    "Seite geöffnet https://summitx.info/en/articles/64765824",
+    "Seite geöffnet https://summitx.info/en/objects/peaks/12782458/materials",
+    "Пик Ленина маршруты с севера список категорий первопрохождения Липкина Раздельной северная стена метла"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LENIN_PEAK_RAZDELNAYA_NORMAL_ROUTE"
+  }
+ ]
+}

@@ -1176,7 +1176,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 266.1 Trans-Alay Range (1 Ziele, 4 Einträge)
 
-- [ ] Lenin Peak (7134 m), 4, `recherche/massiv_215/OBJ_PAMIR_TRANS_ALAY_RANGE_LENIN_PEAK.json`
+- [x] Lenin Peak (7134 m), 4, `recherche/massiv_215/OBJ_PAMIR_TRANS_ALAY_RANGE_LENIN_PEAK.json`
 
 ## Block M24 Asien 4 und Europa (Phase 3: 14 Stücke, 27 Ziele, 59 Einträge)
 
