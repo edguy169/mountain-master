@@ -19,7 +19,7 @@ public sealed class Abenteuererzaehler
         foreach (var f in k.Texte.Berg.Fassungen(kennung)) if (!k.Abenteuerregeln.Bergwort.IsMatch(k.Texte.Berg.Englisch(f.Schluessel))) yield return f;
     }
     /// <summary>Wie viele Fassungen es in dieser Lage gibt.</summary>
-    internal static IReadOnlyList<Bergfassung> Passende(Spielkern k, string kennung, Berglage lage)
+    public static IReadOnlyList<Bergfassung> Passende(Spielkern k, string kennung, Berglage lage)
     {
         var l = Fassungen(k, kennung).Where(f => f.Passt(lage)).ToList(); var genau = l.Where(f => f.Worte.Any(w => w.Was is "gegend" or "wer")).ToList(); return kennung.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) && genau.Count >= 3 ? genau : l;       // in der Wüste gilt der Nebel der Wüste und nicht der vom Berg
     }
@@ -34,13 +34,13 @@ public sealed class Abenteuererzaehler
         var lage = new Berglage(wer == _spieler && wer is not null ? "du" : wen == _spieler && wen is not null ? "dich" : wer is null && wen is null ? null : "er", null, wetter, w.Dunkel || e.Uhr is < 6 or > 21 ? "nacht" : e.Uhr < 11 ? "morgen" : e.Uhr < 14 ? "mittag" : e.Uhr < 18 ? "nachmittag" : "abend", null, wieviele <= 1, e.Tag.Year, _t.Karte.Hoehe(e.Km), null, boden.Eis, null, null, e.Zustand is { } zu ? new[] { Szenen.Erzaehler.Wort(zu) } : null, null, ursache) { Gegend = Gegend(_t.Angabe, boden), Wer = begegnung };
         Bergfassung? best = null; (int, int, uint) wert = default; foreach (var f in Passende(_k, e.Kennung, lage))
         {
-            if (Luecke.Matches(_k.Texte.Hole(f.Schluessel)).Any(m => m.Groups[1].Value != "uhr" && !werte.ContainsKey(m.Groups[1].Value))) continue; (int, int, uint) x = (-_dran.GetValueOrDefault(f.Schluessel), f.Genau, Streu(f.Schluessel, e.Tag.DayNumber)); if (best is null || x.CompareTo(wert) > 0) (best, wert) = (f, x);
+            if (Luecke.Matches(_k.Texte.Hole(f.Schluessel)).Any(m => m.Groups[1].Value != "uhr" && !werte.ContainsKey(m.Groups[1].Value))) continue; (int, int, uint) x = (-_dran.GetValueOrDefault(f.Schluessel), f.Genau - f.Worte.Count(w => w.Was == "leute"), Streu(f.Schluessel, e.Tag.DayNumber)); if (best is null || x.CompareTo(wert) > 0) (best, wert) = (f, x);
         }
         if (best is null) return null; _dran[best.Schluessel] = ++_zahl; string roh = _k.Texte.Hole(best.Schluessel); return Luecke.Replace(roh, m => m.Groups[1].Value == "uhr" ? $"{(int)e.Uhr:00}:{(int)(e.Uhr % 1 * 60):00}" : werte[m.Groups[1].Value]);
     }
     /// <summary>Unter gleich guten Sätzen entscheidet der Tag, damit nicht jedes Abenteuer mit demselben anfängt.</summary>
     private static uint Streu(string s, int tag) { uint h = 2166136261 ^ (uint)tag; foreach (char c in s) h = unchecked((h ^ c) * 16777619); return h; }
     /// <summary>Das Wort für die Gegend, nach dem sich Sätze unterscheiden.</summary>
-    internal static string Gegend(Abenteuerangabe a, Bodenart b) => b.Boden == Untergrund.Packeis ? "packeis" : b.Boden == Untergrund.Dschungel ? "dschungel" : b.Eis ? "eis" : a.Art == Abenteuerart.Wueste ? "wueste" : "land";
+    public static string Gegend(Abenteuerangabe a, Bodenart b) => b.Boden == Untergrund.Packeis ? "packeis" : b.Boden == Untergrund.Dschungel ? "dschungel" : b.Eis ? "eis" : a.Art == Abenteuerart.Wueste ? "wueste" : "land";
     private string Name(int nr) => _k.Kartei.Finde(nr)?.Vorname ?? "?";
 }

@@ -66,7 +66,10 @@ public sealed partial class Abenteuer
     private (double Km, double Tage, double Rueckweg, bool Knapp) Ausgang(Abenteuergruppe g)
     {
         var alle = new List<double> { 0, Karte.LaengeKm }; foreach (var o in Karte.Orte) if (IstOrt(o) || o.Art == "station" && o.GibtEs(Heute.Year)) alle.Add(o.Km); double vor = alle.Where(k => k >= g.Km).DefaultIfEmpty(Karte.LaengeKm).Min(), hinter = alle.Where(k => k <= g.Km).DefaultIfEmpty(0).Max();
-        var a = Reicht(g, false, vor); var b = Reicht(g, false, hinter); return a.Tage <= b.Tage ? (vor, a.Tage, a.Rueckweg, a.Knapp) : (hinter, b.Tage, b.Rueckweg, b.Knapp);
+        var a = Reicht(g, false, vor); var b = Reicht(g, false, hinter); var (km, w) = a.Tage <= b.Tage ? (vor, a) : (hinter, b);
+        // Wo jede Woche ein Dorf kommt, sind sie dort schon draußen
+        if (Angabe.Doerfer == Doerfer.JedeWoche && Math.Max(1, U.R.DorfAlle - g.SeitDorf) is var dorf && dorf < w.Tage) { double da = EssenTage(g); return (km, dorf, Math.Min(9, (da + Fehlen(g)) / dorf), da < dorf); }
+        return (km, w.Tage, w.Rueckweg, w.Knapp);
     }
 
     // ---- Beraten ------------------------------------------------------------------------------------------------------------------------------------------------

@@ -16,9 +16,9 @@ public static class HoehenTests
     }
 
     [Pruefung("gegend")]
-    public static void In_der_Fraenkischen_Schweiz_zwei_Meter_und_wo_es_die_nicht_gibt_groeber()
+    public static void In_der_Fraenkischen_Schweiz_ein_Meter_und_wo_es_die_nicht_gibt_groeber()
     {
-        long vorher = GC.GetTotalMemory(true); var uhr = Stopwatch.StartNew(); var g = Probenhilfe.Gelaende(Ort.Fraenkische); double s = uhr.Elapsed.TotalSeconds; var h = g.Hoehen!; long nachher = GC.GetTotalMemory(true); Ist.Gleich(2.0, h.Res, "zwei Meter je Punkt");
+        long vorher = GC.GetTotalMemory(true); var uhr = Stopwatch.StartNew(); var g = Probenhilfe.Gelaende(Ort.Fraenkische); double s = uhr.Elapsed.TotalSeconds; var h = g.Hoehen!; long nachher = GC.GetTotalMemory(true); Ist.Gleich(1.0, h.Res, "ein Meter je Punkt");
         // Das Gitter muss zu den Feldern passen, an den Felsen und auch im Wald, wo es die feine Stufe nicht gibt
         double[] Weg(Func<int, bool> welche) => Enumerable.Range(0, g.N).Where(welche).Select(f => (double)Math.Abs(h.An(g.X[f], g.Y[f]) - (g.ZMin[f] + g.ZMax[f]) / 2)).OrderBy(x => x).ToArray(); var alle = Weg(_ => true);
         Console.WriteLine($"       {g.N} Felder, geladen in {s:0.0} s, {(nachher - vorher) / 1e6:0} MB, Abstand zum Feld in der Mitte {alle[alle.Length / 2]:0.0} m, bei 99 % unter {alle[alle.Length * 99 / 100]:0} m");

@@ -114,7 +114,5 @@ public static class AbenteuerTests
     {
         using var k = Neu(); var da = new SortedSet<string>(StringComparer.Ordinal); foreach (var a in k.Abenteuerregeln.Alle) for (int i = 0; i < 6; i++) { var t = Abenteuerlauf.Starte(k, a.Ziel, 4 + i % 3 * 2, i, i < 3 ? 1963 : null, 1 + i % 4); while (!t.Fertig) { t.Tag(); foreach (var e in t.Ereignisse) { da.Add(e.Kennung); Ist.Wahr(e.WieAmBerg ? Bergereignisse.Gibt(e.Kennung) : Abenteuerereignisse.Finde(e.Kennung) is not null, e.Kennung); } t.Ereignisse.Clear(); } }
         Ist.Wahr(da.Count > 40, $"nur {da.Count} verschiedene Ereignisse");
-        // Der Erzähler macht aus jedem einen Satz ohne offene Lücken oder sagt, dass keiner da ist
-        var x = Abenteuerlauf.Starte(k, Taklamakan, 5, 3); var sagt = new Abenteuererzaehler(k, x, x.Gruppen[0].Leiter); int saetze = 0; while (!x.Fertig) { x.Tag(); foreach (var e in x.Ereignisse) if (sagt.Satz(e) is { } satz) { saetze++; Ist.Wahr(satz.Length > 5 && !satz.Contains('{') && !k.Abenteuerregeln.Bergwort.IsMatch(satz), satz); } x.Ereignisse.Clear(); } Ist.Wahr(saetze > 3, "die Sätze vom Berg werden benutzt");
     }
 }

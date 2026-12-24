@@ -214,6 +214,7 @@ public static class BergtexteTests
         {
             File.WriteAllText(Path.Combine(ordner, "en.json"), "{\"a.eins\":\"One\"}");
             File.WriteAllText(Path.Combine(ordner, "de.json"), "{\"a.eins\":\"Eins\"}");
+            File.WriteAllText(Path.Combine(ordner, "abenteuer.en.json"), "{}");
             File.WriteAllText(Path.Combine(ordner, "berg.en.json"), "{\"berg.a\":{\"1\":{\"zeit\":[\"nacht\"],\"text\":\"Night at {ort}\"},\"2\":\"At {ort}\",\"3\":{\"gibtsnicht\":1,\"text\":\"x\"},\"4\":5}}");
             var b = new LadeBericht(); var t = Texte.Lade(ordner, b); t.WaehleSprache("de");
             Ist.Wahr(b.Ok && b.Meldungen.Count(m => m.Schluessel == "texte.kein_text") == 2, "eine unbekannte Bedingung und ein Eintrag ohne Text werden gemeldet: " + b);

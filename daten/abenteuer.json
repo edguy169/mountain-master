@@ -130,7 +130,7 @@
   "_rettung_ab": "Ab diesem Jahr gibt es Flüge, dann kommt selten jemand (Frage 18). Antarktis nach route.json am Südpol, Nordpol nach den Charterflügen von Weldy Phipps ab Resolute (uphere.ca/node/1922)"
  },
  "_bergwoerter": "Sätze vom Berg, in denen so ein Wort steht, kommen auf einem Abenteuer nicht vor (P39)",
- "bergwoerter": ["mountains?", "summits?", "walls?", "rocks?", "rockface", "climb\\w*", "faces?", "ridges?", "ledges?", "pitch\\w*", "belay\\w*", "abseil\\w*", "routes?", "couloirs?", "gull(y|ies)", "anchors?", "holds", "tops?", "peaks?", "slopes?", "valleys?", "base camp", "descen\\w*", "ascen\\w*", "down (there|below)", "way down", "going up", "gipfel", "huts?", "handholds?", "footholds?", "corniches?", "camp \\w+ is gone", "rope lengths?", "inside the cloud"],
+ "bergwoerter": ["mountains?", "still up there", "alone up there", "on up", "up, \\S+ down", "going down", "start down", "(get|got|take|takes|brought|brings) (\\S+ )?down", "you go down(?! under)", "we[rn]\\} goes down(?! without)", "summits?", "walls?", "rocks?", "rockface", "climb\\w*", "faces?", "ridges?", "ledges?", "pitch\\w*", "belay\\w*", "abseil\\w*", "routes?", "couloirs?", "gull(y|ies)", "anchors?", "holds", "tops?", "peaks?", "slopes?", "valleys?", "base camp", "descen\\w*", "ascen\\w*", "down (there|below)", "way down", "going up", "gipfel", "huts?", "handholds?", "footholds?", "corniches?", "camp \\w+ is gone", "rope lengths?", "inside the cloud"],
  "annahmen": {
   "_": "Nicht im Konzept, steht als Frage mit Vorschlag im Bericht S8",
   "verfehlt_je_tag": 1,

@@ -246,10 +246,8 @@ public static class TexteTests
         // Die Ereignisse am Berg haben viele Fassungen und eine eigene Datei (S5T)
         using var berg = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(Ort.Wurzel(), "spiel", "texte", "berg.en.json")));
         // Endet ein Schlüssel im Code mit einem Unterstrich, ist er nur der Anfang, etwa szene.du_. Dann muss es mindestens einen Text geben, der so beginnt
-        bool Anfang(string k) => k.EndsWith('_') && (kern.Texte.Schluessel.Any(s => s.StartsWith(k, StringComparison.Ordinal)) || berg.RootElement.EnumerateObject().Any(s => s.Name.StartsWith(k, StringComparison.Ordinal)));
-        // Die Sätze zu den Ereignissen auf Abenteuern fehlen noch, die Liste steht in spiel/BERICHT_S8.md (S8.1)
-        bool Abenteuer(string k) => MountainMaster.Kern.Abenteuer.Abenteuerereignisse.Alle.Any(a => a.Kennung == k || k.EndsWith('_') && a.Kennung.StartsWith(k, StringComparison.Ordinal));
-        var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k) && !Abenteuer(k) && !berg.RootElement.TryGetProperty(k, out _) && !Anfang(k)).OrderBy(k => k).ToList();
+        bool Anfang(string k) => k.EndsWith('_') && (kern.Texte.Schluessel.Any(s => s.StartsWith(k, StringComparison.Ordinal)) || berg.RootElement.EnumerateObject().Any(s => s.Name.StartsWith(k, StringComparison.Ordinal)) || kern.Texte.Abenteuer.Kennungen.Any(s => s.StartsWith(k, StringComparison.Ordinal)));
+        var fehlt = verwendet.Where(k => !kern.Texte.Gibt(k) && !berg.RootElement.TryGetProperty(k, out _) && !Anfang(k)).OrderBy(k => k).ToList();
         Ist.Wahr(fehlt.Count == 0, "Schlüssel im Code ohne englischen Text: " + string.Join(", ", fehlt));
         var anfaenge = verwendet.Where(k => k.EndsWith('_')).ToArray(); var unbenutzt = kern.Texte.Schluessel.Where(k => !verwendet.Contains(k) && !anfaenge.Any(a => k.StartsWith(a, StringComparison.Ordinal))).OrderBy(k => k).ToList();
         Ist.Wahr(unbenutzt.Count == 0, "Texte, die niemand braucht: " + string.Join(", ", unbenutzt));
