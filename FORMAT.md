@@ -138,8 +138,10 @@ Die Schwierigkeit eines Felds für Farbe und Zahl ist der höhere Wert aus fels 
 
 ```
 [{"art":"gipfel|scharte|huette|lager|markant|ort","name":"Mount Everest","x":1,"y":2,"z":8849,"feld":123,
-  "hoehe_echt":8849,"hoehe_modell":8841,"baujahr":null,"lager":3,"quelle":"...","herkunft":"belegt"}]
+  "hoehe_echt":8849,"hoehe_modell":8841,"baujahr":null,"abriss":null,"lager":3,"quelle":"...","herkunft":"belegt"}]
 ```
+
+`baujahr` und `abriss` sind Jahre. Im Jahr des Abrisses steht eine Hütte noch, danach nicht mehr. Fehlt `abriss`, steht sie bis heute.
 
 ## Prüfung
 
