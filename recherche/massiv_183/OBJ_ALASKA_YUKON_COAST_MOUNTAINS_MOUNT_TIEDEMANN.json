@@ -1,0 +1,1696 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_TIEDEMANN",
+ "name": "Mount Tiedemann",
+ "hoehe": 3838,
+ "lat": 51.39389,
+ "lon": -125.23639,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Tiedemann Tower",
+   "lat": 51.38173,
+   "lon": -125.22635,
+   "z": 2893,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+  },
+  {
+   "art": "scharte",
+   "name": "Chaos Col",
+   "lat": 51.3932,
+   "lon": -125.242,
+   "z": 3400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/"
+  },
+  {
+   "art": "huette",
+   "name": "Plummer Hut",
+   "lat": 51.37352,
+   "lon": -125.16468,
+   "z": 2663,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_TIEDEMANN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung über Chaos Glacier und Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Sterling Hendricks",
+    "Hans Fuhrer",
+    "Rex Gibson",
+    "Henry Hall"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "3",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Chaos-Eisbruchs",
+     "lat": 51.408,
+     "lon": -125.238,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe",
+     "lat": 51.403,
+     "lon": -125.2372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Eisbruch",
+     "lat": 51.3985,
+     "lon": -125.2375,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördlicher Gipfelgrat",
+     "lat": 51.396,
+     "lon": -125.2373,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Seite des Chaos-Eisbruchs",
+     "von_z": 2165,
+     "bis_z": 2900,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Bergschrund und Spaltenweg",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Steile Pulverhänge zum Grat",
+     "von_z": 3450,
+     "bis_z": 3680,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Scharfer Gipfelgrat",
+     "von_z": 3680,
+     "bis_z": 3838,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range",
+    "https://en.wikipedia.org/wiki/Mount_Tiedemann"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Mount Tiedemann first ascent 1939 Hall Fuhrer Hendricks Gibson route North Face Tiedemann climb 1960s north side",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range (A Month in the Coast Range)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Tiedemann (Mount Tiedemann)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-western-canada-mount-tiedeman-and-other-peaks-radiant-glacier-coast-range/ (Nordgrat 1979)"
+   ],
+   "offen": "Belegt: 9. Juli 1939, über den Chaos Glacier und den Nordgrat, etwa 12 Stunden vom Lager. Die Spielliste nennt fälschlich Südostgrat und einen falschen Erstbegeher; die Erstbesteigung war von Norden. Höhen der Punkte und Schwierigkeitswerte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_TIEDEMANN_NORTH_FACE",
+   "name": "Von Norden über das Couloir (BCMC-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 5 (mittel), Schnee bis 50 Grad",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Chaos-Eisbruchs",
+     "lat": 51.408,
+     "lon": -125.238,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe",
+     "lat": 51.403,
+     "lon": -125.2372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordcouloirs",
+     "lat": 51.3985,
+     "lon": -125.236,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Grat",
+     "lat": 51.3955,
+     "lon": -125.2368,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Chaos Glacier",
+     "von_z": 2165,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/"
+    },
+    {
+     "name": "Schneerinne, etwa 50 Grad",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/"
+    },
+    {
+     "name": "Gemischtes Gelände und Firnschneide",
+     "von_z": 3700,
+     "bis_z": 3838,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/ (BCMC-Route)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range (A Month in the Coast Range)",
+    "Mount Tiedemann first ascent 1939 Hall Fuhrer Hendricks Gibson route North Face Tiedemann climb 1960s north side"
+   ],
+   "offen": "Die Spielliste nennt \"North Face 1960\" mit erfundenem Namen. Belegt ist nur ein Weg von Norden (BCMC-Route): Schneerinne mit 50 Grad, dann gemischtes Gelände im mittleren 5. Grad und Firnschneide. Ob das die Nordwand der Liste ist, ist angenommen. Jahr und Erstbegeher unbekannt, Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_TIEDEMANN_SOUTH_FACE",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Don Serl",
+    "John Wittmayer",
+    "Doug Herchmer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV/V, 5.7 A1, 45 Grad",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tiedemann Glacier unter der Südwand",
+     "lat": 51.3845,
+     "lon": -125.2378,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrales Couloir",
+     "lat": 51.3875,
+     "lon": -125.2375,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sperrfels in der Südwand",
+     "lat": 51.3897,
+     "lon": -125.2372,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängendes Eisfeld",
+     "lat": 51.3915,
+     "lon": -125.2372,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breites Couloir in Wandmitte",
+     "von_z": 2500,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Sperrfelsen",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Hängendes Eisfeld",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Eisrinne zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 3838,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/",
+    "https://alpinist.com/?p=58032"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range (A Month in the Coast Range)"
+   ],
+   "offen": "Belegt: August 1976, erster Durchstieg der Wand, breites Couloir in der Mitte, IV/V 5.7 A1, 45 Grad, 1400 m. Punkte und Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_TIEDEMANN_SOUTH_BUTTRESS",
+   "name": "Südpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jim Nelson",
+    "Bill Pilling"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9 A2 WI3",
+   "grad_uiaa": "7",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Asperity Couloirs",
+     "lat": 51.3846,
+     "lon": -125.2232,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte hinter dem Tiedemann Tower",
+     "lat": 51.384,
+     "lon": -125.2285,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm",
+     "lat": 51.388,
+     "lon": -125.2318,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": 51.3925,
+     "lon": -125.235,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Asperity Couloir zur Scharte",
+     "von_z": 2450,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Zum Gipfel des zweiten Turms",
+     "von_z": 2850,
+     "bis_z": 3400,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 3400,
+     "bis_z": 3720,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3838,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side"
+   ],
+   "offen": "Belegt: 1983, über Asperity Couloir und eine Scharte hinter dem Tiedemann Tower, V 5.9 A2 WI3, 1600 m. Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_TIEDEMANN_SOUTH_PILLAR",
+   "name": "Südsäule",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2000,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Simon Richardson",
+    "Doré Green"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10+ WI3",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Südsäule",
+     "lat": 51.3848,
+     "lon": -125.2335,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plinth",
+     "lat": 51.3872,
+     "lon": -125.2338,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prow",
+     "lat": 51.3893,
+     "lon": -125.2345,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tortoise Back",
+     "lat": 51.3915,
+     "lon": -125.2355,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Apron",
+     "von_z": 2440,
+     "bis_z": 2900,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Plinth zum Prow",
+     "von_z": 2900,
+     "bis_z": 3300,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Prow",
+     "von_z": 3300,
+     "bis_z": 3600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Tortoise Back zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3838,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/",
+    "https://alpinist.com/?p=58032"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history"
+   ],
+   "offen": "Belegt: 4. bis 7. August 2000, VI 5.10+ WI3, 1400 m, 29 Seillängen mit den Abschnitten Apron, Plinth, Prow und Tortoise Back, ohne Bohrhaken, Abstieg über den Combatant. Punkte und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_SOUTHWEST_BUTTRESS",
+   "name": "Südwestpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Greg Collum",
+    "Chuck Gerson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.8, 50 Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Südwestpfeiler",
+     "lat": 51.3862,
+     "lon": -125.2408,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 51.3888,
+     "lon": -125.2405,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 51.3915,
+     "lon": -125.2395,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2450,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Steiler Mittelteil",
+     "von_z": 3100,
+     "bis_z": 3600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3838,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/",
+    "https://alpinist.com/?p=58032"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Seite geöffnet https://www.alpineinstitute.com/articles/mount-waddington-and-british-columbias-coast-range/ (BCMC-Route)"
+   ],
+   "offen": "Belegt: 1983, wenige Tage nach dem Südpfeiler, V 5.8, 50 Grad, 1450 m. Die Linie im Einzelnen und die Punkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_SOUTH_BUTTRESS_INTEGRALE",
+   "name": "Südpfeiler Integrale (über den Tiedemann Tower)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jim Nelson",
+    "Carl Diedrich",
+    "Jim Ruch"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10 A1",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Tiedemann Tower",
+     "lat": 51.3802,
+     "lon": -125.2262,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiedemann Tower",
+     "lat": 51.38173,
+     "lon": -125.22635,
+     "z": 2893,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte hinter dem Tiedemann Tower",
+     "lat": 51.384,
+     "lon": -125.2285,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm",
+     "lat": 51.388,
+     "lon": -125.2318,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat",
+     "lat": 51.3925,
+     "lon": -125.235,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand des Tiedemann Tower",
+     "von_z": 2300,
+     "bis_z": 2893,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Abseilen und Übergang zur Scharte",
+     "von_z": 2893,
+     "bis_z": 2850,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Zweiter Turm",
+     "von_z": 2850,
+     "bis_z": 3400,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3400,
+     "bis_z": 3720,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3838,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/",
+    "https://alpinist.com/?p=58032"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history"
+   ],
+   "offen": "Belegt: 1988, verbindet den Tiedemann Tower mit dem Südpfeiler und steigt den oberen Pfeiler aus, VI 5.10 A1, 1600 m. Punkte geschätzt; zwischen Turm und Scharte geht es kurz runter. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_TOWER_SOUTH_FACE",
+   "name": "Tiedemann Tower, Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jim Nelson",
+    "Bill Pilling"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Tiedemann Tower",
+     "lat": 51.3802,
+     "lon": -125.2262,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte am Turm",
+     "lat": 51.381,
+     "lon": -125.2263,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiedemann Tower",
+     "lat": 51.38173,
+     "lon": -125.22635,
+     "z": 2893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    },
+    {
+     "name": "Oberer Pfeiler mit Rissen",
+     "von_z": 2600,
+     "bis_z": 2893,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history"
+   ],
+   "offen": "Belegt: 1983 als Erkundung vor dem Südpfeiler, 5.9, etwa 630 m, mehrfach wiederholt. Endet auf dem Vorturm, nicht auf dem Gipfel. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_SOUTHWEST_BARTIZANS",
+   "name": "Southwest Bartizans",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jia Condon",
+    "Guy Edwards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.10+",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Bartizan-Grat",
+     "lat": 51.3858,
+     "lon": -125.2425,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Gratturm",
+     "lat": 51.3885,
+     "lon": -125.2425,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die alte Rinne",
+     "lat": 51.391,
+     "lon": -125.2405,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratsockel",
+     "von_z": 2450,
+     "bis_z": 3050,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200326000"
+    },
+    {
+     "name": "Grattürme umgehen",
+     "von_z": 3050,
+     "bis_z": 3450,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200326000"
+    },
+    {
+     "name": "Loser Fels, Firnfeld und Mixed zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3838,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200326000"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200326000",
+    "https://alpinist.com/?p=58032"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 south face routes new route American Alpine Journal",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet http://publications.americanalpineclub.org/articles/12200326000 (Southwest Bartizans)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history"
+   ],
+   "offen": "Belegt: etwa 1400 m, V 5.10+ (in der Bildunterschrift V 5.10 M4), Biwak, oben Einmündung in eine alte Rinne. Das Jahr 2002 steht in zwei Bildunterschriften zur Wand; der Bericht selbst nennt Ende Juli. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_WEST_FACE",
+   "name": "Westflanke vom Chaos Col",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Chaos Col",
+     "lat": 51.3932,
+     "lon": -125.242,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke",
+     "lat": 51.3936,
+     "lon": -125.2395,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col in die Flanke",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/"
+    },
+    {
+     "name": "Fels und Eis zum Gipfel",
+     "von_z": 3650,
+     "bis_z": 3838,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/ (Haley 2012)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range (A Month in the Coast Range)"
+   ],
+   "offen": "Nur der Name ist belegt, dazu dass Colin Haley den Gipfel am 15. August 2012 im Alleingang über die Westflanke erstieg. Wer die Flanke zuerst ging, ist unbekannt. Verlauf und Schwierigkeit geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_RANGE_TRAVERSE_1985",
+   "name": "Überschreitung vom Combatant zum Asperity",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Don Serl",
+    "Peter Croft",
+    "Greg Foweraker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hauptgipfel des Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    },
+    {
+     "name": "Chaos Col",
+     "lat": 51.3932,
+     "lon": -125.242,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat des Tiedemann",
+     "lat": 51.3936,
+     "lon": -125.2392,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg zum Chaos Col",
+     "von_z": 3762,
+     "bis_z": 3400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Aufstieg nach Westen",
+     "von_z": 3400,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 3838,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/treading-softly-on-tiedemann-meeting-the-challenge-in-canadas-untrammeled-playground/ (Treading Softly on Tiedemann)",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-waddington-to-mt-asperity-high-peaks-solo-traverse-first-solo-ascents/ (Haley 2012)"
+   ],
+   "offen": "Belegt: Juli 1985, erste Überschreitung der Kette, vom Combatant über den Chaos Col auf den Tiedemann und weiter zum Asperity. Die Linie über den Tiedemann im Einzelnen ist geschätzt; vom Combatant geht es zuerst runter. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Sterling Hendricks",
+    "Hans Fuhrer",
+    "Rex Gibson",
+    "Henry Hall"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "3",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Chaos-Eisbruchs",
+     "lat": 51.408,
+     "lon": -125.238,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe",
+     "lat": 51.403,
+     "lon": -125.2372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Eisbruch",
+     "lat": 51.3985,
+     "lon": -125.2375,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördlicher Gipfelgrat",
+     "lat": 51.396,
+     "lon": -125.2373,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Seite des Chaos-Eisbruchs",
+     "von_z": 2165,
+     "bis_z": 2900,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Bergschrund und Spaltenweg",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Steile Pulverhänge zum Grat",
+     "von_z": 3450,
+     "bis_z": 3680,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Scharfer Gipfelgrat",
+     "von_z": 3680,
+     "bis_z": 3838,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range",
+    "https://en.wikipedia.org/wiki/Mount_Tiedemann"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Mount Tiedemann first ascent 1939 Hall Fuhrer Hendricks Gibson route North Face Tiedemann climb 1960s north side",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range (A Month in the Coast Range)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Tiedemann (Mount Tiedemann)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-western-canada-mount-tiedeman-and-other-peaks-radiant-glacier-coast-range/ (Nordgrat 1979)"
+   ],
+   "offen": "Als üblicher leichter Weg gilt der von Norden über Chaos Glacier und Nordgrat; 1979 war das schon die vierte Begehung dieses Grats. Höhen und Werte geschätzt.",
+   "gleich_wie": "ROUTE_MOUNT_TIEDEMANN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_TIEDEMANN_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Sterling Hendricks",
+    "Hans Fuhrer",
+    "Rex Gibson",
+    "Henry Hall"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "3",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Chaos-Eisbruchs",
+     "lat": 51.408,
+     "lon": -125.238,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Eisklippe",
+     "lat": 51.403,
+     "lon": -125.2372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Eisbruch",
+     "lat": 51.3985,
+     "lon": -125.2375,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördlicher Gipfelgrat",
+     "lat": 51.396,
+     "lon": -125.2373,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Tiedemann",
+     "lat": 51.39385,
+     "lon": -125.23719,
+     "z": 3838,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Seite des Chaos-Eisbruchs",
+     "von_z": 2165,
+     "bis_z": 2900,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Bergschrund und Spaltenweg",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Steile Pulverhänge zum Grat",
+     "von_z": 3450,
+     "bis_z": 3680,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    },
+    {
+     "name": "Scharfer Gipfelgrat",
+     "von_z": 3680,
+     "bis_z": 3838,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range",
+    "https://en.wikipedia.org/wiki/Mount_Tiedemann"
+   ],
+   "gesucht": [
+    "Mount Tiedemann first ascent 1964 OR 1939 which party route; Tiedemann north side BCMC route history",
+    "Mount Tiedemann first ascent 1939 Hall Fuhrer Hendricks Gibson route North Face Tiedemann climb 1960s north side",
+    "Mount Tiedemann north face route Chaos Glacier BCMC route couloir first ascent Tiedemann new route north side",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12194006100/A-Month-in-the-Coast-Range (A Month in the Coast Range)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Tiedemann (Mount Tiedemann)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-western-canada-mount-tiedeman-and-other-peaks-radiant-glacier-coast-range/ (Nordgrat 1979)"
+   ],
+   "offen": "Belegt ist der Abstieg über den Nordgrat zum Chaos Glacier; Abseilstellen sind nicht beschrieben, Höhen geschätzt.",
+   "gleich_wie": "ROUTE_MOUNT_TIEDEMANN_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
