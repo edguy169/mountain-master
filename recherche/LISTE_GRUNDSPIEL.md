@@ -144,7 +144,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 - [x] Säntis (2502 m), 0, `recherche/massiv_32/NEU_Alpstein_Säntis.json`
 - [x] Altmann (2435 m), 0, `recherche/massiv_32/NEU_Alpstein_Altmann.json`
-- [ ] Hundstein (2157 m), 0, `recherche/massiv_32/NEU_Alpstein_Hundstein.json`
+- [x] Hundstein (2157 m), 0, `recherche/massiv_32/NEU_Alpstein_Hundstein.json`
 - [ ] Kreuzberge (2065 m), 0, `recherche/massiv_32/NEU_Alpstein_Kreuzberge.json`
 
 ## Stück 27.1 Écrins (7 Ziele, 37 Einträge)
