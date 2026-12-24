@@ -11,5 +11,5 @@ void strahl(const float*z,int ny,int nx,float res,const double*o,const double*m,
    int I=(int)c,J=(int)e;float p=c-I,s=e-J;const float*w=z+(long)J*nx+I;float g=(w[0]*(1-p)+w[1]*p)*(1-s)+(w[nx]*(1-p)+w[nx+1]*p)*s;double u_=h-g;
    if(u_<=0){for(int n=0;n<9;n++){double tm=(ta+t)/2;x=o[0]+d[0]*tm;y=o[1]+d[1]*tm;h=o[2]+d[2]*tm;c=x/res-.5;e=y/res-.5;if(c<0||e<0||c>=nx-2||e>=ny-2){ta=tm;continue;}I=(int)c;J=(int)e;p=c-I;s=e-J;w=z+(long)J*nx+I;g=(w[0]*(1-p)+w[1]*p)*(1-s)+(w[nx]*(1-p)+w[nx+1]*p)*s;if(h-g<=0)t=tm;else ta=tm;}
      q[0]=x;q[1]=y;q[2]=g;q[3]=t;break;}
-   ta=t;double st=u_*.25;t+=st<1.5?1.5:(st>40?40:st);}
+   ta=t;double st=u_*.03;t+=st<.7?.7:(st>40?40:st);}
  }}
