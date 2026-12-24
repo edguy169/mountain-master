@@ -1085,7 +1085,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 2.5 Siachen Muztagh, Rimo I (1 Ziele, 5 Einträge)
 
-- [ ] Rimo I (7385 m), 5, `recherche/massiv_186/OBJ_KARAKORAM_SIACHEN_MUZTAGH_RIMO_I.json`
+- [x] Rimo I (7385 m), 5, `recherche/massiv_186/OBJ_KARAKORAM_SIACHEN_MUZTAGH_RIMO_I.json`
 
 ### Stück 2.3 Masherbrum Mountains, K7 (2 Ziele, 10 Einträge)
 

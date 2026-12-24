@@ -1,0 +1,1078 @@
+{
+ "ziel": "OBJ_KARAKORAM_SIACHEN_MUZTAGH_RIMO_I",
+ "name": "Rimo I",
+ "hoehe": 7385,
+ "lat": 35.35583,
+ "lon": 77.36806,
+ "gestein": [
+  {
+   "was": "Pfeiler im Südwesten",
+   "gestein": "roter Granit",
+   "fest": "fest",
+   "quelle": "https://mountainfieldguide.com/rimo-i/"
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_RIMO_I_SOUTH_FACE_SOUTHWEST_RIDGE_VIA_IBEX_COL",
+   "name": "Südwand und Südwestgrat über den Ibex-Sattel (1988)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Yoshio Ogata, Hideki Yoshida, Nima Dorje Sherpa, Tsewang Smanla",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV bis V, Fels und Eis",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zusammenfluss der Terong-Gletscher",
+     "lat": 35.29864,
+     "lon": 77.25585,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager Nord-Terong",
+     "lat": 35.32746,
+     "lon": 77.31838,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I unter dem Ibex-Sattel",
+     "lat": 35.3415,
+     "lon": 77.3696,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Hängegletscher",
+     "lat": 35.34956,
+     "lon": 77.36739,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscherwand",
+     "lat": 35.35118,
+     "lon": 77.36599,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am scharfen Südwestgrat",
+     "lat": 35.35316,
+     "lon": 77.36511,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rimo I",
+     "lat": 35.35583,
+     "lon": 77.36806,
+     "z": 7385,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nord-Terong-Gletscher",
+     "von_z": 4300,
+     "bis_z": 5040,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Spaltiger Zustieg zum Sattel",
+     "von_z": 5040,
+     "bis_z": 5960,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Steile Fels- und Eiswände",
+     "von_z": 5960,
+     "bis_z": 6750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Hängegletscherwand",
+     "von_z": 6750,
+     "bis_z": 6900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 6900,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Südwestgrat und Neuschnee",
+     "von_z": 7000,
+     "bis_z": 7385,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "https://mountainfieldguide.com/rimo-i/",
+    "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I",
+    "https://en.wikipedia.org/wiki/Rimo_I"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/ 1988 camps 5960 6750 7000 fixed rope",
+    "Seite geöffnet https://mountainfieldguide.com/rimo-i/ 1988 first ascent camps",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Rimo_I 1988 south face southwest ridge Ibex Col",
+    "Rimo I 7385 first ascent 1988 Indo-Japanese Ibex Col south face southwest ridge; 1985 Indo-British attempt; 1986 Australian attempt"
+   ],
+   "offen": "Gipfel am 28.7.1988, insgesamt 12 Personen bis 30.7. Etwa 2100 m Fixseil, rund 21 Seillängen im Grad IV bis V. Lage der Lager aus dem Höhenraster geschätzt. Das Höhenraster zeigt nur 7233 m.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_RIMO_I_SOUTHWEST_RIDGE_INDO_BRITISH_ATTEMPT_1985",
+   "name": "Südwestgrat (Venables und Saunders 1985, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Stephen Venables, Victor Saunders (Versuch, Leitung Harish Kapadia)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager Nord-Terong",
+     "lat": 35.32746,
+     "lon": 77.31838,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg zum Südwestgrat",
+     "lat": 35.3431,
+     "lon": 77.34808,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Mitte",
+     "lat": 35.34889,
+     "lon": 77.35792,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat oben",
+     "lat": 35.35222,
+     "lon": 77.36314,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am Grat",
+     "lat": 35.35312,
+     "lon": 77.36437,
+     "z": 6850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5040,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Grattürme",
+     "von_z": 6300,
+     "bis_z": 6700,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Schmaler Grat",
+     "von_z": 6700,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "https://mountainfieldguide.com/rimo-i/",
+    "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/ 1985 6850 southwest ridge rucksack",
+    "Seite geöffnet https://mountainfieldguide.com/rimo-i/ 1985 southwest attempt red granite",
+    "1985 Indo-British southwest spur (Suchtreffer http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I)",
+    "Rimo I 7385 first ascent 1988 Indo-Japanese Ibex Col south face southwest ridge; 1985 Indo-British attempt; 1986 Australian attempt"
+   ],
+   "offen": "Bis etwa 6850 m, Abbruch nach Verlust eines Rucksacks mit Kocher. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_RIMO_I_SOUTHWEST_SPUR",
+   "name": "Südwestsporn (Alteintrag zum Versuch 1985)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "Indisch-britische Expedition (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager Nord-Terong",
+     "lat": 35.32746,
+     "lon": 77.31838,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestsporns",
+     "lat": 35.34972,
+     "lon": 77.34499,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestsporn unten",
+     "lat": 35.3534,
+     "lon": 77.35404,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestsporn oben",
+     "lat": 35.35408,
+     "lon": 77.36007,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1985",
+     "lat": 35.35431,
+     "lon": 77.36406,
+     "z": 6850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5040,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Sporn aus rotem Granit",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Steiler Pfeiler",
+     "von_z": 6000,
+     "bis_z": 6500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Eisiger Grat",
+     "von_z": 6500,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I",
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "https://mountainfieldguide.com/rimo-i/"
+   ],
+   "gesucht": [
+    "first attempted 1985 via the southwest spur (Suchtreffer http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/ 1985 southwest ridge",
+    "Seite geöffnet https://mountainfieldguide.com/rimo-i/ 1985 southwest side",
+    "Rimo I 7385 first ascent 1988 Indo-Japanese Ibex Col south face southwest ridge; 1985 Indo-British attempt; 1986 Australian attempt"
+   ],
+   "offen": "Vermutlich derselbe Versuch wie beim Südwestgrat: eine Quelle sagt Sporn, eine andere Grat. Die alte Liste nennt 1985 als erste Begehung, der Gipfel wurde damals nicht erreicht. Eigene Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_RIMO_I_EASTERN_APPROACH_INDO_AUSTRALIAN_ATTEMPT_1986",
+   "name": "Ostzustieg (Versuch 1986)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Gemeinsame Expedition unter Prem Chand und Terry Ryan (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Süd-Rimo-Gletscher",
+     "lat": 35.3542,
+     "lon": 77.42536,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken Ost",
+     "lat": 35.3552,
+     "lon": 77.3901,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Ost",
+     "lat": 35.35473,
+     "lon": 77.38344,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe der Ostflanke 1986",
+     "lat": 35.35505,
+     "lon": 77.37904,
+     "z": 6500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/rimo-i/"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 5800,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/rimo-i/"
+    },
+    {
+     "name": "Ostflanke",
+     "von_z": 6150,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainfieldguide.com/rimo-i/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainfieldguide.com/rimo-i/",
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/rimo-i/ 1986 eastern attempt South Rimo Glacier",
+    "Seite geöffnet https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/ 1986 eastern approach",
+    "1986 eastern approaches (Suchtreffer https://www.himalayanclub.org/hj/48/13/chong-kumdan/)",
+    "Rimo I 7385 first ascent 1988 Indo-Japanese Ibex Col south face southwest ridge; 1985 Indo-British attempt; 1986 Australian attempt"
+   ],
+   "offen": "Gipfel nicht erreicht. Erreichte Höhe und benutzte Flanke nirgends genannt, beides geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_RIMO_I_EAST_APPROACH",
+   "name": "Ostzustieg (Alteintrag)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1986,
+   "erstbegeher": "Indisch-australische Expedition (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Süd-Rimo-Gletscher",
+     "lat": 35.3542,
+     "lon": 77.42536,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken im Nordosten",
+     "lat": 35.36617,
+     "lon": 77.39002,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostsporns",
+     "lat": 35.36334,
+     "lon": 77.37904,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt Nordost",
+     "lat": 35.36155,
+     "lon": 77.37508,
+     "z": 6650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 5900,
+     "bis_z": 6400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Sporn",
+     "von_z": 6400,
+     "bis_z": 6650,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "https://mountainfieldguide.com/rimo-i/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/ 1986 which face",
+    "Seite geöffnet https://mountainfieldguide.com/rimo-i/ 1986 South Rimo side",
+    "1986 attempted from the east (Suchtreffer http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I)",
+    "Rimo I 7385 first ascent 1988 Indo-Japanese Ibex Col south face southwest ridge; 1985 Indo-British attempt; 1986 Australian attempt"
+   ],
+   "offen": "Vermutlich derselbe Versuch wie beim Eintrag 1986. Die alte Liste führt ihn als erfolgreich, das ist falsch. Eigene Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RIMO_I_IMF_2007",
+   "name": "Behaupteter Gipfelgang 2007 (nicht anerkannt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2007,
+   "erstbegeher": "Indische Expedition unter K. S. Dhami (Behauptung)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12200836002/Asia-India-Eastern-Karakoram-Rimo-I-7385m-Route-UnKnown",
+    "https://mountainfieldguide.com/rimo-i/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainfieldguide.com/rimo-i/ 2007 IMF authentication committee",
+    "route unknown 2007 claim (Suchtreffer publications.americanalpineclub.org 12200836002)",
+    "Rimo I 7385 first ascent 1988 Indo-Japanese Ibex Col south face southwest ridge; 1985 Indo-British attempt; 1986 Australian attempt"
+   ],
+   "offen": "Weg unbekannt. Die Prüfstelle des indischen Bergsteigerverbands erkannte den Gipfel nicht an.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RIMO_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwand und Südwestgrat über den Ibex-Sattel (1988))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Yoshio Ogata, Hideki Yoshida, Nima Dorje Sherpa, Tsewang Smanla",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV bis V, Fels und Eis",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zusammenfluss der Terong-Gletscher",
+     "lat": 35.29864,
+     "lon": 77.25585,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager Nord-Terong",
+     "lat": 35.32746,
+     "lon": 77.31838,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I unter dem Ibex-Sattel",
+     "lat": 35.3415,
+     "lon": 77.3696,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Hängegletscher",
+     "lat": 35.34956,
+     "lon": 77.36739,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscherwand",
+     "lat": 35.35118,
+     "lon": 77.36599,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am scharfen Südwestgrat",
+     "lat": 35.35316,
+     "lon": 77.36511,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rimo I",
+     "lat": 35.35583,
+     "lon": 77.36806,
+     "z": 7385,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nord-Terong-Gletscher",
+     "von_z": 4300,
+     "bis_z": 5040,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Spaltiger Zustieg zum Sattel",
+     "von_z": 5040,
+     "bis_z": 5960,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Steile Fels- und Eiswände",
+     "von_z": 5960,
+     "bis_z": 6750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Hängegletscherwand",
+     "von_z": 6750,
+     "bis_z": 6900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 6900,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Südwestgrat und Neuschnee",
+     "von_z": 7000,
+     "bis_z": 7385,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "https://mountainfieldguide.com/rimo-i/",
+    "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I",
+    "https://en.wikipedia.org/wiki/Rimo_I"
+   ],
+   "gesucht": [],
+   "offen": "Einzige anerkannte Begehung, damit auch der leichteste bekannte Weg.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_RIMO_I_SOUTH_FACE_SOUTHWEST_RIDGE_VIA_IBEX_COL"
+  },
+  {
+   "id": "MM_NEU_RIMO_I_ABSTIEG",
+   "name": "Üblicher Abstieg (Südwand und Südwestgrat über den Ibex-Sattel (1988))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Yoshio Ogata, Hideki Yoshida, Nima Dorje Sherpa, Tsewang Smanla",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV bis V, Fels und Eis",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Zusammenfluss der Terong-Gletscher",
+     "lat": 35.29864,
+     "lon": 77.25585,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Basislager Nord-Terong",
+     "lat": 35.32746,
+     "lon": 77.31838,
+     "z": 5040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I unter dem Ibex-Sattel",
+     "lat": 35.3415,
+     "lon": 77.3696,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager II unter dem Hängegletscher",
+     "lat": 35.34956,
+     "lon": 77.36739,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscherwand",
+     "lat": 35.35118,
+     "lon": 77.36599,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am scharfen Südwestgrat",
+     "lat": 35.35316,
+     "lon": 77.36511,
+     "z": 7000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rimo I",
+     "lat": 35.35583,
+     "lon": 77.36806,
+     "z": 7385,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nord-Terong-Gletscher",
+     "von_z": 4300,
+     "bis_z": 5040,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Spaltiger Zustieg zum Sattel",
+     "von_z": 5040,
+     "bis_z": 5960,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Steile Fels- und Eiswände",
+     "von_z": 5960,
+     "bis_z": 6750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Hängegletscherwand",
+     "von_z": 6750,
+     "bis_z": 6900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 6900,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    },
+    {
+     "name": "Südwestgrat und Neuschnee",
+     "von_z": 7000,
+     "bis_z": 7385,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/45/15/first-ascent-of-rimo-i-7385-m-indo-japanese-joint-expedition/",
+    "https://mountainfieldguide.com/rimo-i/",
+    "http://publications.americanalpineclub.org/articles/12198923901/Asia-IndiaEastern-Karakoram-Rimo-I",
+    "https://en.wikipedia.org/wiki/Rimo_I"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie entlang der Fixseile.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_RIMO_I_SOUTH_FACE_SOUTHWEST_RIDGE_VIA_IBEX_COL"
+  }
+ ]
+}
