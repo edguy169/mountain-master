@@ -23,3 +23,11 @@ Für G4, die Karten 18.2 (Großglockner und Zillertaler Alpen, Nr. 24) und 18.1 
 | `stueck.py`, `einheit_je_berg`, `inseln`, `klippen`, `zipfel` | Teilung nach Bergen, sparsamer im Speicher | 18.2 ist das größte Stück bisher | ja |
 | `bau.py`, `rest_aufloesen` | Rechnet nur im Fenster jedes Rests | war bei großen Teilen der langsamste Schritt, Ergebnis gleich | ja |
 | `laden.py`, OpenStreetMap | Wartet geduldig, wenn der Dienst zu viele Anfragen meldet | sonst fehlten Teile | ja |
+| `bau.py`, `stein_gilt` | Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Stelle lose heißt | Nachtrag vom 24.12.2026, Punkt 2 | ja, steht im Nachtrag |
+| `lagepruefung.py` (neu) | Vergleicht jede Hütte mit der Landkarte und jede Route mit der Himmelsrichtung in ihrem Namen, vorher und nachher | Nachtrag vom 24.12.2026, Punkt 1 | ja, als Anfang für die gemeinsame Prüfregel |
+| `bau.py`, `stuecke` | Eine Rinne oder Eiswand ab 45 Grad bleibt auf ihrer Linie, auch wenn sie nur den Wert 2 hat | Berglerrinne und Mayerlrampe wichen unten in die Nachbarrinne aus | ja |
+| `bau.py`, `gelaendelinie` | Macht die Linie einen Umweg durch eine Nachbarrinne, gilt die gerade Linie | Der Normalweg am Pflerscher Tribulaun lief eine Schleife unter der Mittelwand | ja |
+| `bau.py`, Wert 1 | Eine Route mit höchstens 1 bleibt in der Karte, wenn ihr leichter Fels oder flacher Firn im Modell Gehgelände ist | Der Südostgrat am Wilden Freiger fiel sonst heraus | ja |
+| `bau.py`, `form_retten`; `form.py`, `retten` | Winzige Zipfel am Rand eines Wandnetzes, die zu keinem Nachbarn passen, fallen weg | Ein einziges Feld hielt die ganze Karte auf | ja |
+| `stueck.py`, `zusammen`; `packung.py`, `stufen_masken` | Bild und Masken in Streifen, Hauptgipfel auf dem höchsten Punkt | 8 GB Speicher reichten nicht. Am Hochgall lag der Gipfel 180 m neben dem höchsten Punkt | ja |
+| `fertig.py`, `fotos.py` | Übernommen aus G6, Pfade und Texte angepasst | Abschluss einer Karte in einem Schritt | nein |

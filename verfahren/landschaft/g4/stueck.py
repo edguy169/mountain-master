@@ -338,6 +338,13 @@ def zusammen(nr,nur=None):
     lok=lambda la,lo:(lambda X,Y:(((X-aff[2])/aff[0]-.5)*res,((Y-aff[5])/aff[4]-.5)*res))(*T.transform(lo,la));welt=lambda x,y:TI.transform((x/res+.5)*aff[0]+aff[2],(y/res+.5)*aff[4]+aff[5])[::-1]
     for d in ('gelaende','waende'):
         shutil.rmtree(O+d,ignore_errors=True);os.makedirs(O+d)
+    # Satellitenbild ohne Schatten, vor allem anderen, damit der Speicher reicht
+    img=None;kb=int(K.get('bild_res',res)/res)
+    if os.path.exists(A+'bild.npy'):
+        b=np.load(A+'bild.npy').astype('f4',copy=False);zb=np.array(np.load(A+'z.npy',mmap_mode='r')[::kb,::kb][:b.shape[0],:b.shape[1]]);gy,gx=np.gradient(zb,res*kb);del zb;nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);del gx,gy,nz;b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];del sch;p995=float(np.percentile(b[::7,::7],99.5))
+        img=np.empty(b.shape,'u1')
+        for r0 in range(0,b.shape[0],1024):img[r0:r0+1024]=(np.clip(b[r0:r0+1024]/p995*.97,0,1)**.8*255).astype('u1')[...,::-1]
+        del b
     # 1. Zahlen je Einheit
     zahl={}
     for e in NE:
@@ -433,10 +440,7 @@ def zusammen(nr,nur=None):
         ng_out.append(dict(name=r['name'],hoehe=round(r['z']),lat=round(float(la_),6),lon=round(float(lo_),6),nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],benannt=r['benannt'],feld=f))
     json.dump(ng_out,open(A+'nebengipfel.json','w'),ensure_ascii=False);print('Nebengipfel',len(NGL),'davon mit Namen',sum(r['benannt'] for r in NGL),flush=True)
     # 5. Gelaende: Kacheln nur dort, wo das Stueck oder sein Streifen liegt
-    KA_=AU.KACHEL;G[G<0]=-1;ids=G.view(np.uint32);del G,EI,PP,PL,PZ;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
-    if os.path.exists(A+'bild.npy'):
-        b=np.load(A+'bild.npy').astype('f4');zb=z[::kb,::kb][:b.shape[0],:b.shape[1]];gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];p995=float(np.percentile(b[::7,::7],99.5))
-        b=b/p995*.97;np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
+    KA_=AU.KACHEL;del G,EI,PP,PL,PZ,z;ids=np.load(A+'felder_raster.npy',mmap_mode='r').view(np.uint32);z=np.load(A+'z.npy',mmap_mode='r');nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0)
     felsfarbe=None
     if ff:
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]

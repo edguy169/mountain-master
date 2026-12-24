@@ -1314,6 +1314,9 @@
   "- **Höhen.** Österreich hat neuere Messungen (Laserscan auf 1 m), Südtirol ältere (um 2005, auf 2,5 m). An der Staatsgrenze gehen beide auf 200 m weich ineinander über, eine Stufe ist nicht messbar. Auf den Südtiroler Gletschern liegt das Eis deshalb höher als heute.",
   "- **Gestein** kommt aus einer groben Weltkarte der Geologie. Den Gipfelaufbau des Großglockners und einige bekannte Berge hat die Konfig von Hand, mit Quelle.",
   "- **Vergleichsrouten.** Stüdlgrat (Fels 4) und Pallavicinirinne (Fels 3, Eis 4) haben die Werte aus der Vergleichstabelle im Konzept.",
-  "- **Weg nach dem Gelände.** Die Route durch die Nordwand des Hochfeilers steigt vom Furtschaglhaus erst rund 270 m ab, weil der Gletscherbach dort quert."
+  "- **Weg nach dem Gelände.** Die Route durch die Nordwand des Hochfeilers steigt vom Furtschaglhaus erst rund 270 m ab, weil der Gletscherbach dort quert.",
+  "- **Lagen berichtigt (Nachtrag vom 24.12.2026).** Von 193 Wegpunkten lagen 98 in der Recherche mehr als 150 m daneben, von 14 Hütten 12. Die Recherche selbst ist unverändert. Nachgesehen mit `lagepruefung.py`: Alle Hütten stehen jetzt höchstens 1 m neben der Landkarte, alle Routen liegen auf der Seite, die ihr Name nennt.",
+  "- **Steinschlag aus der Recherche** gilt nur, wo der Fels brüchig heißt oder die Stelle eine Rinne ist. Eine eigens beschriebene Gefahr nennt die Recherche sonst nirgends. An 15 von 26 Abschnitten zählt deshalb die Rechnung aus dem Gelände.",
+  "- **Wanderwege auf Gletschern.** 429 Wegfelder liegen auf Eis (Spuren aus der Landkarte). Das nimmt das gemeinsame Bauprogramm nach dem Nachtrag bei der Nachprüfung aller Karten heraus."
  ]
 }

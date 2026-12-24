@@ -42,6 +42,9 @@ def wert_fels(steil,griffe):
     v=np.select([griffe==1,griffe==2,griffe==4,griffe==5],[-2,-1,1,2],0)
     w=np.clip(g+v,1,8)
     return np.where((griffe==5)&(steil>=70),np.where(steil>=83,10,9),w).astype('u1')      # spiegelglatter Fels ab 70 Grad ist frei 9 oder 10 (P128)
+def stein_gilt(a):
+    import re
+    return a.get('fest') in ('brüchig','sehr brüchig') or a.get('baustein')=='Rinne' or bool(re.search('rinne|schlucht|couloir|flaschenhals|brüchig|lose|locker|steinschlag',a['name'],re.I))
 class Massiv:
     def __init__(s,nr,einheit=None):
         s.K=konfig(nr);s.A=arbeit(nr);s.res=float(s.K['res']);g=json.load(open(s.A+'gitter.json'));s.aff=list(g['ziel']);s.einheit=einheit;s.fen=None
@@ -437,7 +440,11 @@ class Massiv:
             yy,xx=np.indices(sub.shape);n_=max(math.hypot(v[0]-u[0],v[1]-u[1]),1.);quer=np.abs((v[1]-u[1])*(yy-u[0])-(v[0]-u[0])*(xx-u[1]))/n_*res      # Abstand von der geraden Linie
             if wie=='wand':k=1+(quer/25.)**2
             else:f=sub-ndi.gaussian_filter(sub,40/res);k=1+np.clip(12-(f if wie=='grat' else -f),0,None)**1.5/4+(quer/90.)**2
-            w=route_through_array(k,u,v,fully_connected=True,geometric=True)[0];return [((j0+c)*res,(i0+z_)*res,float(sub[z_,c])) for z_,c in w]
+            w=route_through_array(k,u,v,fully_connected=True,geometric=True)[0]
+            if wie!='wand':      # Umweg durch eine Nachbarrinne: mehr als doppelt so weit wie gerade oder über 40 m tiefer als der tiefere Wegpunkt. Dann gilt die gerade Linie wie in einer Wand
+                h_=[sub[p] for p in w];lang=sum(math.hypot(p[0]-q[0],p[1]-q[1]) for p,q in zip(w,w[1:]))
+                if lang>2*n_ or min(h_)<min(sub[u],sub[v])-40:w=route_through_array(1+(quer/25.)**2,u,v,fully_connected=True,geometric=True)[0]
+            return [((j0+c)*res,(i0+z_)*res,float(sub[z_,c])) for z_,c in w]
         def stuecke(wp,ende,ab,gel):
             """Kette der Felder und Linie einer Route, so weit sie in dieser Einheit liegt. Laeuft sie durch mehrere Einheiten, gibt es mehrere Stuecke, stueck.py setzt sie zusammen (Schritt 4c)"""
             T=[];S=None
@@ -445,7 +452,7 @@ class Massiv:
             for (x0,y0,z0,i0),(x1,y1,z1,i1) in zip(wp,wp[1:]):
                 # leichte Abschnitte (Gletscher, Hang, Weg, hoechstens 2) suchen sich den leichtesten Weg ueber die Felder, eine gerade Linie liefe quer ueber jede Stufe
                 j0,j1=int(np.searchsorted(ende,i0+1e-6)),int(np.searchsorted(ende,i1-1e-6));q_=ab[min(j0,len(ab)-1):min(j1,len(ab)-1)+1]
-                leicht=gel or (suchen and max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_)<=2)
+                leicht=gel or (suchen and max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_)<=2 and not any(a.get('baustein') in ('Rinne','Eiswand') and int(a.get('steil_grad') or 0)>=45 for a in q_))      # eine steile Rinne oder Eiswand bleibt auf ihrer Linie, auch mit Wert 2
                 m=max(2,int(math.sqrt((x1-x0)**2+(y1-y0)**2+(z1-z0)**2)/6));lauf=[];gl_=gelaendelinie((x0,y0),(x1,y1),q_) if suchen and not leicht else None
                 if gl_ and len(gl_)>2:m=len(gl_)-1
                 else:gl_=None
@@ -764,6 +771,10 @@ class Massiv:
                 ket_=[f for f,m_ in zip(ket,r['_abm']) if not m_]
                 if ket_ and not any(F['art'][f]==2 for f in ket_) and int(r.get('wert_fels') or 0)<=1 and int(r.get('wert_eis') or 0)<=1 and (r['_wert'],r['_werteis'])!=(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0)):
                     r['offen']=(r.get('offen') or '')+' Im Modell durchgehend Gehgelände, der Wert ist deshalb der des Geländes (%d statt %s).'%(r['_wert'],r.get('wert_fels') or 0);r['wert_fels']=r['_wert'];r['wert_eis']=r['_werteis']
+            for D,r,ket,lin,net,sek,tk,tl in alle:      # dasselbe für einen Wert allein: Fels I oder flacher Firn (Eis 1), der im Modell überall Gehgelände ist, während der andere Wert stimmt. Sonst fiele eine leichte Route deshalb aus der Karte
+                for sp_,k_w in (('wert_fels','_wert'),('wert_eis','_werteis')):
+                    if int(r.get(sp_) or 0)==1 and r[k_w]==0 and max(int(r.get('wert_fels') or 0),int(r.get('wert_eis') or 0))<=1:
+                        r['offen']=(r.get('offen') or '')+' %s ist im Modell überall Gehgelände, der Wert dafür ist deshalb 0 statt 1.'%('Der leichte Fels' if sp_=='wert_fels' else 'Der flache Firn');r[sp_]=0
             s.routen_warn=[(r['name'],int(r.get('wert_fels') or 0),r['_wert'],int(r.get('wert_eis') or 0),r['_werteis']) for D,r,ket,lin,net,sek,tk,tl in alle if (int(r.get('wert_fels') or 0) and r['_wert']!=int(r.get('wert_fels') or 0)) or (int(r.get('wert_eis') or 0) and r['_werteis']!=int(r.get('wert_eis') or 0))]
             weg=[q for q in alle if q[1]['_wert']<int(q[1].get('wert_fels') or 0) or q[1]['_werteis']<int(q[1].get('wert_eis') or 0)]
             if not weg or runde==59:break
@@ -1301,6 +1312,10 @@ class Massiv:
                     for r in D['routen']:
                         for a in r['abschnitte']:
                             if r['id']==q['route'] and a['name'].startswith(q['abschnitt']):a.update(q['setze'])
+            for D in s._rech:      # Nachtrag vom 24.12.2026, Punkt 2: Steinschlag aus der Recherche gilt nur, wo der Fels brüchig heißt, die Stelle eine Rinne ist oder die Gefahr eigens beschrieben ist. Sonst zählt die Rechnung aus dem Gelände
+                for r in D['routen']:
+                    for a in r['abschnitte']:
+                        if a.get('gefahr')=='stein' and not stein_gilt(a):a['gefahr']=None
             kw={(q['name'],q.get('z')):q for q in s.K.get('wegpunkte_korrektur',[])}      # Wegpunkte, deren geschätzte Lage nicht zum Gelände passt (Konfig, mit Grund). Die Recherche selbst bleibt, wie sie ist
             for D in s._rech:
                 for p in [p for r in D['routen'] for p in r['wegpunkte']]+D.get('orte',[]):

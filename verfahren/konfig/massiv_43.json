@@ -1149,5 +1149,28 @@
   }
  ],
  "routen_korrektur": [],
- "abschnitt_korrektur": []
+ "abschnitt_korrektur": [],
+ "leichteste_frei": {
+  "e01a068": 2
+ },
+ "leichteste_frei_grund": {
+  "e01a068": "Die Route „Nordwestwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a068": 2
+ },
+ "offen_gefahren": [
+  "- **Spalten** sind überall aus der gemessenen Fließgeschwindigkeit der Gletscher gerechnet.",
+  "- **Gletscherstand.** Die Umrisse stammen aus dem weltweiten Verzeichnis (um 2003), das Eis ist heute kleiner. Das Satellitenbild ist neuer, an den Zungen kann deshalb Fels zu sehen sein, wo die Karte Eis hat.",
+  "- **Pflerscher Tribulaun.** Auf dem Normalweg haben zwei Drittel der Felder hohen Steinschlag (Stufe 2 oder 3). Die Recherche nennt den Fels brüchig bis sehr brüchig, der Weg läuft unter steilen Wänden in einer Schlucht."
+ ],
+ "offen_punkte": [
+  "- **Höhen.** Österreich hat neuere Messungen (Laserscan auf 1 m), Südtirol ältere (um 2005, auf 2,5 m). An der Staatsgrenze gehen beide auf 200 m weich ineinander über. Der Similaun ist im Modell 11 m niedriger als in der Liste, vermutlich weil das Firn am Gipfel geschrumpft ist.",
+  "- **Rand zu 18.2.** Die Grenze läuft im Wipptal und über den Brenner. An den gemeinsamen Punkten stehen in beiden Karten dieselben Höhen, die Randfelder kennen ihr Gegenüber.",
+  "- **Gestein** kommt aus einer groben Weltkarte der Geologie. Tribulaun und Kalkkögel sind von Hand als Dolomit eingetragen, mit Quelle.",
+  "- **Wilder Freiger, Südostgrat.** Das flache Firnfeld ist im Modell Gehgelände, der Wert im Eis ist deshalb 0 statt 1.",
+  "- **Lagen berichtigt (Nachtrag vom 24.12.2026).** Von 166 Wegpunkten lagen 104 in der Recherche mehr als 150 m daneben, von 13 Hütten 12. Der Südostgrat am Wilden Freiger lag dort auf der falschen Seite. Die Recherche selbst ist unverändert. Nachgesehen mit `lagepruefung.py`: Alle Hütten stehen jetzt höchstens 1 m neben der Landkarte, alle Routen liegen auf der Seite, die ihr Name nennt.",
+  "- **Steinschlag aus der Recherche** gilt nur, wo der Fels brüchig heißt oder die Stelle eine Rinne ist. Eine eigens beschriebene Gefahr nennt die Recherche sonst nirgends. An 12 von 29 Abschnitten zählt deshalb die Rechnung aus dem Gelände.",
+  "- **Wanderwege auf Gletschern.** 616 Wegfelder liegen auf Eis (Spuren aus der Landkarte). Das nimmt das gemeinsame Bauprogramm nach dem Nachtrag bei der Nachprüfung aller Karten heraus."
+ ]
 }
