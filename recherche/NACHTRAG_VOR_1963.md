@@ -119,7 +119,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn (`MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR`)
 - [x] Östliches Breithorn, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
   - Younggrat (Klein Triftjigrat) von der Gandegghütte (`MM_NEU_BREITHORN_OESTLICHES_BREITHORN_YOUNGGRAT`)
-- [ ] Punta Giordani, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
+- [x] Punta Giordani, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
   - Von der Capanna Città di Mantova über den Indrengletscher zum Sattel (`MM_NEU_PUNTA_GIORDANI_VON_MANTOVA_UEBER_INDRENGLETSCHER`)
 - [ ] Weissmies, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES.json`
   - Südsüdostgrat von der Almagellerhütte über den Zwischbergenpass (`ROUTE_WEISSMIES_SOUTH_RIDGE`)

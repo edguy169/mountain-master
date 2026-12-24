@@ -208,10 +208,10 @@
    "name": "Von der Capanna Città di Mantova über den Indrengletscher zum Sattel",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1877,
+   "erstbegeher": "Giuseppe Gugliermina mit G. Calderini und V. Zoppetti am 10. August 1877",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "WS- (Bergwelten)",
    "grad_uiaa": "II",
    "wert_fels": 1,
@@ -325,14 +325,17 @@
    "quellen": [
     "https://www.bergwelten.com/t/b/35760",
     "https://en.wikipedia.org/wiki/Vincent_Pyramid",
-    "https://www.refuges.info/point/1569/refuge-garde/refuge-Citta-di-Mantova-Guide-di-Gressoney/en/geo:45.89532,7.84793"
+    "https://www.refuges.info/point/1569/refuge-garde/refuge-Citta-di-Mantova-Guide-di-Gressoney/en/geo:45.89532,7.84793",
+    "https://www.caivarese.it/evento/punta-giordani-da-indren/"
    ],
-   "offen": "Von der Capanna Città di Mantova (Bergwelten: WS-, 2:30 h, 609 m Aufstieg und 90 m Abstieg; über den Garsteletgletscher zur SSW-Rippe der Vincentpyramide, fast eben über ein Schuttband zum Indrengletscher, auf dem Gletscher zum flachen Sattel zwischen Vincentpyramide und Punta Giordani, ein leichter Grat zum Gipfel). Die Hütte steht dort mit 3498 m, refuges.info nennt 3470 m, hier 3470 m. Der Weg geht zuerst etwa 90 m runter (3470 auf 3410 m, Bergwelten nennt 90 m Abstieg). Die Höhe des Sattels (3990 m) und der Zwischenpunkte, alle Lagen und die Einteilung der Abschnitte sind geschätzt, Bergwelten nennt keine Felsstelle. Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle (Erstbesteigung des Gipfels 1801 durch Pietro Giordani, Route unbekannt), deshalb Jahr, Begeher und Rang leer.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Von der Capanna Città di Mantova (Bergwelten: WS-, 2:30 h, 609 m Aufstieg und 90 m Abstieg; über den Garsteletgletscher zur SSW-Rippe der Vincentpyramide, fast eben über ein Schuttband zum Indrengletscher, auf dem Gletscher zum flachen Sattel zwischen Vincentpyramide und Punta Giordani, ein leichter Grat zum Gipfel). Die Hütte steht dort mit 3498 m, refuges.info nennt 3470 m, hier 3470 m. Der Weg geht zuerst etwa 90 m runter (3470 auf 3410 m, Bergwelten nennt 90 m Abstieg). Die Höhe des Sattels (3990 m) und der Zwischenpunkte, alle Lagen und die Einteilung der Abschnitte sind geschätzt, Bergwelten nennt keine Felsstelle. \n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Der Normalweg über die Südwestflanke wurde laut CAI Varese am 10. August 1877 begangen. Der Weg der Erstbesteigung 1801 ist nicht bekannt.",
    "gesucht": [
     "Punta Giordani 4046 Monte Rosa Erstbesteigung 1801 Vincent Pyramide Route Schwierigkeit",
-    "Abruf https://www.bergwelten.com/t/b/35760"
+    "Abruf https://www.bergwelten.com/t/b/35760",
+    "Punta Giordani salita dall'Indren Capanna Città di Mantova storia prima ascensione 1801 itinerario ghiacciaio d'Indren"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
   },
   {
    "id": "MM_NEU_PUNTA_GIORDANI_ABSTIEG",
