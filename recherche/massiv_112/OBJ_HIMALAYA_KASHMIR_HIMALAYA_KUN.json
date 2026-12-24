@@ -150,13 +150,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und zerrissener Gletscher zum Lager 1",
+     "name": "Zwei bis drei Stunden Moräne, dann zwischen vielen Spalten über den Shafat-Gletscher zum Fuß der Rinne",
      "von_z": 4550,
      "bis_z": 5370,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -166,23 +166,23 @@
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Eis- und Mixedrinne auf das Plateau, meist mit Fixseil",
+     "name": "Große Eis- und Mixedrinne um 45 Grad, durchgehend mit Fixseil, auf das Schneeplateau",
      "von_z": 5370,
      "bis_z": 6050,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Weites Schneeplateau zwischen Nun und Kun",
+     "name": "Flaches Schneeplateau, rund 3 km",
      "von_z": 6050,
      "bis_z": 6250,
      "baustein": "Flacher Gletscher",
@@ -193,12 +193,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "wetter",
      "alle_tage": null,
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Schneehang in den Sattel",
+     "name": "40 Grad Schneehang in den Sattel zwischen Kun und Pinnacle Peak (6500 m)",
      "von_z": 6250,
      "bis_z": 6500,
      "baustein": "Firnhang",
@@ -214,23 +214,23 @@
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Gipfelgrat mit Firnflanke, Vorgipfel und Wechten",
+     "name": "Nordostgrat mit 35 bis 40 Grad und kurzen steileren Stufen",
      "von_z": 6500,
      "bis_z": 7077,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
-     "markant": true,
-     "gefahr": "wechte",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/kun/959366"
+     "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://en.wikipedia.org/wiki/Kun_Peak",
     "https://suzutravels.com/mountains-of-india/nun-kun/",
@@ -238,11 +238,11 @@
     "https://summitpost.org/kun/959366",
     "https://www.outdooractive.com/en/climbingspot/cliff/mt.kun/226122496/"
    ],
-   "offen": "Der alte Bestand nennt Nordwestgrat, alle Quellen nennen Nordostgrat (oft auch Ostgrat). Erstbesteigung 1913 belegt, Lagerhöhen aus heutigen Angaben.",
+   "offen": "Heutiger Verlauf nach einem Veranstalterbericht. Den Weg von 1913 im Einzelnen nennt keine gelesene Quelle.",
    "gesucht": [
+    "Mario Piacenza 1913 prima salita Kun 7095 cresta nord-est campi altopiano Borelli Gaspard racconto",
     "Kun 7077 m routes first ascent 1913 Piacenza northeast ridge; new routes south face, north ridge, west face ascents",
-    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition",
-    "Kun 7077 northeast ridge camps fixed ropes rock band expedition report Himalayan Journal Kun ascent Parkachik glacier snow plateau"
+    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition"
    ]
   },
   {
@@ -398,11 +398,9 @@
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-and-jammu-nun-kun-and-pinnacle-peak/"
    ],
-   "offen": "Nur Jahr, Nation, Leiter und Grat sind belegt. Das Jahr stammt aus der Ausgabe des AAJ. Verlauf und Grade geschätzt.",
+   "offen": "Die Quelle nennt nur, dass Hasenkopfs Gruppe im August über den Westgrat oben war. Den Verlauf nennt keine, der Eintrag bleibt grob.",
    "gesucht": [
-    "Kun 7077 m routes first ascent 1913 Piacenza northeast ridge; new routes south face, north ridge, west face ascents",
-    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition",
-    "Kun 7077 northeast ridge camps fixed ropes rock band expedition report Himalayan Journal Kun ascent Parkachik glacier snow plateau"
+    "Kun 1986 German expedition Hasenkopf west ridge Nun Kun new route"
    ],
    "jahr_genau": "wahrscheinlich"
   },
@@ -544,11 +542,11 @@
     "https://colinhaley.com/expedition-to-kun-northwestern-himalaya/",
     "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
    ],
-   "offen": "Nur der Name ist belegt. Für das Jahr 1965 aus dem alten Bestand gibt es keinen Beleg. Quellen nennen nur eine felsige Südostseite und einen Wunsch nach steileren Linien im Süden.",
+   "offen": "Keine gelesene Quelle beschreibt eine Linie durch die Südwand, der Eintrag bleibt grob und geschätzt.",
    "gesucht": [
+    "Kun south face first ascent attempt Colin Haley Nun Kun expedition south side route",
     "Kun 7077 m routes first ascent 1913 Piacenza northeast ridge; new routes south face, north ridge, west face ascents",
-    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition",
-    "Kun 7077 northeast ridge camps fixed ropes rock band expedition report Himalayan Journal Kun ascent Parkachik glacier snow plateau"
+    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition"
    ]
   },
   {
@@ -620,13 +618,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und zerrissener Gletscher zum Lager 1",
+     "name": "Zwei bis drei Stunden Moräne, dann zwischen vielen Spalten über den Shafat-Gletscher zum Fuß der Rinne",
      "von_z": 4550,
      "bis_z": 5370,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -636,23 +634,23 @@
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Eis- und Mixedrinne auf das Plateau, meist mit Fixseil",
+     "name": "Große Eis- und Mixedrinne um 45 Grad, durchgehend mit Fixseil, auf das Schneeplateau",
      "von_z": 5370,
      "bis_z": 6050,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Weites Schneeplateau zwischen Nun und Kun",
+     "name": "Flaches Schneeplateau, rund 3 km",
      "von_z": 6050,
      "bis_z": 6250,
      "baustein": "Flacher Gletscher",
@@ -663,12 +661,12 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": "wetter",
      "alle_tage": null,
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Schneehang in den Sattel",
+     "name": "40 Grad Schneehang in den Sattel zwischen Kun und Pinnacle Peak (6500 m)",
      "von_z": 6250,
      "bis_z": 6500,
      "baustein": "Firnhang",
@@ -684,20 +682,20 @@
      "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     },
     {
-     "name": "Gipfelgrat mit Firnflanke, Vorgipfel und Wechten",
+     "name": "Nordostgrat mit 35 bis 40 Grad und kurzen steileren Stufen",
      "von_z": 6500,
      "bis_z": 7077,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
-     "markant": true,
-     "gefahr": "wechte",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/kun/959366"
+     "quelle": "https://www.expeditions-unlimited.com/en/blog/himalayas/route-profile-and-level-required-kun-ascent-7077-meters-ladakh"
     }
    ],
    "stufe": "B",
@@ -710,9 +708,9 @@
    ],
    "offen": "Üblicher Weg aller heutigen Expeditionen.",
    "gesucht": [
+    "Mario Piacenza 1913 prima salita Kun 7095 cresta nord-est campi altopiano Borelli Gaspard racconto",
     "Kun 7077 m routes first ascent 1913 Piacenza northeast ridge; new routes south face, north ridge, west face ascents",
-    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition",
-    "Kun 7077 northeast ridge camps fixed ropes rock band expedition report Himalayan Journal Kun ascent Parkachik glacier snow plateau"
+    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition"
    ],
    "gleich_wie": "ROUTE_KUN_NORTHWEST_RIDGE_FIRST_ASCENT_ROUTE"
   },
@@ -874,9 +872,9 @@
    ],
    "offen": "Abseilhöhe geschätzt nach der Höhe der Rinne.",
    "gesucht": [
+    "Mario Piacenza 1913 prima salita Kun 7095 cresta nord-est campi altopiano Borelli Gaspard racconto",
     "Kun 7077 m routes first ascent 1913 Piacenza northeast ridge; new routes south face, north ridge, west face ascents",
-    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition",
-    "Kun 7077 northeast ridge camps fixed ropes rock band expedition report Himalayan Journal Kun ascent Parkachik glacier snow plateau"
+    "Kun peak Ladakh new route AAJ southwest face OR south face OR north face OR east ridge first ascent expedition"
    ]
   }
  ]
