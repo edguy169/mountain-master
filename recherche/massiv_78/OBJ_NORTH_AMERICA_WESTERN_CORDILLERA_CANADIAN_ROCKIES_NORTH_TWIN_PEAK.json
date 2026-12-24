@@ -4,7 +4,7 @@
  "hoehe": 3730,
  "lat": 52.22369,
  "lon": -117.43439,
- "offen": "Die Verlängerung zum ganzen Nordgrat (Berg und Welsted 2019) fehlt noch als eigene Route.",
+ "offen": "",
  "gestein": [
   {
    "was": "Nordwand und Grate",
@@ -259,14 +259,14 @@
      "name": "Ausstieg aus der Eisrinne",
      "lat": 52.2276,
      "lon": -117.4366,
-     "z": 3442,
+     "z": 3500,
      "genau": "geschätzt"
     },
     {
      "name": "Zwischen den Gipfeln des Twins Tower",
      "lat": 52.22636,
      "lon": -117.43664,
-     "z": 3445,
+     "z": 3550,
      "genau": "geschätzt"
     },
     {
@@ -361,7 +361,7 @@
     {
      "name": "Fast senkrechte Eisrinne",
      "von_z": 3248,
-     "bis_z": 3442,
+     "bis_z": 3500,
      "baustein": "Steiles und dünnes Eis",
      "fels": 5,
      "eis": 5,
@@ -376,8 +376,8 @@
     },
     {
      "name": "Etwa 15 Seillängen Eis",
-     "von_z": 3442,
-     "bis_z": 3445,
+     "von_z": 3500,
+     "bis_z": 3550,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -392,7 +392,7 @@
     },
     {
      "name": "Über die Gipfelkuppe",
-     "von_z": 3445,
+     "von_z": 3550,
      "bis_z": 3730,
      "baustein": "Firngrat",
      "fels": 0,
@@ -471,28 +471,28 @@
      "name": "Höhlenbiwak",
      "lat": 52.2292,
      "lon": -117.438,
-     "z": 3163,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
      "name": "Beginn der Gipfelwand",
      "lat": 52.2283,
      "lon": -117.4377,
-     "z": 3318,
+     "z": 3400,
      "genau": "geschätzt"
     },
     {
      "name": "Oberkante der Gipfelwand",
      "lat": 52.2273,
      "lon": -117.4375,
-     "z": 3391,
+     "z": 3560,
      "genau": "geschätzt"
     },
     {
      "name": "Grat auf dem Twins Tower",
      "lat": 52.22679,
      "lon": -117.43727,
-     "z": 3419,
+     "z": 3600,
      "genau": "geschätzt"
     },
     {
@@ -555,7 +555,7 @@
     {
      "name": "Oberes Eisfeld",
      "von_z": 2901,
-     "bis_z": 3163,
+     "bis_z": 3250,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
@@ -570,8 +570,8 @@
     },
     {
      "name": "Fester Kalk im großen Einschnitt",
-     "von_z": 3163,
-     "bis_z": 3318,
+     "von_z": 3250,
+     "bis_z": 3400,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 1,
@@ -586,8 +586,8 @@
     },
     {
      "name": "Gipfelwand mit Eiskamin",
-     "von_z": 3318,
-     "bis_z": 3391,
+     "von_z": 3400,
+     "bis_z": 3560,
      "baustein": "Dach und Überhang",
      "fels": 7,
      "eis": 2,
@@ -602,8 +602,8 @@
     },
     {
      "name": "Ausstieg über leichteren Fels",
-     "von_z": 3391,
-     "bis_z": 3419,
+     "von_z": 3560,
+     "bis_z": 3600,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 1,
@@ -618,7 +618,7 @@
     },
     {
      "name": "Gratübergang zum North Twin",
-     "von_z": 3419,
+     "von_z": 3600,
      "bis_z": 3730,
      "baustein": "Firngrat",
      "fels": 0,
@@ -905,7 +905,7 @@
      "name": "Grat auf dem Twins Tower",
      "lat": 52.22679,
      "lon": -117.43727,
-     "z": 3419,
+     "z": 3600,
      "genau": "geschätzt"
     },
     {
@@ -984,7 +984,7 @@
     {
      "name": "Steile vereiste Scharte",
      "von_z": 3259,
-     "bis_z": 3419,
+     "bis_z": 3600,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 6,
      "eis": 3,
@@ -999,7 +999,7 @@
     },
     {
      "name": "Gratübergang zum Gipfel",
-     "von_z": 3419,
+     "von_z": 3600,
      "bis_z": 3730,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1024,7 +1024,185 @@
     "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/",
     "https://gripped.com/?p=28664"
    ],
-   "offen": "17. und 18. Juli 1965. Zweite Begehung laut Gripped durch Ian Welsted und Brandon Pullan (Jahr uneinheitlich, 2012 oder 2014). Alik Berg und Ian Welsted stiegen 2019 den ganzen Nordgrat samt Vorgipfel, diese Verlängerung ist noch nicht einzeln eingetragen. Linie dem Grat im Höhenraster nachgezogen.",
+   "offen": "17. und 18. Juli 1965. Zweite Begehung laut Gripped durch Ian Welsted und Brandon Pullan (Jahr uneinheitlich, 2012 oder 2014). Linie dem Grat im Höhenraster nachgezogen.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NORTH_TWIN_PEAK_GANZER_NORDGRAT",
+   "name": "Ganzer Nordgrat über Son of Twin und Twins Tower",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": "Alik Berg, Ian Welsted",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "V 5.7, 1300 m und mehr",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schieferhang am Nordende des Grats",
+     "lat": 52.2405,
+     "lon": -117.468,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Türme am unteren Grat",
+     "lat": 52.2375,
+     "lon": -117.463,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Son of Twin",
+     "lat": 52.2315,
+     "lon": -117.449,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Son of Twin und Twins Tower",
+     "lat": 52.2295,
+     "lon": -117.444,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf dem Twins Tower",
+     "lat": 52.22679,
+     "lon": -117.43727,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen North Twin und Twins Tower",
+     "lat": 52.2252,
+     "lon": -117.4357,
+     "z": 3541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat, Türme westlich im Geröll umgangen",
+     "von_z": 2400,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/"
+    },
+    {
+     "name": "Nordwestgrat des Son of Twin mit Rissen",
+     "von_z": 2650,
+     "bis_z": 3260,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/"
+    },
+    {
+     "name": "Etwa sechsmal abseilen in den Sattel",
+     "von_z": 3260,
+     "bis_z": 3120,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/"
+    },
+    {
+     "name": "Eisrinne abseilen, Bänder und Blöcke, Quergang über der Nordwand",
+     "von_z": 3120,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/"
+    },
+    {
+     "name": "Südgrat hinab in den Schneesattel",
+     "von_z": 3600,
+     "bis_z": 3541,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/"
+    },
+    {
+     "name": "Firn zum North Twin",
+     "von_z": 3541,
+     "bis_z": 3730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Welsted Berg 2019 North Twin Son of Twin full north ridge five days",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/ (ganzer Nordgrat 2019)",
+    "Seite geöffnet https://gripped.com/?p=32044 (ganzer Nordgrat 2019)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-twin-full-north-ridge/",
+    "https://gripped.com/?p=32044"
+   ],
+   "offen": "26. bis 30. August 2019, fünf Tage mit An- und Abmarsch. Es geht zweimal ein Stück runter (in den Sattel und hinter dem Twins Tower). Punkte geschätzt, das Höhenraster ist an diesem Grat grob. Ein Teil läuft auf der Abrons-Route.",
    "jahr_genau": "belegt"
   },
   {
