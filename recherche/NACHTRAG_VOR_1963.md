@@ -94,7 +94,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Mont Blanc de Cheilon, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON.json`
   - Ostgrat (Überschreitung vom Col de la Serpentine) (`ROUTE_MONT_BLANC_DE_CHEILON_EAST_RIDGE`)
   - Nordwand (`ROUTE_MONT_BLANC_DE_CHEILON_NORTH_FACE`)
-- [ ] Rimpfischhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN.json`
+- [x] Rimpfischhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN.json`
   - Nordgrat vom Allalinpass (mit Grand Gendarme) (`ROUTE_RIMPFISCHHORN_NORTH_RIDGE_ALLALINPASS_TRAVERSE`)
   - Westflanke (Normalweg) von der Britanniahütte über den Allalinpass (`MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE`)
 - [ ] Pigne d'Arolla, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PIGNE_D_AROLLA.json`

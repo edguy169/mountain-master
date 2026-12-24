@@ -206,8 +206,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS (saas-fee.ch), IV am Gendarm (SummitPost)",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -300,16 +300,19 @@
     "https://www.summitpost.org/mountain/rock/150763/rimpfischhorn.html",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-taeschhuette-via-the-west-flank-966",
     "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/rimpfischhorn",
-    "https://summitpost.org/rimpfischw-nge-w-sw-ridge/156876"
+    "https://summitpost.org/rimpfischw-nge-w-sw-ridge/156876",
+    "https://www.sac-cas.ch/de/die-alpen/ambros-supersaxo-4904/"
    ],
-   "offen": "Nordgrat vom Allalinpass (SummitPost: Grand Gendarme etwa 4108 m, etwa 50 m hoch, rechts (Ostseite) umgehbar, manchmal vereist, oder direkt an der Westseite in gutem Fels IV; etwa 3 h vom Gipfel zum Allalinpass einschließlich Gendarm; SAC: der eindrucksvolle Nordgrat sei viel schwieriger als der Normalweg; saas-fee.ch: Nordgrat, im Abstieg zum Allalinpass, ZS). Der Zustieg zum Pass ist derselbe wie beim Normalweg von der Britanniahütte oder der Täschhütte. Wer den Nordgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher leer (die Platzhalterliste nennt 1895 mit anderem Namen). Eine SummitPost-Trefferzeile nannte für ein Gratstück 5 h, AD, III/IV, ohne klare Zuordnung zum Nordgrat; sie ist hier nicht verwendet. Die Gesamtschwierigkeit ist als Grad IV an der Schlüsselstelle belegt. Allalinpass 3564 m (siehe Normalweg), Fuß des Gendarms (4058 m) aus der Gendarmenhöhe von 50 m abgeleitet, Lagen geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordgrat vom Allalinpass (SummitPost: Grand Gendarme etwa 4108 m, etwa 50 m hoch, rechts (Ostseite) umgehbar, manchmal vereist, oder direkt an der Westseite in gutem Fels IV; etwa 3 h vom Gipfel zum Allalinpass einschließlich Gendarm; SAC: der eindrucksvolle Nordgrat sei viel schwieriger als der Normalweg; saas-fee.ch: Nordgrat, im Abstieg zum Allalinpass, ZS). Der Zustieg zum Pass ist derselbe wie beim Normalweg von der Britanniahütte oder der Täschhütte. Wer den Nordgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher leer (die Platzhalterliste nennt 1895 mit anderem Namen). Eine SummitPost-Trefferzeile nannte für ein Gratstück 5 h, AD, III/IV, ohne klare Zuordnung zum Nordgrat; sie ist hier nicht verwendet. Die Gesamtschwierigkeit ist als Grad IV an der Schlüsselstelle belegt. Allalinpass 3564 m (siehe Normalweg), Fuß des Gendarms (4058 m) aus der Gendarmenhöhe von 50 m abgeleitet, Lagen geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil Ambros Supersaxo mit H. S. King das Rimpfischhorn in den 1880er Jahren über den Nordgrat vom Allalinpass erreichte (SAC Die Alpen, der Aufsatz nennt je nach Stelle 1880 oder 1883). Ob das die erste Begehung war, bleibt offen.",
    "gesucht": [
     "Rimpfischhorn 4199 Südwestgrat Täschhütte Erstbesteigung 1859 Nordgrat Allalinpass Rimpfischwänge Schwierigkeit",
     "Berghaus Fluhalp 2616 Zermatt coordinates latitude longitude Rimpfischhorn Rimpfischwänge approach",
     "Abruf https://summitpost.org/mountain/150763",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-taeschhuette-via-the-west-flank-966"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-taeschhuette-via-the-west-flank-966",
+    "Rimpfischhorn Nordgrat erstmals begangen Grosser Gendarm erste Besteigung first ascent north ridge Allalinpass",
+    "Ambros Supersaxo King Rimpfischhorn Nordgrat Allalinpass erste Begehung"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_RIMPFISCHHORN_WESTFLANKE_BRITANNIAHUETTE",
@@ -318,8 +321,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD, I (SAC), PD+ (SummitPost)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -465,16 +468,18 @@
     "https://www.summitpost.org/mountain/rock/150763/rimpfischhorn.html",
     "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-britanniahuette-via-the-west-flank-965",
     "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/rimpfischhorn",
-    "https://EN.wikipedia.com/wiki/Rimpfischhorn"
+    "https://EN.wikipedia.com/wiki/Rimpfischhorn",
+    "https://www.summitpost.org/rimpfischhorn/150763"
    ],
-   "offen": "Westflanke (Normalweg) von der Britanniahütte (SummitPost: PD+, 1170 m Aufstieg, etwa 5 h; SAC: PD, I, 6 bis 7 h, 1270 m, über den Allalingletscher und den Allalinpass, dann Mellichgletscher und Rimpfischsattel, auf dem Weg ein Felsrücken bei 3103 m; Bergwelten: Aufstieg am Mellichgletscher unter der NW- und W-Wand, zwei markante Rippen vom Nordgrat werden umgangen; Wikipedia: leichteste Route Allalingletscher und Nordwestgrat, PD, Schneetour; saas-fee.ch: Westseite WS). Von der Täschhütte läuft derselbe Weg (SAC: PD, I, 6 bis 7 h, 1500 m, über den Alphubelgletscher zum Rimpfischsattel; SummitPost: nach rechts vor dem Allalinpass, etwa 6 h), diese Variante ist hier nicht gesondert aufgenommen. Der Weg geht zuerst von der Hütte zum Hohlaubgletscher runter (3027 auf 2950 m). Der Allalinpass steht auf einer SummitPost-Seite mit 3564 m (Allalinhorn-Seite) und auf der Rimpfischhorn-Seite mit 3789 m, das ist die Höhe des Adlerpasses; hier gilt 3564 m. Wer diesen Anstieg zuerst begangen hat, steht nirgends, deshalb Jahr und Begeher leer. Neu gefunden, nicht in der ID-Liste, als Beleg für den leichtesten Weg. Britanniahütte 3027 m (SAC), Lage 46.06007 / 7.93507 (refuges.info, Luftbild). Lage von Allalinpass, P. 3662 und Nebengipfel sowie die Höhe 3650 m, 4000 m und 4150 m sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Westflanke (Normalweg) von der Britanniahütte (SummitPost: PD+, 1170 m Aufstieg, etwa 5 h; SAC: PD, I, 6 bis 7 h, 1270 m, über den Allalingletscher und den Allalinpass, dann Mellichgletscher und Rimpfischsattel, auf dem Weg ein Felsrücken bei 3103 m; Bergwelten: Aufstieg am Mellichgletscher unter der NW- und W-Wand, zwei markante Rippen vom Nordgrat werden umgangen; Wikipedia: leichteste Route Allalingletscher und Nordwestgrat, PD, Schneetour; saas-fee.ch: Westseite WS). Von der Täschhütte läuft derselbe Weg (SAC: PD, I, 6 bis 7 h, 1500 m, über den Alphubelgletscher zum Rimpfischsattel; SummitPost: nach rechts vor dem Allalinpass, etwa 6 h), diese Variante ist hier nicht gesondert aufgenommen. Der Weg geht zuerst von der Hütte zum Hohlaubgletscher runter (3027 auf 2950 m). Der Allalinpass steht auf einer SummitPost-Seite mit 3564 m (Allalinhorn-Seite) und auf der Rimpfischhorn-Seite mit 3789 m, das ist die Höhe des Adlerpasses; hier gilt 3564 m. Wer diesen Anstieg zuerst begangen hat, steht nirgends, deshalb Jahr und Begeher leer. Neu gefunden, nicht in der ID-Liste, als Beleg für den leichtesten Weg. Britanniahütte 3027 m (SAC), Lage 46.06007 / 7.93507 (refuges.info, Luftbild). Lage von Allalinpass, P. 3662 und Nebengipfel sowie die Höhe 3650 m, 4000 m und 4150 m sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil dies der Normalweg von der Saaser Seite ist und der Gipfel seit 1859 viel bestiegen wird. Wer genau diesen Anstieg zuerst ging, bleibt offen.",
    "gesucht": [
     "Rimpfischhorn 4199 Südwestgrat Täschhütte Erstbesteigung 1859 Nordgrat Allalinpass Rimpfischwänge Schwierigkeit",
     "Berghaus Fluhalp 2616 Zermatt coordinates latitude longitude Rimpfischhorn Rimpfischwänge approach",
     "Abruf https://summitpost.org/mountain/150763",
-    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-britanniahuette-via-the-west-flank-965"
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rimpfischhorn-7752/alpinism/from-the-britanniahuette-via-the-west-flank-965",
+    "Rimpfischhorn first ascent 1859 Stephen Liveing route west side from Zermatt Fluhalp Rimpfischwänge account"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_RIMPFISCHHORN_LEICHTESTER_WEG",
