@@ -344,7 +344,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 169.1 Verdon Gorge (1 Ziele, 8 Einträge)
 
-- [ ] Escalès Wall, 8, `recherche/massiv_135/OBJ_EUROPE_OUTSIDE_ALPS_VERDON_GORGE_ESCALES_WALL.json`
+- [x] Escalès Wall, 8, `recherche/massiv_135/OBJ_EUROPE_OUTSIDE_ALPS_VERDON_GORGE_ESCALES_WALL.json`
 
 ### Stück 89.1 Jotunheimen (2 Ziele, 9 Einträge)
 

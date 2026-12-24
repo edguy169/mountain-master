@@ -1,0 +1,1126 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_VERDON_GORGE_ESCALES_WALL",
+ "name": "Escalès Wall",
+ "hoehe": 1030,
+ "lat": 43.77521,
+ "lon": 6.38396,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Kalk (Jurakalk)",
+   "fest": "fest",
+   "quelle": "https://de.wikipedia.org/wiki/Klettergebiet_Verdonschlucht"
+  }
+ ],
+ "orte": [
+  {
+   "art": "ort",
+   "name": "La Palud-sur-Verdon",
+   "lat": 43.77969,
+   "lon": 6.34139,
+   "z": 917,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Belvédère de la Carelle",
+   "lat": 43.77521,
+   "lon": 6.38396,
+   "z": 1030,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Belvédère de l'Escalès",
+   "lat": 43.77135,
+   "lon": 6.37669,
+   "z": 1110,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Jardin des Écureuils",
+   "lat": 43.7768,
+   "lon": 6.3874,
+   "z": 860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.escalade-montagne.fr/ula-gorges-du-verdon/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ESCALES_WALL_LA_DEMANDE",
+   "name": "La Demande",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Joël Coqueugniot, François Guillot",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Gerissener Pfeiler am Wandfuß",
+     "lat": 43.7766,
+     "lon": 6.3872,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Ausstiegskamine",
+     "lat": 43.7762,
+     "lon": 6.3862,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Rand",
+     "lat": 43.77585,
+     "lon": 6.3854,
+     "z": 1020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen und Riss, Längen 1 bis 3",
+     "von_z": 700,
+     "bis_z": 780,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/la-demande/"
+    },
+    {
+     "name": "Riss, Pfeiler und Quergang, Längen 4 bis 6",
+     "von_z": 780,
+     "bis_z": 860,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/la-demande/"
+    },
+    {
+     "name": "Breiter Riss und Verschneidung, Längen 7 bis 9",
+     "von_z": 860,
+     "bis_z": 940,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/la-demande/"
+    },
+    {
+     "name": "Ausstiegskamine, Längen 10 bis 12",
+     "von_z": 940,
+     "bis_z": 1020,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/la-demande/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/la-demande/",
+    "https://www.mountainproject.com/route/116076957/la-demande",
+    "https://www.ukclimbing.com/logbook/crags/barre_de_lescales_verdon-20119/la_demande-41017"
+   ],
+   "gesucht": [
+    "La Demande Verdon Escalès voie topo longueurs cheminées 6a première ascension 1968 Joël Coqueugniot",
+    "Arrampicata Verdon La Demande via dei camini relazione tiri Coqueugniot Guillot attacco cengia",
+    "La Demande Verdon climbing chimneys rim to river pitch description Coqueugniot Guillot trad restripped 2022"
+   ],
+   "offen": "Erste Route vom Fluss bis zum Rand, 12 Längen, rund 300 bis 330 m. Seit 2022 fast ohne feste Haken. Höhen und Lage der Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_ULA",
+   "name": "ULA",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernard Bouscasse, Marius Coquillat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (auch 6c genannt)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Breite Leiste am Wandfuß",
+     "lat": 43.77668,
+     "lon": 6.38735,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des großen Risses",
+     "lat": 43.77645,
+     "lon": 6.3868,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Plateau",
+     "lat": 43.7761,
+     "lon": 6.38575,
+     "z": 1020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei Einstiegslängen",
+     "von_z": 720,
+     "bis_z": 800,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=47672"
+    },
+    {
+     "name": "Steiler Riss mit zwei kleinen Überhängen",
+     "von_z": 800,
+     "bis_z": 880,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.escalade-montagne.fr/ula-gorges-du-verdon/"
+    },
+    {
+     "name": "Schlüssellänge und breiter Riss",
+     "von_z": 880,
+     "bis_z": 950,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.escalade-montagne.fr/ula-gorges-du-verdon/"
+    },
+    {
+     "name": "Letzte Längen mit Platte, Überhang und Verschneidung",
+     "von_z": 950,
+     "bis_z": 1020,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.escalade-montagne.fr/ula-gorges-du-verdon/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.escalade-montagne.fr/ula-gorges-du-verdon/",
+    "https://www.mountainproject.com/route/116076971/la-ula",
+    "https://www.montagna.tv/?p=201316",
+    "https://www.ukclimbing.com/logbook/c.php?i=47672"
+   ],
+   "gesucht": [
+    "Ula Verdon Escalès voie longueurs fissure topo ouverture",
+    "ULA Verdon climbing route 1972 first ascent crack Guillot pitches",
+    "voie ULA Verdon fissure première 1970 Perrier Héraud Guillot histoire Escalès"
+   ],
+   "offen": "Rund 300 m, davon etwa 220 m durchgehender Riss. Zustieg durch Abseilen über die Dalles Grises und den Jardin des Écureuils. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_LUNA_BONG",
+   "name": "Luna Bong",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Guy Héran, M. Coquillat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c (6a+ zwingend)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter den Abseilstellen",
+     "lat": 43.77895,
+     "lon": 6.38945,
+     "z": 830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 43.77892,
+     "lon": 6.3892,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsdach am Rand",
+     "lat": 43.77885,
+     "lon": 6.3889,
+     "z": 975,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss, direkter Einstieg",
+     "von_z": 830,
+     "bis_z": 870,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=228416"
+    },
+    {
+     "name": "Rinne mit Rissen entlang der Abseillinie",
+     "von_z": 870,
+     "bis_z": 955,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/barre_de_lescales_verdon-20119/luna_bong-50937"
+    },
+    {
+     "name": "Dach am Ausstieg",
+     "von_z": 955,
+     "bis_z": 975,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=228416"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/barre_de_lescales_verdon-20119/luna_bong-50937",
+    "https://www.gulliver.it/?p=228416",
+    "https://de.wikipedia.org/wiki/Klettergebiet_Verdonschlucht"
+   ],
+   "gesucht": [
+    "Luna Bong Verdon paroi de l'Escalès voie topo première ascension",
+    "Verdon Luna Bong via longueurs 6b cheminée 1970 Perrier ouverture",
+    "Luna Bong Verdon rockfax pitches climbing route Escales",
+    "\"Luna Bong\" Verdon histoire ouverture 1970 première ascension par qui"
+   ],
+   "offen": "Rund 150 m, 6 Längen. Zustieg durch Abseilen. Bei Nestschutz sind die Abseilstellen gesperrt. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_PILIER_DES_ECUREUILS",
+   "name": "Pilier des Écureuils",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "jahr_genau": "belegt",
+   "erstbegeher": "François Guillot, Joël Coqueugniot",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers",
+     "lat": 43.77712,
+     "lon": 6.38795,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jardin des Écureuils",
+     "lat": 43.7769,
+     "lon": 6.3875,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegscouloir",
+     "lat": 43.77662,
+     "lon": 6.38685,
+     "z": 990,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei Längen bis zum Jardin, steiler Riss",
+     "von_z": 720,
+     "bis_z": 850,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/pilier-des-ecureuils/"
+    },
+    {
+     "name": "Kamin und Löcher, Längen 4 und 5",
+     "von_z": 850,
+     "bis_z": 925,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/pilier-des-ecureuils/"
+    },
+    {
+     "name": "Verschneidung und Kamin, Längen 6 und 7",
+     "von_z": 925,
+     "bis_z": 990,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/pilier-des-ecureuils/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/pilier-des-ecureuils/",
+    "https://people.csail.mit.edu/ercosman/verdon/6.htm",
+    "https://www.gulliver.it/?p=247583"
+   ],
+   "gesucht": [
+    "Pilier des Écureuils Verdon Escalès voie topo ED longueurs ouverture 1972",
+    "Pilier des Ecureuils Verdon first ascent 1970s chimney route description pitches",
+    "Verdon Pilier des écureuils Guillot Coqueugniot première histoire cheminée Jardin des écureuils"
+   ],
+   "offen": "Rund 270 m, 7 Längen. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_LES_BARJOTS",
+   "name": "Les Barjots",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Guy Abert, B. Gorgeon, J. Keller, Pierre Louis, Serge Mendolla",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c+ (oder 6b und A1), ED-",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Riss oberhalb des Jardin des Écureuils",
+     "lat": 43.77672,
+     "lon": 6.38728,
+     "z": 870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Dach",
+     "lat": 43.7766,
+     "lon": 6.3871,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Grat der Wand",
+     "lat": 43.7764,
+     "lon": 6.3867,
+     "z": 1030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, sehr breiter Riss",
+     "von_z": 870,
+     "bis_z": 920,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-barjots/"
+    },
+    {
+     "name": "Kamin und Riss bis unter das Dach",
+     "von_z": 920,
+     "bis_z": 970,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-barjots/"
+    },
+    {
+     "name": "Schwere Länge am Dach",
+     "von_z": 970,
+     "bis_z": 990,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-barjots/"
+    },
+    {
+     "name": "Schräger Kamin und Ausstiegskamin",
+     "von_z": 990,
+     "bis_z": 1030,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-barjots/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-barjots/",
+    "https://abert-guy.over-blog.com/2022/01/escales-voie-des-barjots.html",
+    "https://www.ukclimbing.com/logbook/crags/barre_de_lescales_verdon-20119/les_barjots-303945",
+    "https://www.camptocamp.org/waypoints/107702/fr/gorges-du-verdon"
+   ],
+   "gesucht": [
+    "Les Barjots Verdon Escalès voie topo dièdre première ascension",
+    "\"Les Barjots\" voie Verdon Escalès 1974 topo longueurs ouvreurs",
+    "Barjots climbing route Verdon Escales pitches chimney first ascent",
+    "Verdon \"les Barjots\" escalade grande voie La Palud 7a longueurs"
+   ],
+   "offen": "Berühmter breiter Riss über dem Jardin des Écureuils, 160 bis 180 m. Erste Länge am 9. Juni 1974, Rest am Tag danach. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_PICHENIBULE",
+   "name": "Pichenibule",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jacques Perrier, A. Bultel, J. Ginat, P. Grenier, S. Troussier, J.P. Moron, P. Martinez",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b+ (oder 6c+ und A0)",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Pfeiler am rechten Ende der Leiste",
+     "lat": 43.77655,
+     "lon": 6.38755,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jardin des Écureuils, rechter Teil",
+     "lat": 43.77645,
+     "lon": 6.387,
+     "z": 850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Bombé",
+     "lat": 43.77565,
+     "lon": 6.3848,
+     "z": 965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg neben der Carelle",
+     "lat": 43.77535,
+     "lon": 6.38425,
+     "z": 1030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei untere Längen bis zum Jardin",
+     "von_z": 720,
+     "bis_z": 850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=247583"
+    },
+    {
+     "name": "Quergang nach links und Platten",
+     "von_z": 850,
+     "bis_z": 915,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=247583"
+    },
+    {
+     "name": "Schwere Länge und zweiter Quergang",
+     "von_z": 915,
+     "bis_z": 965,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=247583"
+    },
+    {
+     "name": "Der Bombé, glatter Wulst",
+     "von_z": 965,
+     "bis_z": 990,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/pichenibule-gorges-du-verdon.html"
+    },
+    {
+     "name": "Lange Ausstiegsplatte",
+     "von_z": 990,
+     "bis_z": 1030,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=247583"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/pichenibule-gorges-du-verdon.html",
+    "https://www.gulliver.it/?p=247583",
+    "https://www.ukclimbing.com/logbook/c.php?i=54946",
+    "https://de.wikipedia.org/wiki/Klettergebiet_Verdonschlucht"
+   ],
+   "gesucht": [
+    "Pichenibule Verdon voie dalle grise bombé topo 1977 Troussier",
+    "Pichenibule Verdon climbing route bombé 7b first ascent Perrier pitches",
+    "Verdon Pichenibule relazione tiri Jardin des Ecureuils placche Belvedere de la Carelle uscita"
+   ],
+   "offen": "Rund 320 m. Erste freie Begehung 1980 durch Patrick Berhault. Zustieg durch Abseilen über die Dalles Grises. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_SURVEILLER_ET_PUNIR",
+   "name": "Surveiller et Punir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Marc Troussier",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a+",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Stand am unteren Ende der Abseilfahrt",
+     "lat": 43.7756,
+     "lon": 6.385,
+     "z": 910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tropflochwand",
+     "lat": 43.77545,
+     "lon": 6.3847,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Rand",
+     "lat": 43.7753,
+     "lon": 6.38445,
+     "z": 1030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zwei erste Längen",
+     "von_z": 910,
+     "bis_z": 970,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/surveiller-et-punir-verdon/"
+    },
+    {
+     "name": "Wand mit Tropflöchern",
+     "von_z": 970,
+     "bis_z": 1000,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/surveiller-et-punir-gorges-du-verdon.html"
+    },
+    {
+     "name": "Ausstiegslänge",
+     "von_z": 1000,
+     "bis_z": 1030,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/surveiller-et-punir-verdon/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/surveiller-et-punir-gorges-du-verdon.html",
+    "https://www.bergsteigen.com/touren/klettern/surveiller-et-punir-verdon/",
+    "https://www.ukclimbing.com/articles/page.php?id=2076"
+   ],
+   "gesucht": [
+    "Surveiller et punir Verdon Escalès voie topo ouverture longueurs",
+    "Surveiller et Punir Verdon Troussier 1981 longueurs gouttes d'eau calanques rappel belvédère",
+    "Surveiller et Punir Verdon relazione L1 L2 L3 L4 calate muro a gocce"
+   ],
+   "offen": "Rund 120 m, 4 Längen, Südost. Start nach Abseilen vom Rand. Lage und Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_ESCALES_WALL_L_ANGE_EN_DECOMPOSITION",
+   "name": "L'Ange en Décomposition",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Philippe Maclé",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Sporns Fenrir",
+     "lat": 43.7756,
+     "lon": 6.38435,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Sporns",
+     "lat": 43.77548,
+     "lon": 6.38425,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg beim Belvédère",
+     "lat": 43.7753,
+     "lon": 6.3841,
+     "z": 1030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge am Sporn",
+     "von_z": 930,
+     "bis_z": 965,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=2076"
+    },
+    {
+     "name": "Sehr ausgesetzte Kante",
+     "von_z": 965,
+     "bis_z": 1000,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/routes/l-ange-en-decomposition-gorges-du-verdon.html"
+    },
+    {
+     "name": "Letzte Länge",
+     "von_z": 1000,
+     "bis_z": 1030,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=2076"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://planetmountain.com/en/routes/l-ange-en-decomposition-gorges-du-verdon.html",
+    "https://www.ukclimbing.com/articles/page.php?id=2076"
+   ],
+   "gesucht": [
+    "L'Ange en décomposition Verdon voie Escalès ouverture topo longueurs",
+    "L'Ange en Décomposition Verdon Philippe Maclé 1982 proue Fenrir 7a longueurs",
+    "Ange en Decomposition Verdon climbing 3 pitches arete exposed Fenrir abseil approach"
+   ],
+   "offen": "Rund 100 m, 3 Längen am Bug des Fenrir, sehr ausgesetzt. Start nach Abseilen. Lage und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ESCALES_WALL_LEICHTESTER_WEG",
+   "name": "Chlorochose (leichteste belegte Route, Dalles Grises)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5c+, D+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg in den Dalles Grises",
+     "lat": 43.77605,
+     "lon": 6.38625,
+     "z": 870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der grauen Platten",
+     "lat": 43.7759,
+     "lon": 6.38585,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Rand",
+     "lat": 43.77575,
+     "lon": 6.3854,
+     "z": 1025,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere graue Platten",
+     "von_z": 870,
+     "bis_z": 950,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-dalles-grises/"
+    },
+    {
+     "name": "Obere graue Platten",
+     "von_z": 950,
+     "bis_z": 1025,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-dalles-grises/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/les-dalles-grises/"
+   ],
+   "gesucht": [],
+   "offen": "Rund 160 m, gilt als die zugänglichste Route im Sektor. Jahr und Erstbegeher nicht gefunden. Verlauf nur geschätzt."
+  },
+  {
+   "id": "MM_NEU_ESCALES_WALL_ABSTIEG",
+   "name": "Rückweg vom Rand zum Belvédère de la Carelle",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Ausstieg La Demande",
+     "lat": 43.77585,
+     "lon": 6.3854,
+     "z": 1020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg am Wandrand",
+     "lat": 43.77555,
+     "lon": 6.3847,
+     "z": 1025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belvédère de la Carelle",
+     "lat": 43.77521,
+     "lon": 6.38396,
+     "z": 1030,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg am Rand entlang",
+     "von_z": 1020,
+     "bis_z": 1030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/barre_de_lescales_verdon-20119/la_demande-41017"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/barre_de_lescales_verdon-20119/la_demande-41017",
+    "https://verticalpirate-escalade.com/topos-escalade/france/le-verdon/lescales/la-demande/"
+   ],
+   "gesucht": [],
+   "offen": "Nach dem Ausstieg etwa fünf Minuten zu Fuß. Hinunter in die Schlucht kommt man durch Abseilen (Dalles Grises).",
+   "verlauf": "gelaende"
+  }
+ ]
+}
