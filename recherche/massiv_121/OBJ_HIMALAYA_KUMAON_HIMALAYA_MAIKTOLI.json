@@ -1,0 +1,706 @@
+{
+ "ziel": "OBJ_HIMALAYA_KUMAON_HIMALAYA_MAIKTOLI",
+ "name": "Maiktoli",
+ "hoehe": 6803,
+ "lat": 30.27333,
+ "lon": 79.87167,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Maiktoli",
+   "lat": 30.27135,
+   "lon": 79.87183,
+   "z": 6803,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Maiktoli"
+  },
+  {
+   "art": "lager",
+   "name": "Lager in der Nordwand 1934",
+   "lat": 30.27778,
+   "lon": 79.88085,
+   "z": 6080,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Hochlager",
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MAIKTOLI_HISTORIC_FIRST_ASCENT_ROUTE",
+   "name": "Nordwand aus dem Heiligtum, Erstbesteigung 1934",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "erstbegeher": "Eric Shipton, Ang Tharkay, Kusang Namgir, 12. September 1934",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; schlechter Schnee",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Maiktoli-Arm des Südlichen Rishi-Gletschers",
+     "lat": 30.30694,
+     "lon": 79.90835,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 30.28,
+     "lon": 79.89057,
+     "z": 5710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager in der Nordwand",
+     "lat": 30.27778,
+     "lon": 79.88085,
+     "z": 6080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Maiktoli",
+     "lat": 30.27135,
+     "lon": 79.87183,
+     "z": 6803,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4900,
+     "bis_z": 5710,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Untere Nordseite",
+     "von_z": 5710,
+     "bis_z": 6080,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf"
+    },
+    {
+     "name": "Von etwa 6100 m zum Gipfel",
+     "von_z": 6080,
+     "bis_z": 6803,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf",
+    "https://en.wikipedia.org/wiki/Maiktoli",
+    "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/"
+   ],
+   "offen": "Belegt sind Datum, Teilnehmer und ein Lager bei etwa 20000 Fuß in der Nordwand. Die Linie darüber ist nicht beschrieben. Damals hieß der Berg auf der Karte Ost-Trisul.",
+   "gesucht": [
+    "Maiktoli 6803 first ascent 1961 Gurdial Singh route; later new routes south face Maiktoli",
+    "AJ47 1935 Shipton Nanda Devi Basin Maiktoli ascent 1934 north side ridge Angtharkay Kusang peak climbed",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_1935_files/AJ47%201935%2058-75%20Shipton%20Nanda%20Devi.pdf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MAIKTOLI_NORTH_RIDGE",
+   "name": "Nordseite über den Maiktoli-Gletscherbruch (1961)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Gurdial Singh, Hari Dang, John Dias, K. N. Thadani, N. Sharma, Suman Dubey, Kalden, Nima, Lhakpa, 21. Juni 1961",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "leicht (laut Bericht); Gletscherbruch, weicher Schnee, steiler Schlussgrat",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Maiktoli-Arm des Südlichen Rishi-Gletschers",
+     "lat": 30.30694,
+     "lon": 79.90835,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Bruch",
+     "lat": 30.28,
+     "lon": 79.89057,
+     "z": 5710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe",
+     "lat": 30.275,
+     "lon": 79.87696,
+     "z": 6456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat",
+     "lat": 30.27333,
+     "lon": 79.87391,
+     "z": 6610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Maiktoli",
+     "lat": 30.27135,
+     "lon": 79.87183,
+     "z": 6803,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Maiktoli-Gletscherbruch",
+     "von_z": 4900,
+     "bis_z": 5710,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/"
+    },
+    {
+     "name": "Über die Mittelrippe und weiche Schneehänge",
+     "von_z": 5710,
+     "bis_z": 6456,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    },
+    {
+     "name": "Flachere Hänge",
+     "von_z": 6456,
+     "bis_z": 6610,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    },
+    {
+     "name": "Steiler Schlussgrat zum schmalen Gipfel",
+     "von_z": 6610,
+     "bis_z": 6803,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/",
+    "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/",
+    "https://en.wikipedia.org/wiki/Maiktoli"
+   ],
+   "offen": "Im alten Stand Nordgrat genannt. Beschrieben ist der Weg über Gletscherflanke und Schlussgrat. Der Himalayan Journal nennt den Zustiegsgletscher anders (Sundergunga), dem AAJ nach liegt er auf der Nordseite.",
+   "gesucht": [
+    "Maiktoli 6803 first ascent 1961 Gurdial Singh route; later new routes south face Maiktoli",
+    "Three Mountains and Nanda Devi 1961 Hari Dang Devistan summit ridge camp Maiktoli climbed ridge glacier June",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/",
+    "Abruf https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MAIKTOLI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordseite aus dem Heiligtum",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Gurdial Singh, Hari Dang, John Dias, K. N. Thadani, N. Sharma, Suman Dubey, Kalden, Nima, Lhakpa, 21. Juni 1961",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "leicht (laut Bericht); Gletscherbruch, weicher Schnee, steiler Schlussgrat",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Maiktoli-Arm des Südlichen Rishi-Gletschers",
+     "lat": 30.30694,
+     "lon": 79.90835,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Bruch",
+     "lat": 30.28,
+     "lon": 79.89057,
+     "z": 5710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe",
+     "lat": 30.275,
+     "lon": 79.87696,
+     "z": 6456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat",
+     "lat": 30.27333,
+     "lon": 79.87391,
+     "z": 6610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Maiktoli",
+     "lat": 30.27135,
+     "lon": 79.87183,
+     "z": 6803,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Maiktoli-Gletscherbruch",
+     "von_z": 4900,
+     "bis_z": 5710,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/"
+    },
+    {
+     "name": "Über die Mittelrippe und weiche Schneehänge",
+     "von_z": 5710,
+     "bis_z": 6456,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    },
+    {
+     "name": "Flachere Hänge",
+     "von_z": 6456,
+     "bis_z": 6610,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    },
+    {
+     "name": "Steiler Schlussgrat zum schmalen Gipfel",
+     "von_z": 6610,
+     "bis_z": 6803,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/",
+    "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/",
+    "https://en.wikipedia.org/wiki/Maiktoli"
+   ],
+   "offen": "Der Bericht von 1961 nennt den Berg leicht. Das Heiligtum ist heute gesperrt.",
+   "gesucht": [
+    "Maiktoli 6803 first ascent 1961 Gurdial Singh route; later new routes south face Maiktoli",
+    "Three Mountains and Nanda Devi 1961 Hari Dang Devistan summit ridge camp Maiktoli climbed ridge glacier June",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/",
+    "Abruf https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MAIKTOLI_NORTH_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MAIKTOLI_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Gurdial Singh, Hari Dang, John Dias, K. N. Thadani, N. Sharma, Suman Dubey, Kalden, Nima, Lhakpa, 21. Juni 1961",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "leicht (laut Bericht); Gletscherbruch, weicher Schnee, steiler Schlussgrat",
+   "grad_uiaa": "Eis bis 50 Grad (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Maiktoli-Arm des Südlichen Rishi-Gletschers",
+     "lat": 30.30694,
+     "lon": 79.90835,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Bruch",
+     "lat": 30.28,
+     "lon": 79.89057,
+     "z": 5710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelrippe",
+     "lat": 30.275,
+     "lon": 79.87696,
+     "z": 6456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat",
+     "lat": 30.27333,
+     "lon": 79.87391,
+     "z": 6610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Maiktoli",
+     "lat": 30.27135,
+     "lon": 79.87183,
+     "z": 6803,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Maiktoli-Gletscherbruch",
+     "von_z": 4900,
+     "bis_z": 5710,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/"
+    },
+    {
+     "name": "Über die Mittelrippe und weiche Schneehänge",
+     "von_z": 5710,
+     "bis_z": 6456,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    },
+    {
+     "name": "Flachere Hänge",
+     "von_z": 6456,
+     "bis_z": 6610,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    },
+    {
+     "name": "Steiler Schlussgrat zum schmalen Gipfel",
+     "von_z": 6610,
+     "bis_z": 6803,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/",
+    "https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/",
+    "https://en.wikipedia.org/wiki/Maiktoli"
+   ],
+   "offen": "Abstieg über die Aufstiegslinie, im Nebel schwer zu finden. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Maiktoli 6803 first ascent 1961 Gurdial Singh route; later new routes south face Maiktoli",
+    "Three Mountains and Nanda Devi 1961 Hari Dang Devistan summit ridge camp Maiktoli climbed ridge glacier June",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-attempt-on-nanda-devi-ascent-of-devistan-i-maiktoli-and-trisul-garhwal/",
+    "Abruf https://www.himalayanclub.org/hj/25/11/three-mountains-and-nanda-devi-1961/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MAIKTOLI_NORTH_RIDGE"
+  },
+  {
+   "id": "ROUTE_MAIKTOLI_SOUTH_RIDGE",
+   "name": "Südgrat über den Südostsporn (Japaner 1977)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": "Japanische Expedition unter Hitoshi Fukuriki; Nishimura und Yamaguchi 29. Mai, dann vier weitere",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Eis bis 55 Grad, Fels III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Sunderdhunga-Tal",
+     "lat": 30.21743,
+     "lon": 79.88922,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 30.22187,
+     "lon": 79.88394,
+     "z": 4320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 30.24611,
+     "lon": 79.88113,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.25361,
+     "lon": 79.87446,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 30.26194,
+     "lon": 79.87418,
+     "z": 6030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Maiktoli",
+     "lat": 30.27135,
+     "lon": 79.87183,
+     "z": 6803,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg aus dem Tal",
+     "von_z": 3780,
+     "bis_z": 4320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860401"
+    },
+    {
+     "name": "Aufstieg zum Sporn",
+     "von_z": 4320,
+     "bis_z": 5120,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860401"
+    },
+    {
+     "name": "Südostsporn",
+     "von_z": 5120,
+     "bis_z": 5320,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860401"
+    },
+    {
+     "name": "Steiler Grat",
+     "von_z": 5320,
+     "bis_z": 6030,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860401"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6030,
+     "bis_z": 6803,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860401"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197860401",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20271-281%20Kapadia%20India.pdf",
+    "https://americanalpineclub.org/publications/aaj/asia-india-kumaon-and-garhwal-maiktoli-ascent/",
+    "https://en.wikipedia.org/wiki/Maiktoli"
+   ],
+   "offen": "Im alten Stand 1970, richtig 1977. Lagerhöhen aus dem Bericht, Schwierigkeiten geschätzt. Indische Teams 1995 und 2008 gingen an dieser Südseite, 1995 laut AAJ mit Erfolg am 21. September, laut Alpine Journal ohne.",
+   "gesucht": [
+    "Maiktoli 6803 first ascent 1961 Gurdial Singh route; later new routes south face Maiktoli",
+    "Abruf https://publications.americanalpineclub.org/articles/12197860401",
+    "Abruf https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20271-281%20Kapadia%20India.pdf",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-kumaon-and-garhwal-maiktoli-ascent/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
