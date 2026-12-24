@@ -136,11 +136,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 100.1 Drakensberg, Champagne Castle (1 Ziele, 2 Einträge)
 
-- [ ] Champagne Castle (3377 m), 2, `recherche/massiv_90/OBJ_AFRICA_SOUTHERN_AFRICA_CHAMPAGNE_CASTLE.json`
+- [x] Champagne Castle (3377 m), 2, `recherche/massiv_90/OBJ_AFRICA_SOUTHERN_AFRICA_CHAMPAGNE_CASTLE.json`
 
 ### Stück 98.1 Drakensberg, Mont-aux-Sources (1 Ziele, 2 Einträge)
 
-- [ ] Mont-aux-Sources (3282 m), 2, `recherche/massiv_90/OBJ_AFRICA_SOUTHERN_AFRICA_MONT_AUX_SOURCES.json`
+- [x] Mont-aux-Sources (3282 m), 2, `recherche/massiv_90/OBJ_AFRICA_SOUTHERN_AFRICA_MONT_AUX_SOURCES.json`
 
 ### Stück 162.1 Wadi Rum (1 Ziele, 14 Einträge)
 

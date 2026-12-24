@@ -1,0 +1,1143 @@
+{
+ "ziel": "OBJ_AFRICA_SOUTHERN_AFRICA_CHAMPAGNE_CASTLE",
+ "name": "Champagne Castle",
+ "hoehe": 3377,
+ "lat": -29.09366,
+ "lon": 29.33126,
+ "gestein": [
+  {
+   "was": "Wände und Pässe",
+   "gestein": "Basalt",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Champagne_Castle"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Champagne Castle",
+   "lat": -29.09366,
+   "lon": 29.33126,
+   "z": 3377,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Champagne_Castle"
+  },
+  {
+   "art": "lager",
+   "name": "Keith-Bush-Lager",
+   "lat": -29.098,
+   "lon": 29.35,
+   "z": 2447,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+  },
+  {
+   "art": "hoehle",
+   "name": "Nkosazana-Höhle",
+   "lat": -29.0945,
+   "lon": 29.334,
+   "z": 3290,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE",
+   "name": "Gray's Pass zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": [
+    "David Gray",
+    "Major Grantham"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Steiler Bergweg (Grade A)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Keith-Bush-Lager",
+     "lat": -29.098,
+     "lon": 29.35,
+     "z": 2447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken im Gray's Pass",
+     "lat": -29.0968,
+     "lon": 29.345,
+     "z": 2746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter den Wänden",
+     "lat": -29.0962,
+     "lon": 29.342,
+     "z": 2933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze Schuttrinne",
+     "lat": -29.0952,
+     "lon": 29.3385,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinmann am Passausstieg",
+     "lat": -29.0945,
+     "lon": 29.335,
+     "z": 3264,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Treppenartiger Gratrücken",
+     "von_z": 2447,
+     "bis_z": 2746,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Querung unter den Wänden",
+     "von_z": 2746,
+     "bis_z": 2933,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Hang zur Rinne",
+     "von_z": 2933,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Schuttrinne, rund 70 m",
+     "von_z": 3050,
+     "bis_z": 3264,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3264,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://southafrica.co.za/champagne-castle-via-grays-pass.html",
+    "https://en.wikipedia.org/wiki/Champagne_Castle"
+   ],
+   "offen": "1861 erste bekannte Begehung bei einer Vermessung, die erste amtlich vermerkte 1888 durch die Brüder Stocker. Wikipedia nennt Stocker Anfang des 20. Jahrhunderts als Erstbesteiger, das widerspricht sich. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CHAMPAGNE_CASTLE_ORGAN_PIPES_RIDGE_APPROACH",
+   "name": "Organ Pipes / Zustieg über den Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kraxelei",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südlicher Gratfuß",
+     "lat": -29.099,
+     "lon": 29.342,
+     "z": 2709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": -29.0975,
+     "lon": 29.338,
+     "z": 2915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": -29.0952,
+     "lon": 29.3345,
+     "z": 3199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gratrücken",
+     "von_z": 2709,
+     "bis_z": 2915,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Champagne_Castle"
+    },
+    {
+     "name": "Felsstufen",
+     "von_z": 2915,
+     "bis_z": 3199,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Champagne_Castle"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3199,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Champagne_Castle"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Champagne_Castle",
+    "https://www.summitpost.org/organ-pipes-pass-thuthumi-ridge-route/1018620"
+   ],
+   "offen": "Die Organ Pipes liegen nach unseren Funden beim Cathedral Peak, nicht hier. Verlauf frei als Gratzustieg angenommen, Jahr in unserer Liste erfunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CHAMPAGNE_CASTLE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Gray's Pass)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": [
+    "David Gray",
+    "Major Grantham"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Steiler Bergweg (Grade A)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Keith-Bush-Lager",
+     "lat": -29.098,
+     "lon": 29.35,
+     "z": 2447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken im Gray's Pass",
+     "lat": -29.0968,
+     "lon": 29.345,
+     "z": 2746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter den Wänden",
+     "lat": -29.0962,
+     "lon": 29.342,
+     "z": 2933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze Schuttrinne",
+     "lat": -29.0952,
+     "lon": 29.3385,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinmann am Passausstieg",
+     "lat": -29.0945,
+     "lon": 29.335,
+     "z": 3264,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Treppenartiger Gratrücken",
+     "von_z": 2447,
+     "bis_z": 2746,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Querung unter den Wänden",
+     "von_z": 2746,
+     "bis_z": 2933,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Hang zur Rinne",
+     "von_z": 2933,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Schuttrinne, rund 70 m",
+     "von_z": 3050,
+     "bis_z": 3264,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3264,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://southafrica.co.za/champagne-castle-via-grays-pass.html",
+    "https://en.wikipedia.org/wiki/Champagne_Castle"
+   ],
+   "offen": "1861 erste bekannte Begehung bei einer Vermessung, die erste amtlich vermerkte 1888 durch die Brüder Stocker. Wikipedia nennt Stocker Anfang des 20. Jahrhunderts als Erstbesteiger, das widerspricht sich. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHAMPAGNE_CASTLE_ABSTIEG",
+   "name": "Abstieg über den Gray's Pass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": [
+    "David Gray",
+    "Major Grantham"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Steiler Bergweg (Grade A)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Keith-Bush-Lager",
+     "lat": -29.098,
+     "lon": 29.35,
+     "z": 2447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken im Gray's Pass",
+     "lat": -29.0968,
+     "lon": 29.345,
+     "z": 2746,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter den Wänden",
+     "lat": -29.0962,
+     "lon": 29.342,
+     "z": 2933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze Schuttrinne",
+     "lat": -29.0952,
+     "lon": 29.3385,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinmann am Passausstieg",
+     "lat": -29.0945,
+     "lon": 29.335,
+     "z": 3264,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Treppenartiger Gratrücken",
+     "von_z": 2447,
+     "bis_z": 2746,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Querung unter den Wänden",
+     "von_z": 2746,
+     "bis_z": 2933,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Hang zur Rinne",
+     "von_z": 2933,
+     "bis_z": 3050,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Schuttrinne, rund 70 m",
+     "von_z": 3050,
+     "bis_z": 3264,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3264,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-grays-pass.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://southafrica.co.za/champagne-castle-via-grays-pass.html",
+    "https://en.wikipedia.org/wiki/Champagne_Castle"
+   ],
+   "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CHAMPAGNE_CASTLE_GRAY_S_PASS_SUMMIT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CHAMPAGNE_CASTLE_SOUTH_GULLY",
+   "name": "South Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": [
+    "Des Watkins",
+    "Pam Richards",
+    "J. B. Anderson",
+    "Roy Denny"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (südafrikanisch alt), Winter WI 2",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gabelung der Bachrinne",
+     "lat": -29.0845,
+     "lon": 29.353,
+     "z": 2589,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Südrinne",
+     "lat": -29.0858,
+     "lon": 29.3505,
+     "z": 2834,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kletterstellen der Südrinne",
+     "lat": -29.0862,
+     "lon": 29.3485,
+     "z": 3066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Wandrand",
+     "lat": -29.087,
+     "lon": 29.346,
+     "z": 3208,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rinnengrund",
+     "von_z": 2589,
+     "bis_z": 2834,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/1169-gully-opposite-monks-cowl.html"
+    },
+    {
+     "name": "Zwei Seillängen im Grad D",
+     "von_z": 2834,
+     "bis_z": 3066,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/1169-gully-opposite-monks-cowl.html"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 3066,
+     "bis_z": 3208,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/1169-gully-opposite-monks-cowl.html"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3208,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/1169-gully-opposite-monks-cowl.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/1169-gully-opposite-monks-cowl.html",
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+   ],
+   "offen": "Juli 1955. Name der Rinne laut Forum umstritten. Als Winterroute mit Eis bekannt, nicht doppelt geführt. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CHAMPAGNE_CASTLE_FRONTAL",
+   "name": "Frontal Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "C (südafrikanisch alt)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gabelung unter der Cowl-Rinne",
+     "lat": -29.0845,
+     "lon": 29.353,
+     "z": 2589,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Grasterrasse",
+     "lat": -29.084,
+     "lon": 29.35,
+     "z": 2727,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Bänder",
+     "lat": -29.0838,
+     "lon": 29.347,
+     "z": 2994,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Sattel unter dem Überhang",
+     "lat": -29.0848,
+     "lon": 29.3442,
+     "z": 3170,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsband zur ersten Terrasse",
+     "von_z": 2589,
+     "bis_z": 2727,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/drakensberg-passes-monks-cowl/56665-champagne-castle-frontal-route.html"
+    },
+    {
+     "name": "Schmales ausgesetztes Band und Schrägaufstieg",
+     "von_z": 2727,
+     "bis_z": 2994,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/drakensberg-passes-monks-cowl/56665-champagne-castle-frontal-route.html"
+    },
+    {
+     "name": "Grasrinne unter dem Überhang",
+     "von_z": 2994,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vertical-endeavour.com/forum/drakensberg-passes-monks-cowl/56665-champagne-castle-frontal-route.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.vertical-endeavour.com/forum/drakensberg-passes-monks-cowl/56665-champagne-castle-frontal-route.html",
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Endet am Sattel, nicht am höchsten Punkt. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CHAMPAGNE_CASTLE_SUEDOSTGRAT",
+   "name": "South East Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E (südafrikanisch alt)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -29.101,
+     "lon": 29.333,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Gratstufe SO",
+     "lat": -29.0975,
+     "lon": 29.3345,
+     "z": 2991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Stufe SO",
+     "lat": -29.0962,
+     "lon": 29.3348,
+     "z": 3105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratende SO",
+     "lat": -29.0945,
+     "lon": 29.335,
+     "z": 3264,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Basaltgrat",
+     "von_z": 2910,
+     "bis_z": 2991,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+    },
+    {
+     "name": "Schlüsselstufe",
+     "von_z": 2991,
+     "bis_z": 3105,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+    },
+    {
+     "name": "Gratabschluss",
+     "von_z": 3105,
+     "bis_z": 3264,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3264,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/south-africa/drakensburg/area/14291083"
+   ],
+   "offen": "Nur Name und Grad gefunden, Verlauf frei angenommen. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CHAMPAGNE_CASTLE_SHIPS_PROW_PASS",
+   "name": "Ship's Prow Pass",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Sehr anstrengender Pass",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager am Ship's-Prow-Bach",
+     "lat": -29.107,
+     "lon": 29.355,
+     "z": 2142,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pass",
+     "lat": -29.103,
+     "lon": 29.34,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bachgabelung",
+     "lat": -29.101,
+     "lon": 29.333,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Ship's-Prow-Pass",
+     "lat": -29.098,
+     "lon": 29.3275,
+     "z": 3299,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Champagne Castle",
+     "lat": -29.09366,
+     "lon": 29.33126,
+     "z": 3377,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer flacher Passgrund",
+     "von_z": 2142,
+     "bis_z": 2583,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-ships-prow-pass.html"
+    },
+    {
+     "name": "Aufstieg zur Gabelung",
+     "von_z": 2583,
+     "bis_z": 2910,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-ships-prow-pass.html"
+    },
+    {
+     "name": "Blockrinne mit losem Ausstieg",
+     "von_z": 2910,
+     "bis_z": 3299,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-ships-prow-pass.html"
+    },
+    {
+     "name": "Hochfläche zum Gipfel",
+     "von_z": 3299,
+     "bis_z": 3377,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://southafrica.co.za/champagne-castle-via-ships-prow-pass.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://southafrica.co.za/champagne-castle-via-ships-prow-pass.html"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Champagne Castle first ascent 1861 Gray's Pass route history Drakensberg",
+    "Champagne Castle east face rock climbing route first ascent buttress Drakensberg MCSA",
+    "Champagne Castle South Gully Frontal Ridge South East Ridge first ascent climb Drakensberg 1940s"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_fehlend": "Nachbarzacken (Cathkin Peak, Monk's Cowl) sind eigene Berge und nicht enthalten."
+}

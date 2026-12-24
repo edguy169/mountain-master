@@ -1,0 +1,996 @@
+{
+ "ziel": "OBJ_AFRICA_SOUTHERN_AFRICA_MONT_AUX_SOURCES",
+ "name": "Mont-aux-Sources",
+ "hoehe": 3282,
+ "lat": -28.77222,
+ "lon": 28.87278,
+ "gestein": [
+  {
+   "was": "Amphitheaterwand und Hochfläche",
+   "gestein": "Basalt",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Amphitheatre_(Drakensberg)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mont-aux-Sources",
+   "lat": -28.77222,
+   "lon": 28.87278,
+   "z": 3282,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mont-Aux-Sources"
+  },
+  {
+   "art": "parkplatz",
+   "name": "Sentinel-Parkplatz",
+   "lat": -28.7335,
+   "lon": 28.877,
+   "z": 2541,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+  },
+  {
+   "art": "leiter",
+   "name": "Kettenleitern",
+   "lat": -28.745,
+   "lon": 28.885,
+   "z": 2942,
+   "genau": "geschätzt",
+   "baujahr": 1930,
+   "lager": null,
+   "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONT_AUX_SOURCES_SENTINELCHAIN_LADDERS_ROUTE",
+   "name": "Sentinel und Kettenleitern",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "Bergweg mit fest eingebauten Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sentinel-Parkplatz",
+     "lat": -28.7335,
+     "lon": 28.877,
+     "z": 2541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kehren am Grashang",
+     "lat": -28.737,
+     "lon": 28.882,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter dem Sentinel",
+     "lat": -28.7432,
+     "lon": 28.8858,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kettenleitern",
+     "lat": -28.7445,
+     "lon": 28.885,
+     "z": 2899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Kettenleitern",
+     "lat": -28.7458,
+     "lon": 28.885,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche Richtung Quellen",
+     "lat": -28.765,
+     "lon": 28.876,
+     "z": 3094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont-aux-Sources",
+     "lat": -28.77222,
+     "lon": 28.87278,
+     "z": 3282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzackweg",
+     "von_z": 2541,
+     "bis_z": 2641,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Weg unter der Felsnadel",
+     "von_z": 2641,
+     "bis_z": 2846,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Blockiges Stück zu den Leitern",
+     "von_z": 2846,
+     "bis_z": 2899,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Kettenleitern, rund 30 m",
+     "von_z": 2899,
+     "bis_z": 3020,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Hochfläche",
+     "von_z": 3020,
+     "bis_z": 3094,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3094,
+     "bis_z": 3282,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa",
+    "https://en.wikipedia.org/wiki/Mont-Aux-Sources"
+   ],
+   "offen": "Jahr ist der Einbau der ersten Leiter 1930. Das Jahr 1938 in unserer Liste ist erfunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route",
+    "Drakensberg Amphitheatre wall climbing route Tugela Falls ice climb first ascent face Mont-aux-Sources",
+    "Doyle Liebenberg Amphitheatre wall first ascent 1920s Netter Mary Lear Mark Frank Drakensberg year"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONT_AUX_SOURCES_AMPHITHEATRE_TUGELA_ROUTE",
+   "name": "Alter Weg durch die Rinne (Tugela)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Walter Coventry"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg durch steile Rinne",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Sentinel-Parkplatz",
+     "lat": -28.7335,
+     "lon": 28.877,
+     "z": 2541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken am Sentinel",
+     "lat": -28.737,
+     "lon": 28.882,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne (Gully)",
+     "lat": -28.7432,
+     "lon": 28.888,
+     "z": 2933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Rinne (Gully)",
+     "lat": -28.7465,
+     "lon": 28.888,
+     "z": 3081,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche über den Fällen",
+     "lat": -28.752,
+     "lon": 28.882,
+     "z": 3014,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont-aux-Sources",
+     "lat": -28.77222,
+     "lon": 28.87278,
+     "z": 3282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alter Pfad am Rücken",
+     "von_z": 2541,
+     "bis_z": 2641,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Weg zur Rinne",
+     "von_z": 2641,
+     "bis_z": 2933,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Die Rinne",
+     "von_z": 2933,
+     "bis_z": 3081,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Hochfläche zur Fallkante",
+     "von_z": 3081,
+     "bis_z": 3014,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3014,
+     "bis_z": 3282,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa",
+    "https://www.dirtyboots.co.za/south-africa-adventure-articles/the-chain-ladder-a-brief-history"
+   ],
+   "offen": "Früher Weg, angelegt von Walter Coventry, Jahr nicht gefunden (vor 1930). Von der Rinne geht es auf der Hochfläche leicht runter. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route",
+    "Drakensberg Amphitheatre wall climbing route Tugela Falls ice climb first ascent face Mont-aux-Sources",
+    "Doyle Liebenberg Amphitheatre wall first ascent 1920s Netter Mary Lear Mark Frank Drakensberg year"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MONT_AUX_SOURCES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Kettenleitern)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "Bergweg mit fest eingebauten Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sentinel-Parkplatz",
+     "lat": -28.7335,
+     "lon": 28.877,
+     "z": 2541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kehren am Grashang",
+     "lat": -28.737,
+     "lon": 28.882,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter dem Sentinel",
+     "lat": -28.7432,
+     "lon": 28.8858,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kettenleitern",
+     "lat": -28.7445,
+     "lon": 28.885,
+     "z": 2899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Kettenleitern",
+     "lat": -28.7458,
+     "lon": 28.885,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche Richtung Quellen",
+     "lat": -28.765,
+     "lon": 28.876,
+     "z": 3094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont-aux-Sources",
+     "lat": -28.77222,
+     "lon": 28.87278,
+     "z": 3282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzackweg",
+     "von_z": 2541,
+     "bis_z": 2641,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Weg unter der Felsnadel",
+     "von_z": 2641,
+     "bis_z": 2846,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Blockiges Stück zu den Leitern",
+     "von_z": 2846,
+     "bis_z": 2899,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Kettenleitern, rund 30 m",
+     "von_z": 2899,
+     "bis_z": 3020,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Hochfläche",
+     "von_z": 3020,
+     "bis_z": 3094,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3094,
+     "bis_z": 3282,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa",
+    "https://en.wikipedia.org/wiki/Mont-Aux-Sources"
+   ],
+   "offen": "Jahr ist der Einbau der ersten Leiter 1930. Das Jahr 1938 in unserer Liste ist erfunden. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route",
+    "Drakensberg Amphitheatre wall climbing route Tugela Falls ice climb first ascent face Mont-aux-Sources",
+    "Doyle Liebenberg Amphitheatre wall first ascent 1920s Netter Mary Lear Mark Frank Drakensberg year"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_AUX_SOURCES_SENTINELCHAIN_LADDERS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_AUX_SOURCES_ABSTIEG",
+   "name": "Abstieg über die Kettenleitern",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "Bergweg mit fest eingebauten Leitern",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sentinel-Parkplatz",
+     "lat": -28.7335,
+     "lon": 28.877,
+     "z": 2541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kehren am Grashang",
+     "lat": -28.737,
+     "lon": 28.882,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung unter dem Sentinel",
+     "lat": -28.7432,
+     "lon": 28.8858,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kettenleitern",
+     "lat": -28.7445,
+     "lon": 28.885,
+     "z": 2899,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Kettenleitern",
+     "lat": -28.7458,
+     "lon": 28.885,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche Richtung Quellen",
+     "lat": -28.765,
+     "lon": 28.876,
+     "z": 3094,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont-aux-Sources",
+     "lat": -28.77222,
+     "lon": 28.87278,
+     "z": 3282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zickzackweg",
+     "von_z": 2541,
+     "bis_z": 2641,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Weg unter der Felsnadel",
+     "von_z": 2641,
+     "bis_z": 2846,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Blockiges Stück zu den Leitern",
+     "von_z": 2846,
+     "bis_z": 2899,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Kettenleitern, rund 30 m",
+     "von_z": 2899,
+     "bis_z": 3020,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Hochfläche",
+     "von_z": 3020,
+     "bis_z": 3094,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3094,
+     "bis_z": 3282,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.theheritageportal.co.za/article/path-one-highest-points-south-africa",
+    "https://en.wikipedia.org/wiki/Mont-Aux-Sources"
+   ],
+   "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route",
+    "Drakensberg Amphitheatre wall climbing route Tugela Falls ice climb first ascent face Mont-aux-Sources",
+    "Doyle Liebenberg Amphitheatre wall first ascent 1920s Netter Mary Lear Mark Frank Drakensberg year"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONT_AUX_SOURCES_SENTINELCHAIN_LADDERS_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONT_AUX_SOURCES_LIEBENBERG",
+   "name": "Liebenberg-Route (Amphitheaterwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [
+    "Doyle Liebenberg",
+    "Mark Frank",
+    "Mary Lear",
+    "Aimee Netter"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß linker Pfeiler",
+     "lat": -28.75325,
+     "lon": 28.904,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Grasband (W-Bänder)",
+     "lat": -28.75455,
+     "lon": 28.9024,
+     "z": 2519,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsrinne unten",
+     "lat": -28.75585,
+     "lon": 28.9008,
+     "z": 2724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandrand linker Pfeiler",
+     "lat": -28.7565,
+     "lon": 28.9,
+     "z": 2965,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Pfeiler unten",
+     "von_z": 2410,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    },
+    {
+     "name": "Grasbänder und Wandstufen",
+     "von_z": 2519,
+     "bis_z": 2724,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "von_z": 2724,
+     "bis_z": 2965,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html",
+    "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/54312-amphitheatre-routes.html"
+   ],
+   "offen": "Erste Durchsteigung der Wand, Versuche ab 1922, Jahr des Erfolgs nicht gefunden (vor 1939). Grad geschätzt. Endet am Wandrand. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route",
+    "Drakensberg Amphitheatre wall climbing route Tugela Falls ice climb first ascent face Mont-aux-Sources",
+    "Doyle Liebenberg Amphitheatre wall first ascent 1920s Netter Mary Lear Mark Frank Drakensberg year"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MONT_AUX_SOURCES_PARK_ROSS",
+   "name": "Park-Ross-Variante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "erstbegeher": [
+    "Dr. Park-Ross",
+    "Walter Zunckel",
+    "Mungo Park-Ross"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß rechter Pfeiler",
+     "lat": -28.7468,
+     "lon": 28.8974,
+     "z": 2512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte rechter Pfeiler",
+     "lat": -28.7482,
+     "lon": 28.8956,
+     "z": 2641,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung nach links (oberes Grasband)",
+     "lat": -28.75,
+     "lon": 28.8955,
+     "z": 2672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt mit der Liebenberg-Route",
+     "lat": -28.75585,
+     "lon": 28.9008,
+     "z": 2724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandrand über der Ausstiegsrinne",
+     "lat": -28.7565,
+     "lon": 28.9,
+     "z": 2965,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechter Pfeiler",
+     "von_z": 2512,
+     "bis_z": 2641,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    },
+    {
+     "name": "Aufwärts zum Grasband",
+     "von_z": 2641,
+     "bis_z": 2672,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    },
+    {
+     "name": "Lange Querung über das Gras",
+     "von_z": 2672,
+     "bis_z": 2724,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "von_z": 2724,
+     "bis_z": 2965,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.drakensbergwilderness.co.za/2017/09/amphitheater-drakensberg.html",
+    "https://www.vertical-endeavour.com/forum/9-drakensberg-climbing/54312-amphitheatre-routes.html"
+   ],
+   "offen": "19. Januar 1939, zweiter Weg durch die Wand. Grad geschätzt. Endet am Wandrand. In der Querung geht es per Abseilen kurz runter in die Ausstiegsrinne. Lage und Höhen am Raster geschätzt.",
+   "gesucht": [
+    "Mont-Aux-Sources Sentinel chain ladders built 1930 hike history first ascent Amphitheatre wall climbing route",
+    "Drakensberg Amphitheatre wall climbing route Tugela Falls ice climb first ascent face Mont-aux-Sources",
+    "Doyle Liebenberg Amphitheatre wall first ascent 1920s Netter Mary Lear Mark Frank Drakensberg year"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Gipfel liegt nach Höhenraster rund 1,7 km südwestlich der Koordinate in massivliste.json. Die Route von Walter Coventry durch die Wand und Eisrouten an den Tugela-Fällen fehlen mangels Verlauf."
+}
