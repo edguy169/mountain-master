@@ -1,0 +1,864 @@
+{
+ "ziel": "OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER",
+ "name": "Großer Möseler",
+ "hoehe": 3480,
+ "lat": 46.99211,
+ "lon": 11.78121,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Großer Möseler",
+   "lat": 46.99282,
+   "lon": 11.78225,
+   "z": 3480,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_M%C3%B6seler"
+  },
+  {
+   "art": "huette",
+   "name": "Furtschaglhaus",
+   "lat": 47.001,
+   "lon": 11.7473,
+   "z": 2295,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Gestein nicht belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_GROSSER_M_SELER_NORMAL_ROUTE_FROM_FURTSCHAGLHAUS",
+   "name": "Normalweg vom Furtschaglhaus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher dieser Linie nicht sicher",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, I",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Furtschaglhaus",
+     "lat": 47.001,
+     "lon": 11.7473,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furtschaglkees",
+     "lat": 46.995,
+     "lon": 11.765,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.9928,
+     "lon": 11.773,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem höchsten Punkt",
+     "lat": 46.9928,
+     "lon": 11.78,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2295,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Steiler Firn",
+     "von_z": 3200,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Rinne und Blöcke",
+     "von_z": 3400,
+     "bis_z": 3480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/",
+    "https://www.tourentipp.com/portal/touren/610/pdf/get"
+   ],
+   "offen": "Der Gipfel wurde 1865 erstmals erreicht, diese Linie nicht sicher. Punkte geschätzt",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOSELER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg vom Furtschaglhaus",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht sicher",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, I",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Furtschaglhaus",
+     "lat": 47.001,
+     "lon": 11.7473,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furtschaglkees",
+     "lat": 46.995,
+     "lon": 11.765,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.9928,
+     "lon": 11.773,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem höchsten Punkt",
+     "lat": 46.9928,
+     "lon": 11.78,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2295,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Steiler Firn",
+     "von_z": 3200,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Rinne und Blöcke",
+     "von_z": 3400,
+     "bis_z": 3480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/",
+    "https://www.tourentipp.com/portal/touren/610/pdf/get"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOSELER_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD+, I",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Furtschaglhaus",
+     "lat": 47.001,
+     "lon": 11.7473,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furtschaglkees",
+     "lat": 46.995,
+     "lon": 11.765,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 46.9928,
+     "lon": 11.773,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem höchsten Punkt",
+     "lat": 46.9928,
+     "lon": 11.78,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2295,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Steiler Firn",
+     "von_z": 3200,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    },
+    {
+     "name": "Rinne und Blöcke",
+     "von_z": 3400,
+     "bis_z": 3480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/grosser-moeseler-nordtiroler-normalweg/",
+    "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/19426/Alpine_Wanderung/Gro_er_Moeseler"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_MOSELER_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_MOSELER_SUEDGRAT_1865",
+   "name": "Weg der Erstbesteiger von Süden",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1865,
+   "erstbegeher": "G. H. Fox, D. W. Freshfield und F. F. Tuckett mit F. Devouassoud und P. Michel (16. Juni 1865)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour, Grad nicht gefunden",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Anstieg von Süden",
+     "lat": 46.98,
+     "lon": 11.785,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neveser Ferner",
+     "lat": 46.986,
+     "lon": 11.783,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": 46.99,
+     "lon": 11.7825,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hänge",
+     "von_z": 2600,
+     "bis_z": 3000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_M%C3%B6seler"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_M%C3%B6seler"
+    },
+    {
+     "name": "Vereister Südgrat",
+     "von_z": 3300,
+     "bis_z": 3480,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_M%C3%B6seler"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_M%C3%B6seler",
+    "https://en.wikipedia.org/wiki/Gro%C3%9Fer_M%C3%B6seler"
+   ],
+   "offen": "Verlauf im Nebel, nur grob belegt. Punkte geschätzt",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOSELER_SUEDFLANKE_NEVES",
+   "name": "Südflanke vom Nevesstausee",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Hochtour, I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Nevesstausee",
+     "lat": 46.956,
+     "lon": 11.788,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den Südhängen",
+     "lat": 46.98,
+     "lon": 11.783,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Möselesattel",
+     "lat": 46.991,
+     "lon": 11.779,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Moränen",
+     "von_z": 1860,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/19426/Alpine_Wanderung/Gro_er_Moeseler"
+    },
+    {
+     "name": "Geröll und Firnreste",
+     "von_z": 2600,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/19426/Alpine_Wanderung/Gro_er_Moeseler"
+    },
+    {
+     "name": "Felsgrat zum höchsten Punkt",
+     "von_z": 3250,
+     "bis_z": 3480,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/19426/Alpine_Wanderung/Gro_er_Moeseler"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/19426/Alpine_Wanderung/Gro_er_Moeseler",
+    "https://www.almenrausch.at/touren/detail/grosser-moeseler-3480-m-vom-nevesstauseemautstelle/"
+   ],
+   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_GROSSER_M_SELER_NORTH_FACE",
+   "name": "Nordwand (Firndreieck)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1879,
+   "erstbegeher": "Otto und Emil Zsigmondy, A. Böhm und Worafka",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "55 Grad, II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Waxeggkees",
+     "lat": 47.005,
+     "lon": 11.788,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": 46.9975,
+     "lon": 11.785,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz über der Wand",
+     "lat": 46.9945,
+     "lon": 11.7835,
+     "z": 3333,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Schrund",
+     "von_z": 2600,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/firndreieck/"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 3100,
+     "bis_z": 3333,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/firndreieck/"
+    },
+    {
+     "name": "Felsgrat und Firn",
+     "von_z": 3333,
+     "bis_z": 3480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/firndreieck/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/firndreieck/",
+    "https://powderguide.com/en/conditions-report/d9a9b9ff-1ebb-3a81-9671-38cd27f7b3bc"
+   ],
+   "offen": "Punkte geschätzt",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOSELER_HIMMELSLEITER",
+   "name": "Nordwestwand (Himmelsleiter)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1956,
+   "erstbegeher": "H. Raditschnig, S. Jungmair, E. Kernmayr und K. Blach",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "55 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Furtschaglhaus",
+     "lat": 47.001,
+     "lon": 11.7473,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Himmelsleiter",
+     "lat": 46.9955,
+     "lon": 11.775,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnbecken",
+     "lat": 46.994,
+     "lon": 11.779,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Großer Möseler",
+     "lat": 46.99282,
+     "lon": 11.78225,
+     "z": 3480,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2295,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/himmelsleiter/"
+    },
+    {
+     "name": "Eiswand",
+     "von_z": 3150,
+     "bis_z": 3380,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/himmelsleiter/"
+    },
+    {
+     "name": "Firnbecken und Gipfelgrat",
+     "von_z": 3380,
+     "bis_z": 3480,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/himmelsleiter/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/himmelsleiter/"
+   ],
+   "offen": "Nur eine Quelle. Punkte geschätzt",
+   "gesucht": [
+    "Großer Möseler Nordwand Erstbegehung Furtschaglhaus Normalweg Westgrat Erstbesteigung 1865",
+    "Großer Möseler Normalweg Furtschaglhaus Furtschaglkees Schwierigkeit Südflanke Neves",
+    "Möseler Nordwand Eistour Firndreieck Zsigmondy 1879 Zillertaler"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}

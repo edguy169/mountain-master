@@ -93,7 +93,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Kleinglockner (3770 m), 2, `recherche/massiv_24/OBJ_ALPS_EASTERN_ALPS_GLOCKNER_GROUP_KLEINGLOCKNER.json`
 - [x] Großes Wiesbachhorn (3564 m), 2, `recherche/massiv_23/OBJ_ALPS_HOHE_TAUERN_GROSSES_WIESBACHHORN.json`
 - [x] Hochfeiler (3509 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_HOCHFEILER.json`
-- [ ] Großer Möseler (3480 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER.json`
+- [x] Großer Möseler (3480 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER.json`
 - [ ] Olperer (3476 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_OLPERER.json`
 - [ ] Hochgall (3436 m), 2, `recherche/massiv_44/OBJ_ALPS_RIESERFERNER_GROUP_HOCHGALL.json`
 
