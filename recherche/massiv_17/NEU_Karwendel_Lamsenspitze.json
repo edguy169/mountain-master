@@ -93,17 +93,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg in die Rinne beim Klettersteig",
+     "name": "Unter der Ostwand, seilversicherte Querung",
      "lat": 47.38,
-     "lon": 11.5918,
-     "z": 2200,
+     "lon": 11.594,
+     "z": 2183,
      "genau": "geschätzt"
     },
     {
-     "name": "Ende der steilen Felsstufe rechts der Rinne",
-     "lat": 47.38158,
-     "lon": 11.5905,
-     "z": 2340,
+     "name": "Lamsscharte",
+     "lat": 47.3795,
+     "lon": 11.5918,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseitiges Schuttfeld Richtung Sattel zwischen Lamsenspitze und Schafkarspitze",
+     "lat": 47.3814,
+     "lon": 11.5898,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelklettersteigs",
+     "lat": 47.3822,
+     "lon": 11.59,
+     "z": 2415,
      "genau": "geschätzt"
     },
     {
@@ -116,9 +130,57 @@
    ],
    "abschnitte": [
     {
-     "name": "Steig von der Hütte über Schutthänge unter der Ostwand",
+     "name": "Steig von der Hütte zum Geröllfeld",
      "von_z": 1953,
-     "bis_z": 2200,
+     "bis_z": 2070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Am Fuß der Ostwand entlang",
+     "von_z": 2070,
+     "bis_z": 2183,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Ausgesetzte, teils drahtseilversicherte Stufen zur Lamsscharte auf 2270 m",
+     "von_z": 2183,
+     "bis_z": 2270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Schutt an der Südseite",
+     "von_z": 2270,
+     "bis_z": 2360,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -127,54 +189,53 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     },
     {
-     "name": "Versicherte Felsstufe rechts der Rinne, Stellen B",
-     "von_z": 2200,
-     "bis_z": 2340,
+     "name": "Oberes Schuttfeld zum Klettersteig",
+     "von_z": 2360,
+     "bis_z": 2415,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Klettersteig B mit losem Gestein, Schuttquerung und leichte Kletterei zum Gipfel",
+     "von_z": 2415,
+     "bis_z": 2508,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/"
-    },
-    {
-     "name": "Gehgelände und Schrofen zum Gipfelkreuz",
-     "von_z": 2340,
-     "bis_z": 2508,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 35,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette",
     "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/",
     "https://www.summitpost.org/view_object.php?object_id=778885",
     "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/geschichte"
    ],
-   "offen": "Die Sicherungen sind jünger als die Erstbesteigung. Lage der Punkte geschätzt. Ob Lipold diesen Weg ging, ist offen",
+   "offen": "Verlauf nach der Beschreibung des Alpenvereins. Die Sicherungen sind jünger als die Erstbesteigung. Lage der Punkte geschätzt. Ob Lipold diesen Weg ging, ist offen",
    "gesucht": [
-    "Lamsenspitze Nordostkante Klettern Erstbegehung Schwierigkeit",
-    "Lamsenspitze Nordostwand Schmidt-Rinne Erstbegehung Kletterroute Lamsenjochhütte Geschichte Erstbesteigung 1843",
-    "Lamsenspitze Ostwand Kletterroute Erstbegehung 1920er Schwierigkeit V Lamsenjochhütte Kletterklassiker"
+    "Lamsenspitze Normalweg Lamsscharte Klettersteig Beschreibung Höhenmeter"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -211,17 +272,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg in die Rinne beim Klettersteig",
+     "name": "Unter der Ostwand, seilversicherte Querung",
      "lat": 47.38,
-     "lon": 11.5918,
-     "z": 2200,
+     "lon": 11.594,
+     "z": 2183,
      "genau": "geschätzt"
     },
     {
-     "name": "Ende der steilen Felsstufe rechts der Rinne",
-     "lat": 47.38158,
-     "lon": 11.5905,
-     "z": 2340,
+     "name": "Lamsscharte",
+     "lat": 47.3795,
+     "lon": 11.5918,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südseitiges Schuttfeld Richtung Sattel zwischen Lamsenspitze und Schafkarspitze",
+     "lat": 47.3814,
+     "lon": 11.5898,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Gipfelklettersteigs",
+     "lat": 47.3822,
+     "lon": 11.59,
+     "z": 2415,
      "genau": "geschätzt"
     },
     {
@@ -234,9 +309,57 @@
    ],
    "abschnitte": [
     {
-     "name": "Steig von der Hütte über Schutthänge unter der Ostwand",
+     "name": "Steig von der Hütte zum Geröllfeld",
      "von_z": 1953,
-     "bis_z": 2200,
+     "bis_z": 2070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Am Fuß der Ostwand entlang",
+     "von_z": 2070,
+     "bis_z": 2183,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Ausgesetzte, teils drahtseilversicherte Stufen zur Lamsscharte auf 2270 m",
+     "von_z": 2183,
+     "bis_z": 2270,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Schutt an der Südseite",
+     "von_z": 2270,
+     "bis_z": 2360,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -245,54 +368,54 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     },
     {
-     "name": "Versicherte Felsstufe rechts der Rinne, Stellen B",
-     "von_z": 2200,
-     "bis_z": 2340,
+     "name": "Oberes Schuttfeld zum Klettersteig",
+     "von_z": 2360,
+     "bis_z": 2415,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Klettersteig B mit losem Gestein, Schuttquerung und leichte Kletterei zum Gipfel",
+     "von_z": 2415,
+     "bis_z": 2508,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/"
-    },
-    {
-     "name": "Gehgelände und Schrofen zum Gipfelkreuz",
-     "von_z": 2340,
-     "bis_z": 2508,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 35,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.bergsteigen.com/touren/klettersteig/lamsenspitze-normalweg/",
     "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
-    "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/geschichte"
+    "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/geschichte",
+    "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette",
+    "https://www.summitpost.org/view_object.php?object_id=778885"
    ],
    "offen": "Gleiche Linie wie der leichteste Weg",
    "gesucht": [
-    "Lamsenspitze Nordostkante Klettern Erstbegehung Schwierigkeit",
-    "Lamsenspitze Nordostwand Schmidt-Rinne Erstbegehung Kletterroute Lamsenjochhütte Geschichte Erstbesteigung 1843",
-    "Lamsenspitze Ostwand Kletterroute Erstbegehung 1920er Schwierigkeit V Lamsenjochhütte Kletterklassiker"
+    "Lamsenspitze Normalweg Lamsscharte Klettersteig Beschreibung Höhenmeter"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -323,17 +446,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Kamin am gelben Pfeiler mit kleiner Scharte",
-     "lat": 47.3834,
-     "lon": 11.5928,
-     "z": 2250,
+     "name": "Absatz nach der glatten Platte",
+     "lat": 47.3837,
+     "lon": 11.5936,
+     "z": 2180,
      "genau": "geschätzt"
     },
     {
-     "name": "Gratkopf",
+     "name": "Nach Seillänge 4",
+     "lat": 47.3835,
+     "lon": 11.5931,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach Seillänge 6",
+     "lat": 47.3834,
+     "lon": 11.5927,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markante Scharte",
+     "lat": 47.3833,
+     "lon": 11.5924,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nach Seillänge 9",
      "lat": 47.3831,
-     "lon": 11.592,
-     "z": 2350,
+     "lon": 11.5917,
+     "z": 2400,
      "genau": "geschätzt"
     },
     {
@@ -353,80 +497,134 @@
    ],
    "abschnitte": [
     {
-     "name": "Wasserrillenstelle, Schrofen und Bänder links der Kante",
+     "name": "1. Seillänge, glatte Platte rechts zu einem Absatz, IV+, Schlüsselstelle",
      "von_z": 2150,
-     "bis_z": 2250,
-     "baustein": "Kamin",
+     "bis_z": 2180,
+     "baustein": "Platte",
      "fels": 4,
      "eis": 0,
      "steil_grad": 70,
-     "griffe": 2,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 2,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/lamsenspitze-nordostkante-nordostgrat/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 40
     },
     {
-     "name": "Verschneidungsrinne und gestufte Kante zum Gratkopf",
-     "von_z": 2250,
-     "bis_z": 2350,
-     "baustein": "Verschneidung",
+     "name": "2. bis 4. Seillänge, leichte Platten und Risse, II bis III",
+     "von_z": 2180,
+     "bis_z": 2260,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 115
+    },
+    {
+     "name": "5. und 6. Seillänge, Riss nach links und kompakter Fels, III bis IV",
+     "von_z": 2260,
+     "bis_z": 2300,
+     "baustein": "Riss",
      "fels": 4,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 2,
-     "haken": 0,
+     "haken": 2,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/lamsenspitze-nordostkante-nordostgrat/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 60
     },
     {
-     "name": "Gratstufen, Rissspur und Zacken zum Vorgipfel",
-     "von_z": 2350,
-     "bis_z": 2470,
+     "name": "7. Seillänge, Querung zum Kamin, Kamin und Rinne in eine Scharte, III+",
+     "von_z": 2300,
+     "bis_z": 2330,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 40
+    },
+    {
+     "name": "8. und 9. Seillänge, etwas links der Kante, III",
+     "von_z": 2330,
+     "bis_z": 2400,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
      "steil_grad": 55,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/lamsenspitze-nordostkante-nordostgrat/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 75
     },
     {
-     "name": "Grat zum Hauptgipfel, Stellen 1 bis 2",
+     "name": "10. Seillänge an der Kante, Türmchen rechts, zum Vorgipfel, II bis III",
+     "von_z": 2400,
+     "bis_z": 2470,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 35
+    },
+    {
+     "name": "Grat über zwei Scharten, Felsturm rechts umgehen, zum Hauptgipfel, II",
      "von_z": 2470,
      "bis_z": 2508,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/lamsenspitze-nordostkante-nordostgrat/"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+     "laenge_m": 105
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.bergsteigen.com/touren/klettern/lamsenspitze-nordostkante-nordostgrat/",
-    "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante"
+    "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/alpinklettertour-lamsenspitze-nordostkante",
+    "https://app.bergsteigen.com/fileadmin/userdaten/import/topos/lamsenspitze_nordostkante_topo_0.pdf",
+    "https://www.bergsteigen.com/touren/klettern/lamsenspitze-nordostkante-nordostgrat/"
    ],
-   "offen": "Grad IV+ an kurzer Stelle am Einstieg. Höhen der Zwischenpunkte geschätzt, Einstieg 2150 m nach der Quelle",
+   "offen": "Seillängen nach dem Alpenverein, Meter nach dem Topo von bergsteigen.com, beide nach der Reihenfolge zugeordnet (470 m, 12 Längen). Höhen der Zwischenpunkte geschätzt, Einstieg 2150 m nach der Quelle",
    "gesucht": [
-    "Lamsenspitze Nordostkante Klettern Erstbegehung Schwierigkeit",
-    "Lamsenspitze Nordostwand Schmidt-Rinne Erstbegehung Kletterroute Lamsenjochhütte Geschichte Erstbesteigung 1843",
-    "Lamsenspitze Ostwand Kletterroute Erstbegehung 1920er Schwierigkeit V Lamsenjochhütte Kletterklassiker"
+    "Lamsenspitze Nordostkante Seillängen Topo Beschreibung"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -570,11 +768,7 @@
     "https://www.bergsteigen.com/touren/klettern/solo-40-ger-lamsenspitze-nordostkante/"
    ],
    "offen": "Nur eine Seite als Quelle. Höhen der Zwischenpunkte geschätzt",
-   "gesucht": [
-    "Lamsenspitze Nordostkante Klettern Erstbegehung Schwierigkeit",
-    "Lamsenspitze Nordostwand Schmidt-Rinne Erstbegehung Kletterroute Lamsenjochhütte Geschichte Erstbesteigung 1843",
-    "Lamsenspitze Ostwand Kletterroute Erstbegehung 1920er Schwierigkeit V Lamsenjochhütte Kletterklassiker"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -609,6 +803,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Einstieg des Klettersteigs an der Wand",
+     "lat": 47.3809,
+     "lon": 11.5938,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Brudertunnel",
      "lat": 47.38096,
      "lon": 11.5916,
@@ -616,10 +817,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ende des zweiten Klettersteigs am Grat",
-     "lat": 47.382,
-     "lon": 11.5903,
-     "z": 2390,
+     "name": "Einmündung des Normalwegs hinter dem Tunnel",
+     "lat": 47.3806,
+     "lon": 11.5906,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Lamsenspitze und Schafkarspitze",
+     "lat": 47.3818,
+     "lon": 11.5897,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des zweiten Klettersteigs",
+     "lat": 47.3822,
+     "lon": 11.59,
+     "z": 2415,
      "genau": "geschätzt"
     },
     {
@@ -632,9 +847,73 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum großen Geröllfeld",
+     "name": "Von der Hütte Richtung großes Geröllfeld, links abzweigen",
      "von_z": 1953,
      "bis_z": 2070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Schutt queren bis zur Felswand",
+     "von_z": 2070,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Klettersteig, gleich steil, rund 150 Höhenmeter bis zum Tunnel, Leiter und Seil durch den Tunnel, am Ausstieg 10 m leicht überhängende Stufe (C)",
+     "von_z": 2100,
+     "bis_z": 2230,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Unter dem Grat nach Norden bis zum Normalweg",
+     "von_z": 2230,
+     "bis_z": 2260,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
+    },
+    {
+     "name": "Südseitiges Schuttfeld zum Sattel",
+     "von_z": 2260,
+     "bis_z": 2360,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
@@ -648,50 +927,34 @@
      "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     },
     {
-     "name": "Erster Klettersteig mit etwa 10 m hohem überhängendem Aufschwung und Tunnel",
-     "von_z": 2070,
-     "bis_z": 2230,
-     "baustein": "Kamin",
-     "fels": 3,
+     "name": "Oberes Schuttfeld",
+     "von_z": 2360,
+     "bis_z": 2415,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 2,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
-    },
-    {
-     "name": "Weg unter dem Grat und zweiter Klettersteig mit losen Steinen",
-     "von_z": 2230,
-     "bis_z": 2390,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "brüchig",
+     "fest": null,
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     },
     {
-     "name": "Schuttfeld und leichte Kletterei zum Gipfel",
-     "von_z": 2390,
+     "name": "Zweiter Klettersteig (B), Schuttquerung und leichte Kletterei zum Gipfel",
+     "von_z": 2415,
      "bis_z": 2508,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette"
     }
@@ -701,11 +964,9 @@
     "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/touren/klettersteigtour-lamsenspitze-ueber-brudertunnel-von-der-lamsenjochhuette",
     "https://www.alpenverein-muenchen-oberland.de/huetten/alpenvereinshuetten/lamsenjochhuette/geschichte"
    ],
-   "offen": "Die Lage von Tunnel und Grat ist geschätzt. Die Seite nennt den Gipfel mit 2496 m, die Liste 2508 m",
+   "offen": "Verlauf nach dem Alpenverein, rund 690 Höhenmeter ab der Hütte. Die Lage von Tunnel und Grat ist geschätzt. Die Seite nennt den Gipfel mit 2496 m, die Liste 2508 m",
    "gesucht": [
-    "Lamsenspitze Nordostkante Klettern Erstbegehung Schwierigkeit",
-    "Lamsenspitze Nordostwand Schmidt-Rinne Erstbegehung Kletterroute Lamsenjochhütte Geschichte Erstbesteigung 1843",
-    "Lamsenspitze Ostwand Kletterroute Erstbegehung 1920er Schwierigkeit V Lamsenjochhütte Kletterklassiker"
+    "Lamsenspitze Brudertunnel Klettersteig Verlauf Höhenmeter Lamsenjochhütte Gipfel Beschreibung"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
