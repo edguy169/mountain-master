@@ -111,6 +111,7 @@ public sealed partial class Fernthema : FernPlatzhalter
 
     private void KommHeim(Fernfahrt x, Fernausgang a, Fahrt f)
     {
+        if (a.Lager is not null) { var z = Gegend(x.Karte).Zustand; z.Lager = Bergzustand.LagerPlus(z.Lager, a.Lager, Wetter.TagNr(K.Heute) - R.SeileTage); }
         if (a.Haken is not null || a.Seile is not null) { var g = Gegend(x.Karte); g.Sichere(); g.Zustand.Haken = Bergzustand.HakenPlus(g.Zustand.Haken, a.Haken); g.Zustand.Seile = Bergzustand.SeilePlus(g.Zustand.Seile, a.Seile, Wetter.TagNr(K.Heute) - R.SeileTage); g.Neu(); }
         foreach (var (wer, was) in a.Gelernt) if (was.Length > 0 && K.Bestand.Lebt(wer)) Melde(new AmBergGelernt(wer, was));
         foreach (var (wer, zu, v, s) in a.Folgen) if (K.Bestand.Lebt(wer) && K.Bestand.Lebt(zu)) K.Beziehungen.Aendere(wer, zu, v, s);

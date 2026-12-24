@@ -79,6 +79,17 @@ public static class FernTests
         var l2 = Zwei(4); k.BisZu(new DateOnly(1964, 4, 10)); k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Tour, ziel, linie.Id, l2[0], l2, k.Heute, 8)); k.Weiter(20); Ist.Gleich(1, o.Z.Neu, "neu ist sie nur einmal");
     }
 
+    /// <summary>Auch eine Expedition läuft ohne Karte, plant ihre Lager am Anfang und lässt Seile und Lager zurück.</summary>
+    [Pruefung]
+    public static void Eine_ferne_Expedition_baut_Lager_auf_und_laesst_Seile_am_Berg()
+    {
+        var (k, o) = Fernwelt.Neu(200, 2); const string ziel = "OBJ_HIMALAYA_KHUMBU_MAHALANGUR_HIMAL_MOUNT_EVEREST", route = "ROUTE_MOUNT_EVEREST_SOUTHEAST_RIDGE_SOUTH_COL"; k.BisZu(new DateOnly(1963, 2, 20)); var l = k.Bestand.Lebende.Where(p => k.Leute.KannKlettern(p.Nummer)).Take(12).Select(p => p.Nummer).ToArray();
+        foreach (int n in l) for (int f = 0; f < 10; f++) k.Bestand[n].Kletterer.Koennen[f] = 8; var fahrt = k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Expedition, ziel, route, l[0], l, k.Heute, 100)).Fahrt!; k.Weiter(60); string mitten = Weltprobe.Stand(k); k.Weiter(150);
+        var m = o.Alles.OfType<FerneTourVorbei>().Single(); Ist.Wahr(m.Expedition && m.Hoechster > 6000, $"sie kamen bis {m.Hoechster:0} m"); var zurueck = o.Alles.OfType<VomBergZurueck>().Single(); Ist.Gleich(route, zurueck.Ergebnis.Route, "die Route aus dem Plan"); Ist.Wahr(o.Alles.OfType<AmBergGelernt>().SelectMany(g => g.Was).Any(w => w.Faehigkeit == Faehigkeit.Hoehe && w.Punkte > 30), "in der Höhe lernt man");
+        var berg = k.Speichern()["themen"]!["fern"]!["berge"]!["massiv_01_everest"]!; Ist.Wahr(berg["seile"]!["stuecke"]!.AsArray().Count > 20, "ihre Fixseile hängen noch"); Ist.Wahr(berg["lager"]!.AsArray().Count > 0, "und Lager stehen noch"); var g = Karrierewelt.Laden(k.Kern, System.Text.Json.Nodes.JsonNode.Parse(mitten)!.AsObject(), Fernwelt.Themen); g.Weiter(150); Ist.Gleich(k.Speichern()["themen"]!["fern"]!.ToJsonString(), g.Speichern()["themen"]!["fern"]!.ToJsonString(), "mitten in der Expedition geladen kommt dasselbe heraus");
+        Console.WriteLine($"  {zurueck.Ergebnis.Oben.Count} von {l.Length} oben, {o.Z.Tote} Tote, {m.HochtraegerTot} Hochträger tot, {berg["seile"]!["stuecke"]!.AsArray().Count} Stücke Seil, {berg["lager"]!.AsArray().Count} Lager, {mitten.Length / 1024} KB Spielstand");
+    }
+
     /// <summary>Die Zahlen aus der Tabelle "Nicht alles braucht gleich viel Zeit" (P56) und der Höhe (P57).</summary>
     [Pruefung]
     public static void Lernpunkte_kommen_aus_der_Tabelle_im_Konzept()

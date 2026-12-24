@@ -21,7 +21,7 @@ public sealed partial class Fernthema
             foreach (var (id, _) in h["linien"]!.AsObject().ToArray()) if (k.Gelaende!.Route(id) is null && neu[id] is null) { if (b.Gelaende.Route(id) is not { } r) { h["linien"]!.AsObject().Remove(id); continue; } neu[id] = new JsonArray(Weg.Glieder(k.Gelaende, Array.ConvertAll(r.Felder, f => b.AufKarte[f]), 1).Select(x => (JsonNode?)new JsonArray(x.Feld, x.LaengeM)).ToArray()); }
             u.Rechnung.Stecken!.Laden(h);
         }
-        if (z.Seile is { } seile) u.Fixseile.Laden(seile); if (z.Spur.Length > 0) k.Welt.Spuren.Setze(z.Spur);
+        if (z.Seile is { } seile) u.Fixseile.Laden(seile); if (z.Spur.Length > 0) k.Welt.Spuren.Setze(z.Spur); if (z.Lager is { } lager) k.Lagerbuch.Laden(new JsonObject { ["naechste"] = lager.Count + 1, ["liste"] = lager.DeepClone() });
         var aus = new List<(Fahrt, Bergtour)>(); Spielkern? eigener = null;
         foreach (var x in _fahrten.Values.ToArray())
         {
@@ -38,7 +38,7 @@ public sealed partial class Fernthema
     {
         var k = K.Kern; if (Hier is not { } karte || k.Welt is null || !HatKarte(karte, k)) return; var g = Gegend(karte); var b = g.Blatt(_regal); var h = k.Unterwegs.Rechnung.Stecken!.Speichern(); var linien = h["linien"]!.AsObject();
         // Haken auf eigenen Linien bleiben nur, wenn aus der Linie eine Route wurde. Dann kennt sie das Blatt
-        foreach (var (id, _) in linien.ToArray()) if (b.Gelaende.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug();
+        foreach (var (id, _) in linien.ToArray()) if (b.Gelaende.Route(id) is null) linien.Remove(id); h["neu"] = new JsonObject(); g.Neu(); g.Zustand.Haken = linien.Count == 0 ? null : h; g.Zustand.Seile = k.Unterwegs.Fixseile.Anzahl == 0 ? null : Bergzustand.SeilePlus(null, k.Unterwegs.Fixseile.Speichern(), Welt.Wetter.TagNr(K.Heute) - R.SeileTage); g.Zustand.Spur = k.Welt.Spuren.Abzug(); g.Zustand.Lager = Bergzustand.LagerUm(k.Lagerbuch.Speichern()["liste"], f => f, null, Welt.Wetter.TagNr(K.Heute) - R.SeileTage);
     }
     private bool HatKarte(string karte, Spielkern k) => _regal.Kopf(karte) is { } kopf && kopf.KartenN == k.Gelaende!.N && WetterDa(karte);
 

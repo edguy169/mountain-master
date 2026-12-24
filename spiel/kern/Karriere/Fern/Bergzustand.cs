@@ -17,15 +17,17 @@ internal sealed class Bergzustand
     public List<byte[]> Stuecke { get; } = new();
     /// <summary>Haken, die in dieser Welt dazukamen, wie im Spielstand des Kerns.</summary>
     public JsonObject? Haken; public JsonObject? Seile;
+    /// <summary>Verlassene Lager von Expeditionen, die der Spieler finden kann. Ferne Teams benutzen fremde Lager nicht. ANNAHME</summary>
+    public JsonArray? Lager;
     public (int Feld, int Minute)[] Spur = Array.Empty<(int, int)>();
-    public bool Leer => Begangen.Count == 0 && Stuecke.Count == 0 && Haken is null && Seile is null && Spur.Length == 0;
+    public bool Leer => Begangen.Count == 0 && Stuecke.Count == 0 && Haken is null && Seile is null && Lager is null && Spur.Length == 0;
 
     public JsonObject Speichern()
     {
         var o = new JsonObject();
         if (Begangen.Count > 0) o["begangen"] = new JsonArray(Begangen.Values.Select(b => (JsonNode?)new JsonArray(b.Route, b.Ziel, b.Name, b.Tag.DayNumber, new JsonArray(b.Leute.Select(l => (JsonNode?)l).ToArray()), b.Wer)).ToArray());
         if (Stuecke.Count > 0) o["stuecke"] = new JsonArray(Stuecke.Select(s => (JsonNode?)Convert.ToBase64String(s)).ToArray());
-        if (Haken is not null) o["haken"] = Haken.DeepClone(); if (Seile is not null) o["seile"] = Seile.DeepClone();
+        if (Haken is not null) o["haken"] = Haken.DeepClone(); if (Seile is not null) o["seile"] = Seile.DeepClone(); if (Lager is not null) o["lager"] = Lager.DeepClone();
         if (Spur.Length > 0) o["spur"] = Zahlen(Spur.OrderBy(s => s.Feld).SelectMany(s => new[] { s.Feld, s.Minute })); return o;
     }
     public static Bergzustand Laden(JsonObject o)
@@ -33,7 +35,7 @@ internal sealed class Bergzustand
         var z = new Bergzustand();
         foreach (var n in o["begangen"]?.AsArray() ?? new JsonArray()) { var b = new Erstbegehung(n![0]!.GetValue<string>(), n[1]!.GetValue<string>(), n[2]!.GetValue<string>(), DateOnly.FromDayNumber(n[3]!.GetValue<int>()), n[4]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(), n[5]!.GetValue<string>()); z.Begangen[b.Route] = b; }
         foreach (var n in o["stuecke"]?.AsArray() ?? new JsonArray()) z.Stuecke.Add(Convert.FromBase64String(n!.GetValue<string>()));
-        z.Haken = o["haken"]?.DeepClone().AsObject(); z.Seile = o["seile"]?.DeepClone().AsObject();
+        z.Haken = o["haken"]?.DeepClone().AsObject(); z.Seile = o["seile"]?.DeepClone().AsObject(); z.Lager = o["lager"]?.DeepClone().AsArray();
         if (o["spur"] is JsonArray s) z.Spur = Paare(s).ToArray(); return z;
     }
     internal static JsonArray Zahlen(IEnumerable<int> x) => new(x.Select(i => (JsonNode?)JsonValue.Create(i)).ToArray());
@@ -72,6 +74,13 @@ internal sealed class Bergzustand
         }
         return aus.Count == 0 ? null : new JsonObject { ["seit"] = a["seit"]!.DeepClone(), ["linien"] = aus, ["neu"] = new JsonObject() };
     }
+    /// <summary>Die Lager, die noch stehen. Sie gehören keiner laufenden Tour mehr, der Besitzer ist die Fahrt als negative Zahl.</summary>
+    internal static JsonArray? LagerUm(JsonNode? liste, Func<int, int> um, int? fahrt, int abTag)
+    {
+        var aus = new JsonArray(); foreach (var e in liste?.AsArray() ?? new JsonArray()) { if (e!["weg"] is not null || e["zelte"] is null && e["vorrat"] is null || e["zuletzt"]!.GetValue<int>() < abTag) continue; int f = um(e["feld"]!.GetValue<int>()); if (f < 0) continue; var x = e.DeepClone().AsObject(); x["feld"] = f; x["vorbei"] = true; x.Remove("leute"); x.Remove("ueberleben"); if (fahrt is int nr) x["wem"] = -1000 - nr; aus.Add(x); }
+        for (int i = 0; i < aus.Count; i++) aus[i]!["nr"] = i + 1; return aus.Count == 0 ? null : aus;
+    }
+    internal static JsonArray? LagerPlus(JsonArray? a, JsonArray? b, int abTag) => LagerUm(new JsonArray((a ?? new()).Concat(b ?? new()).Select(e => e!.DeepClone()).ToArray()), f => f, null, abTag);
     /// <summary>Nur die Stücke Seil ab dieser Nummer.</summary>
     internal static JsonObject? SeileAb(JsonObject seile, int ab)
     {
