@@ -1,0 +1,1740 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LANGAR_ZOM",
+ "name": "Langar Zom",
+ "hoehe": 7070,
+ "lat": 36.58,
+ "lon": 72.08278,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Langar Zom",
+   "lat": 36.58,
+   "lon": 72.08278,
+   "z": 7070,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.58,
+   "lon": 72.08278,
+   "z": 7070,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Langar-Tal",
+   "lat": 36.63194,
+   "lon": 72.04694,
+   "z": 4150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscherbecken am Talschluss",
+   "lat": 36.61167,
+   "lon": 72.06444,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Halbe Höhe am Westsporn",
+   "lat": 36.60194,
+   "lon": 72.07444,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Nebengipfel 6170",
+   "lat": 36.60083,
+   "lon": 72.08306,
+   "z": 6170,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II nordöstlich des Nebengipfels",
+   "lat": 36.60417,
+   "lon": 72.09417,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel unter dem Nordgipfel",
+   "lat": 36.59722,
+   "lon": 72.08111,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgipfel",
+   "lat": 36.58722,
+   "lon": 72.07917,
+   "z": 6750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Mulde zwischen Nord- und Hauptgipfel",
+   "lat": 36.58417,
+   "lon": 72.08,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Unter der Nordflanke",
+   "lat": 36.59667,
+   "lon": 72.06889,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Obere Firnmulde",
+   "lat": 36.59306,
+   "lon": 72.07222,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südgipfel",
+   "lat": 36.57361,
+   "lon": 72.08139,
+   "z": 6850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel zwischen Haupt- und Südgipfel",
+   "lat": 36.57722,
+   "lon": 72.08028,
+   "z": 6750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südostgipfel Hind",
+   "lat": 36.57583,
+   "lon": 72.09861,
+   "z": 7008,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Firnsattel östlich des Hauptgipfels",
+   "lat": 36.57944,
+   "lon": 72.09028,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat, Beginn",
+   "lat": 36.61833,
+   "lon": 72.09083,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat, Mitte",
+   "lat": 36.60889,
+   "lon": 72.08972,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel am Fuß des Nordgrats",
+   "lat": 36.62611,
+   "lon": 72.07639,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Rosh Gol",
+   "lat": 36.58306,
+   "lon": 71.99,
+   "z": 4230,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/georgians-open-new-routes-in-afghanistans-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher unter der Wand",
+   "lat": 36.57306,
+   "lon": 72.01,
+   "z": 4760,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß der Nordwestwand",
+   "lat": 36.57556,
+   "lon": 72.05,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Unterer Wandteil",
+   "lat": 36.57611,
+   "lon": 72.06472,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Wandmitte",
+   "lat": 36.57806,
+   "lon": 72.07083,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Wandteil",
+   "lat": 36.57917,
+   "lon": 72.07833,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_LANGAR_ZOM_WESTSPORN_1964",
+   "name": "Erstbesteigung 1964 über Westsporn und Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Otto Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken am Talschluss",
+     "lat": 36.61167,
+     "lon": 72.06444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Höhe am Westsporn",
+     "lat": 36.60194,
+     "lon": 72.07444,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nebengipfel 6170",
+     "lat": 36.60083,
+     "lon": 72.08306,
+     "z": 6170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Nordgipfel",
+     "lat": 36.59722,
+     "lon": 72.08111,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.58,
+     "lon": 72.08278,
+     "z": 7070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscherbecken",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Unterer Westsporn",
+     "von_z": 4900,
+     "bis_z": 5550,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Blankeisfeld zum Nebengipfel",
+     "von_z": 5550,
+     "bis_z": 6170,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Nordgrat des Nebengipfels",
+     "von_z": 6170,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Aufschwung zum Nordgipfel",
+     "von_z": 6300,
+     "bis_z": 6750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 6750,
+     "bis_z": 7070,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.himalayanclub.org/hj/31/39/alpine-exploration-of-the-wakhan-1/"
+   ],
+   "offen": "Belegt sind Westsporn, Übernachtung auf halber Höhe, Querung im blanken Eis, Nebengipfel 6170, Lager II bei 5900 nordöstlich davon, Nordgipfel um den 5.7. und Hauptgipfel am 8.7.1964 durch Otto Huber allein. Der Weg vom Lager II führt erst runter in den Sattel. Grade und Lage der Punkte geschätzt. Höhe: Liste 7140, Deutsche 7061, Polen 7070 (hier genommen), Georgier 2025 7125 bis 7134.",
+   "gesucht": [
+    "Dobeneck Deutsche Wakhan-Expedition 1964 Langar Erstbesteigung Huber Westsporn Nordgipfel Hauptgipfel",
+    "Langar Zom 1973 south couloir hanging glacier South Peak first ascent expedition",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Langar 1964)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LANGAR_ZOM_SOUTH_COULOIR_HANGING_GLACIER_MAIN_SUMMIT_ROUTE",
+   "name": "Polnischer Weg 1973 zum Hauptgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Kuras, Popowicz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken am Talschluss",
+     "lat": 36.61167,
+     "lon": 72.06444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Nordflanke",
+     "lat": 36.59667,
+     "lon": 72.06889,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Firnmulde",
+     "lat": 36.59306,
+     "lon": 72.07222,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde zwischen Nord- und Hauptgipfel",
+     "lat": 36.58417,
+     "lon": 72.08,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.58,
+     "lon": 72.08278,
+     "z": 7070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 4900,
+     "bis_z": 5650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 5650,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Eiswand zum Nordgrat",
+     "von_z": 6250,
+     "bis_z": 6750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Mulde hinter dem Nordgipfel",
+     "von_z": 6750,
+     "bis_z": 6650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 6650,
+     "bis_z": 7070,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197422001",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "offen": "Belegt sind nur die Gipfeltage: 10.9.1973 Kuras und Popowicz, 15.9. Burczak, Köhler, Pankow, Weigel (Basislager im Langar-Tal). Der Verlauf ist nirgends gefunden und ganz geschätzt (hier von Norden, vom Nordgipfel runter in die Mulde). Der Spielname mit Südrinne und Hängegletscher passt laut AAJ 1974 zur Route auf den Nachbargipfel Wala 240, nicht zum Langar Zom.",
+   "gesucht": [
+    "Langar Zom 1973 south couloir hanging glacier South Peak first ascent expedition",
+    "Langar Zom 1973 Śląska wyprawa Hindukusz Weigel Kuras Popowicz południowy żleb lodowiec Wala 190",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197422001 (Langar Zom Hauptgipfel 1973)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LANGAR_ZOM_SOUTH_PEAK_ROUTE",
+   "name": "Südgipfel 1973",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Dyczkowski, Sienczak",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken am Talschluss",
+     "lat": 36.61167,
+     "lon": 72.06444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Nordflanke",
+     "lat": 36.59667,
+     "lon": 72.06889,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Firnmulde",
+     "lat": 36.59306,
+     "lon": 72.07222,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde zwischen Nord- und Hauptgipfel",
+     "lat": 36.58417,
+     "lon": 72.08,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Haupt- und Südgipfel",
+     "lat": 36.57722,
+     "lon": 72.08028,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 36.57361,
+     "lon": 72.08139,
+     "z": 6850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 4900,
+     "bis_z": 5650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 5650,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Eiswand zum Nordgrat",
+     "von_z": 6250,
+     "bis_z": 6750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Mulde hinter dem Nordgipfel",
+     "von_z": 6750,
+     "bis_z": 6650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Westlich am Hauptgipfel vorbei",
+     "von_z": 6650,
+     "bis_z": 6750,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6750,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197422001",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "offen": "Belegt: 10.9.1973 Dyczkowski und Sienczak auf dem Südgipfel (rund 6850 m, 1964 schon von Otto Huber vom Hauptgipfel aus erreicht). Der Weg ist nicht beschrieben und ganz geschätzt, er geht über eine Mulde runter.",
+   "gesucht": [
+    "Langar Zom 1973 south couloir hanging glacier South Peak first ascent expedition",
+    "Langar Zom 1973 Śląska wyprawa Hindukusz Weigel Kuras Popowicz południowy żleb lodowiec Wala 190",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197422001 (Langar Zom Südgipfel 1973)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_LANGAR_ZOM_SOUTHEAST_HIND_PEAK_ROUTE",
+   "name": "Südostgipfel (Hind) 1973",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Kwiatkowski, Majchrowicz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken am Talschluss",
+     "lat": 36.61167,
+     "lon": 72.06444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Nordflanke",
+     "lat": 36.59667,
+     "lon": 72.06889,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Firnmulde",
+     "lat": 36.59306,
+     "lon": 72.07222,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnsattel östlich des Hauptgipfels",
+     "lat": 36.57944,
+     "lon": 72.09028,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgipfel Hind",
+     "lat": 36.57583,
+     "lon": 72.09861,
+     "z": 7008,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Spaltenzone",
+     "von_z": 4900,
+     "bis_z": 5650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 5650,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Eiswand zum Nordgrat",
+     "von_z": 6250,
+     "bis_z": 6750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Oberes Firnfeld nach Osten",
+     "von_z": 6750,
+     "bis_z": 6800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    },
+    {
+     "name": "Gipfelgrat Hind",
+     "von_z": 6800,
+     "bis_z": 7008,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197422001"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197422001",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "offen": "Belegt: 13.9.1973 Kwiatkowski und Majchrowicz auf dem Südostgipfel (Wala 192). Verlauf ganz geschätzt. Höhe laut AAJ rund 7061 m, Geländemodell 7008 m.",
+   "gesucht": [
+    "Langar Zom 1973 south couloir hanging glacier South Peak first ascent expedition",
+    "Langar Zom 1973 Śląska wyprawa Hindukusz Weigel Kuras Popowicz południowy żleb lodowiec Wala 190",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197422001 (Langar Zom Hind 1973)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LANGAR_ZOM_NORDGRAT_1976",
+   "name": "Nordgrat bis zum Nordgipfel 1976",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Nordgrats",
+     "lat": 36.62611,
+     "lon": 72.07639,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, Beginn",
+     "lat": 36.61833,
+     "lon": 72.09083,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat, Mitte",
+     "lat": 36.60889,
+     "lon": 72.08972,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nebengipfel 6170",
+     "lat": 36.60083,
+     "lon": 72.08306,
+     "z": 6170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Nordgipfel",
+     "lat": 36.59722,
+     "lon": 72.08111,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 4150,
+     "bis_z": 5200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 5200,
+     "bis_z": 5550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Mittlerer Nordgrat",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Zum Nebengipfel",
+     "von_z": 5950,
+     "bis_z": 6170,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Sattel",
+     "von_z": 6170,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    },
+    {
+     "name": "Nordgipfel",
+     "von_z": 6300,
+     "bis_z": 6750,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf"
+   ],
+   "offen": "Belegt: Regensburger Expedition unter A. Putz, August 1976, voller Grat von Norden bis zum nördlichsten Gipfel (AJ 1978: neue Route Nordgrat). Nicht belegt sind Beginn, Lager, Grade und wer oben war. Der Verlauf ist geschätzt, er führt über einen Sattel runter. Höhe des Nordgipfels je nach Quelle 6750 bis 7050 m.",
+   "gesucht": [
+    "Langar 6958 north ridge new route 1977 expedition Koh-e-Benom Galati Hindu Kush",
+    "Seite geöffnet https://www.himalayanclub.org/hj/35/41/expeditions-1975-1977-2/ (Langar Nordgrat 1976)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1978_files/AJ%201978%20236-240%20Connor%20Asia.pdf (Langar Nordgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LANGAR_ZOM_NORDWESTWAND_2025",
+   "name": "Nordwestwand 2025 (Georgier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": "Bakar Gelashvili, Giorgi Tepnadze",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "russisch 6A/6B",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": 5,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Rosh Gol",
+     "lat": 36.58306,
+     "lon": 71.99,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "lat": 36.57306,
+     "lon": 72.01,
+     "z": 4760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwestwand",
+     "lat": 36.57556,
+     "lon": 72.05,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 36.57611,
+     "lon": 72.06472,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 36.57806,
+     "lon": 72.07083,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 36.57917,
+     "lon": 72.07833,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.58,
+     "lon": 72.08278,
+     "z": 7070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 4230,
+     "bis_z": 4760,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/georgians-open-new-routes-in-afghanistans-hindu-kush/"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4760,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/georgians-open-new-routes-in-afghanistans-hindu-kush/"
+    },
+    {
+     "name": "Untere Rinnen",
+     "von_z": 4950,
+     "bis_z": 5450,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2025-significant-first-ascents"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 5450,
+     "bis_z": 6050,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2025-significant-first-ascents"
+    },
+    {
+     "name": "Steiler Wandteil",
+     "von_z": 6050,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": true,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2025-significant-first-ascents"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6700,
+     "bis_z": 7070,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pioletsdor.net/index.php/en/home/2025-significant-first-ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pioletsdor.net/index.php/en/home/2025-significant-first-ascents",
+    "https://explorersweb.com/georgians-open-new-routes-in-afghanistans-hindu-kush/"
+   ],
+   "offen": "Belegt: 30.8. bis 2.9.2025, Bakar Gelashvili und Giorgi Tepnadze, Alpinstil, 2266 Höhenmeter, russisch 6A/6B, Abstieg zuerst nach Norden, dann Westgrat und nach Süden. Verlauf in der Wand, Lager und Einzelwerte sind geschätzt.",
+   "gesucht": [
+    "Tepnadze Gelashvili Koh-e Langar 2025 new route face ridge grade summit September Georgian",
+    "Koh-e Langar northwest face Rosh Gol 2025 Gelashvili Tepnadze bivouac couloir approach 6A/6B",
+    "Seite geöffnet https://pioletsdor.net/index.php/en/home/2025-significant-first-ascents (Koh-e-Langur Nordwestwand)",
+    "Seite geöffnet https://explorersweb.com/georgians-open-new-routes-in-afghanistans-hindu-kush/ (Koh-e Langar 2025)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LANGAR_ZOM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Erstbesteigung 1964 über Westsporn und Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Otto Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken am Talschluss",
+     "lat": 36.61167,
+     "lon": 72.06444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Höhe am Westsporn",
+     "lat": 36.60194,
+     "lon": 72.07444,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nebengipfel 6170",
+     "lat": 36.60083,
+     "lon": 72.08306,
+     "z": 6170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Nordgipfel",
+     "lat": 36.59722,
+     "lon": 72.08111,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.58,
+     "lon": 72.08278,
+     "z": 7070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscherbecken",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Unterer Westsporn",
+     "von_z": 4900,
+     "bis_z": 5550,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Blankeisfeld zum Nebengipfel",
+     "von_z": 5550,
+     "bis_z": 6170,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Nordgrat des Nebengipfels",
+     "von_z": 6170,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Aufschwung zum Nordgipfel",
+     "von_z": 6300,
+     "bis_z": 6750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 6750,
+     "bis_z": 7070,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.himalayanclub.org/hj/31/39/alpine-exploration-of-the-wakhan-1/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Westsporn, Übernachtung auf halber Höhe, Querung im blanken Eis, Nebengipfel 6170, Lager II bei 5900 nordöstlich davon, Nordgipfel um den 5.7. und Hauptgipfel am 8.7.1964 durch Otto Huber allein. Der Weg vom Lager II führt erst runter in den Sattel. Grade und Lage der Punkte geschätzt. Höhe: Liste 7140, Deutsche 7061, Polen 7070 (hier genommen), Georgier 2025 7125 bis 7134.",
+   "gesucht": [
+    "Dobeneck Deutsche Wakhan-Expedition 1964 Langar Erstbesteigung Huber Westsporn Nordgipfel Hauptgipfel",
+    "Langar Zom 1973 south couloir hanging glacier South Peak first ascent expedition",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Langar 1964)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_LANGAR_ZOM_WESTSPORN_1964"
+  },
+  {
+   "id": "MM_NEU_LANGAR_ZOM_ABSTIEG",
+   "name": "Üblicher Abstieg: Erstbesteigung 1964 über Westsporn und Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Otto Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Langar-Tal",
+     "lat": 36.63194,
+     "lon": 72.04694,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken am Talschluss",
+     "lat": 36.61167,
+     "lon": 72.06444,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Höhe am Westsporn",
+     "lat": 36.60194,
+     "lon": 72.07444,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nebengipfel 6170",
+     "lat": 36.60083,
+     "lon": 72.08306,
+     "z": 6170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Nordgipfel",
+     "lat": 36.59722,
+     "lon": 72.08111,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 36.58722,
+     "lon": 72.07917,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.58,
+     "lon": 72.08278,
+     "z": 7070,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscherbecken",
+     "von_z": 4150,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Unterer Westsporn",
+     "von_z": 4900,
+     "bis_z": 5550,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Blankeisfeld zum Nebengipfel",
+     "von_z": 5550,
+     "bis_z": 6170,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Nordgrat des Nebengipfels",
+     "von_z": 6170,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Aufschwung zum Nordgipfel",
+     "von_z": 6300,
+     "bis_z": 6750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 6750,
+     "bis_z": 7070,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.himalayanclub.org/hj/31/39/alpine-exploration-of-the-wakhan-1/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Westsporn, Übernachtung auf halber Höhe, Querung im blanken Eis, Nebengipfel 6170, Lager II bei 5900 nordöstlich davon, Nordgipfel um den 5.7. und Hauptgipfel am 8.7.1964 durch Otto Huber allein. Der Weg vom Lager II führt erst runter in den Sattel. Grade und Lage der Punkte geschätzt. Höhe: Liste 7140, Deutsche 7061, Polen 7070 (hier genommen), Georgier 2025 7125 bis 7134.",
+   "gesucht": [
+    "Dobeneck Deutsche Wakhan-Expedition 1964 Langar Erstbesteigung Huber Westsporn Nordgipfel Hauptgipfel",
+    "Langar Zom 1973 south couloir hanging glacier South Peak first ascent expedition",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Langar 1964)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_LANGAR_ZOM_WESTSPORN_1964"
+  }
+ ]
+}
