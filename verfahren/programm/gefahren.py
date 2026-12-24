@@ -74,8 +74,11 @@ def rechnen(nr):
     k=max(1,int(round(10/res)));Z=float(k*res);z10=grob(z5,k).astype('f4') if k>1 else np.load(A+'z.npy').astype('f4');e10=((grob(e5,k)>.5) if k>1 else np.array(e5,bool)) if e5 is not None else np.zeros(z10.shape,bool);x0,y1=G['ziel'][2],G['ziel'][5];B=G.get('B') or K['grenzen'];O['k10']=np.array(k);H10,W10=z10.shape;sg=K.get('schneegrenze',2900);RD=250;ST=int(K.get('gefahr_streifen',1000))
     hoch=z10[::5,::5];hoch=hoch[hoch>sg];hw=float(np.percentile(hoch,50)) if len(hoch) else float(np.percentile(z10[::5,::5],95));la,lo=(B[0]+B[2])/2,(B[1]+B[3])/2;out={n_:np.full(z10.shape,v_,'u1') for n_,v_ in (('spalten',0),('spalten_richtung',255),('randkluft',0),('spalten_quelle',0),('wechte',0),('wechte_richtung',255))};nach=np.zeros(z10.shape,'f4');wi=None;fehler=0
     def tempo(*a_,alt=sp.tempo):      # liegt eine Gegend außerhalb der Fließmessung der NASA, gilt für alle Gletscher die Schätzung für kleine Gletscher ohne Messung
-        vx,vy,crs,t=alt(*a_)
-        if min(vx.shape)>=4:return vx,vy,crs,t
+        try:
+            vx,vy,crs,t=alt(*a_)
+            if min(vx.shape)>=4:return vx,vy,crs,t
+        except Exception as e:      # für manche Gletschergegenden gibt es gar keine Datei (Tropen, 16), alles andere ist ein echter Fehler
+            if '404' not in str(e):raise
         print('Keine Fließmessung für diese Gegend, Spalten geschätzt',flush=True);n_=np.full((int(H10*Z/120)+8,int(W10*Z/120)+8),np.nan,'f4');return n_,n_.copy(),'EPSG:%d'%K['epsg'],from_origin(x0-240,y1+240,120.,120.)
     if K.get('rgi') and e10.any():sp.tempo=tempo
     for r0 in range(0,H10,ST):

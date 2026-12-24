@@ -1472,7 +1472,7 @@ class Massiv:
         art[geh]=1;art[kle]=2;fe[eisb]=0;gr[eisb]=0;hk[eisb]=0;ei[kle]=ew[kle];ei[geh]=0;an[eisb]=100;F['h_eis'][sl]=3
         bs[eisb]=np.select([grat[eisb],kle[eisb]&(stm[eisb]>=50),gl[eisb]&geh[eisb]],[5,6,1],4)
         # vereister Fels: hoch oben auf der Nordseite und ganz oben ueberall, solange es nicht zu steil ist
-        ri=F['richtung'][sl].astype('f4')*2;nordseite=((ri<=70)|(ri>=290))&(K.get('schattenseite','Nord')=='Nord');mix=(art==2)&~eisb&(fe>0)&(stm<70)&(((zf>sg+100)&nordseite)|(zf>sg+600))
+        ri=F['richtung'][sl].astype('f4')*2;sch_=K.get('schattenseite') or ('Süd' if K.get('halbkugel')=='S' else 'Nord');nordseite=((ri<=70)|(ri>=290))&(sch_=='Nord')|(ri>=110)&(ri<=250)&(sch_=='Süd');mix=(art==2)&~eisb&(fe>0)&(stm<70)&(((zf>sg+100)&nordseite)|(zf>sg+600))
         mix&=~grat      # ein Felsgrat bleibt Fels, der Wind raeumt ihn frei
         ei[mix]=np.maximum(ew[mix],2);an[mix]=40;bs[mix]=19
         G=s.gf

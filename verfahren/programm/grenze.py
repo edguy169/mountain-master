@@ -61,6 +61,7 @@ class Lage:
         np.save(s.A+'stueck.npy',st);km2=float(st.sum()*s.res**2/1e6);c=max(measure.find_contours(np.pad(st.astype(float),1),.5),key=len)-1;c=np.clip(np.vstack([c[::4],c[:1]]),0,np.array(st.shape)-1)
         lo,la=s.Ti.transform(s.x0+(c[:,1]+.5)*s.res,s.y1-(c[:,0]+.5)*s.res);hz=ndi.map_coordinates(s.z,[c[:,0],c[:,1]],order=1);json.dump(dict(stueck=s.ich['nr'],km2=round(km2,1),regel=s.K.get('grenze_regel') or regel,quelle='Copernicus DEM 30 m',linie=[[round(float(a),5),round(float(b),5),int(h)] for a,b,h in zip(la,lo,hz)]),open(s.A+'grenze.json','w'),ensure_ascii=False)
         def drin(q):r,c_=s.rc(q['lat'],q['lon']);return 0<=r<st.shape[0] and 0<=c_<st.shape[1] and st[r,c_]
+        if km2<.6*float(s.ich.get('km2') or 0):print('ACHTUNG, das Stück ist mit %d km² viel kleiner als in der Kartenliste (%s). Grenze am Bild ansehen, sie kann mitten über den Berg laufen. Mit grenze_ring in der Konfig: Schalter löschen, dann läuft sie im Tal'%(round(km2),s.ich.get('km2')),flush=True)
         print('Stück',s.ich['nr'],'km²',round(km2),'(Liste %s)'%s.ich.get('km2'),'Kasten',round(la.min(),3),round(lo.min(),3),round(la.max(),3),round(lo.max(),3),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()),'Ziele außerhalb',[q['name'] for q in s.K.get('gipfel',[]) if not drin(q)],flush=True);return st
     def nachbarn(s,M=None):
         """Gebiet fertiger Nachbarn auf dem groben Raster"""

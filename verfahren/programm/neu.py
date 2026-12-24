@@ -15,6 +15,13 @@ def anlegen(st,land=None,zu={}):
     if s.get('art')=='Klettergarten':raise SystemExit('Klettergärten brauchen die Umrisse ihrer Felsen von Hand (felsen, wand, linien). Vorlage: landschaft/g8/konfig/massiv_148.json, Anleitung Abschnitt Klettergarten')
     b=json.loads(s['grenzen']) if isinstance(s['grenzen'],str) else s['grenzen'];la,lo=(b[0]+b[2])/2,(b[1]+b[3])/2;zi=laden.ziele({'stueck':st});ML=json.load(open(os.path.join(laden.P,'daten','massivliste.json'),encoding='utf8'));Z={z['id']:z for m in ML for z in (json.loads(m['ziele']) if isinstance(m['ziele'],str) else m['ziele']) if 'id' in z}
     nr=s['massivliste'];nr=json.loads(nr) if isinstance(nr,str) else nr;hoehen=zu.pop('hoehen',None) or quellen.vorschlag(*b);hoehen=[hoehen] if isinstance(hoehen,str) else hoehen;fein=hoehen[0]!='copernicus'
+    R={}
+    for n_ in nr:
+        for f in __import__('glob').glob(os.path.join(laden.P,'recherche','massiv_%02d'%int(n_),'*.json')):
+            try:D=json.load(open(f,encoding='utf8'))
+            except ValueError:continue
+            if isinstance(D,dict) and D.get('ziel') in zi:R[D['ziel']]=D
+    gt=' '.join(str(D.get('gestein')) for D in R.values()).lower();vulkan=any(w in gt for w in('vulkan','andesit','basalt','lava'))
     if not land:land='alaska' if hoehen[0]=='alaska' else 'sierra' if hoehen[0]=='usa' else 'alpen' if fein and hoehen[0]!='spanien' else 'grob'
     L=laden.LS['landschaften'][land];k0=dict(nr=int(nr[0]),name=s['name'],ordner='massiv_%02d_%s'%(int(nr[0]),slug(s['name'])),stueck=str(st),art=s.get('art','Massiv'),welle=int(s.get('welle',1)),recherche=[int(n) for n in nr],landschaft=land,grenzen=None,epsg=(32600 if la>=0 else 32700)+int((lo+180)//6)+1)
     K=dict(k0,hoehen=hoehen,rgi=rgi(la,lo) if land!='wueste' else None,halbkugel='N' if la>=0 else 'S')
@@ -27,9 +34,18 @@ def anlegen(st,land=None,zu={}):
     try:
         import wind;K['hauptwind_grad']=int(round(wind.hauptwind(la,lo,float(np.median([Z[i]['hoehe'] for i in zi if i in Z] or [3000])))[0]))
     except Exception as e:K['hauptwind_grad']=270;print('Wind nicht gefunden, 270 Grad angenommen:',str(e)[:90])
+    if vulkan and land in('sierra','grob','alpen'):      # Gestein laut Recherche: Vulkan dazu. Dessen Vorgaben gelten für die Tropen, weiter weg vom Äquator gibt es eine Schattenseite und gemessenes Eis
+        K['landschaft']=[land,'vulkan'];K['res']=K.get('res',L['res']);K['bild_res']=L.get('bild_res',2*K['res']);L=dict(L,gestein=laden.LS['landschaften']['vulkan']['gestein']);print('Vulkan laut Recherche, Landschaft',K['landschaft'])
+        if abs(la)>23.5:K['schattenseite']='Nord' if la>0 else 'Süd';K['spalten_geschaetzt']=None
     if len(zi)<=2 and not L.get('grenze_ring'):K['grenze_ring']=dict(kern_m=1500,schliessen_m=3000,weit_m=3000)      # ein einzelner Berg: Tallinie in einem Ring um Gipfel, Routen und Hütten, sonst läuft die Grenze bis ins ferne Vorland
     K['gestein']=dict(L.get('gestein') or dict(standard='Gneis',fest=1,flaechen=[]))
     K['gipfel']=[dict(name=Z[i]['name'],lat=Z[i]['lat'],lon=Z[i]['lon'],z=int(round(float(Z[i]['hoehe']))),id=i,suche_m=150) for i in zi if i in Z];fehlt=[i for i in zi if i not in Z];K['waende']=[];K['leichteste_frei']={}
+    for g in K['gipfel']:      # Kartenliste gegen Recherche. Am Illimani lag die Liste 2,5 km daneben, das Heben des Gipfels hätte dort den falschen Berg verformt
+        D=R.get(g['id']) or {}
+        if D.get('lat') is None or D.get('lon') is None:continue
+        w=float(np.hypot((D['lat']-g['lat'])*111320,(D['lon']-g['lon'])*111320*np.cos(np.radians(g['lat']))))
+        if w>300:print('ACHTUNG, %s: Kartenliste (%.5f, %.5f) und Recherche (%.5f, %.5f) liegen %d m auseinander. Genommen ist die Recherche, mit „lagen.py %s gipfel“ und am Bild prüfen'%(g['name'],g['lat'],g['lon'],D['lat'],D['lon'],w,st));g['lat'],g['lon']=float(D['lat']),float(D['lon'])
+        if w>3000:print('   Bei diesem Abstand stimmt vielleicht auch der Kasten des Stücks in daten/karten.json nicht')
     if hoehen[0] in('copernicus','nasa_hma'):K['gipfel_heben']=True      # Radarhöhen kappen spitze Gipfel um 20 bis 80 m
     if any(q in('copernicus','nasa_hma') for q in hoehen):K['hinweise_hoehen']=['Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm']
     K['zu_pruefen']=[q for q in ('gestein','baumgrenze','schneegrenze') if q in K and q not in zu]

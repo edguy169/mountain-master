@@ -70,9 +70,20 @@ def _kacheln(form,ziel,res,n):
         for c in range(0,w,n):hh,ww=min(n,h-r),min(n,w-c);yield r,c,hh,ww,(ziel.c+c*res,ziel.f-(r+hh)*res,ziel.c+(c+ww)*res,ziel.f-r*res)
 def _dienst(url,form,ziel,res,n=2000,bad=lambda a:(a<-400)|(a>9000)):
     z=_leer(form)
-    def eins(k):
-        r,c,hh,ww,b=k;x=_hol(url(b,ww,hh))
-        if x is None or 'tif' not in x.headers.get('content-type',''):return
+    def eins(k,teilen=True):
+        import time
+        r,c,hh,ww,b=k;x=None
+        for i in range(4):      # manche Dienste melden Überlastung mit einer gewöhnlichen Antwort ohne Bild. Früher blieb die Kachel dann still leer
+            x=_hol(url(b,ww,hh))
+            if x is None or 'tif' in x.headers.get('content-type',''):break
+            time.sleep(3*(i+1))
+        if x is None or 'tif' not in x.headers.get('content-type',''):
+            if teilen and min(hh,ww)>400:
+                h2,w2=hh//2,ww//2;xm,ym=b[0]+w2*res,b[3]-h2*res
+                for q in ((r,c,h2,w2,(b[0],ym,xm,b[3])),(r,c+w2,h2,ww-w2,(xm,ym,b[2],b[3])),(r+h2,c,hh-h2,w2,(b[0],b[1],xm,ym)),(r+h2,c+w2,hh-h2,ww-w2,(xm,b[1],b[2],ym))):eins(q,False)
+                return
+            if x is not None and b'"error"' in x.content[:300]:raise RuntimeError('Der Höhendienst antwortet mit einem Fehler, denselben Befehl später noch einmal: '+x.content[:200].decode(errors='replace'))
+            print('ACHTUNG, Höhenkachel bei Zeile',r,'Spalte',c,'(%d mal %d Punkte) kam nicht an, dort gilt die nächste Quelle. Außerhalb des Landes ist das richtig'%(hh,ww),flush=True);return
         with MemoryFile(x.content) as m,m.open() as s:a=s.read(1).astype('f4')
         a[bad(a)]=np.nan;z[r:r+hh,c:c+ww]=a[:hh,:ww]
     with ThreadPoolExecutor(4) as p:list(p.map(eins,_kacheln(form,ziel,res,n)))

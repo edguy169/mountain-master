@@ -50,6 +50,8 @@ class Lagen:
         """L: Liste aus (Name, [(Zeile, Spalte, Text)])"""
         i0,i1,j0,j1=max(int(i0),0),min(int(i1),s.ny),max(int(j0),0),min(int(j1),s.nx);z=np.asarray(s.z[i0:i1,j0:j1]);f=px/max(z.shape);W,Hh=int(z.shape[1]*f),int(z.shape[0]*f);gy,gx=np.gradient(z,s.res);st=np.degrees(np.arctan(np.hypot(gx,gy)));nz=1/np.sqrt(1+gx*gx+gy*gy);g=lambda p,q,c:np.clip((gx*p+gy*q+c)*nz,0,1)
         if bild and os.path.exists(s.A+'ortho.npy'):im=np.asarray(np.load(s.A+'ortho.npy',mmap_mode='r')[i0:i1,j0:j1])[...,::-1].copy()
+        elif bild and os.path.exists(s.A+'bild.npy'):      # vor dem Bau gibt es nur das rohe Bild
+            kb=max(1,int(round(s.K.get('bild_res',s.res)/s.res)));b=np.load(s.A+'bild.npy',mmap_mode='r');hell=float(np.percentile(np.nan_to_num(b[::9,::9]),99.5)) or 1.;t=np.nan_to_num(np.asarray(b[i0//kb:max(i0//kb+1,-(-i1//kb)),j0//kb:max(j0//kb+1,-(-j1//kb))]).astype('f4'));im=cv2.resize((np.clip(t/hell,0,1)**.7*255).astype('u1')[...,::-1],(z.shape[1],z.shape[0]),interpolation=cv2.INTER_LINEAR)
         else:im=np.repeat((50+200*(.6*g(.55,.55,.6)+.4*g(-.55,.3,.75))).astype('u1')[...,None],3,2);m=st>60;im[m]=(im[m]*.7+np.array([0,90,255])*.3).astype('u1')
         im=cv2.resize(im,(W,Hh),interpolation=cv2.INTER_CUBIC);sb=cv2.resize(cv2.GaussianBlur(z,(3,3),0),(W,Hh));dh=50 if z.max()-z.min()<1200 else 100
         for lv in range(int(z.min()//dh+1)*dh,int(z.max())+1,dh):

@@ -21,6 +21,8 @@ python3 bilder.py 125.1 wand /tmp/w.jpg "Mount Rainier" 0        # 0 ist die Him
 python3 fertig.py 125.1                                          # offen.md schreiben, ins Kartenprojekt legen (nur bei zweimal ja)
 ```
 
+`neu.py` meldet `ACHTUNG`, wenn der Gipfel in der Kartenliste und in der Recherche mehr als 300 m auseinanderliegen (132 von 978 Bergen). Dann gilt die Lage der Recherche, am Bild prüfen. Bei Bergen aus Vulkangestein setzt es `vulkan` selbst dazu. Einzelne Berge bekommen `grenze_ring`, bei Hochflächen und breiten Massiven den Schalter löschen, wenn der Ring über den Berg läuft.
+
 Danach im Kartenprojekt `git pull --rebase`, nur den eigenen Ordner und `index.json` hinzufügen, hochladen. Was `neu.py` unter `zu_pruefen` nennt, vorher nachschlagen. Eine bestehende Karte baut `karte.py` ohne `neu.py`.
 
 ## Drei Karten zugleich
@@ -28,7 +30,8 @@ Danach im Kartenprojekt `git pull --rebase`, nur den eigenen Ordner und `index.j
 Den Befehl `karte.py` einfach dreimal starten. `sperre.py` teilt Kerne und Speicher, wer länger wartet, kommt zuerst dran. Wird der Speicher knapp, hält es einen Schritt an und wiederholt ihn später. Selbst nichts sperren. `python3 sperre.py` zeigt, was gerade läuft.
 
 - Abgebrochen? Denselben Befehl noch einmal, Fertiges bleibt. `karte.py KARTE stand` sagt, wie weit sie ist. Protokolle: `~/mm_arbeit/SCHLUESSEL/SCHRITT.log`.
-- Nur Routen oder Lagen geändert: `karte.py KARTE ab routen` (Sekunden bis wenige Minuten). Gelände oder Gestein geändert: `ab bau`. Höhen geändert: `~/mm_arbeit/SCHLUESSEL/z.npy` und `gestein.npz` löschen, dann `ab laden`.
+- Nur Routen oder Lagen geändert: `karte.py KARTE ab routen` (Sekunden bis wenige Minuten). Gelände oder Gestein geändert: `ab bau`. Höhen geändert: `~/mm_arbeit/SCHLUESSEL/z.npy` und `gestein.npz` löschen, dann `ab laden`. Kam eine Höhenquelle nur zum Teil an, auch `roh_QUELLE.npy` löschen. Grenze geändert: den ganzen Ordner `~/mm_arbeit/SCHLUESSEL/` löschen.
+- Zeilen mit `!` im Protokoll von `karte.py` sind Warnungen, bei denen das Programm weiterläuft (fehlende Höhenkachel, Grenze am Rand der groben Höhen, Gipfel stark gehoben, Stück viel zu klein). Jede ansehen, bevor es weitergeht.
 - In einem Chat mit begrenzter Laufzeit je Befehl im Hintergrund starten: `setsid nohup python3 karte.py 125.1 > /tmp/k.txt 2>&1 &`
 
 ## Prüfen
@@ -51,7 +54,7 @@ Probe an einem Ausschnitt, ohne die Karte anzufassen: `ausschnitt.py KARTE p1 S�
 | `alaska` | sehr große Karten auf 10 m |
 | `himalaya` | sehr große Karten, Lager, Eisbrüche. NASA-Höhen nur mit `~/.nasa.hdr`, sonst Copernicus |
 | `dolomit` | gebankter Kalk mit gelben Wänden |
-| `vulkan` | Asche, Lava, Krater |
+| `vulkan` | Asche, Lava, Krater. Vorgaben für die Tropen, außerhalb `schattenseite` (`Nord` oder `Süd`) und `spalten_geschaetzt` null setzen, `neu.py` macht das selbst |
 | `granittuerme` | Nadeln, die in groben Höhen fehlen (Patagonien) |
 | `wueste` | Sandsteinwände über Sand |
 | `klettergarten` | einzelne Felsen aus dem Laserscan, braucht `felsen` von Hand, Vorlage `landschaft/g8/konfig/massiv_148.json` |

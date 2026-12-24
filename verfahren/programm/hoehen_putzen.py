@@ -116,5 +116,6 @@ def nachformen(K,G,z,heben=True):
         yy,xx=np.mgrid[-r:r+1,-r:r+1];w=S-np.where(np.hypot(yy,xx)>r,1e9,0);p,q=np.unravel_index(w.argmax(),w.shape);fehlt=g['z']-float(S[p,q])
         if fehlt>1:
             pi,pj=i-r+p,j-r+q;rw=int(max(40.,2.5*fehlt)/res)+2;ii,jj=np.mgrid[max(pi-rw,0):min(pi+rw+1,ny),max(pj-rw,0):min(pj+rw+1,nx)];d=np.hypot(ii-pi,jj-pj)*res;z[ii[0,0]:ii[-1,0]+1,jj[0,0]:jj[0,-1]+1]+=fehlt*np.maximum(0,1-d/max(40.,2.5*fehlt)).astype('f4')      # nur die Spitze, nach außen sanft auslaufend, auch über das Suchfenster hinaus
+        if fehlt>100:print('ACHTUNG, %s ist um %d m angehoben. So viel fehlt selten, meist liegt die Koordinate am falschen Gipfel (lagen.py KARTE gipfel)'%(g['name'],fehlt),flush=True)
         print('Gipfel %-16s fehlte %4.0f m, höchster Punkt %3.0f m neben der Koordinate'%(g['name'],fehlt,np.hypot(p-r,q-r)*res),flush=True)
     return z
