@@ -1,0 +1,1337 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_NORTH_TWIN_PEAK",
+ "name": "North Twin Peak",
+ "hoehe": 3730,
+ "lat": 52.22369,
+ "lon": -117.43439,
+ "offen": "Die Verlängerung zum ganzen Nordgrat (Berg und Welsted 2019) fehlt noch als eigene Route.",
+ "gestein": [
+  {
+   "was": "Nordwand und Grate",
+   "gestein": "Kalk und Schiefer",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Sattel vor dem North Twin",
+   "lat": 52.22079,
+   "lon": -117.41583,
+   "z": 3240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel North Twin",
+   "lat": 52.22369,
+   "lon": -117.43439,
+   "z": 3730,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_NORTH_TWIN_PEAK_EAST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Ostseite über den Sattel (Erstbesteigung, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "erstbegeher": "W. S. Ladd, J. Monroe Thorington, Conrad Kain",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter dem Snow Dome",
+     "lat": 52.18576,
+     "lon": -117.34013,
+     "z": 3165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken am Kopf des Columbia-Gletschers",
+     "lat": 52.21273,
+     "lon": -117.3959,
+     "z": 3282,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem North Twin",
+     "lat": 52.22079,
+     "lon": -117.41583,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelhangs",
+     "lat": 52.21848,
+     "lon": -117.42052,
+     "z": 3331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostschulter",
+     "lat": 52.22184,
+     "lon": -117.43203,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weiter Anmarsch über das Eisfeld",
+     "von_z": 3165,
+     "bis_z": 3282,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 3282,
+     "bis_z": 3240,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Sattel",
+     "von_z": 3240,
+     "bis_z": 3331,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Steiler Firnhang, stellenweise eisig",
+     "von_z": 3331,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3647,
+     "bis_z": 3730,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.explor8ion.com/ski/north-twin.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "North Twin 1923 first ascent Ladd Thorington Kain route glacier slopes",
+    "Seite geöffnet https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf (North Twin Erstbesteigung 1923)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/North_Twin_Peak (East Face und Normalweg)",
+    "Seite geöffnet http://www.explor8ion.com/ski/north-twin.html (Normalweg mit Ski)"
+   ],
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf",
+    "https://en.wikipedia.org/wiki/North_Twin_Peak",
+    "http://www.explor8ion.com/ski/north-twin.html"
+   ],
+   "offen": "10. Juli 1923. Thorington beschreibt Sattel und rund 450 m steilen Firn darüber, eine Wand nennt er nicht. Wikipedia sagt Ostwand. Linie folgt dem heutigen Weg in OpenStreetMap ab dem Eisfeld, 1923 kam man von Süden vom Castleguard-Lager. Vor dem Sattel geht es ein Stück runter.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_NORTH_TWIN_PEAK_LOWE_JONES_NORTH_FACE",
+   "name": "Lowe–Jones, Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "George Lowe, Chris Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A3",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz unter der Nordwand",
+     "lat": 52.237,
+     "lon": -117.4355,
+     "z": 2166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Felsband, linker Teil",
+     "lat": 52.235,
+     "lon": -117.435,
+     "z": 2212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Bergschrund",
+     "lat": 52.2338,
+     "lon": -117.436,
+     "z": 2312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Felsband",
+     "lat": 52.232,
+     "lon": -117.436,
+     "z": 2653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband quer durch die Wand",
+     "lat": 52.2305,
+     "lon": -117.4365,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfleck unter der Rinne",
+     "lat": 52.229,
+     "lon": -117.4368,
+     "z": 3248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Eisrinne",
+     "lat": 52.2276,
+     "lon": -117.4366,
+     "z": 3442,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen den Gipfeln des Twins Tower",
+     "lat": 52.22636,
+     "lon": -117.43664,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Band mit überhängendem Riss",
+     "von_z": 2166,
+     "bis_z": 2212,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Nasser Schiefer und Schnee zum Bergschrund",
+     "von_z": 2212,
+     "bis_z": 2312,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Gletscher und Stufe durch die Überhänge",
+     "von_z": 2312,
+     "bis_z": 2653,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Schieferhang und Firn",
+     "von_z": 2653,
+     "bis_z": 2846,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Obere Wand, meist technisch",
+     "von_z": 2846,
+     "bis_z": 3248,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Fast senkrechte Eisrinne",
+     "von_z": 3248,
+     "bis_z": 3442,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Etwa 15 Seillängen Eis",
+     "von_z": 3442,
+     "bis_z": 3445,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    },
+    {
+     "name": "Über die Gipfelkuppe",
+     "von_z": 3445,
+     "bis_z": 3730,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/ (Lowe-Jones 1974)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/1974-north-face-of-north-twin/ (Lowe-Jones)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-twin-revisited/ (Lowe-Jones, zweite Begehung)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-north-face-of-north-twin/",
+    "https://americanalpineclub.org/publications/aaj/north-twin-revisited/",
+    "https://en.wikipedia.org/wiki/North_Twin_Peak",
+    "https://americanalpineclub.org/publications/aaj/1974-north-face-of-north-twin/"
+   ],
+   "offen": "6. bis 12. August 1974, etwa 1500 m. Verlauf nach dem Bericht von Lowe, Punkte im Gelände geschätzt. Cheesmond und Friesen brachen Anfang der 1980er nach links auf den Grat aus (Traverse of the Chickens).",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NORTH_TWIN_PEAK_NORTH_PILLAR_BLANCHARD_CHEESMOND",
+   "name": "Nordpfeiler (Blanchard–Cheesmond)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Barry Blanchard, David Cheesmond",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "VI 5.10d A2",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Nordpfeiler",
+     "lat": 52.2352,
+     "lon": -117.439,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des ersten Felsbands",
+     "lat": 52.2333,
+     "lon": -117.4388,
+     "z": 2315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am kleinen Band",
+     "lat": 52.232,
+     "lon": -117.439,
+     "z": 2582,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "lat": 52.2303,
+     "lon": -117.4382,
+     "z": 2901,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhlenbiwak",
+     "lat": 52.2292,
+     "lon": -117.438,
+     "z": 3163,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelwand",
+     "lat": 52.2283,
+     "lon": -117.4377,
+     "z": 3318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Gipfelwand",
+     "lat": 52.2273,
+     "lon": -117.4375,
+     "z": 3391,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf dem Twins Tower",
+     "lat": 52.22679,
+     "lon": -117.43727,
+     "z": 3419,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kalkriss im ersten Band",
+     "von_z": 2130,
+     "bis_z": 2315,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/"
+    },
+    {
+     "name": "Schneefeld und Querung zur linken Wand",
+     "von_z": 2315,
+     "bis_z": 2582,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/"
+    },
+    {
+     "name": "Lange Klemmrisse",
+     "von_z": 2582,
+     "bis_z": 2901,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "von_z": 2901,
+     "bis_z": 3163,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/"
+    },
+    {
+     "name": "Fester Kalk im großen Einschnitt",
+     "von_z": 3163,
+     "bis_z": 3318,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/"
+    },
+    {
+     "name": "Gipfelwand mit Eiskamin",
+     "von_z": 3318,
+     "bis_z": 3391,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.alpinestyle.ca/2013/09/16/the_north_pillar"
+    },
+    {
+     "name": "Ausstieg über leichteren Fels",
+     "von_z": 3391,
+     "bis_z": 3419,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/"
+    },
+    {
+     "name": "Gratübergang zum North Twin",
+     "von_z": 3419,
+     "bis_z": 3730,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.alpinestyle.ca/2013/09/16/the_north_pillar"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "\"North Pillar\" North Twin Blanchard Cheesmond route headwall pitches line",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/ (North Pillar 1985)",
+    "Seite geöffnet http://www.alpinestyle.ca/2013/09/16/the_north_pillar (North Pillar 2013)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-pillar-of-north-twin/",
+    "http://www.alpinestyle.ca/2013/09/16/the_north_pillar",
+    "https://en.wikipedia.org/wiki/Twins_Tower"
+   ],
+   "offen": "31. Juli bis 5. August 1985. Zweite Begehung September 2013 durch Josh Wharton und Jon Walsh, bis auf etwa 4 m frei (5.11b, A1). Punkte im Gelände geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_NORTH_TWIN_PEAK_HOUSE_PREZELJ_NORTH_FACE",
+   "name": "House–Prezelj, Nordwand (Variante zu Lowe–Jones)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Steve House, Marko Prezelj",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "5.10 A3, neuer unterer Teil 5.9 A2",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Wand links der alten Route",
+     "lat": 52.2352,
+     "lon": -117.4335,
+     "z": 2234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterstes Felsband",
+     "lat": 52.2335,
+     "lon": -117.4336,
+     "z": 2388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt mit Lowe–Jones",
+     "lat": 52.2312,
+     "lon": -117.4356,
+     "z": 2774,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband quer durch die Wand",
+     "lat": 52.2305,
+     "lon": -117.4365,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfleck unter der Rinne",
+     "lat": 52.229,
+     "lon": -117.4368,
+     "z": 3248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "lat": 52.2282,
+     "lon": -117.4356,
+     "z": 3266,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen North Twin und Twins Tower",
+     "lat": 52.2252,
+     "lon": -117.4357,
+     "z": 3541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünne Risse mit Eisgeräten, Pendelquergang",
+     "von_z": 2234,
+     "bis_z": 2388,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-revisited/"
+    },
+    {
+     "name": "Gemischtes Gelände zur alten Route",
+     "von_z": 2388,
+     "bis_z": 2774,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mark.amebis.si/alpinizem/odprave/rocky_mountains_2004.html"
+    },
+    {
+     "name": "Höchstes Schneeband",
+     "von_z": 2774,
+     "bis_z": 2846,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mark.amebis.si/alpinizem/odprave/rocky_mountains_2004.html"
+    },
+    {
+     "name": "Vier steile Längen, teils technisch",
+     "von_z": 2846,
+     "bis_z": 3248,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mark.amebis.si/alpinizem/odprave/rocky_mountains_2004.html"
+    },
+    {
+     "name": "Quergang und gemischte Länge neben der Rinne",
+     "von_z": 3248,
+     "bis_z": 3266,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-revisited/"
+    },
+    {
+     "name": "Gipfeleis, etwa zehn Seillängen",
+     "von_z": 3266,
+     "bis_z": 3541,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-revisited/"
+    },
+    {
+     "name": "Wechte und Gipfelhang",
+     "von_z": 3541,
+     "bis_z": 3730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-twin-revisited/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "House Prezelj 2004 North Twin north face variation lower half line",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-twin-revisited/ (House-Prezelj)",
+    "Seite geöffnet https://mark.amebis.si/alpinizem/odprave/rocky_mountains_2004.html (House-Prezelj, Bericht Prezelj)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-twin-revisited/",
+    "https://mark.amebis.si/alpinizem/odprave/rocky_mountains_2004.html",
+    "https://en.wikipedia.org/wiki/Twins_Tower"
+   ],
+   "offen": "5. bis 7. April 2004, Einstieg am 4. April. Neu ist die untere Wandhälfte, oben die Route von 1974 mit eigenem Ausstieg. Punkte im Gelände geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NORTH_TWIN_PEAK_NORDWESTGRAT",
+   "name": "Nordwestgrat (Abrons-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Henry L. Abrons, Peter T. Carman, Richard G. C. Millikan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "V 5.7",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Nordwestgrat",
+     "lat": 52.2345,
+     "lon": -117.4505,
+     "z": 2539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir und Eisrinne",
+     "lat": 52.23361,
+     "lon": -117.44792,
+     "z": 2677,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Felsgrats",
+     "lat": 52.23194,
+     "lon": -117.44625,
+     "z": 2923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Grat",
+     "lat": 52.23028,
+     "lon": -117.44417,
+     "z": 3044,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefe Gratscharte",
+     "lat": 52.22833,
+     "lon": -117.43917,
+     "z": 3259,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf dem Twins Tower",
+     "lat": 52.22679,
+     "lon": -117.43727,
+     "z": 3419,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir, Eiswand und Spalt hinter dem Eisturm",
+     "von_z": 2539,
+     "bis_z": 2677,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/"
+    },
+    {
+     "name": "Einstieg in den Fels",
+     "von_z": 2677,
+     "bis_z": 2923,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/"
+    },
+    {
+     "name": "Unterer Grat, geschichtet und brüchig",
+     "von_z": 2923,
+     "bis_z": 3044,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/"
+    },
+    {
+     "name": "Oberer Grat mit Schnee",
+     "von_z": 3044,
+     "bis_z": 3259,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/"
+    },
+    {
+     "name": "Steile vereiste Scharte",
+     "von_z": 3259,
+     "bis_z": 3419,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/"
+    },
+    {
+     "name": "Gratübergang zum Gipfel",
+     "von_z": 3419,
+     "bis_z": 3730,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Abrons route North Twin northwest ridge 1965 Welsted Pullan 2014 description",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/ (Northwest Ridge 1965)",
+    "Seite geöffnet https://gripped.com/?p=28664 (Abrons-Route)"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/northwest-ridge-of-north-twin/",
+    "https://gripped.com/?p=28664"
+   ],
+   "offen": "17. und 18. Juli 1965. Zweite Begehung laut Gripped durch Ian Welsted und Brandon Pullan (Jahr uneinheitlich, 2012 oder 2014). Alik Berg und Ian Welsted stiegen 2019 den ganzen Nordgrat samt Vorgipfel, diese Verlängerung ist noch nicht einzeln eingetragen. Linie dem Grat im Höhenraster nachgezogen.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_NORTH_TWIN_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter dem Snow Dome",
+     "lat": 52.18576,
+     "lon": -117.34013,
+     "z": 3165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken am Kopf des Columbia-Gletschers",
+     "lat": 52.21273,
+     "lon": -117.3959,
+     "z": 3282,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem North Twin",
+     "lat": 52.22079,
+     "lon": -117.41583,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelhangs",
+     "lat": 52.21848,
+     "lon": -117.42052,
+     "z": 3331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostschulter",
+     "lat": 52.22184,
+     "lon": -117.43203,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weiter Anmarsch über das Eisfeld",
+     "von_z": 3165,
+     "bis_z": 3282,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 3282,
+     "bis_z": 3240,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Sattel",
+     "von_z": 3240,
+     "bis_z": 3331,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Steiler Firnhang, stellenweise eisig",
+     "von_z": 3331,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3647,
+     "bis_z": 3730,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.explor8ion.com/ski/north-twin.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf",
+    "https://en.wikipedia.org/wiki/North_Twin_Peak",
+    "http://www.explor8ion.com/ski/north-twin.html"
+   ],
+   "offen": "Wie die Route der Erstbesteigung. Vor dem Sattel geht es ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_NORTH_TWIN_PEAK_EAST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_NORTH_TWIN_PEAK_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld unter dem Snow Dome",
+     "lat": 52.18576,
+     "lon": -117.34013,
+     "z": 3165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken am Kopf des Columbia-Gletschers",
+     "lat": 52.21273,
+     "lon": -117.3959,
+     "z": 3282,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel vor dem North Twin",
+     "lat": 52.22079,
+     "lon": -117.41583,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelhangs",
+     "lat": 52.21848,
+     "lon": -117.42052,
+     "z": 3331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostschulter",
+     "lat": 52.22184,
+     "lon": -117.43203,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel North Twin",
+     "lat": 52.22369,
+     "lon": -117.43439,
+     "z": 3730,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weiter Anmarsch über das Eisfeld",
+     "von_z": 3165,
+     "bis_z": 3282,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 3282,
+     "bis_z": 3240,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Sattel",
+     "von_z": 3240,
+     "bis_z": 3331,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Steiler Firnhang, stellenweise eisig",
+     "von_z": 3331,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3647,
+     "bis_z": 3730,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://www.explor8ion.com/ski/north-twin.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%20178-198%20Thorington%20Columbia%20Icefield.pdf",
+    "https://en.wikipedia.org/wiki/North_Twin_Peak",
+    "http://www.explor8ion.com/ski/north-twin.html"
+   ],
+   "offen": "Wie die Route der Erstbesteigung. Vor dem Sattel geht es ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_NORTH_TWIN_PEAK_EAST_FACE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
