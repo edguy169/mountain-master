@@ -1,0 +1,1022 @@
+{
+ "ziel": "NEU|Écrins|Aiguille Dibona",
+ "name": "Aiguille Dibona",
+ "hoehe": 3131,
+ "lat": 44.9625,
+ "lon": 6.24278,
+ "gestein": [
+  {
+   "was": "Fester Granit",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/aiguille-dibona/150836"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge du Soreiller",
+   "lat": 44.959,
+   "lon": 6.242,
+   "z": 2719,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/aiguille-dibona/150836"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Angelo Dibona und Guido Mayer",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3b",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordfuss der Dibona",
+     "lat": 44.9635,
+     "lon": 6.2427,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgratabsatz",
+     "lat": 44.9629,
+     "lon": 6.24275,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg um die Nadel",
+     "von_z": 2719,
+     "bis_z": 3040,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 3040,
+     "bis_z": 3090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 3090,
+     "bis_z": 3131,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Dibona",
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona",
+    "https://alpinetrip.fr/aiguille-de-la-dibona/"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "27. Juni 1913. 80 bis 100 m Kletterei.",
+   "gleich_wie": "MM_NEU_AIGUILLE_DIBONA_ARETE_NORD"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Angelo Dibona und Guido Mayer",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3b",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordfuss der Dibona",
+     "lat": 44.9635,
+     "lon": 6.2427,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgratabsatz",
+     "lat": 44.9629,
+     "lon": 6.24275,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg um die Nadel",
+     "von_z": 2719,
+     "bis_z": 3040,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 3040,
+     "bis_z": 3090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 3090,
+     "bis_z": 3131,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Dibona",
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona",
+    "https://alpinetrip.fr/aiguille-de-la-dibona/"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_AIGUILLE_DIBONA_ARETE_NORD"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_ARETE_NORD",
+   "name": "Nordgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Angelo Dibona und Guido Mayer",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3b",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordfuss der Dibona",
+     "lat": 44.9635,
+     "lon": 6.2427,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgratabsatz",
+     "lat": 44.9629,
+     "lon": 6.24275,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg um die Nadel",
+     "von_z": 2719,
+     "bis_z": 3040,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "von_z": 3040,
+     "bis_z": 3090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 3090,
+     "bis_z": 3131,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Dibona",
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona",
+    "https://alpinetrip.fr/aiguille-de-la-dibona/"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "27. Juni 1913. 80 bis 100 m Kletterei."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_MADIER_SUED",
+   "name": "Direkte Südwand, Voie Madier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Andéol Madier und Maurice Fourastier",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "TD+, 6a",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand Dibona",
+     "lat": 44.9618,
+     "lon": 6.2429,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boell Band",
+     "lat": 44.9622,
+     "lon": 6.2428,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2719,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54508/fr/aiguille-dibona-face-s-directe-voie-madier-s-"
+    },
+    {
+     "name": "Platten und Kamin",
+     "von_z": 2780,
+     "bis_z": 2980,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54508/fr/aiguille-dibona-face-s-directe-voie-madier-s-"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 2980,
+     "bis_z": 3131,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54508/fr/aiguille-dibona-face-s-directe-voie-madier-s-"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/routes/54508/fr/aiguille-dibona-face-s-directe-voie-madier-s-",
+    "https://www.thecrag.com/de/klettern/france/aiguille-dibona",
+    "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "1. September 1937. 350 m."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_MADIER_OST",
+   "name": "Direkte Ostwand, Voie Madier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Maurice Laloue und Andéol Madier",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Ostwand",
+     "lat": 44.9621,
+     "lon": 6.2436,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Ostwand",
+     "lat": 44.9623,
+     "lon": 6.2432,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Ost",
+     "von_z": 2719,
+     "bis_z": 2820,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 2820,
+     "bis_z": 2980,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 2980,
+     "bis_z": 3131,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/france/aiguille-dibona",
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "330 m."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_VOIE_DES_SAVOYARDS",
+   "name": "Voie des Savoyards",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pierre Chapoutot und Bernard Wyns",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 6a",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Savoyards",
+     "lat": 44.9619,
+     "lon": 6.2423,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Savoyards",
+     "lat": 44.9622,
+     "lon": 6.2424,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Südwest",
+     "von_z": 2719,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+    },
+    {
+     "name": "Untere Längen",
+     "von_z": 2800,
+     "bis_z": 2960,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2960,
+     "bis_z": 3131,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona",
+    "https://en.wikipedia.org/wiki/Aiguille_Dibona",
+    "https://www.summitpost.org/aiguille-dibona/150836"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "14 Seillängen."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_BERTHET_BOELL_STOFER",
+   "name": "Voie Berthet, Boell und Stofer",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unter anderem Jacques Boell",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "AD+, 5b",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand Dibona",
+     "lat": 44.9618,
+     "lon": 6.2429,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boell Band",
+     "lat": 44.9622,
+     "lon": 6.2428,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2719,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Couloir und Kamine",
+     "von_z": 2780,
+     "bis_z": 2980,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    },
+    {
+     "name": "Ausweichlinie zum Grat",
+     "von_z": 2980,
+     "bis_z": 3131,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Aiguille_Dibona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Aiguille_Dibona",
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona",
+    "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "Jahr unklar, 1932 erste schwere Route an der Nadel durch Boell und Le Ray. 350 m."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_VOIE_LIVANOS",
+   "name": "Südwestgrat, Voie Livanos",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1948,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Robert Gabriel und Georges Livanos",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD-, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Südwestgrats",
+     "lat": 44.962,
+     "lon": 6.242,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm im Südwestgrat",
+     "lat": 44.9623,
+     "lon": 6.2423,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Südwestgrat",
+     "von_z": 2719,
+     "bis_z": 2830,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 2830,
+     "bis_z": 3000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+    },
+    {
+     "name": "Grat oben",
+     "von_z": 3000,
+     "bis_z": 3131,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/france/aiguille-dibona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/france/aiguille-dibona",
+    "https://www.summitpost.org/aiguille-dibona/150836"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "320 m, 7 Seillängen."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DIBONA_VISITE_OBLIGATOIRE",
+   "name": "Visite Obligatoire",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pascal Junique",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD, 6a+",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Soreiller",
+     "lat": 44.959,
+     "lon": 6.242,
+     "z": 2719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand Dibona",
+     "lat": 44.9618,
+     "lon": 6.2429,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Visite Obligatoire",
+     "lat": 44.9622,
+     "lon": 6.243,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille Dibona",
+     "lat": 44.9625,
+     "lon": 6.24278,
+     "z": 3131,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2719,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+    },
+    {
+     "name": "Plattenlängen",
+     "von_z": 2780,
+     "bis_z": 2960,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+    },
+    {
+     "name": "Gratausstieg",
+     "von_z": 2960,
+     "bis_z": 3131,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/39006/fr/aiguille-dibona",
+    "https://www.thecrag.com/de/klettern/france/aiguille-dibona",
+    "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/aiguille-dibona-combinaison-en-face-sud/"
+   ],
+   "gesucht": [
+    "Aiguille Dibona voies classiques Madier, Boell-Stofer, Savouret, Visite obligatoire, voie normale cotation première ascension",
+    "Aiguille Dibona Berthet Boell Stofer 1943, voie des Savoyards, voie Livanos, Madier face est, voie Boell, Lady Bona, voie des Marseillais première ascension année",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation"
+   ],
+   "offen": "370 m, 12 Seillängen, mit Bohrhaken."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Neuere Sportrouten (Lady Bona und andere), Westwandroute Madier (100 m) und Voie des Marseillais (150 m) nicht aufgenommen."
+}
