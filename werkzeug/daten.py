@@ -15,8 +15,14 @@ O=os.environ.get('MM_DATEN',os.path.expanduser('~/mm_daten'));os.makedirs(O,exis
 os.environ['GDAL_DISABLE_READDIR_ON_OPEN']='EMPTY_DIR'
 def holen(u,f,kopf=()):
     f=os.path.join(O,f)
-    if not os.path.exists(f):
-        subprocess.run(['curl','-sSfL','--retry','3',*kopf,'-o',f+'.teil',u],check=True);os.rename(f+'.teil',f)
+    if not os.path.exists(f):      # mehrere Karten laden oft zugleich dieselbe Kachel: einer lädt, die anderen warten
+        import fcntl
+        os.makedirs(os.path.dirname(f),exist_ok=True)
+        with open(f+'.sperre','w') as sp:
+            fcntl.flock(sp,fcntl.LOCK_EX)
+            if not os.path.exists(f):t='%s.%d.teil'%(f,os.getpid());subprocess.run(['curl','-sSfL','--retry','3',*kopf,'-o',t,u],check=True);os.replace(t,f)
+        try:os.remove(f+'.sperre')
+        except OSError:pass
     return f
 def gitter(la0,lo0,la1,lo1,epsg,res):
     T=Transformer.from_crs(4326,epsg,always_xy=True);X,Y=zip(*[T.transform(a,b) for a in(lo0,lo1) for b in(la0,la1)])
