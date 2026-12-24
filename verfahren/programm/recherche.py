@@ -8,7 +8,7 @@ Lagen gerechnet          konfig/wegpunkte_SCHLUESSEL.json (wegpunkte.py), konfig
 Orte und Lager           orte_zusatz (je Ziel), orte_dazu (ohne Berg), lager_wert, lager_ohne_wert
 Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist. Sonst zählt die Rechnung aus dem Gelände (Nachtrag vom 24.12.2026)."""
 import os,re,json,glob,numpy as np
-from laden import P,V,H,ziele,arbeit
+from laden import P,V,H,ziele,arbeit,probe
 LEICHT=('Leichtester Weg','Üblicher Abstieg','Leichteste Route','Abstieg')
 def ist_leicht(r):return str(r['name']).startswith(LEICHT) or str(r['id']).endswith(('LEICHTESTER_WEG','ABSTIEG'))
 def ordner(K):
@@ -101,8 +101,12 @@ def werte(K,R):
                     for k,w in (('fels','wert_fels'),('eis','wert_eis')):
                         if w not in fest and not any(x['route']==r['id'] and w in x['setze'] for x in q):r[w]=max([int(a.get(k) or 0) for a in r['abschnitte'] if not a.get('abseilen')]+[0])
 def _datei(K,n):
+    if probe():      # eine Probe schreibt und liest zuerst in ihrem eigenen Ordner
+        f=arbeit(K['_schluessel'])+n+'_probe.json'
+        if os.path.exists(f):return f
     f=os.path.join(V,'konfig','%s_%s.json'%(n,K['_schluessel']));alt=K['_alt'].get(n)
     return f if os.path.exists(f) or not alt else os.path.join(V,alt)
+def schreibdatei(K,n):return arbeit(K['_schluessel'])+n+'_probe.json' if probe() else os.path.join(V,'konfig','%s_%s.json'%(n,K['_schluessel']))
 def wegpunktdatei(K):return _datei(K,'wegpunkte')
 def lagedatei(K):return _datei(K,'lage')
 def lagen(K,R):

@@ -172,7 +172,7 @@ class Lagen:
     def _lagedatei(s):
         f=RC.lagedatei(s.K);J=dict(waende={},gipfel={},orte={},punkte={},routen={})
         if os.path.exists(f):J.update(json.load(open(f,encoding='utf8')))
-        ziel=os.path.join(laden.V,'konfig','lage_%s.json'%s.nr);return J,lambda:open(ziel,'w',encoding='utf8').write(json.dumps(J,ensure_ascii=False,indent=0,separators=(',',':')))
+        ziel=RC.schreibdatei(s.K,'lage');return J,lambda:open(ziel,'w',encoding='utf8').write(json.dumps(J,ensure_ascii=False,indent=0,separators=(',',':')))
     def wege(s,datei):
         J,ab=s._lagedatei();V={r['id']:r['wegpunkte'] for D in RC.recherche(s.K,True) for r in D['routen']}
         for n,e in json.load(open(datei,encoding='utf8')).items():

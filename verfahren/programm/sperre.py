@@ -42,6 +42,7 @@ def baum(p):
     return s
 def frei_fuer(L,mb,allein,kern=1.):
     """kern: wie viel eines Kerns der Schritt braucht. Laden wartet meist auf das Netz und zählt nur ein Drittel"""
+    L=[e for e in L if not e.get('wartet')]
     if not L:return True
     if allein or any(e.get('allein') for e in L) or sum(e.get('kern',1.) for e in L)+kern>KERNE+.35:return False
     return sum(max(e['mb'],0) for e in L)+mb<=SPEICHER and meminfo()['MemAvailable']-sum(max(e['mb']-baum(e['pid']),0) for e in L)>=mb*.9
@@ -51,10 +52,14 @@ def viele(auftraege,log=print):
     while offen or da:
         if offen:
             with buch() as L:
+                gestartet=False;ich=os.getpid();vor=[e for e in L if e.get('wartet') and e['pid']!=ich];seit=next((e['zeit'] for e in L if e.get('wartet') and e['pid']==ich),time.time())
                 for a in list(offen):
-                    if a.get('nicht_vor',0)>time.time() or not frei_fuer(L,a['mb'],a['allein'],a.get('kern',1.)):continue
+                    kern=a.get('kern',1.)
+                    if a.get('nicht_vor',0)>time.time() or any(e['zeit']<seit and (kern>=1 or e['allein']) for e in vor) or not frei_fuer(L,a['mb'],a['allein'],kern):continue      # wer länger wartet, kommt zuerst dran, sonst käme eine Karte neben zwei anderen nie zum Zug
                     p=subprocess.Popen(a['befehl'],stdout=open(a['log'],'w' if a['lauf']==0 else 'a'),stderr=subprocess.STDOUT,start_new_session=True,env=dict(os.environ,OMP_NUM_THREADS='1',OPENBLAS_NUM_THREADS='1',PYTHONUNBUFFERED='1'));L.append(dict(pid=p.pid,kern=a.get('kern',1.),start=beginn(p.pid),mb=a['mb'],name=a['name'],zeit=time.time(),allein=a['allein']))
-                    offen.remove(a);da[p.pid]=(p,a,time.time());a['spitze']=0;a['gekillt']=False
+                    offen.remove(a);da[p.pid]=(p,a,time.time());a['spitze']=0;a['gekillt']=False;gestartet=True
+                L[:]=[e for e in L if not(e.get('wartet') and e['pid']==ich)]
+                if any(a.get('kern',1.)>=1 and a.get('nicht_vor',0)<=time.time() for a in offen):L.append(dict(pid=ich,start=beginn(ich),mb=0,name=offen[0]['name'],zeit=time.time() if gestartet else seit,wartet=True,allein=any(a['allein'] for a in offen)))
             if not da and time.time()-melde>300:log('wartet auf Platz:',', '.join(a['name'] for a in offen[:3]),flush=True);melde=time.time()
         time.sleep(1)
         for pid,(p,a,t) in list(da.items()):
@@ -69,7 +74,7 @@ def viele(auftraege,log=print):
             if speicher and a['lauf']<4:a['mb']=min(int(max(a['mb'],a['spitze'])*1.3),SPEICHER);a['allein']=a['lauf']>=2;a['nicht_vor']=time.time()+15;offen.insert(0,a);log('  %s: Speicher war zu knapp (%d MB), läuft gleich noch einmal'%(a['name'],a['spitze']),flush=True)
             else:schlecht.append(a['name']);log('  %s FEHLER %d, siehe %s\n%s'%(a['name'],r,a['log'],'\n'.join(ende.strip().split('\n')[-6:])),flush=True)
         if da and meminfo()['MemAvailable']<GANZ*.05:      # eng: der jüngste Schritt im ganzen Rechner hört auf, jeder kümmert sich nur um seine eigenen
-            with buch() as L:j=max(L,key=lambda e:e['zeit']) if len(L)>1 else None
+            with buch() as L:L_=[e for e in L if not e.get('wartet')];j=max(L_,key=lambda e:e['zeit']) if len(L_)>1 else None
             if j and j['pid'] in da and not da[j['pid']][1]['gekillt']:da[j['pid']][1]['gekillt']=True;os.killpg(j['pid'],signal.SIGKILL)
     return schlecht
 def einer(name,befehl,mb,log,**k):return viele([dict(name=name,befehl=befehl,mb=mb,log=log,**k)])

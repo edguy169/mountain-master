@@ -9,8 +9,8 @@ Punkte von Hand in der Konfig: wegpunkte_korrektur (Name, z, lat, lon, grund), w
 import sys,os,json,math,re,unicodedata,numpy as np,cv2
 from scipy import ndimage as ndi
 from skimage.graph import MCP_Geometric
-from laden import konfig,arbeit,V
-from recherche import dateien,einfuegen
+from laden import konfig,arbeit
+from recherche import dateien,einfuegen,schreibdatei
 from pyproj import Transformer
 LEICHT=('Leichtester Weg','Üblicher Abstieg','Leichteste Route','Abstieg ')
 GRAT=('Felsgrat','Firngrat');RINNE=('Rinne','Kamin');FLACH=('Weg und Geröll','Flacher Gletscher','Gletscherbruch','Firnhang','Randkluft')
@@ -109,6 +109,10 @@ def rechnen(nr):
         for i in range(n):
             wende=0<i<n-1 and ((zs[i]-zs[i-1]>40 and zs[i]-zs[i+1]>40) or (zs[i-1]-zs[i]>40 and zs[i+1]-zs[i]>40))
             if cells[i] is None and (i in(0,n-1) or wende):cells[i]=nahe(wp[i],i>0 and gratroute)
+            # passt die Höhe an der Stelle der Recherche schon (außer auf Graten und in Wänden, dort zählt die Form), bleibt der Punkt, wo er ist. Sonst sucht sich ein Weg über einen Gletscher bis zu 4 km daneben eine flachere Linie
+            if cells[i] is None and r.get('linie_art') not in('grat','wand','pfeiler','rinne'):
+                c=G.ij(wp[i]['lat'],wp[i]['lon'])
+                if 0<=c[0]<G.z.shape[0] and 0<=c[1]<G.z.shape[1] and abs(float(G.z[c])-zs[i])<=25:cells[i]=c;gesetzt.setdefault((wp[i]['name'],wp[i]['z']),c)
             # Einstieg einer Wandroute: bleibt auf der Seite des Berges, die die Recherche nennt (höchstens 250 m daneben), sonst läuft der Weg von der Hütte geradewegs durch die falsche Wand
             if cells[i] is None and 0<i<n-1 and not gratroute and r.get('linie_art') in('wand','pfeiler','rinne') and not any(cells[q] is not None for q in range(1,i)) and any(max(ab['fels'] or 0,ab.get('eis') or 0)>=3 and abs(ab['von_z']-zs[i])<=70 for ab in r['abschnitte']):
                 c=nahe(wp[i],False,25)
@@ -137,7 +141,7 @@ def rechnen(nr):
             m_=MCP_Geometric(k.astype('f8'));m_.find_costs([(cells[a][0]-i0,cells[a][1]-j0)],[(cells[b][0]-i0,cells[b][1]-j0)]);w=[(p[0]+i0,p[1]+j0) for p in m_.traceback((cells[b][0]-i0,cells[b][1]-j0))]
             zw=np.array([float(G.z[p]) for p in w]);q0=0;idx=[]
             for q in range(a+1,b):      # Wegpunkte dazwischen an die Stelle ihrer Höhe
-                s=zw[q0:]-zs[q];x=np.flatnonzero(s[:-1]*s[1:]<=0);u=q0+int(x[0]) if len(x) else q0+int(np.argmin(np.abs(s)));idx.append(u);q0=u;cells[q]=w[u];nm=(wp[q]['name'],wp[q]['z']);gesetzt.setdefault(nm,w[u]);i_,j_=G.ij(wp[q]['lat'],wp[q]['lon']);bericht.append((D['name'],wp[q]['name'],wp[q]['z'],r['name'][:40],round(math.hypot(i_-w[u][0],j_-w[u][1])*G.r),round(abs(zw[u]-zs[q]))))
+                s=zw[q0:]-zs[q];x=np.flatnonzero(s[:-1]*s[1:]<=0);i_,j_=G.ij(wp[q]['lat'],wp[q]['lon']);u=q0+int(min(x,key=lambda o:math.hypot(w[q0+o][0]-i_,w[q0+o][1]-j_))) if len(x) else q0+int(np.argmin(np.abs(s)));idx.append(u);q0=u;cells[q]=w[u];nm=(wp[q]['name'],wp[q]['z']);gesetzt.setdefault(nm,w[u]);i_,j_=G.ij(wp[q]['lat'],wp[q]['lon']);bericht.append((D['name'],wp[q]['name'],wp[q]['z'],r['name'][:40],round(math.hypot(i_-w[u][0],j_-w[u][1])*G.r),round(abs(zw[u]-zs[q]))))
             ecken=[0]+idx+[len(w)-1]
             for e,(u,v) in enumerate(zip(ecken,ecken[1:])):
                 q=a+e;weg_ges.append((q,None));l=np.array(w[u:v+1])
@@ -158,6 +162,6 @@ def rechnen(nr):
         aus[r['id']]=P;dz=[abs(float(G.z[cells[q]])-zs[q]) for q in range(n)]
         if max(dz)>40:schlecht.append((D['name'],r['name'][:45],[(wp[q]['name'],zs[q],round(float(G.z[cells[q]]))) for q in range(n) if dz[q]>40]))
     orte={'%s|%s'%(k[0],k[1]):G.ll(*c) for k,c in gesetzt.items() if any(k==(o['name'],o['z']) for D in RE for o in D.get('orte',[]))}
-    json.dump(dict(stand='gerechnet von lagen.py rechnen',routen=aus,orte=orte),open(os.path.join(V,'konfig','wegpunkte_%s.json'%G.K['_schluessel']),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    json.dump(dict(stand='gerechnet von lagen.py rechnen',routen=aus,orte=orte),open(schreibdatei(G.K,'wegpunkte'),'w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
     d=np.array([b[4] for b in bericht if not b[3].startswith('OSM')]);d=d if len(d) else np.zeros(1);print('Routen',len(aus),'Punkte aus OSM',sum(b[3].startswith('OSM') for b in bericht),'auf dem Weg gesetzt',len(d),'verschoben im Mittel %d m, 90 %% unter %d m'%(d.mean(),np.percentile(d,90)))
     print('Höhe passt nicht:');[print('  ',s) for s in schlecht];json.dump(bericht,open(arbeit(nr)+'wegpunkte_bericht.json','w'),ensure_ascii=False)
