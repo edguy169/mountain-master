@@ -9,7 +9,7 @@
    "was": "ganze Wand",
    "gestein": "harter Sandstein",
    "fest": "normal",
-   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=10597"
+   "quelle": "https://www.mountainproject.com/area/106559913/suesca"
   }
  ],
  "orte": [
@@ -34,7 +34,7 @@
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+   "quelle": "https://www.mountainproject.com/area/106559913/suesca"
   },
   {
    "art": "markant",
@@ -45,7 +45,7 @@
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+   "quelle": "https://www.mountainproject.com/area/106559913/suesca"
   }
  ],
  "bemerkung_orte": "Keine Hütten oder Lager in der Wand. Zugang über eine befahrene Bahnstrecke.",
@@ -161,12 +161,12 @@
    "stufe": "A",
    "quellen": [
     "https://www.mountainproject.com/route/112876295/libro-negro",
+    "https://www.mountainproject.com/route/112876295/libro-negro?print=1",
     "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
    ],
    "offen": "Quelle nennt das Jahr 1938 nur als vermutlich erste Felsroute Kolumbiens. Höhen und Lage der Zwischenpunkte geschätzt, Länge laut Quelle 61 m in 2 Seillängen.",
    "gesucht": [
-    "Suesca Libro Negro Erwin Kraus 1938 primera ruta de escalada en roca",
-    "Rocas de Suesca escalada rutas clásicas historia primera ascensión"
+    "Suesca Libro Negro ruta Erwin Kraus 1938 escalada"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich",
@@ -180,7 +180,7 @@
    "jahr": null,
    "erstbegeher": [
     "Antoine Fabre",
-    "Sergio Gaviria"
+    "Grinell"
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -283,11 +283,11 @@
    "quellen": [
     "https://www.mountainproject.com/route/112550244",
     "https://www.mountainproject.com/area/112550195/la-diagonal?print=1",
-    "https://www2.sgc.gov.co/Noticias/Paginas/Memorias-de-las-primeras-escaladas-de-roca-en-Colombia.aspx"
+    "https://www.thecrag.com/pt/escalando/colombia/suesca/area/12549397"
    ],
-   "offen": "Nur die erste Seillänge ist beschrieben (über die Seite der Nachbarroute El Espolón). Die Erstbegeher stammen aus einer Erinnerung von Gaviria, er schreibt selbst mit Vorbehalt. Jahr unbekannt, ab 1977.",
+   "offen": "3 Seillängen. Beschrieben ist nur die erste (über die Seite der Nachbarroute El Espolón). Eine Seite nennt Fabre und Grinell als Einrichter. Jahr unbekannt. Lage und Höhen geschätzt.",
    "gesucht": [
-    "Suesca ruta \"La Diagonal\" Antoine Fabre Sergio Gaviria primera ascensión"
+    "Suesca ruta La Diagonal 5.7 escalada largos Fabre Gaviria"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -382,12 +382,13 @@
    ],
    "stufe": "C",
    "quellen": [
+    "https://pelecanus.com.co/?p=25107",
     "https://www.mountainproject.com/area/106559913/suesca",
-    "https://pelecanus.com.co/?p=25107"
+    "https://www.mountainproject.com/route/112779869/caec"
    ],
-   "offen": "Grad 5.6, 3 Seillängen und 80 m sind belegt, Verlauf, Jahr und Erstbegeher nicht.",
+   "offen": "3 Seillängen (5.5, 5.6, 5.5) und 80 m sind belegt, Verlauf, Jahr und Erstbegeher nicht.",
    "gesucht": [
-    "Suesca ruta CAEC escalada largos historia quién abrió"
+    "Suesca El Gran Diedro 5.11c CAEC 5.6 ruta trad largos"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -448,7 +449,7 @@
      "quelle": "https://www.mountainproject.com/route/112876318/la-clavicula"
     },
     {
-     "name": "Gerade hinauf, wo passend am Riss",
+     "name": "Zweite Seillänge, Verlauf nicht belegt",
      "von_z": 2605,
      "bis_z": 2628,
      "baustein": "Riss",
@@ -483,12 +484,12 @@
    "stufe": "A",
    "quellen": [
     "https://www.mountainproject.com/route/112876318/la-clavicula",
-    "https://www2.sgc.gov.co/Noticias/Paginas/Memorias-de-las-primeras-escaladas-de-roca-en-Colombia.aspx",
     "https://www.mountainproject.com/area/106559913/suesca"
    ],
-   "offen": "Erstbegeher und Jahr der Erstbegehung unbekannt. Gaviria und Alberto Castro waren 1974 in der Route, ob sie oben ankamen, ist offen. Länge laut Quelle 91 m in 3 Seillängen, Lage und Höhen geschätzt.",
+   "offen": "Start an einer Verschneidung kurz links von Libro Negro. Jahr und Erstbegeher unbekannt. 3 Seillängen, 91 m. Lage und Höhen geschätzt.",
    "gesucht": [
-    "Suesca \"La Clavícula\" ruta escalada primera ascensión año"
+    "Suesca La Clavícula LP Mañana Gris ruta mountainproject",
+    "\"La Clavícula\" Suesca dihedral left of Libro Negro pitches 5.6"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -499,13 +500,10 @@
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": null,
-   "erstbegeher": [
-    "Antoine Fabre",
-    "Sergio Gaviria"
-   ],
+   "erstbegeher": [],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.7+ (Gebietsliste 5.8)",
+   "grad_original": "5.8 (YDS), 4 Seillängen",
    "grad_uiaa": "V+",
    "wert_fels": 5,
    "wert_eis": 0,
@@ -536,7 +534,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung und Riss an Blöcken vorbei zum Absatz",
+     "name": "Linksverschneidung mit Riss zum großen Band unter dem Dach",
      "von_z": 2566,
      "bis_z": 2593,
      "baustein": "Verschneidung",
@@ -549,10 +547,10 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+     "quelle": "https://www.mountainproject.com/area/107869122"
     },
     {
-     "name": "Brüchiger Fels zum Dach, darüber Handrissverschneidung",
+     "name": "Querung nach rechts zum Riss über das Dach",
      "von_z": 2593,
      "bis_z": 2620,
      "baustein": "Dach und Überhang",
@@ -565,10 +563,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+     "quelle": "https://www.mountainproject.com/area/107869122"
     },
     {
-     "name": "Zweites großes Dach, dann Riss und Wand",
+     "name": "Dritte Seillänge, Verlauf nicht belegt",
      "von_z": 2620,
      "bis_z": 2647,
      "baustein": "Dach und Überhang",
@@ -581,10 +579,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+     "quelle": "https://www.mountainproject.com/area/107869122"
     },
     {
-     "name": "Handriss, dann Wand mit Knubbeln, oben wenig Sicherung",
+     "name": "Leichte Linksverschneidung zum Gipfel, wenig Sicherung",
      "von_z": 2647,
      "bis_z": 2690,
      "baustein": "Steile Wand",
@@ -597,17 +595,18 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/109187745/lp-details"
+     "quelle": "https://www.mountainproject.com/area/107869122"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/109187745/lp-details",
+    "https://www.mountainproject.com/area/107869122",
     "https://www.mountainproject.com/area/106559913/suesca"
    ],
-   "offen": "Jahr unbekannt. Länge laut Quelle rund 137 m, Lage und Höhen geschätzt.",
+   "offen": "Gilt als längste Route in Suesca. Die dritte Seillänge ist nicht beschrieben. Jahr und Erstbegeher unbekannt. Lage und Höhen geschätzt.",
    "gesucht": [
-    "Suesca ruta LP escalada Antoine Fabre Gaviria qué significa LP"
+    "Suesca La Clavícula LP Mañana Gris ruta mountainproject",
+    "Suesca LP route pitch description roof hand crack 5.8 trad 4 pitches"
    ],
    "vor_1963": false
   },
@@ -704,11 +703,12 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/109184451/manana-gris"
+    "https://www.mountainproject.com/route/109184451/manana-gris",
+    "https://www.mountainproject.com/area/classics/106532898/colombia"
    ],
    "offen": "Quelle nennt 2 Seillängen und rund 61 m, beschreibt aber 3. Jahr unbekannt.",
    "gesucht": [
-    "Suesca \"Mañana Gris\" ruta Alberto Castro Gonzalo Ospina apertura"
+    "Suesca La Clavícula LP Mañana Gris ruta mountainproject"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -808,7 +808,7 @@
    ],
    "offen": "Grad 5.11c, 3 Seillängen und Klemmgeräte sind belegt. Verlauf, Jahr und Erstbegeher nicht.",
    "gesucht": [
-    "Suesca \"El Gran Diedro\" ruta primera ascensión 5.11 tres largos"
+    "Suesca El Gran Diedro 5.11c CAEC 5.6 ruta trad largos"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -894,7 +894,7 @@
    ],
    "offen": "Nur Name, Grad, Jahr und Erstbegeher sind belegt. Erste 5.8 Kolumbiens. Lage an der Wand geschätzt.",
    "gesucht": [
-    "Suesca Puños Felipe Errázuriz 1977 ruta 5.8 escalada"
+    "Suesca climbing history Daniel Anker Nueva Era Puños Felipe Errázuriz HI TEC 5.13"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -976,12 +976,12 @@
    "quellen": [
     "https://www.mountainproject.com/v/suesca/106559913",
     "https://www.thecrag.com/photo/25080175",
+    "https://www.thecrag.com/de/klettern/colombia/suesca/area/12548965",
     "https://sites.google.com/view/climbingsuesca/suesca-climbing-history"
    ],
    "offen": "Erste 5.13 Kolumbiens. Jahr und Erstbegeher offen. Eine Seite nennt Arturo Saad 1995, die Zuordnung zu dieser Route ist nicht sicher. Route endet am Dachansatz.",
    "gesucht": [
-    "Suesca HI TEC primer 5.13 Colombia ruta quién encadenó",
-    "\"High Tech\" Suesca Arturo Saad 1995 primer 5.13 Colombia Sueños de un Seductor"
+    "Suesca climbing history Daniel Anker Nueva Era Puños Felipe Errázuriz HI TEC 5.13"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -1066,7 +1066,7 @@
    ],
    "offen": "Nur der Name ist belegt, dazu Jahr und Erstbegeher. Erste Sportkletterroute Kolumbiens. Grad nicht angegeben, Schwierigkeit und Lage geschätzt.",
    "gesucht": [
-    "Suesca Nueva Era Daniel Anker 1984 primera ruta deportiva Colombia"
+    "Suesca climbing history Daniel Anker Nueva Era Puños Felipe Errázuriz HI TEC 5.13"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -1074,7 +1074,7 @@
   },
   {
    "id": "MM_NEU_SUESCA_LEICHTESTER_WEG",
-   "name": "Leichtester Weg (Aufstieg durch die Rinne beim Bahneinschnitt)",
+   "name": "Leichtester Weg (Fußweg zur Oberkante)",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -1112,7 +1112,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne vom Gleis zur Oberkante",
+     "name": "Fußweg zur Oberkante, Lage geschätzt",
      "von_z": 2570,
      "bis_z": 2650,
      "baustein": "Weg und Geröll",
@@ -1125,21 +1125,21 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+     "quelle": "https://www.mountainproject.com/area/107869122"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/route/112876295/libro-negro"
+    "https://www.mountainproject.com/area/107869122"
    ],
-   "offen": "Entspricht dem üblichen Abstieg im Aufstiegssinn. Lage der Rinne geschätzt.",
+   "offen": "Belegt ist nur, dass man oben zu Fuß absteigt. Der Weg ist geschätzt.",
    "gesucht": [],
    "vor_1963": null,
    "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SUESCA_ABSTIEG",
-   "name": "Abstieg zu Fuß entlang der Oberkante und durch die Rinne",
+   "name": "Abstieg zu Fuß von der Oberkante",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": null,
@@ -1177,7 +1177,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rinne vom Gleis zur Oberkante",
+     "name": "Fußweg zur Oberkante, Lage geschätzt",
      "von_z": 2570,
      "bis_z": 2650,
      "baustein": "Weg und Geröll",
@@ -1190,12 +1190,12 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/112876295/libro-negro"
+     "quelle": "https://www.mountainproject.com/area/107869122"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/route/112876295/libro-negro"
+    "https://www.mountainproject.com/area/107869122"
    ],
    "offen": "Gleiche Linie wie der leichteste Weg, begangen wird sie abwärts.",
    "gesucht": [],
