@@ -152,7 +152,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Dôme de Neige des Écrins (4015 m), 0, `recherche/massiv_33/NEU_Écrins_Dôme de Neige des Écrins.json`
 - [x] Ailefroide (3954 m), 0, `recherche/massiv_33/NEU_Écrins_Ailefroide.json`
 - [x] Mont Pelvoux (3946 m), 0, `recherche/massiv_33/NEU_Écrins_Mont Pelvoux.json`
-- [ ] Les Bans (3669 m), 0, `recherche/massiv_33/NEU_Écrins_Les Bans.json`
+- [x] Les Bans (3669 m), 0, `recherche/massiv_33/NEU_Écrins_Les Bans.json`
 - [ ] Aiguille Dibona (3131 m), 0, `recherche/massiv_33/NEU_Écrins_Aiguille Dibona.json`
 - [x] La Meije (3984 m), 24, `recherche/massiv_33/OBJ_ALPS_CRINS_MASSIF_LA_MEIJE.json`
 - [x] Barre des Écrins (4102 m), 13, `recherche/massiv_33/OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS.json`

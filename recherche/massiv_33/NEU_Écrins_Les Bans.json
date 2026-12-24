@@ -1,0 +1,1105 @@
+{
+ "ziel": "NEU|Écrins|Les Bans",
+ "name": "Les Bans",
+ "hoehe": 3669,
+ "lat": 44.84833,
+ "lon": 6.33611,
+ "gestein": [
+  {
+   "was": "Granit, oben brüchiger",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge de la Pilatte",
+   "lat": 44.869,
+   "lon": 6.326,
+   "z": 2577,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_LES_BANS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Christian Almer Vater und Sohn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 3c",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Pilatte",
+     "lat": 44.869,
+     "lon": 6.326,
+     "z": 2577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Ouest des Bans",
+     "lat": 44.851,
+     "lon": 6.341,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel am Ostgrat",
+     "lat": 44.849,
+     "lon": 6.338,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier de la Pilatte",
+     "von_z": 2577,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3669,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale",
+    "https://whympr.com/fr/summit/17163-les-bans-ecrins-france",
+    "https://fr.wikipedia.org/wiki/Les_Bans"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "14. Juli 1878.",
+   "gleich_wie": "MM_NEU_LES_BANS_ARETE_ENE"
+  },
+  {
+   "id": "MM_NEU_LES_BANS_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Christian Almer Vater und Sohn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 3c",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Pilatte",
+     "lat": 44.869,
+     "lon": 6.326,
+     "z": 2577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Ouest des Bans",
+     "lat": 44.851,
+     "lon": 6.341,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel am Ostgrat",
+     "lat": 44.849,
+     "lon": 6.338,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier de la Pilatte",
+     "von_z": 2577,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3669,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale",
+    "https://whympr.com/fr/summit/17163-les-bans-ecrins-france",
+    "https://fr.wikipedia.org/wiki/Les_Bans"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_LES_BANS_ARETE_ENE"
+  },
+  {
+   "id": "MM_NEU_LES_BANS_ARETE_ENE",
+   "name": "Ostnordostgrat (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Christian Almer Vater und Sohn",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 3c",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Pilatte",
+     "lat": 44.869,
+     "lon": 6.326,
+     "z": 2577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Ouest des Bans",
+     "lat": 44.851,
+     "lon": 6.341,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel am Ostgrat",
+     "lat": 44.849,
+     "lon": 6.338,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier de la Pilatte",
+     "von_z": 2577,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    },
+    {
+     "name": "Grat unten",
+     "von_z": 3400,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3600,
+     "bis_z": 3669,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/routes/54133/fr/les-bans-arete-ene-voie-normale",
+    "https://whympr.com/fr/summit/17163-les-bans-ecrins-france",
+    "https://fr.wikipedia.org/wiki/Les_Bans"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "14. Juli 1878."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_SUEDWESTWAND_REYNIER",
+   "name": "Südwestwand, Voie Reynier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Auguste Reynier mit Maximin Gaspard und Joseph Turc",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (geschätzt)",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Entre les Aigues Westfuss",
+     "lat": 44.843,
+     "lon": 6.326,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Südwestwand",
+     "lat": 44.846,
+     "lon": 6.332,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockelrinnen",
+     "von_z": 2550,
+     "bis_z": 3100,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/summit/17163-les-bans-ecrins-france"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 3100,
+     "bis_z": 3669,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/summit/17163-les-bans-ecrins-france"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://whympr.com/fr/summit/17163-les-bans-ecrins-france",
+    "https://fr.wikipedia.org/wiki/Les_Bans"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Nur der Name ist belegt. 19. August 1895. 1100 m."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_VERSANT_SE_ARETE_SUD",
+   "name": "Südostseite über den Mittelsporn und Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1896,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Auguste Reynier mit Casimir und Maximin Gaspard, Joseph Turc und Claude Verne",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD (geschätzt)",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier des Bans Südostfuss",
+     "lat": 44.843,
+     "lon": 6.345,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelsporn der Bans",
+     "lat": 44.845,
+     "lon": 6.34,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat der Bans",
+     "lat": 44.846,
+     "lon": 6.3365,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Sporn",
+     "von_z": 2850,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/summit/17163-les-bans-ecrins-france"
+    },
+    {
+     "name": "Sporn",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/summit/17163-les-bans-ecrins-france"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 3500,
+     "bis_z": 3669,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/summit/17163-les-bans-ecrins-france"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://whympr.com/fr/summit/17163-les-bans-ecrins-france"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Nur der Name ist belegt. 25. Juli 1896."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_PILIER_NE",
+   "name": "Nordostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "jahr_genau": "belegt",
+   "erstbegeher": "T. Graham Brown, Basil Goodfellow, Alexander Graven und Casimir Rodier",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D",
+   "grad_uiaa": 4,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Pilatte",
+     "lat": 44.869,
+     "lon": 6.326,
+     "z": 2577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Nordostpfeilers",
+     "lat": 44.853,
+     "lon": 6.339,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Turm im Pfeiler",
+     "lat": 44.8508,
+     "lon": 6.3375,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscheranstieg",
+     "von_z": 2577,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 3050,
+     "bis_z": 3400,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    },
+    {
+     "name": "Pfeilerkopf und Gipfelgrat",
+     "von_z": 3400,
+     "bis_z": 3669,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Les_Bans",
+    "https://guides-ecrins.com/IMG/pdf/tarifs_2024_bgae_-_2023-12-04-3.pdf",
+    "https://www.summitpost.org/les-bans/150436"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "1. September 1933."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_PICARD_VERNET",
+   "name": "Südostwand, Picard und Vernet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Chenais, R. Picard, P. Schermann und Jean Vernet",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-, 4c",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier des Bans Südostfuss",
+     "lat": 44.843,
+     "lon": 6.345,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Carrée",
+     "lat": 44.847,
+     "lon": 6.34,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Névé Oval",
+     "lat": 44.848,
+     "lon": 6.3375,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Brèche Carrée",
+     "von_z": 2850,
+     "bis_z": 3200,
+     "baustein": "Randkluft",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_bans-11273/picard-vernet_route_south-southeast_face-478322"
+    },
+    {
+     "name": "Bänder und Verschneidungen",
+     "von_z": 3200,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_bans-11273/picard-vernet_route_south-southeast_face-478322"
+    },
+    {
+     "name": "Gipfelwand mit Grat",
+     "von_z": 3450,
+     "bis_z": 3669,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/les_bans-11273/picard-vernet_route_south-southeast_face-478322"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/les_bans-11273/picard-vernet_route_south-southeast_face-478322",
+    "https://guides-ecrins.com/Picard-Vernet-Face-SE-des-Bans.html?lang=fr",
+    "https://www.summitpost.org/les-bans/150436"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "28. Juli 1938. 700 m."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_COULOIR_NORD",
+   "name": "Nordcouloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Maurice Bourde, Louis Dubost und Roger Duplat",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D",
+   "grad_uiaa": 4,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de la Pilatte",
+     "lat": 44.869,
+     "lon": 6.326,
+     "z": 2577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Nordcouloir",
+     "lat": 44.852,
+     "lon": 6.335,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Nordcouloir",
+     "lat": 44.85,
+     "lon": 6.3355,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier de la Pilatte unter der Nordwand",
+     "von_z": 2577,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    },
+    {
+     "name": "Unteres Couloir",
+     "von_z": 3150,
+     "bis_z": 3400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    },
+    {
+     "name": "Oberes Couloir",
+     "von_z": 3400,
+     "bis_z": 3669,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Les_Bans",
+    "https://guides-ecrins.com/IMG/pdf/tarifs_2024_bgae_-_2023-12-04-3.pdf",
+    "https://www.summitpost.org/les-bans/150436"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Sehr steile Eisrinne."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_VOIE_DIRECTE_1963",
+   "name": "Direkte Route (1963)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Langevin und J. Lepeut",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (geschätzt)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Glacier des Bans Südostfuss",
+     "lat": 44.843,
+     "lon": 6.345,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Direkte",
+     "lat": 44.8455,
+     "lon": 6.338,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Direkte",
+     "lat": 44.847,
+     "lon": 6.337,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2850,
+     "bis_z": 3050,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    },
+    {
+     "name": "Untere direkte Wand",
+     "von_z": 3050,
+     "bis_z": 3350,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    },
+    {
+     "name": "Obere direkte Wand",
+     "von_z": 3350,
+     "bis_z": 3669,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Les_Bans"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Les_Bans",
+    "https://www.summitpost.org/les-bans/150436"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "Nur der Name ist belegt. 8. August 1963. Wandseite nach einer Quelle Südost."
+  },
+  {
+   "id": "MM_NEU_LES_BANS_OUVREZ_LES_BANS",
+   "name": "Südwestseite, Ouvrez les Bans",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 5c",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Entre les Aigues Westfuss",
+     "lat": 44.843,
+     "lon": 6.326,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Ouvrez",
+     "lat": 44.8465,
+     "lon": 6.333,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter Südwest",
+     "lat": 44.8478,
+     "lon": 6.335,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Les Bans",
+     "lat": 44.84833,
+     "lon": 6.33611,
+     "z": 3669,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Einstieg",
+     "von_z": 2550,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.plaisirdescimes.com/article-21739191.html"
+    },
+    {
+     "name": "Guter Fels unten",
+     "von_z": 3300,
+     "bis_z": 3550,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.plaisirdescimes.com/article-21739191.html"
+    },
+    {
+     "name": "Brüchiger Ausstieg",
+     "von_z": 3550,
+     "bis_z": 3669,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.plaisirdescimes.com/article-21739191.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.plaisirdescimes.com/article-21739191.html"
+   ],
+   "gesucht": [
+    "Les Bans 3669 m voies arête nord-ouest voie normale, pilier sud, face nord première ascension cotation",
+    "Les Bans pilier nord-est 1933, face sud-est voie Picard-Vernet 1938, couloir nord 1950, voie directe 1963 cotation",
+    "Mont Pelvoux voies couloir Coolidge, violettes, couloir Chaud, arête sud, face nord, première ascension cotation"
+   ],
+   "offen": "350 m Kletterei, mit Haken. Jahr unbekannt."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Voie Giraud und Ostkamin 1954 ohne nähere Angaben nicht aufgenommen."
+}
