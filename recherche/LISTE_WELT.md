@@ -467,7 +467,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 74.1 Kaukasus, Mount Bazardüzü (1 Ziele, 2 Einträge)
 
-- [ ] Mount Bazardüzü (4466 m), 2, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_BAZARDUZU.json`
+- [x] Mount Bazardüzü (4466 m), 2, `recherche/massiv_74/OBJ_CAUCASUS_GREATER_CAUCASUS_MOUNT_BAZARDUZU.json`
 
 ### Stück 73.1 Kaukasus, Tebulosmta (1 Ziele, 2 Einträge)
 
