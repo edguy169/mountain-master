@@ -1,0 +1,1265 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_II",
+ "name": "Bhagirathi II",
+ "hoehe": 6512,
+ "lat": 30.88358,
+ "lon": 79.1348,
+ "gestein": [
+  {
+   "was": "Westseite",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+  },
+  {
+   "was": "Gipfel und Ostseite",
+   "gestein": "Schiefer",
+   "fest": "brüchig",
+   "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Bhagirathi II",
+   "lat": 30.88358,
+   "lon": 79.1348,
+   "z": 6512,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+  },
+  {
+   "art": "lager",
+   "name": "Nandanvan",
+   "lat": 30.905,
+   "lon": 79.108,
+   "z": 4340,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 Ostkar",
+   "lat": 30.88525,
+   "lon": 79.14397,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Hochlager",
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE",
+   "name": "Ostwand, Normalweg (Österreicher 1938)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Edi Ellmauthaler, Toni Messner, 1938",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Eisfeld und etwas Fels",
+   "grad_uiaa": "Fels III, Eis 45 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Ostseite",
+     "lat": 30.90663,
+     "lon": 79.13369,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher zur Ostwand",
+     "lat": 30.89302,
+     "lon": 79.1473,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Kar unter der Ostwand",
+     "lat": 30.88525,
+     "lon": 79.14397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld der Ostwand",
+     "lat": 30.88413,
+     "lon": 79.13841,
+     "z": 6130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 4340,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    },
+    {
+     "name": "Gletscher ins Ostkar",
+     "von_z": 4715,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    },
+    {
+     "name": "Hänge ins obere Kar",
+     "von_z": 5270,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Großes Eisfeld der Ostwand",
+     "von_z": 5800,
+     "bis_z": 6130,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Vereiste Felsstufen zum Gipfel",
+     "von_z": 6130,
+     "bis_z": 6512,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/",
+    "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+   ],
+   "offen": "Meistbegangener Weg. Wikipedia nennt 1933 als Jahr, die Slowenen nennen die österreichische Route von 1938. Heute oft mit Fixseilen.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Abruf https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_II_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Edi Ellmauthaler, Toni Messner, 1938",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Eisfeld und etwas Fels",
+   "grad_uiaa": "Fels III, Eis 45 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Ostseite",
+     "lat": 30.90663,
+     "lon": 79.13369,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher zur Ostwand",
+     "lat": 30.89302,
+     "lon": 79.1473,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Kar unter der Ostwand",
+     "lat": 30.88525,
+     "lon": 79.14397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld der Ostwand",
+     "lat": 30.88413,
+     "lon": 79.13841,
+     "z": 6130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 4340,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    },
+    {
+     "name": "Gletscher ins Ostkar",
+     "von_z": 4715,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    },
+    {
+     "name": "Hänge ins obere Kar",
+     "von_z": 5270,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Großes Eisfeld der Ostwand",
+     "von_z": 5800,
+     "bis_z": 6130,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Vereiste Felsstufen zum Gipfel",
+     "von_z": 6130,
+     "bis_z": 6512,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/",
+    "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+   ],
+   "offen": "Normalweg.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Abruf https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_II_ABSTIEG",
+   "name": "Üblicher Abstieg: Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Edi Ellmauthaler, Toni Messner, 1938",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; Eisfeld und etwas Fels",
+   "grad_uiaa": "Fels III, Eis 45 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Ostseite",
+     "lat": 30.90663,
+     "lon": 79.13369,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher zur Ostwand",
+     "lat": 30.89302,
+     "lon": 79.1473,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Kar unter der Ostwand",
+     "lat": 30.88525,
+     "lon": 79.14397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld der Ostwand",
+     "lat": 30.88413,
+     "lon": 79.13841,
+     "z": 6130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 4340,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    },
+    {
+     "name": "Gletscher ins Ostkar",
+     "von_z": 4715,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    },
+    {
+     "name": "Hänge ins obere Kar",
+     "von_z": 5270,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Großes Eisfeld der Ostwand",
+     "von_z": 5800,
+     "bis_z": 6130,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Vereiste Felsstufen zum Gipfel",
+     "von_z": 6130,
+     "bis_z": 6512,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/",
+    "https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+   ],
+   "offen": "Auch Abstieg der schweren Routen. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Abruf https://www.summitpost.org/climbing-bhagirathi-ii-alpine-style/854266"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BHAGIRATHI_II_EAST_FACE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_II_NORTH_NORTHWEST_FACE",
+   "name": "Nordwand, irische Route (1981)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "Ian Rea, Tommy Maguire, Dawson Stelfox, 10. September 1981",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2100 m Schnee und Eis, vier Tage",
+   "grad_uiaa": "Eis 55 Grad (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 30.89663,
+     "lon": 79.12202,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Mitte",
+     "lat": 30.89108,
+     "lon": 79.13285,
+     "z": 5580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 30.88719,
+     "lon": 79.1348,
+     "z": 6090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Nandanvan",
+     "von_z": 4340,
+     "bis_z": 5070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/the-irish-himalayan-expedition-to-garhwal-1981"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5070,
+     "bis_z": 5580,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/the-irish-himalayan-expedition-to-garhwal-1981"
+    },
+    {
+     "name": "Mittlere Eisflanke",
+     "von_z": 5580,
+     "bis_z": 6090,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/expeditions/the-irish-himalayan-expedition-to-garhwal-1981"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 6090,
+     "bis_z": 6512,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ 1986 57-64 Moran Gangotri.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mef.org.uk/expeditions/the-irish-himalayan-expedition-to-garhwal-1981",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ 1986 57-64 Moran Gangotri.pdf"
+   ],
+   "offen": "Im alten Stand Nordnordwestwand genannt, die Quellen sagen Nordwand. Verlauf am Gelände geschätzt.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Abruf https://www.mef.org.uk/expeditions/the-irish-himalayan-expedition-to-garhwal-1981"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_II_WEST_FACE_TO_WEST_RIDGE",
+   "name": "Westwand und Westgrat (Italiener 1984)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "A. Sarchi, V. Raveschietto, E. Bonapace, 6. bis 9. Oktober 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels V, Eis 55 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 30.88219,
+     "lon": 79.12258,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Westgrat",
+     "lat": 30.8833,
+     "lon": 79.12924,
+     "z": 5875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat oben",
+     "lat": 30.88386,
+     "lon": 79.13202,
+     "z": 6265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4340,
+     "bis_z": 5270,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198529701"
+    },
+    {
+     "name": "Westwand",
+     "von_z": 5270,
+     "bis_z": 5875,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198529701"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5875,
+     "bis_z": 6265,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ 1986 57-64 Moran Gangotri.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6265,
+     "bis_z": 6512,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ 1986 57-64 Moran Gangotri.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198529701",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ 1986 57-64 Moran Gangotri.pdf"
+   ],
+   "offen": "Belegt sind Jahr, Team und neue Route an der Westseite. Verlauf geschätzt.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Abruf https://publications.americanalpineclub.org/articles/12198529701"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_II_SOUTHEAST_RIDGE_SOUTHEAST_FACE",
+   "name": "Südostwand (Tschechen 1979)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Zdeněk Lukeš, Jan Stráský, Jiří Vitha, 1. Oktober 1979",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad",
+   "grad_uiaa": "Fels III, Eis 50 Grad (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Ostseite",
+     "lat": 30.90663,
+     "lon": 79.13369,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Kar unter der Ostwand",
+     "lat": 30.88525,
+     "lon": 79.14397,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostwand",
+     "lat": 30.87775,
+     "lon": 79.13674,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostschulter",
+     "lat": 30.88052,
+     "lon": 79.13647,
+     "z": 6295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 4340,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Gletscher ins Kar unter der Ostwand",
+     "von_z": 4715,
+     "bis_z": 5800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 5800,
+     "bis_z": 6070,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Steile Flanke zur Schulter",
+     "von_z": 6070,
+     "bis_z": 6295,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    },
+    {
+     "name": "Schulter zum Gipfel",
+     "von_z": 6295,
+     "bis_z": 6512,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/",
+    "https://americanalpineclub.org/publications/aaj/asia-india-garhwal-meru-attempt-and-bhagirathi-ii-ascent/"
+   ],
+   "offen": "Der alte Stand nennt 1987, belegt ist eine Begehung der Südostwand 1979 im Alpinstil mit Abstieg über die Ostwand. Ob 1987 eine andere Linie war, ist offen.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Bhagirathi II southeast face 1987 expedition Gangotri ascent AAJ 1988",
+    "Asia India-Garhwal Bhagirathi II American Alpine Journal 1988 climbs and expeditions",
+    "Abruf https://americanalpineclub.org/publications/aaj/asia-india-garhwal-bhagirathi-ii-and-iii-1976/"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_II_COMPLETE_NORTHEAST_RIDGE",
+   "name": "Kompletter Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2022,
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "Fels V, Eis 60 Grad (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Ostseite",
+     "lat": 30.90663,
+     "lon": 79.13369,
+     "z": 4715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 30.89497,
+     "lon": 79.1448,
+     "z": 5470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat Mitte",
+     "lat": 30.89191,
+     "lon": 79.14035,
+     "z": 5870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat oben",
+     "lat": 30.88691,
+     "lon": 79.13674,
+     "z": 6230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne zum vorgeschobenen Lager",
+     "von_z": 4340,
+     "bis_z": 4715,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+    },
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4715,
+     "bis_z": 5470,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5470,
+     "bis_z": 5870,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+    },
+    {
+     "name": "Scharfer Mittelteil",
+     "von_z": 5870,
+     "bis_z": 6230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 6230,
+     "bis_z": 6512,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_II"
+   ],
+   "offen": "Nicht nachprüfbar. Der alte Stand nennt eine erste vollständige Begehung 2022, die angegebene Quelle war nicht abrufbar und die Suche fand nichts. Verlauf frei geschätzt.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Bhagirathi II southeast face 1987 expedition Gangotri ascent AAJ 1988",
+    "Asia India-Garhwal Bhagirathi II American Alpine Journal 1988 climbs and expeditions",
+    "Bhagirathi II Northeast Ridge first complete ascent AAJ 2023 Gangotri alpine style",
+    "Bhagirathi II 2022 new route northeast ridge alpinists Garhwal first ascent of the whole ridge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_II_SSW_SLOWENEN",
+   "name": "Südsüdwestwand, slowenische Route (2009)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Rok Blagus, Luka Lindič, Marko Prezelj, 29. September bis 1. Oktober 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 6b+, M8, WI6+, 1300 m",
+   "grad_uiaa": "Fels VIII, M8, WI6+",
+   "wert_fels": 8,
+   "wert_eis": 8,
+   "mixed": "M8",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.905,
+     "lon": 79.108,
+     "z": 4340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südsüdwestwand",
+     "lat": 30.87302,
+     "lon": 79.11674,
+     "z": 4975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak",
+     "lat": 30.875,
+     "lon": 79.122,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 30.88108,
+     "lon": 79.12647,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "lat": 30.88247,
+     "lon": 79.13091,
+     "z": 6135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi II",
+     "lat": 30.88358,
+     "lon": 79.1348,
+     "z": 6512,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4340,
+     "bis_z": 4975,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4975,
+     "bis_z": 5300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+    },
+    {
+     "name": "Steile Mixedwand",
+     "von_z": 5300,
+     "bis_z": 5620,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+    },
+    {
+     "name": "Mixed zum Südwestgrat",
+     "von_z": 5620,
+     "bis_z": 6135,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+    },
+    {
+     "name": "Südwestgrat zum Gipfel",
+     "von_z": 6135,
+     "bis_z": 6512,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html",
+    "https://www.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "https://alpinist.com/?p=54572"
+   ],
+   "offen": "Überschreitung mit Abstieg über die Ostwand. Höhen geschätzt.",
+   "gesucht": [
+    "Bhagirathi II 6512 first ascent 1938 east face routes southeast ridge complete northeast ridge 2022",
+    "Bhagirathi II 1981 north-northwest face new route; 1987 southeast face",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/bhagirathi-new-routes-for-prezelj-blagus-and-lindic.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}

@@ -176,7 +176,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Shivling (6543 m), 7, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_SHIVLING.json`
 - [x] Bhagirathi III (6454 m), 6, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_III.json`
 - [x] Thalay Sagar (6904 m), 9, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_THALAY_SAGAR.json`
-- [ ] Bhagirathi II (6512 m), 5, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_II.json`
+- [x] Bhagirathi II (6512 m), 5, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_II.json`
 - [ ] Kamet (7756 m), 4, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_KAMET.json`
 - [ ] Bhagirathi I (6856 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_I.json`
 - [ ] Nilkantha (6596 m), 4, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_NILKANTHA.json`
