@@ -4175,7 +4175,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Tingri",
+    "hoehe_m": 4350,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 237,
@@ -4200,7 +4207,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Hor",
+    "hoehe_m": 4600,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 238,
@@ -4225,7 +4238,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Pe",
+    "hoehe_m": 2900,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 240,
@@ -4274,7 +4294,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Chhokangparo",
+    "hoehe_m": 3000,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 241,
@@ -4299,7 +4325,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Yebbi Bou",
+    "hoehe_m": 1500,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 247,
@@ -4330,7 +4362,13 @@
      "ziel": "Hubschrauber",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 13,
+    "name": "Kuummiit",
+    "hoehe_m": 10,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 248,
@@ -4367,7 +4405,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Arandu",
+    "hoehe_m": 2770,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 251,
@@ -4398,7 +4443,589 @@
      "ziel": "Landung auf dem Gletscher",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "unbewohnte Küste und Inlandeis"
+   }
+  },
+  {
+   "massiv": 123,
+   "basislager": "Federation Peak",
+   "berge": "Federation Peak",
+   "hoehe_m": 800,
+   "lage": [
+    -43.27,
+    146.47
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Farmhouse Creek",
+     "hoehe_m": 200,
+     "lage": [
+      -43.24,
+      146.64
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 14,
+     "beleg": "belegt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "belegt",
+   "quelle": "https://en.wikipedia.org/wiki/Federation_Peak",
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Geeveston",
+    "hoehe_m": 30,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 56,
+   "basislager": "Mount Aspiring",
+   "berge": "Mount Aspiring",
+   "hoehe_m": 1800,
+   "lage": [
+    -44.4,
+    168.73
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Raspberry Flat",
+     "hoehe_m": 450,
+     "lage": [
+      -44.5,
+      168.74
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 11,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "abgeleitet",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea",
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Wanaka",
+    "hoehe_m": 280,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 229,
+   "basislager": "Ras Dashen",
+   "berge": "Ras Dashen",
+   "hoehe_m": 3900,
+   "lage": [
+    13.22,
+    38.38
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Debark",
+     "hoehe_m": 2850,
+     "lage": [
+      13.14,
+      37.9
+     ],
+     "gehtage": 4,
+     "luftlinie_km": 53,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "abgeleitet",
+   "quelle": "https://en.wikivoyage.org/wiki/Simien_National_Park",
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Ambiko",
+    "hoehe_m": 3200,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 222,
+   "basislager": "Mount Olympus (Washington)",
+   "berge": "Mount Olympus",
+   "hoehe_m": 1300,
+   "lage": [
+    47.82,
+    -123.69
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Hoh-Straßenende",
+     "hoehe_m": 180,
+     "lage": [
+      47.86,
+      -123.93
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 18,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "abgeleitet",
+   "quelle": "https://en.wikipedia.org/wiki/Hoh_River",
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Forks",
+    "hoehe_m": 90,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 78,
+   "basislager": "Mount Robson (Berg Lake)",
+   "berge": "Mount Robson",
+   "hoehe_m": 1650,
+   "lage": [
+    53.14,
+    -119.12
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße am Robson River",
+     "hoehe_m": 850,
+     "lage": [
+      53.04,
+      -119.23
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 13,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Valemount",
+    "hoehe_m": 800,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 78,
+   "basislager": "Mount Assiniboine",
+   "berge": "Mount Assiniboine",
+   "hoehe_m": 2200,
+   "lage": [
+    50.89,
+    -115.63
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Mount Shark, Ende der Waldstraße",
+     "hoehe_m": 1750,
+     "lage": [
+      50.84,
+      -115.4
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 17,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Canmore",
+    "hoehe_m": 1300,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 82,
+   "basislager": "Talgar",
+   "berge": "Pik Talgar, Pik Komsomol",
+   "hoehe_m": 3200,
+   "lage": [
+    43.11,
+    77.27
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Alma-Ata",
+     "hoehe_m": 800,
+     "lage": [
+      43.24,
+      76.95
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 30,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Talgar",
+    "hoehe_m": 1000,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 87,
+   "basislager": "Marmolejo und San José",
+   "berge": "Marmolejo, San José",
+   "hoehe_m": 3100,
+   "lage": [
+    -33.75,
+    -69.9
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Baños Morales",
+     "hoehe_m": 1800,
+     "lage": [
+      -33.83,
+      -70.05
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 16,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Baños Morales",
+    "hoehe_m": 1800,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 126,
+   "basislager": "Frenchmans Cap",
+   "berge": "Frenchmans Cap",
+   "hoehe_m": 900,
+   "lage": [
+    -42.27,
+    145.82
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Lyell Highway",
+     "hoehe_m": 400,
+     "lage": [
+      -42.21,
+      145.96
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 13,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Derwent Bridge",
+    "hoehe_m": 750,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 235,
+   "basislager": "Mount Meru",
+   "berge": "Mount Meru",
+   "hoehe_m": 3560,
+   "lage": [
+    -3.24,
+    36.77
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Momella",
+     "hoehe_m": 1500,
+     "lage": [
+      -3.22,
+      36.87
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 11,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Momella",
+    "hoehe_m": 1500,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 250,
+   "basislager": "Karisimbi",
+   "berge": "Mount Karisimbi",
+   "hoehe_m": 3700,
+   "lage": [
+    -1.5,
+    29.45
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Kinigi",
+     "hoehe_m": 2100,
+     "lage": [
+      -1.44,
+      29.57
+     ],
+     "gehtage": 2,
+     "luftlinie_km": 15,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Kinigi",
+    "hoehe_m": 2100,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 210,
+   "basislager": "Jongsang und Domo",
+   "berge": "Jongsang, Domo",
+   "hoehe_m": 5000,
+   "lage": [
+    27.87,
+    88.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Dharan",
+     "hoehe_m": 350,
+     "lage": [
+      26.81,
+      87.28
+     ],
+     "gehtage": 20,
+     "luftlinie_km": 143,
+     "beleg": "geschätzt"
+    },
+    {
+     "ab": 1990,
+     "ort": "Taplejung",
+     "hoehe_m": 1800,
+     "lage": [
+      27.35,
+      87.67
+     ],
+     "gehtage": 13,
+     "luftlinie_km": 72,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [
+    {
+     "ab": 1990,
+     "ziel": "Suketar (Taplejung)",
+     "gehtage": 13
+    }
+   ],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Ghunsa",
+    "hoehe_m": 3595,
+    "herkunft": "abgeleitet",
+    "quelle": "https://himalayanquests.com/?p=5350"
+   }
+  },
+  {
+   "massiv": 216,
+   "basislager": "Mount Sanford",
+   "berge": "Mount Sanford",
+   "hoehe_m": 2500,
+   "lage": [
+    62.21,
+    -144.1
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Straße bei Gulkana",
+     "hoehe_m": 500,
+     "lage": [
+      62.27,
+      -145.38
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 67,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Gulkana",
+    "hoehe_m": 450,
+    "herkunft": "geschätzt"
+   }
+  },
+  {
+   "massiv": 223,
+   "basislager": "Erebus",
+   "berge": "Mount Erebus, Mount Terror",
+   "hoehe_m": 1800,
+   "lage": [
+    -77.5,
+    167.4
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Scott Base, auf Ski",
+     "hoehe_m": 10,
+     "lage": [
+      -77.85,
+      166.77
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 42,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "Antarktis, unbewohnt"
+   }
+  },
+  {
+   "massiv": 246,
+   "basislager": "Mount Lister",
+   "berge": "Mount Lister",
+   "hoehe_m": 1500,
+   "lage": [
+    -78.05,
+    162.8
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Küste am McMurdo-Sund, auf Ski",
+     "hoehe_m": 0,
+     "lage": [
+      -78.0,
+      163.8
+     ],
+     "gehtage": 3,
+     "luftlinie_km": 24,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "Antarktis, unbewohnt"
+   }
+  },
+  {
+   "massiv": 243,
+   "basislager": "Mount Minto",
+   "berge": "Mount Minto",
+   "hoehe_m": 1500,
+   "lage": [
+    -71.75,
+    169.0
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Küste, mit dem Schiff, auf Ski",
+     "hoehe_m": 0,
+     "lage": [
+      -72.0,
+      170.2
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 50,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "quelle": "Konzept P192",
+    "hinweis": "Antarktis, unbewohnt"
+   }
+  },
+  {
+   "massiv": 219,
+   "basislager": "Barbeau Peak",
+   "berge": "Barbeau Peak, Commonwealth Mountain",
+   "hoehe_m": 1200,
+   "lage": [
+    81.9,
+    -75.0
+   ],
+   "start": [
+    {
+     "ab": 1963,
+     "ort": "Tanquary Fjord, mit dem Flugzeug, auf Ski",
+     "hoehe_m": 10,
+     "lage": [
+      81.4,
+      -76.9
+     ],
+     "gehtage": 5,
+     "luftlinie_km": 63,
+     "beleg": "geschätzt"
+    }
+   ],
+   "flug": [],
+   "herkunft": "geschätzt",
+   "erstes_dorf": {
+    "gehtage": null,
+    "name": null,
+    "hoehe_m": null,
+    "herkunft": "abgeleitet",
+    "hinweis": "unbewohnte Insel, nächstes Dorf weiter als zwei Wochen"
+   }
   }
  ]
 }
