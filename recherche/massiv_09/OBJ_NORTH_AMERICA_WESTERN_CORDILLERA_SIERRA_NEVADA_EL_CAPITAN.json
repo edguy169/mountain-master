@@ -6355,7 +6355,917 @@
    ],
    "offen": "Lage zwischen Dihedral Wall und Excalibur aus dem Einstieg an La Escuela geschlossen. Höhen der Wegpunkte aus den Seillängen geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
    "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_SON_OF_HEART",
+   "name": "Son of Heart",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Rick Sylvester, Claude Wreford-Brown",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A3, 31 Seillängen, rund 850 m",
+   "grad_uiaa": "VI+ und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -110,
+   "verzweigt_von": [
+    "SALATH_WALL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg Free Blast",
+     "lat": 37.72939,
+     "lon": -119.63776,
+     "z": 1331,
+     "genau": "geschätzt",
+     "saeule_m": -110
+    },
+    {
+     "name": "Half Dollar",
+     "lat": 37.72969,
+     "lon": -119.63728,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": -100
+    },
+    {
+     "name": "Mammoth Terraces",
+     "lat": 37.73001,
+     "lon": -119.63685,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": -95
+    },
+    {
+     "name": "Heart Ledges",
+     "lat": 37.73035,
+     "lon": -119.63724,
+     "z": 1625,
+     "genau": "geschätzt",
+     "saeule_m": -150
+    },
+    {
+     "name": "Rechte Seite des Herzens",
+     "lat": 37.73055,
+     "lon": -119.63744,
+     "z": 1690,
+     "genau": "geschätzt",
+     "saeule_m": -180
+    },
+    {
+     "name": "Band über Länge 16",
+     "lat": 37.73057,
+     "lon": -119.63743,
+     "z": 1735,
+     "genau": "geschätzt",
+     "saeule_m": -177
+    },
+    {
+     "name": "Heartbreak Hotel",
+     "lat": 37.7306,
+     "lon": -119.63747,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -182
+    },
+    {
+     "name": "Kierkegaard und Nietzsche Kamin",
+     "lat": 37.73062,
+     "lon": -119.63752,
+     "z": 1900,
+     "genau": "geschätzt",
+     "saeule_m": -190
+    },
+    {
+     "name": "Coffin Corner unter dem großen Dach",
+     "lat": 37.73066,
+     "lon": -119.63755,
+     "z": 1985,
+     "genau": "geschätzt",
+     "saeule_m": -193
+    },
+    {
+     "name": "Tonsillectomy Traverse",
+     "lat": 37.73059,
+     "lon": -119.6374,
+     "z": 2030,
+     "genau": "geschätzt",
+     "saeule_m": -178
+    },
+    {
+     "name": "Steile obere Wand",
+     "lat": 37.73062,
+     "lon": -119.63744,
+     "z": 2100,
+     "genau": "geschätzt",
+     "saeule_m": -182
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73073,
+     "lon": -119.63731,
+     "z": 2151,
+     "genau": "geschätzt",
+     "saeule_m": -185
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Free Blast, Platten und Half Dollar zu den Mammoth Terraces",
+     "von_z": 1331,
+     "bis_z": 1625,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106154042/salathe-wall",
+     "haken": 1
+    },
+    {
+     "name": "Rechte Seite des Herzens mit grasigen Rissen",
+     "bis_z": 1735,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 1,
+     "von_z": 1625
+    },
+    {
+     "name": "Verschneidungen zum Heartbreak Hotel",
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 2,
+     "von_z": 1735
+    },
+    {
+     "name": "Cliffstellen und weite Längen",
+     "bis_z": 1860,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Kierkegaard und Nietzsche Kamin",
+     "bis_z": 1960,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 0,
+     "von_z": 1860
+    },
+    {
+     "name": "Coffin Corner und großes Dach",
+     "bis_z": 2030,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 2,
+     "von_z": 1960
+    },
+    {
+     "name": "Steile obere Längen",
+     "bis_z": 2151,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 2,
+     "von_z": 2030
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/201938943/son-of-heart",
+    "https://montblanclines.com/product-page/el-capitan",
+    "https://www.summitpost.org/el-capitan/150993"
+   ],
+   "gesucht": [
+    "El Corazon El Capitan Huber 2001 free route Heart Son of Heart Sunkist pitches AAJ"
+   ],
+   "offen": "Verlauf aus der Beschreibung bis zu den oberen Längen. Die letzten Längen sind nicht beschrieben. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_SUNKIST",
+   "name": "Sunkist",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Bill Price, Dale Bard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A4, 30 Seillängen, rund 880 m",
+   "grad_uiaa": "V+ und A3+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -110,
+   "verzweigt_von": [
+    "MAGIC_MUSHROOM",
+    "SALATH_WALL",
+    "SON_OF_HEART"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg Free Blast",
+     "lat": 37.72939,
+     "lon": -119.63776,
+     "z": 1331,
+     "genau": "geschätzt",
+     "saeule_m": -110
+    },
+    {
+     "name": "Half Dollar",
+     "lat": 37.72969,
+     "lon": -119.63728,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": -100
+    },
+    {
+     "name": "Mammoth Terraces",
+     "lat": 37.73001,
+     "lon": -119.63685,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": -95
+    },
+    {
+     "name": "Gray Ledges",
+     "lat": 37.73022,
+     "lon": -119.63698,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -120
+    },
+    {
+     "name": "Eigene Linie links über den Gray Ledges",
+     "lat": 37.73038,
+     "lon": -119.63714,
+     "z": 1860,
+     "genau": "geschätzt",
+     "saeule_m": -145
+    },
+    {
+     "name": "Goldene Headwall links der Shield Headwall",
+     "lat": 37.73056,
+     "lon": -119.63735,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": -175
+    },
+    {
+     "name": "Tonsillectomy Traverse",
+     "lat": 37.73059,
+     "lon": -119.6374,
+     "z": 2030,
+     "genau": "geschätzt",
+     "saeule_m": -178
+    },
+    {
+     "name": "Steile obere Wand",
+     "lat": 37.73062,
+     "lon": -119.63744,
+     "z": 2100,
+     "genau": "geschätzt",
+     "saeule_m": -182
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73073,
+     "lon": -119.63731,
+     "z": 2151,
+     "genau": "geschätzt",
+     "saeule_m": -185
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Free Blast, Platten und Half Dollar zu den Mammoth Terraces",
+     "von_z": 1331,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106154042/salathe-wall",
+     "haken": 1
+    },
+    {
+     "name": "Längen der Magic Mushroom zu den Gray Ledges",
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120725764/sunkist",
+     "haken": 1,
+     "von_z": 1650
+    },
+    {
+     "name": "Eigenes Gelände links der Shield Headwall",
+     "bis_z": 1920,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120725764/sunkist",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Glatte goldene Wand mit feinem Riss",
+     "bis_z": 2030,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/120725764/sunkist",
+     "haken": 2,
+     "von_z": 1920
+    },
+    {
+     "name": "Steile obere Längen",
+     "bis_z": 2151,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/201938943/son-of-heart",
+     "haken": 2,
+     "von_z": 2030
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/120725764/sunkist",
+    "https://climbing-history.org/crag/8023/el-capitan",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "El Corazon El Capitan Huber 2001 free route Heart Son of Heart Sunkist pitches AAJ"
+   ],
+   "offen": "Anfang über Free Blast und vier Längen der Magic Mushroom, Ende mit den letzten fünf Längen der Son of Heart. Belegter Schwierigkeitsgrad in der Liste 5.7 A3+, auf Mountain Project höher. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_TRIPLE_DIRECT",
+   "name": "Triple Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "Jim Bridwell, Kim Schmitz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 C2, 30 Seillängen, rund 970 m",
+   "grad_uiaa": "V+ und A2",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -110,
+   "verzweigt_von": [
+    "MUIR_WALL",
+    "SALATH_WALL",
+    "THE_NOSE"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg Free Blast",
+     "lat": 37.72939,
+     "lon": -119.63776,
+     "z": 1331,
+     "genau": "geschätzt",
+     "saeule_m": -110
+    },
+    {
+     "name": "Half Dollar",
+     "lat": 37.72969,
+     "lon": -119.63728,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": -100
+    },
+    {
+     "name": "Mammoth Terraces",
+     "lat": 37.73001,
+     "lon": -119.63685,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": -95
+    },
+    {
+     "name": "Gray Ledges",
+     "lat": 37.73018,
+     "lon": -119.63689,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -110
+    },
+    {
+     "name": "Muir Wall unter dem Shield Roof",
+     "lat": 37.73023,
+     "lon": -119.63697,
+     "z": 1870,
+     "genau": "geschätzt",
+     "saeule_m": -118
+    },
+    {
+     "name": "Quergang zur Nose",
+     "lat": 37.73006,
+     "lon": -119.63634,
+     "z": 1885,
+     "genau": "geschätzt",
+     "saeule_m": -65
+    },
+    {
+     "name": "Camp IV",
+     "lat": 37.73,
+     "lon": -119.63597,
+     "z": 1895,
+     "genau": "geschätzt",
+     "saeule_m": -25
+    },
+    {
+     "name": "Great Roof",
+     "lat": 37.73007,
+     "lon": -119.63637,
+     "z": 1945,
+     "genau": "geschätzt",
+     "saeule_m": -10
+    },
+    {
+     "name": "Camp V",
+     "lat": 37.73013,
+     "lon": -119.63666,
+     "z": 2005,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    },
+    {
+     "name": "Camp VI",
+     "lat": 37.7302,
+     "lon": -119.6368,
+     "z": 2065,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Changing Corners",
+     "lat": 37.73022,
+     "lon": -119.6368,
+     "z": 2095,
+     "genau": "geschätzt",
+     "saeule_m": 5
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73027,
+     "lon": -119.63662,
+     "z": 2136,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Free Blast, Platten und Half Dollar zu den Mammoth Terraces",
+     "von_z": 1331,
+     "bis_z": 1650,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106154042/salathe-wall",
+     "haken": 1
+    },
+    {
+     "name": "Muir Wall zu den Gray Ledges",
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106141505/triple-direct",
+     "haken": 1,
+     "von_z": 1650
+    },
+    {
+     "name": "Muir Wall bis unter das Shield Roof",
+     "bis_z": 1870,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106141505/triple-direct",
+     "haken": 1,
+     "von_z": 1800
+    },
+    {
+     "name": "Drei Längen Quergang zum Camp IV",
+     "bis_z": 1895,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106141505/triple-direct",
+     "haken": 1,
+     "von_z": 1870
+    },
+    {
+     "name": "Great Roof und Pancake Flake",
+     "von_z": 1895,
+     "bis_z": 2005,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Glowering Spot zu Camp VI",
+     "von_z": 2005,
+     "bis_z": 2065,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 1
+    },
+    {
+     "name": "Changing Corners und Bohrhakenleiter zum Ausstieg",
+     "von_z": 2065,
+     "bis_z": 2136,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105924807/the-nose",
+     "haken": 2
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106141505/triple-direct",
+    "https://Summitpost.org/el-capitan-triple-direct-in-1980/433425",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "El Corazon El Capitan Huber 2001 free route Heart Son of Heart Sunkist pitches AAJ"
+   ],
+   "offen": "Verbindet Salathé (Längen 1 bis 10), Muir Wall und Nose. Das Jahr 1969 und die Erstbegeher sind belegt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_EL_CORAZON",
+   "name": "El Corazón",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Alexander Huber, Thomas Huber",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.13b frei, 35 Seillängen",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -110,
+   "verzweigt_von": [
+    "HEART_ROUTE",
+    "SALATH_WALL",
+    "SON_OF_HEART"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg Free Blast",
+     "lat": 37.72939,
+     "lon": -119.63776,
+     "z": 1331,
+     "genau": "geschätzt",
+     "saeule_m": -110
+    },
+    {
+     "name": "Half Dollar",
+     "lat": 37.72969,
+     "lon": -119.63728,
+     "z": 1500,
+     "genau": "geschätzt",
+     "saeule_m": -100
+    },
+    {
+     "name": "Mammoth Terraces",
+     "lat": 37.73001,
+     "lon": -119.63685,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": -95
+    },
+    {
+     "name": "Heart Ledges",
+     "lat": 37.73035,
+     "lon": -119.63724,
+     "z": 1625,
+     "genau": "geschätzt",
+     "saeule_m": -150
+    },
+    {
+     "name": "Rechte Seite des Herzens",
+     "lat": 37.73055,
+     "lon": -119.63744,
+     "z": 1690,
+     "genau": "geschätzt",
+     "saeule_m": -180
+    },
+    {
+     "name": "Band über Länge 16",
+     "lat": 37.73057,
+     "lon": -119.63743,
+     "z": 1735,
+     "genau": "geschätzt",
+     "saeule_m": -177
+    },
+    {
+     "name": "Heartbreak Hotel",
+     "lat": 37.7306,
+     "lon": -119.63747,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -182
+    },
+    {
+     "name": "Kierkegaard und Nietzsche Kamin",
+     "lat": 37.73062,
+     "lon": -119.63752,
+     "z": 1900,
+     "genau": "geschätzt",
+     "saeule_m": -190
+    },
+    {
+     "name": "Coffin Corner unter dem großen Dach",
+     "lat": 37.73066,
+     "lon": -119.63755,
+     "z": 1985,
+     "genau": "geschätzt",
+     "saeule_m": -193
+    },
+    {
+     "name": "Tower to the People",
+     "lat": 37.73085,
+     "lon": -119.63787,
+     "z": 1990,
+     "genau": "geschätzt",
+     "saeule_m": -230
+    },
+    {
+     "name": "A5 Traverse",
+     "lat": 37.73081,
+     "lon": -119.63768,
+     "z": 2100,
+     "genau": "geschätzt",
+     "saeule_m": -215
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.7309,
+     "lon": -119.63781,
+     "z": 2159,
+     "genau": "geschätzt",
+     "saeule_m": -230
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Free Blast, Platten und Half Dollar zu den Mammoth Terraces",
+     "von_z": 1331,
+     "bis_z": 1625,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106154042/salathe-wall",
+     "haken": 1
+    },
+    {
+     "name": "Herz und Verschneidungen der Son of Heart",
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125021755/el-corazon",
+     "haken": 2,
+     "von_z": 1625
+    },
+    {
+     "name": "Weite Längen und Kamine",
+     "bis_z": 1960,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125021755/el-corazon",
+     "haken": 0,
+     "von_z": 1800
+    },
+    {
+     "name": "Dachquergang",
+     "bis_z": 1990,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/125021755/el-corazon",
+     "haken": 2,
+     "von_z": 1960
+    },
+    {
+     "name": "A5 Traverse",
+     "von_z": 1990,
+     "bis_z": 2100,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/crag/8023/el-capitan",
+     "haken": 3
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2100,
+     "bis_z": 2159,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/crag/8023/el-capitan",
+     "haken": 2
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/125021755/el-corazon",
+    "https://climbing-history.org/climb/1597",
+    "https://www.planetmountain.com/en/news/climbing/alexander-huber-and-el-corazon.html"
+   ],
+   "gesucht": [
+    "El Corazon El Capitan Huber 2001 free route Heart Son of Heart Sunkist pitches AAJ"
+   ],
+   "offen": "Belegt ist die Verbindung aus Salathé, Flight of the Albatross, Son of Heart und Heart Route. An welchen Stellen genau gewechselt wird, ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
+   "nachtrag": true
   }
  ],
- "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden."
+ "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben."
 }

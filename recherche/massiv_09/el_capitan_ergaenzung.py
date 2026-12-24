@@ -156,3 +156,36 @@ R('COSMOS','Cosmos',1972,'Jim Dunn (allein)','VI 5.9 A4, 26 Seillängen, rund 88
 
 F('Winds of Change','VI 5.10 A5, Richard Jensen allein 1991','bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt')
 F('Timbuktu Left','VI 5.10 A3, Fabrizio Perlotto 1988','kein Verlauf gefunden')
+
+# --- Herz und Triple Direct
+Q_HERZ='El Corazon El Capitan Huber 2001 free route Heart Son of Heart Sunkist pitches AAJ'
+R('SON_OF_HEART','Son of Heart',1971,'Rick Sylvester, Claude Wreford-Brown','VI 5.10 A3, 31 Seillängen, rund 850 m',"VI+ und A3",
+  von('SALATH_WALL',bis='Heart Ledges')+[('Rechte Seite des Herzens',-180,1690),('Band über Länge 16',-177,1735),('Heartbreak Hotel',-182,1800),('Kierkegaard und Nietzsche Kamin',-190,1900),('Coffin Corner unter dem großen Dach',-193,1985),('Tonsillectomy Traverse',-178,2030),('Steile obere Wand',-182,2100),('Ausstieg',-185,'T')],
+  [S('Rechte Seite des Herzens mit grasigen Rissen',1735,'Riss',7,80,3,1,fest='normal'),S('Verschneidungen zum Heartbreak Hotel',1800,'Verschneidung',8,85,3,2),S('Cliffstellen und weite Längen',1860,'Riss',8,85,3,2),
+   S('Kierkegaard und Nietzsche Kamin',1960,'Kamin',7,88,3,0),S('Coffin Corner und großes Dach',2030,'Dach und Überhang',8,95,3,2,markant=True),S('Steile obere Längen','T','Steile Wand',8,90,3,2)],
+  [W+'201938943/son-of-heart',MB,SP],
+  'Verlauf aus der Beschreibung bis zu den oberen Längen. Die letzten Längen sind nicht beschrieben.',
+  [Q_HERZ],stufe='B')
+
+R('SUNKIST','Sunkist',1978,'Bill Price, Dale Bard','VI 5.9 A4, 30 Seillängen, rund 880 m',"V+ und A3+",
+  von('SALATH_WALL',bis='Mammoth Terraces')+von('MAGIC_MUSHROOM',ab='Gray Ledges',bis='Gray Ledges')+[('Eigene Linie links über den Gray Ledges',-145,1860),('Goldene Headwall links der Shield Headwall',-175,1960)]+von('SON_OF_HEART',ab='Tonsillectomy'),
+  [S('Längen der Magic Mushroom zu den Gray Ledges',1800,'Verschneidung',8,85,3,1),S('Eigenes Gelände links der Shield Headwall',1920,'Steile Wand',8,88,3,2),S('Glatte goldene Wand mit feinem Riss',2030,'Riss',8,95,3,2,markant=True)],
+  [W+'120725764/sunkist','https://climbing-history.org/crag/8023/el-capitan',MB],
+  'Anfang über Free Blast und vier Längen der Magic Mushroom, Ende mit den letzten fünf Längen der Son of Heart. Belegter Schwierigkeitsgrad in der Liste 5.7 A3+, auf Mountain Project höher.',
+  [Q_HERZ],stufe='B')
+
+R('TRIPLE_DIRECT','Triple Direct',1969,'Jim Bridwell, Kim Schmitz','VI 5.9 C2, 30 Seillängen, rund 970 m',"V+ und A2",
+  von('SALATH_WALL',bis='Mammoth Terraces')+von('MUIR_WALL',ab='Gray Ledges',bis='Gray Ledges')+[('Muir Wall unter dem Shield Roof',-118,1870),('Quergang zur Nose',-65,1885)]+von('THE_NOSE',ab='Camp IV'),
+  [S('Muir Wall zu den Gray Ledges',1800,'Riss',7,85,3,1),S('Muir Wall bis unter das Shield Roof',1870,'Verschneidung',7,85,3,1),S('Drei Längen Quergang zum Camp IV',1895,'Quergang',7,85,3,1)],
+  [W+'106141505/triple-direct','https://Summitpost.org/el-capitan-triple-direct-in-1980/433425',MB],
+  'Verbindet Salathé (Längen 1 bis 10), Muir Wall und Nose. Das Jahr 1969 und die Erstbegeher sind belegt.',
+  [Q_HERZ],stufe='A')
+
+R('EL_CORAZON','El Corazón',2001,'Alexander Huber, Thomas Huber','VI 5.13b frei, 35 Seillängen',"IX+",
+  von('SALATH_WALL',bis='Heart Ledges')+von('SON_OF_HEART',ab='Rechte Seite',bis='Coffin Corner')+von('HEART_ROUTE',ab='Tower to the People'),
+  [S('Herz und Verschneidungen der Son of Heart',1800,'Verschneidung',8,85,4,2),S('Weite Längen und Kamine',1960,'Kamin',8,88,3,0),S('Dachquergang',1990,'Dach und Überhang',8,95,4,2,markant=True)],
+  [W+'125021755/el-corazon','https://climbing-history.org/climb/1597','https://www.planetmountain.com/en/news/climbing/alexander-huber-and-el-corazon.html'],
+  'Belegt ist die Verbindung aus Salathé, Flight of the Albatross, Son of Heart und Heart Route. An welchen Stellen genau gewechselt wird, ist geschätzt.',
+  [Q_HERZ],stufe='C',wichtig='B')
+
+F('Jolly Roger','VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen','Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben')
