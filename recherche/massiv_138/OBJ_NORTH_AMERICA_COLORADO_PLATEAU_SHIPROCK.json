@@ -1,0 +1,1266 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_SHIPROCK",
+ "name": "Shiprock",
+ "hoehe": 2188,
+ "lat": 36.6876,
+ "lon": -108.8363,
+ "gestein": [
+  {
+   "was": "Turm",
+   "gestein": "Vulkanische Brekzie mit Basaltadern, im unteren Teil viel loses Gestein",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Shiprock",
+   "lat": 36.6876,
+   "lon": -108.8363,
+   "z": 2188,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Shiprock"
+  },
+  {
+   "art": "markant",
+   "name": "Black Bowl",
+   "lat": 36.6888,
+   "lon": -108.837,
+   "z": 1918,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/106139667/regular-route?print=1"
+  },
+  {
+   "art": "markant",
+   "name": "Colorado Col",
+   "lat": 36.6882,
+   "lon": -108.83625,
+   "z": 2070,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/pioneering-ship-rock/702339"
+  },
+  {
+   "art": "markant",
+   "name": "Horn",
+   "lat": 36.68735,
+   "lon": -108.8359,
+   "z": 2115,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/pioneering-ship-rock/702339"
+  },
+  {
+   "art": "biwak",
+   "name": "Biwak im Gipfelkessel 1939",
+   "lat": 36.6875,
+   "lon": -108.83605,
+   "z": 2150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "biwak",
+   "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SHIPROCK_REGULAR_ROUTE_FIRST_ASCENT_ROUTE",
+   "name": "Regular Route (Erstbegehung 1939)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1939,
+   "erstbegeher": "David Brower, John Dyer, Bestor Robinson, Raffi Bedayn",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "grad_original": "Grade V, heute 5.9 C0",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter dem Black Bowl",
+     "lat": 36.6897,
+     "lon": -108.8382,
+     "z": 1822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen unter dem Kessel",
+     "lat": 36.6892,
+     "lon": -108.8374,
+     "z": 1893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Bowl",
+     "lat": 36.6888,
+     "lon": -108.837,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Rinne im Black Bowl",
+     "lat": 36.6885,
+     "lon": -108.8366,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Col",
+     "lat": 36.6882,
+     "lon": -108.83625,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rappel Gully",
+     "lat": 36.6881,
+     "lon": -108.83545,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über der Honeycomb Gully",
+     "lat": 36.68785,
+     "lon": -108.83555,
+     "z": 2075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Horn",
+     "lat": 36.68735,
+     "lon": -108.8359,
+     "z": 2115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shiprock",
+     "lat": 36.6876,
+     "lon": -108.8363,
+     "z": 2188,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinein in den Kessel",
+     "von_z": 1822,
+     "bis_z": 1893,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Lose Stufen zum Black Bowl",
+     "von_z": 1893,
+     "bis_z": 1925,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Flache Rinne aufwärts",
+     "von_z": 1925,
+     "bis_z": 2015,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Riss um den Pfeiler zum Col",
+     "von_z": 2015,
+     "bis_z": 2070,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Abseilen durch die Rappel Gully",
+     "von_z": 2070,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Querung und Double Overhang, technisch",
+     "von_z": 2030,
+     "bis_z": 2075,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+     "schluessel": true
+    },
+    {
+     "name": "Steile Stufen über der Höhle",
+     "von_z": 2075,
+     "bis_z": 2115,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Horn, Querung und Gipfelriss, 5.8",
+     "von_z": 2115,
+     "bis_z": 2188,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+    "https://summitpost.org/pioneering-ship-rock/702339",
+    "https://www.mountainproject.com/route/106139667/regular-route?print=1"
+   ],
+   "gesucht": [
+    "Shiprock regular route 1939 Bestor Robinson Brower Dyer Bedayn line Black Bowl Rappel Gully Horn Pitch description",
+    "Seite geöffnet: https://www.mountainproject.com/route/106139667/regular-route?print=1 (Regular Route)",
+    "Seite geöffnet: https://summitpost.org/pioneering-ship-rock/702339 (Versuch 1937 und Erstbegehung 1939)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12194005400/Shiprock (Bericht Robinson 1939)"
+   ],
+   "offen": "12. Oktober 1939, mit Biwaks. runter in der Rappel Gully. Feldwert nach dem freien Grad. Punkte geschätzt. Klettern ist heute auf dem Navajoland verboten",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ATTEMPT_SHIPROCK_1937_014",
+   "name": "Versuch Ormes 1937",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1937,
+   "erstbegeher": "Robert Ormes",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter dem Black Bowl",
+     "lat": 36.6897,
+     "lon": -108.8382,
+     "z": 1822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen unter dem Kessel",
+     "lat": 36.6892,
+     "lon": -108.8374,
+     "z": 1893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Bowl",
+     "lat": 36.6888,
+     "lon": -108.837,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Rinne im Black Bowl",
+     "lat": 36.6885,
+     "lon": -108.8366,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Col",
+     "lat": 36.6882,
+     "lon": -108.83625,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basaltrippe über dem Colorado Col",
+     "lat": 36.688,
+     "lon": -108.83625,
+     "z": 2095,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinein in den Kessel",
+     "von_z": 1822,
+     "bis_z": 1893,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pioneering-ship-rock/702339"
+    },
+    {
+     "name": "Lose Stufen zum Black Bowl",
+     "von_z": 1893,
+     "bis_z": 1925,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pioneering-ship-rock/702339"
+    },
+    {
+     "name": "Flache Rinne aufwärts",
+     "von_z": 1925,
+     "bis_z": 2015,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pioneering-ship-rock/702339"
+    },
+    {
+     "name": "Riss um den Pfeiler zum Col",
+     "von_z": 2015,
+     "bis_z": 2070,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pioneering-ship-rock/702339"
+    },
+    {
+     "name": "Steile Basaltrippe, Sturzstelle",
+     "von_z": 2070,
+     "bis_z": 2095,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pioneering-ship-rock/702339",
+     "schluessel": true
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/pioneering-ship-rock/702339",
+    "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+   ],
+   "gesucht": [
+    "Shiprock \"Moby Dike\" route description first ascent; Shiprock 1937 attempt Robert Ormes high point",
+    "Seite geöffnet: https://summitpost.org/pioneering-ship-rock/702339 (Versuch 1937 und Erstbegehung 1939)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Shiprock (Übersicht)"
+   ],
+   "offen": "Umkehr nach Sturz an der Rippe. Höhe des höchsten Punkts geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIPROCK_SOUTHWEST_BUTTRESS_BECKEY_ROUTE",
+   "name": "Southwest Buttress (Beckey Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Fred Beckey, Harvey Carter (mit Eric Bjornstad und Alex Bertulis in den Versuchen)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "technisch, Grad nicht genannt",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Rötlicher Fels am Fuß des Pfeilers",
+     "lat": 36.6861,
+     "lon": -108.8369,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verstecktes Kaminsystem",
+     "lat": 36.6863,
+     "lon": -108.8365,
+     "z": 1866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Pfeiler",
+     "lat": 36.68645,
+     "lon": -108.8362,
+     "z": 1915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "White Rope Seillänge und sandige Höhle",
+     "lat": 36.6866,
+     "lon": -108.836,
+     "z": 1945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Riss",
+     "lat": 36.68672,
+     "lon": -108.83578,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische im Westgrat des Südgipfels",
+     "lat": 36.68685,
+     "lon": -108.8356,
+     "z": 2115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den Gipfeln",
+     "lat": 36.6872,
+     "lon": -108.8358,
+     "z": 2136,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shiprock",
+     "lat": 36.6876,
+     "lon": -108.8363,
+     "z": 2188,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin und dünner Riss",
+     "von_z": 1810,
+     "bis_z": 1866,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/"
+    },
+    {
+     "name": "Tiefer ausgestellter Riss",
+     "von_z": 1866,
+     "bis_z": 1915,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/"
+    },
+    {
+     "name": "Überhängende Stufen",
+     "von_z": 1915,
+     "bis_z": 1945,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/"
+    },
+    {
+     "name": "Platten und Kamin",
+     "von_z": 1945,
+     "bis_z": 2040,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/"
+    },
+    {
+     "name": "Westlicher Riss, meist technisch",
+     "von_z": 2040,
+     "bis_z": 2115,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/",
+     "schluessel": true
+    },
+    {
+     "name": "Querung der Westwand des Südgipfels",
+     "von_z": 2115,
+     "bis_z": 2136,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/"
+    },
+    {
+     "name": "Horn Seillänge zum Gipfel",
+     "von_z": 2136,
+     "bis_z": 2188,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/",
+    "https://en.wikipedia.org/wiki/Shiprock"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/a-desert-challenge-shiprock/ (Südwestpfeiler 1965)",
+    "Shiprock east face \"Friggin' in the Riggin'\" route first ascent; Shiprock direct west face 1970 Liska Los Alamos",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Shiprock (Übersicht)"
+   ],
+   "offen": "Gipfel am 30. April 1965. Feldwerte geschätzt, weil kein Grad genannt ist. Verlauf nach Landmarken geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHIPROCK_MOBY_DIKE",
+   "name": "Moby Dike",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Pat Goodman, John Sherman",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+ R, 10 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Longs Col auf der Westseite",
+     "lat": 36.6884,
+     "lon": -108.8376,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter Nord- und Hauptgipfel",
+     "lat": 36.68815,
+     "lon": -108.83705,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarze Basaltader",
+     "lat": 36.6881,
+     "lon": -108.83665,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Nord- und Hauptgipfel",
+     "lat": 36.6879,
+     "lon": -108.8363,
+     "z": 2105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Ostseite",
+     "lat": 36.68772,
+     "lon": -108.8361,
+     "z": 2120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shiprock",
+     "lat": 36.6876,
+     "lon": -108.8363,
+     "z": 2188,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne in den Kessel",
+     "von_z": 1900,
+     "bis_z": 1975,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106609089/moby-dike?print=1"
+    },
+    {
+     "name": "Einstieg in die Basaltader",
+     "von_z": 1975,
+     "bis_z": 2030,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106609089/moby-dike?print=1"
+    },
+    {
+     "name": "Der Basaltader nach links oben folgen, bis 5.10+",
+     "von_z": 2030,
+     "bis_z": 2105,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106609089/moby-dike?print=1",
+     "schluessel": true
+    },
+    {
+     "name": "Nach Süden queren",
+     "von_z": 2105,
+     "bis_z": 2120,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106609089/moby-dike?print=1"
+    },
+    {
+     "name": "Risse in der Nordostwand",
+     "von_z": 2120,
+     "bis_z": 2188,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106609089/moby-dike?print=1"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/106609089/moby-dike?print=1",
+    "https://en.wikipedia.org/wiki/Shiprock"
+   ],
+   "gesucht": [
+    "Shiprock \"Moby Dike\" route description first ascent; Shiprock 1937 attempt Robert Ormes high point",
+    "Seite geöffnet: https://mountainproject.com/route/106609089/moby-dike?print=1 (Moby Dike)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Shiprock (Übersicht)"
+   ],
+   "offen": "Jahr nicht genannt (nach 1963, wohl um 2009). Punkte geschätzt"
+  },
+  {
+   "id": "MM_NEU_SHIPROCK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Regular Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "erstbegeher": "David Brower, John Dyer, Bestor Robinson, Raffi Bedayn",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "grad_original": "Grade V, heute 5.9 C0",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter dem Black Bowl",
+     "lat": 36.6897,
+     "lon": -108.8382,
+     "z": 1822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen unter dem Kessel",
+     "lat": 36.6892,
+     "lon": -108.8374,
+     "z": 1893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Bowl",
+     "lat": 36.6888,
+     "lon": -108.837,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Rinne im Black Bowl",
+     "lat": 36.6885,
+     "lon": -108.8366,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Col",
+     "lat": 36.6882,
+     "lon": -108.83625,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rappel Gully",
+     "lat": 36.6881,
+     "lon": -108.83545,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über der Honeycomb Gully",
+     "lat": 36.68785,
+     "lon": -108.83555,
+     "z": 2075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Horn",
+     "lat": 36.68735,
+     "lon": -108.8359,
+     "z": 2115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shiprock",
+     "lat": 36.6876,
+     "lon": -108.8363,
+     "z": 2188,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinein in den Kessel",
+     "von_z": 1822,
+     "bis_z": 1893,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Lose Stufen zum Black Bowl",
+     "von_z": 1893,
+     "bis_z": 1925,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Flache Rinne aufwärts",
+     "von_z": 1925,
+     "bis_z": 2015,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Riss um den Pfeiler zum Col",
+     "von_z": 2015,
+     "bis_z": 2070,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Abseilen durch die Rappel Gully",
+     "von_z": 2070,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Querung und Double Overhang, technisch",
+     "von_z": 2030,
+     "bis_z": 2075,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+     "schluessel": true
+    },
+    {
+     "name": "Steile Stufen über der Höhle",
+     "von_z": 2075,
+     "bis_z": 2115,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Horn, Querung und Gipfelriss, 5.8",
+     "von_z": 2115,
+     "bis_z": 2188,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+    "https://summitpost.org/pioneering-ship-rock/702339",
+    "https://www.mountainproject.com/route/106139667/regular-route?print=1"
+   ],
+   "gesucht": [],
+   "offen": "Leichtester Weg zum Gipfel. runter in der Rappel Gully",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHIPROCK_REGULAR_ROUTE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SHIPROCK_ABSTIEG",
+   "name": "Üblicher Abstieg (über die Regular Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1939,
+   "erstbegeher": "David Brower, John Dyer, Bestor Robinson, Raffi Bedayn",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "grad_original": "Grade V, heute 5.9 C0",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter dem Black Bowl",
+     "lat": 36.6897,
+     "lon": -108.8382,
+     "z": 1822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen unter dem Kessel",
+     "lat": 36.6892,
+     "lon": -108.8374,
+     "z": 1893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Black Bowl",
+     "lat": 36.6888,
+     "lon": -108.837,
+     "z": 1925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Rinne im Black Bowl",
+     "lat": 36.6885,
+     "lon": -108.8366,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colorado Col",
+     "lat": 36.6882,
+     "lon": -108.83625,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rappel Gully",
+     "lat": 36.6881,
+     "lon": -108.83545,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle über der Honeycomb Gully",
+     "lat": 36.68785,
+     "lon": -108.83555,
+     "z": 2075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Horn",
+     "lat": 36.68735,
+     "lon": -108.8359,
+     "z": 2115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Shiprock",
+     "lat": 36.6876,
+     "lon": -108.8363,
+     "z": 2188,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hinein in den Kessel",
+     "von_z": 1822,
+     "bis_z": 1893,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Lose Stufen zum Black Bowl",
+     "von_z": 1893,
+     "bis_z": 1925,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Flache Rinne aufwärts",
+     "von_z": 1925,
+     "bis_z": 2015,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Riss um den Pfeiler zum Col",
+     "von_z": 2015,
+     "bis_z": 2070,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Abseilen durch die Rappel Gully",
+     "von_z": 2070,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Querung und Double Overhang, technisch",
+     "von_z": 2030,
+     "bis_z": 2075,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+     "schluessel": true
+    },
+    {
+     "name": "Steile Stufen über der Höhle",
+     "von_z": 2075,
+     "bis_z": 2115,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    },
+    {
+     "name": "Horn, Querung und Gipfelriss, 5.8",
+     "von_z": 2115,
+     "bis_z": 2188,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194005400/Shiprock"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194005400/Shiprock",
+    "https://summitpost.org/pioneering-ship-rock/702339",
+    "https://www.mountainproject.com/route/106139667/regular-route?print=1"
+   ],
+   "gesucht": [],
+   "offen": "Zurück über die Regular Route, an der Rappel Gully wieder hinauf. Später auch Abseilen nach Norden. runter in der Rappel Gully",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHIPROCK_REGULAR_ROUTE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

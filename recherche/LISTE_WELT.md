@@ -650,11 +650,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 172.1 Navajo Volcanic Field (1 Ziele, 4 Einträge)
 
-- [ ] Shiprock (2188 m), 4, `recherche/massiv_138/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_SHIPROCK.json`
+- [x] Shiprock (2188 m), 4, `recherche/massiv_138/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_SHIPROCK.json`
 
 ### Stück 173.2 Fisher Towers, The Titan (1 Ziele, 2 Einträge)
 
-- [ ] The Titan (1863 m), 2, `recherche/massiv_140/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_FISHER_TOWERS_THE_TITAN.json`
+- [x] The Titan (1863 m), 2, `recherche/massiv_140/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_FISHER_TOWERS_THE_TITAN.json`
 
 ### Stück 78.1 Teton Range (3 Ziele, 20 Einträge)
 
