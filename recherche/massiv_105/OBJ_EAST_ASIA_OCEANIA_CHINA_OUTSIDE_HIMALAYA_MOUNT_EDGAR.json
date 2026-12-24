@@ -1,0 +1,2097 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MOUNT_EDGAR",
+ "name": "Mount Edgar (E-Gongga, 爱德嘉峰)",
+ "hoehe": 6618,
+ "lat": 29.73375,
+ "lon": 101.91292,
+ "gestein": [
+  {
+   "was": "Wände am Berg",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://sichuanmountainguide.com/?p=1667"
+  },
+  {
+   "was": "Rinne Richtung Xiao Pangwa nördlich des Bergs",
+   "gestein": "nicht bestimmt",
+   "fest": "brüchig",
+   "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-13a.pdf"
+  },
+  {
+   "was": "Mixedlänge der Ostwand",
+   "gestein": "Granit (Zuordnung geschätzt)",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Edgar",
+   "lat": 29.73375,
+   "lon": 101.91292,
+   "z": 6618,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mef.org.uk/uploads/uploads/mef-04-13a.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Nanmenguan-Tal (2017)",
+   "lat": 29.75663,
+   "lon": 101.9332,
+   "z": 3850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager unter der Nordseite (2010)",
+   "lat": 29.7554,
+   "lon": 101.9126,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager auf dem Plateau unter der Westwand (2017)",
+   "lat": 29.7429,
+   "lon": 101.89625,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Höchstes Lager 2001 am Westsporn",
+   "lat": 29.72986,
+   "lon": 101.90319,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel am Südwestgrat",
+   "lat": 29.72847,
+   "lon": 101.90458,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Anmarschlager Ostseite (2010)",
+   "lat": 29.7246,
+   "lon": 101.939,
+   "z": 4100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+  },
+  {
+   "art": "lager",
+   "name": "Höhle am Fuß der ersten Eisrampe (2010)",
+   "lat": 29.72925,
+   "lon": 101.92072,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+  },
+  {
+   "art": "scharte",
+   "name": "Schneesattel oben an der Ostwand",
+   "lat": 29.7304,
+   "lon": 101.915,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+  }
+ ],
+ "bemerkung_orte": "Achtung: Die Koordinate in der Massivliste (29.568, 101.892) liegt rund 18 km zu weit südlich, beim Minya Konka. Der Gipfel liegt nach der britischen Expedition 2004 bei 29°43'59\" N, 101°54' O, im Höhengitter bei 29.7338, 101.9129. Lager- und Geländepunkte aus dem Höhengitter geschätzt.",
+ "bemerkung_fehlend": "Kein Topo der Koreanerroute gefunden. Die Westwandversuche der Russen 2011 und der Koreaner 2000 an der Nordwand sind nicht beschrieben und fehlen als eigene Linie. Britische und russische Anläufe 1981, 1982, 2004 und 2008 erreichten den Gipfelaufbau nicht.",
+ "routen": [
+  {
+   "id": "ROUTE_MX_MOUNT_EDGAR_2001_KOREAN_FIRST_ASCENT_ROUTE",
+   "name": "Westsporn und Südwestgrat (Koreaner 2001)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Kim Jae-myung, Lee Yong-boo, Kim Yong-jai (Alpinclub Mokpo)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch zum oberen Becken",
+     "lat": 29.74986,
+     "lon": 101.90097,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscherplateau unter der Westwand",
+     "lat": 29.7429,
+     "lon": 101.89625,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Westsporn",
+     "lat": 29.73764,
+     "lon": 101.89708,
+     "z": 5391,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Lager 2001 am Westsporn",
+     "lat": 29.72986,
+     "lon": 101.90319,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat oben an der Westwand",
+     "lat": 29.72847,
+     "lon": 101.90458,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat über dem Sattel",
+     "lat": 29.73069,
+     "lon": 101.90875,
+     "z": 6286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 29.73347,
+     "lon": 101.91153,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edgar",
+     "lat": 29.73375,
+     "lon": 101.91292,
+     "z": 6618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher vom Basislager talaufwärts",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Flacher Gletscher bis unter den Eisbruch",
+     "von_z": 4400,
+     "bis_z": 4814,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Eisbruch hinauf ins Becken unter der Westwand",
+     "von_z": 4814,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Sanfter Gletscher vom Plateau an den Fuß des Westsporns",
+     "von_z": 5250,
+     "bis_z": 5391,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Sporn aus Schnee und Eis in der Westwand",
+     "von_z": 5391,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    },
+    {
+     "name": "Oberer Sporn mit Eisstufen bis in den Sattel",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    },
+    {
+     "name": "Verwechteter Südwestgrat",
+     "von_z": 6050,
+     "bis_z": 6286,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Steilerer Grat mit Schneepilzen zum Vorgipfel",
+     "von_z": 6286,
+     "bis_z": 6450,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Senke und Wechtengrat zum Hauptgipfel",
+     "von_z": 6450,
+     "bis_z": 6618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Die Quellen nennen Schnee- und Eissporn in der Westwand, Lager bis 5900 m und den Gipfel über einen Vorgipfel. Steilheit, Grad und genauer Verlauf sind geschätzt. Manche Seiten nennen 2002 statt 2001, ein Bildtext 2000. Anmarsch wie 2017, ob die Koreaner genau so gingen ist nicht belegt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_THE_ROSE_OF_NO_MANS_LAND",
+   "name": "Ostwand und Südgrat: The Rose of No-Man's Land (2010)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Kyle Dempster, Bruce Normand",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5 M6",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Straße im Tal bei Xinxing",
+     "lat": 29.72069,
+     "lon": 101.95208,
+     "z": 3365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anmarschlager am kleinen Gletscher",
+     "lat": 29.7246,
+     "lon": 101.939,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg links der großen Abflussrinne",
+     "lat": 29.72709,
+     "lon": 101.9284,
+     "z": 4860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle am Fuß der ersten Eisrampe",
+     "lat": 29.72925,
+     "lon": 101.92072,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sitzbiwak im steilen Schneefeld",
+     "lat": 29.73011,
+     "lon": 101.91765,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneesattel oben an der Ostwand",
+     "lat": 29.7304,
+     "lon": 101.915,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Runder Südgrat",
+     "lat": 29.73264,
+     "lon": 101.91403,
+     "z": 6441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edgar",
+     "lat": 29.73375,
+     "lon": 101.91292,
+     "z": 6618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schluchtwald, Blockhalden und Rinnen zum Anmarschlager",
+     "von_z": 3365,
+     "bis_z": 4100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Zustieg über Schutt und Eis unter die Wand",
+     "von_z": 4100,
+     "bis_z": 4860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Linke Begrenzung der Abflussrinne, flache Verschneidung",
+     "von_z": 4860,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Drei Seillängen dünnes Steileis",
+     "von_z": 5500,
+     "bis_z": 5800,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Flache Verschneidung unter einem Dach zum Sattel",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Eisquerung an der Südseite und unter Seracs hindurch",
+     "von_z": 6200,
+     "bis_z": 6441,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    },
+    {
+     "name": "Runder Südgrat zum höchsten Punkt",
+     "von_z": 6441,
+     "bis_z": 6618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201103400/The-Rose-of-No-Mans-Land",
+    "https://www.sohu.com/a/811081931_121124433",
+    "https://publications.americanalpineclub.org/articles/12201134801"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Lagerhöhen 4100, 5500, 6200 m belegt, Lagen und die Höhe des Sitzbiwaks geschätzt. M6 und WI5 nach Erstbegeher, die Verteilung auf die Abschnitte ist geschätzt. Start an der Straße im Tal geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_THE_MOONS_POWER",
+   "name": "Westwand: The Moon's Power (2017, solo)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Tomas Franchini",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4+ M4+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": "M4+",
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch zum oberen Becken",
+     "lat": 29.74986,
+     "lon": 101.90097,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscherplateau unter der Westwand",
+     "lat": 29.7429,
+     "lon": 101.89625,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in der linken Westwand",
+     "lat": 29.73579,
+     "lon": 101.89813,
+     "z": 5415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge Eisrinnen in Wandmitte",
+     "lat": 29.73374,
+     "lon": 101.90478,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Mixedzone",
+     "lat": 29.73292,
+     "lon": 101.90744,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Austritt auf den Grat mit Schneepilzen",
+     "lat": 29.7321,
+     "lon": 101.9101,
+     "z": 6359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 29.73347,
+     "lon": 101.91153,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edgar",
+     "lat": 29.73375,
+     "lon": 101.91292,
+     "z": 6618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher vom Basislager talaufwärts",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Flacher Gletscher bis unter den Eisbruch",
+     "von_z": 4400,
+     "bis_z": 4814,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Eisbruch hinauf ins Becken unter der Westwand",
+     "von_z": 4814,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Firn unter der Westwand",
+     "von_z": 5250,
+     "bis_z": 5415,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Schmale Rinnen mit dünnem Eis",
+     "von_z": 5415,
+     "bis_z": 5950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Gemischte Stufen aus Fels und Eis zum Grat",
+     "von_z": 5950,
+     "bis_z": 6359,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Pulverschnee und Eispilze bis unter den Vorgipfel",
+     "von_z": 6359,
+     "bis_z": 6450,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Wechtengrat hinüber zum Gipfel",
+     "von_z": 6450,
+     "bis_z": 6618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://www.sohu.com/a/811081931_121124433"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Rund 1000 m Wandlinie, Grad belegt. Lage der Linie in der Westwand aus dem Höhengitter geschätzt. Dritte Besteigung des Gipfels, Abstieg über den Südwestgrat",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_COLPO_FINALE",
+   "name": "Rechte Westwand: Colpo Finale (2017)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "François Cazzanelli, Matteo Faletti, Tomas Franchini",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI5 90° M",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": "M",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch zum oberen Becken",
+     "lat": 29.74986,
+     "lon": 101.90097,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscherplateau unter der Westwand",
+     "lat": 29.7429,
+     "lon": 101.89625,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in der rechten Westwand",
+     "lat": 29.7322,
+     "lon": 101.89844,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisschlauch in der rechten Wandhälfte",
+     "lat": 29.7307,
+     "lon": 101.90314,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat",
+     "lat": 29.7298,
+     "lon": 101.90596,
+     "z": 6180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat über dem Sattel",
+     "lat": 29.73069,
+     "lon": 101.90875,
+     "z": 6286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 29.73347,
+     "lon": 101.91153,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edgar",
+     "lat": 29.73375,
+     "lon": 101.91292,
+     "z": 6618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher vom Basislager talaufwärts",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Flacher Gletscher bis unter den Eisbruch",
+     "von_z": 4400,
+     "bis_z": 4814,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Eisbruch hinauf ins Becken unter der Westwand",
+     "von_z": 4814,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Gletscherhang an den Fuß der rechten Wandhälfte",
+     "von_z": 5250,
+     "bis_z": 5650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Eisschläuche bis senkrecht, mit Mixedstellen",
+     "von_z": 5650,
+     "bis_z": 6050,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Auslauf der Wand bis zum Südwestgrat",
+     "von_z": 6050,
+     "bis_z": 6180,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Grat der Koreanerroute",
+     "von_z": 6180,
+     "bis_z": 6286,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Grat mit Schneepilzen zum Vorgipfel",
+     "von_z": 6286,
+     "bis_z": 6450,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Letzte Schneeschneide zum Gipfel",
+     "von_z": 6450,
+     "bis_z": 6618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://www.planetmountain.com/en/news/alpinism/mount-edgar-summit-and-new-italian-west-face-climb-in-china.html"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Rund 600 m neue Linie bis zum Südwestgrat, Grad belegt. Lage der Linie und Höhe des Einstiegs geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_NORDWESTGRAT_PILIER",
+   "name": "Versuch Nordwestgrat, Pilier de l'Espoir (2017)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Cazzanelli, Favre, Ratti (umgekehrt auf 6450 m)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch zum oberen Becken",
+     "lat": 29.74986,
+     "lon": 101.90097,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestpfeilers",
+     "lat": 29.74458,
+     "lon": 101.90542,
+     "z": 5325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler über dem unteren Aufschwung",
+     "lat": 29.74153,
+     "lon": 101.90597,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Nordwestgrat",
+     "lat": 29.73875,
+     "lon": 101.90764,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt im oberen Grat",
+     "lat": 29.7348,
+     "lon": 101.9119,
+     "z": 6450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne vom Basislager",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Gletscher an den Fuß des Pfeilers",
+     "von_z": 4400,
+     "bis_z": 5325,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Unterer Pfeiler aus Fels und Eis",
+     "von_z": 5325,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Grat mit unsicherem Schnee",
+     "von_z": 5600,
+     "bis_z": 5900,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Steiler Grataufschwung mit haltlosem Schnee",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf",
+    "https://www.sohu.com/a/811081931_121124433"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Belegt sind Umkehrhöhe 6450 m, technische Schwierigkeit, sehr unsicherer Schnee und 25 Abseilstellen im Rückzug. Verlauf und Grade der Abschnitte sind geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_NORDOSTGRAT",
+   "name": "Versuch Nordostgrat (2017)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Fabrizio Dellai, Matteo Faletti, Tomas Franchini (bis 5840 m)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 29.74236,
+     "lon": 101.92597,
+     "z": 4987,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratkopf",
+     "lat": 29.74153,
+     "lon": 101.92431,
+     "z": 5390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 29.74125,
+     "lon": 101.92014,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt im Nordostgrat",
+     "lat": 29.7403,
+     "lon": 101.9193,
+     "z": 5840,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seitental und Gletscher unter den Nordostgrat",
+     "von_z": 3850,
+     "bis_z": 4987,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Flanke auf den Grat",
+     "von_z": 4987,
+     "bis_z": 5390,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Verschneiter Grat mit Felsstellen",
+     "von_z": 5390,
+     "bis_z": 5750,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Aufschwung ohne sichere Fortsetzung darüber",
+     "von_z": 5750,
+     "bis_z": 5840,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://www.sohu.com/a/811081931_121124433"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Belegt ist nur: zwei Tage bis 5840 m, darüber keine sichere Linie, Rückzug wegen Wärme. Verlauf und Schwierigkeit geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_NORDWAND_RUSSEN_2010",
+   "name": "Versuch Nordwand zum Nordwestgrat (Russen 2010)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Wladimir Belousow, Alexander Nowikow (bis 5900 m)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak in der Nordwand",
+     "lat": 29.74535,
+     "lon": 101.9086,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak in der Nordwand",
+     "lat": 29.7418,
+     "lon": 101.90805,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Sattel im Nordwestgrat",
+     "lat": 29.73875,
+     "lon": 101.90764,
+     "z": 5900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum vorgeschobenen Lager",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
+    },
+    {
+     "name": "Wandfuß mit Lawinenschnee",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
+    },
+    {
+     "name": "Rechte Wandlinie, ein senkrechtes Eisstück",
+     "von_z": 5100,
+     "bis_z": 5560,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
+    },
+    {
+     "name": "Verschneiter Fels ohne Sicherungsmöglichkeit",
+     "von_z": 5560,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-6618m-north-face-attempt/",
+    "https://www.8264.com/viewnews-71849-page-2.html"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Biwakhöhen und Umkehrpunkt belegt, Lagen geschätzt. Rückzug über die Westseite und den Sattel zum Jiazi. 2011 kehrten Russen in der Westwand erneut um, rund 400 m unter dem Gipfel, die Linie dazu ist nicht beschrieben",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_MOUNT_EDGAR_OPEN_SUMMIT_PROJECT_PLAYER_NPC_NEW_ROUTE",
+   "name": "Offenes Projekt: Südostwand (noch ohne Begehung)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "niemand (Anlauf 2009: Jonathan Copp, Micah Dash, Wade Johnson)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Ostseite",
+     "lat": 29.71125,
+     "lon": 101.96236,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager in der breiten Rinne",
+     "lat": 29.7246,
+     "lon": 101.939,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostwand",
+     "lat": 29.7248,
+     "lon": 101.9305,
+     "z": 4640,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Blockwerk aus dem Tal in die Rinne",
+     "von_z": 3000,
+     "bis_z": 4000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=54620"
+    },
+    {
+     "name": "Breite Lawinenrinne unter die Wand",
+     "von_z": 4000,
+     "bis_z": 4640,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/search-for-top-american-climber-abandoned"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201034201",
+    "https://alpinist.com/?p=54620",
+    "https://thebmc.co.uk/search-for-top-american-climber-abandoned"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Im Spiel ist diese Route als freies Neutourenprojekt ohne echtes Vorbild angelegt. Hier auf die bis heute undurchstiegene Südostwand gelegt (Zuordnung von mir, bitte prüfen). Die drei Kletterer starben 2009 im Zustieg in einer Lawine, die Wand selbst wurde nicht berührt. Darüber ist nichts bekannt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über Westsporn und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Kim Jae-myung, Lee Yong-boo, Kim Yong-jai",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch zum oberen Becken",
+     "lat": 29.74986,
+     "lon": 101.90097,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscherplateau unter der Westwand",
+     "lat": 29.7429,
+     "lon": 101.89625,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Westsporn",
+     "lat": 29.73764,
+     "lon": 101.89708,
+     "z": 5391,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Lager 2001 am Westsporn",
+     "lat": 29.72986,
+     "lon": 101.90319,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat oben an der Westwand",
+     "lat": 29.72847,
+     "lon": 101.90458,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat über dem Sattel",
+     "lat": 29.73069,
+     "lon": 101.90875,
+     "z": 6286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 29.73347,
+     "lon": 101.91153,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edgar",
+     "lat": 29.73375,
+     "lon": 101.91292,
+     "z": 6618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher vom Basislager talaufwärts",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Flacher Gletscher bis unter den Eisbruch",
+     "von_z": 4400,
+     "bis_z": 4814,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Eisbruch hinauf ins Becken unter der Westwand",
+     "von_z": 4814,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Sanfter Gletscher vom Plateau an den Fuß des Westsporns",
+     "von_z": 5250,
+     "bis_z": 5391,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Sporn aus Schnee und Eis in der Westwand",
+     "von_z": 5391,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    },
+    {
+     "name": "Oberer Sporn mit Eisstufen bis in den Sattel",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    },
+    {
+     "name": "Verwechteter Südwestgrat",
+     "von_z": 6050,
+     "bis_z": 6286,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Steilerer Grat mit Schneepilzen zum Vorgipfel",
+     "von_z": 6286,
+     "bis_z": 6450,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Senke und Wechtengrat zum Hauptgipfel",
+     "von_z": 6450,
+     "bis_z": 6618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Gleiche Linie wie die Erstbesteigung, sie gilt als Normalweg",
+   "gleich_wie": "ROUTE_MX_MOUNT_EDGAR_2001_KOREAN_FIRST_ASCENT_ROUTE",
+   "verlauf": "gelaende",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EDGAR_ABSTIEG",
+   "name": "Abstieg über Südwestgrat und Westseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Kim Jae-myung, Lee Yong-boo, Kim Yong-jai",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Nanmenguan-Tal",
+     "lat": 29.75663,
+     "lon": 101.9332,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Nordseite",
+     "lat": 29.7554,
+     "lon": 101.9126,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch zum oberen Becken",
+     "lat": 29.74986,
+     "lon": 101.90097,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf dem Gletscherplateau unter der Westwand",
+     "lat": 29.7429,
+     "lon": 101.89625,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Westsporn",
+     "lat": 29.73764,
+     "lon": 101.89708,
+     "z": 5391,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchstes Lager 2001 am Westsporn",
+     "lat": 29.72986,
+     "lon": 101.90319,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Südwestgrat oben an der Westwand",
+     "lat": 29.72847,
+     "lon": 101.90458,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat über dem Sattel",
+     "lat": 29.73069,
+     "lon": 101.90875,
+     "z": 6286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 29.73347,
+     "lon": 101.91153,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Edgar",
+     "lat": 29.73375,
+     "lon": 101.91292,
+     "z": 6618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher vom Basislager talaufwärts",
+     "von_z": 3850,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Flacher Gletscher bis unter den Eisbruch",
+     "von_z": 4400,
+     "bis_z": 4814,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Eisbruch hinauf ins Becken unter der Westwand",
+     "von_z": 4814,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Sanfter Gletscher vom Plateau an den Fuß des Westsporns",
+     "von_z": 5250,
+     "bis_z": 5391,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/"
+    },
+    {
+     "name": "Sporn aus Schnee und Eis in der Westwand",
+     "von_z": 5391,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    },
+    {
+     "name": "Oberer Sporn mit Eisstufen bis in den Sattel",
+     "von_z": 5900,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    },
+    {
+     "name": "Verwechteter Südwestgrat",
+     "von_z": 6050,
+     "bis_z": 6286,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Steilerer Grat mit Schneepilzen zum Vorgipfel",
+     "von_z": 6286,
+     "bis_z": 6450,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+    },
+    {
+     "name": "Senke und Wechtengrat zum Hauptgipfel",
+     "von_z": 6450,
+     "bis_z": 6618,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-china-daxue-shan-mt-edgar-6618m-west-face/",
+    "https://americanalpineclub.org/publications/aaj/mt-edgar-west-face-jiazi-southeast-ridge-and-other-first-ascents/",
+    "https://publications.americanalpineclub.org/articles/13201214625.pdf"
+   ],
+   "gesucht": [
+    "Mount Edgar E-Gongga 6618m first ascent 2001 Korean west face southwest ridge 2011 2017 new route AAJ",
+    "爱德嘉峰 6618 首登 西壁 路线 西南山脊 攀登",
+    "Mount Edgar E-Gongga 6618 coordinates latitude longitude",
+    "爱德嘉峰 东经 北纬 海拔6618米 位置 贡嘎山以北 南门关沟",
+    "Copp Dash Johnson 2009 Mount Edgar east face avalanche high camp altitude"
+   ],
+   "offen": "Üblicher Abstieg, auch nach den neuen Westwandrouten. Punkte und Abschnitte in Aufstiegsrichtung. Wo abgeseilt wird ist nicht belegt",
+   "gleich_wie": "ROUTE_MX_MOUNT_EDGAR_2001_KOREAN_FIRST_ASCENT_ROUTE",
+   "verlauf": "gelaende",
+   "jahr_genau": "wahrscheinlich"
+  }
+ ]
+}
