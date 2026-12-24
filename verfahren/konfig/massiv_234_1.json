@@ -1,0 +1,206 @@
+{
+ "nr": 187,
+ "name": "Southern Patagonian Icefield, Cerro Mayo",
+ "ordner": "massiv_187_southern_patagonian_icefield_cerro_mayo",
+ "stueck": "234.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  187
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1000,
+ "schneegrenze": 1200,
+ "hauptwind_grad": 272,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cerro Mayo",
+   "lat": -50.3425,
+   "lon": -73.32253,
+   "z": 2380,
+   "id": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MAYO",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.05,
+  0.1,
+  0.12,
+  0.09
+ ],
+ "wegpunkte_neu": {
+  "ROUTE_CERRO_MAYO_HISTORIC_EXPEDITION_NORMAL_LINE": {
+   "punkte": [
+    [
+     "Ufer des Brazo Spegazzini am Gletscher",
+     -50.2465,
+     -73.3285,
+     187
+    ],
+    [
+     "Rand des Spegazzini-Gletschers",
+     -50.2495,
+     -73.3415,
+     331
+    ],
+    [
+     "Tal unter der Gletscherzunge",
+     -50.262,
+     -73.3465,
+     310
+    ],
+    [
+     "Ende der Gletscherzunge",
+     -50.2645,
+     -73.341,
+     529
+    ],
+    [
+     "Gletscherhang nach Süden",
+     -50.27,
+     -73.337,
+     971
+    ],
+    [
+     "Oberer Gletscherhang",
+     -50.28,
+     -73.338,
+     1205
+    ],
+    [
+     "Gletscherplateau nördlich des Berges",
+     -50.3,
+     -73.345,
+     1403
+    ],
+    [
+     "Firnhang unter dem Nordwestgrat",
+     -50.325,
+     -73.333,
+     1545
+    ],
+    [
+     "Sattel im Nordwestgrat",
+     -50.33496,
+     -73.3351,
+     1768
+    ],
+    [
+     "Nordwestgrat bei 2020 m",
+     -50.33753,
+     -73.33115,
+     2007
+    ],
+    [
+     "Gratschulter unter dem Gipfelturm",
+     -50.34123,
+     -73.32699,
+     2208
+    ],
+    [
+     "Gipfel Cerro Mayo",
+     -50.34222,
+     -73.3222,
+     2358
+    ]
+   ],
+   "enden": [
+    1403,
+    1768,
+    2208
+   ]
+  },
+  "ROUTE_CERRO_MAYO_MAJOR_FACE_RIDGE_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am Ufer des Fiordo Mayo",
+     -50.3633,
+     -73.309,
+     200
+    ],
+    [
+     "Waldstufe über dem Fjord",
+     -50.3553,
+     -73.32,
+     717
+    ],
+    [
+     "Moränenrippe",
+     -50.3529,
+     -73.326,
+     1096
+    ],
+    [
+     "Moränenbiwak",
+     -50.3481,
+     -73.3262,
+     1481
+    ],
+    [
+     "Obere Gletschermulde unter den Wechten",
+     -50.345,
+     -73.3275,
+     1753
+    ],
+    [
+     "Sattel im Westgrat",
+     -50.3405,
+     -73.3275,
+     2178
+    ],
+    [
+     "Gipfel Cerro Mayo",
+     -50.34222,
+     -73.3222,
+     2358
+    ]
+   ],
+   "enden": [
+    1481,
+    1753,
+    2178
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach dem Satellitenbild und dem Höhenmodell gelegt. Im Norden über die Gletscherzunge, die zum Brazo Spegazzini hinabzieht, im Süden vom bewaldeten Ufer genau unter dem Berg über die Moräne neben dem kleinen Gletscher (Bericht der Expedition von 1984)",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Das Gestein ist nicht belegt. Die Quellen nennen nur dunklen, festen, aber brüchigen Fels. Angenommen ist Schiefer, wie er in dieser Gegend am Lago Argentino häufig ist.",
+  "Schneegrenze 1.200 m und Baumgrenze 1.000 m sind nach dem Satellitenbild und nach Werten der Nachbargletscher geschätzt.",
+  "Nordwestgrat von 1931. Belegt ist nur der Zustieg über den Gletscher, der nach Norden zum Brazo Spegazzini hinabzieht. Der Start liegt jetzt am Seeufer neben der Gletscherstirn (187 m statt 341 m auf dem Eis), die Linie läuft über die Gletscherzunge statt über den Felshang daneben. Die Punkte am Grat sind geschätzt.",
+  "Route von 1984. Das Basislager liegt laut Bericht auf einer bewaldeten Stufe am Fjord, der Berg genau im Norden darüber. Die Recherche hatte es 2,5 km weiter westlich am Gletschersee, es liegt jetzt am bewaldeten Ufer südlich des Gipfels. Der Aufstieg läuft durch den Wald und über die Moränenrippe neben dem kleinen Gletscher. Biwak, Mulde und Sattel im Westgrat sind geschätzt.",
+  "Die Gipfelhöhe ist unsicher. Genommen sind 2.380 m (Andeshandbook, OpenStreetMap), der Expeditionsbericht nennt 2.450 m, das Höhenmodell zeigt rund 2.360 m.",
+  "Die Höhen sind grob (30 m). Der dunkle Gipfelturm ist deshalb runder als in Wirklichkeit.",
+  "An den Seeufern (Brazo Spegazzini, Seno Mayo) zeigt die Übersicht einige flache grüne Flächen, wo in Wahrheit Wasser ist. Die Landkarte kennt dort die Wasserfläche nicht ganz."
+ ]
+}

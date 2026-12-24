@@ -5,12 +5,14 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | Stück | Ordner | Felder | Routen, dazu Verweise | MB | pruefen, widerspruch, Selbsttest | Lagen noch falsch | Annahmen |
 |---|---|---|---|---|---|---|---|
 | 233.1 | massiv_187_southern_patagonian_icefield_lautaro | 28232 | 5, dazu 1 | 6.4 | ja, ja, 36 von 36 | 0 (4 Routen mit Himmelsrichtung geprüft, 0 falsch, 0 prüfen. Das Lager von 1964 hat keinen Treffer in der Landkarte) | Alle Linien von Hand nach dem Höhenmodell auf die Grate gelegt (setzen.json liegt daneben). Südostgrat und Ostgrat lagen in der Recherche bis 400 m neben dem Kamm. Sattel der Zweitbesteigung 1973 um 1,1 km nach Süden auf die tiefste Stelle des Südgrats gesetzt (3067 m), weil der Punkt der Recherche kein Sattel war. Einstieg Nordostwand vom Gegenhang auf den Gletscher vor der Wand gerückt. Gipfel 72 m auf den höchsten Punkt gerückt. Schneegrenze 1200, Baumgrenze 900, Gestein Dazit sehr brüchig, Wind 271 Grad. Grenze als Ring auf dem Eis, 151 statt 113 km². |
+| 234.1 | massiv_187_southern_patagonian_icefield_cerro_mayo | 24367 | 2, dazu 2 | 6.7 | ja, ja, 36 von 36 | 0 | Gestein Schiefer (nicht belegt), Schneegrenze 1200, Baumgrenze 1000, grob_rand nach Norden vergrößert. Beide Routen von Hand gelegt (setzen.json). Basislager 1984 an das bewaldete Ufer südlich des Gipfels verlegt, Start 1931 ans Seeufer, Linie über die Gletscherzunge. |
 <!--KARTEN-->
 
 ## Hängt
 <!--HAENGT-->
 
 ## Fehler im Programm
+- 234.1. Seen und Fjorde waren in der Karte grüne Flächen, weil Ufer aus vielen Stücken falsch gefüllt wurden. Behoben für alle (`wasser.py`), Karte danach neu gebaut.
 <!--PROGRAMM-->
 
 ## Fragen mit Vorschlag

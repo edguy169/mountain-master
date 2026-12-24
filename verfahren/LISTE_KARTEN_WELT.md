@@ -115,7 +115,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 |---|---|---|---|---|
 | [ ] | 232.1 Southern Patagonian Icefield, Cerro Murallón | 3 | 507 | Copernicus 30 m |
 | [x] | 233.1 Southern Patagonian Icefield, Lautaro | 1 | 113 | Copernicus 30 m |
-| [ ] | 234.1 Southern Patagonian Icefield, Cerro Mayo | 1 | 113 | Copernicus 30 m |
+| [x] | 234.1 Southern Patagonian Icefield, Cerro Mayo | 1 | 113 | Copernicus 30 m |
 | [ ] | 252.1 Northern Patagonian Icefield, Monte San Lorenzo | 1 | 113 | Copernicus 30 m |
 | [ ] | 253.1 Northern Patagonian Icefield, Monte San Valentín | 1 | 113 | Copernicus 30 m |
 | [ ] | 211.1 Cordillera Darwin, Monte Sarmiento | 1 | 113 | Copernicus 30 m |
