@@ -20,9 +20,22 @@
  "kachel_km": 10,
  "kachel_rand_km": 2.5,
  "gestein": {
-  "standard": "Granit",
-  "fest": 1,
-  "flaechen": []
+  "standard": "Schiefer",
+  "fest": 2,
+  "hinweis": "Nach den Berichten der Recherche und der bekannten Gliederung geschätzt, nicht aus einer Karte gelesen.",
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Südwand",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     62.785,
+     -151.886,
+     1300
+    ]
+   }
+  ]
  },
  "gipfel": [
   {
@@ -90,5 +103,15 @@
  },
  "spalten_bild": true,
  "leichteste_frei_grund": {},
- "leichteste_frei_netz": {}
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "- **Berichtigte Seiten.** Beide Routen durch die Ostwand lagen auf dem Rücken gegenüber, 3 bis 4 km neben der Wand. Sie beginnen jetzt auf dem Gletscher unter der Ostwand. Lager I von 1962 lag im falschen Seitental.",
+  "- **Höhen.** USGS (Radar, 5 m), mit ArcticDEM und Copernicus verglichen, grobe Ausreißer geglättet. Einzelne Gipfel sind bis auf ihre bekannte Höhe nachgeformt.",
+  "- **Felswände.** Die Radarhöhen glätten senkrechte Wände. Wände, die selbst gefunden wurden, sind deshalb etwas zu flach, die Werte der echten Routen gelten trotzdem.",
+  "- **Spalten.** Gerechnet aus gemessener Fließgeschwindigkeit und Form, auf flachem Gletscher am Satellitenbild abgeglichen. Einzelne Spalten sind nicht gemessen.",
+  "- **Wechten.** Der Hauptwind kommt aus Süd bis Südsüdwest, die Wechten hängen nach Norden. Größe und Abbruch sind gerechnet.",
+  "- **Steinschlag.** Die Angabe aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände (Nachtrag vom 24.12.2026).",
+  "- **Hütten.** Es gibt keine bewirtschafteten Hütten in der Karte. Lager stehen auf der Höhe, die der Bericht nennt.",
+  "- **Gestein.** Nach den Berichten und der bekannten Gliederung geschätzt, nicht aus einer geologischen Karte."
+ ]
 }

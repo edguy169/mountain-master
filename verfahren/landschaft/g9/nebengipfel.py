@@ -33,7 +33,8 @@ def finden(z,res,gebiet,namen,haupt):
         nm=None
         if frei:
             d=[(nx_-x)**2+(ny_-y)**2 for nx_,ny_,_,_ in frei];m=int(np.argmin(d))
-            if d[m]<=NAME_M**2:nm=frei.pop(m)
+            hk=frei[m][3];nah=pr[q]>=OHNE_NAME and d[m]<=300**2 and (not hk or abs(float(hk)-float(z[i,j]))<=60)      # G9: die Karte von Alaska setzt Gipfel bis 250 m daneben, bei gleicher Höhe ist es derselbe Berg
+            if d[m]<=NAME_M**2 or nah:nm=frei.pop(m)
         if nm is None and pr[q]<OHNE_NAME:continue
         von=None
         if len(ha):von=haupt[int(np.argmin((ha[:,0]-x)**2+(ha[:,1]-y)**2))][2]      # gehoert zum naechstgelegenen Ziel

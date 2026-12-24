@@ -4,7 +4,7 @@ import sys,os,json
 H=os.path.dirname(os.path.abspath(__file__));V=os.path.join(H,'..','..');sys.path.insert(0,V)
 sys.path=[p for p in sys.path if os.path.abspath(p or '.')!=H]
 def starten(schluessel):
-    import importlib;P=importlib.import_module('pruefen');K=json.load(open(os.path.join(V,'konfig','massiv_%s.json'%schluessel),encoding='utf8'))
+    import importlib;P=importlib.import_module('pruefen');K=json.load(open(os.path.join(V,'konfig','massiv_%s.json'%schluessel),encoding='utf8'));w=os.path.join(V,'konfig','massiv_%s_wege.json'%schluessel);K.update(json.load(open(w,encoding='utf8')) if os.path.exists(w) else {})
     class J:
         def __getattr__(s,n):return getattr(json,n)
         def load(s,f,*a,**k):

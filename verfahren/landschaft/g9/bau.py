@@ -1,7 +1,7 @@
 """Baut ein Massiv: python3 verfahren/bau.py NN   (Schritte 2 bis 5 aus BAUPLAN.md, Schritt 1 ist laden.py)
 Gelaende von oben als ein Netz, steile Waende zusaetzlich als Wandnetz von vorn (Saeule entlang des Wandfusses mal Hoehe).
 Jeder Punkt des Gelaendes und jeder Punkt jedes Wandnetzes hat genau ein Feld."""
-import math,sys,os,json,gzip,struct,ctypes,glob,numpy as np,cv2
+import re,math,sys,os,json,gzip,struct,ctypes,glob,numpy as np,cv2
 from scipy import ndimage as ndi
 from scipy.spatial import cKDTree
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H)
@@ -45,6 +45,7 @@ def wert_fels(steil,griffe):
 def gesteinsnamen(K):
     n=[K['gestein']['standard']]+([K['gestein']['linie']['nord']] if K['gestein'].get('linie') else [])+[f['gestein'] for f in K['gestein'].get('flaechen',[])]
     return n+[g for g in dict.fromkeys(q['gestein'] for q in K['gestein'].get('gebiete',[])) if g not in n]
+STEIN_WORT=re.compile('rinne|couloir|eisschlauch|brüchig|morsch|\\blose|schutt|geröll|stein(?!eis)|schiefer',re.I)
 def recherche(K):
     """Recherche des Massivs, wie sie im Ordner steht, dazu die Berichtigungen der Konfig: wegpunkte_berichtigt (Name: Breite, Länge, Höhe, am gemessenen Gelände gesetzt)
     und orte_zusatz. Die Dateien der Recherche bleiben, wie sie sind. Ein bekanntes Lager ohne Angabe ist ein enger Platz (2), ein Biwak oder eine Schneehöhle ein Notbiwak (1)"""
@@ -52,6 +53,11 @@ def recherche(K):
     for D in R:
         for p in D.get('orte',[])+[p for r in D.get('routen',[]) for p in r.get('wegpunkte',[])]:
             if p['name'] in W:p['lat'],p['lon'],p['z']=W[p['name']][:3];p['_neu']=True
+        for r in D.get('routen',[]):      # G9: einzelne Werte eines Abschnitts berichtigen, abschnitt_korrektur {Name der Route: {Name des Abschnitts: {fels, eis, ...}}}
+            C=K.get('abschnitt_korrektur',{}).get(r['name'],{})
+            for a_ in r['abschnitte']:
+                if a_['name'] in C:a_.update(C[a_['name']])
+            if C:r['wert_fels']=max(int(a_.get('fels') or 0) for a_ in r['abschnitte']);r['wert_eis']=max(int(a_.get('eis') or 0) for a_ in r['abschnitte']);r['offen']=(r.get('offen') or '')+' '+K.get('abschnitt_grund','')
         for r in D.get('routen',[]):
             if any(p.get('_neu') for p in r['wegpunkte']):r['offen']=(r.get('offen') or '')+' %d Wegpunkte lagen in der Recherche neben ihrem Platz und sind am gemessenen Gelände neu gesetzt.'%sum(1 for p in r['wegpunkte'] if p.get('_neu'))
         for r in D.get('routen',[]):
@@ -67,6 +73,10 @@ def recherche(K):
             if o['art']=='lager' and K.get('lager_ohne_wert'):
                 if isinstance(o.get('lager'),str):o['_unterkunft']=o['lager']
                 if not isinstance(o.get('lager'),(int,float)):o['lager']=1 if any(q in o['name'] for q in ('Biwak','Schneehöhle','Eishöhle')) else K['lager_ohne_wert']
+    for D in R:      # Nachtrag vom 24.12.2026: Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände
+        for r in D.get('routen',[]):
+            for a in r['abschnitte']:
+                if a.get('gefahr')=='stein' and not ('brüchig' in str(a.get('fest')) or a.get('baustein')=='Rinne' or STEIN_WORT.search(a['name'])):a['gefahr']=None
     return R
 class Massiv:
     def __init__(s,nr,einheit=None):

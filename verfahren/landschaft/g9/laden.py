@@ -1,7 +1,11 @@
 """Schritt 1: Rohdaten eines Massivs laden und als Raster in ~/mm_arbeit/NN/ ablegen."""
 import sys,os,json,math,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,os.path.join(H,'..','..','..','werkzeug'))
-def konfig(nr):K=json.load(open(os.path.join(H,'..','..','konfig','massiv_%s.json'%nr)));K['_schluessel']=nr;return K
+def konfig(nr):
+    """Konfig der Karte, dazu ihre Wegdatei massiv_SCHLUESSEL_wege.json mit den von Hand berichtigten Lagen (wegpunkte_berichtigt, zwischenpunkte, orte_zusatz)"""
+    p=os.path.join(H,'..','..','konfig','massiv_%s'%nr);K=json.load(open(p+'.json',encoding='utf8'))
+    if os.path.exists(p+'_wege.json'):K.update(json.load(open(p+'_wege.json',encoding='utf8')))
+    K['_schluessel']=nr;return K
 def ziele(nr):
     """Kennungen der Ziele dieses Stücks. In recherche/massiv_14 liegen die Ziele von drei Stücken"""
     K=konfig(nr);KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));return next(s for g in KA['gebiete'] for s in g['stuecke'] if s['nr']==K['stueck'])['ziele']

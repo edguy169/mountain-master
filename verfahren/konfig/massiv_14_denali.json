@@ -20,9 +20,140 @@
  "kachel_km": 10,
  "kachel_rand_km": 2.5,
  "gestein": {
-  "standard": "Granit",
-  "fest": 1,
-  "flaechen": []
+  "standard": "Schiefer",
+  "fest": 2,
+  "hinweis": "Nach den Berichten der Recherche und der bekannten Gliederung geschätzt, nicht aus einer Karte gelesen.",
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Ruth Gorge",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     62.93,
+     -150.72,
+     9500
+    ]
+   },
+   {
+    "name": "Denali",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     63.045,
+     -151.03,
+     8500
+    ]
+   },
+   {
+    "name": "Denali Südwand",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     63.06,
+     -151.0,
+     3200
+    ]
+   },
+   {
+    "name": "Nordgipfel, untere Hänge und Wickersham-Wand",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umkreis": [
+     63.115,
+     -151.02,
+     5500
+    ],
+    "z": [
+     0,
+     4200
+    ]
+   },
+   {
+    "name": "Silverthrone",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     63.1157,
+     -150.6757,
+     4500
+    ]
+   },
+   {
+    "name": "Foraker",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     62.9604,
+     -151.3992,
+     6000
+    ]
+   },
+   {
+    "name": "Hunter",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     62.9505,
+     -151.0915,
+     5500
+    ]
+   },
+   {
+    "name": "Huntington",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     62.9677,
+     -150.8995,
+     3500
+    ]
+   },
+   {
+    "name": "Moose's Tooth",
+    "gestein": "Granit",
+    "fest": 2,
+    "umkreis": [
+     62.9692,
+     -150.6133,
+     2800
+    ]
+   },
+   {
+    "name": "Barrill",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     62.96667,
+     -150.72139,
+     1600
+    ]
+   },
+   {
+    "name": "Dickey",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     62.94611,
+     -150.72083,
+     2200
+    ]
+   },
+   {
+    "name": "Dickey, Gipfelhaube",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umkreis": [
+     62.94611,
+     -150.72083,
+     2200
+    ],
+    "z": [
+     2450,
+     9999
+    ]
+   }
+  ]
  },
  "gipfel": [
   {
@@ -244,5 +375,31 @@
    "Mount Silverthrone"
   ]
  ],
- "spalten_bild": true
+ "spalten_bild": true,
+ "abschnitt_korrektur": {
+  "West Buttress (Erstbegehung 1951, Normalweg)": {
+   "Grat mit Granitstufe nahe 16.000 Fuß bis zum Hochlager": {
+    "fels": 0
+   }
+  },
+  "Leichtester Weg, West Buttress": {
+   "Grat mit Granitstufe nahe 16.000 Fuß bis zum Hochlager": {
+    "fels": 0
+   }
+  },
+  "Üblicher Abstieg, West Buttress": {
+   "Grat mit Granitstufe nahe 16.000 Fuß bis zum Hochlager": {
+    "fels": 0
+   }
+  },
+  "Cassin Ridge (Erstbegehung 1961)": {
+   "Erstes Felsband (Granit, bis 5.8)": {
+    "fels": 6
+   },
+   "Zweites Felsband (Granit, bis 5.8)": {
+    "fels": 6
+   }
+  }
+ },
+ "abschnitt_grund": "Die schwerste Stelle ist an die Vergleichstabelle des Konzepts angepasst."
 }

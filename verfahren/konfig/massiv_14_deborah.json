@@ -20,9 +20,36 @@
  "kachel_km": 10,
  "kachel_rand_km": 2.5,
  "gestein": {
-  "standard": "Granit",
-  "fest": 1,
-  "flaechen": []
+  "standard": "Schiefer",
+  "fest": 2,
+  "hinweis": "Nach den Berichten der Recherche und der bekannten Gliederung geschätzt, nicht aus einer Karte gelesen.",
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Moffit",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     63.568,
+     -146.398,
+     3000
+    ]
+   },
+   {
+    "name": "Moffit, untere Flanken",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umkreis": [
+     63.585,
+     -146.36,
+     1800
+    ],
+    "z": [
+     0,
+     2300
+    ]
+   }
+  ]
  },
  "gipfel": [
   {
@@ -52,7 +79,10 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "e02a027": 3,
+  "Nordwand 42": 5
+ },
  "grob_rand": [
   0.15,
   0.3,
@@ -121,5 +151,32 @@
    "Mount Moffit"
   ]
  ],
- "spalten_bild": true
+ "spalten_bild": true,
+ "leichteste_frei_grund": {
+  "e02a027": "Die Route „Südseite (keine Begehung belegt)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Nordwand 42": "Eis- und Firnhang am Moffit, der leichteste Weg ist durchgehend Eis von 56 bis 74 Grad, das ist Eis 5. Der Schnitt von 76 Grad kommt von den Felsrippen daneben. Von Hand."
+ },
+ "leichteste_frei_netz": {
+  "e02a027": 3
+ },
+ "abschnitt_korrektur": {
+  "Südgrat, Erstbesteigung (Beckey, Harrer und Meybohm)": {
+   "Drei senkrechte Eisstufen nahe dem Gipfel, Meybohm schlug eine Rinne hinauf, bis rund 70 Grad": {
+    "eis": 5
+   }
+  }
+ },
+ "abschnitt_grund": "Eis 5 statt 7, der Bericht nennt rund 70 Grad.",
+ "offen_punkte": [
+  "- **Berichtigte Seiten.** Am Moffit lagen beide Routen der Nordwand auf dem Rücken östlich davon. Am Deborah liefen der West-Nordwest-Grat und der heutige Normalweg über den falschen Rücken, das Treffen der Grate auf 10.800 Fuß liegt nördlich vom Gipfel. Der Ostgrat lag neben der Gratkante.",
+  "- **Südgrat 1954.** Eis 5 statt 7, der Bericht nennt rund 70 Grad.",
+  "- **Lücke im Mittelteil.** Zwischen Deborah und Hayes gibt es in der Recherche keine Routen. Hess Mountain, Mount Geist und Mount Balchen stehen dort als Nebengipfel.",
+  "- **Höhen.** USGS (Radar, 5 m), mit ArcticDEM und Copernicus verglichen, grobe Ausreißer geglättet. Einzelne Gipfel sind bis auf ihre bekannte Höhe nachgeformt.",
+  "- **Felswände.** Die Radarhöhen glätten senkrechte Wände. Wände, die selbst gefunden wurden, sind deshalb etwas zu flach, die Werte der echten Routen gelten trotzdem.",
+  "- **Spalten.** Gerechnet aus gemessener Fließgeschwindigkeit und Form, auf flachem Gletscher am Satellitenbild abgeglichen. Einzelne Spalten sind nicht gemessen.",
+  "- **Wechten.** Der Hauptwind kommt aus Süd bis Südsüdwest, die Wechten hängen nach Norden. Größe und Abbruch sind gerechnet.",
+  "- **Steinschlag.** Die Angabe aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo die Gefahr eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände (Nachtrag vom 24.12.2026).",
+  "- **Hütten.** Es gibt keine bewirtschafteten Hütten in der Karte. Lager stehen auf der Höhe, die der Bericht nennt.",
+  "- **Gestein.** Nach den Berichten und der bekannten Gliederung geschätzt, nicht aus einer geologischen Karte."
+ ]
 }
