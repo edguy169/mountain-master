@@ -4,11 +4,11 @@ Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. D
 
 | Ergebnis | Zahl |
 |---|---|
-| Stimmt | 443 |
+| Stimmt | 444 |
 | Kommt noch | 132 |
 | Offen | 41 |
 | Vergessen | 5 |
-| Halb | 12 |
+| Halb | 11 |
 | Falsch | 8 |
 | Fehlt | 5 |
 | Widerspruch | 1 |
@@ -59,7 +59,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K013 | P15, P121 | 431 | Robust: Rückfälle und Dauerschäden 12 % seltener, verletzungsanfällig 15 % öfter, beim Sturz selbst keine Wirkung | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K014 | P15 | 435 | Starker / schwacher Magen: Durchfall 25 % seltener / 30 % öfter | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K015 | P15, P60 | 440 | Appetit in der Höhe / keiner: Auszehrung 12 % langsamer / schneller | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K016 | P15 | 448 | Leichter Schlaf: Nächte stören 15 % mehr, Gefahren merkt er 20 % eher. Tiefer Schlaf: 15 % weniger, 22 % seltener | Halb | S4.4b: Bei einer Lawine in der Nacht wachen 50, 60 und 39 % rechtzeitig auf, geprüft. Wenn nachts im Lager das Zelt nachgibt, zählt es noch nicht (`Koerper.WachtRechtzeitigAuf`) |
+| K016 | P15 | 448 | Leichter Schlaf: Nächte stören 15 % mehr, Gefahren merkt er 20 % eher. Tiefer Schlaf: 15 % weniger, 22 % seltener | Stimmt | S4.4b und S4.4c: Bei einer Lawine und beim Zelt im Lager wachen nachts 50, 60 und 39 % rechtzeitig auf, geprüft |
 | K017 | P15 | 457 | Furchtlos, abgebrüht, gefühlskalt, ruhig unter Druck getrennt: Schreck durch Gefahr, Trauer, Hilfe für Partner, Panik im Notfall | Kommt noch | S4.1 |
 | K018 | P15 | 477 | Charakter am Berg: waghalsig/vorsichtig, stur, geduldig, Panik, entschlossen, optimistisch, anpassungsfähig, diszipliniert, stolz wirken auf Umkehr, Warten, Tempo | Kommt noch | S4.1 |
 | K019 | P150 | 586 | Vorlieben: mag 2 bis 4 aus 12 Arten, Gegend 0 bis 2 aus 4, macht nie 0 bis 2 aus 4. Was er nie macht, macht er nie | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer`, mit K037 |
@@ -102,9 +102,9 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K056 | P210 | 1276-1312 | Nach einem Schlaganfall je Tag 4.300 m 0,5 %, 5.300 1, 6.300 2, 7.300 4, 8.300 8 % (nur Edward Hilliard, im Prototyp nicht) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K057 | P65 | 1324 | Durst: nach 1, 2, 3 Tagen ohne Wasser leicht, mittel, schwer; ab 5 Tagen tödlich; über 35 Grad doppelt so schnell; ohne Ration im Schnee kein Wasser, im Tal schon | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K058 | P65 | 1328 | Hitze erst ab 35 Grad; ein ganzer Tag Gehen leicht; ab 40 Grad nach mehreren Tagen Hitzschlag; Schatten und Nachtmarsch helfen | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K059 | P65 | 1333 | Schneeblindheit nur ohne Brille in der Sonne auf Schnee: 5 Stunden leicht, ganzer Tag schwer (1 bis 3 Tage) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K060 | P65 | 1345 | Aufputschmittel: je Schlaf 1, 2, 3 geben 20, 28, 30 mehr gefühlte Energie; 2 leichte, 3 schwere Vergiftung, 4 Zusammenbruch, sehr schwer; je 1 Medizin; echte Energie sinkt weiter | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K061 | P121 | 1353-1377 | Schmerztabletten: 1, 2, 3 senken Verletzungsabzug um 30, 48, 58 %; 2 leichte, 3 schwere, 4 Zusammenbruch; heilen nichts, helfen nicht gegen Höhe, Kälte, Krankheit; beide Arten vergiftet eine Stufe schlimmer | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
+| K059 | P65 | 1333 | Schneeblindheit nur ohne Brille in der Sonne auf Schnee: 5 Stunden leicht, ganzer Tag schwer (1 bis 3 Tage) | Stimmt | Zahlen nachgerechnet. S4.4c: Die Brille kann am Berg verloren gehen, `Bergtour.Blendet` |
+| K060 | P65 | 1345 | Aufputschmittel: je Schlaf 1, 2, 3 geben 20, 28, 30 mehr gefühlte Energie; 2 leichte, 3 schwere Vergiftung, 4 Zusammenbruch, sehr schwer; je 1 Medizin; echte Energie sinkt weiter | Stimmt | Zahlen nachgerechnet. S4.4c: Wer sie nimmt, steht in `BergtourHelfen.cs` |
+| K061 | P121 | 1353-1377 | Schmerztabletten: 1, 2, 3 senken Verletzungsabzug um 30, 48, 58 %; 2 leichte, 3 schwere, 4 Zusammenbruch; heilen nichts, helfen nicht gegen Höhe, Kälte, Krankheit; beide Arten vergiftet eine Stufe schlimmer | Stimmt | Zahlen nachgerechnet. S4.4c: Wer sie nimmt, steht in `BergtourHelfen.cs` |
 | K062 | §10.6 | 1386-1410 | Altersgrenzen Erholung, Kraft, Ausdauer, steile Wände, kleine Tritte bei 35, 45, 55, 65, 70, 75, 80 Jahren, dazwischen gerade; Dauerschaden 0,3 Jahre, höchstens 3 | Halb | C. Die Spalten für steile Wände und kleine Tritte fehlen, Dauerschäden machen nur bei der Erholung älter (`Koerperregeln.Abzug`) |
 | K063 | P62 | 1469 | Form: ohne Üben sinken Fels, Eis, Ausdauer, Kraft (nur Karriere) | Kommt noch | Karriere, nicht im Prototyp |
 | K064 | P186 | 2041-2060 | Neuer Kletterer: Alter 18 bis 23 frei, jedes der 35 Länder, jeder Wohnort des Landes | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
