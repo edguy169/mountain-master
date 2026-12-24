@@ -228,7 +228,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 ## Liste I, Alpen, Tatra, Balkan
 
 - [ ] 17.1 Allgäuer und Lechtaler Alpen, 581 km²
-- [ ] 22.1 Hochschwab, 113 km²
+- [x] 22.1 Hochschwab, 113 km²
 - [ ] 37.1 Totes Gebirge, 138 km²
 - [ ] 62.1 Julische Alpen, 299 km²
 - [ ] 63.1 Steiner Alpen, 183 km²

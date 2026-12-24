@@ -1,0 +1,2060 @@
+{
+ "nr": 26,
+ "name": "Hochschwab",
+ "ordner": "massiv_26_hochschwab",
+ "stueck": "22.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  26
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "oesterreich",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1650,
+ "schneegrenze": 2750,
+ "hauptwind_grad": 288,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Hochschwab-Südwand",
+    "gestein": "Kalk",
+    "fest": 0,
+    "umriss": [
+     [
+      47.613676,
+      15.140172
+     ],
+     [
+      47.613952,
+      15.14054
+     ],
+     [
+      47.614227,
+      15.140907
+     ],
+     [
+      47.61454,
+      15.141238
+     ],
+     [
+      47.614405,
+      15.142014
+     ],
+     [
+      47.614344,
+      15.142715
+     ],
+     [
+      47.614582,
+      15.14312
+     ],
+     [
+      47.615007,
+      15.143339
+     ],
+     [
+      47.615245,
+      15.143744
+     ],
+     [
+      47.615707,
+      15.143926
+     ],
+     [
+      47.61587,
+      15.144405
+     ],
+     [
+      47.616407,
+      15.144513
+     ],
+     [
+      47.616048,
+      15.145511
+     ],
+     [
+      47.616136,
+      15.146064
+     ],
+     [
+      47.616225,
+      15.146618
+     ],
+     [
+      47.616612,
+      15.146874
+     ],
+     [
+      47.616664,
+      15.147464
+     ],
+     [
+      47.616976,
+      15.147795
+     ],
+     [
+      47.61699,
+      15.148422
+     ],
+     [
+      47.617154,
+      15.148901
+     ],
+     [
+      47.618686,
+      15.14786
+     ],
+     [
+      47.618672,
+      15.147232
+     ],
+     [
+      47.618583,
+      15.146679
+     ],
+     [
+      47.61842,
+      15.1462
+     ],
+     [
+      47.618406,
+      15.145573
+     ],
+     [
+      47.61828,
+      15.145057
+     ],
+     [
+      47.618341,
+      15.144355
+     ],
+     [
+      47.618663,
+      15.143394
+     ],
+     [
+      47.618275,
+      15.143137
+     ],
+     [
+      47.618,
+      15.14277
+     ],
+     [
+      47.617725,
+      15.142402
+     ],
+     [
+      47.617449,
+      15.142035
+     ],
+     [
+      47.617174,
+      15.141667
+     ],
+     [
+      47.616824,
+      15.141373
+     ],
+     [
+      47.616511,
+      15.141043
+     ],
+     [
+      47.616273,
+      15.140638
+     ],
+     [
+      47.616184,
+      15.140085
+     ],
+     [
+      47.615984,
+      15.139643
+     ],
+     [
+      47.615895,
+      15.13909
+     ],
+     [
+      47.615806,
+      15.138537
+     ]
+    ],
+    "z": [
+     1880,
+     2280
+    ],
+    "quelle": "bergsteigen.com, Baumgartnerweg und Himmelsleiter: fester, plattiger Kalk mit Wasserrillen. Umriss nach den gemessenen Höhen"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Hochschwab",
+   "lat": 47.618214,
+   "lon": 15.142493,
+   "z": 2277,
+   "id": "NEU|Gesäuse und Hochschwab|Hochschwab",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 286 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Ilgner Tal unter dem Bodenbauer",
+   "lat": 47.5712,
+   "lon": 15.1185,
+   "art": "tal"
+  },
+  {
+   "name": "Karlschütt unten",
+   "lat": 47.5717,
+   "lon": 15.1446,
+   "art": "tal"
+  },
+  {
+   "name": "Karlschütt",
+   "lat": 47.58207,
+   "lon": 15.15108,
+   "art": "tal"
+  },
+  {
+   "name": "Brennsattel",
+   "lat": 47.58511,
+   "lon": 15.16575,
+   "art": "pass"
+  },
+  {
+   "name": "Höllgraben in der Fölz",
+   "lat": 47.57988,
+   "lon": 15.17729,
+   "art": "tal"
+  },
+  {
+   "name": "Fölzboden",
+   "lat": 47.57551,
+   "lon": 15.18806,
+   "art": "tal"
+  },
+  {
+   "name": "Fölzalm",
+   "lat": 47.60049,
+   "lon": 15.18891,
+   "art": "tal"
+  },
+  {
+   "name": "Fölzsattel",
+   "lat": 47.6118,
+   "lon": 15.19357,
+   "art": "pass"
+  },
+  {
+   "name": "Höllkampl, Untere Dullwitz",
+   "lat": 47.618,
+   "lon": 15.19628,
+   "art": "tal"
+  },
+  {
+   "name": "Kamm östlich der Höllmauer",
+   "lat": 47.626,
+   "lon": 15.207,
+   "art": "pass"
+  },
+  {
+   "name": "Unterer Ring",
+   "lat": 47.6383,
+   "lon": 15.20625,
+   "art": "tal"
+  },
+  {
+   "name": "Höllgraben",
+   "lat": 47.64545,
+   "lon": 15.20489,
+   "art": "tal"
+  },
+  {
+   "name": "Vordere Höll",
+   "lat": 47.66372,
+   "lon": 15.19132,
+   "art": "tal"
+  },
+  {
+   "name": "Weichselboden",
+   "lat": 47.6709,
+   "lon": 15.18,
+   "art": "tal"
+  },
+  {
+   "name": "Salza bei Schafleiten",
+   "lat": 47.6648,
+   "lon": 15.1556,
+   "art": "tal"
+  },
+  {
+   "name": "Salza bei der Kläfferquelle",
+   "lat": 47.64795,
+   "lon": 15.14326,
+   "art": "tal"
+  },
+  {
+   "name": "Gschöder",
+   "lat": 47.64668,
+   "lon": 15.10757,
+   "art": "tal"
+  },
+  {
+   "name": "In der Kuchl",
+   "lat": 47.6328,
+   "lon": 15.10441,
+   "art": "tal"
+  },
+  {
+   "name": "Saumstatt",
+   "lat": 47.62144,
+   "lon": 15.09556,
+   "art": "pass"
+  },
+  {
+   "name": "Kleiner Speikboden",
+   "lat": 47.61276,
+   "lon": 15.09796,
+   "art": "pass"
+  },
+  {
+   "name": "Hirschgrube",
+   "lat": 47.60193,
+   "lon": 15.08948,
+   "art": "pass"
+  },
+  {
+   "name": "Seitental westlich des Bodenbauer",
+   "lat": 47.5765,
+   "lon": 15.1,
+   "art": "tal"
+  }
+ ],
+ "grenze_regel": "Tallinie rund um den Hochschwab-Hauptstock: Ilgner Tal, Fölz, Dullwitz, Ring und Höll, Salza, In der Kuchl. Über die Hochfläche nur im Westen (Saumstatt, Speikboden) und im Osten (Kamm bei der Höllmauer)",
+ "grob_rand": [
+  0.05,
+  0.08,
+  0.05,
+  0.08
+ ],
+ "orte_korrektur": {
+  "Schiestlhaus": {
+   "lat": 47.62214,
+   "lon": 15.1483,
+   "z": 2154
+  },
+  "Fleischer Biwak": {
+   "lat": 47.61477,
+   "lon": 15.13539,
+   "z": 2142
+  },
+  "Südwand": {
+   "lat": 47.615957,
+   "lon": 15.143999,
+   "z": 1948
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_HOCHSCHWAB_DOMENIGGWEG": {
+   "punkte": [
+    [
+     "Einstieg Domeniggweg",
+     47.616462,
+     15.146543,
+     1922
+    ],
+    [
+     "Punkt auf 1937 m",
+     47.616564,
+     15.146397,
+     1937
+    ],
+    [
+     "Punkt auf 1950 m",
+     47.616666,
+     15.146252,
+     1950
+    ],
+    [
+     "Punkt auf 1966 m",
+     47.616768,
+     15.146106,
+     1966
+    ],
+    [
+     "Punkt auf 1985 m",
+     47.61687,
+     15.145961,
+     1985
+    ],
+    [
+     "Punkt auf 1996 m",
+     47.616972,
+     15.145816,
+     1996
+    ],
+    [
+     "Punkt auf 2001 m",
+     47.617006,
+     15.145767,
+     2001
+    ],
+    [
+     "Punkt auf 2012 m",
+     47.617108,
+     15.145622,
+     2012
+    ],
+    [
+     "Punkt auf 2022 m",
+     47.61721,
+     15.145476,
+     2022
+    ],
+    [
+     "Punkt auf 2031 m",
+     47.617312,
+     15.145331,
+     2031
+    ],
+    [
+     "Punkt auf 2046 m",
+     47.61738,
+     15.145234,
+     2046
+    ],
+    [
+     "Kriechband Domeniggweg",
+     47.617448,
+     15.145137,
+     2075
+    ],
+    [
+     "Punkt auf 2104 m",
+     47.61755,
+     15.144992,
+     2104
+    ],
+    [
+     "Punkt auf 2134 m",
+     47.617652,
+     15.144846,
+     2134
+    ],
+    [
+     "Punkt auf 2169 m",
+     47.617754,
+     15.144701,
+     2169
+    ],
+    [
+     "Punkt auf 2182 m",
+     47.617855,
+     15.144555,
+     2182
+    ],
+    [
+     "Punkt auf 2192 m",
+     47.617957,
+     15.14441,
+     2192
+    ],
+    [
+     "Punkt auf 2198 m",
+     47.617991,
+     15.144362,
+     2198
+    ],
+    [
+     "Punkt auf 2214 m",
+     47.618093,
+     15.144216,
+     2214
+    ],
+    [
+     "Punkt auf 2229 m",
+     47.618195,
+     15.144071,
+     2229
+    ],
+    [
+     "Punkt auf 2239 m",
+     47.618297,
+     15.143925,
+     2239
+    ],
+    [
+     "Punkt auf 2250 m",
+     47.618399,
+     15.14378,
+     2250
+    ],
+    [
+     "Wandausstieg Domeniggweg",
+     47.618501,
+     15.143635,
+     2260
+    ],
+    [
+     "Kleiner Schwab",
+     47.618526,
+     15.14369,
+     2259
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2001,
+    2046,
+    2075,
+    2198,
+    2260,
+    2259
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_BAUMGARTNERWEG": {
+   "punkte": [
+    [
+     "Einstieg Baumgartnerweg",
+     47.615432,
+     15.143558,
+     1940
+    ],
+    [
+     "Punkt auf 1953 m",
+     47.615518,
+     15.14348,
+     1953
+    ],
+    [
+     "Punkt auf 1959 m",
+     47.615605,
+     15.143402,
+     1959
+    ],
+    [
+     "Punkt auf 1964 m",
+     47.615691,
+     15.143325,
+     1964
+    ],
+    [
+     "Punkt auf 1972 m",
+     47.615778,
+     15.143247,
+     1972
+    ],
+    [
+     "Punkt auf 1979 m",
+     47.615864,
+     15.143169,
+     1979
+    ],
+    [
+     "Punkt auf 1989 m",
+     47.615951,
+     15.143091,
+     1989
+    ],
+    [
+     "Punkt auf 1999 m",
+     47.616037,
+     15.143013,
+     1999
+    ],
+    [
+     "Punkt auf 2013 m",
+     47.616124,
+     15.142935,
+     2013
+    ],
+    [
+     "Punkt auf 2024 m",
+     47.616182,
+     15.142883,
+     2024
+    ],
+    [
+     "Punkt auf 2046 m",
+     47.616268,
+     15.142805,
+     2046
+    ],
+    [
+     "Punkt auf 2087 m",
+     47.616355,
+     15.142727,
+     2087
+    ],
+    [
+     "Punkt auf 2110 m",
+     47.616441,
+     15.142649,
+     2110
+    ],
+    [
+     "Punkt auf 2125 m",
+     47.616528,
+     15.142571,
+     2125
+    ],
+    [
+     "Punkt auf 2136 m",
+     47.616585,
+     15.142519,
+     2136
+    ],
+    [
+     "Punkt auf 2154 m",
+     47.616672,
+     15.142441,
+     2154
+    ],
+    [
+     "Punkt auf 2178 m",
+     47.616758,
+     15.142363,
+     2178
+    ],
+    [
+     "Punkt auf 2191 m",
+     47.616845,
+     15.142285,
+     2191
+    ],
+    [
+     "Punkt auf 2205 m",
+     47.616931,
+     15.142207,
+     2205
+    ],
+    [
+     "Punkt auf 2215 m",
+     47.617018,
+     15.142129,
+     2215
+    ],
+    [
+     "Punkt auf 2225 m",
+     47.617105,
+     15.142051,
+     2225
+    ],
+    [
+     "Wandausstieg Baumgartnerweg",
+     47.617162,
+     15.141999,
+     2230
+    ],
+    [
+     "Punkt auf 2259 m",
+     47.617688,
+     15.142246,
+     2259
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2024,
+    2110,
+    2136,
+    2230,
+    2259
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_GUENTHERWEG": {
+   "punkte": [
+    [
+     "Einstieg Güntherweg",
+     47.616849,
+     15.146799,
+     1953
+    ],
+    [
+     "Punkt auf 1961 m",
+     47.616911,
+     15.146697,
+     1961
+    ],
+    [
+     "Punkt auf 1971 m",
+     47.616974,
+     15.146595,
+     1971
+    ],
+    [
+     "Punkt auf 1983 m",
+     47.617036,
+     15.146493,
+     1983
+    ],
+    [
+     "Punkt auf 1995 m",
+     47.617098,
+     15.146392,
+     1995
+    ],
+    [
+     "Punkt auf 2008 m",
+     47.61716,
+     15.14629,
+     2008
+    ],
+    [
+     "Punkt auf 2030 m",
+     47.617222,
+     15.146188,
+     2030
+    ],
+    [
+     "Punkt auf 2064 m",
+     47.617284,
+     15.146086,
+     2064
+    ],
+    [
+     "Punkt auf 2088 m",
+     47.617346,
+     15.145984,
+     2088
+    ],
+    [
+     "Punkt auf 2094 m",
+     47.617367,
+     15.14595,
+     2094
+    ],
+    [
+     "Punkt auf 2108 m",
+     47.617429,
+     15.145849,
+     2108
+    ],
+    [
+     "Punkt auf 2119 m",
+     47.617491,
+     15.145747,
+     2119
+    ],
+    [
+     "Punkt auf 2134 m",
+     47.617554,
+     15.145645,
+     2134
+    ],
+    [
+     "Punkt auf 2148 m",
+     47.617616,
+     15.145543,
+     2148
+    ],
+    [
+     "Punkt auf 2159 m",
+     47.617678,
+     15.145441,
+     2159
+    ],
+    [
+     "Punkt auf 2168 m",
+     47.61774,
+     15.145339,
+     2168
+    ],
+    [
+     "Punkt auf 2187 m",
+     47.617802,
+     15.145238,
+     2187
+    ],
+    [
+     "Punkt auf 2199 m",
+     47.617864,
+     15.145136,
+     2199
+    ],
+    [
+     "Punkt auf 2213 m",
+     47.617926,
+     15.145034,
+     2213
+    ],
+    [
+     "Punkt auf 2227 m",
+     47.617989,
+     15.144932,
+     2227
+    ],
+    [
+     "Punkt auf 2235 m",
+     47.618051,
+     15.14483,
+     2235
+    ],
+    [
+     "Wandausstieg Güntherweg",
+     47.618092,
+     15.144762,
+     2236
+    ],
+    [
+     "Kleiner Schwab",
+     47.618526,
+     15.14369,
+     2259
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2008,
+    2094,
+    2148,
+    2236,
+    2259
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_ST_ILGNERWEG": {
+   "punkte": [
+    [
+     "Einstieg St. Ilgnerweg",
+     47.617187,
+     15.147185,
+     1984
+    ],
+    [
+     "Punkt auf 2003 m",
+     47.61724,
+     15.147104,
+     2003
+    ],
+    [
+     "Punkt auf 2030 m",
+     47.617293,
+     15.147024,
+     2030
+    ],
+    [
+     "Punkt auf 2047 m",
+     47.617346,
+     15.146943,
+     2047
+    ],
+    [
+     "Punkt auf 2057 m",
+     47.617398,
+     15.146862,
+     2057
+    ],
+    [
+     "Punkt auf 2073 m",
+     47.617451,
+     15.146782,
+     2073
+    ],
+    [
+     "Punkt auf 2094 m",
+     47.617504,
+     15.146701,
+     2094
+    ],
+    [
+     "Punkt auf 2111 m",
+     47.617557,
+     15.146621,
+     2111
+    ],
+    [
+     "Wandmitte St. Ilgnerweg",
+     47.61761,
+     15.14654,
+     2121
+    ],
+    [
+     "Punkt auf 2127 m",
+     47.617663,
+     15.14646,
+     2127
+    ],
+    [
+     "Punkt auf 2134 m",
+     47.617716,
+     15.146379,
+     2134
+    ],
+    [
+     "Punkt auf 2149 m",
+     47.617768,
+     15.146299,
+     2149
+    ],
+    [
+     "Punkt auf 2162 m",
+     47.617821,
+     15.146218,
+     2162
+    ],
+    [
+     "Punkt auf 2171 m",
+     47.617874,
+     15.146137,
+     2171
+    ],
+    [
+     "Punkt auf 2179 m",
+     47.617927,
+     15.146057,
+     2179
+    ],
+    [
+     "Punkt auf 2189 m",
+     47.61798,
+     15.145976,
+     2189
+    ],
+    [
+     "Punkt auf 2198 m",
+     47.618033,
+     15.145896,
+     2198
+    ],
+    [
+     "Punkt auf 2208 m",
+     47.618085,
+     15.145815,
+     2208
+    ],
+    [
+     "Punkt auf 2220 m",
+     47.618138,
+     15.145735,
+     2220
+    ],
+    [
+     "Punkt auf 2229 m",
+     47.618191,
+     15.145654,
+     2229
+    ],
+    [
+     "Wandausstieg St. Ilgnerweg",
+     47.618244,
+     15.145574,
+     2230
+    ],
+    [
+     "Punkt auf 2259 m",
+     47.618526,
+     15.14369,
+     2259
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2121,
+    2230
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_HIMMELSLEITER": {
+   "punkte": [
+    [
+     "Einstieg Himmelsleiter",
+     47.616594,
+     15.144327,
+     1992
+    ],
+    [
+     "Punkt auf 2000 m",
+     47.616665,
+     15.144293,
+     2000
+    ],
+    [
+     "Punkt auf 2010 m",
+     47.616736,
+     15.144258,
+     2010
+    ],
+    [
+     "Punkt auf 2020 m",
+     47.616807,
+     15.144224,
+     2020
+    ],
+    [
+     "Punkt auf 2032 m",
+     47.616878,
+     15.144189,
+     2032
+    ],
+    [
+     "Punkt auf 2054 m",
+     47.616949,
+     15.144155,
+     2054
+    ],
+    [
+     "Punkt auf 2071 m",
+     47.61702,
+     15.14412,
+     2071
+    ],
+    [
+     "Punkt auf 2087 m",
+     47.617091,
+     15.144086,
+     2087
+    ],
+    [
+     "Punkt auf 2102 m",
+     47.617162,
+     15.144051,
+     2102
+    ],
+    [
+     "Punkt auf 2115 m",
+     47.617233,
+     15.144017,
+     2115
+    ],
+    [
+     "Punkt auf 2126 m",
+     47.617304,
+     15.143982,
+     2126
+    ],
+    [
+     "Punkt auf 2138 m",
+     47.617375,
+     15.143948,
+     2138
+    ],
+    [
+     "Punkt auf 2145 m",
+     47.617399,
+     15.143936,
+     2145
+    ],
+    [
+     "Punkt auf 2163 m",
+     47.61747,
+     15.143902,
+     2163
+    ],
+    [
+     "Punkt auf 2178 m",
+     47.617541,
+     15.143867,
+     2178
+    ],
+    [
+     "Punkt auf 2187 m",
+     47.617612,
+     15.143833,
+     2187
+    ],
+    [
+     "Punkt auf 2195 m",
+     47.617683,
+     15.143798,
+     2195
+    ],
+    [
+     "Punkt auf 2206 m",
+     47.617754,
+     15.143764,
+     2206
+    ],
+    [
+     "Pfeiler der Himmelsleiter",
+     47.617802,
+     15.143741,
+     2212
+    ],
+    [
+     "Punkt auf 2227 m",
+     47.617873,
+     15.143706,
+     2227
+    ],
+    [
+     "Punkt auf 2239 m",
+     47.617944,
+     15.143672,
+     2239
+    ],
+    [
+     "Punkt auf 2244 m",
+     47.618015,
+     15.143637,
+     2244
+    ],
+    [
+     "Kleiner Schwab",
+     47.618526,
+     15.14369,
+     2259
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2071,
+    2102,
+    2145,
+    2212,
+    2244,
+    2259
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_MIXNITZERWEG": {
+   "punkte": [
+    [
+     "Einstieg Mixnitzerweg",
+     47.614934,
+     15.143059,
+     1924
+    ],
+    [
+     "Punkt auf 1935 m",
+     47.615015,
+     15.142982,
+     1935
+    ],
+    [
+     "Punkt auf 1948 m",
+     47.615096,
+     15.142904,
+     1948
+    ],
+    [
+     "Punkt auf 1960 m",
+     47.615178,
+     15.142826,
+     1960
+    ],
+    [
+     "Punkt auf 1969 m",
+     47.615259,
+     15.142749,
+     1969
+    ],
+    [
+     "Punkt auf 1979 m",
+     47.61534,
+     15.142671,
+     1979
+    ],
+    [
+     "Punkt auf 1986 m",
+     47.615422,
+     15.142594,
+     1986
+    ],
+    [
+     "Punkt auf 1993 m",
+     47.615503,
+     15.142516,
+     1993
+    ],
+    [
+     "Punkt auf 2000 m",
+     47.615584,
+     15.142439,
+     2000
+    ],
+    [
+     "Punkt auf 2008 m",
+     47.615665,
+     15.142361,
+     2008
+    ],
+    [
+     "Punkt auf 2018 m",
+     47.615747,
+     15.142283,
+     2018
+    ],
+    [
+     "Punkt auf 2050 m",
+     47.615828,
+     15.142206,
+     2050
+    ],
+    [
+     "Punkt auf 2067 m",
+     47.615909,
+     15.142128,
+     2067
+    ],
+    [
+     "Wandmitte Mixnitzerweg",
+     47.615991,
+     15.142051,
+     2089
+    ],
+    [
+     "Punkt auf 2108 m",
+     47.616072,
+     15.141973,
+     2108
+    ],
+    [
+     "Punkt auf 2129 m",
+     47.616153,
+     15.141896,
+     2129
+    ],
+    [
+     "Punkt auf 2154 m",
+     47.616234,
+     15.141818,
+     2154
+    ],
+    [
+     "Punkt auf 2175 m",
+     47.616316,
+     15.14174,
+     2175
+    ],
+    [
+     "Punkt auf 2185 m",
+     47.616397,
+     15.141663,
+     2185
+    ],
+    [
+     "Punkt auf 2201 m",
+     47.616478,
+     15.141585,
+     2201
+    ],
+    [
+     "Wandausstieg Mixnitzerweg",
+     47.61656,
+     15.141508,
+     2209
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2089,
+    2209
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_ZAUBERLEHRLING": {
+   "punkte": [
+    [
+     "Einstieg Zauberlehrling",
+     47.614632,
+     15.141917,
+     1917
+    ],
+    [
+     "Punkt auf 1932 m",
+     47.614709,
+     15.141842,
+     1932
+    ],
+    [
+     "Punkt auf 1949 m",
+     47.614786,
+     15.141767,
+     1949
+    ],
+    [
+     "Punkt auf 1969 m",
+     47.614863,
+     15.141692,
+     1969
+    ],
+    [
+     "Punkt auf 1992 m",
+     47.61494,
+     15.141617,
+     1992
+    ],
+    [
+     "Punkt auf 2011 m",
+     47.615017,
+     15.141542,
+     2011
+    ],
+    [
+     "Punkt auf 2025 m",
+     47.615094,
+     15.141467,
+     2025
+    ],
+    [
+     "Punkt auf 2040 m",
+     47.615171,
+     15.141392,
+     2040
+    ],
+    [
+     "Punkt auf 2058 m",
+     47.615248,
+     15.141317,
+     2058
+    ],
+    [
+     "Wandmitte Zauberlehrling",
+     47.615325,
+     15.141242,
+     2080
+    ],
+    [
+     "Punkt auf 2091 m",
+     47.615402,
+     15.141167,
+     2091
+    ],
+    [
+     "Punkt auf 2099 m",
+     47.615479,
+     15.141092,
+     2099
+    ],
+    [
+     "Punkt auf 2107 m",
+     47.615556,
+     15.141017,
+     2107
+    ],
+    [
+     "Punkt auf 2127 m",
+     47.615633,
+     15.140942,
+     2127
+    ],
+    [
+     "Punkt auf 2149 m",
+     47.61571,
+     15.140867,
+     2149
+    ],
+    [
+     "Punkt auf 2170 m",
+     47.615787,
+     15.140792,
+     2170
+    ],
+    [
+     "Punkt auf 2182 m",
+     47.615864,
+     15.140717,
+     2182
+    ],
+    [
+     "Punkt auf 2192 m",
+     47.615941,
+     15.140642,
+     2192
+    ],
+    [
+     "Punkt auf 2192 m",
+     47.616019,
+     15.140567,
+     2192
+    ],
+    [
+     "Punkt auf 2197 m",
+     47.616096,
+     15.140492,
+     2197
+    ],
+    [
+     "Wandausstieg Zauberlehrling",
+     47.616173,
+     15.140417,
+     2202
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2080,
+    2202
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_HEXENMEISTER": {
+   "punkte": [
+    [
+     "Einstieg Hexenmeister",
+     47.614556,
+     15.142585,
+     1907
+    ],
+    [
+     "Punkt auf 1919 m",
+     47.614639,
+     15.142505,
+     1919
+    ],
+    [
+     "Punkt auf 1928 m",
+     47.614722,
+     15.142425,
+     1928
+    ],
+    [
+     "Punkt auf 1938 m",
+     47.614805,
+     15.142345,
+     1938
+    ],
+    [
+     "Punkt auf 1949 m",
+     47.614887,
+     15.142265,
+     1949
+    ],
+    [
+     "Punkt auf 1962 m",
+     47.61497,
+     15.142185,
+     1962
+    ],
+    [
+     "Punkt auf 1976 m",
+     47.615053,
+     15.142105,
+     1976
+    ],
+    [
+     "Punkt auf 1995 m",
+     47.615136,
+     15.142025,
+     1995
+    ],
+    [
+     "Punkt auf 2015 m",
+     47.615219,
+     15.141945,
+     2015
+    ],
+    [
+     "Punkt auf 2032 m",
+     47.615302,
+     15.141865,
+     2032
+    ],
+    [
+     "Punkt auf 2050 m",
+     47.615385,
+     15.141785,
+     2050
+    ],
+    [
+     "Punkt auf 2068 m",
+     47.615468,
+     15.141705,
+     2068
+    ],
+    [
+     "Punkt auf 2079 m",
+     47.615551,
+     15.141625,
+     2079
+    ],
+    [
+     "Wandmitte Hexenmeister",
+     47.615606,
+     15.141572,
+     2088
+    ],
+    [
+     "Punkt auf 2102 m",
+     47.615689,
+     15.141492,
+     2102
+    ],
+    [
+     "Punkt auf 2118 m",
+     47.615772,
+     15.141412,
+     2118
+    ],
+    [
+     "Punkt auf 2136 m",
+     47.615855,
+     15.141332,
+     2136
+    ],
+    [
+     "Punkt auf 2154 m",
+     47.615938,
+     15.141252,
+     2154
+    ],
+    [
+     "Punkt auf 2173 m",
+     47.61602,
+     15.141172,
+     2173
+    ],
+    [
+     "Punkt auf 2206 m",
+     47.616103,
+     15.141092,
+     2206
+    ],
+    [
+     "Punkt auf 2212 m",
+     47.616186,
+     15.141012,
+     2212
+    ],
+    [
+     "Wandausstieg Hexenmeister",
+     47.616214,
+     15.140986,
+     2211
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2088,
+    2211
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_LUFTHAMMER": {
+   "punkte": [
+    [
+     "Einstieg Lufthammer",
+     47.616006,
+     15.143869,
+     1958
+    ],
+    [
+     "Punkt auf 1967 m",
+     47.616083,
+     15.143793,
+     1967
+    ],
+    [
+     "Punkt auf 1974 m",
+     47.616159,
+     15.143717,
+     1974
+    ],
+    [
+     "Punkt auf 1984 m",
+     47.616236,
+     15.143641,
+     1984
+    ],
+    [
+     "Punkt auf 1997 m",
+     47.616313,
+     15.143565,
+     1997
+    ],
+    [
+     "Punkt auf 2008 m",
+     47.616389,
+     15.143489,
+     2008
+    ],
+    [
+     "Punkt auf 2038 m",
+     47.616466,
+     15.143413,
+     2038
+    ],
+    [
+     "Punkt auf 2073 m",
+     47.616542,
+     15.143337,
+     2073
+    ],
+    [
+     "Punkt auf 2092 m",
+     47.616619,
+     15.143261,
+     2092
+    ],
+    [
+     "Punkt auf 2106 m",
+     47.616695,
+     15.143185,
+     2106
+    ],
+    [
+     "Wandmitte Lufthammer",
+     47.616772,
+     15.143108,
+     2137
+    ],
+    [
+     "Punkt auf 2154 m",
+     47.616848,
+     15.143032,
+     2154
+    ],
+    [
+     "Punkt auf 2175 m",
+     47.616925,
+     15.142956,
+     2175
+    ],
+    [
+     "Punkt auf 2191 m",
+     47.617002,
+     15.14288,
+     2191
+    ],
+    [
+     "Punkt auf 2204 m",
+     47.617078,
+     15.142804,
+     2204
+    ],
+    [
+     "Punkt auf 2213 m",
+     47.617155,
+     15.142728,
+     2213
+    ],
+    [
+     "Punkt auf 2222 m",
+     47.617231,
+     15.142652,
+     2222
+    ],
+    [
+     "Punkt auf 2233 m",
+     47.617308,
+     15.142576,
+     2233
+    ],
+    [
+     "Punkt auf 2244 m",
+     47.617384,
+     15.1425,
+     2244
+    ],
+    [
+     "Punkt auf 2251 m",
+     47.617461,
+     15.142424,
+     2251
+    ],
+    [
+     "Wandausstieg Lufthammer",
+     47.617537,
+     15.142348,
+     2254
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2137,
+    2254
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_TRAUMFENSTER": {
+   "punkte": [
+    [
+     "Einstieg Traumfenster",
+     47.614712,
+     15.141259,
+     1932
+    ],
+    [
+     "Punkt auf 1952 m",
+     47.614779,
+     15.141198,
+     1952
+    ],
+    [
+     "Punkt auf 1986 m",
+     47.614846,
+     15.141136,
+     1986
+    ],
+    [
+     "Punkt auf 2012 m",
+     47.614913,
+     15.141074,
+     2012
+    ],
+    [
+     "Punkt auf 2027 m",
+     47.61498,
+     15.141013,
+     2027
+    ],
+    [
+     "Punkt auf 2042 m",
+     47.615047,
+     15.140951,
+     2042
+    ],
+    [
+     "Punkt auf 2055 m",
+     47.615113,
+     15.140889,
+     2055
+    ],
+    [
+     "Punkt auf 2069 m",
+     47.61518,
+     15.140828,
+     2069
+    ],
+    [
+     "Wandmitte Traumfenster",
+     47.615225,
+     15.140787,
+     2079
+    ],
+    [
+     "Punkt auf 2093 m",
+     47.615292,
+     15.140725,
+     2093
+    ],
+    [
+     "Punkt auf 2105 m",
+     47.615359,
+     15.140664,
+     2105
+    ],
+    [
+     "Punkt auf 2115 m",
+     47.615425,
+     15.140602,
+     2115
+    ],
+    [
+     "Punkt auf 2123 m",
+     47.615492,
+     15.14054,
+     2123
+    ],
+    [
+     "Punkt auf 2137 m",
+     47.615559,
+     15.140479,
+     2137
+    ],
+    [
+     "Punkt auf 2146 m",
+     47.615626,
+     15.140417,
+     2146
+    ],
+    [
+     "Punkt auf 2159 m",
+     47.615693,
+     15.140355,
+     2159
+    ],
+    [
+     "Punkt auf 2170 m",
+     47.61576,
+     15.140294,
+     2170
+    ],
+    [
+     "Punkt auf 2177 m",
+     47.615827,
+     15.140232,
+     2177
+    ],
+    [
+     "Punkt auf 2185 m",
+     47.615893,
+     15.140171,
+     2185
+    ],
+    [
+     "Punkt auf 2194 m",
+     47.61596,
+     15.140109,
+     2194
+    ],
+    [
+     "Punkt auf 2195 m",
+     47.616027,
+     15.140047,
+     2195
+    ],
+    [
+     "Wandausstieg Traumfenster",
+     47.616049,
+     15.140027,
+     2195
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2079,
+    2195
+   ]
+  },
+  "MM_NEU_HOCHSCHWAB_TROMPETENKAEFERWEG": {
+   "punkte": [
+    [
+     "Einstieg Trompetenkäferweg",
+     47.614564,
+     15.140813,
+     1938
+    ],
+    [
+     "Punkt auf 1943 m",
+     47.614628,
+     15.140758,
+     1943
+    ],
+    [
+     "Punkt auf 1950 m",
+     47.614692,
+     15.140702,
+     1950
+    ],
+    [
+     "Punkt auf 1962 m",
+     47.614756,
+     15.140646,
+     1962
+    ],
+    [
+     "Punkt auf 1977 m",
+     47.61482,
+     15.140591,
+     1977
+    ],
+    [
+     "Punkt auf 2003 m",
+     47.614885,
+     15.140535,
+     2003
+    ],
+    [
+     "Punkt auf 2026 m",
+     47.614949,
+     15.140479,
+     2026
+    ],
+    [
+     "Punkt auf 2042 m",
+     47.615013,
+     15.140424,
+     2042
+    ],
+    [
+     "Punkt auf 2053 m",
+     47.615077,
+     15.140368,
+     2053
+    ],
+    [
+     "Punkt auf 2069 m",
+     47.615141,
+     15.140312,
+     2069
+    ],
+    [
+     "Wandmitte Trompetenkäferweg",
+     47.615184,
+     15.140275,
+     2079
+    ],
+    [
+     "Punkt auf 2103 m",
+     47.615248,
+     15.140219,
+     2103
+    ],
+    [
+     "Punkt auf 2115 m",
+     47.615312,
+     15.140164,
+     2115
+    ],
+    [
+     "Punkt auf 2127 m",
+     47.615376,
+     15.140108,
+     2127
+    ],
+    [
+     "Punkt auf 2140 m",
+     47.61544,
+     15.140052,
+     2140
+    ],
+    [
+     "Punkt auf 2151 m",
+     47.615504,
+     15.139996,
+     2151
+    ],
+    [
+     "Punkt auf 2161 m",
+     47.615569,
+     15.139941,
+     2161
+    ],
+    [
+     "Punkt auf 2169 m",
+     47.615633,
+     15.139885,
+     2169
+    ],
+    [
+     "Punkt auf 2181 m",
+     47.615697,
+     15.139829,
+     2181
+    ],
+    [
+     "Punkt auf 2192 m",
+     47.615761,
+     15.139774,
+     2192
+    ],
+    [
+     "Punkt auf 2194 m",
+     47.615825,
+     15.139718,
+     2194
+    ],
+    [
+     "Wandausstieg Trompetenkäferweg",
+     47.615846,
+     15.139699,
+     2193
+    ],
+    [
+     "Gipfel Hochschwab",
+     47.618214,
+     15.142493,
+     2277
+    ]
+   ],
+   "enden": [
+    2079,
+    2193
+   ]
+  }
+ },
+ "wegpunkte_grund": "Wand nach den gemessenen Höhen (1 m) vermessen, Einstiege am Wandfuß rechts vom G'hackten, Reihenfolge der Routen wie in der Recherche, Hütten und Brunnen nach OpenStreetMap",
+ "gras_bis": 2300,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_HOCHSCHWAB_LEICHTESTER_WEG",
+   "abschnitt": "Lange Eisentreppe über die Felswand",
+   "setze": {
+    "gefahr": "stein",
+    "gefahr_stufe": 2,
+    "stein_unbelegt": false
+   },
+   "grund": "Das G'hackte ist eine Geröllschlucht (bergsteigen.com), Steinschlag durch Vorausgehende ist in der Recherche eigens genannt. Mittlere Stufe"
+  },
+  {
+   "route": "MM_NEU_HOCHSCHWAB_LEICHTESTER_WEG",
+   "abschnitt": "Kettengesicherte Querung mit Trittstufe über ein Felsband",
+   "setze": {
+    "gefahr": "stein",
+    "gefahr_stufe": 2,
+    "stein_unbelegt": false
+   },
+   "grund": "wie die Eisentreppe, gleiche Schlucht"
+  },
+  {
+   "route": "MM_NEU_HOCHSCHWAB_DOMENIGGWEG",
+   "abschnitt": "Rinnensystem schräg nach links mit einer Stelle 3-",
+   "setze": {
+    "gefahr": "stein",
+    "gefahr_stufe": 2
+   },
+   "grund": "Rinne, Steinschlag in der Recherche genannt. In der Recherche steht das Wort Steinschlag statt stein, das Programm erkennt es sonst nicht"
+  },
+  {
+   "route": "MM_NEU_HOCHSCHWAB_BAUMGARTNERWEG",
+   "abschnitt": "Untere Platten mit erster Schlüsselstelle",
+   "setze": {
+    "gefahr": "stein",
+    "gefahr_stufe": 2
+   },
+   "grund": "bergsteigen.com, Baumgartnerweg: im unteren Teil der Route ist mit Steinschlag zu rechnen"
+  }
+ ]
+}
