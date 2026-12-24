@@ -1081,7 +1081,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 272.1 Gangdise / Kailash Range (1 Ziele, 3 Einträge)
 
-- [ ] Mount Kailash (6638 m), 3, `recherche/massiv_220/OBJ_HIMALAYA_TIBET_HIMALAYA_MOUNT_KAILASH.json`
+- [x] Mount Kailash (6638 m), 3, `recherche/massiv_220/OBJ_HIMALAYA_TIBET_HIMALAYA_MOUNT_KAILASH.json`
 
 ### Stück 2.5 Siachen Muztagh, Rimo I (1 Ziele, 5 Einträge)
 

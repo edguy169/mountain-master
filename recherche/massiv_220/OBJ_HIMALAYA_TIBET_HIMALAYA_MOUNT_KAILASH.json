@@ -1,0 +1,673 @@
+{
+ "ziel": "OBJ_HIMALAYA_TIBET_HIMALAYA_MOUNT_KAILASH",
+ "name": "Mount Kailash",
+ "hoehe": 6638,
+ "lat": 31.06639,
+ "lon": 81.31083,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Konglomerat auf Granit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+  }
+ ],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ATTEMPT_MOUNT_KAILASH_1926_POSSIBLE_NORTH_SIDE_LINES_RECONNAISSANCE",
+   "name": "Nordwand (Erkundung Ruttledge 1926)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1926,
+   "erstbegeher": "Hugh Ruttledge (nur angesehen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nordseite, Standort 1926",
+     "lat": 31.08617,
+     "lon": 81.31083,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttfeld unter der Nordwand",
+     "lat": 31.07628,
+     "lon": 81.31083,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 31.07179,
+     "lon": 81.31083,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbänder der Nordwand",
+     "lat": 31.06909,
+     "lon": 81.31083,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kailash",
+     "lat": 31.06639,
+     "lon": 81.31083,
+     "z": 6638,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne",
+     "von_z": 5200,
+     "bis_z": 5550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Schutt und Firn",
+     "von_z": 5550,
+     "bis_z": 5800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 6200,
+     "bis_z": 6638,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kailash",
+    "https://theworldmountain.blogspot.com/2011/09/mountaineering-of-mount-kailash.html?m=1"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kailash Ruttledge north face unclimbable",
+    "north face 6000 feet utterly unclimbable (Suchtreffer https://theworldmountain.blogspot.com/2011/09/mountaineering-of-mount-kailash.html?m=1)",
+    "Mount Kailash climbing attempts 1926 Ruttledge north face Wilson Tseten southeast ridge; Messner permit; never climbed"
+   ],
+   "offen": "Ruttledge hielt die Nordwand für völlig unersteigbar. Niemand ist sie geklettert. Linie und Grade sind reine Schätzung.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "ROUTE_MOUNT_KAILASH_NORTHEAST_RIDGE_RUTTLEDGE_PROPOSED_LINE_1926",
+   "name": "Nordostgrat (von Ruttledge erwogen, 1926)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1926,
+   "erstbegeher": "Hugh Ruttledge (Plan, nicht begangen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tal östlich",
+     "lat": 31.08229,
+     "lon": 81.32939,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratansatz Nordost",
+     "lat": 31.07402,
+     "lon": 81.31974,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat Mitte",
+     "lat": 31.07084,
+     "lon": 81.31603,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter Nordost",
+     "lat": 31.06846,
+     "lon": 81.31285,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kailash",
+     "lat": 31.06639,
+     "lon": 81.31083,
+     "z": 6638,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen zum Grat",
+     "von_z": 5300,
+     "bis_z": 5650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Nordostgrat unten",
+     "von_z": 5650,
+     "bis_z": 5950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 5950,
+     "bis_z": 6300,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Schlussgrat",
+     "von_z": 6300,
+     "bis_z": 6638,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kailash",
+    "https://www.himalayanclub.org/hj/74/13/ancient-knowledge-modern-explorations-phenomenon-holy-mt-kailash/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kailash Ruttledge northeast ridge",
+    "failed to climb on the northeast ridge (Suchtreffer https://www.himalayanclub.org/hj/74/13/ancient-knowledge-modern-explorations-phenomenon-holy-mt-kailash/)",
+    "Mount Kailash climbing attempts 1926 Ruttledge north face Wilson Tseten southeast ridge; Messner permit; never climbed"
+   ],
+   "offen": "Nur erwogen, aus Zeitmangel nicht versucht (eine Quelle spricht von einem gescheiterten Versuch). Linie und Grade geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_KAILASH_SOUTHEAST_RIDGE_WILSON_TSETEN_ATTEMPT_LINE_1926",
+   "name": "Südostgrat (Wilson und Tseten 1926)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1926,
+   "erstbegeher": "R. C. Wilson, Tseten (Versuch im Schneefall)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südosttal",
+     "lat": 31.04859,
+     "lon": 81.33162,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter dem Südostgrat",
+     "lat": 31.05749,
+     "lon": 81.32122,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Ansatz",
+     "lat": 31.0613,
+     "lon": 81.31677,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat oben",
+     "lat": 31.06416,
+     "lon": 81.31343,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kailash",
+     "lat": 31.06639,
+     "lon": 81.31083,
+     "z": 6638,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllkar",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 6350,
+     "bis_z": 6638,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kailash",
+    "https://theworldmountain.blogspot.com/2011/09/mountaineering-of-mount-kailash.html?m=1"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kailash Wilson Tseten southeast ridge heavy snow",
+    "Sahib we can climb that SE ridge Alpine Journal (Suchtreffer https://theworldmountain.blogspot.com/2011/09/mountaineering-of-mount-kailash.html?m=1)",
+    "Mount Kailash climbing attempts 1926 Ruttledge north face Wilson Tseten southeast ridge; Messner permit; never climbed"
+   ],
+   "offen": "Tseten hielt den Südostgrat für machbar. Wilson sagt, starker Schneefall habe den Aufstieg verhindert. Wie weit sie kamen, ist unbekannt. Linie geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAILASH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostgrat (Wilson und Tseten 1926))",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1926,
+   "erstbegeher": "R. C. Wilson, Tseten (Versuch im Schneefall)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südosttal",
+     "lat": 31.04859,
+     "lon": 81.33162,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter dem Südostgrat",
+     "lat": 31.05749,
+     "lon": 81.32122,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Ansatz",
+     "lat": 31.0613,
+     "lon": 81.31677,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat oben",
+     "lat": 31.06416,
+     "lon": 81.31343,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kailash",
+     "lat": 31.06639,
+     "lon": 81.31083,
+     "z": 6638,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllkar",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 6350,
+     "bis_z": 6638,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kailash",
+    "https://theworldmountain.blogspot.com/2011/09/mountaineering-of-mount-kailash.html?m=1"
+   ],
+   "gesucht": [],
+   "offen": "Der Berg wurde nie bestiegen und ist gesperrt. Der Südostgrat galt 1926 als machbarste Linie.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_KAILASH_SOUTHEAST_RIDGE_WILSON_TSETEN_ATTEMPT_LINE_1926"
+  },
+  {
+   "id": "MM_NEU_MOUNT_KAILASH_ABSTIEG",
+   "name": "Üblicher Abstieg (Südostgrat (Wilson und Tseten 1926))",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1926,
+   "erstbegeher": "R. C. Wilson, Tseten (Versuch im Schneefall)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Südosttal",
+     "lat": 31.04859,
+     "lon": 81.33162,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter dem Südostgrat",
+     "lat": 31.05749,
+     "lon": 81.32122,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat Ansatz",
+     "lat": 31.0613,
+     "lon": 81.31677,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat oben",
+     "lat": 31.06416,
+     "lon": 81.31343,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kailash",
+     "lat": 31.06639,
+     "lon": 81.31083,
+     "z": 6638,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllkar",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Flanke zum Grat",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    },
+    {
+     "name": "Gipfelkuppe",
+     "von_z": 6350,
+     "bis_z": 6638,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kailash"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kailash",
+    "https://theworldmountain.blogspot.com/2011/09/mountaineering-of-mount-kailash.html?m=1"
+   ],
+   "gesucht": [],
+   "offen": "Gedachter Abstieg auf derselben Linie.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_KAILASH_SOUTHEAST_RIDGE_WILSON_TSETEN_ATTEMPT_LINE_1926"
+  }
+ ]
+}
