@@ -1,0 +1,376 @@
+{
+ "nr": 187,
+ "name": "Southern Patagonian Icefield, Lautaro",
+ "ordner": "massiv_187_southern_patagonian_icefield_lautaro",
+ "stueck": "233.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  187
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 900,
+ "schneegrenze": 1200,
+ "hauptwind_grad": 271,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Dazit",
+  "fest": 3,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Lautaro",
+   "lat": -49.019206,
+   "lon": -73.504956,
+   "z": 3623,
+   "id": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 72 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a001": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "orte_korrektur": {
+  "Sattel auf der Südseite": {
+   "lat": -49.0392,
+   "lon": -73.5015,
+   "z": 3067
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_LAUTARO_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Fuß des Vulkans",
+     -49.045,
+     -73.45,
+     2083
+    ],
+    [
+     "Gletscher unter dem Grat",
+     -49.0412,
+     -73.441,
+     2068
+    ],
+    [
+     "Gletscher unter dem Grat",
+     -49.0393,
+     -73.4365,
+     2190
+    ],
+    [
+     "Unterer Südostgrat",
+     -49.0372,
+     -73.4405,
+     2347
+    ],
+    [
+     "Südostgrat",
+     -49.0355,
+     -73.449,
+     2556
+    ],
+    [
+     "Südostgrat",
+     -49.0335,
+     -73.462,
+     2554
+    ],
+    [
+     "Gratschulter mit Schründen",
+     -49.0295,
+     -73.473,
+     2822
+    ],
+    [
+     "Südostgrat",
+     -49.027,
+     -73.48,
+     2978
+    ],
+    [
+     "Südostgrat",
+     -49.0275,
+     -73.489,
+     3094
+    ],
+    [
+     "Oberer Südostgrat",
+     -49.0285,
+     -73.497,
+     3398
+    ],
+    [
+     "Vorgipfel im Südosten",
+     -49.0265,
+     -73.502,
+     3476
+    ],
+    [
+     "Kratermulde",
+     -49.0222,
+     -73.506,
+     3385
+    ],
+    [
+     "Gipfel Volcán Lautaro",
+     -49.019206,
+     -73.504956,
+     3623
+    ]
+   ],
+   "enden": [
+    2347,
+    3398,
+    3385
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_ZWEITBESTEIGUNG_1973": {
+   "punkte": [
+    [
+     "Eisfeld südlich des Vulkans",
+     -49.0455,
+     -73.5205,
+     2357
+    ],
+    [
+     "Aufstieg zum Sattel",
+     -49.042,
+     -73.511,
+     2695
+    ],
+    [
+     "Sattel auf 2750 m",
+     -49.0392,
+     -73.5015,
+     3067
+    ],
+    [
+     "Querung",
+     -49.033,
+     -73.508,
+     3115
+    ],
+    [
+     "Querung",
+     -49.0285,
+     -73.5085,
+     3088
+    ],
+    [
+     "Eishänge zur Pazifikseite",
+     -49.0241,
+     -73.513,
+     3242
+    ],
+    [
+     "Steiler Hang",
+     -49.0215,
+     -73.5125,
+     3420
+    ],
+    [
+     "Gipfel Volcán Lautaro",
+     -49.019206,
+     -73.504956,
+     3623
+    ]
+   ],
+   "enden": [
+    3067,
+    3242,
+    3420
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_NORDOSTWAND_2019": {
+   "punkte": [
+    [
+     "Eisfeld östlich des Vulkans",
+     -49.0118,
+     -73.48,
+     2306
+    ],
+    [
+     "Fuß der Nordostwand",
+     -49.014,
+     -73.488,
+     2499
+    ],
+    [
+     "Serakzone",
+     -49.0165,
+     -73.4945,
+     2990
+    ],
+    [
+     "Umkehrpunkt am Grat",
+     -49.018,
+     -73.499,
+     3373
+    ]
+   ],
+   "enden": [
+    2499,
+    2990
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_LAUTARO_ABSTIEG": {
+   "punkte": [
+    [
+     "Eisfeld im Nordosten",
+     -49.009,
+     -73.46,
+     1913
+    ],
+    [
+     "Fuß des Ostgrats",
+     -49.0172,
+     -73.462,
+     2202
+    ],
+    [
+     "Unterer Ostgrat",
+     -49.0183,
+     -73.468,
+     2261
+    ],
+    [
+     "Ostgrat",
+     -49.0197,
+     -73.48,
+     2508
+    ],
+    [
+     "Gratabschnitt Mitte",
+     -49.0197,
+     -73.487,
+     2771
+    ],
+    [
+     "Ostgrat",
+     -49.0195,
+     -73.4935,
+     3206
+    ],
+    [
+     "Oberer Ostgrat",
+     -49.0193,
+     -73.499,
+     3437
+    ],
+    [
+     "Gipfel Volcán Lautaro",
+     -49.019206,
+     -73.504956,
+     3623
+    ]
+   ],
+   "enden": [
+    2261,
+    2771
+   ]
+  },
+  "ROUTE_LAUTARO_NORTH_RIDGE": {
+   "punkte": [
+    [
+     "Eisfeld nördlich des Vulkans",
+     -48.995,
+     -73.52,
+     1860
+    ],
+    [
+     "Fuß des Nordgrats",
+     -49.0,
+     -73.506,
+     2346
+    ],
+    [
+     "Unterer Nordgrat",
+     -49.006,
+     -73.506,
+     2613
+    ],
+    [
+     "Oberer Nordgrat",
+     -49.0108,
+     -73.505,
+     2992
+    ],
+    [
+     "Nordgrat",
+     -49.015,
+     -73.5058,
+     3307
+    ],
+    [
+     "Gipfel Volcán Lautaro",
+     -49.019206,
+     -73.504956,
+     3623
+    ]
+   ],
+   "enden": [
+    2346,
+    2992
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach dem Höhenmodell auf Grate, Sattel und Gletscher gelegt. Die Punkte der Recherche waren geschätzt und lagen teils neben dem Grat",
+ "offen_punkte": [
+  "Alle Wegpunkte sind geschätzt. Die Linien wurden nach dem Höhenmodell auf die Grate gelegt, weil die Punkte der Recherche teils neben dem Grat lagen.",
+  "Zweitbesteigung 1973, der Bericht nennt nur einen Sattel auf rund 2750 m und eine Querung der Eishänge zur Pazifikseite. Als Sattel ist die tiefste Stelle des Südgrats genommen (3067 m im Höhenmodell), von dort quert die Linie die Westflanke des Vorgipfels. Die Höhen der Expedition waren zu niedrig gemessen (Gipfel 3380 statt 3623 m).",
+  "Nordgrat, keine Begehung belegt, nur eine Skiabfahrt über die Nordseite 2024. Linie auf dem Grat geschätzt.",
+  "Abstieg über den Ostgrat 1964, belegt ist nur der Name des Grats. Linie auf dem Kamm geschätzt.",
+  "Lager von 1964 am Vulkanfuß, Lage geschätzt, auf dem flachen Eis südlich unter dem Südostgrat.",
+  "Schneegrenze 1200 m und Baumgrenze 900 m sind Richtwerte für das Südliche Inlandeis, die ganze Karte liegt darüber.",
+  "Gestein Dazit nach den Angaben zum Vulkan, fast alles liegt unter Eis.",
+  "Die Grenze der Karte läuft auf dem Eis, ein Tal als Grenze gibt es hier nicht."
+ ],
+ "leichteste_frei_grund": {
+  "e01a001": "Die Route „Abstieg über den Ostgrat (1964)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a001": 4
+ }
+}

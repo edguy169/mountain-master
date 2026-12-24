@@ -4,6 +4,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 
 | Stück | Ordner | Felder | Routen, dazu Verweise | MB | pruefen, widerspruch, Selbsttest | Lagen noch falsch | Annahmen |
 |---|---|---|---|---|---|---|---|
+| 233.1 | massiv_187_southern_patagonian_icefield_lautaro | 28232 | 5, dazu 1 | 6.4 | ja, ja, 36 von 36 | 0 (4 Routen mit Himmelsrichtung geprüft, 0 falsch, 0 prüfen. Das Lager von 1964 hat keinen Treffer in der Landkarte) | Alle Linien von Hand nach dem Höhenmodell auf die Grate gelegt (setzen.json liegt daneben). Südostgrat und Ostgrat lagen in der Recherche bis 400 m neben dem Kamm. Sattel der Zweitbesteigung 1973 um 1,1 km nach Süden auf die tiefste Stelle des Südgrats gesetzt (3067 m), weil der Punkt der Recherche kein Sattel war. Einstieg Nordostwand vom Gegenhang auf den Gletscher vor der Wand gerückt. Gipfel 72 m auf den höchsten Punkt gerückt. Schneegrenze 1200, Baumgrenze 900, Gestein Dazit sehr brüchig, Wind 271 Grad. Grenze als Ring auf dem Eis, 151 statt 113 km². |
 <!--KARTEN-->
 
 ## Hängt
@@ -13,4 +14,5 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 <!--PROGRAMM-->
 
 ## Fragen mit Vorschlag
+- **233.1.** Sattel 1973, der Bericht nennt nur einen Sattel auf 9000 Fuß und eine Querung zur Pazifikseite. Vorschlag, die Lage am Südgrat so lassen.
 <!--FRAGEN-->

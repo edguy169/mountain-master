@@ -115,7 +115,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 ## Liste D, Patagonien, Feuerland, Antarktis
 
 - [ ] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
-- [ ] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
+- [x] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
 - [ ] 234.1 Southern Patagonian Icefield, Cerro Mayo, 113 km²
 - [ ] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
 - [ ] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
