@@ -1,0 +1,304 @@
+# Verteilung für die Nacht vom 24.12.2026, alle offenen Karten
+
+Freigegeben vom Auftraggeber. Zwölf Karten-Chats, jeder findet seine Liste über die Karten, die er schon gebaut hat. Himalaya, Karakorum, Hindukusch, Pamir, Tian Shan und China (W17) baut der Betreuer.
+
+| Liste | Du hast gebaut | Deine Gegend | Karten | ungefähr Stunden |
+|---|---|---|---|---|
+| **A** | Cotopaxi, dann Alaska (G9) | Vulkane in Süd- und Mittelamerika | 20 | 7,5 |
+| **B** | Südpol und die Abenteuerkarten | Vulkane in der übrigen Welt | 19 | 5,2 |
+| **C** | Matterhorn und Weissmies (G2) | Hohe Anden, Kaukasus, Altai, Krim | 21 | 7,8 |
+| **D** | Patagonien und Torres del Paine (G7) | Patagonien, Feuerland, Antarktis | 19 | 5,8 |
+| **E** | Écrins, Blüemlisalp, Rax (G3) | Neuseeland, Australien, Neuguinea | 15 | 4,8 |
+| **F** | Mont Blanc und Bauprogramm (G1) | Yukon, Baffin, Grönland, Ellesmere | 16 | 5,2 |
+| **G** | Mount Whitney, Tuolumne (G6) | Kanada und USA | 22 | 7,2 |
+| **H** | Wadi Rum | Wüste, Türme, Afrika, Tepuis, Mexiko | 24 | 6,5 |
+| **I** | Bernina, Ortler (G5) | Alpen, Tatra, Balkan | 16 | 5,3 |
+| **J** | Großglockner, Wildspitze (G4) | Pyrenäen, Spanien, Korsika, Provence, Atlas, Großbritannien, Skandinavien | 27 | 8,5 |
+| **K** | Fränkische Schweiz, Eldorado, Front Range (G8) | Klettergärten weltweit | 21 | 7,3 |
+| **L** | Dolomiten, Drei Zinnen | Marmolada, Kalkalpen, Japan, Huangshan | 16 | 7,2 |
+
+## So wird gearbeitet
+
+1. **Nur mit `verfahren/programm/`** und seiner Anleitung, nicht mit der eigenen alten Kopie. Vorher beide Projekte frisch holen. Zwischendurch oft holen, Verbesserungen am Programm gelten für alle.
+2. **Der Chat baut keine Karte selbst.** Er startet für jede Karte einen frischen Agenten (stärkstes Modell, eigener Klon), immer drei zugleich. Ist einer fertig, startet sofort der nächste mit der nächsten Karte. Der Agent bekommt nur, was er braucht: Kartennummer, Anleitung, die Hinweise unten. Er meldet höchstens zehn Zeilen zurück. So läuft der Chat nicht voll.
+3. **Vor dem Hochladen** sieht der Chat Übersicht und Hauptwand an. `pruefen.py` und `widerspruch.py` sagen ja, die Prüfung der Lagen meldet nichts Falsches oder es ist einzeln angesehen. Danach sofort ins Kartenprojekt, Haken in dieser Datei und in `LISTE_KARTEN_WELT.md`.
+4. **Reihenfolge:** wie in der Liste, Berühmtes zuerst. Große Karten (über 800 km²) nie zwei zugleich.
+5. **Hängt eine Karte** nach drei ernsthaften Versuchen, kommt sie mit Grund auf die Liste „Hängt“ im Bericht, und die nächste ist dran. Antwortet ein Dienst nicht, warten und eine andere Karte vorziehen.
+6. **Fehler im Programm:** kleine behebt der Chat (nicht der Agent), prüft mit einem Ausschnitt und lädt sofort hoch, damit alle ihn haben. Vorher holen, nur die eigene Stelle ändern. Größeres in `verfahren/berichte/PROGRAMM_FUNDE.md` schreiben und drumherum bauen.
+7. **Lagen aus der Recherche** sind geschätzt und oft falsch. Jede Route und jede Hütte prüfen. „Gipfel weit weg“ in der Liste heißt, Kartenliste und Recherche nennen verschiedene Stellen. Dann zuerst nachschlagen, welche stimmt, danach die Grenze der Karte passend setzen und `daten/massivliste.json` berichtigen. „Ohne Lage“ heißt, die Recherche hat dafür keine Datei mit Koordinaten unter dieser Kennung. Nachsehen, sonst selbst suchen und als geschätzt kennzeichnen.
+8. **Platz auf dem Rechner:** Rohdaten und Zwischenstände einer Karte löschen, sobald sie oben ist. Sparsame Klone wie in der Anleitung.
+9. **Am Ende,** wenn die Liste durch ist: die Funde in den eigenen fertigen Karten berichtigen (Tabelle in `verfahren/berichte/BP.md`) und dort nachsehen, ob Höhenkacheln fehlten (`PROBE.md`, Frage 1). Den Eiger macht Liste E.
+10. **Bericht** `verfahren/berichte/NACHT_<Liste>.md`, eine Zeile je Karte, laufend ergänzt: Felder, Routen, MB, beide Prüfungen, falsche Lagen, Annahmen. Fragen mit Vorschlag am Ende.
+
+## Liste A, Vulkane in Süd- und Mittelamerika
+
+- [ ] 109.1 Ecuadorian Andes, Chimborazo, 219 km²
+- [ ] 111.1 Ecuadorian Andes, Antisana, 113 km²
+- [ ] 112.1 Ecuadorian Andes, Cayambe, 113 km²
+- [ ] 113.1 Ecuadorian Andes, El Altar - El Obispo, 113 km², Gipfel weit weg: El Altar - El Obispo 2,6 km
+- [ ] 114.1 Ecuadorian Andes, Sangay, 113 km²
+- [ ] 115.1 Ecuadorian Andes, Illiniza Sur, 133 km²
+- [ ] 116.1 Ecuadorian Andes, Rucu Pichincha, 113 km²
+- [ ] 128.1 Colombian Andes, Nevado del Huila, 113 km²
+- [ ] 129.1 Colombian Andes, Nevado del Ruiz, 385 km²
+- [ ] 223.1 Central Volcanic Zone, Ojos del Salado, 983 km²
+- [ ] 224.1 Central Volcanic Zone, Llullaillaco, 113 km²
+- [ ] 225.1 Central Volcanic Zone, Monte Pissis, 448 km²
+- [ ] 246.1 Cordillera Occidental, 493 km²
+- [ ] 228.1 Central Mexican Volcanoes, Popocatépetl, 287 km²
+- [ ] 229.1 Central Mexican Volcanoes, Pico de Orizaba, 113 km²
+- [ ] 230.1 Central Mexican Volcanoes, Nevado de Toluca, 113 km²
+- [ ] 231.1 Central Mexican Volcanoes, La Malinche, 113 km²
+- [ ] 279.1 Colima Volcanic Complex, 113 km²
+- [ ] 280.1 Costa Rica, 113 km²
+- [ ] 283.1 Guatemalan Highlands, 113 km²
+
+## Liste B, Vulkane in der übrigen Welt
+
+- [ ] 76.1 North Cascades, Mount Baker, 506 km²
+- [ ] 125.1 Southern Washington Cascades, Mount Rainier, 113 km²
+- [ ] 142.1 Oregon Cascades, Mount Hood, 113 km²
+- [ ] 143.1 Oregon Cascades, Mount Jefferson, 113 km²
+- [ ] 260.1 California Cascades, 113 km²
+- [ ] 54.1 Vulkane der Nordinsel, Ruapehu, 113 km²
+- [ ] 55.1 Vulkane der Nordinsel, Taranaki, 113 km²
+- [ ] 44.1 Fuji, 113 km²
+- [ ] 45.1 Übrige Berge in Japan, Daisen, 113 km²
+- [ ] 46.1 Übrige Berge in Japan, Rishiri, 113 km²
+- [ ] 210.1 Kilimanjaro, 226 km²
+- [ ] 289.1 Meru Massif, 113 km²
+- [ ] 290.1 Mount Cameroon, 113 km²
+- [ ] 303.1 Virunga, 113 km²
+- [ ] 295.1 Tibesti, Emi Koussi, 113 km²
+- [ ] 296.1 Tibesti, Toussidé, 113 km²
+- [ ] 274.1 Ross Island, Mount Erebus, 113 km²
+- [ ] 275.1 Ross Island, Mount Terror, 113 km²
+- [ ] 277.1 Vatnajökull / Öræfi, 113 km²
+
+## Liste C, Hohe Anden, Kaukasus, Altai, Krim
+
+- [ ] 95.1 Cordillera Blanca, Huascarán Sur, 732 km²
+- [ ] 96.1 Cordillera Blanca, Ranrapalca, 245 km²
+- [ ] 197.1 Cordillera Huayhuash, 172 km²
+- [ ] 118.1 Cordillera Real, Huayna Potosí, 280 km²
+- [ ] 119.1 Cordillera Real, Illampu, 162 km²
+- [ ] 120.1 Principal Cordillera, Aconcagua, 113 km²
+- [ ] 121.1 Principal Cordillera, Cerro Tupungato, 113 km²
+- [ ] 122.1 Principal Cordillera, Cerro Mercedario, 328 km²
+- [ ] 123.1 Principal Cordillera, Cerro Juncal, 369 km²
+- [ ] 93.1 Cordón del Plata, 160 km²
+- [ ] 94.1 Cajón del Maipo, 397 km², Gipfel weit weg: Marmolejo 2,3 km
+- [ ] 130.1 Colombian Andes, Ritacuba Blanco, 220 km², Gipfel weit weg: Cóncavo 3,5 km, Gipfel weit weg: Pan de Azúcar 4,9 km
+- [ ] 131.1 Colombian Andes, Pico Simón Bolívar, 113 km²
+- [ ] 70.1 Kaukasus, Ushba, 952 km²
+- [ ] 71.1 Kaukasus, Mount Elbrus, 113 km²
+- [ ] 72.1 Kaukasus, Mount Kazbek, 113 km²
+- [ ] 73.1 Kaukasus, Tebulosmta, 113 km²
+- [ ] 74.1 Kaukasus, Mount Bazardüzü, 113 km²
+- [ ] 254.1 Altai, Belukha, 113 km²
+- [ ] 255.1 Altai, Khüiten Peak, 113 km²
+- [ ] 158.1 Krimgebirge, 113 km²
+
+## Liste D, Patagonien, Feuerland, Antarktis
+
+- [ ] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
+- [ ] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
+- [ ] 234.1 Southern Patagonian Icefield, Cerro Mayo, 113 km²
+- [ ] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
+- [ ] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
+- [ ] 211.1 Cordillera Darwin, Monte Sarmiento, 113 km²
+- [ ] 212.1 Cordillera Darwin, Monte Darwin, 113 km², Gipfel weit weg: Monte Darwin 15,6 km
+- [ ] 213.1 Cordillera Darwin, Monte Italia, 113 km²
+- [ ] 91.1 Bariloche mit Frey, Cerro Catedral, 113 km²
+- [ ] 92.1 Bariloche mit Frey, Tronador, 113 km²
+- [ ] 208.1 Sentinel Range, 604 km², Gipfel weit weg: Mount Craddock 1,8 km
+- [ ] 247.1 Fenriskjeften, 206 km²
+- [ ] 269.1 Antarctic Peninsula, 317 km²
+- [ ] 284.1 Heritage Range, 113 km²
+- [ ] 293.1 Queen Alexandra Range, Mount Kirkpatrick, 113 km²
+- [ ] 294.1 Queen Alexandra Range, Mount Elizabeth, 113 km²
+- [ ] 298.1 Admiralty Mountains, 113 km²
+- [ ] 300.1 Humboldt Mountains, 113 km²
+- [ ] 301.1 Royal Society Range, 113 km²
+
+## Liste E, Neuseeland, Australien, Neuguinea
+
+- [ ] 48.1 Neuseeländische Alpen, Aoraki / Mount Cook, 585 km²
+- [ ] 49.1 Neuseeländische Alpen, Mount Aspiring, 113 km²
+- [ ] 50.1 Fiordland, 507 km², Gipfel weit weg: Sabre Peak 2,2 km
+- [ ] 51.1 Neuseeländische Alpen, Mount Whitcombe, 155 km²
+- [ ] 52.1 Neuseeländische Alpen, Mount Earnslaw, 113 km²
+- [ ] 53.1 Arthur’s Pass, 160 km²
+- [ ] 104.1 Snowy Mountains, 113 km²
+- [ ] 149.1 Victorian Alps, 113 km²
+- [ ] 156.1 Eastern Arthur Range, 113 km²
+- [ ] 159.1 Tasmanien, Cradle Mountain, 113 km²
+- [ ] 160.1 Tasmanien, Frenchmans Cap, 113 km²
+- [ ] 217.1 Lord Howe Island, 113 km²
+- [ ] 216.1 Sudirman Range, 148 km², Gipfel weit weg: Puncak Jaya 2,7 km
+- [ ] 286.1 Jayawijaya Mountains, Puncak Mandala, 113 km²
+- [ ] 287.1 Jayawijaya Mountains, Puncak Trikora, 113 km²
+
+## Liste F, Yukon, Baffin, Grönland, Ellesmere
+
+- [ ] 200.1 Saint Elias Mountains, Mount Logan, 250 km²
+- [ ] 201.1 Saint Elias Mountains, Mount Fairweather, 133 km², Gipfel weit weg: Mount Quincy Adams 4,4 km
+- [ ] 202.1 Saint Elias Mountains, Mount Saint Elias, 113 km²
+- [ ] 203.1 Saint Elias Mountains, Mount Blackburn, 113 km²
+- [ ] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
+- [ ] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
+- [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
+- [ ] 267.1 Wrangell Mountains, 366 km²
+- [ ] 209.1 Baffin Island, Auyuittuq, 519 km²
+- [ ] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
+- [ ] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
+- [ ] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
+- [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
+- [ ] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
+- [ ] 302.1 Schweizerland, 113 km²
+- [ ] 304.1 Watkins Range, 113 km²
+
+## Liste G, Kanada und USA
+
+- [ ] 79.1 Kanadische Rockies, Mount Robson, 113 km²
+- [ ] 80.1 Kanadische Rockies, Mount Assiniboine, 113 km²
+- [ ] 81.1 Banff und Bow Valley, 551 km²
+- [ ] 82.1 Kanadische Rockies, Mount Temple, 337 km²
+- [ ] 83.1 Kanadische Rockies, North Twin Peak, 528 km²
+- [ ] 84.1 Kanadische Rockies, Mount Edith Cavell, 113 km²
+- [ ] 198.1 Bugaboos, 148 km²
+- [ ] 215.1 Selkirk Mountains, 113 km²
+- [ ] 226.1 Waddington Range, 178 km²
+- [ ] 165.1 Squamish / Sea-to-Sky, 113 km²
+- [ ] 218.1 Mackenzie Mountains, 113 km²
+- [ ] 75.1 North Cascades, Early Winters Spires, 509 km²
+- [ ] 132.1 Central Washington Cascades, Mount Stuart, 113 km²
+- [ ] 133.1 Central Washington Cascades, Mount Index, 178 km²
+- [ ] 78.1 Teton Range, 226 km²
+- [ ] 235.1 Wind River Range, Wolf’s Head, 231 km², Gipfel weit weg: Monolith Peak 5,1 km
+- [ ] 236.1 Wind River Range, Gannett Peak, 113 km²
+- [ ] 276.1 Sawatch Range, 113 km²
+- [ ] 273.1 Olympic Mountains, 113 km²
+- [ ] 85.1 White Mountains und Maine, Mount Washington, 113 km²
+- [ ] 86.1 White Mountains und Maine, Katahdin, 113 km²
+- [ ] 185.1 Franconia Notch, 113 km²
+
+## Liste H, Wüste, Türme, Afrika, Tepuis, Mexiko
+
+- [ ] 278.1 Zion Canyon, 126 km²
+- [ ] 173.1 Castleton Tower, Felsen
+- [ ] 173.2 Fisher Towers, The Titan, 113 km²
+- [ ] 172.1 Navajo Volcanic Field, 113 km²
+- [ ] 161.1 Devils Tower, 113 km²
+- [ ] 256.1 Black Canyon of the Gunnison, 113 km², Gipfel weit weg: North Chasm View Wall 1,7 km
+- [ ] 171.1 Smith Rock State Park, Felsen
+- [ ] 164.1 Damaraland / Spitzkoppe, 113 km²
+- [ ] 155.1 Warrumbungles, 123 km²
+- [ ] 299.1 Hoggar / Ahaggar, 113 km²
+- [ ] 103.1 Cederberg, 250 km²
+- [ ] 101.1 Tafelberg bei Kapstadt, 113 km²
+- [ ] 186.1 Hell’s Gate, Felsen
+- [ ] 257.1 Ndoto Mountains, 113 km²
+- [ ] 97.1 Mount Kenya, 134 km²
+- [ ] 98.1 Drakensberg, Mont-aux-Sources, 113 km², Gipfel weit weg: Mont-aux-Sources 1,9 km
+- [ ] 99.1 Drakensberg, Giant's Castle, 382 km²
+- [ ] 100.1 Drakensberg, Champagne Castle, 113 km²
+- [ ] 237.1 Rwenzori, 283 km², Gipfel weit weg: Mount Baker 2,7 km
+- [ ] 227.1 Mulanje Massif, 113 km²
+- [ ] 281.1 Ethiopian Highlands, Abuna Yosef, 113 km²
+- [ ] 282.1 Ethiopian Highlands, Ras Dashen, 113 km²
+- [ ] 214.1 Guiana Highlands, 113 km², Gipfel weit weg: Mount Roraima 7,5 km
+- [ ] 174.1 Sierra Madre Oriental, 113 km²
+
+## Liste I, Alpen, Tatra, Balkan
+
+- [ ] 17.1 Allgäuer und Lechtaler Alpen, 581 km²
+- [ ] 22.1 Hochschwab, 113 km²
+- [ ] 37.1 Totes Gebirge, 138 km²
+- [ ] 62.1 Julische Alpen, 299 km²
+- [ ] 63.1 Steiner Alpen, 183 km²
+- [ ] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
+- [ ] 35.1 Rätikon, 145 km²
+- [ ] 36.1 Silvretta, 113 km²
+- [ ] 3.6 Urner Alpen, Wendenstöcke, 575 km²
+- [ ] 31.1 Cottische Alpen, 342 km²
+- [ ] 61.1 Hohe Tatra, 342 km²
+- [ ] 146.1 Southern Carpathians, Coștila, 113 km²
+- [ ] 147.1 Southern Carpathians, Moldoveanu, 113 km²
+- [ ] 258.1 Pirin, 178 km²
+- [ ] 265.1 Rila, 300 km²
+- [ ] 264.1 Olympus Massif, 113 km²
+
+## Liste J, Pyrenäen, Spanien, Korsika, Provence, Atlas, Großbritannien, Skandinavien
+
+- [ ] 64.1 Pyrenäen, Pic du Midi d'Ossau, 643 km²
+- [ ] 65.1 Pyrenäen, Aneto, 317 km²
+- [ ] 66.1 Pyrenäen, Mallos de Riglos, 113 km²
+- [ ] 67.1 Katalonische Berge, Pedraforca, 113 km²
+- [ ] 68.1 Katalonische Berge, Montserrat, 113 km²
+- [ ] 69.1 Picos de Europa, 147 km²
+- [ ] 153.1 Sierra Nevada, 113 km²
+- [ ] 154.1 Korsika, 113 km²
+- [ ] 150.1 Apennin, 113 km²
+- [ ] 169.1 Verdon Gorge, 113 km², Gipfel weit weg: Escalès Wall 2,7 km
+- [ ] 179.1 Calanques, Felsen, Grande Candelle ohne Lage, En-Vau ohne Lage
+- [ ] 189.1 La Pedriza, Felsen, El Yelmo ohne Lage
+- [ ] 248.1 High Atlas, Jebel Toubkal, 161 km²
+- [ ] 249.1 High Atlas, M'Goun, 113 km²
+- [ ] 56.1 Ben Nevis und Glencoe, 294 km²
+- [ ] 57.1 Central Cairngorms, 175 km²
+- [ ] 58.1 Black Cuillin, 177 km²
+- [ ] 59.1 Lake District, 190 km²
+- [ ] 60.1 Snowdonia, 191 km², Gipfel weit weg: Snowdon 1,9 km
+- [ ] 167.1 Orkney, 143 km²
+- [ ] 89.1 Jotunheimen, 449 km²
+- [ ] 90.1 Romsdal Alps, 155 km²
+- [ ] 141.1 Lofoten, 283 km²
+- [ ] 148.1 Lyngen Alps, 113 km²
+- [ ] 151.1 Kebnekaise Massif, 113 km²
+- [ ] 152.1 Nordland Mountains, 113 km²
+- [ ] 157.1 Chibinen, 113 km², Gipfel weit weg: Juditschwumtschorr 1,8 km
+
+## Liste K, Klettergärten weltweit
+
+- [ ] 38.1 Sächsische Schweiz, Felsen
+- [ ] 181.1 Donautal und Battert, Battertfelsen, Felsen
+- [ ] 182.1 Donautal und Battert, Stuhlfels, Felsen, Stuhlfels ohne Lage, Schaufelsen ohne Lage
+- [ ] 184.1 Fontainebleau, Felsen, Cuvier und Trois Pignons ohne Lage
+- [ ] 188.1 Krakauer Jura, Felsen, Gipfel weit weg: Mirów und Podlesice 2,9 km
+- [ ] 190.1 Nideggen in der Eifel, Felsen
+- [ ] 191.1 Peak District, Felsen, Stanage Edge ohne Lage, Curbar Edge ohne Lage, Froggatt Edge ohne Lage
+- [ ] 192.1 Peilstein, Felsen
+- [ ] 193.1 Pfälzer Felsenland, Felsen
+- [ ] 175.1 Adersbach und Teplitz, Felsen
+- [ ] 178.1 Böhmisches Paradies, Felsen
+- [ ] 168.1 Meteora, Felsen
+- [ ] 180.1 Cornwall, Felsen, Land’s End ohne Lage, Bosigran ohne Lage
+- [ ] 195.1 Stolby bei Krasnojarsk, Felsen
+- [ ] 194.1 Shawangunks, Felsen, The Trapps ohne Lage
+- [ ] 196.1 Suesca, Felsen, Rocas de Suesca ohne Lage
+- [ ] 43.2 Ogawayama, Yaneiwa, Felsen
+- [ ] 170.1 Mount Piddington, Felsen, Gipfel weit weg: Mount Piddington climbing area 2,8 km
+- [ ] 176.1 Arapiles und Grampians, Mount Arapiles, Felsen
+- [ ] 177.1 Arapiles und Grampians, Taipan Wall, Felsen
+- [ ] 163.1 Tasman Peninsula, Felsen
+
+## Liste L, Marmolada, Kalkalpen, Japan, Huangshan
+
+- [ ] 4.1 Dolomiten, Marmolada, 1141 km²
+- [ ] 14.1 Wetterstein und Karwendel, 742 km²
+- [ ] 15.1 Kaisergebirge, 146 km²
+- [ ] 16.1 Berchtesgadener Alpen, 372 km²
+- [ ] 20.1 Dachstein, 238 km²
+- [ ] 21.1 Gesäuse und Hochschwab, Planspitze, 130 km²
+- [ ] 26.1 Alpstein, 189 km²
+- [ ] 28.1 Vercors und Chartreuse, Grand Veymont, 157 km²
+- [ ] 29.1 Vercors und Chartreuse, Dent de Crolles, 113 km²
+- [ ] 32.1 Grigna und Resegone, 255 km²
+- [ ] 40.1 Hida-Gebirge, Hotaka-dake, 204 km², Kita-Hotaka-dake mit Takidani ohne Lage, Byōbu-iwa am Hotaka ohne Lage
+- [ ] 41.1 Hida-Gebirge, Norden, 440 km²
+- [ ] 42.1 Tanigawa-Gebirge, 127 km²
+- [ ] 43.1 Akaishi-Gebirge, Aka-dake, 730 km²
+- [ ] 47.1 Übrige Berge in Japan, Myōgi, 113 km²
+- [ ] 285.1 Huangshan Massif, 113 km²
+

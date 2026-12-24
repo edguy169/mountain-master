@@ -133,3 +133,7 @@ Bevor alle Karten starten, zeigt ein Chat, dass Programm und Anleitung reichen: 
 # Abnahme Himalaya, erster Teil (24.12.2026)
 
 Rolwaling und Cho Oyu, K2, Broad Peak und Gasherbrum, Nanga Parbat, Annapurna und Dhaulagiri sind angesehen, beide Prüfungen ja. Fragen wie vorgeschlagen. Für das gemeinsame Programm nachziehen: Feldformen an Kachelgrenzen im Bau so messen wie in der Prüfung, `formtest.py` (zu schmale Felder), beides in `landschaft/khumbu/`.
+
+# Abnahme PROBE, alle Karten freigegeben (24.12.2026, 22:15 Uhr)
+
+Rax, Mount Adams und Illimani sind angesehen und angenommen, Programm und Anleitung reichen. Alle offenen Karten starten nach `verfahren/VERTEILUNG_NACHT.md`. Damit sind G10 und G11 erledigt, ihre Karten stehen in Liste L.
