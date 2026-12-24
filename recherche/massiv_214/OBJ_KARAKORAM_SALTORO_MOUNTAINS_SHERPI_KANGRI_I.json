@@ -1,0 +1,805 @@
+{
+ "ziel": "OBJ_KARAKORAM_SALTORO_MOUNTAINS_SHERPI_KANGRI_I",
+ "name": "Sherpi Kangri I",
+ "hoehe": 7380,
+ "lat": 35.465,
+ "lon": 76.77222,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_SHERPI_KANGRI_I_WEST_RIDGE",
+   "name": "Westgrat (Japaner 1976)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1976,
+   "erstbegeher": "Toshiaki Inoue, S. Ogata (Expedition Kazumasa Hirai)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis fast 90°",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager dritter Eisbruch",
+     "lat": 35.44472,
+     "lon": 76.74284,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Sherpi-Gang und Vyandak",
+     "lat": 35.4522,
+     "lon": 76.75298,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 Vyandak-Becken",
+     "lat": 35.45967,
+     "lon": 76.76032,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter Peak 10",
+     "lat": 35.46305,
+     "lon": 76.76369,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Westgrat",
+     "lat": 35.46407,
+     "lon": 76.76645,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Adlerkopf",
+     "lat": 35.46324,
+     "lon": 76.77031,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 35.4636,
+     "lon": 76.77527,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sherpi Kangri I",
+     "lat": 35.4636,
+     "lon": 76.783,
+     "z": 7380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4850,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Vierter Eisbruch",
+     "von_z": 5250,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Vyandak-Becken",
+     "von_z": 5850,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Eiswand, 400 m, Fixseile und Drahtleiter",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Westgrat zum Adlerkopf",
+     "von_z": 6350,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Über den Sattel",
+     "von_z": 6550,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Gipfelgrat und Umgehung der Felswand",
+     "von_z": 6800,
+     "bis_z": 7380,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/",
+    "https://publications.americanalpineclub.org/articles/13201215681"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/ 1976 camps 5250 5850 6350 6800 ice wall",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215681 1976 first ascent west ridge",
+    "Sherpi Kangri 7380 first ascent 1976 Japanese west ridge; 1975 British Alcock attempt; 1974 Japanese attempt Sherpi La; later attempts"
+   ],
+   "offen": "Gipfel am 10.8.1976 um 9.15 Uhr. Eiswand von rund 400 m, stellenweise fast 90 Grad. Lagerhöhen belegt, Lage geschätzt. Die Ziellage der Liste liegt etwa 1 km westlich des Gipfels im Höhenraster.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SHERPI_KANGRI_I_EAST_RIDGE_FROM_SHERPI_LA",
+   "name": "Ostgrat vom Sherpi La (Japaner 1974, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1974,
+   "erstbegeher": "Universität Kobe unter T. Tanaka (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Peak-36-Gletscher",
+     "lat": 35.46658,
+     "lon": 76.8248,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sherpi La",
+     "lat": 35.46895,
+     "lon": 76.80753,
+     "z": 5701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat unten",
+     "lat": 35.46899,
+     "lon": 76.79938,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1974",
+     "lat": 35.46824,
+     "lon": 76.79372,
+     "z": 6400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Pass",
+     "von_z": 5200,
+     "bis_z": 5701,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Grat ab Sherpi La",
+     "von_z": 5701,
+     "bis_z": 6050,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Gratstufe",
+     "von_z": 6050,
+     "bis_z": 6400,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/",
+    "https://publications.americanalpineclub.org/articles/13201215681"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/ 1974 east ridge Sherpi La 5701 6400",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215681 1974 northeast ridge 6400",
+    "Sherpi Kangri 7380 first ascent 1976 Japanese west ridge; 1975 British Alcock attempt; 1974 Japanese attempt Sherpi La; later attempts"
+   ],
+   "offen": "Bis etwa 6400 m. Eine Quelle nennt den Ostgrat, eine den Nordostgrat. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHERPI_KANGRI_I_SUEDSEITE_1975",
+   "name": "Von Süden (Briten 1975, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": "Britische Expedition unter Dave Alcock (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Sherpi-Gang-Gletscher Süd",
+     "lat": 35.43708,
+     "lon": 76.7602,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südliches Becken",
+     "lat": 35.44163,
+     "lon": 76.77318,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1975",
+     "lat": 35.44677,
+     "lon": 76.77936,
+     "z": 5900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215681"
+    },
+    {
+     "name": "Südflanke unten",
+     "von_z": 5500,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215681"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215681",
+    "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215681 1975 British from south below 6000",
+    "Seite geöffnet https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/ 1975 British almost same route",
+    "Sherpi Kangri 7380 first ascent 1976 Japanese west ridge; 1975 British Alcock attempt; 1974 Japanese attempt Sherpi La; later attempts"
+   ],
+   "offen": "Unter 6000 m aufgegeben. Eine Quelle sagt von Süden, eine fast auf dem Weg von 1976. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SHERPI_KANGRI_I_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westgrat (Japaner 1976))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Toshiaki Inoue, S. Ogata (Expedition Kazumasa Hirai)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis fast 90°",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager dritter Eisbruch",
+     "lat": 35.44472,
+     "lon": 76.74284,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Sherpi-Gang und Vyandak",
+     "lat": 35.4522,
+     "lon": 76.75298,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 Vyandak-Becken",
+     "lat": 35.45967,
+     "lon": 76.76032,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter Peak 10",
+     "lat": 35.46305,
+     "lon": 76.76369,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Westgrat",
+     "lat": 35.46407,
+     "lon": 76.76645,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Adlerkopf",
+     "lat": 35.46324,
+     "lon": 76.77031,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 35.4636,
+     "lon": 76.77527,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sherpi Kangri I",
+     "lat": 35.4636,
+     "lon": 76.783,
+     "z": 7380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4850,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Vierter Eisbruch",
+     "von_z": 5250,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Vyandak-Becken",
+     "von_z": 5850,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Eiswand, 400 m, Fixseile und Drahtleiter",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Westgrat zum Adlerkopf",
+     "von_z": 6350,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Über den Sattel",
+     "von_z": 6550,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Gipfelgrat und Umgehung der Felswand",
+     "von_z": 6800,
+     "bis_z": 7380,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/",
+    "https://publications.americanalpineclub.org/articles/13201215681"
+   ],
+   "gesucht": [],
+   "offen": "Einziger begangener Weg.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHERPI_KANGRI_I_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_SHERPI_KANGRI_I_ABSTIEG",
+   "name": "Üblicher Abstieg (Westgrat (Japaner 1976))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Toshiaki Inoue, S. Ogata (Expedition Kazumasa Hirai)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis fast 90°",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager dritter Eisbruch",
+     "lat": 35.44472,
+     "lon": 76.74284,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager Sherpi-Gang und Vyandak",
+     "lat": 35.4522,
+     "lon": 76.75298,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 Vyandak-Becken",
+     "lat": 35.45967,
+     "lon": 76.76032,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiswand unter Peak 10",
+     "lat": 35.46305,
+     "lon": 76.76369,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Westgrat",
+     "lat": 35.46407,
+     "lon": 76.76645,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Adlerkopf",
+     "lat": 35.46324,
+     "lon": 76.77031,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 35.4636,
+     "lon": 76.77527,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sherpi Kangri I",
+     "lat": 35.4636,
+     "lon": 76.783,
+     "z": 7380,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 4850,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Vierter Eisbruch",
+     "von_z": 5250,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Vyandak-Becken",
+     "von_z": 5850,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Eiswand, 400 m, Fixseile und Drahtleiter",
+     "von_z": 6000,
+     "bis_z": 6350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 7,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Westgrat zum Adlerkopf",
+     "von_z": 6350,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Über den Sattel",
+     "von_z": 6550,
+     "bis_z": 6800,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    },
+    {
+     "name": "Gipfelgrat und Umgehung der Felswand",
+     "von_z": 6800,
+     "bis_z": 7380,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/35/31/the-ascent-of-sherpi-kangrp-1976/",
+    "https://publications.americanalpineclub.org/articles/13201215681"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie, der Gipfelgang stieg bis Lager 3 auf gleichem Weg ab.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SHERPI_KANGRI_I_WEST_RIDGE"
+  }
+ ]
+}
