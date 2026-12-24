@@ -1,0 +1,2018 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_POMIU",
+ "name": "Pomiu, Celestial Peak (婆缪峰)",
+ "hoehe": 5413,
+ "lat": 31.11375,
+ "lon": 102.84375,
+ "gestein": [
+  {
+   "was": "Gipfelpyramide",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+  },
+  {
+   "was": "Südwand",
+   "gestein": "Granit mit Gesteinsgängen, stellenweise mürbe",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pomiu",
+   "lat": 31.11375,
+   "lon": 102.84375,
+   "z": 5413,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Südwand",
+   "lat": 31.103,
+   "lon": 102.8437,
+   "z": 4360,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 von 1983 am linken Wandrand",
+   "lat": 31.108,
+   "lon": 102.8428,
+   "z": 4724,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Ostwand",
+   "lat": 31.113,
+   "lon": 102.857,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.5zls.com/forum.php?mod=viewthread&tid=254129"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Hängetal nördlich (2007)",
+   "lat": 31.125,
+   "lon": 102.847,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "http://c498469.r69.cf2.rackcdn.com/2007/pg402-423_China_aaj2007.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Westwand",
+   "lat": 31.104,
+   "lon": 102.8335,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=245"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel im Südostgrat",
+   "lat": 31.1097,
+   "lon": 102.848,
+   "z": 4800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.5zls.com/forum.php?mod=viewthread&tid=254129"
+  },
+  {
+   "art": "markant",
+   "name": "Pomiu See",
+   "lat": 31.117,
+   "lon": 102.8275,
+   "z": 4590,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen aus den Berichten, Lagen aus dem Höhengitter geschätzt. Das Gitter zeigt den spitzen Gipfel nur mit 5203 m.",
+ "bemerkung_fehlend": "Nicht einzeln aufgenommen: Versuch in der Ostwand 2004 bis etwa 4600 m, Begehung 2013 als Lichter Stein (光石) auf der Südwandseite, 1997 eine kurze Route mit 10 Seillängen in der Südwestwand (USA), ohne klare Zuordnung. Viele Seiten ließen sich wegen des Stundenlimits nicht öffnen, die Angaben stammen aus den Suchtreffern.",
+ "routen": [
+  {
+   "id": "ROUTE_MX_POMIU_DIRECT_SOUTH_FACE",
+   "name": "Direkte Südwand (Erstbesteigung 1983)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Liam Lahr, Eric Perlman, Alan Steck; einen Tag später Schneider, Wagstaff, White (Leitung Ted Vaill)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10c",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.103,
+     "lon": 102.8437,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": 31.1067,
+     "lon": 102.8437,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am linken Wandrand",
+     "lat": 31.108,
+     "lon": 102.8428,
+     "z": 4724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte über dem Firnfleck",
+     "lat": 31.1107,
+     "lon": 102.8435,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Wächterturms",
+     "lat": 31.1127,
+     "lon": 102.8437,
+     "z": 5230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Gras an den Wandfuß",
+     "von_z": 4360,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+    },
+    {
+     "name": "Plattiger Granitgürtel mit Bohrhaken und Fixseil",
+     "von_z": 4600,
+     "bis_z": 4724,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+    },
+    {
+     "name": "Höhlenseillänge, Gesteinsgang und Dach",
+     "von_z": 4724,
+     "bis_z": 4950,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+    },
+    {
+     "name": "Flacher Gang in der Wandmitte",
+     "von_z": 4950,
+     "bis_z": 5230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+    },
+    {
+     "name": "Schlüsselverschneidung im Wächterturm",
+     "von_z": 5230,
+     "bis_z": 5413,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198404300"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198404300",
+    "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history",
+    "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region",
+    "https://www.thecrag.com/en/climbing/china/sichuan-chongqing/area/8087055717"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: Gipfel am 8. Oktober 1983, Fixseile, Lager 2 bei etwa 4724 m, 5.10c. Die AAJ nennt die Wand auch Südwestwand. Zwischenhöhen und Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_POMIU_SOUTHEAST_RIDGE_SOLO",
+   "name": "Südostgrat im Alleingang (1985)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Keith Brown",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.103,
+     "lon": 102.8437,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südostgrat",
+     "lat": 31.1097,
+     "lon": 102.848,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat über dem Sattel",
+     "lat": 31.1117,
+     "lon": 102.846,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 31.1129,
+     "lon": 102.8447,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthänge zum Sattel",
+     "von_z": 4360,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198630301/Asia-China-Celestial-Peak-Southeast-Ridge-Solo"
+    },
+    {
+     "name": "Gratkante zwischen Licht und Schatten",
+     "von_z": 4800,
+     "bis_z": 5000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12198630301/Asia-China-Celestial-Peak-Southeast-Ridge-Solo"
+    },
+    {
+     "name": "Steile Seillängen am Grat",
+     "von_z": 5000,
+     "bis_z": 5250,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5250,
+     "bis_z": 5413,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/12198630301/Asia-China-Celestial-Peak-Southeast-Ridge-Solo",
+    "http://publications.americanalpineclub.org/articles/12200012700/Rock-Peaks-of-the-Siguniang-Region",
+    "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: 5. August 1985, drei Tage, 26 Seillängen, Abstieg mit 17 Abseilstellen durch die Ostwand. Grad nicht genannt. Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_LUO_2005",
+   "name": "Von Nordwesten unter der Westwand auf den Südsüdwestgrat (2005)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Luo Erjia, Luo Rijia, Su La",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Pomiu See",
+     "lat": 31.117,
+     "lon": 102.8275,
+     "z": 4590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang unter der Westwand",
+     "lat": 31.1125,
+     "lon": 102.8385,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Südsüdwestgrats",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Querung unter der Westwand",
+     "von_z": 4590,
+     "bis_z": 4620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    },
+    {
+     "name": "Linke Flanke auf die Gratkante",
+     "von_z": 4620,
+     "bis_z": 4960,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212307"
+    },
+    {
+     "name": "Südsüdwestgrat",
+     "von_z": 4960,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history",
+    "https://publications.americanalpineclub.org/articles/13201212307"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: August 2005, dritte Besteigung, Start am Pomiu See, lange Querung, dann Grat. Grad nicht genannt. Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_FREIE_ROLLTREPPE",
+   "name": "Südwand zum Südwestgrat: Freie Rolltreppe, 自由扶梯 (2005)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2005,
+   "erstbegeher": "Liu Xinan (刘喜男), Qiu Jiang",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 bis 5.10b",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.103,
+     "lon": 102.8437,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserrinne am Einstieg",
+     "lat": 31.1067,
+     "lon": 102.842,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Grat",
+     "lat": 31.1085,
+     "lon": 102.841,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Grat",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge unter den Einstieg",
+     "von_z": 4360,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+    },
+    {
+     "name": "Zwei nasse Rinnenlängen, die schwersten der Linie",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+    },
+    {
+     "name": "Flanke zum Südwestgrat",
+     "von_z": 4750,
+     "bis_z": 4960,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-5689612-1.html"
+    },
+    {
+     "name": "Scharfer Grat mit losen Blöcken",
+     "von_z": 4960,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-728860"
+    },
+    {
+     "name": "Enge Risse und Bänder zum Gipfel",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-728860"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://m.8264.com/thread-5689612-1.html",
+    "https://www.8264.com/shanfeng-728860",
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=91",
+    "https://publications.americanalpineclub.org/articles/13201212307"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: 30. August 2005, etwa 1400 m und 30 Seillängen, Lager 1 und Lager 2 am Grat, meistbegangene Linie. Nach dem Erdbeben 2008 ist der Einstieg schwerer. Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_OSTWAND_WINTER",
+   "name": "Ostwand direkt, erste große Winterbegehung der Gegend (2007)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2007,
+   "erstbegeher": "Kolesov, Shelkovnikov, Sherstnev",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Hängetal nördlich",
+     "lat": 31.125,
+     "lon": 102.847,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 31.1142,
+     "lon": 102.8505,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": 31.114,
+     "lon": 102.847,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ostwand",
+     "lat": 31.1138,
+     "lon": 102.8452,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Hängetal an den Wandfuß",
+     "von_z": 4200,
+     "bis_z": 4620,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://c498469.r69.cf2.rackcdn.com/2007/pg402-423_China_aaj2007.pdf"
+    },
+    {
+     "name": "Steiler unterer Wandteil",
+     "von_z": 4620,
+     "bis_z": 4850,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://c498469.r69.cf2.rackcdn.com/2007/pg402-423_China_aaj2007.pdf"
+    },
+    {
+     "name": "Wandmitte, Haken und freies Klettern",
+     "von_z": 4850,
+     "bis_z": 5150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://c498469.r69.cf2.rackcdn.com/2007/pg402-423_China_aaj2007.pdf"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://c498469.r69.cf2.rackcdn.com/2007/pg402-423_China_aaj2007.pdf",
+    "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: 7. oder 9. bis 19. Februar 2007, neue große Linie durch die Ostwand, Winter. Grad nicht gelesen. Verlauf und Werte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_FORLORN_RIDGE",
+   "name": "Nordostgrat: Forlorn Ridge (2010)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Toby Grohne, Jesse Huey, John Dickey",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10, 1100 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 31.1225,
+     "lon": 102.8535,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung",
+     "lat": 31.119,
+     "lon": 102.8495,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messerschneide",
+     "lat": 31.117,
+     "lon": 102.847,
+     "z": 4870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "lat": 31.1152,
+     "lon": 102.845,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fester Granit auf den ersten 250 m",
+     "von_z": 4350,
+     "bis_z": 4620,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+    },
+    {
+     "name": "Grat mit Plattenstellen, gleichzeitig gehend",
+     "von_z": 4620,
+     "bis_z": 4870,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    },
+    {
+     "name": "Schmale Schneide, rittlings",
+     "von_z": 4870,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    },
+    {
+     "name": "Schlüsselseillänge und Gipfelblöcke",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history",
+    "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/",
+    "https://www.thecrag.com/en/climbing/china/sichuan-chongqing/area/8087055717"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: 2010, etwa 1100 m und 40 Seillängen in rund 10 Stunden, alle bis auf eine 5.10 Länge gleichzeitig. Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_OST_SUEDOST_2010",
+   "name": "Ostwand zum Südostgrat (2010)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Evgeny Bashkirtsev, Denis Veretenin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c, 1500 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Ostwand",
+     "lat": 31.113,
+     "lon": 102.857,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": 31.1115,
+     "lon": 102.852,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südostgrat",
+     "lat": 31.1112,
+     "lon": 102.8468,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 31.1129,
+     "lon": 102.8447,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Gelände an den Pfeiler",
+     "von_z": 4200,
+     "bis_z": 4550,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/china/sichuan-chongqing/area/8087055717"
+    },
+    {
+     "name": "Ostseitige Wand auf den Grat",
+     "von_z": 4550,
+     "bis_z": 4950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/china/sichuan-chongqing/area/8087055717"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 4950,
+     "bis_z": 5250,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 5250,
+     "bis_z": 5413,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/china/sichuan-chongqing/area/8087055717",
+    "http://publications.americanalpineclub.org/articles/13201212308/Mt-Pomiu-previous-unreported-ascents-and-history"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: Oktober 2010, drei Tage, bis 6c, etwa 1500 m. Genauer Verlauf geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_THE_WESTERN",
+   "name": "Südwestwand zum Südsüdwestgrat: The Western, 西部大片 (2012)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "He Chuan, Ye Feng, Zhang Yunping",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10a, 1400 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Westwand",
+     "lat": 31.104,
+     "lon": 102.8335,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Westsporn",
+     "lat": 31.111,
+     "lon": 102.8375,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand oberhalb des Sporns",
+     "lat": 31.1118,
+     "lon": 102.84,
+     "z": 4820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Südsüdwestgrats",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Klippen und Schutt zum Einstieg",
+     "von_z": 4050,
+     "bis_z": 4550,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=245"
+    },
+    {
+     "name": "Westlicher Nebengrat",
+     "von_z": 4550,
+     "bis_z": 4820,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=245"
+    },
+    {
+     "name": "Westwand mit langem Riss und Stellen ohne Sicherung",
+     "von_z": 4820,
+     "bis_z": 4960,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=245"
+    },
+    {
+     "name": "Südsüdwestgrat im Dunkeln",
+     "von_z": 4960,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212307"
+    },
+    {
+     "name": "Westrand der Südwand zum Gipfel",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=245"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=245",
+    "https://publications.americanalpineclub.org/articles/13201212307",
+    "https://www.8264.com/shanfeng-728860"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: Juli 2012, 26 Seillängen auf, 19 ab, Höhenunterschied 850 m, Einstieg 4550 m, zwei Biwaks, Gipfel um 9 Uhr. Höhen am Grat geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_SSW_GRAT_2012",
+   "name": "Südsüdwestgrat vom Fuß an: Freie Rolltreppe 2 (2012)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Zheng Chaohui, Li Yuan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.103,
+     "lon": 102.8437,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südsüdwestgrats",
+     "lat": 31.106,
+     "lon": 102.8395,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Grat",
+     "lat": 31.108,
+     "lon": 102.8395,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "lat": 31.1095,
+     "lon": 102.8408,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Südsüdwestgrats",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne vom Lager an den Gratfuß",
+     "von_z": 4360,
+     "bis_z": 4420,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/viewnews-79728-page-1.html"
+    },
+    {
+     "name": "Sockel des Grats",
+     "von_z": 4420,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212307"
+    },
+    {
+     "name": "Gratkante zwischen den beiden Linien von 2005",
+     "von_z": 4600,
+     "bis_z": 4960,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212307"
+    },
+    {
+     "name": "Oberer Grat wie 2005",
+     "von_z": 4960,
+     "bis_z": 5413,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212307"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212307",
+    "https://m.8264.com/viewnews-79728-page-1.html"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: September 2012, fast gerade am Grat vom Fuß an, zwischen den Einstiegen von 2005. Die Seilschaft nennt, dass sich etwa drei Fünftel mit der Rolltreppe decken. Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_WARM",
+   "name": "Südwestwand zum Südsüdwestgrat: Warm, 暖洋洋 (2012)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": "Chen Hui, Pan Xiaobing",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a, 24 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 unter der Südwestwand",
+     "lat": 31.1075,
+     "lon": 102.8383,
+     "z": 4442,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand",
+     "lat": 31.1092,
+     "lon": 102.8392,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Südsüdwestgrats",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Südwestwand",
+     "von_z": 4442,
+     "bis_z": 4700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212902"
+    },
+    {
+     "name": "Obere Südwestwand zum Grat",
+     "von_z": 4700,
+     "bis_z": 4960,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212902"
+    },
+    {
+     "name": "Grat wie 2005",
+     "von_z": 4960,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212902"
+    },
+    {
+     "name": "Letzte Seillängen",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212902"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: Ende November 2012, Lager 1 bei 4442 m, etwa 14 Seillängen in der Wand bis 5.10, gesamt 1200 m. Lagen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_ZEHN_JAHRE",
+   "name": "Von Osten über den Südostgrat: Weg der zehn Jahre (2014)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "Wang Bin, Wu Peng, Zhao Zhongjun, Luo Liusheng",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Ostwand",
+     "lat": 31.113,
+     "lon": 102.857,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttfeld unter dem Südostgrat",
+     "lat": 31.11,
+     "lon": 102.8505,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südostgrat",
+     "lat": 31.1097,
+     "lon": 102.848,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstiegspunkt am Grat",
+     "lat": 31.1117,
+     "lon": 102.8462,
+     "z": 4990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel",
+     "lat": 31.1127,
+     "lon": 102.8449,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge und Rinnenquerungen",
+     "von_z": 4200,
+     "bis_z": 4520,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.5zls.com/forum.php?mod=viewthread&tid=254129"
+    },
+    {
+     "name": "Vier Seillängen zum Sattel",
+     "von_z": 4520,
+     "bis_z": 4800,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.5zls.com/forum.php?mod=viewthread&tid=254129"
+    },
+    {
+     "name": "Schmaler langer Grat mit Dachrissen",
+     "von_z": 4800,
+     "bis_z": 5250,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-2221753-1.html"
+    },
+    {
+     "name": "Ab und um die Einsturzrinne zum Gipfel",
+     "von_z": 5250,
+     "bis_z": 5413,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-2221753-1.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://m.8264.com/thread-2221753-1.html",
+    "https://www.5zls.com/forum.php?mod=viewthread&tid=254129"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Belegt: 13. bis 19. August 2014, Lager 4200 m, Sattel 4800 m, Umkehrpunkt 4900 m, Gipfel am 17., Wu Peng stürzte beim Abstieg tödlich ab. Am Gipfel geht es kurz runter in die Einsturzrinne. Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Freie Rolltreppe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Liu Xinan, Qiu Jiang",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10b",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.103,
+     "lon": 102.8437,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserrinne am Einstieg",
+     "lat": 31.1067,
+     "lon": 102.842,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Grat",
+     "lat": 31.1085,
+     "lon": 102.841,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Grat",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge unter den Einstieg",
+     "von_z": 4360,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+    },
+    {
+     "name": "Zwei nasse Rinnenlängen, die schwersten der Linie",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+    },
+    {
+     "name": "Flanke zum Südwestgrat",
+     "von_z": 4750,
+     "bis_z": 4960,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-5689612-1.html"
+    },
+    {
+     "name": "Scharfer Grat mit losen Blöcken",
+     "von_z": 4960,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-728860"
+    },
+    {
+     "name": "Enge Risse und Bänder zum Gipfel",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-728860"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://m.8264.com/thread-5689612-1.html",
+    "https://www.8264.com/shanfeng-728860",
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Der Berg hat keinen leichten Weg. Die Freie Rolltreppe ist die am häufigsten begangene Linie",
+   "gleich_wie": "MM_NEU_POMIU_FREIE_ROLLTREPPE",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_POMIU_ABSTIEG",
+   "name": "Abstieg über die Freie Rolltreppe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Liu Xinan, Qiu Jiang",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10b",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Südwand",
+     "lat": 31.103,
+     "lon": 102.8437,
+     "z": 4360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserrinne am Einstieg",
+     "lat": 31.1067,
+     "lon": 102.842,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Grat",
+     "lat": 31.1085,
+     "lon": 102.841,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Grat",
+     "lat": 31.1108,
+     "lon": 102.8418,
+     "z": 4960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdwestgrat",
+     "lat": 31.1122,
+     "lon": 102.8427,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pomiu",
+     "lat": 31.11375,
+     "lon": 102.84375,
+     "z": 5413,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge unter den Einstieg",
+     "von_z": 4360,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+    },
+    {
+     "name": "Zwei nasse Rinnenlängen, die schwersten der Linie",
+     "von_z": 4600,
+     "bis_z": 4750,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+    },
+    {
+     "name": "Flanke zum Südwestgrat",
+     "von_z": 4750,
+     "bis_z": 4960,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://m.8264.com/thread-5689612-1.html"
+    },
+    {
+     "name": "Scharfer Grat mit losen Blöcken",
+     "von_z": 4960,
+     "bis_z": 5150,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-728860"
+    },
+    {
+     "name": "Enge Risse und Bänder zum Gipfel",
+     "von_z": 5150,
+     "bis_z": 5413,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-728860"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://m.8264.com/thread-5689612-1.html",
+    "https://www.8264.com/shanfeng-728860",
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=91"
+   ],
+   "gesucht": [
+    "Mt Pomiu Celestial Peak previous unreported ascents and history routes south face southeast ridge 1983 1985",
+    "Pomiu 5413 Siguniang new route west face north face ridge AAJ Celestial Peak",
+    "婆缪峰 攀登 路线 首登 南壁 东南山脊 西壁 新路线 长坪沟",
+    "Russians Celestial Peak Pomiu east face 2007 2010 southeast ridge grade",
+    "Grohne Huey Dickey Celestial Peak northeast ridge 2010",
+    "婆缪峰 东南山脊新路线 2014 伍鹏 王滨 攀登报告 光石路线"
+   ],
+   "offen": "Abseilen auf derselben Linie. Punkte und Abschnitte in Aufstiegsrichtung",
+   "gleich_wie": "MM_NEU_POMIU_FREIE_ROLLTREPPE",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  }
+ ]
+}
