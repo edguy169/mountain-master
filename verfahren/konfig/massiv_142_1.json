@@ -1,0 +1,115 @@
+{
+ "nr": 111,
+ "name": "Oregon Cascades, Mount Hood",
+ "ordner": "massiv_111_oregon_cascades_mount_hood",
+ "stueck": "142.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  111
+ ],
+ "landschaft": [
+  "sierra",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32610,
+ "hoehen": [
+  "usa",
+  "kanada",
+  "copernicus"
+ ],
+ "rgi": 2,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1830,
+ "schneegrenze": 2500,
+ "hauptwind_grad": 260,
+ "res": 4,
+ "bild_res": 8,
+ "schattenseite": "Nord",
+ "spalten_geschaetzt": null,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ],
+  "gebiete": [
+   {
+    "name": "Zersetzter Fels um den Krater",
+    "gestein": "Dazit",
+    "fest": 3,
+    "umkreis": [
+     45.3718,
+     -121.6985,
+     800
+    ],
+    "z": [
+     3000,
+     3430
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mount Hood",
+   "lat": 45.37361,
+   "lon": -121.69583,
+   "z": 3429,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_HOOD",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "orte_korrektur": {
+  "Tie-in Rock am Cooper Spur": {
+   "lat": 45.3761,
+   "lon": -121.6777,
+   "z": 2602
+  }
+ },
+ "wegpunkte_grund": "Tie-in Rock nach SummitPost auf rund 8500 Fuß (2590 m), gesetzt auf den Cooper Spur Trail der Landkarte kurz über dem Ende des Wanderwegs.",
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "gras_bis": 2300,
+  "eis_heute": true
+ },
+ "offen_punkte": [
+  "Gestein: Der Kegel besteht aus Andesit und Dazit (https://oregonencyclopedia.org/articles/mt_hood). Rund um den Krater mit seinen heißen Gasaustritten (Crater Rock, Devils Kitchen, Gipfelwände) ist der Fels zersetzt und sehr brüchig. Die Festigkeit und der Umriss dieses Gebiets (800 m um den Krater, ab 3000 m) sind geschätzt.",
+  "Baumgrenze 1830 m: Die Timberline Lodge steht auf 1810 m an der Waldgrenze, eine genaue Zahl aus der Literatur wurde nicht gesucht.",
+  "Schneegrenze 2500 m: geschätzt, die Gletscher im Bild liegen im Mittel auf rund 2590 m.",
+  "Gletscher: Das Gletscherarchiv zeigt 22 km², darin sind viele schmale Schneezungen auf den Lavarücken, die kein Gletscher sind. Deshalb auf das Eis beschnitten, das die Satellitenbilder heute zeigen (5 km²). Für die Zeit des Spiels war das Eis größer (rund 13 km² um 1981), die schuttbedeckten Zungen von Eliot und Coe Glacier fehlen.",
+  "Tie-in Rock: In der Recherche auf 2654 m am Rand über dem Eliot Glacier. Nach https://www.summitpost.org/route/155414/cooper-spur.html liegt er auf rund 8500 Fuß (2590 m), gesetzt auf den Cooper Spur Trail der Landkarte auf 2600 m. Die genaue Stelle ist geschätzt.",
+  "Reid Glacier Headwall: Die Punkte der Recherche über 3200 m lagen im Krater auf der Südseite. Gezeichnet ist eine der Rinnen in der Wand über dem Reid Glacier bis zum Westende des Gipfelgrats. Welche Rinne die Erstbegeher nahmen, ist nicht belegt.",
+  "Yocum Ridge: Die Linie folgt dem höchsten Kamm zwischen Reid Glacier und Sandy Glacier nach den genauen Höhen. Wo die einzelnen Türme umgangen wurden, ist geschätzt.",
+  "Leuthold Couloir: Die Querung über den Reid Glacier liegt im Gelände auf 2770 m statt 2843 m, vom Illumination Saddle geht es erst ein Stück hinab. Die Linie folgt der Sohle der Rinne nach den genauen Höhen.",
+  "Hogsback und Pearly Gates: Die Schneeschneide wandert von Jahr zu Jahr. Gesetzt ist sie auf den Rücken, den die Höhen des Laserscans zeigen, die Rinne der Pearly Gates ist geschätzt."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

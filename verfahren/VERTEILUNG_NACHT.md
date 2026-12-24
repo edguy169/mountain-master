@@ -70,7 +70,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 
 - [ ] 76.1 North Cascades, Mount Baker, 506 km²
 - [ ] 125.1 Southern Washington Cascades, Mount Rainier, 113 km²
-- [ ] 142.1 Oregon Cascades, Mount Hood, 113 km²
+- [x] 142.1 Oregon Cascades, Mount Hood, 113 km²
 - [ ] 143.1 Oregon Cascades, Mount Jefferson, 113 km²
 - [ ] 260.1 California Cascades, 113 km²
 - [ ] 54.1 Vulkane der Nordinsel, Ruapehu, 113 km²

@@ -4,6 +4,7 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 
 | Karte | Felder | Routen | MB | Prüfungen | Falsche Lagen, Annahmen |
 |---|---|---|---|---|---|
+| 142.1 Mount Hood | 44.326 | 5, dazu 2 Verweise | 14,9 | ja, ja | Reid Glacier Headwall lag im Krater auf der falschen Seite, Yocum Ridge bis 60 m neben der Schneide, beide berichtigt. Gletscher auf das heutige Eis (5 km²) beschnitten |
 <!-- neue Zeile hier -->
 
 ## Hängt
