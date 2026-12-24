@@ -589,7 +589,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 176.1 Arapiles und Grampians, Mount Arapiles (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Mount Arapiles (369 m), 0, `recherche/massiv_143/NEU_Arapiles und Grampians_Mount Arapiles.json`
+- [x] Mount Arapiles (369 m), 0, `recherche/massiv_143/NEU_Arapiles und Grampians_Mount Arapiles.json`
 
 ### Stück 43.2 Ogawayama, Yaneiwa (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 

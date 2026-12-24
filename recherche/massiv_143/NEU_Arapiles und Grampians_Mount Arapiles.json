@@ -1,0 +1,1441 @@
+{
+ "ziel": "NEU|Arapiles und Grampians|Mount Arapiles",
+ "name": "Mount Arapiles",
+ "hoehe": 369,
+ "lat": -36.75083,
+ "lon": 141.83278,
+ "bemerkung": "Teile des Berges sind zum Schutz von Kulturstätten gesperrt. Höhen am Wandfuß geschätzt.",
+ "gestein": [
+  {
+   "was": "Wände",
+   "gestein": "Quarzit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Arapiles"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Arapiles",
+   "lat": -36.75083,
+   "lon": 141.83278,
+   "z": 369,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Arapiles"
+  },
+  {
+   "art": "markant",
+   "name": "Felsnadel des Pinnacle Face",
+   "lat": -36.75237,
+   "lon": 141.83915,
+   "z": 330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.commonclimber.com/tiptoe.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_ARAPILES_TIPTOE_RIDGE",
+   "name": "Tiptoe Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Greg Lovejoy, Steve Craddock",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5 (Ewbank)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tiptoe Ridge",
+     "lat": -36.75237,
+     "lon": 141.83884999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 1",
+     "lat": -36.75237,
+     "lon": 141.838938,
+     "z": 262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 2",
+     "lat": -36.75237,
+     "lon": 141.839,
+     "z": 284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 3",
+     "lat": -36.75237,
+     "lon": 141.839025,
+     "z": 293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 4",
+     "lat": -36.75237,
+     "lon": 141.839107,
+     "z": 322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Ende",
+     "lat": -36.75237,
+     "lon": 141.83915,
+     "z": 338,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe zum ersten Stand",
+     "von_z": 230,
+     "bis_z": 262,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Rippe zum breiten Band",
+     "von_z": 262,
+     "bis_z": 284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Gipfel der Felsnadel",
+     "von_z": 284,
+     "bis_z": 293,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Abklettern und Querung",
+     "von_z": 293,
+     "bis_z": 322,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Leichter Ausstieg",
+     "von_z": 322,
+     "bis_z": 338,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.commonclimber.com/tiptoe.html",
+    "https://en.wikipedia.org/wiki/Mount_Arapiles"
+   ],
+   "offen": "Belegt: Start an der Terrasse beim Spalt, auf die Rippe, breites Band, Felsnadel, Rückseite abklettern, Querung, Ausstieg, 120 m, 5 Seillängen. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Tiptoe Ridge\" Arapiles Pinnacle Face route description pitches first ascent 1963",
+    "Seite geöffnet: https://www.commonclimber.com/tiptoe.html (Tiptoe Ridge)"
+   ],
+   "laenge_m": 120
+  },
+  {
+   "id": "MM_NEU_ARAPILES_SIREN",
+   "name": "The Siren",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Greg Lovejoy, Steve Craddock",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9 (Ewbank)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Siren",
+     "lat": -36.75217,
+     "lon": 141.83884999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Siren Stand 1",
+     "lat": -36.75217,
+     "lon": 141.8389,
+     "z": 252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Siren Stand 2",
+     "lat": -36.75217,
+     "lon": 141.83897,
+     "z": 284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Siren Stand 3",
+     "lat": -36.75217,
+     "lon": 141.83904,
+     "z": 316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Siren Ende",
+     "lat": -36.75217,
+     "lon": 141.83915,
+     "z": 365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 230,
+     "bis_z": 252,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/pinnacle-face/route/12937069"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 252,
+     "bis_z": 284,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/pinnacle-face/route/12937069"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 284,
+     "bis_z": 316,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/pinnacle-face/route/12937069"
+    },
+    {
+     "name": "Schlussverschneidung",
+     "von_z": 316,
+     "bis_z": 365,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/pinnacle-face/route/12937069"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/arapiles/pinnacle-face/route/12937069"
+   ],
+   "offen": "Belegt: rechts am Pfeiler des Tiptoe Ridge, etwa 10 m rechts einer großen Verschneidung, oben eine große Schlussverschneidung, 150 m. theCrag nennt den 18.11.1963, andere Quellen den 16.11.1963. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "Siren Arapiles Pinnacle Face route description first ascent 16 November 1963"
+   ],
+   "laenge_m": 150
+  },
+  {
+   "id": "MM_NEU_ARAPILES_ARACHNUS",
+   "name": "Arachnus",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ian Speedie, Rob McQuilkin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9 (Ewbank)",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Arachnus",
+     "lat": -36.7518,
+     "lon": 141.83697999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arachnus Stand 1",
+     "lat": -36.7518,
+     "lon": 141.837094,
+     "z": 266,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arachnus Stand 2",
+     "lat": -36.7518,
+     "lon": 141.837154,
+     "z": 285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arachnus Stand 3",
+     "lat": -36.7518,
+     "lon": 141.837194,
+     "z": 297,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arachnus Ende",
+     "lat": -36.7518,
+     "lon": 141.83728,
+     "z": 324,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tiefer Riss und Wulst",
+     "von_z": 230,
+     "bis_z": 266,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939145"
+    },
+    {
+     "name": "Zum Band unter dem Überhang",
+     "von_z": 266,
+     "bis_z": 285,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939145"
+    },
+    {
+     "name": "Glatte Stelle zur Höhle",
+     "von_z": 285,
+     "bis_z": 297,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939145"
+    },
+    {
+     "name": "Aus der Höhle zum Gipfel",
+     "von_z": 297,
+     "bis_z": 324,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939145"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939145"
+   ],
+   "offen": "Belegt: rechter der zwei tiefen Risse am Fuß des Watchtower, Band, Höhle, Ausstiegswand, 4 Seillängen. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "Arapiles classic routes The Bard Watchtower Crack D Minor Arachnus Tiptoe Ridge first ascent 1964 1965 description pitches",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939145 (Arachnus)"
+   ],
+   "laenge_m": 105
+  },
+  {
+   "id": "MM_NEU_ARAPILES_THE_BARD",
+   "name": "The Bard",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "12 (Ewbank)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Bard",
+     "lat": -36.7555,
+     "lon": 141.84269999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Bard Stand 1",
+     "lat": -36.7555,
+     "lon": 141.842806,
+     "z": 268,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Bard Stand 2",
+     "lat": -36.7555,
+     "lon": 141.842829,
+     "z": 277,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Bard Stand 3",
+     "lat": -36.7555,
+     "lon": 141.842898,
+     "z": 301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Bard Stand 4",
+     "lat": -36.7555,
+     "lon": 141.842931,
+     "z": 313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Bard Ende",
+     "lat": -36.7555,
+     "lon": 141.843,
+     "z": 338,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte und steile Verschneidung",
+     "von_z": 230,
+     "bis_z": 268,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/9987/bard_buttress.htm"
+    },
+    {
+     "name": "Hockquergang unter dem Dach",
+     "von_z": 268,
+     "bis_z": 277,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/9987/bard_buttress.htm"
+    },
+    {
+     "name": "Schlüsselstelle und Kamin",
+     "von_z": 277,
+     "bis_z": 301,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/9987/bard_buttress.htm"
+    },
+    {
+     "name": "Steiler Riss",
+     "von_z": 301,
+     "bis_z": 313,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/9987/bard_buttress.htm"
+    },
+    {
+     "name": "Kaminecke und luftige Wand",
+     "von_z": 313,
+     "bis_z": 338,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.oocities.org/yosemite/9987/bard_buttress.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.oocities.org/yosemite/9987/bard_buttress.htm",
+    "https://en.wikipedia.org/wiki/Mount_Arapiles"
+   ],
+   "offen": "Belegt: Bard Buttress, Platte, Quergang um die Kante unter einem Dach, Kamin, Riss, Ausstieg, 120 m, 5 Seillängen. Erstbegeher nicht gefunden. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "\"The Bard\" Arapiles Bard Buttress grade 12 pitch by pitch traverse first ascent 1965",
+    "Arapiles classic routes The Bard Watchtower Crack D Minor Arachnus Tiptoe Ridge first ascent 1964 1965 description pitches",
+    "Seite geöffnet: https://www.oocities.org/yosemite/9987/bard_buttress.htm (The Bard)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Arapiles (The Bard)"
+   ],
+   "laenge_m": 120
+  },
+  {
+   "id": "MM_NEU_ARAPILES_D_MINOR",
+   "name": "D Minor",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ian Speedie, Mike Stone, Bruce Hocking",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "14 (Ewbank)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg D Minor",
+     "lat": -36.760869,
+     "lon": 141.84444,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D Minor Stand 1",
+     "lat": -36.760869,
+     "lon": 141.844654,
+     "z": 253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D Minor Ende",
+     "lat": -36.760869,
+     "lon": 141.84474,
+     "z": 262,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hauptriss unten",
+     "von_z": 230,
+     "bis_z": 253,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/it/arrampicata/australia/arapiles/organ-pipes/area/11962795/guide"
+    },
+    {
+     "name": "Hauptriss oben",
+     "von_z": 253,
+     "bis_z": 262,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/it/arrampicata/australia/arapiles/organ-pipes/area/11962795/guide"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/it/arrampicata/australia/arapiles/organ-pipes/area/11962795/guide"
+   ],
+   "offen": "Belegt: der große Riss mitten durch den D-Minor-Pfeiler der Organ Pipes, 35 m, 2 Seillängen. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "\"D Minor\" Arapiles Organ Pipes route description first ascent"
+   ],
+   "laenge_m": 35,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ARAPILES_MULDOON",
+   "name": "Muldoon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Peter Jackson, Reg Williams",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "13 (Ewbank)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Muldoon",
+     "lat": -36.762133,
+     "lon": 141.845203,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Muldoon Stand 1",
+     "lat": -36.762133,
+     "lon": 141.845346,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Muldoon Ende",
+     "lat": -36.762133,
+     "lon": 141.845503,
+     "z": 268,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Länge",
+     "von_z": 230,
+     "bis_z": 248,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/en/climbing/australia/arapiles/atridae/route/12873883"
+    },
+    {
+     "name": "Kante zum Ausstieg",
+     "von_z": 248,
+     "bis_z": 268,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/en/climbing/australia/arapiles/atridae/route/12873883"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thecrag.com/en/climbing/australia/arapiles/atridae/route/12873883",
+    "https://www.mountainproject.com/route/106130133/muldoon?print=1",
+    "https://www.oocities.org/yosemite/9987/atridae.htm"
+   ],
+   "offen": "Belegt: rechte Kante der Hauptwand der Atridae, kurze heikle Stelle vom Band, dann knapp links der Kante, 42 m, 2 Seillängen. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "Muldoon Arapiles Atridae grade 13 route description first ascent"
+   ],
+   "laenge_m": 42,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ARAPILES_WATCHTOWER_CRACK",
+   "name": "Watchtower Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Fahey, Jackson, Batty, Bull",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "16 (Ewbank)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Watchtower Crack",
+     "lat": -36.75165,
+     "lon": 141.83697999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Watchtower Crack Stand 1",
+     "lat": -36.75165,
+     "lon": 141.837059,
+     "z": 253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Watchtower Crack Stand 2",
+     "lat": -36.75165,
+     "lon": 141.837122,
+     "z": 271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Watchtower Crack Stand 3",
+     "lat": -36.75165,
+     "lon": 141.837179,
+     "z": 287,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Watchtower Crack Ende",
+     "lat": -36.75165,
+     "lon": 141.83728,
+     "z": 316,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte rechts der Ecke",
+     "von_z": 230,
+     "bis_z": 253,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105913471/watchtower-crack"
+    },
+    {
+     "name": "Verschneidung",
+     "von_z": 253,
+     "bis_z": 271,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105913471/watchtower-crack"
+    },
+    {
+     "name": "Höhlenkamin",
+     "von_z": 271,
+     "bis_z": 287,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105913471/watchtower-crack"
+    },
+    {
+     "name": "Riss und kleines Dach",
+     "von_z": 287,
+     "bis_z": 316,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105913471/watchtower-crack"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105913471/watchtower-crack",
+    "https://en.wikipedia.org/wiki/Mount_Arapiles"
+   ],
+   "offen": "Belegt: große Ecke zwischen Watchtower und rechter Watchtower-Wand, Verschneidung, Kamin, kleines Dach, 4 Seillängen. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "Arapiles classic routes The Bard Watchtower Crack D Minor Arachnus Tiptoe Ridge first ascent 1964 1965 description pitches",
+    "Seite geöffnet: https://www.mountainproject.com/route/105913471/watchtower-crack (Watchtower Crack)"
+   ],
+   "laenge_m": 95
+  },
+  {
+   "id": "MM_NEU_ARAPILES_SKINK",
+   "name": "Skink",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Chris Dewhirst, John Moore",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "18 (Ewbank)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Skink",
+     "lat": -36.7515,
+     "lon": 141.83697999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skink Stand 1",
+     "lat": -36.7515,
+     "lon": 141.837048,
+     "z": 252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skink Stand 2",
+     "lat": -36.7515,
+     "lon": 141.837157,
+     "z": 288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skink Ende",
+     "lat": -36.7515,
+     "lon": 141.83728,
+     "z": 329,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie Watchtower Crack",
+     "von_z": 230,
+     "bis_z": 252,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939733"
+    },
+    {
+     "name": "Technische Länge",
+     "von_z": 252,
+     "bis_z": 288,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939733"
+    },
+    {
+     "name": "Schuppenlinie",
+     "von_z": 288,
+     "bis_z": 329,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939733"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://Thecrag.com/en/climbing/australia/arapiles/watchtower-area/route/12939733"
+   ],
+   "offen": "Belegt: beginnt wie Watchtower Crack, dann rechte Watchtower-Wand mit langer Schuppe, 3 Seillängen. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "Skink Arapiles Watchtower Faces grade 18 route description first ascent"
+   ],
+   "laenge_m": 110
+  },
+  {
+   "id": "MM_NEU_ARAPILES_KACHOONG",
+   "name": "Kachoong",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Glenn Tempest, Kevin Lindorff",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "21 (Ewbank)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Kachoong",
+     "lat": -36.7508,
+     "lon": 141.8345,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kachoong Stand 1",
+     "lat": -36.7508,
+     "lon": 141.834656,
+     "z": 241,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kachoong Stand 2",
+     "lat": -36.7508,
+     "lon": 141.83474,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kachoong Ende",
+     "lat": -36.7508,
+     "lon": 141.8348,
+     "z": 252,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Griffige Wand zum Dach",
+     "von_z": 230,
+     "bis_z": 241,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://australiangeographic.com.au/?p=13382"
+    },
+    {
+     "name": "Dach und Kante",
+     "von_z": 241,
+     "bis_z": 248,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 135,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://australiangeographic.com.au/?p=13382"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 248,
+     "bis_z": 252,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://australiangeographic.com.au/?p=13382"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://australiangeographic.com.au/?p=13382",
+    "https://www.thecrag.com/ko/climbing/australia/arapiles/northern-group/area/11972689/guide"
+   ],
+   "offen": "Belegt: vom Band unter dem großen Dach, an Henkeln zur Rast, waagrecht durch das Dach, leichte Wand darüber, 25 m. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "Kachoong Arapiles roof grade 21 first ascent year description",
+    "Seite geöffnet: https://australiangeographic.com.au/?p=13382 (Kachoong)"
+   ],
+   "laenge_m": 25,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ARAPILES_PUNKS_IN_THE_GYM",
+   "name": "Punks in the Gym",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Wolfgang Güllich",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "32 (Ewbank), 8b+",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Punks in the Gym",
+     "lat": -36.75365,
+     "lon": 141.84127999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punks in the Gym Stand 1",
+     "lat": -36.75365,
+     "lon": 141.841424,
+     "z": 241,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punks in the Gym Ende",
+     "lat": -36.75365,
+     "lon": 141.84158,
+     "z": 252,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der orangen Wand",
+     "von_z": 230,
+     "bis_z": 241,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/519/punks-in-the-gym"
+    },
+    {
+     "name": "Oberer Teil der orangen Wand",
+     "von_z": 241,
+     "bis_z": 252,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/519/punks-in-the-gym"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing-history.org/climb/519/punks-in-the-gym",
+    "https://www.planetmountain.com/en/news/climbing/mayan-smith-gobat-first-female-ascent-of-punks-in-the-gym-at-arapiles.html",
+    "https://en.wikipedia.org/wiki/Mount_Arapiles"
+   ],
+   "offen": "Belegt: mitten durch die glatte orange Wand (Punks Wall, Pharos), vier schwere Stellen. Länge geschätzt. Lage, Höhen über dem Meer und Schwierigkeit der einzelnen Abschnitte geschätzt.",
+   "gesucht": [
+    "\"Punks in the Gym\" Arapiles Güllich 1985 wall description Pharos arete pocket"
+   ],
+   "laenge_m": 25,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ARAPILES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Tiptoe Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Greg Lovejoy, Steve Craddock",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5 (Ewbank)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tiptoe Ridge",
+     "lat": -36.75237,
+     "lon": 141.83884999999998,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 1",
+     "lat": -36.75237,
+     "lon": 141.838938,
+     "z": 262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 2",
+     "lat": -36.75237,
+     "lon": 141.839,
+     "z": 284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 3",
+     "lat": -36.75237,
+     "lon": 141.839025,
+     "z": 293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Stand 4",
+     "lat": -36.75237,
+     "lon": 141.839107,
+     "z": 322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiptoe Ridge Ende",
+     "lat": -36.75237,
+     "lon": 141.83915,
+     "z": 338,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rippe zum ersten Stand",
+     "von_z": 230,
+     "bis_z": 262,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Rippe zum breiten Band",
+     "von_z": 262,
+     "bis_z": 284,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Gipfel der Felsnadel",
+     "von_z": 284,
+     "bis_z": 293,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Abklettern und Querung",
+     "von_z": 293,
+     "bis_z": 322,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    },
+    {
+     "name": "Leichter Ausstieg",
+     "von_z": 322,
+     "bis_z": 338,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.commonclimber.com/tiptoe.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.commonclimber.com/tiptoe.html",
+    "https://en.wikipedia.org/wiki/Mount_Arapiles"
+   ],
+   "offen": "Gleiche Linie wie Tiptoe Ridge. Zu Fuß führen auch Wanderwege auf den Gipfel.",
+   "gesucht": [],
+   "laenge_m": 120,
+   "gleich_wie": "MM_NEU_ARAPILES_TIPTOE_RIDGE"
+  },
+  {
+   "id": "MM_NEU_ARAPILES_ABSTIEG",
+   "name": "Abstieg zu Fuß",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Pinnacle Face",
+     "lat": -36.75237,
+     "lon": 141.8388,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg zum Plateau",
+     "lat": -36.7516,
+     "lon": 141.836,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Arapiles",
+     "lat": -36.75083,
+     "lon": 141.83278,
+     "z": 369,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und leichtes Gelände",
+     "von_z": 230,
+     "bis_z": 369,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Arapiles"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Arapiles"
+   ],
+   "offen": "Belegt ist nur, dass Wege zum Gipfel führen. Verlauf geschätzt.",
+   "gesucht": []
+  }
+ ]
+}
