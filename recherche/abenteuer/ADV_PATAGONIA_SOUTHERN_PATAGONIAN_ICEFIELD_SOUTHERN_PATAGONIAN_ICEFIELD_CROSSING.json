@@ -1,0 +1,275 @@
+{
+ "ziel": "ADV_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_SOUTHERN_PATAGONIAN_ICEFIELD_CROSSING",
+ "name": "Southern Patagonian Icefield Crossing",
+ "start": {
+  "name": "Front Glaciar Jorge Montt",
+  "lat": -48.28,
+  "lon": -73.5
+ },
+ "ende": {
+  "name": "Ufer Seno de la Última Esperanza",
+  "lat": -51.45,
+  "lon": -73.24
+ },
+ "laenge_km": 400.0,
+ "wegpunkte": [
+  {
+   "name": "Front Glaciar Jorge Montt",
+   "lat": -48.28,
+   "lon": -73.5,
+   "z": 50,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Aufstieg auf den Nordteil",
+   "lat": -48.56,
+   "lon": -73.52,
+   "z": 500,
+   "km": 35.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Unterer Nordteil",
+   "lat": -48.95,
+   "lon": -73.55,
+   "z": 1100,
+   "km": 80.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Ende der Spaltenzone",
+   "lat": -49.28,
+   "lon": -73.45,
+   "z": 1300,
+   "km": 120.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nordrand Falla Reichert",
+   "lat": -49.55,
+   "lon": -73.45,
+   "z": 1100,
+   "km": 155.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Südrand Falla Reichert, Kartenlage unsicher",
+   "lat": -49.65,
+   "lon": -73.45,
+   "z": 900,
+   "km": 167.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Depotbereich südlich der Falla",
+   "lat": -49.93,
+   "lon": -73.45,
+   "z": 1200,
+   "km": 202.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Zentralplateau",
+   "lat": -50.6,
+   "lon": -73.45,
+   "z": 1220,
+   "km": 280.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Südplateau",
+   "lat": -51.0,
+   "lon": -73.45,
+   "z": 900,
+   "km": 330.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Unterer Glaciar Balmaceda",
+   "lat": -51.38,
+   "lon": -73.35,
+   "z": 200,
+   "km": 375.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Ufer Seno de la Última Esperanza",
+   "lat": -51.45,
+   "lon": -73.24,
+   "z": 0,
+   "km": 400.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Einstieg Glaciar Jorge Montt",
+   "von_km": 0.0,
+   "bis_km": 35.0,
+   "boden": "Gletscher",
+   "hoehe_von": 50,
+   "hoehe_bis": 500,
+   "gefahren": [
+    "Spalten",
+    "kalbende Gletscherfront",
+    "Lasten mehrfach tragen"
+   ]
+  },
+  {
+   "name": "Unterer Nordteil des Eisfelds",
+   "von_km": 35.0,
+   "bis_km": 80.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 500,
+   "hoehe_bis": 1100,
+   "gefahren": [
+    "Spalten",
+    "Sturm",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Zerrissenes Eis mit Spaltensuche",
+   "von_km": 80.0,
+   "bis_km": 120.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1100,
+   "hoehe_bis": 1300,
+   "gefahren": [
+    "Spalten",
+    "Schneebrücken",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Anmarsch zur Falla Reichert",
+   "von_km": 120.0,
+   "bis_km": 155.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1300,
+   "hoehe_bis": 1100,
+   "gefahren": [
+    "Spalten",
+    "Sturm",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Querung der Falla Reichert",
+   "von_km": 155.0,
+   "bis_km": 167.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1100,
+   "hoehe_bis": 900,
+   "gefahren": [
+    "Eisbruch",
+    "Spalten",
+    "Düseneffekt mit Sturm",
+    "Schlitten abseilen"
+   ]
+  },
+  {
+   "name": "Depot und Weg nach Süden",
+   "von_km": 167.0,
+   "bis_km": 202.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 900,
+   "hoehe_bis": 1200,
+   "gefahren": [
+    "Spalten",
+    "Sturm",
+    "Nässe"
+   ]
+  },
+  {
+   "name": "Zentralplateau",
+   "von_km": 202.0,
+   "bis_km": 280.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1200,
+   "hoehe_bis": 1220,
+   "gefahren": [
+    "Whiteout",
+    "Sturm",
+    "Spalten"
+   ]
+  },
+  {
+   "name": "Südplateau",
+   "von_km": 280.0,
+   "bis_km": 330.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 1220,
+   "hoehe_bis": 900,
+   "gefahren": [
+    "Sturm",
+    "Whiteout",
+    "nasser Schnee"
+   ]
+  },
+  {
+   "name": "Ausstieg über Glaciar Balmaceda",
+   "von_km": 330.0,
+   "bis_km": 375.0,
+   "boden": "Gletscher",
+   "hoehe_von": 900,
+   "hoehe_bis": 200,
+   "gefahren": [
+    "Spalten",
+    "Eisbruch",
+    "Nebel"
+   ]
+  },
+  {
+   "name": "Gletscherrand bis zum Fjord",
+   "von_km": 375.0,
+   "bis_km": 400.0,
+   "boden": "Geröll",
+   "hoehe_von": 200,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Gletscherbäche",
+    "dichtes Gebüsch",
+    "Morast"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Lange Tour von November bis Januar (1998/99) oder August bis Oktober (2003)",
+  "temperatur": "geschätzt, auf dem Plateau im Sommer etwa minus 10 bis plus 5 Grad, im Winter bis unter minus 20 Grad",
+  "wind": "vorherrschend stürmischer Westwind, Stürme über 100 km/h, in der Falla Reichert noch stärker (geschätzt), oft tagelang Whiteout"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1999,
+   "wer": "Pablo Besser, Rodrigo Fica, José Montt, Mauricio Rojas (Chile), 98 Tage vom 1.11.1998 bis 30.1.1999",
+   "quelle": "http://publications.americanalpineclub.org/articles/12200431801/South-America-Hielo-Continental-Patagonian-Icecap-North-to-South-Unsupported-Traverse"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 2003,
+   "wer": "Børge Ousland und Thomas Ulrich, 53 Tage, Ausstieg weiter nördlich über den Tyndallgletscher, nicht ganz dieselbe Strecke",
+   "quelle": "https://pataclimb.com/knowledge/hielos_en.html"
+  }
+ ],
+ "stand_1963": "Kein durchgehender Weg der Länge nach. 1914 erreichte Federico Reichert das Plateau, 1931 querte Alberto De Agostini das Eisfeld von Ost nach West, 1955/56 querte H. W. Tilman mit Jorge Quinteros vom Calvo Fjord zum Lago Argentino und zurück, 1960/61 ging Eric Shipton von Jorge Montt nach Süden bis zum Upsalagletscher.",
+ "anreise": {
+  "wie": "1963 nur mit Schiff oder Kleinflugzeug zur Gegend von Caleta Tortel, weiter mit Boot zur Gletscherfront, Abholung im Süden mit Boot nach Puerto Natales (geschätzt). Heute Straße bis Tortel.",
+  "ab_jahr": null,
+  "erlaubnis": "Nationalpark Bernardo O’Higgins (CONAF), Grenzgebiet zu Argentinien, Meldung bei den Behörden nötig (Einzelheiten nicht nachgeprüft)"
+ },
+ "stationen": [],
+ "varianten": "Ausstieg über den Tyndallgletscher nach Puerto Natales (Ousland und Ulrich 2003, 53 Tage, Start in Caleta Tortel mit Paddelschlitten). 1992 spanisch geführtes Team mit Hubschrauberflug über die Falla.",
+ "quellen": [
+  "https://pataclimb.com/knowledge/hielos_en.html",
+  "http://publications.americanalpineclub.org/articles/12200431801/South-America-Hielo-Continental-Patagonian-Icecap-North-to-South-Unsupported-Traverse",
+  "https://publications.americanalpineclub.org/articles/13201216546",
+  "http://publications.americanalpineclub.org/articles/12196211900/Across-the-Patagonian-Icecap",
+  "https://fitzroyexpediciones.com.ar/southern-patagonian-ice-field/",
+  "https://en.wikipedia.org/wiki/Southern_Patagonian_Ice_Field",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Abschnittslängen und Höhen stammen aus daten/routen.json und sind geschätzt. Alle Koordinaten geschätzt, besonders die Lage der Falla Reichert. Kein Rekord für Winter oder allein gefunden. Hütten: auf dem Eis vor 1963 keine gefunden, heutige Schutzhütten ohne belegtes Baujahr nicht eingetragen."
+}
