@@ -1,0 +1,3186 @@
+{
+ "nr": 168,
+ "name": "Panmah Muztagh",
+ "ordner": "massiv_168_panmah_muztagh",
+ "stueck": "207.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  168
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "nasa_hma"
+ ],
+ "rgi": 14,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3500,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 261,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Felsband der Nordwand",
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umriss": [
+     [
+      35.9535,
+      75.744
+     ],
+     [
+      35.9535,
+      75.759
+     ],
+     [
+      35.9487,
+      75.759
+     ],
+     [
+      35.9487,
+      75.744
+     ]
+    ],
+    "z": [
+     6600,
+     7000
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Baintha Brakk",
+   "lat": 35.947573,
+   "lon": 75.752151,
+   "z": 7285,
+   "id": "OBJ_KARAKORAM_PANMAH_MUZTAGH_BAINTHA_BRAKK",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 131 m neben der Kartenliste"
+  },
+  {
+   "name": "Latok I",
+   "lat": 35.927449,
+   "lon": 75.82379,
+   "z": 7145,
+   "id": "OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_I",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 158 m neben der Kartenliste"
+  },
+  {
+   "name": "Latok II",
+   "lat": 35.921546,
+   "lon": 75.803445,
+   "z": 7108,
+   "id": "OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_II",
+   "suche_m": 300,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 22 m neben der Kartenliste"
+  },
+  {
+   "name": "Latok III",
+   "lat": 35.91984,
+   "lon": 75.83795,
+   "z": 6949,
+   "id": "OBJ_KARAKORAM_PANMAH_MUZTAGH_LATOK_III",
+   "suche_m": 300
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Baintha Brakk, Südwestwand": 5
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Höhen: High Mountain Asia 8-meter DEM Mosaics V1 (D. Shean, NASA NSIDC DAAC, 2017)",
+  "Höhen in den Lücken: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm",
+  "Gletscher: Randolph Glacier Inventory (CC BY 4.0)",
+  "Fließgeschwindigkeit: NASA ITS_LIVE",
+  "Wind: NOAA/NCEP Reanalysis"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 4500,
+ "schnee_ab": 4400,
+ "grob_rand": [
+  0.12,
+  0.14,
+  0.12,
+  0.14
+ ],
+ "ziel_nah_m": 2500,
+ "bild_teile": 12,
+ "bild_anzahl": 4,
+ "wege_bis_z": 5000,
+ "einheit_klein_km2": 50,
+ "einheit_gross_km2": 170,
+ "hma_kacheln": [
+  370
+ ],
+ "hoehen_name": "NASA HMA 8 m (Kachel 370, 2002 bis 2016), Lücken Copernicus GLO-30, gerechnet auf 10 m",
+ "grenze_dazu": [
+  [
+   35.955,
+   75.7915
+  ],
+  [
+   35.9645,
+   75.7775
+  ],
+  [
+   35.9695,
+   75.7725
+  ]
+ ],
+ "grenze": {
+  "glatt_m": 250
+ },
+ "orte_korrektur": {
+  "Gipfel Baintha Brakk I": {
+   "lat": 35.947573,
+   "lon": 75.752151,
+   "z": 7280
+  },
+  "Westgipfel": {
+   "lat": 35.947869,
+   "lon": 75.748162,
+   "z": 7219
+  },
+  "Ostgipfel": {
+   "lat": 35.94746,
+   "lon": 75.755919,
+   "z": 7142
+  },
+  "Südwestscharte (West Col)": {
+   "lat": 35.9508,
+   "lon": 75.7376,
+   "z": 6401
+  },
+  "Scharte zwischen Ogre und Ogre II": {
+   "lat": 35.940148,
+   "lon": 75.757291,
+   "z": 5779
+  },
+  "Sim La": {
+   "lat": 35.968581,
+   "lon": 75.766213,
+   "z": 5372
+  },
+  "Vorgeschobenes Lager unter der Südwand": {
+   "lat": 35.93509,
+   "lon": 75.73811,
+   "z": 5206
+  },
+  "Lager 2 auf dem Südwestsporn": {
+   "lat": 35.942932,
+   "lon": 75.736708,
+   "z": 5932
+  },
+  "Baintha Brakk|Basislager Choktoi-Gletscher": {
+   "lat": 35.950972,
+   "lon": 75.838005,
+   "z": 4557
+  },
+  "Gipfel Latok I": {
+   "lat": 35.927449,
+   "lon": 75.82379,
+   "z": 7145
+  },
+  "Westscharte zwischen Latok I und II": {
+   "lat": 35.9282,
+   "lon": 75.8129,
+   "z": 6657
+  },
+  "Scharte zwischen Latok I und III": {
+   "lat": 35.925766,
+   "lon": 75.832419,
+   "z": 6372
+  },
+  "Latok I|Basislager Baintha-Lukpar-Gletscher": {
+   "lat": 35.89239,
+   "lon": 75.795173,
+   "z": 4610
+  },
+  "Latok II|Basislager Baintha-Lukpar-Gletscher": {
+   "lat": 35.889296,
+   "lon": 75.785835,
+   "z": 4538
+  },
+  "Gipfel Latok II": {
+   "lat": 35.921546,
+   "lon": 75.803445,
+   "z": 7108
+  },
+  "Südgipfel Latok II": {
+   "lat": 35.920015,
+   "lon": 75.803208,
+   "z": 6942
+  },
+  "Scharte zwischen Latok II und Ogre II": {
+   "lat": 35.927765,
+   "lon": 75.790095,
+   "z": 5799
+  },
+  "Gipfel Latok III": {
+   "lat": 35.919957,
+   "lon": 75.838011,
+   "z": 6949
+  },
+  "Basislager am Lukpar-Gletscher": {
+   "lat": 35.89239,
+   "lon": 75.795173,
+   "z": 4610
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_BAINTHA_BRAKK_WEST_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Wiese am Zusammenfluss von Uzun-Brakk- und Lukpar-Gletscher",
+     35.90159,
+     75.74867,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900889,
+     75.749382,
+     4483
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.899728,
+     75.747598,
+     4455
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.910198,
+     75.731072,
+     4594
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.9166,
+     75.73091,
+     4683
+    ],
+    [
+     "Gletscherweg 6 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.922036,
+     75.726637,
+     4731
+    ],
+    [
+     "Gletscherweg 7 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.929523,
+     75.725929,
+     4892
+    ],
+    [
+     "Gletscherweg 8 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930239,
+     75.726823,
+     4918
+    ],
+    [
+     "Gletscherweg 9 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930387,
+     75.732034,
+     5029
+    ],
+    [
+     "Vorgeschobenes Lager im Becken unter der Südwand (17.000 ft)",
+     35.934949,
+     75.737952,
+     5191
+    ],
+    [
+     "Lager 1, Nische unter einer senkrechten Wand am Südwestsporn",
+     35.940814,
+     75.73637,
+     5646
+    ],
+    [
+     "Lager 2 auf dem Südwestsporn",
+     35.942932,
+     75.736708,
+     5932
+    ],
+    [
+     "Südwestscharte, Zwischenpunkt 1",
+     35.947274,
+     75.73676,
+     6328
+    ],
+    [
+     "Südwestscharte (West Col, 20.500 ft)",
+     35.9508,
+     75.7376,
+     6401
+    ],
+    [
+     "Ende von: Breite vergletscherte Schulter und Plateau über der Scharte,",
+     35.950647,
+     75.740138,
+     6533
+    ],
+    [
+     "Schulter am Westgrat (22.000 ft)",
+     35.950422,
+     75.743529,
+     6770
+    ],
+    [
+     "Schneehöhle unter dem Westgipfel (rund 500 ft darunter)",
+     35.948926,
+     75.745881,
+     7041
+    ],
+    [
+     "Westgipfel",
+     35.947869,
+     75.748162,
+     7219
+    ],
+    [
+     "Scharte vor dem Gipfelturm",
+     35.947585,
+     75.750377,
+     7146
+    ],
+    [
+     "Gipfel Baintha Brakk I",
+     35.947573,
+     75.752151,
+     7280
+    ]
+   ],
+   "enden": [
+    5191,
+    5646,
+    5932,
+    6401,
+    6533,
+    6770,
+    7041,
+    7219,
+    7146
+   ]
+  },
+  "MM_NEU_BAINTHA_BRAKK_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager Wiese am Zusammenfluss von Uzun-Brakk- und Lukpar-Gletscher",
+     35.90159,
+     75.74867,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900889,
+     75.749382,
+     4483
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.899728,
+     75.747598,
+     4455
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.910198,
+     75.731072,
+     4594
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.9166,
+     75.73091,
+     4683
+    ],
+    [
+     "Gletscherweg 6 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.922036,
+     75.726637,
+     4731
+    ],
+    [
+     "Gletscherweg 7 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.929523,
+     75.725929,
+     4892
+    ],
+    [
+     "Gletscherweg 8 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930239,
+     75.726823,
+     4918
+    ],
+    [
+     "Gletscherweg 9 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930387,
+     75.732034,
+     5029
+    ],
+    [
+     "Vorgeschobenes Lager im Becken unter der Südwand (17.000 ft)",
+     35.934949,
+     75.737952,
+     5191
+    ],
+    [
+     "Lager 1, Nische unter einer senkrechten Wand am Südwestsporn",
+     35.940814,
+     75.73637,
+     5646
+    ],
+    [
+     "Lager 2 auf dem Südwestsporn",
+     35.942932,
+     75.736708,
+     5932
+    ],
+    [
+     "Südwestscharte, Zwischenpunkt 1",
+     35.947274,
+     75.73676,
+     6328
+    ],
+    [
+     "Südwestscharte (West Col, 20.500 ft)",
+     35.9508,
+     75.7376,
+     6401
+    ],
+    [
+     "Ende von: Breite vergletscherte Schulter und Plateau über der Scharte,",
+     35.950647,
+     75.740138,
+     6533
+    ],
+    [
+     "Schulter am Westgrat (22.000 ft)",
+     35.950422,
+     75.743529,
+     6770
+    ],
+    [
+     "Schneehöhle unter dem Westgipfel (rund 500 ft darunter)",
+     35.948926,
+     75.745881,
+     7041
+    ],
+    [
+     "Westgipfel",
+     35.947869,
+     75.748162,
+     7219
+    ],
+    [
+     "Scharte vor dem Gipfelturm",
+     35.947585,
+     75.750377,
+     7146
+    ],
+    [
+     "Gipfel Baintha Brakk I",
+     35.947573,
+     75.752151,
+     7280
+    ]
+   ],
+   "enden": [
+    5191,
+    5646,
+    5932,
+    6401,
+    6533,
+    6770,
+    7041,
+    7219,
+    7146
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_SOUTH_FACE_JAPANESE_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Wiese am Zusammenfluss von Uzun-Brakk- und Lukpar-Gletscher",
+     35.90159,
+     75.74867,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Lager I",
+     35.900889,
+     75.749382,
+     4483
+    ],
+    [
+     "Gletscherweg 2 zu Lager I",
+     35.899728,
+     75.747598,
+     4455
+    ],
+    [
+     "Gletscherweg 3 zu Lager I",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 4 zu Lager I",
+     35.907659,
+     75.733487,
+     4556
+    ],
+    [
+     "Gletscherweg 5 zu Lager I",
+     35.913338,
+     75.73354,
+     4631
+    ],
+    [
+     "Gletscherweg 6 zu Lager I",
+     35.920023,
+     75.731495,
+     4709
+    ],
+    [
+     "Gletscherweg 7 zu Lager I",
+     35.924532,
+     75.731315,
+     4749
+    ],
+    [
+     "Gletscherweg 8 zu Lager I",
+     35.925331,
+     75.733207,
+     4828
+    ],
+    [
+     "Lager I (15.900 ft)",
+     35.924694,
+     75.734199,
+     4856
+    ],
+    [
+     "Gletscherweg 1 zu Lager II in der Eisrinne",
+     35.924497,
+     75.736968,
+     4908
+    ],
+    [
+     "Gletscherweg 2 zu Lager II in der Eisrinne",
+     35.931022,
+     75.746119,
+     5095
+    ],
+    [
+     "Gletscherweg 3 zu Lager II in der Eisrinne",
+     35.933186,
+     75.746139,
+     5189
+    ],
+    [
+     "Gletscherweg 4 zu Lager II in der Eisrinne",
+     35.938824,
+     75.752844,
+     5580
+    ],
+    [
+     "Lager II in der Eisrinne (18.550 ft)",
+     35.93859,
+     75.75491,
+     5669
+    ],
+    [
+     "Lager III (20.175 ft)",
+     35.94243,
+     75.75528,
+     6133
+    ],
+    [
+     "Schneehöhlenbiwak (21.000 ft)",
+     35.94366,
+     75.75491,
+     6377
+    ],
+    [
+     "Biwak am Fuß der Gipfelfelsen (22.950 ft)",
+     35.946831,
+     75.755581,
+     6992
+    ],
+    [
+     "Grat am Gipfel nach dem Ausweichen nach links (23.550 ft)",
+     35.947481,
+     75.752593,
+     7235
+    ],
+    [
+     "Höchster Punkt knapp unter dem Gipfel (23.870 ft)",
+     35.947486,
+     75.752344,
+     7266
+    ]
+   ],
+   "enden": [
+    4856,
+    5669,
+    6133,
+    6377,
+    6992,
+    7235
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_SOUTH_PILLAR_SOUTH_SIDE_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Uzun-Brakk-Seite (4500 m)",
+     35.898267,
+     75.750465,
+     4489
+    ],
+    [
+     "Gletscherweg 1 zu Lager 1",
+     35.90019,
+     75.745829,
+     4453
+    ],
+    [
+     "Gletscherweg 2 zu Lager 1",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 3 zu Lager 1",
+     35.907659,
+     75.733487,
+     4556
+    ],
+    [
+     "Gletscherweg 4 zu Lager 1",
+     35.922721,
+     75.732518,
+     4750
+    ],
+    [
+     "Gletscherweg 5 zu Lager 1",
+     35.924333,
+     75.734306,
+     4865
+    ],
+    [
+     "Gletscherweg 6 zu Lager 1",
+     35.924493,
+     75.737633,
+     4919
+    ],
+    [
+     "Gletscherweg 7 zu Lager 1",
+     35.927079,
+     75.742202,
+     4953
+    ],
+    [
+     "Lager 1 (5000 m)",
+     35.92668,
+     75.74409,
+     5026
+    ],
+    [
+     "Ende des 300-m-Couloirs, Beginn des Felspfeilers",
+     35.93554,
+     75.744498,
+     5550
+    ],
+    [
+     "Lager 2 (5900 m)",
+     35.938236,
+     75.745854,
+     5909
+    ],
+    [
+     "Portaledge-Lager (rund 6150 m)",
+     35.939498,
+     75.745866,
+     6139
+    ],
+    [
+     "Kopf des Südpfeilers, Lager 4 (6500 m)",
+     35.941933,
+     75.745888,
+     6499
+    ],
+    [
+     "Fuß des Gipfelaufbaus über dem großen Eisfeld",
+     35.947055,
+     75.748598,
+     7078
+    ],
+    [
+     "Gipfel Baintha Brakk I",
+     35.947573,
+     75.752151,
+     7280
+    ]
+   ],
+   "enden": [
+    5026,
+    5550,
+    5909,
+    6499,
+    7078
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_SOUTHEAST_RIDGE": {
+   "punkte": [
+    [
+     "Basislager Choktoi-Gletscher",
+     35.950972,
+     75.838005,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager unter der Ostseite",
+     35.947847,
+     75.833537,
+     4584
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager unter der Ostseite",
+     35.948013,
+     75.809368,
+     4675
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager unter der Ostseite",
+     35.942564,
+     75.801773,
+     4747
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager unter der Ostseite",
+     35.942672,
+     75.785476,
+     4872
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager unter der Ostseite",
+     35.943683,
+     75.782493,
+     4883
+    ],
+    [
+     "Vorgeschobenes Lager unter der Ostseite (4900 m, Koordinate aus AAJ 2024)",
+     35.94687,
+     75.77858,
+     4909
+    ],
+    [
+     "Gletscherweg 1 zu Scharte zwischen Ogre und Ogre II",
+     35.943538,
+     75.777059,
+     4934
+    ],
+    [
+     "Gletscherweg 2 zu Scharte zwischen Ogre und Ogre II",
+     35.941492,
+     75.772825,
+     5175
+    ],
+    [
+     "Gletscherweg 3 zu Scharte zwischen Ogre und Ogre II",
+     35.941507,
+     75.770387,
+     5291
+    ],
+    [
+     "Gletscherweg 4 zu Scharte zwischen Ogre und Ogre II",
+     35.93999,
+     75.768044,
+     5350
+    ],
+    [
+     "Scharte zwischen Ogre und Ogre II (5650 m)",
+     35.940148,
+     75.757291,
+     5779
+    ],
+    [
+     "Kopf der roten Granitstütze, Beginn des Eisbands (rund 6350 m)",
+     35.94338,
+     75.75776,
+     6329
+    ],
+    [
+     "Biwak rechts auf dem Band unter einem Überhang",
+     35.944551,
+     75.759661,
+     6420
+    ],
+    [
+     "Über dem Seracriegel",
+     35.946269,
+     75.758791,
+     6638
+    ],
+    [
+     "Höchster Punkt (6850 m), Querung Richtung Südwand",
+     35.946284,
+     75.756463,
+     6839
+    ]
+   ],
+   "enden": [
+    4909,
+    5779,
+    6329,
+    6420,
+    6638
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_NORTH_FACE": {
+   "punkte": [
+    [
+     "Basislager Choktoi-Gletscher",
+     35.950972,
+     75.838005,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Sim La",
+     35.947847,
+     75.833537,
+     4584
+    ],
+    [
+     "Gletscherweg 2 zu Sim La",
+     35.948013,
+     75.809368,
+     4675
+    ],
+    [
+     "Gletscherweg 3 zu Sim La",
+     35.942653,
+     75.801885,
+     4746
+    ],
+    [
+     "Gletscherweg 4 zu Sim La",
+     35.942717,
+     75.792351,
+     4865
+    ],
+    [
+     "Gletscherweg 5 zu Sim La",
+     35.948535,
+     75.785091,
+     4923
+    ],
+    [
+     "Gletscherweg 6 zu Sim La",
+     35.952518,
+     75.78258,
+     4959
+    ],
+    [
+     "Gletscherweg 7 zu Sim La",
+     35.957698,
+     75.77631,
+     5003
+    ],
+    [
+     "Gletscherweg 8 zu Sim La",
+     35.964553,
+     75.775712,
+     5089
+    ],
+    [
+     "Gletscherweg 9 zu Sim La",
+     35.964938,
+     75.771945,
+     5218
+    ],
+    [
+     "Gletscherweg 10 zu Sim La",
+     35.968109,
+     75.769536,
+     5403
+    ],
+    [
+     "Sim La (Übergang vom oberen Choktoi zur Nordwand, 5300 m)",
+     35.968581,
+     75.766213,
+     5372
+    ],
+    [
+     "Gletscherweg 1 zu Wandfuß über dem Sim-Gang-Gletscher",
+     35.968779,
+     75.763553,
+     5339
+    ],
+    [
+     "Gletscherweg 2 zu Wandfuß über dem Sim-Gang-Gletscher",
+     35.962964,
+     75.756289,
+     5289
+    ],
+    [
+     "Wandfuß über dem Sim-Gang-Gletscher",
+     35.958364,
+     75.756689,
+     5356
+    ],
+    [
+     "Schneehöhle (5900 m)",
+     35.953608,
+     75.753095,
+     5908
+    ],
+    [
+     "Unterschlupf unter einem Serac (6400 m)",
+     35.950629,
+     75.753732,
+     6406
+    ],
+    [
+     "Oberkante des Schnees unter dem Felsband (6600 m)",
+     35.949909,
+     75.753503,
+     6602
+    ]
+   ],
+   "enden": [
+    5372,
+    5356,
+    5908,
+    6406
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_SOUTHEAST_BUTTRESS": {
+   "punkte": [
+    [
+     "Basislager Choktoi 1993 (4450 m)",
+     35.951768,
+     75.852983,
+     4496
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager unter der Ostseite",
+     35.950963,
+     75.851976,
+     4497
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager unter der Ostseite",
+     35.950669,
+     75.842659,
+     4549
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager unter der Ostseite",
+     35.947847,
+     75.833537,
+     4584
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager unter der Ostseite",
+     35.948013,
+     75.809368,
+     4675
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager unter der Ostseite",
+     35.942564,
+     75.801773,
+     4747
+    ],
+    [
+     "Gletscherweg 6 zu Vorgeschobenes Lager unter der Ostseite",
+     35.942672,
+     75.785476,
+     4872
+    ],
+    [
+     "Gletscherweg 7 zu Vorgeschobenes Lager unter der Ostseite",
+     35.943683,
+     75.782493,
+     4883
+    ],
+    [
+     "Vorgeschobenes Lager unter der Ostseite (4900 m, Koordinate aus AAJ 2024)",
+     35.94687,
+     75.77858,
+     4909
+    ],
+    [
+     "Felsflanke links neben dem Eisbruch (Umgehung 1993)",
+     35.94097,
+     75.769827,
+     5312
+    ],
+    [
+     "Scharte zwischen Ogre und Ogre II (5650 m)",
+     35.940148,
+     75.757291,
+     5779
+    ],
+    [
+     "Pfeilerkante in halber Höhe",
+     35.941771,
+     75.757307,
+     6001
+    ],
+    [
+     "Höchster Punkt der Slowenen am Beginn des großen Schneefelds (rund 6350 m)",
+     35.943568,
+     75.758211,
+     6338
+    ]
+   ],
+   "enden": [
+    4909,
+    5312,
+    5779,
+    6001
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_SOUTHEAST_FACE_TO_SOUTHEAST_RIDGE": {
+   "punkte": [
+    [
+     "Basislager Choktoi-Gletscher",
+     35.950972,
+     75.838005,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Lager im Becken zwischen Ogre I und II über ",
+     35.947847,
+     75.833537,
+     4584
+    ],
+    [
+     "Gletscherweg 2 zu Lager im Becken zwischen Ogre I und II über ",
+     35.948013,
+     75.809368,
+     4675
+    ],
+    [
+     "Gletscherweg 3 zu Lager im Becken zwischen Ogre I und II über ",
+     35.942564,
+     75.801773,
+     4747
+    ],
+    [
+     "Gletscherweg 4 zu Lager im Becken zwischen Ogre I und II über ",
+     35.942672,
+     75.785476,
+     4872
+    ],
+    [
+     "Gletscherweg 5 zu Lager im Becken zwischen Ogre I und II über ",
+     35.943683,
+     75.782493,
+     4883
+    ],
+    [
+     "Gletscherweg 6 zu Lager im Becken zwischen Ogre I und II über ",
+     35.946864,
+     75.778532,
+     4909
+    ],
+    [
+     "Gletscherweg 7 zu Lager im Becken zwischen Ogre I und II über ",
+     35.943538,
+     75.777059,
+     4934
+    ],
+    [
+     "Ende von: Choktoi-Gletscher zum Eisbruch",
+     35.942788,
+     75.775506,
+     5006
+    ],
+    [
+     "Gletscherweg 8 zu Lager im Becken zwischen Ogre I und II über ",
+     35.941492,
+     75.772825,
+     5175
+    ],
+    [
+     "Gletscherweg 9 zu Lager im Becken zwischen Ogre I und II über ",
+     35.941507,
+     75.770387,
+     5291
+    ],
+    [
+     "Gletscherweg 10 zu Lager im Becken zwischen Ogre I und II über ",
+     35.93999,
+     75.768044,
+     5350
+    ],
+    [
+     "Lager im Becken zwischen Ogre I und II über dem Eisbruch",
+     35.94039,
+     75.75894,
+     5616
+    ],
+    [
+     "Absatz am Grat, Beginn der Querung (rund 5800 m)",
+     35.94089,
+     75.75631,
+     5790
+    ],
+    [
+     "Erstes Biwak unter der Granitwand (rund 6000 m)",
+     35.942696,
+     75.753546,
+     5990
+    ],
+    [
+     "Mixed-Seillängen nach links (rund 6500 m)",
+     35.94425,
+     75.75189,
+     6506
+    ],
+    [
+     "Zweites Biwak auf schmalem Absatz (6900 m)",
+     35.94586,
+     75.75211,
+     6877
+    ],
+    [
+     "Schneehänge unter dem höchsten Punkt (7100 m)",
+     35.9468,
+     75.75183,
+     7092
+    ],
+    [
+     "Gipfel Baintha Brakk I",
+     35.947573,
+     75.752151,
+     7280
+    ]
+   ],
+   "enden": [
+    5006,
+    5616,
+    5790,
+    5990,
+    6506,
+    6877,
+    7092
+   ]
+  },
+  "MM_NEU_BAINTHA_BRAKK_SUEDWESTSPORN_SCHNEEBAND_SUEDWAND_1976": {
+   "punkte": [
+    [
+     "Basislager Wiese am Zusammenfluss von Uzun-Brakk- und Lukpar-Gletscher",
+     35.90159,
+     75.74867,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900889,
+     75.749382,
+     4483
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.899728,
+     75.747598,
+     4455
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.910198,
+     75.731072,
+     4594
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.9166,
+     75.73091,
+     4683
+    ],
+    [
+     "Gletscherweg 6 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.922036,
+     75.726637,
+     4731
+    ],
+    [
+     "Gletscherweg 7 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.929523,
+     75.725929,
+     4892
+    ],
+    [
+     "Gletscherweg 8 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930239,
+     75.726823,
+     4918
+    ],
+    [
+     "Gletscherweg 9 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930387,
+     75.732034,
+     5029
+    ],
+    [
+     "Vorgeschobenes Lager im Becken unter der Südwand (17.000 ft)",
+     35.934949,
+     75.737952,
+     5191
+    ],
+    [
+     "Südwestscharte, Zwischenpunkt 1",
+     35.940814,
+     75.73637,
+     5646
+    ],
+    [
+     "Südwestscharte, Zwischenpunkt 2",
+     35.942932,
+     75.736708,
+     5932
+    ],
+    [
+     "Südwestscharte, Zwischenpunkt 3",
+     35.947274,
+     75.73676,
+     6328
+    ],
+    [
+     "Südwestscharte (West Col, 20.500 ft)",
+     35.9508,
+     75.7376,
+     6401
+    ],
+    [
+     "Höchster Punkt am Westgrat, Schulter (21.851 ft)",
+     35.950696,
+     75.742977,
+     6729
+    ],
+    [
+     "Ende des Schneebands an der Südwand (21.326 ft)",
+     35.945281,
+     75.743924,
+     6493
+    ]
+   ],
+   "enden": [
+    5191,
+    6401,
+    6729
+   ]
+  },
+  "MM_NEU_BAINTHA_BRAKK_SUEDWESTWAND_JAPANER_2002": {
+   "punkte": [
+    [
+     "Basislager Wiese am Zusammenfluss von Uzun-Brakk- und Lukpar-Gletscher",
+     35.90159,
+     75.74867,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900889,
+     75.749382,
+     4483
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.899728,
+     75.747598,
+     4455
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.910198,
+     75.731072,
+     4594
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.9166,
+     75.73091,
+     4683
+    ],
+    [
+     "Gletscherweg 6 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.922036,
+     75.726637,
+     4731
+    ],
+    [
+     "Gletscherweg 7 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.929523,
+     75.725929,
+     4892
+    ],
+    [
+     "Gletscherweg 8 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930239,
+     75.726823,
+     4918
+    ],
+    [
+     "Gletscherweg 9 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930387,
+     75.732034,
+     5029
+    ],
+    [
+     "Vorgeschobenes Lager im Becken unter der Südwand (17.000 ft)",
+     35.934949,
+     75.737952,
+     5191
+    ],
+    [
+     "Fuß der Südwestwand zwischen Sporn und Südpfeiler",
+     35.939688,
+     75.744426,
+     5705
+    ],
+    [
+     "Serac-Gelände in Wandmitte",
+     35.94363,
+     75.74361,
+     6316
+    ],
+    [
+     "Ausstieg zum Westgipfel",
+     35.94641,
+     75.74702,
+     7006
+    ],
+    [
+     "Höchster Punkt 10 bis 15 m unter dem Gipfel",
+     35.947634,
+     75.752032,
+     7272
+    ]
+   ],
+   "enden": [
+    5191,
+    5705,
+    6316,
+    7006
+   ]
+  },
+  "MM_NEU_BAINTHA_BRAKK_NORDWAND_RINNE_1989": {
+   "punkte": [
+    [
+     "Basislager Choktoi-Gletscher",
+     35.950972,
+     75.838005,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Sim La",
+     35.947847,
+     75.833537,
+     4584
+    ],
+    [
+     "Gletscherweg 2 zu Sim La",
+     35.948013,
+     75.809368,
+     4675
+    ],
+    [
+     "Gletscherweg 3 zu Sim La",
+     35.942653,
+     75.801885,
+     4746
+    ],
+    [
+     "Gletscherweg 4 zu Sim La",
+     35.942717,
+     75.792351,
+     4865
+    ],
+    [
+     "Gletscherweg 5 zu Sim La",
+     35.948535,
+     75.785091,
+     4923
+    ],
+    [
+     "Gletscherweg 6 zu Sim La",
+     35.952518,
+     75.78258,
+     4959
+    ],
+    [
+     "Gletscherweg 7 zu Sim La",
+     35.957698,
+     75.77631,
+     5003
+    ],
+    [
+     "Gletscherweg 8 zu Sim La",
+     35.964553,
+     75.775712,
+     5089
+    ],
+    [
+     "Gletscherweg 9 zu Sim La",
+     35.964938,
+     75.771945,
+     5218
+    ],
+    [
+     "Gletscherweg 10 zu Sim La",
+     35.968109,
+     75.769536,
+     5403
+    ],
+    [
+     "Sim La (5300 m, Zugang hier geschätzt)",
+     35.968581,
+     75.766213,
+     5372
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager am Ostende des Sim-Gang",
+     35.968779,
+     75.763553,
+     5339
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager am Ostende des Sim-Gang",
+     35.963859,
+     75.757406,
+     5290
+    ],
+    [
+     "Vorgeschobenes Lager am Ostende des Sim-Gang-Gletschers",
+     35.959533,
+     75.757143,
+     5331
+    ],
+    [
+     "Scharte am linken Begrenzungsgrat der Nordwand (5800 m)",
+     35.95229,
+     75.76658,
+     5799
+    ]
+   ],
+   "enden": [
+    5331
+   ]
+  },
+  "ROUTE_LATOK_I_SOUTH_FACE_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Baintha-Lukpar-Gletscher (15.100 ft)",
+     35.89239,
+     75.795173,
+     4610
+    ],
+    [
+     "Gletscherweg 1 zu Lager I auf dem Gletscher",
+     35.893516,
+     75.802054,
+     4647
+    ],
+    [
+     "Gletscherweg 2 zu Lager I auf dem Gletscher",
+     35.896824,
+     75.806187,
+     4706
+    ],
+    [
+     "Gletscherweg 3 zu Lager I auf dem Gletscher",
+     35.901443,
+     75.816429,
+     4769
+    ],
+    [
+     "Gletscherweg 4 zu Lager I auf dem Gletscher",
+     35.90922,
+     75.826261,
+     4914
+    ],
+    [
+     "Lager I auf dem Gletscher (16.575 ft)",
+     35.91311,
+     75.82739,
+     5031
+    ],
+    [
+     "Lager II, Ausstieg aus dem Couloir auf d, Zwischenpunkt 1",
+     35.914736,
+     75.829225,
+     5118
+    ],
+    [
+     "Lager II, Ausstieg aus dem Couloir auf d, Zwischenpunkt 2",
+     35.917471,
+     75.8299,
+     5334
+    ],
+    [
+     "Lager II, Ausstieg aus dem Couloir auf den Pfeiler (19.000 ft)",
+     35.919667,
+     75.827921,
+     5779
+    ],
+    [
+     "Oberes Ende der Fixseile (20.675 ft)",
+     35.92256,
+     75.826732,
+     6291
+    ],
+    [
+     "Biwak über dem Pfeiler (21.325 ft)",
+     35.92366,
+     75.82667,
+     6523
+    ],
+    [
+     "Ostgrat unter dem Gipfel",
+     35.926893,
+     75.826001,
+     6940
+    ],
+    [
+     "Gipfel Latok I",
+     35.927449,
+     75.82379,
+     7145
+    ]
+   ],
+   "enden": [
+    5031,
+    5779,
+    6291,
+    6523,
+    6940
+   ]
+  },
+  "ROUTE_LATOK_I_NORTH_RIDGE_1978_AMERICAN_ATTEMPT_LINE": {
+   "punkte": [
+    [
+     "Basislager Choktoi-Gletscher (15.500 ft)",
+     35.95,
+     75.815,
+     4660
+    ],
+    [
+     "Gletscherweg 1 zu Fuß des Nordgrats über dem Choktoi-Gletscher",
+     35.942196,
+     75.816293,
+     4747
+    ],
+    [
+     "Fuß des Nordgrats über dem Choktoi-Gletscher",
+     35.940405,
+     75.814501,
+     5106
+    ],
+    [
+     "17.500 ft am unteren Pfeiler (Tag 2)",
+     35.938691,
+     75.814594,
+     5342
+    ],
+    [
+     "18.500 ft, dreitägiger Sturm (Tag 4)",
+     35.936787,
+     75.816238,
+     5630
+    ],
+    [
+     "Grat 1 zu Biwaks auf Eisleisten über 21.000 ft",
+     35.932551,
+     75.815972,
+     6251
+    ],
+    [
+     "Biwaks auf Eisleisten über 21.000 ft",
+     35.931824,
+     75.816852,
+     6394
+    ],
+    [
+     "Grat 1 zu Schneehöhle",
+     35.931098,
+     75.817509,
+     6574
+    ],
+    [
+     "Schneehöhle (22.700 ft, Tag 19)",
+     35.929475,
+     75.817603,
+     6920
+    ],
+    [
+     "Höchster Punkt am Nordgrat (rund 22.950 ft)",
+     35.928743,
+     75.819148,
+     7008
+    ]
+   ],
+   "enden": [
+    5106,
+    5630,
+    6394,
+    6920
+   ]
+  },
+  "ROUTE_LATOK_I_NORTH_RIDGE_COMPLETE_ASCENT": {
+   "punkte": [
+    [
+     "Basislager Latok (Choktoi) 2018",
+     35.95,
+     75.813,
+     4668
+    ],
+    [
+     "Gletscherweg 1 zu Erstes Biwak am Grat",
+     35.948004,
+     75.810698,
+     4674
+    ],
+    [
+     "Gletscherweg 2 zu Erstes Biwak am Grat",
+     35.943409,
+     75.810208,
+     4710
+    ],
+    [
+     "Gletscherweg 3 zu Erstes Biwak am Grat",
+     35.94,
+     75.807623,
+     4762
+    ],
+    [
+     "Gletscherweg 4 zu Erstes Biwak am Grat",
+     35.938182,
+     75.809933,
+     4950
+    ],
+    [
+     "Erstes Biwak am Grat (5360 m)",
+     35.938509,
+     75.814814,
+     5360
+    ],
+    [
+     "Biwak am Serac (5640 m)",
+     35.936787,
+     75.816238,
+     5630
+    ],
+    [
+     "Biwak an der Schneeschulter (5875 m)",
+     35.934093,
+     75.814658,
+     5885
+    ],
+    [
+     "Biwak am Flatiron (6800 m)",
+     35.930016,
+     75.817498,
+     6806
+    ],
+    [
+     "Ende von: Flatiron: steiler Fels, eine Seillänge in Hakenkletterei",
+     35.928928,
+     75.819815,
+     6979
+    ],
+    [
+     "Oberster Punkt des Nordgrats, Westschulter (rund 7050 m)",
+     35.928461,
+     75.820808,
+     7016
+    ]
+   ],
+   "enden": [
+    5360,
+    5885,
+    6806,
+    6979
+   ]
+  },
+  "ROUTE_LATOK_I_NORTH_FACE_TO_NORTH_RIDGE_LIVINGSTONEESENSTRAAR": {
+   "punkte": [
+    [
+     "Basislager Choktoi 2018 (Briten und Slowenen)",
+     35.951,
+     75.817,
+     4652
+    ],
+    [
+     "Gletscherweg 1 zu Bergschrund rechts des Nordgrats",
+     35.94493,
+     75.811886,
+     4690
+    ],
+    [
+     "Gletscherweg 2 zu Bergschrund rechts des Nordgrats",
+     35.942136,
+     75.811858,
+     4736
+    ],
+    [
+     "Bergschrund rechts des Nordgrats",
+     35.940498,
+     75.814058,
+     5093
+    ],
+    [
+     "Biwak in einer Gratscharte, 800 m höher",
+     35.934548,
+     75.813997,
+     5710
+    ],
+    [
+     "Biwak auf einem Schneepilz (rund 6000 m)",
+     35.933013,
+     75.814314,
+     6004
+    ],
+    [
+     "Abzweig vom Grat in Richtung Westscharte (rund 6300 m)",
+     35.931621,
+     75.81514,
+     6288
+    ],
+    [
+     "Westscharte zwischen Latok I und II (über 6700 m)",
+     35.9282,
+     75.8129,
+     6657
+    ],
+    [
+     "Lager am Bergschrund auf der Südseite, 300 m unter dem Gipfel",
+     35.927306,
+     75.818357,
+     6841
+    ],
+    [
+     "Gipfel Latok I",
+     35.927449,
+     75.82379,
+     7145
+    ]
+   ],
+   "enden": [
+    5093,
+    5710,
+    6288,
+    6657,
+    6841
+   ]
+  },
+  "MM_NEU_LATOK_I_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager Choktoi 2018 (Briten und Slowenen)",
+     35.951,
+     75.817,
+     4652
+    ],
+    [
+     "Gletscherweg 1 zu Bergschrund rechts des Nordgrats",
+     35.94493,
+     75.811886,
+     4690
+    ],
+    [
+     "Gletscherweg 2 zu Bergschrund rechts des Nordgrats",
+     35.942136,
+     75.811858,
+     4736
+    ],
+    [
+     "Bergschrund rechts des Nordgrats",
+     35.940498,
+     75.814058,
+     5093
+    ],
+    [
+     "Biwak in einer Gratscharte, 800 m höher",
+     35.934548,
+     75.813997,
+     5710
+    ],
+    [
+     "Biwak auf einem Schneepilz (rund 6000 m)",
+     35.933013,
+     75.814314,
+     6004
+    ],
+    [
+     "Abzweig vom Grat in Richtung Westscharte (rund 6300 m)",
+     35.931621,
+     75.81514,
+     6288
+    ],
+    [
+     "Westscharte zwischen Latok I und II (über 6700 m)",
+     35.9282,
+     75.8129,
+     6657
+    ],
+    [
+     "Lager am Bergschrund auf der Südseite, 300 m unter dem Gipfel",
+     35.927306,
+     75.818357,
+     6841
+    ],
+    [
+     "Gipfel Latok I",
+     35.927449,
+     75.82379,
+     7145
+    ]
+   ],
+   "enden": [
+    5093,
+    5710,
+    6288,
+    6657,
+    6841
+   ]
+  },
+  "ROUTE_LATOK_I_NORTH_RIDGE": {
+   "punkte": [
+    [
+     "Basislager Choktoi 1997",
+     35.948,
+     75.811,
+     4673
+    ],
+    [
+     "Gletscherweg 1 zu Unterer Pfeiler 1997",
+     35.943409,
+     75.810208,
+     4710
+    ],
+    [
+     "Gletscherweg 2 zu Unterer Pfeiler 1997",
+     35.94,
+     75.807623,
+     4762
+    ],
+    [
+     "Gletscherweg 3 zu Unterer Pfeiler 1997",
+     35.938182,
+     75.809933,
+     4950
+    ],
+    [
+     "Unterer Pfeiler 1997",
+     35.9386,
+     75.814704,
+     5354
+    ],
+    [
+     "Grat 1 zu Höchster Punkt 1997",
+     35.937785,
+     75.81525,
+     5496
+    ],
+    [
+     "Grat 2 zu Höchster Punkt 1997",
+     35.934719,
+     75.815329,
+     5889
+    ],
+    [
+     "Höchster Punkt 1997 (6200 m)",
+     35.933447,
+     75.816868,
+     6203
+    ]
+   ],
+   "enden": [
+    5354
+   ]
+  },
+  "MM_NEU_LATOK_I_COULOIR_I_III_1976": {
+   "punkte": [
+    [
+     "Basislager Baintha-Lukpar-Gletscher (15.100 ft)",
+     35.89239,
+     75.795173,
+     4610
+    ],
+    [
+     "Gletscherweg 1 zu Einstieg ins Couloir zwischen Latok I und II",
+     35.893516,
+     75.802054,
+     4647
+    ],
+    [
+     "Gletscherweg 2 zu Einstieg ins Couloir zwischen Latok I und II",
+     35.896824,
+     75.806187,
+     4706
+    ],
+    [
+     "Gletscherweg 3 zu Einstieg ins Couloir zwischen Latok I und II",
+     35.901443,
+     75.816429,
+     4769
+    ],
+    [
+     "Gletscherweg 4 zu Einstieg ins Couloir zwischen Latok I und II",
+     35.90922,
+     75.826261,
+     4914
+    ],
+    [
+     "Gletscherweg 5 zu Einstieg ins Couloir zwischen Latok I und II",
+     35.912909,
+     75.827297,
+     5023
+    ],
+    [
+     "Einstieg ins Couloir zwischen Latok I und III",
+     35.914153,
+     75.82997,
+     5191
+    ],
+    [
+     "Rinne 1 zu Umkehrpunkt im Couloir nach einem Serac-Stur",
+     35.914427,
+     75.829529,
+     5135
+    ],
+    [
+     "Rinne 2 zu Umkehrpunkt im Couloir nach einem Serac-Stur",
+     35.91659,
+     75.829552,
+     5260
+    ],
+    [
+     "Rinne 3 zu Umkehrpunkt im Couloir nach einem Serac-Stur",
+     35.91802,
+     75.83134,
+     5521
+    ],
+    [
+     "Umkehrpunkt im Couloir nach einem Serac-Sturz (5700 m)",
+     35.91809,
+     75.83231,
+     5704
+    ]
+   ],
+   "enden": [
+    5191
+   ]
+  },
+  "MM_NEU_LATOK_I_NORDWAND": {
+   "punkte": [
+    [
+     "Basislager Choktoi 2010",
+     35.95,
+     75.82,
+     4644
+    ],
+    [
+     "Gletscherweg 1 zu Wandfuß der Nordwand",
+     35.948391,
+     75.820016,
+     4639
+    ],
+    [
+     "Gletscherweg 2 zu Wandfuß der Nordwand",
+     35.943955,
+     75.822742,
+     4636
+    ],
+    [
+     "Wandfuß der Nordwand",
+     35.93666,
+     75.821558,
+     5109
+    ],
+    [
+     "Mitte der unteren Wand",
+     35.933506,
+     75.821414,
+     5501
+    ],
+    [
+     "Höchster bekannter Punkt in der Nordwand (rund 5900 m)",
+     35.93186,
+     75.82178,
+     5911
+    ]
+   ],
+   "enden": [
+    5109,
+    5501
+   ]
+  },
+  "MM_NEU_LATOK_II_SUEDGRAT_1977": {
+   "punkte": [
+    [
+     "Basislager Baintha-Lukpar-Gletscher 1977 (14.925 ft)",
+     35.889296,
+     75.785835,
+     4538
+    ],
+    [
+     "Gletscherweg 1 zu Lager I im Latok-Kessel",
+     35.890264,
+     75.789501,
+     4578
+    ],
+    [
+     "Gletscherweg 2 zu Lager I im Latok-Kessel",
+     35.895704,
+     75.79853,
+     4646
+    ],
+    [
+     "Lager I im Latok-Kessel (15.600 ft)",
+     35.897241,
+     75.797881,
+     4764
+    ],
+    [
+     "Lager II am Südgrat (17.900 ft)",
+     35.907904,
+     75.794109,
+     5461
+    ],
+    [
+     "Lager III (19.600 ft)",
+     35.910873,
+     75.795025,
+     5975
+    ],
+    [
+     "Lager IV (20.175 ft)",
+     35.913209,
+     75.796379,
+     6152
+    ],
+    [
+     "Lager V (21.825 ft)",
+     35.91668,
+     75.80155,
+     6632
+    ],
+    [
+     "Südgipfel",
+     35.920015,
+     75.803208,
+     6942
+    ],
+    [
+     "Gipfel Latok II",
+     35.921546,
+     75.803445,
+     7108
+    ]
+   ],
+   "enden": [
+    4764,
+    5461,
+    5975,
+    6152,
+    6632,
+    6942
+   ]
+  },
+  "MM_NEU_LATOK_II_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager Baintha-Lukpar-Gletscher 1977 (14.925 ft)",
+     35.889296,
+     75.785835,
+     4538
+    ],
+    [
+     "Gletscherweg 1 zu Lager I im Latok-Kessel",
+     35.890264,
+     75.789501,
+     4578
+    ],
+    [
+     "Gletscherweg 2 zu Lager I im Latok-Kessel",
+     35.895704,
+     75.79853,
+     4646
+    ],
+    [
+     "Lager I im Latok-Kessel (15.600 ft)",
+     35.897241,
+     75.797881,
+     4764
+    ],
+    [
+     "Lager II am Südgrat (17.900 ft)",
+     35.907904,
+     75.794109,
+     5461
+    ],
+    [
+     "Lager III (19.600 ft)",
+     35.910873,
+     75.795025,
+     5975
+    ],
+    [
+     "Lager IV (20.175 ft)",
+     35.913209,
+     75.796379,
+     6152
+    ],
+    [
+     "Lager V (21.825 ft)",
+     35.91668,
+     75.80155,
+     6632
+    ],
+    [
+     "Südgipfel",
+     35.920015,
+     75.803208,
+     6942
+    ],
+    [
+     "Gipfel Latok II",
+     35.921546,
+     75.803445,
+     7108
+    ]
+   ],
+   "enden": [
+    4764,
+    5461,
+    5975,
+    6152,
+    6632,
+    6942
+   ]
+  },
+  "ROUTE_LATOK_II_SOUTHWEST_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Uzun-Brakk-Gletscher",
+     35.910662,
+     75.772082,
+     4809
+    ],
+    [
+     "Gletscherweg 1 zu Einstieg ins zentrale Couloir",
+     35.911907,
+     75.774865,
+     4858
+    ],
+    [
+     "Gletscherweg 2 zu Einstieg ins zentrale Couloir",
+     35.912234,
+     75.779966,
+     4914
+    ],
+    [
+     "Gletscherweg 3 zu Einstieg ins zentrale Couloir",
+     35.920912,
+     75.790249,
+     5142
+    ],
+    [
+     "Gletscherweg 4 zu Einstieg ins zentrale Couloir",
+     35.919631,
+     75.793229,
+     5375
+    ],
+    [
+     "Einstieg ins zentrale Couloir",
+     35.917556,
+     75.79343,
+     5509
+    ],
+    [
+     "Vorgeschobenes Lager im Couloir (6000 m)",
+     35.92042,
+     75.796562,
+     5994
+    ],
+    [
+     "Nordwestgrat erreicht (6600 m)",
+     35.92329,
+     75.79911,
+     6594
+    ],
+    [
+     "Grat 1 zu Gipfel Latok II",
+     35.923272,
+     75.801578,
+     6735
+    ],
+    [
+     "Gipfel Latok II",
+     35.921546,
+     75.803445,
+     7108
+    ]
+   ],
+   "enden": [
+    5509,
+    5994,
+    6594
+   ]
+  },
+  "ROUTE_LATOK_II_WEST_FACE_ALEXANDER_HUBER_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Uzun-Brakk-Gletscher",
+     35.910662,
+     75.772082,
+     4809
+    ],
+    [
+     "Gletscherweg 1 zu Fuß des zentralen Couloirs",
+     35.911907,
+     75.774865,
+     4858
+    ],
+    [
+     "Gletscherweg 2 zu Fuß des zentralen Couloirs",
+     35.912322,
+     75.7803,
+     4918
+    ],
+    [
+     "Gletscherweg 3 zu Fuß des zentralen Couloirs",
+     35.914736,
+     75.783427,
+     4984
+    ],
+    [
+     "Gletscherweg 4 zu Fuß des zentralen Couloirs",
+     35.914724,
+     75.785311,
+     5003
+    ],
+    [
+     "Gletscherweg 5 zu Fuß des zentralen Couloirs",
+     35.915797,
+     75.786651,
+     5016
+    ],
+    [
+     "Fuß des zentralen Couloirs",
+     35.9165,
+     75.79297,
+     5437
+    ],
+    [
+     "Beginn der Westwand (über 6000 m)",
+     35.91957,
+     75.79883,
+     6127
+    ],
+    [
+     "Wandmitte",
+     35.92012,
+     75.80158,
+     6568
+    ],
+    [
+     "Oberes Ende der Bigwall",
+     35.92073,
+     75.80267,
+     6904
+    ],
+    [
+     "Gipfel Latok II",
+     35.921546,
+     75.803445,
+     7108
+    ]
+   ],
+   "enden": [
+    5437,
+    6127,
+    6568,
+    6904
+   ]
+  },
+  "ROUTE_LATOK_II_NORTH_FACE_NORTHWEST_RIDGE": {
+   "punkte": [
+    [
+     "Basislager Choktoi 2009",
+     35.94757,
+     75.80066,
+     4724
+    ],
+    [
+     "Gletscherweg 1 zu Fuß des Grats auf der Nordostseite",
+     35.945815,
+     75.800919,
+     4746
+    ],
+    [
+     "Gletscherweg 2 zu Fuß des Grats auf der Nordostseite",
+     35.942507,
+     75.796783,
+     4794
+    ],
+    [
+     "Gletscherweg 3 zu Fuß des Grats auf der Nordostseite",
+     35.938271,
+     75.79663,
+     4790
+    ],
+    [
+     "Gletscherweg 4 zu Fuß des Grats auf der Nordostseite",
+     35.934605,
+     75.792048,
+     4823
+    ],
+    [
+     "Gletscherweg 5 zu Fuß des Grats auf der Nordostseite",
+     35.932261,
+     75.792025,
+     4931
+    ],
+    [
+     "Fuß des Grats auf der Nordostseite",
+     35.931186,
+     75.790905,
+     5156
+    ],
+    [
+     "Scharte zwischen Latok II und Ogre II (5600 m)",
+     35.927765,
+     75.790095,
+     5799
+    ],
+    [
+     "Grat 1 zu Biwak am Grat",
+     35.927219,
+     75.790977,
+     5804
+    ],
+    [
+     "Grat 2 zu Biwak am Grat",
+     35.927211,
+     75.792085,
+     5793
+    ],
+    [
+     "Biwak am Grat (6000 m)",
+     35.925666,
+     75.793954,
+     6002
+    ],
+    [
+     "Zeltlager (6500 m)",
+     35.92285,
+     75.79714,
+     6504
+    ],
+    [
+     "Grat 1 zu Offenes Biwak",
+     35.923183,
+     75.801356,
+     6680
+    ],
+    [
+     "Grat 2 zu Offenes Biwak",
+     35.922635,
+     75.802348,
+     6809
+    ],
+    [
+     "Offenes Biwak (7000 m)",
+     35.921821,
+     75.802783,
+     6999
+    ],
+    [
+     "Gipfel Latok II",
+     35.921546,
+     75.803445,
+     7108
+    ]
+   ],
+   "enden": [
+    5156,
+    5799,
+    6504,
+    6999
+   ]
+  },
+  "MM_NEU_LATOK_II_WESTGRAT_BRITEN": {
+   "punkte": [
+    [
+     "Basislager Uzun-Brakk-Gletscher",
+     35.910662,
+     75.772082,
+     4809
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager",
+     35.911907,
+     75.774865,
+     4858
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager",
+     35.912322,
+     75.7803,
+     4918
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager",
+     35.914736,
+     75.783427,
+     4984
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager",
+     35.914724,
+     75.785311,
+     5003
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager",
+     35.915797,
+     75.786651,
+     5016
+    ],
+    [
+     "Vorgeschobenes Lager (17.500 ft)",
+     35.91664,
+     75.79238,
+     5312
+    ],
+    [
+     "Lager I auf der Gratflanke (20.000 ft)",
+     35.923588,
+     75.794709,
+     6095
+    ],
+    [
+     "Grat 1 zu Höchster Punkt 1987",
+     35.92327,
+     75.8018,
+     6764
+    ],
+    [
+     "Höchster Punkt 1987 (rund 6800 m)",
+     35.922997,
+     75.80213,
+     6799
+    ]
+   ],
+   "enden": [
+    5312,
+    6095
+   ]
+  },
+  "MM_NEU_LATOK_II_SUEDWESTWAND_THEOREME_2012": {
+   "punkte": [
+    [
+     "Basislager Uzun-Brakk-Gletscher",
+     35.910662,
+     75.772082,
+     4809
+    ],
+    [
+     "Gletscherweg 1 zu Biwak am Wandfuß",
+     35.910311,
+     75.784602,
+     4919
+    ],
+    [
+     "Gletscherweg 2 zu Biwak am Wandfuß",
+     35.912097,
+     75.787169,
+     4962
+    ],
+    [
+     "Biwak am Wandfuß",
+     35.9106,
+     75.78989,
+     5316
+    ],
+    [
+     "Schneerampen durch die Granitwände",
+     35.914666,
+     75.794177,
+     5790
+    ],
+    [
+     "Biwak auf Schneeterrasse (rund 6200 m)",
+     35.91489,
+     75.7963,
+     6208
+    ],
+    [
+     "Originalroute am Gipfelgrat (rund 6700 m)",
+     35.91765,
+     75.80169,
+     6692
+    ],
+    [
+     "Südostgipfel, höchster Punkt 2012 (rund 7020 m)",
+     35.92088,
+     75.8032,
+     7028
+    ]
+   ],
+   "enden": [
+    5316,
+    5790,
+    6208,
+    6692
+   ]
+  },
+  "ROUTE_LATOK_III_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager am Lukpar-Gletscher",
+     35.89239,
+     75.795173,
+     4610
+    ],
+    [
+     "Gletscherweg 1 zu Schulter am Gratfuß",
+     35.893516,
+     75.802054,
+     4647
+    ],
+    [
+     "Gletscherweg 2 zu Schulter am Gratfuß",
+     35.896824,
+     75.806187,
+     4706
+    ],
+    [
+     "Gletscherweg 3 zu Schulter am Gratfuß",
+     35.901443,
+     75.816429,
+     4769
+    ],
+    [
+     "Gletscherweg 4 zu Schulter am Gratfuß",
+     35.906003,
+     75.822127,
+     4832
+    ],
+    [
+     "Gletscherweg 5 zu Schulter am Gratfuß",
+     35.906119,
+     75.831437,
+     5201
+    ],
+    [
+     "Gletscherweg 6 zu Schulter am Gratfuß",
+     35.907819,
+     75.833339,
+     5271
+    ],
+    [
+     "Schulter am Gratfuß (5300 m)",
+     35.91068,
+     75.83339,
+     5325
+    ],
+    [
+     "Unterer Grat, rechte Seite (5700 m)",
+     35.913303,
+     75.835502,
+     5695
+    ],
+    [
+     "Unter der 350 m hohen Granitwand",
+     35.91534,
+     75.8372,
+     6091
+    ],
+    [
+     "Ende von: 350 m hohe Wand aus kompaktem Granit",
+     35.916905,
+     75.837402,
+     6441
+    ],
+    [
+     "Hohes Biwak (6500 m)",
+     35.917076,
+     75.837426,
+     6497
+    ],
+    [
+     "Schneehang über dem letzten Biwak (6600 m)",
+     35.91771,
+     75.83749,
+     6621
+    ],
+    [
+     "Gipfel Latok III",
+     35.919957,
+     75.838011,
+     6949
+    ]
+   ],
+   "enden": [
+    5325,
+    5695,
+    6091,
+    6441,
+    6621
+   ]
+  },
+  "MM_NEU_LATOK_III_ABSTIEG": {
+   "punkte": [
+    [
+     "Basislager am Lukpar-Gletscher",
+     35.89239,
+     75.795173,
+     4610
+    ],
+    [
+     "Gletscherweg 1 zu Schulter am Gratfuß",
+     35.893516,
+     75.802054,
+     4647
+    ],
+    [
+     "Gletscherweg 2 zu Schulter am Gratfuß",
+     35.896824,
+     75.806187,
+     4706
+    ],
+    [
+     "Gletscherweg 3 zu Schulter am Gratfuß",
+     35.901443,
+     75.816429,
+     4769
+    ],
+    [
+     "Gletscherweg 4 zu Schulter am Gratfuß",
+     35.906003,
+     75.822127,
+     4832
+    ],
+    [
+     "Gletscherweg 5 zu Schulter am Gratfuß",
+     35.906119,
+     75.831437,
+     5201
+    ],
+    [
+     "Gletscherweg 6 zu Schulter am Gratfuß",
+     35.907819,
+     75.833339,
+     5271
+    ],
+    [
+     "Schulter am Gratfuß (5300 m)",
+     35.91068,
+     75.83339,
+     5325
+    ],
+    [
+     "Unterer Grat, rechte Seite (5700 m)",
+     35.913303,
+     75.835502,
+     5695
+    ],
+    [
+     "Unter der 350 m hohen Granitwand",
+     35.91534,
+     75.8372,
+     6091
+    ],
+    [
+     "Ende von: Abseilen über die Granitwand",
+     35.916905,
+     75.837402,
+     6441
+    ],
+    [
+     "Hohes Biwak (6500 m)",
+     35.917076,
+     75.837426,
+     6497
+    ],
+    [
+     "Schneehang über dem letzten Biwak (6600 m)",
+     35.91771,
+     75.83749,
+     6621
+    ],
+    [
+     "Gipfel Latok III",
+     35.919957,
+     75.838011,
+     6949
+    ]
+   ],
+   "enden": [
+    5325,
+    5695,
+    6091,
+    6441,
+    6621
+   ]
+  },
+  "ROUTE_LATOK_III_WEST_FACE_WEST_RIDGE": {
+   "punkte": [
+    [
+     "Basislager am Lukpar-Gletscher",
+     35.89239,
+     75.795173,
+     4610
+    ],
+    [
+     "Gletscherweg 1 zu Wandfuß",
+     35.893516,
+     75.802054,
+     4647
+    ],
+    [
+     "Gletscherweg 2 zu Wandfuß",
+     35.896824,
+     75.806187,
+     4706
+    ],
+    [
+     "Gletscherweg 3 zu Wandfuß",
+     35.901443,
+     75.816429,
+     4769
+    ],
+    [
+     "Gletscherweg 4 zu Wandfuß",
+     35.911186,
+     75.82883,
+     4944
+    ],
+    [
+     "Wandfuß, Depot unter der rechten Bastion",
+     35.913,
+     75.82898,
+     5010
+    ],
+    [
+     "Lager im Couloir",
+     35.916849,
+     75.831217,
+     5506
+    ],
+    [
+     "Ausstieg aus dem Couloir",
+     35.917641,
+     75.833996,
+     5891
+    ],
+    [
+     "Portaledge-Lager Zelte",
+     35.918356,
+     75.83489,
+     6194
+    ],
+    [
+     "Unter dem Schneefleck Tomahawk",
+     35.91861,
+     75.83622,
+     6466
+    ],
+    [
+     "Letztes Biwak in der Wand",
+     35.91929,
+     75.83711,
+     6713
+    ],
+    [
+     "Ende von: 300 m Gipfelwand, VI A2 bei 80 bis 85 Grad",
+     35.919728,
+     75.837683,
+     6893
+    ],
+    [
+     "Gipfel Latok III",
+     35.919957,
+     75.838011,
+     6949
+    ]
+   ],
+   "enden": [
+    5010,
+    5891,
+    6194,
+    6466,
+    6713,
+    6893
+   ]
+  },
+  "MM_NEU_LATOK_III_SUEDOSTPFEILER_CHOKTOI": {
+   "punkte": [
+    [
+     "Basislager Choktoi 2025",
+     35.94557,
+     75.84933,
+     4633
+    ],
+    [
+     "Gletscherweg 1 zu Fuß des 400-m-Couloirs",
+     35.94657,
+     75.848603,
+     4552
+    ],
+    [
+     "Gletscherweg 2 zu Fuß des 400-m-Couloirs",
+     35.94656,
+     75.849933,
+     4527
+    ],
+    [
+     "Gletscherweg 3 zu Fuß des 400-m-Couloirs",
+     35.942745,
+     75.853995,
+     4543
+    ],
+    [
+     "Gletscherweg 4 zu Fuß des 400-m-Couloirs",
+     35.9404,
+     75.85408,
+     4601
+    ],
+    [
+     "Gletscherweg 5 zu Fuß des 400-m-Couloirs",
+     35.939868,
+     75.852855,
+     4653
+    ],
+    [
+     "Gletscherweg 6 zu Fuß des 400-m-Couloirs",
+     35.935283,
+     75.851032,
+     4793
+    ],
+    [
+     "Fuß des 400-m-Couloirs",
+     35.93282,
+     75.84811,
+     4945
+    ],
+    [
+     "Lager unter dem Pfeiler (5300 m)",
+     35.930254,
+     75.848207,
+     5305
+    ],
+    [
+     "Zeltplattform am Pfeiler (5880 m)",
+     35.929368,
+     75.84598,
+     5880
+    ],
+    [
+     "Lager im oberen Becken (6150 m)",
+     35.928203,
+     75.84497,
+     6143
+    ],
+    [
+     "Nordgrat erreicht, Umkehr, Zwischenpunkt 1",
+     35.926953,
+     75.844975,
+     6416
+    ],
+    [
+     "Nordgrat erreicht, Umkehr, Zwischenpunkt 2",
+     35.925494,
+     75.8416,
+     6503
+    ],
+    [
+     "Nordgrat erreicht, Umkehr (6730 m)",
+     35.921573,
+     75.839025,
+     6735
+    ]
+   ],
+   "enden": [
+    4945,
+    5305,
+    5880,
+    6143
+   ]
+  },
+  "ROUTE_BAINTHA_BRAKK_SOUTHWEST_SPUR_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Wiese am Zusammenfluss von Uzun-Brakk- und Lukpar-Gletscher",
+     35.90159,
+     75.74867,
+     4557
+    ],
+    [
+     "Gletscherweg 1 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900889,
+     75.749382,
+     4483
+    ],
+    [
+     "Gletscherweg 2 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.899728,
+     75.747598,
+     4455
+    ],
+    [
+     "Gletscherweg 3 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.900212,
+     75.742283,
+     4467
+    ],
+    [
+     "Gletscherweg 4 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.910198,
+     75.731072,
+     4594
+    ],
+    [
+     "Gletscherweg 5 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.9166,
+     75.73091,
+     4683
+    ],
+    [
+     "Gletscherweg 6 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.922036,
+     75.726637,
+     4731
+    ],
+    [
+     "Gletscherweg 7 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.929523,
+     75.725929,
+     4892
+    ],
+    [
+     "Gletscherweg 8 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930239,
+     75.726823,
+     4918
+    ],
+    [
+     "Gletscherweg 9 zu Vorgeschobenes Lager im Becken unter der Süd",
+     35.930387,
+     75.732034,
+     5029
+    ],
+    [
+     "Vorgeschobenes Lager im Becken unter der Südwand (17.000 ft)",
+     35.934949,
+     75.737952,
+     5191
+    ],
+    [
+     "Lager 1, Nische unter einer senkrechten Wand am Südwestsporn",
+     35.940814,
+     75.73637,
+     5646
+    ],
+    [
+     "Lager 2 auf dem Südwestsporn",
+     35.942932,
+     75.736708,
+     5932
+    ],
+    [
+     "Südwestscharte, Zugang 1",
+     35.947274,
+     75.73676,
+     6328
+    ],
+    [
+     "Südwestscharte (West Col, 20.500 ft)",
+     35.9508,
+     75.7376,
+     6401
+    ],
+    [
+     "Ende von: Breite vergletscherte Schulter und Plateau über der Scharte,",
+     35.950647,
+     75.740138,
+     6533
+    ],
+    [
+     "Schulter am Westgrat (22.000 ft)",
+     35.950422,
+     75.743529,
+     6770
+    ],
+    [
+     "Schneehöhle unter dem Westgipfel (rund 500 ft darunter)",
+     35.948926,
+     75.745881,
+     7041
+    ],
+    [
+     "Westgipfel",
+     35.947869,
+     75.748162,
+     7219
+    ],
+    [
+     "Scharte vor dem Gipfelturm",
+     35.947585,
+     75.750377,
+     7146
+    ],
+    [
+     "Gipfel Baintha Brakk I",
+     35.947573,
+     75.752151,
+     7280
+    ]
+   ],
+   "enden": []
+  },
+  "ROUTE_LATOK_I_SOUTH_FACE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager Baintha-Lukpar-Gletscher (15.100 ft)",
+     35.89239,
+     75.795173,
+     4610
+    ],
+    [
+     "Gletscherweg 1 zu Lager I auf dem Gletscher",
+     35.893516,
+     75.802054,
+     4647
+    ],
+    [
+     "Gletscherweg 2 zu Lager I auf dem Gletscher",
+     35.896824,
+     75.806187,
+     4706
+    ],
+    [
+     "Gletscherweg 3 zu Lager I auf dem Gletscher",
+     35.901443,
+     75.816429,
+     4769
+    ],
+    [
+     "Gletscherweg 4 zu Lager I auf dem Gletscher",
+     35.90922,
+     75.826261,
+     4914
+    ],
+    [
+     "Lager I auf dem Gletscher (16.575 ft)",
+     35.91311,
+     75.82739,
+     5031
+    ],
+    [
+     "Lager II, Ausstieg aus dem Couloir auf d, Zugang 1",
+     35.914736,
+     75.829225,
+     5118
+    ],
+    [
+     "Lager II, Ausstieg aus dem Couloir auf d, Zugang 2",
+     35.917471,
+     75.8299,
+     5334
+    ],
+    [
+     "Lager II, Ausstieg aus dem Couloir auf den Pfeiler (19.000 ft)",
+     35.919667,
+     75.827921,
+     5779
+    ],
+    [
+     "Oberes Ende der Fixseile (20.675 ft)",
+     35.92256,
+     75.826732,
+     6291
+    ],
+    [
+     "Biwak über dem Pfeiler (21.325 ft)",
+     35.92366,
+     75.82667,
+     6523
+    ],
+    [
+     "Ostgrat unter dem Gipfel",
+     35.926893,
+     75.826001,
+     6940
+    ],
+    [
+     "Gipfel Latok I",
+     35.927449,
+     75.82379,
+     7145
+    ]
+   ],
+   "enden": []
+  }
+ },
+ "wegpunkte_grund": "Nach dem Höhenmodell, dem Satellitenbild und der Beschreibung neu gesetzt, die Lagen der Recherche waren an groben Höhen geschätzt.",
+ "leichteste_frei_grund": {
+  "Baintha Brakk, Südwestwand": "Die Routen „Südwestsporn und Schneeband in die Südwand (Japaner 1976), Versuch“, „Südwestwand (Japaner 2002), Versuch bis knapp unter den Gipfel“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a013": 5
+ },
+ "offen_punkte": [
+  "Die Zahl 100 % oben zählt die gefüllten Lücken mit. Von der NASA gemessen sind rund 58 % der Fläche, 42 % sind Lücken und mit 30-m-Höhen von Copernicus gefüllt, vor allem die Nordwände von Ogre und Latok. Diese Wände sind dadurch weicher als in echt.",
+  "Der Fuß- und Mittelteil des Südostpfeilers am Latok III (Versuch 2025) ist geschätzt. Das obere Becken liegt nach dem Gelände auf der Nordseite des Kamms, nicht dahinter wie in der Recherche.",
+  "Das Basislager am Choktoi-Gletscher liegt auf dem Eis am südlichen Rand, in echt vermutlich am Nordufer außerhalb der Karte.",
+  "Die Westscharte des Ogre ist im Gelände 6.400 m hoch (Bericht 1977: 6.250 m), die Scharte zwischen Ogre und Ogre II 5.779 m (Bericht: 5.650 m).",
+  "Gestein durchgehend Granit, nur das Felsband der Ogre-Nordwand brüchiger Schiefer. Verlauf des Bands geschätzt."
+ ]
+}

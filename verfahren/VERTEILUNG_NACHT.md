@@ -323,7 +323,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 
 ## Liste M, Karakorum, Kaschmir, Kongur
 
-- [ ] 207.1 Panmah Muztagh, 219 km²
+- [x] 207.1 Panmah Muztagh, 219 km²
 - [ ] 134.2 Hispar Muztagh, Kunyang Chhish, 962 km²
 - [ ] 138.1 Batura Muztagh, 361 km²
 - [ ] 2.3 Masherbrum Mountains, K7, 209 km²
