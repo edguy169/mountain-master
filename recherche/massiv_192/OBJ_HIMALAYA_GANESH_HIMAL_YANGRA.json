@@ -1,0 +1,972 @@
+{
+ "ziel": "OBJ_HIMALAYA_GANESH_HIMAL_YANGRA",
+ "name": "Yangra (Ganesh I)",
+ "hoehe": 7422,
+ "lat": 28.39111,
+ "lon": 85.12889,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1955",
+   "lat": 28.36389,
+   "lon": 85.17128,
+   "z": 4450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 3 1955",
+   "lat": 28.38465,
+   "lon": 85.13776,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1985 Tora Gompa",
+   "lat": 28.40257,
+   "lon": 85.08321,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN185301/1985"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 am Lachang Co 2001",
+   "lat": 28.42973,
+   "lon": 85.15,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200241903"
+  },
+  {
+   "art": "gipfel",
+   "name": "Yangra",
+   "lat": 28.39111,
+   "lon": 85.12889,
+   "z": 7422,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Yangra"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_YANGRA_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südostwand und Südostgrat (Erstbesteigung 1955)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Raymond Lambert, Claude Kogan, Eric Gauchat, 24. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels, Schnee und Eis, kein Grad veröffentlicht",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chilime (4450 m)",
+     "lat": 28.36389,
+     "lon": 85.17139,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5030 m)",
+     "lat": 28.37028,
+     "lon": 85.15083,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.38028,
+     "lon": 85.14472,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6300 m)",
+     "lat": 28.38444,
+     "lon": 85.13806,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yangra",
+     "lat": 28.39111,
+     "lon": 85.12889,
+     "z": 7422,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher",
+     "von_z": 4450,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5030,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+    },
+    {
+     "name": "Firnhänge der Südostwand",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Yangra"
+    },
+    {
+     "name": "Südostwand und Grat zum Gipfel",
+     "von_z": 6300,
+     "bis_z": 7422,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Yangra"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955",
+    "https://en.wikipedia.org/wiki/Yangra",
+    "https://explorersweb.com/forgotten-7000ers-yangra-kangri/",
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal/"
+   ],
+   "offen": "Gauchat stürzte beim Abstieg tödlich. Der AAJ 1956 nennt zusätzlich Gendre auf dem Gipfel. Lage der Lager am Höhenraster geschätzt. Die Geländearten sind aus Wand und Grat abgeleitet.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN155301/1955 (Lager 1955)",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-yangra-kangri/ (Lambert, Südostwand)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-nepal-ganesh-himal/ (AAJ 1956)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Yangra (Erstbesteigung)",
+    "Ganesh Himal Yangra 7422 first ascent 1955 Lambert Kogan; Ganesh IV southeast ridge; west ridge attempts"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_YANGRA_WEST_RIDGE",
+   "name": "Westgrat (Versuche 1953, 1954, 1985 bis etwa 6350 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1953,
+   "erstbegeher": "Neuseeländer unter Athol Roberts (1953), Japaner unter Yaichi Hotta (1954), Koreaner unter Park Ji-Weon (1985)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "VI- (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Tora Gompa (4050 m)",
+     "lat": 28.40278,
+     "lon": 85.08333,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4400 m)",
+     "lat": 28.38222,
+     "lon": 85.07972,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Grat (5100 m)",
+     "lat": 28.38444,
+     "lon": 85.10222,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (5700 m)",
+     "lat": 28.38444,
+     "lon": 85.10778,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1985 (6200 m)",
+     "lat": 28.38611,
+     "lon": 85.11278,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weiter am Westgrat (nie begangen)",
+     "lat": 28.38667,
+     "lon": 85.12111,
+     "z": 6937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yangra",
+     "lat": 28.39111,
+     "lon": 85.12889,
+     "z": 7422,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher Tora Gompa",
+     "von_z": 4050,
+     "bis_z": 4400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN185301/1985"
+    },
+    {
+     "name": "Senkrechter Grat aus Fels und Eis",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN185301/1985"
+    },
+    {
+     "name": "Gratschneide",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN185301/1985"
+    },
+    {
+     "name": "Fels- und Eisaufschwünge",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN185301/1985"
+    },
+    {
+     "name": "Oberer Westgrat (geschätzt)",
+     "von_z": 6200,
+     "bis_z": 6937,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/GAN1"
+    },
+    {
+     "name": "Gipfelaufbau (geschätzt)",
+     "von_z": 6937,
+     "bis_z": 7422,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/GAN1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN185301/1985",
+    "https://himalayan-database.climbing-history.org/peak/GAN1",
+    "https://explorersweb.com/forgotten-7000ers-yangra-kangri/",
+    "https://himalayan-database.climbing-history.org/peak/GAN1/route/W Ridge"
+   ],
+   "offen": "Die Linie folgt den Lagern der Koreaner 1985 (Umkehr bei 6200 m). Die Japaner kamen 1954 bis 6350 m, die Neuseeländer 1953 bis 6100 m. Darüber nie begangen. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN185301/1985 (Westgrat 1985)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN1 (alle Westgratfahrten)",
+    "Yangra Kangri west ridge attempt Ganesh I W ridge expedition"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YANGRA_SE_RIDGE_SW_FACE_2000",
+   "name": "Südostgrat und Südwestwand (2000, bis 7100 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Carles Gonzalez, Primo",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "Eis WI2 (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 (5020 m)",
+     "lat": 28.37028,
+     "lon": 85.15083,
+     "z": 5020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 in der Ostwand (5500 m)",
+     "lat": 28.37472,
+     "lon": 85.14639,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Südostgrat (6200 m)",
+     "lat": 28.38306,
+     "lon": 85.13889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 in der Südwestwand (6600 m)",
+     "lat": 28.38167,
+     "lon": 85.12806,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (7100 m)",
+     "lat": 28.38889,
+     "lon": 85.12833,
+     "z": 7100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ostwand",
+     "von_z": 5020,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN100301/2000"
+    },
+    {
+     "name": "Rinne auf den Südostgrat",
+     "von_z": 5500,
+     "bis_z": 6200,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN100301/2000"
+    },
+    {
+     "name": "Querung in die Südwestwand",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN100301/2000"
+    },
+    {
+     "name": "Südwestwand",
+     "von_z": 6600,
+     "bis_z": 7100,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN100301/2000"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN100301/2000",
+    "https://himalayan-database.climbing-history.org/peak/GAN1"
+   ],
+   "offen": "Lage geschätzt. Umkehr am 25. Oktober wegen Sturm, Lawinengefahr und einem Meter Neuschnee.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN100301/2000 (2000)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/GAN1 (Expeditionsliste)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YANGRA_NE_SPUR_2001",
+   "name": "Nordostsporn und Ostgrat von Tibet (2001, bis 6900 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Japaner unter Kinichi Yamamori, 26. Oktober",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am See Lachang Co (4400 m)",
+     "lat": 28.42944,
+     "lon": 85.15,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 unter der Felswand (5350 m)",
+     "lat": 28.41333,
+     "lon": 85.15028,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf einem Plateau (6000 m)",
+     "lat": 28.40472,
+     "lon": 85.15028,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 unter dem Ostgrat (6860 m)",
+     "lat": 28.39472,
+     "lon": 85.14389,
+     "z": 6860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (6900 m)",
+     "lat": 28.39417,
+     "lon": 85.13806,
+     "z": 6900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Firnwand",
+     "von_z": 4400,
+     "bis_z": 5350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200241903"
+    },
+    {
+     "name": "Felslängen, dünner Schneegrat und Eisbruch",
+     "von_z": 5350,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200241903"
+    },
+    {
+     "name": "Große Firnwand zum Ostgrat",
+     "von_z": 6000,
+     "bis_z": 6860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200241903"
+    },
+    {
+     "name": "Ostgrat mit Stufen und Spalten",
+     "von_z": 6860,
+     "bis_z": 6900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200241903"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200241903",
+    "https://himalayan-database.climbing-history.org/expedition/GAN101301/2001"
+   ],
+   "offen": "Umkehr, weil Seile und Haken aufgebraucht waren. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200241903 (2001)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN101301/2001 (2001)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YANGRA_NW_RIDGE_2012",
+   "name": "Westseite und Nordwestgrat (2012, bis 5700 m)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": "Expedition unter Phil Crampton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4000 m)",
+     "lat": 28.405,
+     "lon": 85.08194,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Nordwestgrat (5000 m)",
+     "lat": 28.39833,
+     "lon": 85.10306,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (5700 m)",
+     "lat": 28.39556,
+     "lon": 85.11361,
+     "z": 5700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf den Grat",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN112301/2012"
+    },
+    {
+     "name": "Spaltiger Nordwestgrat",
+     "von_z": 5000,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN112301/2012"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN112301/2012"
+   ],
+   "offen": "Vorher wurde die Westwand versucht (lawinengefährdete Rinne) und der Südwestgrat angesehen (hängende Eistürme). Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN112301/2012 (2012)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_YANGRA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostseite (Route von 1955)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Siehe Route von 1955",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Chilime (4450 m)",
+     "lat": 28.36389,
+     "lon": 85.17139,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (5030 m)",
+     "lat": 28.37028,
+     "lon": 85.15083,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5700 m)",
+     "lat": 28.38028,
+     "lon": 85.14472,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6300 m)",
+     "lat": 28.38444,
+     "lon": 85.13806,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yangra",
+     "lat": 28.39111,
+     "lon": 85.12889,
+     "z": 7422,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher",
+     "von_z": 4450,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5030,
+     "bis_z": 5700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+    },
+    {
+     "name": "Firnhänge der Südostwand",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Yangra"
+    },
+    {
+     "name": "Südostwand und Grat zum Gipfel",
+     "von_z": 6300,
+     "bis_z": 7422,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Yangra"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955",
+    "https://explorersweb.com/forgotten-7000ers-yangra-kangri/"
+   ],
+   "offen": "Seit 1955 wurde der Hauptgipfel nach den gelesenen Quellen nicht wieder sicher erreicht, die Route von 1955 ist darum die einzige begangene.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-yangra-kangri/ (Besteigungen seit 1955)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_YANGRA_SOUTHEAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_YANGRA_ABSTIEG",
+   "name": "Abstieg über Südostwand und Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Lambert und Kogan 1955",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager",
+     "lat": 28.36389,
+     "lon": 85.17139,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1",
+     "lat": 28.37028,
+     "lon": 85.15083,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 28.38028,
+     "lon": 85.14472,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 28.38444,
+     "lon": 85.13806,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Yangra",
+     "lat": 28.39111,
+     "lon": 85.12889,
+     "z": 7422,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Gletscher hinaus",
+     "von_z": 4450,
+     "bis_z": 5030,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+    },
+    {
+     "name": "Gletscher und Firnhänge absteigen",
+     "von_z": 5030,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+    },
+    {
+     "name": "Gipfelwand abklettern und abseilen (geschätzt)",
+     "von_z": 6300,
+     "bis_z": 7422,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955",
+     "abseilen": true,
+     "hoehe_m": 600
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/GAN155301/1955"
+   ],
+   "offen": "Weg wie im Aufstieg, Einzelheiten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/GAN155301/1955 (Lager)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
