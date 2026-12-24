@@ -1,0 +1,2487 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE",
+ "name": "Siula Grande",
+ "hoehe": 6344,
+ "lat": -10.29349,
+ "lon": -76.89228,
+ "gestein": [
+  {
+   "was": "Ostwand und Ostpfeiler",
+   "gestein": "Kalkstein",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216505.pdf"
+  },
+  {
+   "was": "Westwand",
+   "gestein": "unter Eis, Gestein nicht belegt",
+   "fest": "brüchig",
+   "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Siula Grande",
+   "lat": -10.29349,
+   "lon": -76.89228,
+   "z": 6344,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zum Yerupajá",
+   "lat": -10.2815,
+   "lon": -76.899,
+   "z": 5539,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+  },
+  {
+   "art": "markant",
+   "name": "Ostpfeiler",
+   "lat": -10.297,
+   "lon": -76.8885,
+   "z": 5829,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SIULA_GRANDE_NORTH_RIDGE_ORIGINAL_ROUTE",
+   "name": "Nordgrat (Erstbesteigung 1936)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Arnold Awerzger, Erwin Schneider",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "steiles Eis und Wächtengrat",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Osten",
+     "lat": -10.275,
+     "lon": -76.884,
+     "z": 5017,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -10.278,
+     "lon": -76.89,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Yerupajá",
+     "lat": -10.2815,
+     "lon": -76.899,
+     "z": 5539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": -10.2835,
+     "lon": -76.898,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": -10.285,
+     "lon": -76.896,
+     "z": 5747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächtengrat",
+     "lat": -10.2865,
+     "lon": -76.8945,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -10.2905,
+     "lon": -76.8928,
+     "z": 6177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5017,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Firn und Eiswand zur Scharte",
+     "von_z": 5306,
+     "bis_z": 5539,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Breiter unterer Grat",
+     "von_z": 5539,
+     "bis_z": 5590,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Erste Riesenwächte, Ausweichen in die Ostwand",
+     "von_z": 5590,
+     "bis_z": 5747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Felsstufe und überhängender Schneehang",
+     "von_z": 5747,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Verwächteter Grat mit Steilaufschwung",
+     "von_z": 5900,
+     "bis_z": 6177,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Sanfter Gipfelgrat",
+     "von_z": 6177,
+     "bis_z": 6344,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Siula Grande 1936 Schneider Awerzger north ridge first ascent col Yerupaja route description",
+    "Seite geöffnet https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf Erstbesteigung 1936 Nordgrat",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196732200 north ridge 1966",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Siula_Grande North Ridge"
+   ],
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf",
+    "https://publications.americanalpineclub.org/articles/12196732200",
+    "https://en.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Belegt sind 1936, Lager in der Scharte bei rund 5500 m und ein langer, stark verwächteter Grat (Beschreibung von 1936 und von 1966). Einzelhöhen und Wegpunkte geschätzt. Anmarsch in den Quellen aus Richtung Carhuacocha."
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_WEST_FACE_SIMPSON_YATES_ROUTE",
+   "name": "Westwand, Simpson-Yates",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Joe Simpson, Simon Yates",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher",
+     "lat": -10.294,
+     "lon": -76.901,
+     "z": 5294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": -10.294,
+     "lon": -76.897,
+     "z": 5388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld unter dem Pfeiler",
+     "lat": -10.2938,
+     "lon": -76.8955,
+     "z": 5728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diagonale Rampe",
+     "lat": -10.2937,
+     "lon": -76.8945,
+     "z": 6012,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak",
+     "lat": -10.2934,
+     "lon": -76.8932,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5294,
+     "bis_z": 5388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+    },
+    {
+     "name": "Steiles Eisfeld, Kaskaden und sehr steile Rinne",
+     "von_z": 5388,
+     "bis_z": 5728,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+    },
+    {
+     "name": "Rampe durch den Pfeiler",
+     "von_z": 5728,
+     "bis_z": 6012,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+    },
+    {
+     "name": "Pulverschnee-Rippen zum Gipfel",
+     "von_z": 6012,
+     "bis_z": 6344,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Simpson Yates 1985 west face Siula Grande route description rock band gully exit cornice 6344 AAJ",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf Simpson Yates west face 1985",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Siula_Grande Westwand 1985"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf",
+    "https://de.wikipedia.org/wiki/Siula_Grande",
+    "https://americanalpineclub.org/publications/aaj/necrology/"
+   ],
+   "offen": "Verlauf und Grad (ED+, 1250 m Wand, Juni 1985, Biwaks bei 5500 und 6200 m) belegt. Abstieg über den Nordgrat. Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_WEST_FACE_AVOIDING_THE_TOUCH",
+   "name": "Westwand, Avoiding the Touch",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1999,
+   "erstbegeher": "Carlos Buhler, Mark Price",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher",
+     "lat": -10.294,
+     "lon": -76.901,
+     "z": 5294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": -10.294,
+     "lon": -76.897,
+     "z": 5388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfeld unter dem Pfeiler",
+     "lat": -10.2938,
+     "lon": -76.8955,
+     "z": 5728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne links oben",
+     "lat": -10.2925,
+     "lon": -76.894,
+     "z": 6119,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5294,
+     "bis_z": 5388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/necrology/"
+    },
+    {
+     "name": "Untere Wand wie Simpson-Yates",
+     "von_z": 5388,
+     "bis_z": 5728,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/necrology/"
+    },
+    {
+     "name": "Steile Eisrinne links hinauf",
+     "von_z": 5728,
+     "bis_z": 6119,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/necrology/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 6119,
+     "bis_z": 6344,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/necrology/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Siula Grande 2001 west face \"Southern Discomfort\" Noches de Juerga Avoiding the Touch Price Buhler AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/necrology/ Avoiding the Touch",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Siula_Grande Avoiding the Touch 1999",
+    "Simpson Yates 1985 west face Siula Grande route description rock band gully exit cornice 6344 AAJ"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/necrology/",
+    "https://de.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Verlauf und Grad (WI4, rund 1000 m, 24 Längen, 16. Juni 1999) belegt. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_WEST_FACE_NOCHES_DE_JUERGA",
+   "name": "Westwand, Noches de Juerga",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2001,
+   "erstbegeher": "Matic Jošt, Viktor Mlinar, Tomaž Žerovnik, Aritza Monasterio",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED Schottisch VI",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zelt unter der Wand",
+     "lat": -10.289,
+     "lon": -76.899,
+     "z": 5369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepilz-Biwak",
+     "lat": -10.2905,
+     "lon": -76.896,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Eis und Mixedzone",
+     "lat": -10.2915,
+     "lon": -76.8945,
+     "z": 6015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg 50 m unter dem Gipfel",
+     "lat": -10.2917,
+     "lon": -76.8929,
+     "z": 6294,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5369,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/siula-grande-noches-de-juerga/"
+    },
+    {
+     "name": "Steiles Eis und Mixed",
+     "von_z": 5800,
+     "bis_z": 6015,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/siula-grande-noches-de-juerga/"
+    },
+    {
+     "name": "Schneerinnen zum Grat",
+     "von_z": 6015,
+     "bis_z": 6294,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/siula-grande-noches-de-juerga/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Siula Grande 2001 west face \"Southern Discomfort\" Noches de Juerga Avoiding the Touch Price Buhler AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/siula-grande-noches-de-juerga/ Noches de Juerga",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Siula_Grande Noches de Juerga",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/siula-grande-noches-de-juerga/",
+    "https://de.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Verlauf und Grad (ED, 65 bis 90°, 27 Längen, 1000 m, 14. bis 17. Juli 2001) belegt. Endet am Grat, etwa 50 m unter und 200 m neben dem Gipfel. Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_EAST_PILLAR_SOUTHEAST_RIDGE_LE_BRUIT_DES_GLA_ONS",
+   "name": "Ostpfeiler und Südostgrat, Le Bruit des Glaçons",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": "Max Bonniot, Didier Jourdain",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED 6c WI5",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Ostpfeiler",
+     "lat": -10.2975,
+     "lon": -76.88,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostpfeilers",
+     "lat": -10.298,
+     "lon": -76.884,
+     "z": 5423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak im Pfeiler",
+     "lat": -10.2978,
+     "lon": -76.887,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": -10.297,
+     "lon": -76.8885,
+     "z": 5829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": -10.2965,
+     "lon": -76.89,
+     "z": 5932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Schneepilz",
+     "lat": -10.295,
+     "lon": -76.891,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 5150,
+     "bis_z": 5423,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+    },
+    {
+     "name": "Steiler Kalk und zwei Eislängen",
+     "von_z": 5423,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+    },
+    {
+     "name": "Platten und Risse im Pfeiler bis 6c",
+     "von_z": 5600,
+     "bis_z": 5829,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+    },
+    {
+     "name": "Scharte und Übergang zum Grat",
+     "von_z": 5829,
+     "bis_z": 5932,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+    },
+    {
+     "name": "Verwächteter Südostgrat",
+     "von_z": 5932,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+    },
+    {
+     "name": "Schneepilze zum Gipfel",
+     "von_z": 6200,
+     "bis_z": 6344,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214083.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214083.pdf Le Bruit des Glaçons",
+    "Le Bruit des Glaçons Siula Grande 2016 Bonniot Jourdain east pillar",
+    "Siula Grande \"Valore Alpino\" 2022 Della Bordella east face pillar route"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214083.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/siula-grande-virgin-east-face-climbed-by-max-bonniot-and-didier-jourdain.html",
+    "https://explorersweb.com/young-alpinists-open-new-routes-in-the-peruvian-andes/"
+   ],
+   "offen": "Verlauf und Grad (ED, 6c WI5, 1400 m, August 2016) belegt. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_EAST_PILLAR_VALORE_ALPINO",
+   "name": "Ostpfeiler, Valore Alpino",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2022,
+   "erstbegeher": "Matteo Della Bordella, Marco Majori",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6c, Mixed",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Ostpfeiler",
+     "lat": -10.2975,
+     "lon": -76.88,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß rechts von Le Bruit",
+     "lat": -10.2968,
+     "lon": -76.884,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": -10.2968,
+     "lon": -76.8865,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": -10.297,
+     "lon": -76.8885,
+     "z": 5829,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixed links oben",
+     "lat": -10.2945,
+     "lon": -76.8905,
+     "z": 6170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 5150,
+     "bis_z": 5420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-climb-siula-grande-peru-matteo-della-bordella-marco-majori.html"
+    },
+    {
+     "name": "500 m Felspfeiler bis 6c",
+     "von_z": 5420,
+     "bis_z": 5829,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-climb-siula-grande-peru-matteo-della-bordella-marco-majori.html"
+    },
+    {
+     "name": "Mixed links hinauf",
+     "von_z": 5829,
+     "bis_z": 6170,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-climb-siula-grande-peru-matteo-della-bordella-marco-majori.html"
+    },
+    {
+     "name": "Schneegelände zum Gipfel",
+     "von_z": 6170,
+     "bis_z": 6344,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/new-climb-siula-grande-peru-matteo-della-bordella-marco-majori.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Siula Grande \"Valore Alpino\" 2022 Della Bordella east face pillar route",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/new-climb-siula-grande-peru-matteo-della-bordella-marco-majori.html Valore Alpino",
+    "Valore Alpino Siula Grande 6c pillar Majori summit 24 July 2022",
+    "Siula Grande Ya Pe' Cholo hermanos Pou nueva vía pared este 2023",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash"
+   ],
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/new-climb-siula-grande-peru-matteo-della-bordella-marco-majori.html",
+    "https://explorersweb.com/italian-route-on-siula-grande/"
+   ],
+   "offen": "Verlauf und Grad (bis 6c, 20. bis 24. Juli 2022) belegt, Gipfel erreicht. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_EAST_FACE_NIMA_DE_CORALL",
+   "name": "Ostwand, Ànima de Corall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2022,
+   "erstbegeher": "Bru Busom, Marc Toralles",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b A3 AI5 M6",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 9,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kleiner Hängegletscher",
+     "lat": -10.2935,
+     "lon": -76.88,
+     "z": 5053,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -10.2935,
+     "lon": -76.884,
+     "z": 5325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidungen",
+     "lat": -10.2935,
+     "lon": -76.887,
+     "z": 5748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhlenbiwak",
+     "lat": -10.2935,
+     "lon": -76.889,
+     "z": 5992,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serakgürtel",
+     "lat": -10.2935,
+     "lon": -76.8905,
+     "z": 6170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Gletscher",
+     "von_z": 5053,
+     "bis_z": 5325,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216505.pdf"
+    },
+    {
+     "name": "Risse, Dach und Verschneidungen bis 7b",
+     "von_z": 5325,
+     "bis_z": 5748,
+     "baustein": "Verschneidung",
+     "fels": 9,
+     "eis": 3,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216505.pdf"
+    },
+    {
+     "name": "Platte, Rinne und Schulterriss, A3",
+     "von_z": 5748,
+     "bis_z": 5992,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216505.pdf"
+    },
+    {
+     "name": "Schneeschneiden und morsche Stufen, M6",
+     "von_z": 5992,
+     "bis_z": 6170,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216505.pdf"
+    },
+    {
+     "name": "Serakgürtel und Schneepilze",
+     "von_z": 6170,
+     "bis_z": 6344,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216505.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216505.pdf Ànima de Corall",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Siula_Grande Ànima de corall 2022",
+    "Siula Grande \"Valore Alpino\" 2022 Della Bordella east face pillar route",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216505.pdf",
+    "https://de.wikipedia.org/wiki/Siula_Grande",
+    "https://explorersweb.com/?p=63716"
+   ],
+   "offen": "Verlauf und Grad (7b A3 AI5 M6, 1100 m, 11. bis 16. Juli 2022) belegt. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_SIULA_GRANDE_NORTHEAST_FACE_LOS_R_PIDOS",
+   "name": "Nordostwand, Los Rápidos",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Marjan Kovač, Pavle Kozjek, Aritza Monasterio",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordostwand",
+     "lat": -10.285,
+     "lon": -76.888,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wandmitte",
+     "lat": -10.2885,
+     "lon": -76.89,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandmitte",
+     "lat": -10.2915,
+     "lon": -76.8912,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serakausstieg",
+     "lat": -10.2928,
+     "lon": -76.8918,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mitte der breiten Wand",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58036"
+    },
+    {
+     "name": "Wandmitte um die Felsriegel",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58036"
+    },
+    {
+     "name": "150 m durch überhängende Seraks",
+     "von_z": 6200,
+     "bis_z": 6344,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58036"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Kozjek Kovač 2002 Siula Grande \"Los Rapidos\" northeast face new route",
+    "Seite geöffnet https://alpinist.com/?p=58036 Los Rapidos",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Siula_Grande Los Rapidos 2002",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=58036",
+    "https://de.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Verlauf und Grad (ED, 1000 m, 3. Juli 2002) belegt, Beginn bei etwa 5300 m. Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_FULTON_FLAVELLE",
+   "name": "Westseite und Nordgrat (Fulton, Flavelle)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": "David Fish Fulton, Scott Flavelle",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher",
+     "lat": -10.294,
+     "lon": -76.901,
+     "z": 5294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": -10.294,
+     "lon": -76.897,
+     "z": 5388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausweichen nach links",
+     "lat": -10.289,
+     "lon": -76.897,
+     "z": 5685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": -10.2865,
+     "lon": -76.8945,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -10.2905,
+     "lon": -76.8928,
+     "z": 6177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5294,
+     "bis_z": 5388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+    },
+    {
+     "name": "Westflanke zum Nordgrat",
+     "von_z": 5388,
+     "bis_z": 5900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+    },
+    {
+     "name": "Nordgrat unter Wächten",
+     "von_z": 5900,
+     "bis_z": 6177,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6177,
+     "bis_z": 6344,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Fulton Flavelle 1983 Siula Grande west face north ridge alpine style",
+    "Siula Grande 1936 Schneider Awerzger north ridge first ascent col Yerupaja route description",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Siula_Grande West Face to North ridge 1983",
+    "Siula Grande 1983 Flavelle new route west face rockfall north ridge two bivouacs"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Nur ein Satz belegt: 1983 nach Rückzug aus der direkten Westwand wegen Steinschlags über den Nordgrat, zwei Biwaks. Verlauf, Höhen und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_SSE_SPORN_1981",
+   "name": "Südsüdostsporn (Schaffter)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Stéphane Schaffter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Südosten",
+     "lat": -10.301,
+     "lon": -76.884,
+     "z": 5357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns",
+     "lat": -10.2995,
+     "lon": -76.886,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spornmitte",
+     "lat": -10.298,
+     "lon": -76.889,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Sporn",
+     "lat": -10.2958,
+     "lon": -76.8903,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Sporn",
+     "von_z": 5357,
+     "bis_z": 5500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-peruvian-eiger-yerupaja-chicos-east-face/"
+    },
+    {
+     "name": "Sporn",
+     "von_z": 5500,
+     "bis_z": 6050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-peruvian-eiger-yerupaja-chicos-east-face/"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 6050,
+     "bis_z": 6344,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/a-peruvian-eiger-yerupaja-chicos-east-face/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Schaffter 1981 Siula Grande arête sud-sud-est première ascension",
+    "Siula Grande south-southeast spur first ascent 1980s new route AAJ",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/a-peruvian-eiger-yerupaja-chicos-east-face/ south-southeast spur 1981",
+    "Stéphane Schaffter Siula Grande 1981 first ascent south-southeast spur",
+    "Cordillera Huayhuash 1981 Swiss Siula Grande spur"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/a-peruvian-eiger-yerupaja-chicos-east-face/"
+   ],
+   "offen": "Belegt ist nur, dass Schaffter 1981 den Südsüdostsporn erstmals beging. Begleiter, Verlauf und Grad fehlen, alles geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_PERUANA_SUPREME",
+   "name": "Südsüdostwand, Peruana Supreme",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Nathan Heald, Arttu Pylkkanen, Benjamin Billet, Luis Crispin, Thomas Schilter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD AI4",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kessel unter der Südwand",
+     "lat": -10.302,
+     "lon": -76.887,
+     "z": 5462,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe",
+     "lat": -10.2995,
+     "lon": -76.889,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rampe",
+     "lat": -10.298,
+     "lon": -76.8905,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südostgrat",
+     "lat": -10.2955,
+     "lon": -76.8915,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rampe",
+     "von_z": 5462,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215442.pdf"
+    },
+    {
+     "name": "800 m Rampe mit 60 bis 70°",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215442.pdf"
+    },
+    {
+     "name": "Spalte, 100 m Eisstufe und Gipfelgrat",
+     "von_z": 6200,
+     "bis_z": 6344,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215442.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215442.pdf Peruana Supreme",
+    "Siula Grande south-southeast spur first ascent 1980s new route AAJ",
+    "Peruana Supreme Siula Grande 2019 Heald south face",
+    "planetmountain Peruana Supreme SSE face TD AI4"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215442.pdf",
+    "https://www.planetmountain.com/en/news/alpinism/peruana-supreme-up-sse-face-siula-grande-peru.html"
+   ],
+   "offen": "Verlauf und Grad (TD AI4, 1000 m, Juni 2019) belegt. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_SOUTHERN_DISCOMFORT",
+   "name": "Südwand, Southern Discomfort (bis zum Grat)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Jeremy Frimer, Jay Burbee, Michel van der Spek",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED-",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hochlager im Südkessel",
+     "lat": -10.3015,
+     "lon": -76.889,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serakband",
+     "lat": -10.2995,
+     "lon": -76.8905,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbiwak",
+     "lat": -10.298,
+     "lon": -76.8915,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Südostgrat",
+     "lat": -10.2955,
+     "lon": -76.892,
+     "z": 6250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier Längen Blankeis",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-siula-grande-south-face-southern-discomfort-other-peaks/"
+    },
+    {
+     "name": "Eiswülste bis 80°",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-siula-grande-south-face-southern-discomfort-other-peaks/"
+    },
+    {
+     "name": "Querung durch sieben Zuckerschneerippen",
+     "von_z": 6000,
+     "bis_z": 6250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-siula-grande-south-face-southern-discomfort-other-peaks/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-siula-grande-south-face-southern-discomfort-other-peaks/ Southern Discomfort",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201215442.pdf Southern Discomfort 2001",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Siula_Grande Southern Discomfort south face",
+    "Siula Grande 2001 west face \"Southern Discomfort\" Noches de Juerga Avoiding the Touch Price Buhler AAJ"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-huayhuash-siula-grande-south-face-southern-discomfort-other-peaks/",
+    "https://en.wikipedia.org/wiki/Siula_Grande",
+    "https://publications.americanalpineclub.org/articles/13201215442.pdf"
+   ],
+   "offen": "Verlauf und Grad (ED-, 650 m, Juli) belegt, Umkehr auf 6250 m am Ostgrat ohne Gipfel. Die Quellen nennen 2001, ein Abruf nannte 2002."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_MAMMUT_TRACKS",
+   "name": "Westwand, Mammut Tracks (Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "Rogier van Rijn, Eva Oomen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED 90°",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher nordwestlich",
+     "lat": -10.2875,
+     "lon": -76.8985,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand links der drei Linien",
+     "lat": -10.2885,
+     "lon": -76.8962,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr kurz unter dem Gipfelgrat",
+     "lat": -10.2898,
+     "lon": -76.894,
+     "z": 6100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5400,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200331001/South-America-Peru-Cordillera-Huayhuash-Siula-Grande-West-Face-Nearly-to-Summit-Ridge"
+    },
+    {
+     "name": "Eis bis über 90°",
+     "von_z": 5750,
+     "bis_z": 6100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200331001/South-America-Peru-Cordillera-Huayhuash-Siula-Grande-West-Face-Nearly-to-Summit-Ridge"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Siula_Grande Mammut Tracks west face",
+    "Siula Grande 2001 west face \"Southern Discomfort\" Noches de Juerga Avoiding the Touch Price Buhler AAJ",
+    "Siula Grande Mammut Tracks van Rijn Oomen 2002 west face attempt",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash",
+    "Simpson Yates 1985 west face Siula Grande route description rock band gully exit cornice 6344 AAJ"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200331001/South-America-Peru-Cordillera-Huayhuash-Siula-Grande-West-Face-Nearly-to-Summit-Ridge",
+    "https://en.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Belegt sind ED, bis 90°, 800 m Kletterei links der anderen Linien, Umkehr fast am Gipfelgrat. Lage und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_VIA_GAMMA",
+   "name": "Ostpfeiler, Via Gamma (Traversar la Trucha)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2026,
+   "erstbegeher": "Mattia Sandionigi, Pietro Saggiante, Sandro Maranetto",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b AI5",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 9,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Ostpfeiler",
+     "lat": -10.2975,
+     "lon": -76.88,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß links im Pfeiler",
+     "lat": -10.2992,
+     "lon": -76.884,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kalkplatten",
+     "lat": -10.2988,
+     "lon": -76.886,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel des Ostpfeilers",
+     "lat": -10.2978,
+     "lon": -76.887,
+     "z": 5679,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 5150,
+     "bis_z": 5420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/en/?p=70928"
+    },
+    {
+     "name": "Risse und Kalkplatten bis 7b",
+     "von_z": 5420,
+     "bis_z": 5520,
+     "baustein": "Riss",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/en/?p=70928"
+    },
+    {
+     "name": "Eisrinnen AI5 und Fels",
+     "von_z": 5520,
+     "bis_z": 5679,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/en/?p=70928"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.lacrux.com/en/?p=70928 Gamma route east pillar",
+    "Seite geöffnet https://explorersweb.com/young-alpinists-open-new-routes-in-the-peruvian-andes/ east buttress Italian route",
+    "Siula Grande Ya Pe' Cholo hermanos Pou nueva vía pared este 2023",
+    "Siula Grande Via Gamma Sandionigi Saggiante Maranetto 2026"
+   ],
+   "quellen": [
+    "https://www.lacrux.com/en/?p=70928",
+    "https://explorersweb.com/young-alpinists-open-new-routes-in-the-peruvian-andes/"
+   ],
+   "offen": "Verlauf und Grad (über 700 m, 7b, AI5, Juli 2026) belegt, endet auf dem Ostpfeiler ohne Hauptgipfel. Höhen und Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ATTEMPT_SIULA_GRANDE_1983_019",
+   "name": "Versuch 1983, direkte Westwand",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "David Fish Fulton, Scott Flavelle",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher",
+     "lat": -10.294,
+     "lon": -76.901,
+     "z": 5294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": -10.294,
+     "lon": -76.897,
+     "z": 5388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr im Eisfeld wegen Steinschlag",
+     "lat": -10.2939,
+     "lon": -76.896,
+     "z": 5650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5294,
+     "bis_z": 5388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+    },
+    {
+     "name": "Untere direkte Westwand",
+     "von_z": 5388,
+     "bis_z": 5650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Siula_Grande"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Fulton Flavelle 1983 Siula Grande west face north ridge alpine style",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Siula_Grande retreat direct West face 1983",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash",
+    "Simpson Yates 1985 west face Siula Grande route description rock band gully exit cornice 6344 AAJ",
+    "Siula Grande 1983 Flavelle direct west face retreat rockfall"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Belegt ist nur der Rückzug aus der direkten Westwand wegen Steinschlags. Höhe der Umkehr und Verlauf geschätzt."
+  },
+  {
+   "id": "ATTEMPT_SIULA_GRANDE_1985_020",
+   "name": "Erster Versuch 1985, Westwand",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Joe Simpson, Simon Yates",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Westlicher Gletscher",
+     "lat": -10.294,
+     "lon": -76.901,
+     "z": 5294,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Westwand",
+     "lat": -10.294,
+     "lon": -76.897,
+     "z": 5388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr am Fuß der Wand nach Lawinen",
+     "lat": -10.29385,
+     "lon": -76.8965,
+     "z": 5500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 5294,
+     "bis_z": 5388,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+    },
+    {
+     "name": "Unterstes Eisfeld",
+     "von_z": 5388,
+     "bis_z": 5500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Simpson Yates 1985 west face Siula Grande route description rock band gully exit cornice 6344 AAJ",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf first attempt 30 May 1985 avalanches",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash",
+    "Siula Grande 1936 Schneider Awerzger north ridge first ascent col Yerupaja route description",
+    "Porchester Andean Expedition 1985 first attempt west face retreat avalanches"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-85-12.pdf"
+   ],
+   "offen": "Belegt sind ein erster Anlauf im Mai 1985 und der Rückzug nach Lawinen. Höhe der Umkehr geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Arnold Awerzger, Erwin Schneider",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "steiles Eis",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Osten",
+     "lat": -10.275,
+     "lon": -76.884,
+     "z": 5017,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -10.278,
+     "lon": -76.89,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Yerupajá",
+     "lat": -10.2815,
+     "lon": -76.899,
+     "z": 5539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": -10.2835,
+     "lon": -76.898,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": -10.285,
+     "lon": -76.896,
+     "z": 5747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächtengrat",
+     "lat": -10.2865,
+     "lon": -76.8945,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -10.2905,
+     "lon": -76.8928,
+     "z": 6177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5017,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Firn und Eiswand zur Scharte",
+     "von_z": 5306,
+     "bis_z": 5539,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Breiter unterer Grat",
+     "von_z": 5539,
+     "bis_z": 5590,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Erste Riesenwächte, Ausweichen in die Ostwand",
+     "von_z": 5590,
+     "bis_z": 5747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Felsstufe und überhängender Schneehang",
+     "von_z": 5747,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Verwächteter Grat mit Steilaufschwung",
+     "von_z": 5900,
+     "bis_z": 6177,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Sanfter Gipfelgrat",
+     "von_z": 6177,
+     "bis_z": 6344,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196732200 north ridge",
+    "Seite geöffnet https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf Abstieg Nordgrat",
+    "Siula Grande all routes history first ascent 1936 west face Siula Grande routes Huayhuash"
+   ],
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf",
+    "https://publications.americanalpineclub.org/articles/12196732200",
+    "https://en.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Belegt sind 1936, Lager in der Scharte bei rund 5500 m und ein langer, stark verwächteter Grat (Beschreibung von 1936 und von 1966). Einzelhöhen und Wegpunkte geschätzt. Anmarsch in den Quellen aus Richtung Carhuacocha. Heute seilen viele über die Westwand ab, weil der Grat sehr verwächtet ist.",
+   "gleich_wie": "ROUTE_SIULA_GRANDE_NORTH_RIDGE_ORIGINAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_ABSTIEG",
+   "name": "Abstieg über den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Arnold Awerzger, Erwin Schneider",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "steiles Eis",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Osten",
+     "lat": -10.275,
+     "lon": -76.884,
+     "z": 5017,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbecken",
+     "lat": -10.278,
+     "lon": -76.89,
+     "z": 5306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Yerupajá",
+     "lat": -10.2815,
+     "lon": -76.899,
+     "z": 5539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": -10.2835,
+     "lon": -76.898,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe",
+     "lat": -10.285,
+     "lon": -76.896,
+     "z": 5747,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wächtengrat",
+     "lat": -10.2865,
+     "lon": -76.8945,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -10.2905,
+     "lon": -76.8928,
+     "z": 6177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Siula Grande",
+     "lat": -10.29349,
+     "lon": -76.89228,
+     "z": 6344,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5017,
+     "bis_z": 5306,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Firn und Eiswand zur Scharte",
+     "von_z": 5306,
+     "bis_z": 5539,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf"
+    },
+    {
+     "name": "Breiter unterer Grat",
+     "von_z": 5539,
+     "bis_z": 5590,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Erste Riesenwächte, Ausweichen in die Ostwand",
+     "von_z": 5590,
+     "bis_z": 5747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Felsstufe und überhängender Schneehang",
+     "von_z": 5747,
+     "bis_z": 5900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Verwächteter Grat mit Steilaufschwung",
+     "von_z": 5900,
+     "bis_z": 6177,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    },
+    {
+     "name": "Sanfter Gipfelgrat",
+     "von_z": 6177,
+     "bis_z": 6344,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196732200"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196732200 north ridge",
+    "Seite geöffnet https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf Abstieg Nordgrat",
+    "Siula Grande 1936 Schneider Awerzger north ridge first ascent col Yerupaja route description"
+   ],
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webopac/01_Alpenvereins-Publikationen/08_diverse_Publikationen/Sonstiges/Aufsaetze/Kinzl.SchneiderDieKordillerevonHuahayashAV_Jahrbuch_068.1937-web.pdf",
+    "https://publications.americanalpineclub.org/articles/12196732200",
+    "https://en.wikipedia.org/wiki/Siula_Grande"
+   ],
+   "offen": "Belegt sind 1936, Lager in der Scharte bei rund 5500 m und ein langer, stark verwächteter Grat (Beschreibung von 1936 und von 1966). Einzelhöhen und Wegpunkte geschätzt. Anmarsch in den Quellen aus Richtung Carhuacocha. Heute seilen viele über die Westwand ab, weil der Grat sehr verwächtet ist.",
+   "gleich_wie": "ROUTE_SIULA_GRANDE_NORTH_RIDGE_ORIGINAL_ROUTE"
+  }
+ ]
+}
