@@ -52,7 +52,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 14.1 Wetterstein und Karwendel (9 Ziele, 41 Einträge)
 
-- [ ] Birkkarspitze (2749 m), 0, `recherche/massiv_17/NEU_Karwendel_Birkkarspitze.json`
+- [x] Birkkarspitze (2749 m), 0, `recherche/massiv_17/NEU_Karwendel_Birkkarspitze.json`
 - [ ] Grubenkarspitze (2663 m), 0, `recherche/massiv_17/NEU_Karwendel_Grubenkarspitze.json`
 - [ ] Lamsenspitze (2508 m), 0, `recherche/massiv_17/NEU_Karwendel_Lamsenspitze.json`
 - [ ] Schüsselkarspitze (2553 m), 15, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_SCHUSSELKARSPITZE.json`
