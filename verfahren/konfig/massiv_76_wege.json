@@ -1,0 +1,2465 @@
+{
+"text": "Lage der Wegpunkte je Route und der Orte, am Laserscan (1 m), an der Landkarte (OpenStreetMap) und an Beschreibungen gesetzt. ende_punkt: Nummer des Wegpunkts, an dem der Abschnitt endet. Die Recherche selbst bleibt, wie sie ist.",
+"routen": {
+"ROUTE_LONGS_PEAK_KEYHOLE_ROUTE": {
+"wegpunkte": [
+{
+"name": "Boulder Field",
+"lat": 40.263585,
+"lon": -105.615541,
+"z": 3881,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.263305,
+"lon": -105.615821,
+"z": 3883,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.262496,
+"lon": -105.617119,
+"z": 3911,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.261552,
+"lon": -105.618392,
+"z": 3932,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.261105,
+"lon": -105.61947,
+"z": 3959,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.260331,
+"lon": -105.620992,
+"z": 4016,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Keyhole",
+"lat": 40.260232,
+"lon": -105.620979,
+"z": 4022,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.259871,
+"lon": -105.620988,
+"z": 4028,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.259135,
+"lon": -105.620616,
+"z": 4044,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.258849,
+"lon": -105.620226,
+"z": 4068,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25839,
+"lon": -105.620116,
+"z": 4059,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.257569,
+"lon": -105.62032,
+"z": 4042,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256622,
+"lon": -105.620393,
+"z": 4044,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß der Trough",
+"lat": 40.256083,
+"lon": -105.620212,
+"z": 4066,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255617,
+"lon": -105.619702,
+"z": 4111,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255385,
+"lon": -105.61923,
+"z": 4144,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254803,
+"lon": -105.618578,
+"z": 4206,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberes Ende der Trough",
+"lat": 40.25431,
+"lon": -105.618115,
+"z": 4262,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254212,
+"lon": -105.617879,
+"z": 4249,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254016,
+"lon": -105.617454,
+"z": 4242,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253811,
+"lon": -105.617017,
+"z": 4241,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß des Homestretch",
+"lat": 40.253767,
+"lon": -105.616934,
+"z": 4245,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253831,
+"lon": -105.616676,
+"z": 4253,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254113,
+"lon": -105.616231,
+"z": 4277,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+6,
+13,
+17,
+21,
+24
+],
+"verlauf": "gelaende"
+},
+"ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE": {
+"wegpunkte": [
+{
+"name": "Boulder Field",
+"lat": 40.263585,
+"lon": -105.615541,
+"z": 3881,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.261828,
+"lon": -105.615584,
+"z": 3913,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.260026,
+"lon": -105.615744,
+"z": 3961,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß der Nordwand beim Chasm View",
+"lat": 40.257863,
+"lon": -105.615819,
+"z": 4102,
+"genau": "geschätzt"
+},
+{
+"name": "Unterer Ringhaken",
+"lat": 40.257321,
+"lon": -105.616049,
+"z": 4143,
+"genau": "geschätzt"
+},
+{
+"name": "Oberer Ringhaken",
+"lat": 40.256915,
+"lon": -105.616245,
+"z": 4189,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256419,
+"lon": -105.616299,
+"z": 4235,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25579,
+"lon": -105.615941,
+"z": 4291,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+3,
+4,
+5,
+8
+],
+"verlauf": "gelaende"
+},
+"ROUTE_LONGS_PEAK_KIENER_S_ROUTE": {
+"wegpunkte": [
+{
+"name": "Mills Glacier",
+"lat": 40.255907,
+"lon": -105.610886,
+"z": 3744,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25573,
+"lon": -105.610296,
+"z": 3761,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255104,
+"lon": -105.609467,
+"z": 3841,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254385,
+"lon": -105.609167,
+"z": 3899,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Lamb's Slide, Ausstieg nach Broadway",
+"lat": 40.253878,
+"lon": -105.60948,
+"z": 3946,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253976,
+"lon": -105.609776,
+"z": 3965,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25433,
+"lon": -105.610066,
+"z": 3972,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254328,
+"lon": -105.610562,
+"z": 3985,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254564,
+"lon": -105.611017,
+"z": 4003,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254687,
+"lon": -105.611588,
+"z": 4022,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Broadway unter der Notch Couloir",
+"lat": 40.254807,
+"lon": -105.611926,
+"z": 4028,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254932,
+"lon": -105.612163,
+"z": 4033,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254936,
+"lon": -105.612286,
+"z": 4050,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254853,
+"lon": -105.612524,
+"z": 4082,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25487,
+"lon": -105.612838,
+"z": 4118,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254913,
+"lon": -105.613176,
+"z": 4150,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254983,
+"lon": -105.613552,
+"z": 4184,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+4,
+12,
+17,
+21
+]
+},
+"ROUTE_LONGS_PEAK_LOFT_ROUTE": {
+"wegpunkte": [
+{
+"name": "Chasm Meadows unter dem Chasm Lake",
+"lat": 40.258898,
+"lon": -105.600611,
+"z": 3539,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256494,
+"lon": -105.602072,
+"z": 3618,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25496,
+"lon": -105.602528,
+"z": 3685,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254145,
+"lon": -105.603227,
+"z": 3725,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25306,
+"lon": -105.60404,
+"z": 3800,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.252154,
+"lon": -105.60509,
+"z": 3889,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.251788,
+"lon": -105.606145,
+"z": 3973,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.251422,
+"lon": -105.6072,
+"z": 4051,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "The Loft",
+"lat": 40.250698,
+"lon": -105.609475,
+"z": 4103,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.249863,
+"lon": -105.61236,
+"z": 4045,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25013,
+"lon": -105.613068,
+"z": 4026,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Clark's Arrow",
+"lat": 40.250214,
+"lon": -105.614127,
+"z": 3982,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.250842,
+"lon": -105.61472,
+"z": 3987,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.251739,
+"lon": -105.615316,
+"z": 4040,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Obere Keplinger Couloir",
+"lat": 40.252279,
+"lon": -105.615556,
+"z": 4050,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253022,
+"lon": -105.614716,
+"z": 4135,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253272,
+"lon": -105.615095,
+"z": 4171,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25345,
+"lon": -105.615567,
+"z": 4195,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253627,
+"lon": -105.616157,
+"z": 4229,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß des Homestretch",
+"lat": 40.253767,
+"lon": -105.616934,
+"z": 4245,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253831,
+"lon": -105.616676,
+"z": 4253,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254113,
+"lon": -105.616231,
+"z": 4277,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+4,
+9,
+11,
+19,
+22
+],
+"verlauf": "gelaende"
+},
+"ROUTE_LONGS_PEAK_DIAMOND_CASUAL_ROUTE": {
+"wegpunkte": [
+{
+"name": "Broadway am Fuß des Diamond",
+"lat": 40.256239,
+"lon": -105.614535,
+"z": 3985,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256207,
+"lon": -105.614612,
+"z": 4015,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "D1 Pfeiler",
+"lat": 40.256157,
+"lon": -105.61469,
+"z": 4048,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255983,
+"lon": -105.61437,
+"z": 4064,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Wandmitte am Band der Yellow Wall",
+"lat": 40.255925,
+"lon": -105.61438,
+"z": 4110,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255902,
+"lon": -105.614378,
+"z": 4145,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Table Ledge",
+"lat": 40.255875,
+"lon": -105.614376,
+"z": 4176,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255598,
+"lon": -105.613922,
+"z": 4177,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255335,
+"lon": -105.613526,
+"z": 4179,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+2,
+4,
+6,
+13
+]
+},
+"ROUTE_LONGS_PEAK_D1_DIAMOND_FIRST_ASCENT_ROUTE": {
+"wegpunkte": [
+{
+"name": "Broadway am Fuß des Diamond",
+"lat": 40.256297,
+"lon": -105.614656,
+"z": 3996,
+"genau": "geschätzt"
+},
+{
+"name": "Erstes Dach und Grasplatte",
+"lat": 40.256211,
+"lon": -105.614772,
+"z": 4040,
+"genau": "geschätzt"
+},
+{
+"name": "Die Rampe hinter dem Wasserfall",
+"lat": 40.256067,
+"lon": -105.614664,
+"z": 4098,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25604,
+"lon": -105.614696,
+"z": 4140,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Biwakband auf etwa 13700 Fuß",
+"lat": 40.256031,
+"lon": -105.614708,
+"z": 4176,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256004,
+"lon": -105.614692,
+"z": 4220,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Rand des Diamond",
+"lat": 40.255973,
+"lon": -105.614681,
+"z": 4258,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255477,
+"lon": -105.615468,
+"z": 4321,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+2,
+4,
+6,
+8
+]
+},
+"ROUTE_LONGS_PEAK_THE_DIAMOND_YELLOW_WALL": {
+"wegpunkte": [
+{
+"name": "Broadway am Fuß des Diamond",
+"lat": 40.255819,
+"lon": -105.613991,
+"z": 3994,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.2558,
+"lon": -105.614043,
+"z": 4030,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Rissreihe in der gelben Wand",
+"lat": 40.255733,
+"lon": -105.613999,
+"z": 4075,
+"genau": "geschätzt"
+},
+{
+"name": "Unter der Black Dagger",
+"lat": 40.255764,
+"lon": -105.614092,
+"z": 4120,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255782,
+"lon": -105.614162,
+"z": 4150,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Table Ledge",
+"lat": 40.255777,
+"lon": -105.614207,
+"z": 4176,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25579,
+"lon": -105.614297,
+"z": 4220,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255839,
+"lon": -105.614396,
+"z": 4258,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255344,
+"lon": -105.615231,
+"z": 4332,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+2,
+3,
+5,
+9
+]
+},
+"MM_NEU_LONGS_KEPLINGER_COULOIR": {
+"wegpunkte": [
+{
+"name": "Fuß der Rinne im Süden",
+"lat": 40.247689,
+"lon": -105.617949,
+"z": 3665,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.248415,
+"lon": -105.617015,
+"z": 3735,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.249319,
+"lon": -105.616388,
+"z": 3812,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25013,
+"lon": -105.616383,
+"z": 3870,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Mitte der Rinne",
+"lat": 40.250941,
+"lon": -105.616344,
+"z": 3933,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.251663,
+"lon": -105.616068,
+"z": 3992,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.252297,
+"lon": -105.615545,
+"z": 4051,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberes Ende der Rinne unter der Notch",
+"lat": 40.253022,
+"lon": -105.614716,
+"z": 4135,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253272,
+"lon": -105.615095,
+"z": 4171,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25345,
+"lon": -105.615567,
+"z": 4195,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253627,
+"lon": -105.616157,
+"z": 4229,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß des Homestretch",
+"lat": 40.253767,
+"lon": -105.616934,
+"z": 4245,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253831,
+"lon": -105.616676,
+"z": 4253,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254113,
+"lon": -105.616231,
+"z": 4277,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+7,
+11,
+14
+],
+"verlauf": "gelaende"
+},
+"MM_NEU_LONGS_D7": {
+"wegpunkte": [
+{
+"name": "Broadway am Fuß des Diamond",
+"lat": 40.255654,
+"lon": -105.613639,
+"z": 4006,
+"genau": "geschätzt"
+},
+{
+"name": "Zweite große Verschneidung",
+"lat": 40.255653,
+"lon": -105.613824,
+"z": 4045,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255666,
+"lon": -105.613885,
+"z": 4075,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Crossover Ledge",
+"lat": 40.255679,
+"lon": -105.613919,
+"z": 4090,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255688,
+"lon": -105.613973,
+"z": 4130,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Table Ledge",
+"lat": 40.255688,
+"lon": -105.614044,
+"z": 4176,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255335,
+"lon": -105.613526,
+"z": 4179,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+3,
+5,
+11
+]
+},
+"MM_NEU_LONGS_PERVERTICAL_SANCTUARY": {
+"wegpunkte": [
+{
+"name": "Broadway am Fuß des Diamond",
+"lat": 40.255477,
+"lon": -105.61308,
+"z": 4027,
+"genau": "geschätzt"
+},
+{
+"name": "Mitten Flake",
+"lat": 40.255431,
+"lon": -105.613247,
+"z": 4062,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255434,
+"lon": -105.613493,
+"z": 4095,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Rechte Seite des Obelisk",
+"lat": 40.255384,
+"lon": -105.613488,
+"z": 4135,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255393,
+"lon": -105.613578,
+"z": 4160,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Table Ledge",
+"lat": 40.255415,
+"lon": -105.613649,
+"z": 4178,
+"genau": "geschätzt"
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+3,
+5,
+10
+]
+},
+"MM_NEU_LONGS_STETTNERS_LEDGES": {
+"wegpunkte": [
+{
+"name": "Mills Glacier unter der unteren Ostwand",
+"lat": 40.255527,
+"lon": -105.611194,
+"z": 3784,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255383,
+"lon": -105.611251,
+"z": 3820,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255229,
+"lon": -105.611282,
+"z": 3860,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255148,
+"lon": -105.611254,
+"z": 3890,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Lunch Ledge",
+"lat": 40.255045,
+"lon": -105.611221,
+"z": 3910,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254879,
+"lon": -105.611141,
+"z": 3942,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254717,
+"lon": -105.611049,
+"z": 3972,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Broadway",
+"lat": 40.254578,
+"lon": -105.611013,
+"z": 4002,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254687,
+"lon": -105.611588,
+"z": 4022,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254807,
+"lon": -105.611926,
+"z": 4028,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254932,
+"lon": -105.612163,
+"z": 4033,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254936,
+"lon": -105.612286,
+"z": 4050,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254853,
+"lon": -105.612524,
+"z": 4082,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25487,
+"lon": -105.612838,
+"z": 4118,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254913,
+"lon": -105.613176,
+"z": 4150,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254983,
+"lon": -105.613552,
+"z": 4184,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+2,
+4,
+7,
+16,
+20
+]
+},
+"MM_NEU_LONGS_ALEXANDERS_CHIMNEY": {
+"wegpunkte": [
+{
+"name": "Fuß von Lamb's Slide",
+"lat": 40.255316,
+"lon": -105.610292,
+"z": 3799,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254817,
+"lon": -105.609933,
+"z": 3846,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254812,
+"lon": -105.610201,
+"z": 3868,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Unter dem Klemmblock",
+"lat": 40.254685,
+"lon": -105.610234,
+"z": 3900,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254567,
+"lon": -105.610452,
+"z": 3925,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254688,
+"lon": -105.610621,
+"z": 3942,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Gelbe Schüssel",
+"lat": 40.254557,
+"lon": -105.610695,
+"z": 3965,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254367,
+"lon": -105.610803,
+"z": 3988,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254564,
+"lon": -105.611017,
+"z": 4003,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254687,
+"lon": -105.611588,
+"z": 4022,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Broadway bei der Notch Couloir",
+"lat": 40.254807,
+"lon": -105.611926,
+"z": 4028,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254932,
+"lon": -105.612163,
+"z": 4033,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254936,
+"lon": -105.612286,
+"z": 4050,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254853,
+"lon": -105.612524,
+"z": 4082,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25487,
+"lon": -105.612838,
+"z": 4118,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254913,
+"lon": -105.613176,
+"z": 4150,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254983,
+"lon": -105.613552,
+"z": 4184,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+3,
+5,
+11,
+17,
+21
+]
+},
+"MM_NEU_LONGS_DIAGONAL": {
+"wegpunkte": [
+{
+"name": "Mills Glacier unter der unteren Ostwand",
+"lat": 40.255642,
+"lon": -105.611542,
+"z": 3772,
+"genau": "geschätzt"
+},
+{
+"name": "Wandfuß der Diagonale",
+"lat": 40.255556,
+"lon": -105.611684,
+"z": 3786,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255532,
+"lon": -105.611948,
+"z": 3830,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Überhänge in der Wandmitte",
+"lat": 40.255548,
+"lon": -105.612326,
+"z": 3900,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255538,
+"lon": -105.612605,
+"z": 3940,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255559,
+"lon": -105.612836,
+"z": 3985,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Broadway",
+"lat": 40.255526,
+"lon": -105.613084,
+"z": 4022,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255249,
+"lon": -105.612681,
+"z": 4031,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255035,
+"lon": -105.612294,
+"z": 4033,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254853,
+"lon": -105.612524,
+"z": 4082,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25487,
+"lon": -105.612838,
+"z": 4118,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254913,
+"lon": -105.613176,
+"z": 4150,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254983,
+"lon": -105.613552,
+"z": 4184,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberer Teil links neben dem Diamond",
+"lat": 40.255062,
+"lon": -105.613878,
+"z": 4214,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255097,
+"lon": -105.6142,
+"z": 4250,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255168,
+"lon": -105.614407,
+"z": 4285,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255139,
+"lon": -105.614687,
+"z": 4318,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+3,
+4,
+6,
+13,
+17
+]
+},
+"ROUTE_PETIT_GREPON_SOUTH_FACE": {
+"wegpunkte": [
+{
+"name": "Fuß der Südwand",
+"lat": 40.2798,
+"lon": -105.672516,
+"z": 3450,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.27989,
+"lon": -105.672529,
+"z": 3468,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Erste Grasterrasse",
+"lat": 40.27998,
+"lon": -105.672553,
+"z": 3486,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.28007,
+"lon": -105.672566,
+"z": 3513,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zweite Grasterrasse",
+"lat": 40.28016,
+"lon": -105.672578,
+"z": 3537,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.280223,
+"lon": -105.672603,
+"z": 3559,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Grasband an der Ostseite",
+"lat": 40.280277,
+"lon": -105.672603,
+"z": 3593,
+"genau": "geschätzt"
+},
+{
+"name": "Pizza Pan Stand",
+"lat": 40.280304,
+"lon": -105.67265,
+"z": 3614,
+"genau": "geschätzt"
+},
+{
+"name": "Schneide unter dem höchsten Punkt",
+"lat": 40.28034,
+"lon": -105.672686,
+"z": 3638,
+"genau": "geschätzt"
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+2,
+4,
+6,
+7,
+8,
+9
+]
+},
+"MM_NEU_PETIT_GREPON_SOUTHWEST_CORNER": {
+"wegpunkte": [
+{
+"name": "Einstieg an der Südwestecke",
+"lat": 40.279961,
+"lon": -105.672847,
+"z": 3477,
+"genau": "geschätzt"
+},
+{
+"name": "Erste Grasterrasse",
+"lat": 40.280015,
+"lon": -105.672812,
+"z": 3481,
+"genau": "geschätzt"
+},
+{
+"name": "Zweite Grasterrasse",
+"lat": 40.280087,
+"lon": -105.672778,
+"z": 3534,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.280195,
+"lon": -105.672767,
+"z": 3572,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Schulter des Petit Grepon",
+"lat": 40.280303,
+"lon": -105.672803,
+"z": 3578,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.280312,
+"lon": -105.672756,
+"z": 3598,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Scharte unter der Gipfelschneide",
+"lat": 40.28034,
+"lon": -105.672733,
+"z": 3632,
+"genau": "geschätzt"
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+2,
+4,
+5,
+6,
+7
+]
+},
+"MM_NEU_PETIT_GREPON_NEATHAWK_COLLETT": {
+"wegpunkte": [
+{
+"name": "Einstieg in der Rinne zum Sharkstooth",
+"lat": 40.280176,
+"lon": -105.672943,
+"z": 3499,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.280231,
+"lon": -105.672897,
+"z": 3522,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Große Verschneidung",
+"lat": 40.280267,
+"lon": -105.672874,
+"z": 3540,
+"genau": "geschätzt"
+},
+{
+"name": "Schulter des Petit Grepon",
+"lat": 40.280321,
+"lon": -105.672839,
+"z": 3577,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.280357,
+"lon": -105.672769,
+"z": 3602,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+2,
+3,
+5
+]
+},
+"ROUTE_PETIT_GREPON_NORTH_FACE": {
+"wegpunkte": [
+{
+"name": "Scharte zum Sharkstooth",
+"lat": 40.280548,
+"lon": -105.672606,
+"z": 3600,
+"genau": "geschätzt"
+},
+{
+"name": "Rückseite des Turms",
+"lat": 40.280493,
+"lon": -105.672676,
+"z": 3613,
+"genau": "geschätzt"
+},
+{
+"name": "Unter dem höchsten Punkt",
+"lat": 40.28043,
+"lon": -105.672722,
+"z": 3645,
+"genau": "geschätzt"
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+3
+]
+},
+"ROUTE_PETIT_GREPON_EAST_FACE": {
+"wegpunkte": [
+{
+"name": "Fuß der Ostwand",
+"lat": 40.280288,
+"lon": -105.672333,
+"z": 3528,
+"genau": "geschätzt"
+},
+{
+"name": "Mittlere Ostwand",
+"lat": 40.280323,
+"lon": -105.672474,
+"z": 3568,
+"genau": "geschätzt"
+},
+{
+"name": "Ostkante oben",
+"lat": 40.280358,
+"lon": -105.672604,
+"z": 3618,
+"genau": "geschätzt"
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+2,
+3
+]
+},
+"MM_NEU_PETIT_GREPON_ABSTIEG": {
+"wegpunkte": [
+{
+"name": "Fuß der Südwand",
+"lat": 40.279801,
+"lon": -105.672434,
+"z": 3449,
+"genau": "geschätzt"
+},
+{
+"name": "Erste Grasterrasse",
+"lat": 40.279999,
+"lon": -105.672459,
+"z": 3478,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.280161,
+"lon": -105.672484,
+"z": 3529,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Grasband an der Ostseite",
+"lat": 40.280304,
+"lon": -105.67258,
+"z": 3599,
+"genau": "geschätzt"
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+3,
+4
+],
+"verlauf": "wand"
+},
+"MM_NEU_LONGS_PEAK_LEICHTESTER_WEG": {
+"wegpunkte": [
+{
+"name": "Boulder Field",
+"lat": 40.263585,
+"lon": -105.615541,
+"z": 3881,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.263305,
+"lon": -105.615821,
+"z": 3883,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.262496,
+"lon": -105.617119,
+"z": 3911,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.261552,
+"lon": -105.618392,
+"z": 3932,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.261105,
+"lon": -105.61947,
+"z": 3959,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.260331,
+"lon": -105.620992,
+"z": 4016,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Keyhole",
+"lat": 40.260232,
+"lon": -105.620979,
+"z": 4022,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.259871,
+"lon": -105.620988,
+"z": 4028,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.259135,
+"lon": -105.620616,
+"z": 4044,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.258849,
+"lon": -105.620226,
+"z": 4068,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25839,
+"lon": -105.620116,
+"z": 4059,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.257569,
+"lon": -105.62032,
+"z": 4042,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256622,
+"lon": -105.620393,
+"z": 4044,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß der Trough",
+"lat": 40.256083,
+"lon": -105.620212,
+"z": 4066,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255617,
+"lon": -105.619702,
+"z": 4111,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.255385,
+"lon": -105.61923,
+"z": 4144,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254803,
+"lon": -105.618578,
+"z": 4206,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Oberes Ende der Trough",
+"lat": 40.25431,
+"lon": -105.618115,
+"z": 4262,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254212,
+"lon": -105.617879,
+"z": 4249,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254016,
+"lon": -105.617454,
+"z": 4242,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253811,
+"lon": -105.617017,
+"z": 4241,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß des Homestretch",
+"lat": 40.253767,
+"lon": -105.616934,
+"z": 4245,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.253831,
+"lon": -105.616676,
+"z": 4253,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.254113,
+"lon": -105.616231,
+"z": 4277,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+6,
+13,
+17,
+21,
+24
+],
+"verlauf": "gelaende"
+},
+"MM_NEU_LONGS_PEAK_ABSTIEG": {
+"wegpunkte": [
+{
+"name": "Boulder Field",
+"lat": 40.263585,
+"lon": -105.615541,
+"z": 3881,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.261828,
+"lon": -105.615584,
+"z": 3913,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.260026,
+"lon": -105.615744,
+"z": 3961,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Fuß der Nordwand beim Chasm View",
+"lat": 40.257863,
+"lon": -105.615819,
+"z": 4102,
+"genau": "geschätzt"
+},
+{
+"name": "Unterer Ringhaken",
+"lat": 40.257321,
+"lon": -105.616049,
+"z": 4143,
+"genau": "geschätzt"
+},
+{
+"name": "Oberer Ringhaken",
+"lat": 40.256915,
+"lon": -105.616245,
+"z": 4189,
+"genau": "geschätzt"
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.256419,
+"lon": -105.616299,
+"z": 4235,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Zwischenpunkt",
+"lat": 40.25579,
+"lon": -105.615941,
+"z": 4291,
+"genau": "geschätzt",
+"zwischen": true
+},
+{
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4343,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+3,
+4,
+5,
+8
+],
+"verlauf": "gelaende"
+},
+"MM_NEU_PETIT_GREPON_LEICHTESTER_WEG": {
+"wegpunkte": [
+{
+"name": "Scharte zum Sharkstooth",
+"lat": 40.280548,
+"lon": -105.672606,
+"z": 3600,
+"genau": "geschätzt"
+},
+{
+"name": "Rückseite des Turms",
+"lat": 40.280493,
+"lon": -105.672676,
+"z": 3613,
+"genau": "geschätzt"
+},
+{
+"name": "Unter dem höchsten Punkt",
+"lat": 40.28043,
+"lon": -105.672722,
+"z": 3645,
+"genau": "geschätzt"
+},
+{
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3650,
+"genau": "geschätzt"
+}
+],
+"ende_punkt": [
+1,
+3
+]
+}
+},
+"orte": {
+"Longs Peak": {
+"name": "Longs Peak",
+"lat": 40.25488,
+"lon": -105.61521,
+"z": 4346
+},
+"Chasm Lake": {
+"name": "Chasm Lake",
+"lat": 40.258464,
+"lon": -105.604441,
+"z": 3598
+},
+"Broadway": {
+"name": "Broadway",
+"lat": 40.256082,
+"lon": -105.61438,
+"z": 3983
+},
+"Boulder Field": {
+"name": "Boulder Field",
+"lat": 40.263585,
+"lon": -105.615541,
+"z": 3881,
+"lager": 3
+},
+"Keyhole": {
+"name": "Keyhole",
+"lat": 40.260232,
+"lon": -105.620979,
+"z": 4022
+},
+"The Loft": {
+"name": "The Loft",
+"lat": 40.250698,
+"lon": -105.609475,
+"z": 4103
+},
+"Petit Grepon": {
+"name": "Petit Grepon",
+"lat": 40.28038,
+"lon": -105.672716,
+"z": 3658
+},
+"Scharte zum Sharkstooth": {
+"name": "Scharte zum Sharkstooth",
+"lat": 40.280548,
+"lon": -105.672606,
+"z": 3600
+},
+"Fuß der Südwand": {
+"name": "Fuß der Südwand",
+"lat": 40.2798,
+"lon": -105.672516,
+"z": 3450
+}
+}
+}

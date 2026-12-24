@@ -1,0 +1,387 @@
+{
+ "nr": 76,
+ "name": "Front Range",
+ "ordner": "massiv_76_front_range",
+ "stueck": "77.1",
+ "recherche": [
+  76
+ ],
+ "art": "Massiv",
+ "welle": 3,
+ "grenzen": null,
+ "epsg": 32613,
+ "res": 4,
+ "hoehen": "usgs1m",
+ "hoehen_name": "USGS 3DEP Laserscan mit 1 m (2020 und 2021), auf 4 m gemittelt",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program (Laserscan 1 m)",
+ "rgi": 2,
+ "bild_monate": [
+  8,
+  9
+ ],
+ "bild_res": 8,
+ "halbkugel": "N",
+ "hauptwind_grad": 289,
+ "schneegrenze": 9999,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.0,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "baumgrenze": 3450,
+ "gipfel": [
+  {
+   "name": "Longs Peak",
+   "lat": 40.2549,
+   "lon": -105.61522,
+   "z": 4346,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK"
+  },
+  {
+   "name": "Petit Grepon",
+   "lat": 40.28037,
+   "lon": -105.6727,
+   "z": 3658,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_PETIT_GREPON"
+  }
+ ],
+ "waende": [
+  {
+   "name": "Petit Grepon",
+   "kurz": "petit",
+   "art": "nadel",
+   "schneide": [
+    [
+     40.280326,
+     -105.67268
+    ],
+    [
+     40.28038,
+     -105.672716
+    ],
+    [
+     40.28043,
+     -105.672734
+    ],
+    [
+     40.280502,
+     -105.672764
+    ],
+    [
+     40.280564,
+     -105.672806
+    ],
+    [
+     40.280623,
+     -105.672865
+    ],
+    [
+     40.280672,
+     -105.672913
+    ]
+   ],
+   "fein": 130,
+   "netz_m": 2,
+   "feld_m": 16
+  }
+ ],
+ "markant": [],
+ "grenze": {
+  "prom": 150,
+  "kasten": true,
+  "vorland_z": 2700,
+  "glatt_m": 500
+ },
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_gefahren": [],
+ "offen_punkte": [],
+ "laserscan": [
+  "USGS_1M_13_x44y446_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x43y446_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x43y447_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x44y447_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x45y446_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x45y447_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x44y445_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x45y445_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x43y445_CO_DRCOG_2020_B20.tif",
+  "USGS_1M_13_x43y446_CO_NorthwestCO_2020_D20.tif",
+  "USGS_1M_13_x43y447_CO_NorthwestCO_2020_D20.tif",
+  "USGS_1M_13_x43y445_CO_NorthwestCO_2020_D20.tif",
+  "USGS_1M_13_x45y447_CO_CameronPeakWildfire_2021_D21.tif",
+  "USGS_1M_13_x44y447_CO_CameronPeakWildfire_2021_D21.tif"
+ ],
+ "nadeln": [
+  {
+   "name": "Petit Grepon",
+   "lat": 40.28037,
+   "lon": -105.6727,
+   "m": 70,
+   "anteil": 0.85
+  }
+ ],
+ "eis_dazu": [
+  {
+   "name": "Lamb's Slide",
+   "grund": "Eisrinne vom Mills Glacier nach Broadway, das ganze Jahr Schnee oder Eis (Kiener's Route, Recherche). Im Gletscherarchiv fehlt sie",
+   "breite": 28,
+   "linie": [
+    [
+     40.255774,
+     -105.610414
+    ],
+    [
+     40.255552,
+     -105.609942
+    ],
+    [
+     40.255104,
+     -105.609467
+    ],
+    [
+     40.25461,
+     -105.609192
+    ],
+    [
+     40.254295,
+     -105.609154
+    ],
+    [
+     40.253979,
+     -105.609222
+    ]
+   ]
+  }
+ ],
+ "osm_ohne": [
+  "Longs Peak Trail (The Ledges)",
+  "Longs Peak Trail (The Trough)",
+  "Longs Peak Trail (The Narrows)",
+  "Longs Peak Trail (The Homestretch)"
+ ],
+ "route_korrektur": [
+  {
+   "route": "MM_NEU_LONGS_D7",
+   "fels": 8,
+   "abschnitte": [
+    8,
+    8,
+    7,
+    4
+   ],
+   "grund": "5.11c ist UIAA VIII, nach REGELN Abschnitt 3 der Wert 8. Eine 9 braucht einen Beleg für genau diese Stelle"
+  },
+  {
+   "route": "MM_NEU_LONGS_STETTNERS_LEDGES",
+   "fels": 6,
+   "abschnitte": [
+    5,
+    6,
+    6,
+    4,
+    3
+   ],
+   "grund": "5.8 ist UIAA VI, also 6"
+  },
+  {
+   "route": "MM_NEU_LONGS_ALEXANDERS_CHIMNEY",
+   "fels": 5,
+   "abschnitte": [
+    5,
+    4,
+    5,
+    4,
+    3
+   ],
+   "grund": "5.5 ist UIAA IV+ bis V, also höchstens 5"
+  }
+ ],
+ "orte_dazu": [
+  {
+   "art": "huette",
+   "name": "Chasm Shelter",
+   "lat": 40.258667,
+   "lon": -105.600033,
+   "z": 3539,
+   "genau": "geschätzt",
+   "baujahr": 1931,
+   "lager": 3,
+   "quelle": "https://www.nps.gov/romo/learn/news/pr_chasm_shelter.htm",
+   "bemerkung": "Steinhütte in den Chasm Meadows östlich unter dem Chasm Lake, 2003 von einer Lawine zerstört. Lage auf rund 50 m geschätzt."
+  },
+  {
+   "art": "huette",
+   "name": "Agnes Vaille Shelter",
+   "lat": 40.26056,
+   "lon": -105.62028,
+   "z": 3985,
+   "genau": "geschätzt",
+   "baujahr": 1935,
+   "lager": 1,
+   "quelle": "https://en.wikipedia.org/wiki/Agnes_Vaille_Shelter",
+   "bemerkung": "Kleiner Steinunterstand am oberen Rand des Boulder Field unter der Keyhole. Der erste stand hier seit 1927, der heutige seit 1935."
+  },
+  {
+   "art": "markant",
+   "name": "Chasm View",
+   "lat": 40.257836,
+   "lon": -105.615807,
+   "z": 4104,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "The Notch",
+   "lat": 40.254125,
+   "lon": -105.613939,
+   "z": 4244,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Mills Glacier",
+   "lat": 40.255863,
+   "lon": -105.610768,
+   "z": 3746,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Lamb's Slide",
+   "lat": 40.254564,
+   "lon": -105.609227,
+   "z": 3887,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105756793"
+  },
+  {
+   "art": "markant",
+   "name": "Sky Pond",
+   "lat": 40.278801,
+   "lon": -105.667801,
+   "z": 3315,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "lager",
+   "name": "Goblins Forest",
+   "lat": 40.272372,
+   "lon": -105.571161,
+   "z": 3085,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "lager",
+   "name": "Andrews Creek",
+   "lat": 40.29015,
+   "lon": -105.665007,
+   "z": 3201,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "lager",
+   "name": "Glacier Gorge",
+   "lat": 40.281761,
+   "lon": -105.639668,
+   "z": 3070,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "einheit_km2": 75,
+ "einheit_prom": 120,
+ "felsfarbe": [
+  0.5,
+  0.435,
+  0.365
+ ],
+ "wand_osm_gipfel": true,
+ "wandnamen": {
+  "Longs Peak, Nordostwand": "Longs Peak, Ostwand mit The Diamond"
+ },
+ "spalten_hoechstens": 1,
+ "spalten_grund": "Mills, Andrews, Tyndall, Taylor und Chiefs Head sind Resteis von 1 bis 7 Hektar, der Andrews Glacier ist ein üblicher Abstieg. Die Schätzung nach der Form gibt dort überall Stufe 2",
+ "wand_teile": [
+  {
+   "name": "The Diamond",
+   "wert": 7,
+   "grund": "Die leichteste freie Route durch den Diamond ist die Casual Route (5.10a, UIAA VII). Die ganze Ostwand hat Kiener's Route mit 4, danach gäbe es für den Diamond keine Sperre",
+   "mitte": [
+    40.255798,
+    -105.614412
+   ],
+   "blick_grad": 225,
+   "umkreis": 330,
+   "fuss_z": 4020,
+   "oben_z": 4110,
+   "umriss": [
+    [
+     -112,
+     4030
+    ],
+    [
+     -60,
+     4000
+    ],
+    [
+     0,
+     3978
+    ],
+    [
+     110,
+     3978
+    ],
+    [
+     200,
+     3995
+    ],
+    [
+     235,
+     4060
+    ],
+    [
+     0,
+     4300
+    ],
+    [
+     -30,
+     4270
+    ],
+    [
+     -95,
+     4185
+    ],
+    [
+     -108,
+     4150
+    ]
+   ]
+  }
+ ]
+}
