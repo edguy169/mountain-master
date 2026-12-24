@@ -1271,7 +1271,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 200.1 Saint Elias Mountains, Mount Logan (2 Ziele, 8 Einträge)
 
-- [ ] Mount Logan (5959 m), 5, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LOGAN.json`
+- [x] Mount Logan (5959 m), 5, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LOGAN.json`
 - [ ] King Peak (5173 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_KING_PEAK.json`
 
 ### Stück 205.1 Saint Elias Mountains, Mount Lucania (3 Ziele, 8 Einträge)

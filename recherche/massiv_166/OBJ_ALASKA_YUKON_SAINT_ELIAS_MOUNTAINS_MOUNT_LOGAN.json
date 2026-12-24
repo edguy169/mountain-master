@@ -1,0 +1,3012 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LOGAN",
+ "name": "Mount Logan",
+ "hoehe": 5959,
+ "lat": 60.5678,
+ "lon": -140.4057,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Granodiorit und andere Tiefengesteine",
+   "fest": "mittel",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Logan"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hauptgipfel (Central Peak)",
+   "lat": 60.5678,
+   "lon": -140.4057,
+   "z": 5959,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Logan"
+  },
+  {
+   "art": "gipfel",
+   "name": "Westgipfel (Philippe Peak)",
+   "lat": 60.579,
+   "lon": -140.432,
+   "z": 5925,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Logan"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ostgipfel (Stuart Peak)",
+   "lat": 60.574,
+   "lon": -140.366,
+   "z": 5898,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Logan"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 2 am King Col (13.400 Fuß)",
+   "lat": 60.596,
+   "lon": -140.615,
+   "z": 4084,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+  },
+  {
+   "art": "scharte",
+   "name": "Prospector Col (18.100 Fuß)",
+   "lat": 60.607,
+   "lon": -140.521,
+   "z": 5517,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_LOGAN_KING_TRENCH",
+   "name": "King Trench (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1925,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Albert MacCarthy, H. F. Lambart, Allen Carpé, Norman H. Read, W. W. Foster, Andy Taylor",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Quintino-Sella-Gletscher (9.000 Fuß)",
+     "lat": 60.575,
+     "lon": -140.8,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im King Trench (10.800 Fuß)",
+     "lat": 60.587,
+     "lon": -140.713,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am King Col (13.400 Fuß)",
+     "lat": 60.596,
+     "lon": -140.615,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Football Field (15.800 Fuß)",
+     "lat": 60.605,
+     "lon": -140.598,
+     "z": 4816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Camp (17.000 Fuß)",
+     "lat": 60.612,
+     "lon": -140.585,
+     "z": 5182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prospector Col (18.100 Fuß)",
+     "lat": 60.607,
+     "lon": -140.521,
+     "z": 5517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaulager (16.500 Fuß)",
+     "lat": 60.598,
+     "lon": -140.445,
+     "z": 5029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat des Westgipfels (17.500 Fuß)",
+     "lat": 60.586,
+     "lon": -140.41,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher in den Graben, Spalten bei 10.000 Fuß rechts umgangen",
+     "von_z": 2743,
+     "bis_z": 3292,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Lange Rampe durch den King Trench zum King Col",
+     "von_z": 3292,
+     "bis_z": 4084,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Eisbruch über dem King Col, Schlüsselstelle",
+     "von_z": 4084,
+     "bis_z": 4816,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Hänge zum Windy Camp",
+     "von_z": 4816,
+     "bis_z": 5182,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Aufstieg zum Prospector Col",
+     "von_z": 5182,
+     "bis_z": 5517,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Abstieg auf das Gipfelplateau",
+     "von_z": 5517,
+     "bis_z": 5029,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Über den Nordostgrat des Westgipfels",
+     "von_z": 5029,
+     "bis_z": 5334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5334,
+     "bis_z": 5959,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/110571732/king-trench",
+    "https://en.wikipedia.org/wiki/Mount_Logan"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://www.mountainproject.com/route/110571732/king-trench (King Trench)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Logan (King Trench 1925)"
+   ],
+   "offen": "Gipfel am 23.6.1925. 1925 kamen die Erstbesteiger vom Ogilvie-Gletscher herauf, heute wird vom Quintino-Sella-Gletscher gestartet. Die Lager und ihre Höhen folgen der heutigen Beschreibung. Ohne Gesamtgrad, Steilheiten geschätzt außer etwa 45 Grad über dem King Col. Nach dem Prospector Col geht es hinunter auf das Plateau (runter). In daten/routen.json steht als Erstbegeher Albert MacCarron, das ist falsch."
+  },
+  {
+   "id": "MM_NEU_LOGAN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: King Trench",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Albert MacCarthy, H. F. Lambart, Allen Carpé, Norman H. Read, W. W. Foster, Andy Taylor",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Quintino-Sella-Gletscher (9.000 Fuß)",
+     "lat": 60.575,
+     "lon": -140.8,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im King Trench (10.800 Fuß)",
+     "lat": 60.587,
+     "lon": -140.713,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am King Col (13.400 Fuß)",
+     "lat": 60.596,
+     "lon": -140.615,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Football Field (15.800 Fuß)",
+     "lat": 60.605,
+     "lon": -140.598,
+     "z": 4816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Camp (17.000 Fuß)",
+     "lat": 60.612,
+     "lon": -140.585,
+     "z": 5182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prospector Col (18.100 Fuß)",
+     "lat": 60.607,
+     "lon": -140.521,
+     "z": 5517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaulager (16.500 Fuß)",
+     "lat": 60.598,
+     "lon": -140.445,
+     "z": 5029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat des Westgipfels (17.500 Fuß)",
+     "lat": 60.586,
+     "lon": -140.41,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher in den Graben, Spalten bei 10.000 Fuß rechts umgangen",
+     "von_z": 2743,
+     "bis_z": 3292,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Lange Rampe durch den King Trench zum King Col",
+     "von_z": 3292,
+     "bis_z": 4084,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Eisbruch über dem King Col, Schlüsselstelle",
+     "von_z": 4084,
+     "bis_z": 4816,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Hänge zum Windy Camp",
+     "von_z": 4816,
+     "bis_z": 5182,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Aufstieg zum Prospector Col",
+     "von_z": 5182,
+     "bis_z": 5517,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Abstieg auf das Gipfelplateau",
+     "von_z": 5517,
+     "bis_z": 5029,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Über den Nordostgrat des Westgipfels",
+     "von_z": 5029,
+     "bis_z": 5334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5334,
+     "bis_z": 5959,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/110571732/king-trench",
+    "https://en.wikipedia.org/wiki/Mount_Logan"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://www.mountainproject.com/route/110571732/king-trench (King Trench)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Logan (King Trench 1925)"
+   ],
+   "offen": "Gleiche Linie wie der King Trench, das ist der übliche und leichteste Weg. Nach dem Prospector Col geht es hinunter auf das Plateau (runter).",
+   "gleich_wie": "ROUTE_MOUNT_LOGAN_KING_TRENCH"
+  },
+  {
+   "id": "MM_NEU_LOGAN_ABSTIEG",
+   "name": "Abstieg über den King Trench",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Albert MacCarthy, H. F. Lambart, Allen Carpé, Norman H. Read, W. W. Foster, Andy Taylor",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 3",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Quintino-Sella-Gletscher (9.000 Fuß)",
+     "lat": 60.575,
+     "lon": -140.8,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im King Trench (10.800 Fuß)",
+     "lat": 60.587,
+     "lon": -140.713,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am King Col (13.400 Fuß)",
+     "lat": 60.596,
+     "lon": -140.615,
+     "z": 4084,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Football Field (15.800 Fuß)",
+     "lat": 60.605,
+     "lon": -140.598,
+     "z": 4816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windy Camp (17.000 Fuß)",
+     "lat": 60.612,
+     "lon": -140.585,
+     "z": 5182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Prospector Col (18.100 Fuß)",
+     "lat": 60.607,
+     "lon": -140.521,
+     "z": 5517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaulager (16.500 Fuß)",
+     "lat": 60.598,
+     "lon": -140.445,
+     "z": 5029,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat des Westgipfels (17.500 Fuß)",
+     "lat": 60.586,
+     "lon": -140.41,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Gletscher in den Graben, Spalten bei 10.000 Fuß rechts umgangen",
+     "von_z": 2743,
+     "bis_z": 3292,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Lange Rampe durch den King Trench zum King Col",
+     "von_z": 3292,
+     "bis_z": 4084,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Eisbruch über dem King Col, Schlüsselstelle",
+     "von_z": 4084,
+     "bis_z": 4816,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Hänge zum Windy Camp",
+     "von_z": 4816,
+     "bis_z": 5182,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Aufstieg zum Prospector Col",
+     "von_z": 5182,
+     "bis_z": 5517,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Abstieg auf das Gipfelplateau",
+     "von_z": 5517,
+     "bis_z": 5029,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Über den Nordostgrat des Westgipfels",
+     "von_z": 5029,
+     "bis_z": 5334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5334,
+     "bis_z": 5959,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110571732/king-trench"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/110571732/king-trench",
+    "https://en.wikipedia.org/wiki/Mount_Logan"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://www.mountainproject.com/route/110571732/king-trench (King Trench)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Logan (King Trench 1925)"
+   ],
+   "offen": "Üblicher Abstieg, gleiche Linie wie der King Trench in Gegenrichtung (runter). Keine Abseilstellen belegt.",
+   "gleich_wie": "ROUTE_MOUNT_LOGAN_KING_TRENCH"
+  },
+  {
+   "id": "ROUTE_MOUNT_LOGAN_EAST_RIDGE",
+   "name": "Ostgrat zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Don Monk, Gil Roberts, Kermith Ross, Cecil Ouellette, David A. Collins",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Easy 5th, AI2-3 (Mountain Project)",
+   "grad_uiaa": "Fels III, Eis 5",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß des Ostgrats (7.200 Fuß)",
+     "lat": 60.573,
+     "lon": -140.214,
+     "z": 2195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Messergrat (11.000 Fuß)",
+     "lat": 60.5595,
+     "lon": -140.2475,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Eisabbruch (12.300 Fuß)",
+     "lat": 60.5607,
+     "lon": -140.268,
+     "z": 3749,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 an der Spaltenlippe (13.500 Fuß)",
+     "lat": 60.5685,
+     "lon": -140.285,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 7 auf der Kuppel (14.000 Fuß)",
+     "lat": 60.572,
+     "lon": -140.291,
+     "z": 4267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 9 im Becken unter dem Ostgipfel (16.000 Fuß)",
+     "lat": 60.573,
+     "lon": -140.308,
+     "z": 4877,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Stuart Peak)",
+     "lat": 60.574,
+     "lon": -140.366,
+     "z": 5898,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Fels und 120 m steiles Eis am A-förmigen Aufschwung",
+     "von_z": 2195,
+     "bis_z": 2745,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    },
+    {
+     "name": "100 m lange Eisschneide, links morscher Fels, rechts steiles Eis",
+     "von_z": 2745,
+     "bis_z": 3353,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    },
+    {
+     "name": "Grat zum Eisabbruch",
+     "von_z": 3353,
+     "bis_z": 3749,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    },
+    {
+     "name": "Eisabbruch mit Spaltenlippe",
+     "von_z": 3749,
+     "bis_z": 4115,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    },
+    {
+     "name": "Flanke der großen Kuppel",
+     "von_z": 4115,
+     "bis_z": 4267,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    },
+    {
+     "name": "Kuppel mit Spalten hinauf ins Becken",
+     "von_z": 4267,
+     "bis_z": 4877,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    },
+    {
+     "name": "Südostgrat des Ostgipfels",
+     "von_z": 4877,
+     "bis_z": 5898,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak",
+    "https://www.mountainproject.com/v/106457881",
+    "https://lamountaineers.org/NAC/browserf/climbs/loganer/beta.htm"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195803100/Mount-LoganEast-Peak (East Ridge 1957)",
+    "Seite geöffnet https://lamountaineers.org/NAC/browserf/climbs/loganer/beta.htm (East Ridge)"
+   ],
+   "offen": "Ostgipfel am 19.7.1957, der Hauptgipfel wurde dabei nicht erreicht. Die Route endet am Ostgipfel. Der Grad stammt aus heutiger Einstufung (Mountain Project), Werte je Abschnitt geschätzt. Lage der Lager nach den Höhenangaben geschätzt. In daten/routen.json steht Gilbert Rowe, richtig ist unter anderem Gil Roberts.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_LOGAN_HUMMINGBIRD_RIDGE",
+   "name": "Hummingbird Ridge (Zentraler Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Dick Long, Allen Steck, Paul Bacon, Frank Coale, John Evans, Jim Wilson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5th class, eine Stelle 5.7",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Seward-Gletscher unter dem Hummingbird Ridge",
+     "lat": 60.48,
+     "lon": -140.435,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome (13.000 Fuß)",
+     "lat": 60.5318,
+     "lon": -140.4035,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Wechtenquerung (Shovel Traverse)",
+     "lat": 60.5385,
+     "lon": -140.402,
+     "z": 3955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Hauptgipfel (19.300 Fuß)",
+     "lat": 60.563,
+     "lon": -140.4065,
+     "z": 5883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "The Prow, steiles brüchiges Eis mit 60 m Fixseil",
+     "von_z": 2180,
+     "bis_z": 2750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    },
+    {
+     "name": "Black Gendarme, Felsturm im fünften Grad",
+     "von_z": 2750,
+     "bis_z": 3250,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    },
+    {
+     "name": "Überwechteter Grat zum Snow Dome",
+     "von_z": 3250,
+     "bis_z": 3962,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    },
+    {
+     "name": "Shovel Traverse, rund 1.500 m waagrechte Wechten",
+     "von_z": 3962,
+     "bis_z": 3955,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    },
+    {
+     "name": "10-Fuß-Schneeaufschwung (5.7) und The Sickle",
+     "von_z": 3955,
+     "bis_z": 4400,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    },
+    {
+     "name": "Rund 600 m Firnwand mit 45 Grad zum Plateau",
+     "von_z": 4400,
+     "bis_z": 5883,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    },
+    {
+     "name": "Über das Plateau zum Gipfel",
+     "von_z": 5883,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/",
+    "https://gripped.com/profiles/climbers-spent-34-days-on-this-12000-foot-route-in-1965/"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Mount Logan south face routes Catenary Ridge Orion Spur Early Bird buttress first ascent American Alpine Journal",
+    "Creighton Nettle 1990 Mount Logan Thunderbird Hummingbird Ridge",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mount-logans-hummingbird-ridge/ (Hummingbird Ridge)"
+   ],
+   "offen": "Aufstieg 6.7. bis 9.8.1965, Ostgipfel und Hauptgipfel am 7.8., Westgipfel am 8.8., Abstieg über den King Trench. Die Route gilt als nicht vollständig wiederholt. Cheesmond und Freer kamen 1987 beim Wiederholungsversuch um. Lage der Stellen nach Höhenangaben und Gelände geschätzt. Am Shovel Traverse geht es leicht hinunter (runter)."
+  },
+  {
+   "id": "ROUTE_MOUNT_LOGAN_THUNDERBIRD_VARIATION_OF_HUMMINGBIRD_RIDGE",
+   "name": "Hummingbird Ridge, Thunderbird-Variante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Geoff Creighton, David Nettle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fels UIAA V bis VI, Eis bis 60 Grad",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am Fuß der Südwand (2.400 m)",
+     "lat": 60.515,
+     "lon": -140.39,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Serac (12.000 Fuß)",
+     "lat": 60.534,
+     "lon": -140.3965,
+     "z": 3658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Hummingbird Ridge (14.000 Fuß)",
+     "lat": 60.5455,
+     "lon": -140.404,
+     "z": 4267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Hauptgipfel (19.300 Fuß)",
+     "lat": 60.563,
+     "lon": -140.4065,
+     "z": 5883,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Enger zerrissener Eisbruch in die Rinne",
+     "von_z": 2400,
+     "bis_z": 2900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/"
+    },
+    {
+     "name": "700 m Eisflanke links aus der Rinne",
+     "von_z": 2900,
+     "bis_z": 3658,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/"
+    },
+    {
+     "name": "Steilerer Eishang über dem Felsband mit Mixedstellen",
+     "von_z": 3658,
+     "bis_z": 4267,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 1,
+     "fest": "mittel",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/"
+    },
+    {
+     "name": "Oberer Grat und Gipfeleisfeld mit 55 Grad",
+     "von_z": 4267,
+     "bis_z": 5883,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 5883,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-teddy-first-ascent-and-mt-logan-hummingbird-ridge-thunderbird-variation/",
+    "https://gripped.com/profiles/climbers-spent-34-days-on-this-12000-foot-route-in-1965/"
+   ],
+   "gesucht": [
+    "Mount Logan Thunderbird variation first ascent year Hummingbird Ridge couloir climbers 1996",
+    "Creighton Nettle 1990 Mount Logan Thunderbird Hummingbird Ridge",
+    "Mount Logan south face routes Catenary Ridge Orion Spur Early Bird buttress first ascent American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/hummingbird-ridges-thunderbird-variation/ (Thunderbird Variation)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-teddy-first-ascent-and-mt-logan-hummingbird-ridge-thunderbird-variation/ (Thunderbird Variation 2000)"
+   ],
+   "offen": "Gipfel am 29.4. Das Jahr 1990 stammt aus dem Bericht im American Alpine Journal 1991, Gripped nennt 1991. 8 Tage Aufstieg, Abstieg über den Ostgrat. Die Felsstellen bis UIAA VI stammen aus dem Bericht von 2000 (Christian Zinsli), der etwas anders ausstieg. Linie der Variante geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_LOGAN_WARBLER_RIDGE",
+   "name": "Warbler Ridge (Ostsüdost-Pfeiler des Ostgipfels)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Dave Jones, Frank Baumann, Fred Thiessen, Jay Page, René Bucher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5th class (Gendarm)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Seward-Gletscher unter dem Warbler Ridge",
+     "lat": 60.515,
+     "lon": -140.33,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm (11.000 Fuß)",
+     "lat": 60.533,
+     "lon": -140.342,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Vorgipfel, wo sich der Pfeiler teilt",
+     "lat": 60.5412,
+     "lon": -140.336,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand auf 15.000 Fuß",
+     "lat": 60.5565,
+     "lon": -140.342,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Ostgipfel (17.500 Fuß)",
+     "lat": 60.57,
+     "lon": -140.358,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne auf den Grat",
+     "von_z": 2000,
+     "bis_z": 2700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "Steile Rinnen unter der Gratschneide zum Gendarm",
+     "von_z": 2700,
+     "bis_z": 3353,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "Gendarm, fünfter Grad und 75 m Seilbrücke",
+     "von_z": 3353,
+     "bis_z": 3550,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "Grat zum Vorgipfel",
+     "von_z": 3550,
+     "bis_z": 3950,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "Doppelt überwechteter Grat",
+     "von_z": 3950,
+     "bis_z": 4572,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "Frostgesprengter Fels mit dünnem Schnee und Eisbauch",
+     "von_z": 4572,
+     "bis_z": 4900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "300 m Hang in den Sattel",
+     "von_z": 4900,
+     "bis_z": 5334,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    },
+    {
+     "name": "Über das Plateau zum Hauptgipfel",
+     "von_z": 5334,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/",
+    "https://publications.americanalpineclub.org/articles/12197853901/North-America-Canada-Yukon-Territory-Mount-Logan"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Mount Logan Warbler Ridge 1977 Jones Baumann Thiessen Page Bucher south face first ascent camps",
+    "Mount Logan east-southeast spur 1977 first ascent American Alpine Journal south-southeast",
+    "Warbler Ridge Mount Logan 1977 first ascent Jones Baumann second ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-warbler-ridge-or-east-southeast-buttress-of-east-peak/ (Warbler Ridge)"
+   ],
+   "offen": "Hauptgipfel am 19.6.1977, Abstieg über den Ostgrat. Werte je Abschnitt und Lage der Stellen geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_CATENARY_RIDGE",
+   "name": "Catenary Ridge zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "David Ingalls, Warren Bleser, Steven Connary, James Given, Carlos Plummer, Donald Schmechel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 5 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Logan-Gletscher unter dem Catenary Ridge (7.500 Fuß)",
+     "lat": 60.628,
+     "lon": -140.27,
+     "z": 2286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Aufstieg zum Grat (10.250 Fuß)",
+     "lat": 60.615,
+     "lon": -140.272,
+     "z": 3124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dak Tower (12.500 Fuß)",
+     "lat": 60.6085,
+     "lon": -140.2715,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Catenary Peak (13.500 Fuß)",
+     "lat": 60.6097,
+     "lon": -140.2985,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Catenary Col",
+     "lat": 60.604,
+     "lon": -140.322,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 7 am Serac (16.350 Fuß)",
+     "lat": 60.5875,
+     "lon": -140.351,
+     "z": 4983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 8 nördlich des Ostgipfels (17.500 Fuß)",
+     "lat": 60.583,
+     "lon": -140.362,
+     "z": 5334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Stuart Peak)",
+     "lat": 60.574,
+     "lon": -140.366,
+     "z": 5898,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang vom Gletscher auf den Grat",
+     "von_z": 2286,
+     "bis_z": 3124,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    },
+    {
+     "name": "Grat zum Dak Tower",
+     "von_z": 3124,
+     "bis_z": 3810,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    },
+    {
+     "name": "Überwechteter Grat zum Catenary Peak",
+     "von_z": 3810,
+     "bis_z": 4115,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    },
+    {
+     "name": "Eisbruch in den Catenary Col, Spalte mit Hilfsmitteln",
+     "von_z": 4115,
+     "bis_z": 3600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    },
+    {
+     "name": "Wechten, Abseilstelle und Schneewand mit 65 Grad",
+     "von_z": 3600,
+     "bis_z": 4983,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    },
+    {
+     "name": "Eiswände und Randkluft unter dem Plateau",
+     "von_z": 4983,
+     "bis_z": 5334,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    },
+    {
+     "name": "Hang zum Ostgipfel",
+     "von_z": 5334,
+     "bis_z": 5898,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/"
+   ],
+   "gesucht": [
+    "Mount Logan south face routes Catenary Ridge Orion Spur Early Bird buttress first ascent American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-catenary-ridge-of-logan/ (Catenary Ridge)"
+   ],
+   "offen": "Ostgipfel am 19.7.1967, der Hauptgipfel wurde nicht erreicht. Ohne Gesamtgrad. Vom Catenary Peak geht es hinunter in den Sattel (runter). Lage der Punkte nach Höhenangaben und Gelände geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LOGAN_HUBSEW",
+   "name": "HubSew Ridge (Ostsüdostgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Vin Hoeman, Will Harrison",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 6 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß des HubSew Ridge auf dem Hubbard-Gletscher",
+     "lat": 60.548,
+     "lon": -140.24,
+     "z": 2408,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im Sattel (10.500 Fuß)",
+     "lat": 60.555,
+     "lon": -140.27,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechtenlager (13.000 Fuß)",
+     "lat": 60.566,
+     "lon": -140.29,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Venturi-Lager auf dem Ostgrat (14.500 Fuß)",
+     "lat": 60.572,
+     "lon": -140.2935,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Stuart Peak)",
+     "lat": 60.574,
+     "lon": -140.366,
+     "z": 5898,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordseite hinauf zwischen Eisblöcken, fast senkrechte Seillängen",
+     "von_z": 2408,
+     "bis_z": 3200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196804600"
+    },
+    {
+     "name": "Grat mit steilen Stufen, weichem Schnee und großen Wechten",
+     "von_z": 3200,
+     "bis_z": 3962,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196804600"
+    },
+    {
+     "name": "Einmündung in den Ostgrat",
+     "von_z": 3962,
+     "bis_z": 4420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196804600"
+    },
+    {
+     "name": "Ostgrat zum Ostgipfel",
+     "von_z": 4420,
+     "bis_z": 5898,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196804600"
+    },
+    {
+     "name": "Über das Plateau zum Hauptgipfel",
+     "von_z": 5898,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196804600"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196804600"
+   ],
+   "gesucht": [
+    "Mount Logan north face spur first ascent Schoening route 1953 Independence Ridge 1964 Glidden East-southeast spur 1977",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196804600 (A Logan Traverse)"
+   ],
+   "offen": "Hauptgipfel am 19.7.1967 als Teil einer Überschreitung. Ohne Gesamtgrad, ohne Fixseile. Lage der Punkte geschätzt. Zwischen Ostgipfel und Hauptgipfel liegt das Plateau."
+  },
+  {
+   "id": "MM_NEU_LOGAN_INDEPENDENCE_RIDGE",
+   "name": "Independence Ridge (Nordostgrat in der Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1964,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Gregg Blomberg, Edward Amstutz, William H. Bassett, Robert Baker, Richard Springgate, David Stelling, Thomas Stewart",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 5 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz im Becken unter dem Independence Ridge (8.300 Fuß)",
+     "lat": 60.6468,
+     "lon": -140.392,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Independence Ridge (9.650 Fuß)",
+     "lat": 60.642,
+     "lon": -140.401,
+     "z": 2941,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Independence Ridge (10.850 Fuß)",
+     "lat": 60.6375,
+     "lon": -140.41,
+     "z": 3307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Independence Ridge (14.150 Fuß)",
+     "lat": 60.63,
+     "lon": -140.426,
+     "z": 4313,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 auf dem Gipfelgletscher (15.850 Fuß)",
+     "lat": 60.627,
+     "lon": -140.444,
+     "z": 4831,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel (North Peak)",
+     "lat": 60.618,
+     "lon": -140.462,
+     "z": 5545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Becken an einer Felsflosse vorbei, 135 m Lawinenhang mit 60 Grad",
+     "von_z": 2530,
+     "bis_z": 2941,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/"
+    },
+    {
+     "name": "8 m Eiswand und Grat über Lager 1",
+     "von_z": 2941,
+     "bis_z": 3307,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/"
+    },
+    {
+     "name": "Grat mit Eisbruch und Messerschneide",
+     "von_z": 3307,
+     "bis_z": 4313,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/"
+    },
+    {
+     "name": "Plateau und Spaltengletscher",
+     "von_z": 4313,
+     "bis_z": 4831,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/"
+    },
+    {
+     "name": "Lange Gletscherhänge unter dem Nordostgipfel",
+     "von_z": 4831,
+     "bis_z": 5545,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/"
+    },
+    {
+     "name": "Übergang zum Hauptgipfel",
+     "von_z": 5545,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/",
+    "https://summitpost.org/first-ascent-independence-ridge/169706"
+   ],
+   "gesucht": [
+    "Independence Ridge Mount Logan 1964 first ascent members summit July 4",
+    "Blomberg 1964 Mount Logan north ridge \"Independence Ridge\" American Alpine Journal 1965 Seattle Colorado expedition",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mount-logans-independence-ridge/ (Independence Ridge)",
+    "Seite geöffnet https://summitpost.org/first-ascent-independence-ridge/169706 (Independence Ridge)"
+   ],
+   "offen": "Hauptgipfel am 4.7.1964 nach 26 Tagen, rund 3.400 m Fixseil. 1965 von einer japanischen Gruppe wiederholt. Ohne Gesamtgrad. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_CENTENNIAL_RIDGE",
+   "name": "Centennial Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Gerald Holdsworth, K. Blackwood, David P. Jones, Kobi Wyss",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 4 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager im Kessel unter dem Centennial Ridge (8.300 Fuß)",
+     "lat": 60.6362,
+     "lon": -140.3744,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Centennial Ridge (10.000 Fuß)",
+     "lat": 60.6355,
+     "lon": -140.3795,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Centennial Ridge (13.300 Fuß)",
+     "lat": 60.628,
+     "lon": -140.41,
+     "z": 4054,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Centennial Ridge (16.100 Fuß)",
+     "lat": 60.627,
+     "lon": -140.445,
+     "z": 4907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 auf dem Plateau (17.400 Fuß)",
+     "lat": 60.61,
+     "lon": -140.462,
+     "z": 5304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 7 bei den Felsen am Westgipfel (19.410 Fuß)",
+     "lat": 60.5793,
+     "lon": -140.4325,
+     "z": 5916,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flanke vom Kessel auf den Grat",
+     "von_z": 2530,
+     "bis_z": 3048,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197719603"
+    },
+    {
+     "name": "Langer scharfer Grat mit Fixseilen",
+     "von_z": 3048,
+     "bis_z": 4054,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197719603"
+    },
+    {
+     "name": "Oberer Grat bis zur Vereinigung mit dem Independence Ridge",
+     "von_z": 4054,
+     "bis_z": 4907,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197719603"
+    },
+    {
+     "name": "Gipfelgletscher zum Plateau",
+     "von_z": 4907,
+     "bis_z": 5304,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197719603"
+    },
+    {
+     "name": "Hänge zum Westgipfel",
+     "von_z": 5304,
+     "bis_z": 5916,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197719603"
+    },
+    {
+     "name": "Vom Westgipfel zum Hauptgipfel",
+     "von_z": 5916,
+     "bis_z": 5959,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197719603"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197719603",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-attempt-on-a-north-ridge-of-mount-logan/"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Mount Logan north face spur first ascent Schoening route 1953 Independence Ridge 1964 Glidden East-southeast spur 1977",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197719603 (Centennial Ridge)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-attempt-on-a-north-ridge-of-mount-logan/ (Nordgrat-Versuch 1967)"
+   ],
+   "offen": "Wyss stand am 31.7.1976 auf dem Hauptgipfel, rund 1.300 m Fixseil, Abstieg über den King Trench. 1967 war eine Gruppe aus British Columbia an einem Nordgrat westlich des Independence Ridge bis 11.000 Fuß gekommen. Ohne Gesamtgrad. Verlauf des Grats im Gelände geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_SOUTH_SOUTHWEST_RIDGE",
+   "name": "Südsüdwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Alan Burgess, Raymond Jotterand, Jim Elzinga, John Lauchlan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F8+, A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Südkessel (9.000 Fuß)",
+     "lat": 60.54,
+     "lon": -140.457,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der 750-m-Rinne auf den Grat",
+     "lat": 60.548,
+     "lon": -140.465,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenlager (17.000 Fuß)",
+     "lat": 60.569,
+     "lon": -140.44,
+     "z": 5182,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "750 m Eisrinne, nachts geklettert",
+     "von_z": 2743,
+     "bis_z": 3505,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-south-southwest-ridge/"
+    },
+    {
+     "name": "Felsriegel bis 5.8+ und A1",
+     "von_z": 3505,
+     "bis_z": 4300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "mittel",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-south-southwest-ridge/"
+    },
+    {
+     "name": "Mixedgelände über dem Felsriegel",
+     "von_z": 4300,
+     "bis_z": 5182,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-south-southwest-ridge/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 5182,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-south-southwest-ridge/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-south-southwest-ridge/",
+    "https://publications.americanalpineclub.org/articles/12198055700"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-south-southwest-ridge/ (South-Southwest Ridge)"
+   ],
+   "offen": "Burgess und Jotterand am 30.6.1979 auf dem Gipfel, die anderen am Tag darauf, nach 15 Tagen. Abstieg mit Ski über den Normalweg. Vorher vier vergebliche Versuche anderer. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Michael Down, Paul Kindree, John Howe, Reid Carter, John Wittmayer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 5 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im westlichsten Kessel des oberen Logan-Gletschers (8.500 Fuß)",
+     "lat": 60.662,
+     "lon": -140.595,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3, wo der Eissporn auf den Grat trifft (12.200 Fuß)",
+     "lat": 60.6515,
+     "lon": -140.588,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf der Gratschulter (12.400 Fuß)",
+     "lat": 60.648,
+     "lon": -140.586,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau am Nordwestgrat",
+     "lat": 60.634,
+     "lon": -140.55,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Eissporn auf den Grat",
+     "von_z": 2591,
+     "bis_z": 3719,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198055901"
+    },
+    {
+     "name": "Flacher Gratabschnitt zur Schulter",
+     "von_z": 3719,
+     "bis_z": 3780,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198055901"
+    },
+    {
+     "name": "Cockscomb-Eisturm und gezackter Grat, 600 m Querung",
+     "von_z": 3780,
+     "bis_z": 4200,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198055901"
+    },
+    {
+     "name": "Eistürme und Eisbruch zum Plateau",
+     "von_z": 4200,
+     "bis_z": 5050,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198055901"
+    },
+    {
+     "name": "Über das Plateau zum Gipfel",
+     "von_z": 5050,
+     "bis_z": 5959,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198055901"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198055901"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198055901 (Northwest Ridge 1979)"
+   ],
+   "offen": "Plateau am 15.6.1979, Gipfel um den 19.6., Abstieg über den King Trench. Ohne Gesamtgrad. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_WEST_RIDGE",
+   "name": "Westgrat zum Westgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Steven Davis, Roger Hirt, George Seivwright, Jonathan Waterman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 6 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Rinne im King Trench",
+     "lat": 60.592,
+     "lon": -140.588,
+     "z": 3920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöhe über der 750-m-Rinne",
+     "lat": 60.598,
+     "lon": -140.57,
+     "z": 4682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granittürme am Westgrat",
+     "lat": 60.6075,
+     "lon": -140.5495,
+     "z": 5197,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Westgrats auf das Plateau",
+     "lat": 60.608,
+     "lon": -140.522,
+     "z": 5560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateaulager unter dem Westgipfel",
+     "lat": 60.595,
+     "lon": -140.47,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel (Philippe Peak)",
+     "lat": 60.579,
+     "lon": -140.432,
+     "z": 5925,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "750 m Eisrinne auf den Grat",
+     "von_z": 3920,
+     "bis_z": 4682,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/"
+    },
+    {
+     "name": "Grat mit Wechten und Granittürmen",
+     "von_z": 4682,
+     "bis_z": 5197,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/"
+    },
+    {
+     "name": "Eisseillänge mit 75 Grad und flacher werdender Grat",
+     "von_z": 5197,
+     "bis_z": 5560,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/"
+    },
+    {
+     "name": "Hinunter auf das Plateau",
+     "von_z": 5560,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/"
+    },
+    {
+     "name": "Hänge zum Westgipfel",
+     "von_z": 5250,
+     "bis_z": 5925,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/",
+    "https://publications.americanalpineclub.org/articles/12197911800"
+   ],
+   "gesucht": [
+    "Mount Logan all routes first ascents King Trench East Ridge Hummingbird Ridge Warbler Northwest ridge history",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mount-logans-west-ridge/ (West Ridge)"
+   ],
+   "offen": "Start am 9.6.1978, Westgipfel am 11.7. Der Hauptgipfel wurde nicht erreicht. Ohne Gesamtgrad. Vom Grat geht es hinunter auf das Plateau (runter). Lage der Punkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LOGAN_NORTH_SPUR_1974",
+   "name": "Nordsporn (Schuttenberg, damals Nordwestgrat genannt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
+   "erstbegeher": "Kurt Schuttenberg, Bruce Balderston, Al Mathews, Dave Sweet",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 7 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordsporns auf dem Logan-Gletscher (7.500 Fuß)",
+     "lat": 60.662,
+     "lon": -140.512,
+     "z": 2286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn auf 12.000 Fuß",
+     "lat": 60.6475,
+     "lon": -140.512,
+     "z": 3658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 7 unter dem Eisabbruch",
+     "lat": 60.6415,
+     "lon": -140.508,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Eisabbruchs (14.500 Fuß)",
+     "lat": 60.64,
+     "lon": -140.506,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmaler Grat aus lockerem Schnee über bröckligem Fels",
+     "von_z": 2286,
+     "bis_z": 3658,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-northwest-ridge/"
+    },
+    {
+     "name": "Steiles Eis bis 75 Grad",
+     "von_z": 3658,
+     "bis_z": 4300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-northwest-ridge/"
+    },
+    {
+     "name": "45 m durchlöchertes Eis am Abbruch",
+     "von_z": 4300,
+     "bis_z": 4420,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-northwest-ridge/"
+    },
+    {
+     "name": "Über das Plateau zu West- und Hauptgipfel",
+     "von_z": 4420,
+     "bis_z": 5959,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-northwest-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-northwest-ridge/",
+    "https://publications.americanalpineclub.org/articles/12198055901"
+   ],
+   "gesucht": [
+    "Mount Logan 1974 Schuttenberg north face spur first ascent \"Logan\" American Alpine Journal 1975",
+    "Schuttenberg 1974 Mount Logan new route north side expedition AAJ 1975",
+    "Kurt Schuttenberg Mount Logan northwest ridge expedition",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-logan-northwest-ridge/ (Nordsporn 1974)"
+   ],
+   "offen": "West- und Hauptgipfel am 30.6., Abstieg über den King Trench. Das Jahr 1974 folgt aus dem Band 1975 des American Alpine Journal, im Bericht selbst steht es nicht. Der Sporn liegt in der Nordwand, die genaue Lage ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_ORION_SPUR",
+   "name": "Orion Spur",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Jay Burbee, Jeremy Frimer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Eis 4 (geschätzt)",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Orion Spur (2.600 m)",
+     "lat": 60.6206,
+     "lon": -140.3324,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil des Orion Spur",
+     "lat": 60.6086,
+     "lon": -140.324,
+     "z": 3415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seracs am Orion Spur",
+     "lat": 60.5966,
+     "lon": -140.34,
+     "z": 4335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf das Plateau (4.800 m)",
+     "lat": 60.589,
+     "lon": -140.355,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel (Central Peak)",
+     "lat": 60.5678,
+     "lon": -140.4057,
+     "z": 5959,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sporn",
+     "von_z": 2600,
+     "bis_z": 3415,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-logan-the-orion-spur/"
+    },
+    {
+     "name": "Eisflanken bis 60 Grad",
+     "von_z": 3415,
+     "bis_z": 4335,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-logan-the-orion-spur/"
+    },
+    {
+     "name": "Umgehen der Seracs zum Plateau",
+     "von_z": 4335,
+     "bis_z": 4800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-logan-the-orion-spur/"
+    },
+    {
+     "name": "Über das Plateau zum Gipfel",
+     "von_z": 4800,
+     "bis_z": 5959,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-logan-the-orion-spur/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-logan-the-orion-spur/"
+   ],
+   "gesucht": [
+    "Mount Logan south face routes Catenary Ridge Orion Spur Early Bird buttress first ascent American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-st-elias-range-kluane-national-park-reserve-mt-logan-the-orion-spur/ (Orion Spur)"
+   ],
+   "offen": "Gipfel am 29.5., Abstieg über den King Trench. Das Jahr 2002 folgt aus dem Band 2003 des American Alpine Journal. Ohne Gesamtgrad. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_LOGAN_ITO",
+   "name": "Südwand: I-TO",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Yasushi Okada, Katsutaka Yokoyama",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+ M6 WI5",
+   "grad_uiaa": "Fels V, Eis 7",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in die Südwand unter dem Ostgipfel",
+     "lat": 60.548,
+     "lon": -140.372,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schlüsselkamins",
+     "lat": 60.555,
+     "lon": -140.371,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Schlüsselkamins",
+     "lat": 60.559,
+     "lon": -140.371,
+     "z": 4380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spalte über der Wand",
+     "lat": 60.567,
+     "lon": -140.369,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Stuart Peak)",
+     "lat": 60.574,
+     "lon": -140.366,
+     "z": 5898,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Eisfelder und Rinnen",
+     "von_z": 3350,
+     "bis_z": 4100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/i-to/"
+    },
+    {
+     "name": "Schlüsselkamin mit dünnem Eis und losem Fels",
+     "von_z": 4100,
+     "bis_z": 4380,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/i-to/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 4380,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/i-to/"
+    },
+    {
+     "name": "Hänge zum Ostgipfel",
+     "von_z": 5300,
+     "bis_z": 5898,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/i-to/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/i-to/",
+    "https://publications.americanalpineclub.org/articles/12201101600"
+   ],
+   "gesucht": [
+    "Mount Logan south face routes Catenary Ridge Orion Spur Early Bird buttress first ascent American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/i-to/ (I-TO)"
+   ],
+   "offen": "4. bis 8.5.2010, rund 2.500 m Wand, bis zum Ostgipfel, Abstieg über den Ostgrat. Ein Versuch 1998 (John Chilton, Rich Prohaska) kam nicht durch. Lage der Linie in der Wand geschätzt.",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
