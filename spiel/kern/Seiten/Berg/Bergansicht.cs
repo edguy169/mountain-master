@@ -240,7 +240,7 @@ public sealed partial class Bergansicht
             if (!gipfel && !platz || platz && (!o.StehtIm(q.Jahr) || o.Feld >= 0 && k.Grau(o.Feld))) continue;      // von Plätzen, die man nie gesehen hat, weiß man nichts
             string name = Ortsname(o.Name);
             if (gipfel && name.StartsWith("Punkt ", StringComparison.Ordinal)) continue;                          // Kuppen ohne Namen heißen in der Karte nach ihrer Höhe
-            if (!schon.Add(name)) continue;
+            name = _kern.Bergnamen.Ort(Welt.Gelaende.Ordner, name, _kern.Texte.Sprache == Texte.Grundsprache); if (!schon.Add(name)) continue;
             aus.Add(Schild(gipfel ? T("seite.feld_ort_hoehe", ("ort", name), ("hoehe", Fmt.Meter(o.Z))) : name, o.Art, o.Feld, o.X, o.Y, o.Z, linie.Contains(o.Feld)));
         }
         if (!aufTour) return aus;

@@ -47,7 +47,7 @@ public sealed partial class Spielwerte
     private void Rechne(IReadOnlyList<Tagesauftrag> auftraege)
     {
         var x = Ex!; int vorher = Mich.Wo; _t.Gruende = x.TagMitGruenden(() => _kern.RechneTagMitNotfall(auftraege)).Where(g => g is not (Haltegrund.Auftrag or Haltegrund.Ende or Haltegrund.Frage)).Distinct().ToList(); int feld = x.Lager[Math.Min(vorher, x.Lager.Count - 1)].Feld, jetzt = x.Lager[Math.Min(Mich.Wo, x.Lager.Count - 1)].Feld;
-        x.Ereignisse.RemoveAll(e => !Bekommtmit(e, feld, jetzt)); _kern.Lagerszenen?.Tag();
+        x.Ereignisse.RemoveAll(e => !Bekommtmit(e, feld, jetzt)); _t.Gemeldet = _kern.Lagerszenen?.Tagebuch.Count ?? 0; _kern.Lagerszenen?.Tag();
         _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); BisHeute(x.Heute);
     }
     /// <summary>Erzählt wird mit „du“, darum zählt nur, wobei die eigene Figur dabei war oder was in ihrem Lager geschah, und nicht der Weg der anderen (P39).</summary>
@@ -59,7 +59,7 @@ public sealed partial class Spielwerte
     private string Frage(string was) { _t.Frage = was; return Seitennamen.Frage; }
 
     /// <summary>Was die eigene Figur gestern im Lager mitbekommen hat, in denselben Sätzen wie am Berg (S4.7).</summary>
-    private string Lagermeldung => _kern.Lagerszenen is { } l && Ex is { } x && l.Tagebuch.LastOrDefault() is { } s && s.Tag >= x.Heute.AddDays(-1) ? string.Join(' ', s.Jetzt.Select(l.Erzaehler.Text).Concat(s.Gesagt.Select(g => g.Wer is { } w ? T("seite.spiel_sagt", ("name", l.Erzaehler.Name(w)), ("text", l.Erzaehler.Text(g))) : l.Erzaehler.Text(g)))) : "";
+    private string Lagermeldung => _kern.Lagerszenen is { } l && Ex is { } x && l.Tagebuch.Count > _t.Gemeldet && l.Tagebuch[^1] is { } s ? string.Join(' ', s.Jetzt.Select(l.Erzaehler.Text).Concat(s.Gesagt.Select(g => g.Wer is { } w ? T("seite.spiel_sagt", ("name", l.Erzaehler.Name(w)), ("text", l.Erzaehler.Text(g))) : l.Erzaehler.Text(g)))) : "";
 
     // ---- Warten, beobachten, erkunden, bevor es losgeht -------------------------------------------------------------------------------------------------------
 

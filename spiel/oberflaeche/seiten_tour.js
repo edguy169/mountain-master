@@ -61,7 +61,7 @@
       h('div', '.oben', null, [h('h2', '', null, b.titel), h('span', '.spaeter', null, h('button', '.tinte.niedrig', { bei: s('expedition', 'in_3d'), aus: !b.karte, merk: 'in_3d' }, t('seite.alle_in_3d')))]),
       h('div', '.zeichnungsflaeche', null, [
         B.umriss(b.begangen.concat(b.offen.slice(1)), 716, 372, teile), b.lager.map(schild), schild(b.gipfel),
-        hier ? h('div', '.lagerschild.hier', { stil: hier.x > 500 ? { right: (716 - hier.x + 16) + 'px', top: (hier.y + 6) + 'px' } : { left: (hier.x + 16) + 'px', top: (hier.y + 6) + 'px' } }, [h('span', '.koepfe', null, hier.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null
+        hier ? h('div', '.lagerschild.hier', { stil: hier.x > 500 ? { right: (716 - hier.x + 16) + 'px', top: Math.min(hier.y + 6, 332) + 'px' } : { left: (hier.x + 16) + 'px', top: Math.min(hier.y + 6, 332) + 'px' } }, [h('span', '.koepfe', null, hier.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })), h('span', '', null, h('strong', '', null, hier.hoehe))]) : null
       ])
     ]));
   }
@@ -203,7 +203,7 @@
         h('section', '.kasten.seil', null, [
           kastenkopf(t('seite.berg_seilschaft'), weiter(t('seite.berg_rucksaecke'), s(b, 'rucksaecke'))),
           h('div', '.menschen', null, d.leute.map(mensch)),
-          paar(t('seite.berg_essen'), d.essen)
+          d.essen ? paar(t('seite.berg_essen'), d.essen) : null
         ]),
         h('section', '.kasten.heute', null, [
           kastenkopf(t('seite.berg_heute'), weiter(t('seite.berg_ganze_tour'), s(b, 'ganze_tour'))),

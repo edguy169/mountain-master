@@ -96,6 +96,8 @@ public sealed class Tourstand
     public List<HandAuftrag> Heute { get; set; } = new();
     /// <summary>Wie der Spieler Etappen spielen will, sobald er es einmal gesagt hat. Vorher gilt die Voreinstellung (P36).</summary>
     public Entscheiden.Spielweise? Weise { get; set; }
+    /// <summary>So viele Tagesmeldungen gab es vor dem letzten Tag. Nur was danach kam, ist neu.</summary>
+    public int Gemeldet { get; set; }
     /// <summary>Warum es zuletzt anhielt.</summary>
     public List<Haltegrund> Gruende { get; set; } = new();
     /// <summary>Was vom Ausgangspunkt aus und auf früheren Etappen passiert ist. Die Szenen der laufenden Tour stehen im Tagebuch des Kerns.</summary>

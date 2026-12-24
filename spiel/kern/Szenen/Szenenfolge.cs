@@ -270,9 +270,11 @@ public sealed partial class Szenenfolge
     }
 
     /// <summary>Geschätzte Dauer in vollen Stunden, ab zwei Tagen in Tagen.</summary>
-    private static TextRef? Dauer(double stunden, bool hinauf)
+    /// <param name="etappe">Auf einer Etappe der Expedition geht es nur bis ins nächste Lager, nicht bis ganz oben.</param>
+    private static TextRef? Dauer(double stunden, bool hinauf, bool etappe = false)
     {
-        int h = (int)Math.Round(stunden, MidpointRounding.AwayFromZero); if (stunden <= 0) return null; if (h >= 48) return TextRef.Von(hinauf ? "szene.dauer_tage_hinauf" : "szene.dauer_tage_hinunter", ("zahl", (int)Math.Round(h / 24.0, MidpointRounding.AwayFromZero)));
+        int h = (int)Math.Round(stunden, MidpointRounding.AwayFromZero); if (stunden <= 0) return null; if (hinauf && etappe) return h >= 48 ? TextRef.Von("szene.dauer_tage_etappe", ("zahl", (int)Math.Round(h / 24.0, MidpointRounding.AwayFromZero))) : h < 1 ? TextRef.Von("szene.dauer_kurz_etappe") : h == 1 ? TextRef.Von("szene.dauer_eine_etappe") : TextRef.Von("szene.dauer_etappe", ("zahl", h));
+        if (h >= 48) return TextRef.Von(hinauf ? "szene.dauer_tage_hinauf" : "szene.dauer_tage_hinunter", ("zahl", (int)Math.Round(h / 24.0, MidpointRounding.AwayFromZero)));
         return h < 1 ? TextRef.Von(hinauf ? "szene.dauer_kurz_hinauf" : "szene.dauer_kurz_hinunter") : h == 1 ? TextRef.Von(hinauf ? "szene.dauer_eine_hinauf" : "szene.dauer_eine_hinunter") : TextRef.Von(hinauf ? "szene.dauer_hinauf" : "szene.dauer_hinunter", ("zahl", h));
     }
 
@@ -283,7 +285,7 @@ public sealed partial class Szenenfolge
         for (int i = 0; i < f.Moeglich.Count; i++)
         {
             var m = f.Moeglich[i]; string was = Entscheidungstexte.Schluessel(m.Art); bool hinauf = m.ZumZiel && !g.Abwaerts;
-            var dauer = Dauer(m.Stunden, hinauf);
+            var dauer = Dauer(m.Stunden, hinauf, g.Art == Gruppenart.Expedition && g.Auftrag && !g.Gipfeltag);
             int doppelt = l.FindIndex(x => x.Art == m.Art && x.Dauer?.Schluessel == dauer?.Schluessel && x.Dauer?.Werte.GetValueOrDefault("zahl") == dauer?.Werte.GetValueOrDefault("zahl")); if (doppelt >= 0) { if (i == f.Rat.Nr) l[doppelt] = l[doppelt] with { Nr = i, Rat = true }; continue; }
             l.Add(new Szenenwahl(i, m.Art, was, dauer, Entscheidungstexte.Meinung(_t.E, ich, m, f.Gefahr[i], f.Grenze), i == f.Rat.Nr));
         }
