@@ -53,9 +53,12 @@ public static class Szenentouren
         aus.AppendLine("\n--- Report ---"); foreach (var z in f.Bericht()) aus.AppendLine($"  {T.Hole(z.Name)}: {T.Hole(z.Wert)}"); return aus.ToString();
     }
 
+    /// <summary>Einem bricht unterwegs das Bein, nach so vielen Szenen.</summary>
+    public static string MitBeinbruch(Spielkern k, int wer, int nach, StringBuilder? aus = null, Action<Szene>? sieh = null) { int n = 0; return Lauf(k, aus, s => { sieh?.Invoke(s); if (++n == nach && k.Bergtour!.Gruppen[0].Leute.Count > wer) k.Koerperregeln.Verletze(k.Bergtour.Gruppen[0].Leute[wer].Koerper, Zustandsart.Beinbruch, Stufe.Schwer); }); }
+
     /// <summary>Für Beispiele im Bericht: dotnet run -- szenen --filter eiger --stufe 7.</summary>
-    public static void Zeige(string filter, long saat, Spielweise weise, TextWriter aus, int? stufe = null, int leute = 2, string sprache = "en")
+    public static void Zeige(string filter, long saat, Spielweise weise, TextWriter aus, int? stufe = null, int leute = 2, string sprache = "en", int? bricht = null, bool andere = false)
     {
-        foreach (var t in Alle.Where(t => t.Name.Contains(filter))) { using var k = Kern(t, saat, weise, leute, stufe); k.Texte.WaehleSprache(sprache); aus.WriteLine($"===== {t.Name}, Saat {saat}, {weise} ====="); if (Environment.GetEnvironmentVariable("MM_PLAN") is not null) foreach (var gr in k.Bergtour!.Gruppen) aus.WriteLine($"Plan {gr.Plan.Stunden:0.0} h hinauf, {gr.Auf.Stellen.Count} Stellen, Länge {gr.Auf.LaengeM:0} m, hoch {gr.Auf.Aufstieg:0} m, Werte {string.Join(" ", gr.Auf.Stellen.Select(x => x.Wert))}, " + string.Join(" ", gr.Auf.Stellen.Select((x, i) => $"{gr.Plan.StundenAb[i] - gr.Plan.StundenAb[i + 1]:0.0}"))); aus.WriteLine(Lauf(k)); aus.WriteLine($"  Szenen {k.Szenen!.Tagebuch.Count}, mit Frage {k.Szenen.Tagebuch.Count(s => s.Wahlen.Count > 0)}"); }
+        foreach (var t in Alle.Where(t => t.Name.Contains(filter))) { using var k = Kern(t, saat, weise, leute, stufe); k.Texte.WaehleSprache(sprache); aus.WriteLine($"===== {t.Name}, Saat {saat}, {weise} ====="); if (Environment.GetEnvironmentVariable("MM_PLAN") is not null) foreach (var gr in k.Bergtour!.Gruppen) aus.WriteLine($"Plan {gr.Plan.Stunden:0.0} h hinauf, {gr.Auf.Stellen.Count} Stellen, Länge {gr.Auf.LaengeM:0} m, hoch {gr.Auf.Aufstieg:0} m, Werte {string.Join(" ", gr.Auf.Stellen.Select(x => x.Wert))}, " + string.Join(" ", gr.Auf.Stellen.Select((x, i) => $"{gr.Plan.StundenAb[i] - gr.Plan.StundenAb[i + 1]:0.0}"))); if (andere) k.BeginneMitAnderen(DateOnly.FromDateTime(k.Bergtour!.Gruppen[0].Beginn)); aus.WriteLine(bricht is { } b ? MitBeinbruch(k, b, 3) : Lauf(k)); aus.WriteLine($"  Szenen {k.Szenen!.Tagebuch.Count}, mit Frage {k.Szenen.Tagebuch.Count(s => s.Wahlen.Count > 0)}"); }
     }
 }

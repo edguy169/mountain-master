@@ -23,7 +23,7 @@ public static class SzenenTests
         foreach (var t in Szenentouren.Alle)
         {
             if (Ort.Karte(t.Gegend) is null) { Console.WriteLine($"       {t.Name}: die Karte liegt hier nicht, ausgelassen"); continue; } int n0 = szenen, f0 = fragen, t0 = touren;
-            for (int i = 0; i < 12; i++)
+            for (int i = 0; i < (int.TryParse(Environment.GetEnvironmentVariable("MM_SZENEN"), out int mehr) ? mehr : 12); i++)
             {
                 using var k = Szenentouren.Kern(t, 100 + i, (Spielweise)(i % 4 == 2 ? 1 : i % 4 == 3 ? 2 : 0), 1 + (i + 1) % 4, t.Stufe - i % 3); if (i % 5 == 4) k.Texte.WaehleSprache("de"); var f = k.Szenen!; var uhr = new Stopwatch(); var letzte = new List<string>();
                 long gelesen = Dateizugriff.Gelesen, geschrieben = Dateizugriff.Geschrieben; Szene? s; int zaehler = 0;
@@ -156,5 +156,33 @@ public static class SzenenTests
         // Zum Vergleich: So oft würde die Tour ohne die Regeln für Szenen fragen
         for (int i = 0; i < 4; i++) { using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst, szenen: false); var t = k.Bergtour!; while (!t.Fertig) if (t.Frage is { } q) { roh++; t.Antworte(q.Rat.Nr); } else t.Schritt(); }
         Console.WriteLine($"       The Nose: {stellen / 4} Kletterstellen, {gefragt / 4.0:0.0} Fragen je Tour, ohne die Regeln wären es {roh / 4.0:0.0}"); Ist.Wahr(gefragt < roh * .75, "deutlich weniger Fragen");
+    }
+
+    [Pruefung("test")]
+    public static void Im_Notfall_wird_gefragt_und_erzaehlt()
+    {
+        int fragen = 0, touren = 0; var kam = new SortedSet<string>();
+        for (int i = 0; i < 14; i++)
+        {
+            var t = Szenentouren.Alle[1 + i % 2]; using var k = Szenentouren.Kern(t, 400 + i, i % 5 == 4 ? Spielweise.BeiGefahr : Spielweise.Selbst, 2 + i % 2); var f = k.Szenen!; bool probe = false;
+            string text = Szenentouren.MitBeinbruch(k, i % 4 == 3 ? 0 : 1, 2 + i % 3, sieh: s =>
+            {
+                Ist.Wahr(s.Saetze.Count() is >= 1 and <= 4, "höchstens vier Sätze"); foreach (var x in s.Saetze) kam.Add(x.Kennung.Length > 0 ? x.Kennung : x.Schluessel); if (s.Wahlen.All(w => w.Hilfe is null)) return; fragen++; Ist.Wahr(s.Notfall && s.Wahlen.Count(w => w.Rat) == 1, "roter Streifen und ein Rat");
+                if (probe) return; probe = true; string stand = JsonSerializer.Serialize(k.Speicherstand()); using var b = KletterHilfe.Neu(1); b.Betrete(t.Gegend); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(stand)!); var o = b.Szenen!.Offen!; Ist.Gleich(string.Join("|", s.Wahlen.Select(f.Text)), string.Join("|", o.Wahlen.Select(b.Szenen.Text)), "nach dem Laden dieselbe Frage"); b.Szenen.Waehle(Szenentouren.Rat(o)); Szenentouren.Lauf(b);
+            });
+            Sauber(text, t.Name); touren++; Ist.Wahr(f.ZuEnde, "zu Ende");
+        }
+        Console.WriteLine($"       {touren} Touren mit Beinbruch, {fragen} Fragen dazu: " + string.Join(", ", kam.Where(x => x.StartsWith("notfall.") || Bergereignisse.Alle.Any(a => a.Kennung == x && a.Gruppe == Ereignisgruppe.Not)))); Ist.Wahr(fragen >= 3, "der Spieler entscheidet, was er tut");
+    }
+
+    [Pruefung("test")]
+    public static void Mit_anderen_Teams_am_Berg()
+    {
+        var kam = new SortedDictionary<string, int>();
+        for (int i = 0; i < 4; i++)
+        {
+            using var k = Szenentouren.Kern(Szenentouren.Alle[i % 2 == 0 ? 2 : 0] with { Jahr = 1995 }, 500 + i, i == 3 ? Spielweise.Ueberspringen : Spielweise.Selbst); k.BeginneMitAnderen(DateOnly.FromDateTime(k.Bergtour!.Gruppen[0].Beginn)); string text = Szenentouren.Lauf(k, sieh: s => { foreach (var x in s.Saetze) if (x.Kennung.Length > 0 && x.Kennung.StartsWith("berg.") && Bergereignisse.Hole(x.Kennung).Gruppe == Ereignisgruppe.Andere) kam[x.Kennung[5..]] = kam.GetValueOrDefault(x.Kennung[5..]) + 1; }); Sauber(text, "mit anderen"); Ist.Wahr(k.Szenen!.ZuEnde && k.Bergtour.Fertig, "zu Ende");
+        }
+        Console.WriteLine("       " + string.Join(", ", kam.Select(x => $"{x.Key} {x.Value}")));
     }
 }
