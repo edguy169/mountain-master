@@ -107,6 +107,7 @@ public static class Vergleich
             Ausgang Eine(Spielkern k) { var t = BeginneFern(k, leute, k.Gelaende!.Route(r.Id)!, tag, Zielgewicht.Gross, new Zufall(100000 + i)); t.Laufe(); var a = Werte(t); a.Ereignisse = t.Ereignisse.Count; BeendeFern(k, leute); return a; }
             var u = Stopwatch.StartNew(); var nah = Eine(haupt); tNah += u.Elapsed.TotalMilliseconds; u.Restart(); var f2 = Eine(fern!); tFern += u.Elapsed.TotalMilliseconds; l.Add(new Paar(r.Id, tag, nah, f2));
             if (sage is not null && (nah.Oben != f2.Oben || nah.Tote != f2.Tote || Math.Abs(nah.Stunden - f2.Stunden) > 1)) sage($"   {i,4} {r.Id} {tag:dd.MM.} oben {nah.Oben}/{f2.Oben} tot {nah.Tote}/{f2.Tote} {nah.Stunden:0.0}/{f2.Stunden:0.0} h, erstes anderes Ereignis: {Erstes(nah.Tour, f2.Tour)}");
+            nah.Tour = f2.Tour = null!;         // sonst hält jede Tour ihre ganze Welt im Speicher
         }
         sage?.Invoke($"{gegend}: {zahl} Touren, nah {tNah / zahl:0.0} ms, fern {tFern / zahl:0.0} ms je Tour"); return l;
     }
