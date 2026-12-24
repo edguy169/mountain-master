@@ -607,7 +607,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 143.1 Oregon Cascades, Mount Jefferson (1 Ziele, 3 Einträge)
 
-- [ ] Mount Jefferson (3199 m), 3, `recherche/massiv_111/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_JEFFERSON.json`
+- [x] Mount Jefferson (3199 m), 3, `recherche/massiv_111/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_JEFFERSON.json`
 
 ### Stück 142.1 Oregon Cascades, Mount Hood (1 Ziele, 4 Einträge)
 
