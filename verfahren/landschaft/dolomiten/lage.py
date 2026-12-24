@@ -45,6 +45,7 @@ def setzen(K,L):
                 if e.get('oben_z'):ho=float(e['oben_z']);la,lo,_=w.punkt(S[-1,1],ho);en=dict(en,lat=round(la,6),lon=round(lo,6),z=round(ho))
                 if e.get('ende')=='wand':ho=hf+zo-zu;la,lo,_=w.punkt(S[-1,1],ho);en=dict(en,lat=round(la,6),lon=round(lo,6),z=round(ho))      # hört mitten in der Wand auf
                 for p,al in zip(r['wegpunkte'][:f],alt[:f]):neu.append(p);mitz.append((al['z'],p['z']))
+                neu+=[dict(name='Zwischenpunkt',genau='geschätzt',lat=q[0],lon=q[1],z=round(h(q[0],q[1]))) for q in e.get('zustieg',[])] if f else []      # Zustieg auf den Wegen aus OpenStreetMap (wegsuche.py zustiege)
                 P=[((al['z']-zu)/max(zo-zu,1),p) for p,al in zip(r['wegpunkte'][f:-1],alt[f:-1])]
                 T=sorted([(t,p) for t,p in P]+[(t,None) for t in np.linspace(0,1,max(2,int((ho-hf)/45)+1))[1:-1] if min(abs(t-q[0]) for q in P)>.04],key=lambda q:q[0])
                 for t,p in T:

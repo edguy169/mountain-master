@@ -48,4 +48,25 @@ def main():
         for q in e.get('auch',[]):L['routen'][q]=L['routen'][n]
         print(n,'Punkte',len(drin),'Länge',round(s[-1]),'Höhen',[(W[i]['z'],round(float(h[a]))) for a,i in punkte],'tiefste/höchste',round(float(h.min())),round(float(h.max())))
     json.dump(L,open(H+'/lage.json','w'),ensure_ascii=False,indent=0,separators=(',',':'))
-main()
+def zustiege():
+    """Zustieg jeder Wandroute vom letzten Punkt davor bis zum Wandfuß auf Wegen und gutem Gelände, höchstens 40 m neben dem gefundenen Weg"""
+    import laden
+    L=json.load(open(H+'/lage.json'))
+    for e in L['routen'].values():e.pop('zustieg',None)
+    json.dump(L,open(H+'/lage.json','w'),ensure_ascii=False,indent=0,separators=(',',':'));fertig={}
+    for D in laden.recherche(nr):
+        for r in D['routen']:
+            e=L['routen'].get(r['id'])
+            if not e or 'wand' not in e or not e.get('fuss',1):continue
+            f=e.get('fuss',1);a,b=[(r['wegpunkte'][q]['lat'],r['wegpunkte'][q]['lon']) for q in (f-1,f)];k=(a,b);ue=[tuple(q) for q in e.get('ueber',[])]
+            if k not in fertig:
+                w,h=suche([a]+ue+[b],False);s=np.r_[0,np.cumsum(np.hypot(*np.diff(w,axis=0).T))*5];drin=set()
+                def teile(x,y):
+                    if y-x<2:return
+                    u,v=w[x].astype(float),w[y].astype(float);d=v-u;ll=np.hypot(*d)+1e-9;q=w[x+1:y]-u;g=np.abs(q[:,0]*d[1]-q[:,1]*d[0])/ll*5/40+np.abs(h[x+1:y]-np.interp(s[x+1:y],[s[x],s[y]],[h[x],h[y]]))/60
+                    if g.max()>1:m=x+1+int(np.argmax(g));drin.add(m);teile(x,m);teile(m,y)
+                teile(0,len(w)-1);fertig[k]=[list(gr(*w[m])) for m in sorted(drin)];print(r['name'][:60],'Zustieg',round(s[-1]),'m, Punkte',len(drin),'Höhen',round(float(h[0])),round(float(h.max())),round(float(h[-1])),flush=True)
+            e['zustieg']=fertig[k]
+    json.dump(L,open(H+'/lage.json','w'),ensure_ascii=False,indent=0,separators=(',',':'))
+if sys.argv[2]=='zustiege':zustiege()
+else:main()

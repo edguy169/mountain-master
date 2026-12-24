@@ -15,7 +15,13 @@ def recherche(nr):
     fehlt=zi-{D['ziel'] for D in o}
     if fehlt:print('Ziele ohne Recherche',sorted(fehlt),flush=True)
     import lage
-    return lage.setzen(K,o)
+    o=lage.setzen(K,o)
+    import re      # Nachtrag 24.12.2026: Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo er eigens beschrieben ist, sonst zählt die Rechnung aus dem Gelände
+    for D in o:
+        for r in D['routen']:
+            for a in r['abschnitte']:
+                if a.get('gefahr')=='stein' and 'brüchig' not in str(a.get('fest')) and a.get('baustein')!='Rinne' and not re.search(r'[Rr]inne|Schlucht|Couloir|[Ss]teinschlag',a['name']):a['gefahr']=None
+    return o
 def laden(nr,neu=False):
     import daten as d,laender
     K=konfig(nr);A=arbeit(nr);B=K['grenzen'];ziel,form=d.gitter(*B,K['epsg'],K['res'])

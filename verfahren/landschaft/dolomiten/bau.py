@@ -276,6 +276,10 @@ class Massiv:
         name=(nah[0]+', ' if nah and np.hypot(nah[1]-mx,nah[2]-my)<2500 else '')+ri+'wand';zahl[name]=zahl.get(name,0)+1;name+=' %d'%zahl[name] if zahl[name]>1 else ''
         W=dict(name=name,kurz='a%03d'%wi,selbst=True)
         if g.sum()<2500:W['ansichten']=[]      # kleine Waende stehen nicht in der Liste fuer die Wand von vorn
+        rd=g.copy();rd[1:-1,1:-1]&=~(g[:-2,1:-1]&g[2:,1:-1]&g[1:-1,:-2]&g[1:-1,2:]);qx,qy=np.meshgrid(np.arange(-12.,13),np.arange(-12.,13));qo=np.argsort((qx**2+qy**2).ravel(),kind='stable');qx,qy=qx.ravel()[qo],qy.ravel()[qo]
+        for v,u in zip(*np.nonzero(rd)):      # einzelne Randpunkte, die nach dem Mass der Prüfung neben dem Gelände liegen, rücken an die nächste Stelle mit ihrer Höhe (höchstens 12 m)
+            x=np.clip(WX[v,u]+qx,0,(s.nx-2)*res);y=np.clip(WY[v,u]+qy,0,(s.ny-2)*res);i=(y/res).astype(int);j=(x/res).astype(int);q4=np.stack([s.z[i,j],s.z[i+1,j],s.z[i,j+1],s.z[i+1,j+1]]);gut=(q4.min(0)-dh-2<=hh[v])&(hh[v]<=q4.max(0)+dh+2)
+            if not gut[0] and gut.any():k=int(np.argmax(gut));WX[v,u]=x[k];WY[v,u]=y[k]
         return s.wandfertig(W,wi,WX,WY,WT,g,hh,aa-aa[0],0.,np.tile(e,(nu,1)),np.tile(d,(nu,1)))
     # ---------- alles zusammen ----------
     def bauen(s):
