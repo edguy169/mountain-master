@@ -1,0 +1,953 @@
+{
+ "ziel": "OBJ_HIMALAYA_BHUTAN_HIMALAYA_JITCHU_DRAKE",
+ "name": "Jitchu Drake",
+ "hoehe": 6662,
+ "lat": 27.85,
+ "lon": 89.33,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1988 am See",
+   "lat": 27.808,
+   "lon": 89.318,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 1984 am Gletschersee östlich",
+   "lat": 27.8522,
+   "lon": 89.3656,
+   "z": 4500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198621001/Asia-Bhutan-Jichu-Drake-1984"
+  },
+  {
+   "art": "scharte",
+   "name": "Col im Ostgrat",
+   "lat": 27.846,
+   "lon": 89.356,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südgipfel",
+   "lat": 27.844,
+   "lon": 89.335,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Jitchu Drake",
+   "lat": 27.85,
+   "lon": 89.33,
+   "z": 6662,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Jitchu_Drake"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JITCHU_DRAKE_SOUTH_FACE_TO_NORTH_SUMMIT",
+   "name": "Südwand und Südostgrat zum Nordgipfel (1988)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Doug Scott, Victor Saunders, Sharu Prabhu, Ende Mai 1988 (Erstbesteigung des Hauptgipfels)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe, Alpinstil",
+   "grad_uiaa": "Eis WI3",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am See (4300 m)",
+     "lat": 27.80222,
+     "lon": 89.31167,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager unter der Südwand",
+     "lat": 27.83139,
+     "lon": 89.31083,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Schneeband (5486 m)",
+     "lat": 27.84333,
+     "lon": 89.32278,
+     "z": 5486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund",
+     "lat": 27.84361,
+     "lon": 89.32833,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 27.84028,
+     "lon": 89.33361,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.844,
+     "lon": 89.335,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (höchster Punkt)",
+     "lat": 27.85,
+     "lon": 89.33,
+     "z": 6662,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher zum Wandfuß",
+     "von_z": 4300,
+     "bis_z": 4900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Eisbruch zum Plateau",
+     "von_z": 4900,
+     "bis_z": 5486,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Plateau und untere Wand",
+     "von_z": 5486,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Steiles Eis, etwa 750 m Wand bis zum Grat",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Verwächteter Grat zum Südgipfel",
+     "von_z": 6300,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Etwa 30 m hinab, Querung und Schneehänge der Westseite",
+     "von_z": 6600,
+     "bis_z": 6662,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf",
+    "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow",
+    "https://mef.org.uk/expeditions/anglo-indian-jitchu-drake-6790m"
+   ],
+   "offen": "Lager 1 laut Bericht, alle Lagen am Höhenraster geschätzt. Der Gipfeltag steht nicht genau da (nach dem 30. Mai). MEF nennt die Linie eine Variante der japanischen Route von 1984.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf (Südwand, Lager)",
+    "Seite geöffnet https://explorersweb.com/jitchu-drake-bhutans-angry-swallow (Südwand 1988)",
+    "Seite geöffnet https://mef.org.uk/expeditions/anglo-indian-jitchu-drake-6790m (Route 1988)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JITCHU_DRAKE_SUEDOSTGRAT_JAPAN_1984",
+   "name": "Südostgrat zum Südgipfel (Japaner 1984)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Keiichi Sudo, Moriya Hara, Ataru Deguchi, Kenzo Shinmazu, Kuniaki Yagihara, um den 20. Mai 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe, rund 3000 m Fixseil",
+   "grad_uiaa": "III, Eis WI3",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am See östlich des Ostgrats (4500 m)",
+     "lat": 27.85222,
+     "lon": 89.36583,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col im Ostgrat (5300 m)",
+     "lat": 27.84583,
+     "lon": 89.35611,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 27.84,
+     "lon": 89.34389,
+     "z": 5780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratzacken",
+     "lat": 27.84194,
+     "lon": 89.34,
+     "z": 6055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 27.84444,
+     "lon": 89.33806,
+     "z": 6314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.844,
+     "lon": 89.335,
+     "z": 6600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Col im Ostgrat",
+     "von_z": 4500,
+     "bis_z": 5430,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Querung unter den unteren Gratzacken",
+     "von_z": 5430,
+     "bis_z": 5780,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Verwächteter Grat",
+     "von_z": 5780,
+     "bis_z": 6055,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Steile Gratstufen, Fixseile",
+     "von_z": 6055,
+     "bis_z": 6314,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Gratrücken zum Südgipfel",
+     "von_z": 6314,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf",
+    "https://publications.americanalpineclub.org/articles/12198621001/Asia-Bhutan-Jichu-Drake-1984"
+   ],
+   "offen": "Endet am Südgipfel. Die Italiener wiederholten die Linie im Herbst 1984 bis 5900 m; am 15. September brach der Grat, Giorgio Corradini und Tiziano Nannuzzi starben.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/jitchu-drake-bhutans-angry-swallow (Japaner 1984)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf (Vorgeschichte)",
+    "Jitchu Drake south summit 1983 Austrian southwest ridge 1984 Japanese first ascent route Bhutan"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_JITCHU_DRAKE_SOUTH_SUMMIT_ROUTE",
+   "name": "Südwestgrat zum Südgipfel (Österreicher 1983)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Werner Sucher, Albert Egger, Alois Stuckler, Sepp Mayerl, Toni Ponholzer (Leiter Eduard Ratheiser), 17. Mai 1983",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schwierige Fels- und Eiskletterei, ohne Grad",
+   "grad_uiaa": "V (geschätzt), Eis WI3",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 (4800 m)",
+     "lat": 27.82333,
+     "lon": 89.32667,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5600 m)",
+     "lat": 27.83139,
+     "lon": 89.32944,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 (6096 m)",
+     "lat": 27.83694,
+     "lon": 89.33111,
+     "z": 6096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak (6500 m)",
+     "lat": 27.84222,
+     "lon": 89.33472,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.844,
+     "lon": 89.335,
+     "z": 6600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat, Fels und Eis",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Schwieriger Fels und Eis",
+     "von_z": 5600,
+     "bis_z": 6096,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 6096,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 6500,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Jitchu_Drake"
+   ],
+   "offen": "Endet am Südgipfel. Lagerhöhen belegt, Lage geschätzt. Die Österreicher gaben etwa 6800 m an.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/jitchu-drake-bhutans-angry-swallow (Österreicher 1983)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Jitchu_Drake (Südgipfel)",
+    "Jitchu Drake south summit 1983 Austrian southwest ridge 1984 Japanese first ascent route Bhutan"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_JITCHU_DRAKE_OSTGRAT_1983",
+   "name": "Ostgrat in ganzer Länge, Versuch der Japanerinnen (1983)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "Frauenexpedition um Junko Tabei",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abbruch bei etwa 5200 m am 14. Mai",
+   "grad_uiaa": "V (geschätzt)",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager (4300 m)",
+     "lat": 27.85306,
+     "lon": 89.385,
+     "z": 4365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4600 m)",
+     "lat": 27.85417,
+     "lon": 89.375,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 (5105 m)",
+     "lat": 27.84556,
+     "lon": 89.36139,
+     "z": 5105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt über Lager 2",
+     "lat": 27.84611,
+     "lon": 89.35389,
+     "z": 5464,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Ostgrat",
+     "von_z": 4365,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Gratrücken",
+     "von_z": 4600,
+     "bis_z": 5105,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Zu steil und schwierig, Abbruch",
+     "von_z": 5105,
+     "bis_z": 5464,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+   ],
+   "offen": "Lage geschätzt. Danach bestiegen sie den Sepchu Kang.",
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/jitchu-drake-bhutans-angry-swallow (Ostgrat 1983)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf (Versuch 1983)",
+    "Jitchu Drake ascent after 1988 new route Bhutan expedition summit AAJ south face east ridge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JITCHU_DRAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostgrat und weiter zum Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Zusammengesetzt aus 1984 und 1988",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": "III, Eis WI3",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am See östlich des Ostgrats (4500 m)",
+     "lat": 27.85222,
+     "lon": 89.36583,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col im Ostgrat (5300 m)",
+     "lat": 27.84583,
+     "lon": 89.35611,
+     "z": 5430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 27.84,
+     "lon": 89.34389,
+     "z": 5780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratzacken",
+     "lat": 27.84194,
+     "lon": 89.34,
+     "z": 6055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 27.84444,
+     "lon": 89.33806,
+     "z": 6314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.844,
+     "lon": 89.335,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (höchster Punkt)",
+     "lat": 27.85,
+     "lon": 89.33,
+     "z": 6662,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Col im Ostgrat",
+     "von_z": 4500,
+     "bis_z": 5430,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Querung unter den unteren Gratzacken",
+     "von_z": 5430,
+     "bis_z": 5780,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Verwächteter Grat",
+     "von_z": 5780,
+     "bis_z": 6055,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Steile Gratstufen, Fixseile",
+     "von_z": 6055,
+     "bis_z": 6314,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Gratrücken zum Südgipfel",
+     "von_z": 6314,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+    },
+    {
+     "name": "Hinüber zum Nordgipfel über die Westseite",
+     "von_z": 6600,
+     "bis_z": 6662,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mef.org.uk/expeditions/anglo-indian-jitchu-drake-6790m",
+    "https://explorersweb.com/jitchu-drake-bhutans-angry-swallow"
+   ],
+   "offen": "Zusammengesetzt und geschätzt: Japanische Route bis zum Südgipfel, dann wie 1988. So als Ganzes nicht belegt begangen.",
+   "gesucht": [
+    "Seite geöffnet https://mef.org.uk/expeditions/anglo-indian-jitchu-drake-6790m (leichtester Weg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_JITCHU_DRAKE_ABSTIEG",
+   "name": "Abstieg über Südgipfel und Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Scott, Saunders, Prabhu",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 27.83139,
+     "lon": 89.31083,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau",
+     "lat": 27.84306,
+     "lon": 89.32278,
+     "z": 5471,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratausstieg",
+     "lat": 27.84028,
+     "lon": 89.33361,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 27.844,
+     "lon": 89.335,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel (höchster Punkt)",
+     "lat": 27.85,
+     "lon": 89.33,
+     "z": 6662,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch hinab",
+     "von_z": 4900,
+     "bis_z": 5471,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Eiswand abklettern und abseilen",
+     "von_z": 5471,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf",
+     "abseilen": true,
+     "hoehe_m": 750
+    },
+    {
+     "name": "Grat vom Südgipfel",
+     "von_z": 6300,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    },
+    {
+     "name": "Westseite zum Südgipfel zurück",
+     "von_z": 6600,
+     "bis_z": 6662,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf"
+   ],
+   "offen": "Nur geschätzt: wie der Aufstieg.",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ%201989%2038-51%20Scott%20Bhutan.pdf (Abstieg)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
