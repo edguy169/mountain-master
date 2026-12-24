@@ -1,0 +1,720 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MARBORE",
+ "name": "Pic du Marboré",
+ "hoehe": 3248,
+ "lat": 42.69278,
+ "lon": 0.01167,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://www.carnets-de-montagne.com/cylindre-du-marbore-3325-m-pic-du-marbore-3248-m-petit-et-grand-astazou-3012-m-3071-m/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Col de la Cascade",
+   "lat": 42.68525,
+   "lon": -0.00212,
+   "z": 2931,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Sarradets",
+   "lat": 42.694,
+   "lon": -0.032,
+   "z": 2587,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.camptocamp.org/routes/389205/fr/pic-du-marbore-voie-normale-par-les-sarradets"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pic du Marboré",
+   "lat": 42.69278,
+   "lon": 0.01167,
+   "z": 3248,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Pic_de_Marbor%C3%A9"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PIC_DU_MARBOR_NORMAL_ROUTE_FROM_COL_DE_LA_CASCADE",
+   "name": "Normalweg über den Col de la Cascade",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "T5, Stellen I bis II",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Col de la Cascade",
+     "lat": 42.68525,
+     "lon": -0.00212,
+     "z": 2931,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aven du Marboré unter der Épaule",
+     "lat": 42.6862,
+     "lon": 0.003,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kalkstufe",
+     "lat": 42.6878,
+     "lon": 0.0075,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 42.6905,
+     "lon": 0.0095,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic du Marboré",
+     "lat": 42.69278,
+     "lon": 0.01167,
+     "z": 3248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col unter den Wänden der Épaule entlang",
+     "von_z": 2931,
+     "bis_z": 2975,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Karstboden, lange verschneit",
+     "von_z": 2975,
+     "bis_z": 3010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Durch die Kalkstufe mit einem steileren Firnfeld",
+     "von_z": 3010,
+     "bis_z": 3060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Im Zickzack auf das Gipfelplateau",
+     "von_z": 3060,
+     "bis_z": 3248,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pic du Marboré 3248 m voie normale col de la Cascade Brèche de Roland Franqueville 1865 coordonnées",
+    "Pic du Marboré voie normale depuis Brèche de Roland Col de la Cascade itinéraire sommet",
+    "Seite geöffnet: https://www.camptocamp.org/waypoints/40304/fr/pic-du-marbore (Erstbesteigung)"
+   ],
+   "quellen": [
+    "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html",
+    "https://www.topopyrenees.com/randonnee-pic-du-marbore-3248m/comment-page-1/",
+    "https://www.camptocamp.org/routes/389205/fr/pic-du-marbore-voie-normale-par-les-sarradets",
+    "https://whympr.com/fr/route/10057-pic-du-marbore-voie-normale-par-les-sarradets",
+    "http://www.imag-in-pyrenees.com/marboreCarte.html",
+    "https://en.wikipedia.org/wiki/Pic_de_Marbor%C3%A9",
+    "https://www.camptocamp.org/waypoints/40304/fr/pic-du-marbore"
+   ],
+   "offen": "Wann diese Linie zuerst gegangen wurde, ist nicht belegt. Erster auf dem Gipfel war wahrscheinlich Louis d’Orléans 1846 (camptocamp), sicher Henry Russell und Hippolyte Passet am 24.9.1865 (Wikipedia), deren Weg nicht beschrieben ist. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_PIC_DU_MARBOR_NORTH_FACE",
+   "name": "Nordwand, direkter Anstieg aus dem Felsenkessel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1945,
+   "erstbegeher": "G. Adagas und L. Malus vollendeten sie am 6. September 1945, unten Bazillac, de Monts und Passet 1887, Mitte Fazeuilles, Labedan und Ollivier 1936",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D+, 4c, 1450 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Grund des Felsenkessels",
+     "lat": 42.7035,
+     "lon": 0.004,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Stockwerk",
+     "lat": 42.7005,
+     "lon": 0.0048,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Stockwerk, Fuß der großen Verschneidung",
+     "lat": 42.6985,
+     "lon": 0.0065,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Stockwerk",
+     "lat": 42.6956,
+     "lon": 0.009,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 42.6943,
+     "lon": 0.0104,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic du Marboré",
+     "lat": 42.69278,
+     "lon": 0.01167,
+     "z": 3248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Klassische untere Wand von 1887 (AD)",
+     "von_z": 1750,
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/793707/es/pico-marbore-subida-directa-del-circo"
+    },
+    {
+     "name": "Bänder und Stufen des zweiten Kessels",
+     "von_z": 2000,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/146507"
+    },
+    {
+     "name": "Große Verschneidung von 1936 (D)",
+     "von_z": 2400,
+     "bis_z": 2850,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/793707/es/pico-marbore-subida-directa-del-circo"
+    },
+    {
+     "name": "Drittes Stockwerk von 1945 (D+)",
+     "von_z": 2850,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/793707/es/pico-marbore-subida-directa-del-circo"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3248,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/793707/es/pico-marbore-subida-directa-del-circo"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Pic du Marboré face nord voie première ascension 1963 Gavarnie couloir camptocamp",
+    "Pic du Marboré paroi de la Grande Cascade voie Adagas Malus montée directe nord Gavarnie première ascension longueurs",
+    "Seite geöffnet: https://www.camptocamp.org/routes/793707/es/pico-marbore-subida-directa-del-circo (subida directa del circo, nur Kurzangaben)",
+    "Seite geöffnet: https://www.camptocamp.org/waypoints/40304/fr/pic-du-marbore (Routenliste)",
+    "Gavarnie mur de la cascade paroi nord Marboré voie 1936 grand dièdre Ollivier 1945 Adagas histoire escalade"
+   ],
+   "quellen": [
+    "https://www.camptocamp.org/routes/793707/es/pico-marbore-subida-directa-del-circo",
+    "https://www.camptocamp.org/waypoints/146507",
+    "https://www.pyrenees-passion.info/pyreneisme/les-pyreneistes/georges-adagas-un-grand-guide-des-pyrenees/"
+   ],
+   "offen": "Die Liste nennt 1963, die Quelle nennt für die drei Teile 1887, 1936 und 1945. Die Wandteile sind nur grob beschrieben, die Werte je Abschnitt geschätzt. Weitere Nordwestlinien (Crête des Druides, Couloir d’Angle) sind nicht eingetragen, weil kein Verlauf gelesen wurde. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PIC_DU_MARBOR_MARBORCYLINDRE_TRAVERSE",
+   "name": "Überschreitung Cylindre zum Marboré",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Stellen II bis III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Cylindre du Marboré",
+     "lat": 42.68469,
+     "lon": 0.02397,
+     "z": 3325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Band unter dem Cylindre",
+     "lat": 42.6862,
+     "lon": 0.0215,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Marboré",
+     "lat": 42.6883,
+     "lon": 0.0185,
+     "z": 3184,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic du Marboré",
+     "lat": 42.69278,
+     "lon": 0.01167,
+     "z": 3248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Platten und Bänder vom Cylindre hinunter",
+     "von_z": 3325,
+     "bis_z": 3130,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.carnets-de-montagne.com/cylindre-du-marbore-3325-m-pic-du-marbore-3248-m-petit-et-grand-astazou-3012-m-3071-m/"
+    },
+    {
+     "name": "Am Fuß des Cylindre entlang zum Col du Marboré",
+     "von_z": 3130,
+     "bis_z": 3184,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carnets-de-montagne.com/cylindre-du-marbore-3325-m-pic-du-marbore-3248-m-petit-et-grand-astazou-3012-m-3071-m/"
+    },
+    {
+     "name": "Vom Col zum Gipfel",
+     "von_z": 3184,
+     "bis_z": 3248,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carnets-de-montagne.com/cylindre-du-marbore-3325-m-pic-du-marbore-3248-m-petit-et-grand-astazou-3012-m-3071-m/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "traversée Marboré Cylindre crête arête col du Marboré Astazou Cylindre du Marboré itinéraire cotation",
+    "Cylindre du Marboré Pic du Marboré enchaînement descente du Cylindre vers le col du Marboré récit",
+    "Seite geöffnet: https://www.carnets-de-montagne.com/cylindre-du-marbore-3325-m-pic-du-marbore-3248-m-petit-et-grand-astazou-3012-m-3071-m/ (Cylindre zum Pic du Marboré)"
+   ],
+   "quellen": [
+    "https://www.carnets-de-montagne.com/cylindre-du-marbore-3325-m-pic-du-marbore-3248-m-petit-et-grand-astazou-3012-m-3071-m/",
+    "https://www.topopyrenees.com/trek-de-3-jours-dans-les-hauteurs-de-gavarnie/",
+    "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+   ],
+   "offen": "Die Linie geht vom Cylindre erst runter und dann zum Marboré hinauf. Die Liste nennt 1963, dafür gibt es keine Quelle. Der Bericht war eine Erkundung, die Höhen der Scharten sind geschätzt. Eine andere Beschreibung steigt über das Westcouloir des Cylindre ab. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MARBORE_LEICHTESTER_WEG",
+   "name": "Normalweg (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "T5, Stellen I bis II",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Col de la Cascade",
+     "lat": 42.68525,
+     "lon": -0.00212,
+     "z": 2931,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aven du Marboré unter der Épaule",
+     "lat": 42.6862,
+     "lon": 0.003,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kalkstufe",
+     "lat": 42.6878,
+     "lon": 0.0075,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 42.6905,
+     "lon": 0.0095,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic du Marboré",
+     "lat": 42.69278,
+     "lon": 0.01167,
+     "z": 3248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col unter den Wänden der Épaule entlang",
+     "von_z": 2931,
+     "bis_z": 2975,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Karstboden, lange verschneit",
+     "von_z": 2975,
+     "bis_z": 3010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Durch die Kalkstufe mit einem steileren Firnfeld",
+     "von_z": 3010,
+     "bis_z": 3060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Im Zickzack auf das Gipfelplateau",
+     "von_z": 3060,
+     "bis_z": 3248,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pic du Marboré 3248 m voie normale col de la Cascade Brèche de Roland Franqueville 1865 coordonnées",
+    "Pic du Marboré voie normale depuis Brèche de Roland Col de la Cascade itinéraire sommet"
+   ],
+   "quellen": [
+    "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html",
+    "https://whympr.com/fr/route/10057-pic-du-marbore-voie-normale-par-les-sarradets",
+    "https://en.wikipedia.org/wiki/Pic_de_Marbor%C3%A9"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_PIC_DU_MARBOR_NORMAL_ROUTE_FROM_COL_DE_LA_CASCADE"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MARBORE_ABSTIEG",
+   "name": "Abstieg zum Col de la Cascade",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "wie der Aufstieg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Col de la Cascade",
+     "lat": 42.68525,
+     "lon": -0.00212,
+     "z": 2931,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aven du Marboré unter der Épaule",
+     "lat": 42.6862,
+     "lon": 0.003,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Kalkstufe",
+     "lat": 42.6878,
+     "lon": 0.0075,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 42.6905,
+     "lon": 0.0095,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic du Marboré",
+     "lat": 42.69278,
+     "lon": 0.01167,
+     "z": 3248,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col unter den Wänden der Épaule entlang",
+     "von_z": 2931,
+     "bis_z": 2975,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Karstboden, lange verschneit",
+     "von_z": 2975,
+     "bis_z": 3010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Durch die Kalkstufe mit einem steileren Firnfeld",
+     "von_z": 3010,
+     "bis_z": 3060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    },
+    {
+     "name": "Im Zickzack auf das Gipfelplateau",
+     "von_z": 3060,
+     "bis_z": 3248,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pic du Marboré voie normale depuis Brèche de Roland Col de la Cascade itinéraire sommet"
+   ],
+   "quellen": [
+    "https://whympr.com/fr/route/10057-pic-du-marbore-voie-normale-par-les-sarradets",
+    "https://lagrolenpyrenees.blogspot.com/2013/08/marbore-pic-oriental-de-la-cascade-pic.html"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hinunter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_PIC_DU_MARBOR_NORMAL_ROUTE_FROM_COL_DE_LA_CASCADE"
+  }
+ ]
+}

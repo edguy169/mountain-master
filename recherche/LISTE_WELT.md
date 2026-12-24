@@ -282,7 +282,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Pic du Midi d'Ossau (2884 m), 8, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MIDI_D_OSSAU.json`
 - [x] Pique Longue du Vignemale (3298 m), 6, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIQUE_LONGUE_DU_VIGNEMALE.json`
 - [x] Monte Perdido (3355 m), 4, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MONTE_PERDIDO.json`
-- [ ] Pic du Marboré (3248 m), 3, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MARBORE.json`
+- [x] Pic du Marboré (3248 m), 3, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_PIC_DU_MARBORE.json`
 - [ ] Pointe Chausenque (3204 m), 3, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POINTE_CHAUSENQUE.json`
 - [ ] Balaïtous (3144 m), 3, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS.json`
 
