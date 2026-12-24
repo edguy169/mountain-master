@@ -994,7 +994,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 208.1 Sentinel Range (7 Ziele, 15 Einträge)
 
-- [ ] Vinson Massif (4892 m), 5, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF.json`
+- [x] Vinson Massif (4892 m), 5, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF.json`
 - [ ] Mount Tyree (4852 m), 2, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_TYREE.json`
 - [ ] Mount Shinn (4661 m), 1, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_SHINN.json`
 - [ ] Mount Epperly (4359 m), 1, `recherche/massiv_169/OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_MOUNT_EPPERLY.json`

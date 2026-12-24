@@ -1,0 +1,4014 @@
+{
+ "ziel": "OBJ_ANTARCTICA_ELLSWORTH_MOUNTAINS_VINSON_MASSIF",
+ "name": "Vinson Massif",
+ "hoehe": 4892,
+ "lat": -78.52555,
+ "lon": -85.61722,
+ "offen": "Wegpunkte am Höhenmodell (Copernicus 30 m) abgelesen. Die slowenische Route von 1996 und der Skiberg von Anker und Baud (Vorgipfel, Erstbegehung 1993/94 durch Smith und Bentley) sind ohne belegten Aufstieg nicht eingetragen.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Quarzit",
+   "fest": "normal",
+   "quelle": "https://su-thermochronology.syr.edu/wp-content/uploads/2021/04/Fitzgerald-and-Stump-1992-ISAES-EWM.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Branscomb Gletscher",
+   "lat": -78.535,
+   "lon": -86.0,
+   "z": 2140,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+  },
+  {
+   "art": "lager",
+   "name": "Low Camp",
+   "lat": -78.507,
+   "lon": -85.79,
+   "z": 2773,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+  },
+  {
+   "art": "lager",
+   "name": "High Camp auf der Westwand",
+   "lat": -78.4915,
+   "lon": -85.705,
+   "z": 3807,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Vinson",
+   "lat": -78.52555,
+   "lon": -85.61722,
+   "z": 4892,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Vinson_Massif"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_VINSON_HEUTIGER_NORMALWEG",
+   "name": "Heutiger Normalweg über die Rippe am Nordende der Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Klaus Wengen, Ken Kammler, Geoff Tabin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee bis etwa 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Anfang der Fixseile",
+     "lat": -78.4985,
+     "lon": -85.772,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Rippe",
+     "lat": -78.4945,
+     "lon": -85.742,
+     "z": 3769,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "High Camp auf der Westwand",
+     "lat": -78.4915,
+     "lon": -85.705,
+     "z": 3807,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Mulde hinter High Camp",
+     "lat": -78.495,
+     "lon": -85.66,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Branscomb Peak",
+     "lat": -78.503,
+     "lon": -85.625,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "lat": -78.513,
+     "lon": -85.605,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -78.522,
+     "lon": -85.598,
+     "z": 4654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher mit den Schlitten",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Linksknick und Spaltenzone am Wandfuß",
+     "von_z": 2540,
+     "bis_z": 2773,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Hang hinter Low Camp",
+     "von_z": 2773,
+     "bis_z": 3016,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Fixseile an der linken Seite der Westwand",
+     "von_z": 3016,
+     "bis_z": 3769,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Oberer Teil der Rippe zum High Camp",
+     "von_z": 3769,
+     "bis_z": 3807,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Breite Mulde unter dem Branscomb Peak vorbei",
+     "von_z": 3807,
+     "bis_z": 4252,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "von_z": 4252,
+     "bis_z": 4654,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Gipfelpyramide über den Ostgrat",
+     "von_z": 4654,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/mount-vinson-a-climbers-guide/",
+    "https://summitpost.org/mount-vinson/830860",
+    "https://americanalpineclub.org/publications/aaj/antarctica-tyree-shinn-and-the-vinson-massif/",
+    "https://explorersweb.com/2021/08/03/mount-vinson-a-climbers-guide"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/mount-vinson-a-climbers-guide/ heutiger Normalweg",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-tyree-shinn-and-the-vinson-massif/ Variante 1989",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 Fixseile seit 2004"
+   ],
+   "offen": "Die Umgehung des Eisbruchs über den ersten Grat nach Norden ist von 1989 belegt, seit etwa 2004 bis 2006 liegen dort Fixseile. Wegpunkte am Höhenmodell geschätzt. Eine italienische Route vom Januar 2008 folgt laut planetmountain den üblichen Lagern und ist nicht eigens eingetragen."
+  },
+  {
+   "id": "ROUTE_VINSON_MASSIF_BRANSCOMB_GLACIER_NORMAL_ROUTE",
+   "name": "Erstbesteigung 1966 über Sattel und Eisbruch am Mount Shinn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Barry Corbet, John Evans, Bill Long, Pete Schoening",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee und Eis, Rinne zum Sattel",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1966",
+     "lat": -78.516,
+     "lon": -85.825,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sams Scharte im Südwestgrat des Mount Shinn",
+     "lat": -78.484,
+     "lon": -85.765,
+     "z": 3166,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch über der Scharte",
+     "lat": -78.483,
+     "lon": -85.72,
+     "z": 3635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Vinson und Shinn",
+     "lat": -78.486,
+     "lon": -85.67,
+     "z": 3744,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Branscomb Peak",
+     "lat": -78.503,
+     "lon": -85.625,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III 1966",
+     "lat": -78.513,
+     "lon": -85.606,
+     "z": 4516,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -78.522,
+     "lon": -85.598,
+     "z": 4654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fixseil hinauf zur Scharte auf 3353 Meter",
+     "von_z": 2760,
+     "bis_z": 3166,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+    },
+    {
+     "name": "Durch den Eisbruch",
+     "von_z": 3166,
+     "bis_z": 3635,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+    },
+    {
+     "name": "Oberes Gletscherbecken zum Sattel",
+     "von_z": 3635,
+     "bis_z": 3744,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+    },
+    {
+     "name": "Plateau bis Lager III",
+     "von_z": 3744,
+     "bis_z": 4516,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4516,
+     "bis_z": 4892,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/",
+    "https://publications.americanalpineclub.org/articles/12196725100",
+    "https://summitpost.org/mount-vinson/830860"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/december-18-1966-the-first-ascent-of-mount-vinson/ Erstbesteigung 1966",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196725100 Lager 1966",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 headwall route 1966"
+   ],
+   "offen": "Lager und Scharte sind belegt, ihre genaue Lage nicht. Höhen aus dem Höhenmodell, die Berichte von 1966 nennen für den Sattel 4206 Meter.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VINSON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Rippe an der Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Klaus Wengen, Ken Kammler, Geoff Tabin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee bis etwa 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Anfang der Fixseile",
+     "lat": -78.4985,
+     "lon": -85.772,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Rippe",
+     "lat": -78.4945,
+     "lon": -85.742,
+     "z": 3769,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "High Camp auf der Westwand",
+     "lat": -78.4915,
+     "lon": -85.705,
+     "z": 3807,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Mulde hinter High Camp",
+     "lat": -78.495,
+     "lon": -85.66,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Branscomb Peak",
+     "lat": -78.503,
+     "lon": -85.625,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "lat": -78.513,
+     "lon": -85.605,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -78.522,
+     "lon": -85.598,
+     "z": 4654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher mit den Schlitten",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Linksknick und Spaltenzone am Wandfuß",
+     "von_z": 2540,
+     "bis_z": 2773,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Hang hinter Low Camp",
+     "von_z": 2773,
+     "bis_z": 3016,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Fixseile an der linken Seite der Westwand",
+     "von_z": 3016,
+     "bis_z": 3769,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Oberer Teil der Rippe zum High Camp",
+     "von_z": 3769,
+     "bis_z": 3807,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Breite Mulde unter dem Branscomb Peak vorbei",
+     "von_z": 3807,
+     "bis_z": 4252,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "von_z": 4252,
+     "bis_z": 4654,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Gipfelpyramide über den Ostgrat",
+     "von_z": 4654,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/mount-vinson-a-climbers-guide/",
+    "https://summitpost.org/mount-vinson/830860",
+    "https://americanalpineclub.org/publications/aaj/antarctica-tyree-shinn-and-the-vinson-massif/",
+    "https://explorersweb.com/2021/08/03/mount-vinson-a-climbers-guide"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/mount-vinson-a-climbers-guide/ heutiger Normalweg",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-tyree-shinn-and-the-vinson-massif/ Variante 1989",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 Fixseile seit 2004"
+   ],
+   "offen": "Die Umgehung des Eisbruchs über den ersten Grat nach Norden ist von 1989 belegt, seit etwa 2004 bis 2006 liegen dort Fixseile. Wegpunkte am Höhenmodell geschätzt. Eine italienische Route vom Januar 2008 folgt laut planetmountain den üblichen Lagern und ist nicht eigens eingetragen.",
+   "gleich_wie": "MM_NEU_VINSON_HEUTIGER_NORMALWEG"
+  },
+  {
+   "id": "MM_NEU_VINSON_ABSTIEG",
+   "name": "Üblicher Abstieg, Rippe an der Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1989,
+   "erstbegeher": "Klaus Wengen, Ken Kammler, Geoff Tabin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee bis etwa 40 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Anfang der Fixseile",
+     "lat": -78.4985,
+     "lon": -85.772,
+     "z": 3016,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Rippe",
+     "lat": -78.4945,
+     "lon": -85.742,
+     "z": 3769,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "High Camp auf der Westwand",
+     "lat": -78.4915,
+     "lon": -85.705,
+     "z": 3807,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Mulde hinter High Camp",
+     "lat": -78.495,
+     "lon": -85.66,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Branscomb Peak",
+     "lat": -78.503,
+     "lon": -85.625,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "lat": -78.513,
+     "lon": -85.605,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -78.522,
+     "lon": -85.598,
+     "z": 4654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher mit den Schlitten",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Linksknick und Spaltenzone am Wandfuß",
+     "von_z": 2540,
+     "bis_z": 2773,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Hang hinter Low Camp",
+     "von_z": 2773,
+     "bis_z": 3016,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Fixseile an der linken Seite der Westwand",
+     "von_z": 3016,
+     "bis_z": 3769,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Oberer Teil der Rippe zum High Camp",
+     "von_z": 3769,
+     "bis_z": 3807,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Breite Mulde unter dem Branscomb Peak vorbei",
+     "von_z": 3807,
+     "bis_z": 4252,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "von_z": 4252,
+     "bis_z": 4654,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    },
+    {
+     "name": "Gipfelpyramide über den Ostgrat",
+     "von_z": 4654,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/mount-vinson-a-climbers-guide/",
+    "https://summitpost.org/mount-vinson/830860",
+    "https://americanalpineclub.org/publications/aaj/antarctica-tyree-shinn-and-the-vinson-massif/",
+    "https://explorersweb.com/2021/08/03/mount-vinson-a-climbers-guide"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/mount-vinson-a-climbers-guide/ heutiger Normalweg",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-tyree-shinn-and-the-vinson-massif/ Variante 1989",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 Fixseile seit 2004"
+   ],
+   "offen": "Die Umgehung des Eisbruchs über den ersten Grat nach Norden ist von 1989 belegt, seit etwa 2004 bis 2006 liegen dort Fixseile. Wegpunkte am Höhenmodell geschätzt. Eine italienische Route vom Januar 2008 folgt laut planetmountain den üblichen Lagern und ist nicht eigens eingetragen.",
+   "gleich_wie": "MM_NEU_VINSON_HEUTIGER_NORMALWEG"
+  },
+  {
+   "id": "ROUTE_VINSON_MASSIF_HAHN_HEADWALL_EAST_SIDE_ROUTE",
+   "name": "Ostseite über Hansen Gletscher und Hahn Headwall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2001,
+   "erstbegeher": "Conrad Anker, Liesl Clark, John Armstrong, Rob Raker, Andrew McLean, Jon Krakauer, Dave Hahn, Dan Stone",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Steilhang von etwa 1000 Höhenmetern",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz Flowers Hills",
+     "lat": -78.41,
+     "lon": -84.45,
+     "z": 1225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Hansen Gletscher",
+     "lat": -78.46,
+     "lon": -85.05,
+     "z": 2251,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Hahn Headwall",
+     "lat": -78.505,
+     "lon": -85.4,
+     "z": 2822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Hahn Headwall",
+     "lat": -78.5125,
+     "lon": -85.465,
+     "z": 3512,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau über dem Headwall",
+     "lat": -78.52,
+     "lon": -85.54,
+     "z": 4531,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf Ski zum Hansen Gletscher",
+     "von_z": 1225,
+     "bis_z": 2251,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-ellsworth-mountains-various-activity/"
+    },
+    {
+     "name": "Hansen Gletscher aufwärts",
+     "von_z": 2251,
+     "bis_z": 2822,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-ellsworth-mountains-various-activity/"
+    },
+    {
+     "name": "Hahn Headwall unten",
+     "von_z": 2822,
+     "bis_z": 3512,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-ellsworth-mountains-various-activity/"
+    },
+    {
+     "name": "Hahn Headwall oben",
+     "von_z": 3512,
+     "bis_z": 4531,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-ellsworth-mountains-various-activity/"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4531,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-ellsworth-mountains-various-activity/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-ellsworth-mountains-various-activity/",
+    "https://publications.americanalpineclub.org/articles/13201216460.pdf"
+   ],
+   "gesucht": [
+    "Vinson east face 2001 Hahn Headwall Anker Krakauer first ascent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216460.pdf Ostwand",
+    "Vinson east ridge East Peak unclimbed attempt Dater Glacier"
+   ],
+   "offen": "Landeplatz (750 m), Hansen Gletscher und Headwall von etwa 1000 Metern sind belegt, die Linie im Einzelnen ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_VINSON_ANKER_WESTGRAT",
+   "name": "Westgrat, rechte Begrenzung vom Basislager aus",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Conrad Anker",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.6, Firngrat",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": -78.563,
+     "lon": -85.87,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung im Westgrat",
+     "lat": -78.559,
+     "lon": -85.82,
+     "z": 2777,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen im Westgrat",
+     "lat": -78.554,
+     "lon": -85.77,
+     "z": 3502,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firngrat",
+     "lat": -78.548,
+     "lon": -85.72,
+     "z": 4348,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Ende des Westgrats",
+     "lat": -78.541,
+     "lon": -85.675,
+     "z": 4566,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Basislager",
+     "von_z": 2140,
+     "bis_z": 2630,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2630,
+     "bis_z": 2777,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+    },
+    {
+     "name": "Felsstufen bis 5.6",
+     "von_z": 2777,
+     "bis_z": 3502,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+    },
+    {
+     "name": "Hartfirn am Grat",
+     "von_z": 3502,
+     "bis_z": 4348,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "von_z": 4348,
+     "bis_z": 4566,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 4566,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1999/PDF/AAJ_1999_41_73_344b.pdf"
+   ],
+   "gesucht": [
+    "Anker 1998 Vinson west ridge solo first ascent Slovenian route 1996",
+    "Antarktika 1996 slovenska odprava Vinson nova smer",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 west ridge 1997"
+   ],
+   "offen": "Belegt sind etwa 2000 Höhenmeter, Fels bis 5.6, Hartfirn und 18,5 Stunden hin und zurück am 28. Dezember, laut SummitPost 1997, laut AAJ eher 1998. Anker hält den Weg für verschieden von der slowenischen Route von 1996, deren Verlauf nicht zu finden war und die deshalb fehlt."
+  },
+  {
+   "id": "ROUTE_VINSON_MASSIF_WEST_FACE_ICE_STREAM_ANKER_ROUTE",
+   "name": "Westwand, mittlerer Eisstrom",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": "Conrad Anker",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "steiles Eis",
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des mittleren Eisstroms",
+     "lat": -78.5275,
+     "lon": -85.775,
+     "z": 2789,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstrom, unteres Drittel",
+     "lat": -78.5272,
+     "lon": -85.742,
+     "z": 3359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstrom, Enge zwischen den Felsen",
+     "lat": -78.5268,
+     "lon": -85.712,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Austritt aus der Westwand",
+     "lat": -78.5262,
+     "lon": -85.68,
+     "z": 4366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.thenorthface.com/en-us/approach/in-this-together"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 2540,
+     "bis_z": 2789,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.thenorthface.com/en-us/approach/in-this-together"
+    },
+    {
+     "name": "Eisstrom unten",
+     "von_z": 2789,
+     "bis_z": 3359,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://www.thenorthface.com/en-us/approach/in-this-together"
+    },
+    {
+     "name": "Eisstrom in der Enge",
+     "von_z": 3359,
+     "bis_z": 3850,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": 30,
+     "quelle": "https://www.thenorthface.com/en-us/approach/in-this-together"
+    },
+    {
+     "name": "Ausstiegshang",
+     "von_z": 3850,
+     "bis_z": 4366,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thenorthface.com/en-us/approach/in-this-together"
+    },
+    {
+     "name": "Plateau und Gipfel",
+     "von_z": 4366,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thenorthface.com/en-us/approach/in-this-together"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thenorthface.com/en-us/approach/in-this-together",
+    "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-vinson-summary-record-numbers-and-new-route/",
+    "https://summitpost.org/mount-vinson/830860"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.thenorthface.com/en-us/approach/in-this-together Central Ice Stream",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 west face ice stream",
+    "Seite geöffnet https://summitpost.org/vinson-routes/830881 Route 7"
+   ],
+   "offen": "Die Daten im Spiel nannten 1999, SummitPost nennt die Saison 1997/98. Im Dezember 2003 lief eine zweite Begehung auf der rechten Seite des Eisstroms. Steilheit geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_VINSON_RUDI_LANG_DIREKT",
+   "name": "Direkte Westwand im Alleingang",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Rudi Lang",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "direkt durch die Westwand",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter der Wandmitte",
+     "lat": -78.5195,
+     "lon": -85.767,
+     "z": 2798,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": -78.5195,
+     "lon": -85.74,
+     "z": 3368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": -78.52,
+     "lon": -85.713,
+     "z": 3914,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg südlich des Branscomb Peak",
+     "lat": -78.5205,
+     "lon": -85.695,
+     "z": 4421,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung unter der Wand nach Süden",
+     "von_z": 2773,
+     "bis_z": 2798,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://summitpost.org/mount-vinson/830860"
+    },
+    {
+     "name": "Unterer Schneehang",
+     "von_z": 2798,
+     "bis_z": 3368,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-vinson/830860"
+    },
+    {
+     "name": "Eis und Felsrippen",
+     "von_z": 3368,
+     "bis_z": 3914,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-vinson/830860"
+    },
+    {
+     "name": "Steilstufe zum Wandrand",
+     "von_z": 3914,
+     "bis_z": 4421,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-vinson/830860"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 4421,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mount-vinson/830860"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/mount-vinson/830860"
+   ],
+   "gesucht": [
+    "Rudi Lang 1991 Vinson direct west face solo",
+    "Vinson first solo direct west face 1991 history of new routes Gildea",
+    "Seite geöffnet https://summitpost.org/mount-vinson/830860 Rudi Lang"
+   ],
+   "offen": "Nur Jahr, Name und direkte Westwand im Alleingang sind belegt. Die ganze Linie ist geschätzt."
+  },
+  {
+   "id": "MM_NEU_VINSON_ROLEX_RIDGE",
+   "name": "Südwestwand, Rolex Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Robert Anderson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee, Eis und Felsbänder",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rolex Ridge",
+     "lat": -78.548,
+     "lon": -85.805,
+     "z": 3234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Rolex Ridge",
+     "lat": -78.547,
+     "lon": -85.768,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsbänder der Rolex Ridge",
+     "lat": -78.546,
+     "lon": -85.737,
+     "z": 4009,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil der Rolex Ridge",
+     "lat": -78.545,
+     "lon": -85.707,
+     "z": 4425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau über der Südwestwand",
+     "lat": -78.538,
+     "lon": -85.665,
+     "z": 4441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Südwestecke",
+     "von_z": 2140,
+     "bis_z": 3234,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 3234,
+     "bis_z": 3560,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Felsbänder",
+     "von_z": 3560,
+     "bis_z": 4009,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 4009,
+     "bis_z": 4425,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4425,
+     "bis_z": 4441,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Plateau zum Gipfel",
+     "von_z": 4441,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf",
+    "https://publications.americanalpineclub.org/articles/12200333000"
+   ],
+   "gesucht": [
+    "AAJ 1993 Vinson Robert Anderson new solo route southwest face Rolex ridge 1992",
+    "Anker 1998 Vinson west ridge solo first ascent Slovenian route 1996",
+    "Vidal 2004 Vinson west face banana gully solo"
+   ],
+   "offen": "Belegt ist ein auffälliger Grat am Rand der Südwestwand, erste Alleinbegehung 1992. Welcher Grat genau und der Verlauf sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_VINSON_WSW_GRAT",
+   "name": "Westsüdwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Robert Anderson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Grat",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westsüdwestgrats",
+     "lat": -78.558,
+     "lon": -85.815,
+     "z": 2838,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestgrat, Mitte",
+     "lat": -78.5535,
+     "lon": -85.763,
+     "z": 3572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsüdwestgrat, oberer Aufschwung",
+     "lat": -78.5495,
+     "lon": -85.725,
+     "z": 4190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau über dem Westsüdwestgrat",
+     "lat": -78.543,
+     "lon": -85.67,
+     "z": 4645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 2140,
+     "bis_z": 2838,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200333000"
+    },
+    {
+     "name": "Firnrippe",
+     "von_z": 2838,
+     "bis_z": 3572,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200333000"
+    },
+    {
+     "name": "Steiler Gratteil",
+     "von_z": 3572,
+     "bis_z": 4190,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200333000"
+    },
+    {
+     "name": "Gratausstieg",
+     "von_z": 4190,
+     "bis_z": 4645,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200333000"
+    },
+    {
+     "name": "Plateau",
+     "von_z": 4645,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200333000"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200333000"
+   ],
+   "gesucht": [
+    "AAJ 1993 Vinson Robert Anderson new solo route southwest face Rolex ridge 1992",
+    "Vinson first solo direct west face 1991 history of new routes Gildea",
+    "Anker 1998 Vinson west ridge solo first ascent Slovenian route 1996"
+   ],
+   "offen": "Belegt ist nur, dass Anderson 1992 auch den Westsüdwestgrat neu beging. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_VINSON_DOUBLE003",
+   "name": "Südwestwand, Double003",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Robert Anderson, Peggy Foster, Intesar Haider und Gruppe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee, Eis und Felsbänder 35 bis über 60 Grad",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Clash Col Lager",
+     "lat": -78.5425,
+     "lon": -85.82,
+     "z": 2715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Südwestwand",
+     "lat": -78.5432,
+     "lon": -85.8,
+     "z": 2951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisnase mit dem oberen Lager",
+     "lat": -78.541,
+     "lon": -85.743,
+     "z": 3706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Felsbänder der Südwestwand",
+     "lat": -78.5398,
+     "lon": -85.71,
+     "z": 4179,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Austritt auf das Südwestplateau",
+     "lat": -78.537,
+     "lon": -85.672,
+     "z": 4410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Clash Col",
+     "von_z": 2140,
+     "bis_z": 2715,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2715,
+     "bis_z": 2951,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2951,
+     "bis_z": 3706,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Felsbänder über 60 Grad",
+     "von_z": 3706,
+     "bis_z": 4179,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "von_z": 4179,
+     "bis_z": 4410,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    },
+    {
+     "name": "Acht Stunden Plateau und Gipfel",
+     "von_z": 4410,
+     "bis_z": 4892,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/2003/PDF/AAJ_2003_77_45_332.pdf",
+    "https://www.jagged-globe.co.uk/news/report.php?id=210"
+   ],
+   "gesucht": [
+    "Vidal 2004 Vinson west face banana gully solo",
+    "AAJ 1993 Vinson Robert Anderson new solo route southwest face Rolex ridge 1992",
+    "Galfrio route Vinson West Chus Lago Vidal 2004"
+   ],
+   "offen": "Wandhöhe, Lager am Clash Col, Eisnase, Neigung und Zeiten sind belegt, die genaue Linie ist geschätzt. Gipfel am 6. Januar 2003."
+  },
+  {
+   "id": "MM_NEU_VINSON_LINEAR_ACCELERATOR",
+   "name": "Westwand, Linear Accelerator",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Jay Smith",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "WI3, 5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Linear Accelerator",
+     "lat": -78.514,
+     "lon": -85.768,
+     "z": 2818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linear Accelerator, untere Rinne",
+     "lat": -78.5142,
+     "lon": -85.742,
+     "z": 3322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linear Accelerator, Schlüsselstelle",
+     "lat": -78.5148,
+     "lon": -85.718,
+     "z": 3852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linear Accelerator, Ausstieg am Wandrand",
+     "lat": -78.5155,
+     "lon": -85.701,
+     "z": 4336,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unter der Wand zum Einstieg",
+     "von_z": 2773,
+     "bis_z": 2818,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 6,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Rinne in der Wandmitte links der Eisfälle",
+     "von_z": 2818,
+     "bis_z": 3322,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Schlüsselstelle 5.9 und WI3",
+     "von_z": 3322,
+     "bis_z": 3852,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "von_z": 3852,
+     "bis_z": 4336,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199419803",
+    "https://publications.americanalpineclub.org/articles/13201216459",
+    "https://publications.americanalpineclub.org/articles/12200726102"
+   ],
+   "gesucht": [
+    "Jay Smith Jo Bentley 1994 Vinson icefall route Linear Accelerator",
+    "Gildea 2006 Vinson west face rock rib Jed Brown Conjugant Gradients",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216459 Linear Accelerator"
+   ],
+   "offen": "Solo in 6 Stunden 50 Minuten durch die etwa 1900 Meter hohe Wand, Abstieg über den Nordwestgrat. Endet am Wandrand, Smith ging nicht noch einmal zum Gipfel. Linie nach der Reihenfolge im AAJ-Foto geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_SMITH_EISFALL",
+   "name": "Westwand, rechter Eisfall westlich des Gipfels",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Jay Smith, Jo Bentley",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Eisfall, vier Tage",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des rechten Eisfalls",
+     "lat": -78.5235,
+     "lon": -85.768,
+     "z": 2822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Stufe im Eisfall",
+     "lat": -78.524,
+     "lon": -85.743,
+     "z": 3323,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Stufe im Eisfall",
+     "lat": -78.5243,
+     "lon": -85.716,
+     "z": 3856,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Plateaus westlich des Gipfels",
+     "lat": -78.5248,
+     "lon": -85.695,
+     "z": 4327,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westfuß der Gipfelpyramide",
+     "lat": -78.525,
+     "lon": -85.645,
+     "z": 4611,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter der Westwand",
+     "von_z": 2773,
+     "bis_z": 2822,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Erste Eisstufe",
+     "von_z": 2822,
+     "bis_z": 3323,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Zweite Eisstufe",
+     "von_z": 3323,
+     "bis_z": 3856,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Ausstieg aus dem Eisfall",
+     "von_z": 3856,
+     "bis_z": 4327,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": 20,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Plateau",
+     "von_z": 4327,
+     "bis_z": 4611,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    },
+    {
+     "name": "Westseite der Gipfelpyramide",
+     "von_z": 4611,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199419803"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199419803"
+   ],
+   "gesucht": [
+    "Jay Smith Jo Bentley 1994 Vinson icefall route Linear Accelerator",
+    "Rudi Lang 1991 Vinson direct west face solo",
+    "Vidal 2004 Vinson west face banana gully solo"
+   ],
+   "offen": "Belegt sind der rechte Eisfall westlich unter dem Gipfel, Start am Lager des Normalwegs und vier Tage. Linie und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "ROUTE_VINSON_MASSIF_WEST_FACE_BANANA_FRIENDSHIP_GULLY",
+   "name": "Westwand, Friendship Banana Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2004,
+   "erstbegeher": "Miguel Angel Vidal",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "50 bis 55 Grad, UIAA IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Anfang der Bananenrinne",
+     "lat": -78.5222,
+     "lon": -85.776,
+     "z": 2711,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bananenrinne, Bogen in Wandmitte",
+     "lat": -78.5178,
+     "lon": -85.741,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bananenrinne, oberes Ende",
+     "lat": -78.512,
+     "lon": -85.718,
+     "z": 3925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Branscomb Grat auf 4400 Meter",
+     "lat": -78.5095,
+     "lon": -85.704,
+     "z": 4445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "lat": -78.513,
+     "lon": -85.605,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2540,
+     "bis_z": 2711,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Gebogene Rinne unten",
+     "von_z": 2711,
+     "bis_z": 3320,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Obere Rinne mit Fels",
+     "von_z": 3320,
+     "bis_z": 3925,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 3925,
+     "bis_z": 4445,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Vom Branscomb Grat ins Plateau",
+     "von_z": 4445,
+     "bis_z": 4526,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Gipfel über den Normalweg",
+     "von_z": 4526,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/",
+    "https://publications.americanalpineclub.org/articles/12200530700"
+   ],
+   "gesucht": [
+    "Vidal 2004 Vinson west face banana gully solo",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/ Friendship Banana Gully",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200530700 Vidals Spuren"
+   ],
+   "offen": "Solo am 31. Dezember 2004, 1700 bis 1800 Meter, 8,5 Stunden bis auf den Branscomb Grat, dann Normalweg. Verlauf in der Wand geschätzt."
+  },
+  {
+   "id": "MM_NEU_VINSON_GALFRIO",
+   "name": "Vinson West, Galfrío Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Miguel Angel Vidal, Chus Lago",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "45 bis 55 Grad, Mixed bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Felssporns am Südrand",
+     "lat": -78.5342,
+     "lon": -85.778,
+     "z": 2937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, erste Felsstufe",
+     "lat": -78.5336,
+     "lon": -85.752,
+     "z": 3284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, Blankeis",
+     "lat": -78.5328,
+     "lon": -85.727,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante von Vinson West",
+     "lat": -78.532,
+     "lon": -85.706,
+     "z": 3974,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Zum Sporn am südlichen Wandrand",
+     "von_z": 2540,
+     "bis_z": 2937,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Eis und Fels am Sporn",
+     "von_z": 2937,
+     "bis_z": 3284,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Firn und Eis",
+     "von_z": 3284,
+     "bis_z": 3703,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    },
+    {
+     "name": "Letzte 200 Meter Blankeis und loser Schnee",
+     "von_z": 3703,
+     "bis_z": 3974,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": 30,
+     "quelle": "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/"
+   ],
+   "gesucht": [
+    "Galfrio route Vinson West Chus Lago Vidal 2004",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/antarctica-sentinel-range-vinson-massif-jaca-peak-3372m-southeast-face-vinson-west-galfrio-route-mt-vinson-4897m-friendship-banana-gully-to-branscomb-ridge/ Galfrío Route",
+    "Vidal 2004 Vinson west face banana gully solo"
+   ],
+   "offen": "Am 27. Dezember 2004, 1000 Meter in 8 Stunden, Felssporn am Südrand der Felswand. Ob beide weiter zum Hauptgipfel gingen, ist nicht belegt, die Linie endet oben an der Wand.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_GILDEA_RIPPE",
+   "name": "Felsrippe über Low Camp",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2006,
+   "erstbegeher": "Damien Gildea",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "steiler Schnee, leichtes Eis, Fels",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsrippe über Low Camp",
+     "lat": -78.503,
+     "lon": -85.772,
+     "z": 2951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe, Mitte",
+     "lat": -78.502,
+     "lon": -85.748,
+     "z": 3406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsrippe, oben",
+     "lat": -78.501,
+     "lon": -85.731,
+     "z": 3802,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandrand nördlich des Branscomb Peak",
+     "lat": -78.5005,
+     "lon": -85.718,
+     "z": 4043,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lager zur Rippe",
+     "von_z": 2773,
+     "bis_z": 2951,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Steiler Schnee",
+     "von_z": 2951,
+     "bis_z": 3406,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Fels auf der Rippe",
+     "von_z": 3406,
+     "bis_z": 3802,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3802,
+     "bis_z": 4043,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200726102"
+   ],
+   "gesucht": [
+    "Gildea 2006 Vinson west face rock rib Jed Brown Conjugant Gradients",
+    "Galfrio route Vinson West Chus Lago Vidal 2004",
+    "Jay Smith Jo Bentley 1994 Vinson icefall route Linear Accelerator"
+   ],
+   "offen": "Etwa 1000 Höhenmeter in rund 4 Stunden, eine direktere Fassung der Linie von 2004. Endet am Wandrand, Abstieg über den steilen Schneehang ganz im Norden.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_CONJUGANT_GRADIENTS",
+   "name": "Westwand, Conjugant Gradients",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Jed Brown",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "leichter Fels und Schnee, oben Couloir",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Branscomb Gletscher",
+     "lat": -78.535,
+     "lon": -86.0,
+     "z": 2140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Knick des Gletschers unter der Westwand",
+     "lat": -78.5335,
+     "lon": -85.822,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Conjugant Gradients",
+     "lat": -78.5182,
+     "lon": -85.767,
+     "z": 2794,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Conjugant Gradients, Ende des leichten Teils",
+     "lat": -78.5178,
+     "lon": -85.744,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Conjugant Gradients, steiler Fels",
+     "lat": -78.5172,
+     "lon": -85.722,
+     "z": 3703,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Conjugant Gradients, kurzes Couloir",
+     "lat": -78.5168,
+     "lon": -85.708,
+     "z": 4074,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandrand beim Funkgerät am Branscomb Peak",
+     "lat": -78.5166,
+     "lon": -85.697,
+     "z": 4459,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Branscomb Gletscher",
+     "von_z": 2140,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 4,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2540,
+     "bis_z": 2794,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Leichter Fels und Schnee",
+     "von_z": 2794,
+     "bis_z": 3260,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Steilerer Fels",
+     "von_z": 3260,
+     "bis_z": 3703,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Kurzes Couloir",
+     "von_z": 3703,
+     "bis_z": 4074,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    },
+    {
+     "name": "Ausstieg zum Rand",
+     "von_z": 4074,
+     "bis_z": 4459,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200726102"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200726102",
+    "https://publications.americanalpineclub.org/articles/13201216459"
+   ],
+   "gesucht": [
+    "Gildea 2006 Vinson west face rock rib Jed Brown Conjugant Gradients",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216459 Conjugant Gradients",
+    "Jay Smith Jo Bentley 1994 Vinson icefall route Linear Accelerator"
+   ],
+   "offen": "Solo am 14. Dezember 2006, etwa 1500 Meter, rund 7 Stunden ab Basislager. Liegt zwischen Linear Accelerator und Purple Haze. Endet am Wandrand.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_PURPLE_HAZE",
+   "name": "Westwand, Purple Haze Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Dave Morton, Todd Passey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Couloir",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Purple Haze",
+     "lat": -78.5212,
+     "lon": -85.768,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Purple Haze, Mitte",
+     "lat": -78.521,
+     "lon": -85.741,
+     "z": 3356,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Purple Haze, Enge",
+     "lat": -78.5207,
+     "lon": -85.72,
+     "z": 3764,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Purple Haze, Ausstieg",
+     "lat": -78.5207,
+     "lon": -85.701,
+     "z": 4352,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unter der Wand zum zweiten Couloir",
+     "von_z": 2773,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://www.summitpost.org/vinson-massif/467539"
+    },
+    {
+     "name": "Couloir unten",
+     "von_z": 2800,
+     "bis_z": 3356,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": 20,
+     "quelle": "https://www.summitpost.org/vinson-massif/467539"
+    },
+    {
+     "name": "Enge mit Eis",
+     "von_z": 3356,
+     "bis_z": 3764,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/vinson-massif/467539"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3764,
+     "bis_z": 4352,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/vinson-massif/467539"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/vinson-massif/467539",
+    "https://publications.americanalpineclub.org/articles/12200726102"
+   ],
+   "gesucht": [
+    "Morton Passey \"Purple Haze\" Vinson couloir first ascent year",
+    "Gildea 2006 Vinson west face rock rib Jed Brown Conjugant Gradients",
+    "Jay Smith Jo Bentley 1994 Vinson icefall route Linear Accelerator"
+   ],
+   "offen": "Zweites Couloir links vom Eisstrom, Erstbegeher belegt. Das Jahr war nicht zu finden, sicher ist nur vor Dezember 2006. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_CHILENA_SLOVAK",
+   "name": "Westwand, Chilena-Slovak Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": "Maria Paz Ibarra, Jarmila Tyrril",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "1200 Meter Mixed",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Chilena-Slovak",
+     "lat": -78.5058,
+     "lon": -85.776,
+     "z": 2856,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chilena-Slovak, Mixedstufen",
+     "lat": -78.5056,
+     "lon": -85.752,
+     "z": 3357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chilena-Slovak, Ausstieg aus der Wand",
+     "lat": -78.5055,
+     "lon": -85.729,
+     "z": 3907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Branscomb Peak",
+     "lat": -78.503,
+     "lon": -85.625,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "lat": -78.513,
+     "lon": -85.605,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -78.522,
+     "lon": -85.598,
+     "z": 4654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß am Nordende",
+     "von_z": 2773,
+     "bis_z": 2856,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    },
+    {
+     "name": "Untere Schneehänge",
+     "von_z": 2856,
+     "bis_z": 3357,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    },
+    {
+     "name": "Mixed in der Wand",
+     "von_z": 3357,
+     "bis_z": 3907,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    },
+    {
+     "name": "Plateau unter dem Branscomb Peak",
+     "von_z": 3907,
+     "bis_z": 4252,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "von_z": 4252,
+     "bis_z": 4526,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    },
+    {
+     "name": "Flanke zur Pyramide",
+     "von_z": 4526,
+     "bis_z": 4654,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4654,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55773"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=55773",
+    "https://publications.americanalpineclub.org/articles/13201216459"
+   ],
+   "gesucht": [
+    "Vidal 2004 Vinson west face banana gully solo",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216459 Chilena-Slovak",
+    "Galfrio route Vinson West Chus Lago Vidal 2004"
+   ],
+   "offen": "Am 20. Dezember 2007, fünf Stunden Wand und fünf Stunden über den Normalweg zum Gipfel. Linie in der Wand geschätzt."
+  },
+  {
+   "id": "MM_NEU_VINSON_TAK_TAK",
+   "name": "Westwand, Tak Tak",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": "III",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Tak Tak",
+     "lat": -78.4995,
+     "lon": -85.772,
+     "z": 2966,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tak Tak, Mitte",
+     "lat": -78.4992,
+     "lon": -85.748,
+     "z": 3434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tak Tak, Wandrand",
+     "lat": -78.499,
+     "lon": -85.724,
+     "z": 3992,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Lager zum Einstieg",
+     "von_z": 2773,
+     "bis_z": 2966,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 2966,
+     "bis_z": 3434,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3434,
+     "bis_z": 3992,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216459"
+   ],
+   "gesucht": [
+    "Antarctica 2011-2012 Vinson new route solo \"Tak Tak\" climber west face season",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216459 Tak Tak",
+    "Gildea 2006 Vinson west face rock rib Jed Brown Conjugant Gradients"
+   ],
+   "offen": "Nur der Name ist belegt, dazu dass sie links, also nördlich, der Linien von 2007 und 2023 liegt. Alles andere ist geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_BRANSCOMB_COULOIR_2023",
+   "name": "Branscomb Peak Westwand, Couloir von 2023",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": "Sam Hennessey, Alex Honnold, Esteban Mena, Nate Opp",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Schnee bis 50 Grad, kurze Mixedstelle",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Low Camp",
+     "lat": -78.507,
+     "lon": -85.79,
+     "z": 2773,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des Couloirs von 2023",
+     "lat": -78.5095,
+     "lon": -85.773,
+     "z": 2834,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir von 2023, Mitte",
+     "lat": -78.511,
+     "lon": -85.746,
+     "z": 3316,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir von 2023, Mixedstelle",
+     "lat": -78.5135,
+     "lon": -85.718,
+     "z": 3897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Branscomb Peak",
+     "lat": -78.5162,
+     "lon": -85.6936,
+     "z": 4520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Einstieg",
+     "von_z": 2773,
+     "bis_z": 2834,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    },
+    {
+     "name": "Steiler Schnee",
+     "von_z": 2834,
+     "bis_z": 3316,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    },
+    {
+     "name": "Kurze Mixedstelle",
+     "von_z": 3316,
+     "bis_z": 3897,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    },
+    {
+     "name": "Ausstieg zum Branscomb Peak",
+     "von_z": 3897,
+     "bis_z": 4520,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216459"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216459"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216459 Couloir 2023",
+    "Antarctica 2011-2012 Vinson new route solo \"Tak Tak\" climber west face season",
+    "Anker 1998 Vinson west ridge solo first ascent Slovenian route 1996"
+   ],
+   "offen": "Januar 2023, 8 Stunden, seilfrei. Die Linie endet auf dem Branscomb Peak (4520 m), Verlauf nach der Reihenfolge im AAJ-Foto geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_VINSON_ANZAC_RIDGE",
+   "name": "Nordseite vom Dater Gletscher, ANZAC Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Duncan Chessell und australische Gruppe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "Scottish 2 bis 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Fortress am Dater Gletscher",
+     "lat": -78.445,
+     "lon": -85.32,
+     "z": 2113,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager am Fuß des ANZAC Ridge",
+     "lat": -78.458,
+     "lon": -85.43,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "ANZAC Ridge, unterer Teil",
+     "lat": -78.4655,
+     "lon": -85.5,
+     "z": 3556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "ANZAC Ridge, technisches Stück",
+     "lat": -78.473,
+     "lon": -85.55,
+     "z": 3676,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des ANZAC Ridge am Shinn Sattel",
+     "lat": -78.483,
+     "lon": -85.615,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Mulde hinter High Camp",
+     "lat": -78.495,
+     "lon": -85.66,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Branscomb Peak",
+     "lat": -78.503,
+     "lon": -85.625,
+     "z": 4252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "lat": -78.513,
+     "lon": -85.605,
+     "z": 4526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide",
+     "lat": -78.522,
+     "lon": -85.598,
+     "z": 4654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Vinson",
+     "lat": -78.52555,
+     "lon": -85.61722,
+     "z": 4892,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg im Dater Gletscher",
+     "von_z": 2113,
+     "bis_z": 2935,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2935,
+     "bis_z": 3556,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    },
+    {
+     "name": "Schwerstes Stück zwischen den Lagern",
+     "von_z": 3556,
+     "bis_z": 3676,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    },
+    {
+     "name": "Grat zum Plateau",
+     "von_z": 3676,
+     "bis_z": 3760,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    },
+    {
+     "name": "Zum Normalweg oberhalb High Camp",
+     "von_z": 3760,
+     "bis_z": 4020,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    },
+    {
+     "name": "Mulde unter dem Knutzen Peak",
+     "von_z": 4020,
+     "bis_z": 4526,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    },
+    {
+     "name": "Gipfelaufbau über den Ostgrat",
+     "von_z": 4526,
+     "bis_z": 4892,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/anzac-ridge/539619"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/anzac-ridge/539619",
+    "https://summitpost.org/dater-glacier/539618/c-830860"
+   ],
+   "gesucht": [
+    "Chessell ANZAC ridge Vinson 2007 Dater Glacier new route",
+    "Vinson east ridge East Peak unclimbed attempt Dater Glacier",
+    "Seite geöffnet https://summitpost.org/anzac-ridge/539619 ANZAC Ridge"
+   ],
+   "offen": "Belegt sind Dater Gletscher, die Nordseite, zwei Lager, Schwierigkeit Scottish 2 bis 3 und das Einmünden in den Normalweg über dessen oberstem Lager. Das Jahr 2008 folgt aus der Expedition 2008/09. Linie geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_VINSON_MASSIF_EAST_RIDGE_LAST_MAJOR_UNCLIMBED_FEATURE_PROJECT",
+   "name": "Ostgrat zum East Peak (noch offen)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Dater Gletscher",
+     "lat": -78.56,
+     "lon": -85.28,
+     "z": 3235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": -78.552,
+     "lon": -85.355,
+     "z": 3891,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": -78.543,
+     "lon": -85.405,
+     "z": 4384,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme im Ostgrat",
+     "lat": -78.537,
+     "lon": -85.445,
+     "z": 4373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Peak",
+     "lat": -78.5316,
+     "lon": -85.505,
+     "z": 4834,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Dater Gletscher",
+     "von_z": 3235,
+     "bis_z": 3891,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200530700"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 3891,
+     "bis_z": 4384,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200530700"
+    },
+    {
+     "name": "Felstürme",
+     "von_z": 4384,
+     "bis_z": 4373,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200530700"
+    },
+    {
+     "name": "Gratschneide zum East Peak",
+     "von_z": 4373,
+     "bis_z": 4834,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200530700"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200530700",
+    "https://publications.americanalpineclub.org/articles/13201216460.pdf"
+   ],
+   "gesucht": [
+    "Vinson east ridge East Peak unclimbed attempt Dater Glacier",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200530700 Ostgrat",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216460.pdf Dater Gletscher",
+    "Vinson first solo direct west face 1991 history of new routes Gildea",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201216459 keine spätere Begehung genannt"
+   ],
+   "offen": "Der Weg vom Lager zum Gratfuß geht stellenweise runter. Im AAJ 2005 als letzter großer unbegangener Grat genannt, eine spätere Begehung war nicht zu finden. Linie und Schwierigkeit geschätzt.",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
