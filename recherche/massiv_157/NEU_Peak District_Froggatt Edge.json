@@ -1,0 +1,1123 @@
+{
+ "ziel": "NEU_Peak District_Froggatt Edge",
+ "name": "Froggatt Edge",
+ "hoehe": 265,
+ "lat": 53.28479,
+ "lon": -1.62847,
+ "gestein": [
+  {
+   "was": "ganze Kante",
+   "gestein": "Gritstone (grober Sandstein)",
+   "fest": "fest",
+   "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Froggatt Edge Oberkante",
+   "lat": 53.2858,
+   "lon": -1.6293,
+   "z": 265,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "Höhenmodell",
+   "bemerkung": "Höhe aus dem Höhenmodell."
+  },
+  {
+   "art": "markant",
+   "name": "Lücke am Südende",
+   "lat": 53.282,
+   "lon": -1.6283,
+   "z": 256,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütte, kurze Wände. Zustieg vom White Gate an der A625.",
+ "bemerkung_fehlend": "Erfasst sind 10 Routen. Nicht erfasst sind zum Beispiel Strapadictomy, Cave Crack, Brown's Eliminate, Hairless Heart und Chequers Crack.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_FROGGATT_NORTH_CLIMB",
+   "name": "North Climb",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "erstbegeher": [
+    "James W. Puttrell",
+    "Henry Bishop",
+    "C. Douglas Yeomans"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "S 4a",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß North Climb",
+     "lat": 53.2863,
+     "lon": -1.62962,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte North Climb",
+     "lat": 53.2863,
+     "lon": -1.62956,
+     "z": 254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg North Climb",
+     "lat": 53.2863,
+     "lon": -1.6295,
+     "z": 260,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unbequemer Riss",
+     "von_z": 248,
+     "bis_z": 260,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 North Climb"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_SUNSET_SLAB",
+   "name": "Sunset Slab",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Joe Brown",
+    "Tony Hyde",
+    "Wilf White"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "HVS 4b",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Sunset Slab",
+     "lat": 53.2861,
+     "lon": -1.62962,
+     "z": 246,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Sunset Slab",
+     "lat": 53.2861,
+     "lon": -1.62956,
+     "z": 253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Sunset Slab",
+     "lat": 53.2861,
+     "lon": -1.6295,
+     "z": 260,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gebogener Riss bis er ausläuft",
+     "von_z": 246,
+     "bis_z": 254,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Auf Reibung nach links zu einer blinden Schuppe",
+     "von_z": 254,
+     "bis_z": 260,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809",
+    "https://climbing-history.org/crag/22"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Sunset Slab",
+    "UKC The Finest Crags Froggatt Valkyrie Great Slab Sunset Slab Chequers Buttress first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_HEATHER_WALL",
+   "name": "Heather Wall",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Dick Brown"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "HVD 3c",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Heather Wall",
+     "lat": 53.2858,
+     "lon": -1.62962,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Heather Wall",
+     "lat": 53.2858,
+     "lon": -1.62956,
+     "z": 253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Heather Wall",
+     "lat": 53.2858,
+     "lon": -1.6295,
+     "z": 261,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünner Riss unten, polierter Bauch am Start",
+     "von_z": 245,
+     "bis_z": 252,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Klemmriss rechts daneben",
+     "von_z": 252,
+     "bis_z": 261,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": "Erstbegehung in den 1940er Jahren, genaues Jahr nicht belegt. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Heather Wall"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_FROGGATT_TODYS_WALL",
+   "name": "Tody's Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Joe Brown",
+    "Slim Sorrell"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Tody's Wall",
+     "lat": 53.2856,
+     "lon": -1.62962,
+     "z": 242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Tody's Wall",
+     "lat": 53.2856,
+     "lon": -1.62956,
+     "z": 251,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Tody's Wall",
+     "lat": 53.2856,
+     "lon": -1.6295,
+     "z": 260,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Mitte der Bucht zum vorstehenden Block",
+     "von_z": 242,
+     "bis_z": 250,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Auf die obere Platte",
+     "von_z": 250,
+     "bis_z": 254,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Feiner Riss zum Ausstieg",
+     "von_z": 254,
+     "bis_z": 260,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Tody's Wall"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_THREE_PEBBLE_SLAB",
+   "name": "Three Pebble Slab",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Joe Brown",
+    "Wilf White",
+    "Tony Hyde"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "E1 5a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Three Pebble Slab",
+     "lat": 53.2854,
+     "lon": -1.62962,
+     "z": 249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Three Pebble Slab",
+     "lat": 53.2854,
+     "lon": -1.62956,
+     "z": 254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Three Pebble Slab",
+     "lat": 53.2854,
+     "lon": -1.6295,
+     "z": 259,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platte zu einem Loch",
+     "von_z": 249,
+     "bis_z": 253,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Heikel nach rechts oben auf die schräge Leiste",
+     "von_z": 253,
+     "bis_z": 256,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Gerade zum Ausstieg",
+     "von_z": 256,
+     "bis_z": 259,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809",
+    "https://climbing-history.org/crag/22"
+   ],
+   "offen": "Andere Quellen nennen HVS 5a, hier gilt der BMC-Führer. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Three Pebble Slab"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_VALKYRIE",
+   "name": "Valkyrie",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": [
+    "Joe Brown",
+    "Wilf White"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Valkyrie",
+     "lat": 53.2852,
+     "lon": -1.62962,
+     "z": 238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Valkyrie",
+     "lat": 53.2852,
+     "lon": -1.62956,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Valkyrie",
+     "lat": 53.2852,
+     "lon": -1.6295,
+     "z": 258,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, Klemmriss",
+     "von_z": 238,
+     "bis_z": 246,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Hangelquergang nach rechts zum Stand an der Kante",
+     "von_z": 246,
+     "bis_z": 251,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Zweite Länge über die schräge Nase",
+     "von_z": 251,
+     "bis_z": 258,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809",
+    "https://climbing-history.org/crag/22"
+   ],
+   "offen": "Zwei Längen. Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Valkyrie",
+    "UKC The Finest Crags Froggatt Valkyrie Great Slab Sunset Slab Chequers Buttress first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_DOWNHILL_RACER",
+   "name": "Downhill Racer",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Pete Livesey",
+    "Alex Livesey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E4 6a",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Downhill Racer",
+     "lat": 53.285,
+     "lon": -1.62962,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Downhill Racer",
+     "lat": 53.285,
+     "lon": -1.62956,
+     "z": 252,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Downhill Racer",
+     "lat": 53.285,
+     "lon": -1.6295,
+     "z": 259,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechte Plattenseite nach links oben zu einem dünnen Spalt",
+     "von_z": 245,
+     "bis_z": 253,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Rampe und gewagter Zug zum Ausstieg",
+     "von_z": 253,
+     "bis_z": 259,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Downhill Racer"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_ALLENS_SLAB",
+   "name": "Allen's Slab",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": [
+    "Nat Allen",
+    "Wilf White"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "S 4a",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Allen's Slab",
+     "lat": 53.2848,
+     "lon": -1.62962,
+     "z": 240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Allen's Slab",
+     "lat": 53.2848,
+     "lon": -1.62956,
+     "z": 249,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Allen's Slab",
+     "lat": 53.2848,
+     "lon": -1.6295,
+     "z": 259,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsam mit Gamma",
+     "von_z": 240,
+     "bis_z": 246,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Schräger Spalt zum Band",
+     "von_z": 246,
+     "bis_z": 254,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Nach rechts zum Ausstieg",
+     "von_z": 254,
+     "bis_z": 259,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Allen's Slab"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_GREAT_SLAB",
+   "name": "The Great Slab",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": [
+    "Joe Brown",
+    "Wilf White"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "E3 5b",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß The Great Slab",
+     "lat": 53.2846,
+     "lon": -1.62962,
+     "z": 239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte The Great Slab",
+     "lat": 53.2846,
+     "lon": -1.62956,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg The Great Slab",
+     "lat": 53.2846,
+     "lon": -1.6295,
+     "z": 258,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach rechts die Platte hinauf zum Band",
+     "von_z": 239,
+     "bis_z": 249,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Auf Tritten nach rechts querend",
+     "von_z": 249,
+     "bis_z": 254,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Gute Griffe zum Ausstieg",
+     "von_z": 254,
+     "bis_z": 258,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809",
+    "https://climbing-history.org/crag/22"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 The Great Slab",
+    "UKC The Finest Crags Froggatt Valkyrie Great Slab Sunset Slab Chequers Buttress first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_CHEQUERS_BUTTRESS",
+   "name": "Chequers Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": [
+    "John Gosling",
+    "Mike Simpkins"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Chequers Buttress",
+     "lat": 53.2844,
+     "lon": -1.62962,
+     "z": 237,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Chequers Buttress",
+     "lat": 53.2844,
+     "lon": -1.62956,
+     "z": 244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Chequers Buttress",
+     "lat": 53.2844,
+     "lon": -1.6295,
+     "z": 252,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe nach rechts",
+     "von_z": 237,
+     "bis_z": 242,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Quergang nach links oben",
+     "von_z": 242,
+     "bis_z": 247,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    },
+    {
+     "name": "Weiter Zug zum großen Griff an der Kante",
+     "von_z": 247,
+     "bis_z": 252,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": " Platz an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809 Chequers Buttress",
+    "UKC The Finest Crags Froggatt Valkyrie Great Slab Sunset Slab Chequers Buttress first ascent"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FROGGATT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß durch die breite Lücke am Südende)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Lücke",
+     "lat": 53.282,
+     "lon": -1.6292,
+     "z": 235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Lücke",
+     "lat": 53.282,
+     "lon": -1.6287,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 53.2821,
+     "lon": -1.6283,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breite Lücke zwischen Froggatt und Curbar",
+     "von_z": 235,
+     "bis_z": 256,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": "Lage der Lücke geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_FROGGATT_ABSTIEG",
+   "name": "Abstieg durch die Lücke am Südende",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Lücke",
+     "lat": 53.282,
+     "lon": -1.6292,
+     "z": 235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Lücke",
+     "lat": 53.282,
+     "lon": -1.6287,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 53.2821,
+     "lon": -1.6283,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breite Lücke zwischen Froggatt und Curbar",
+     "von_z": 235,
+     "bis_z": 256,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://thebmc.co.uk/Handlers/DownloadHandler.ashx?id=1809"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_FROGGATT_LEICHTESTER_WEG"
+  }
+ ]
+}
