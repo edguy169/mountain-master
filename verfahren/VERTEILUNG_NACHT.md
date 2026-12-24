@@ -293,7 +293,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 181.1 Donautal und Battert, Battertfelsen, Felsen
 - [x] 182.1 Donautal und Battert, Stuhlfels, Felsen, Stuhlfels ohne Lage, Schaufelsen ohne Lage
 - [ ] 184.1 Fontainebleau, Felsen, Cuvier und Trois Pignons ohne Lage
-- [ ] 188.1 Krakauer Jura, Felsen, Gipfel weit weg: Mirów und Podlesice 2,9 km
+- [x] 188.1 Krakauer Jura, Felsen, Gipfel weit weg: Mirów und Podlesice 2,9 km
 - [ ] 190.1 Nideggen in der Eifel, Felsen
 - [ ] 191.1 Peak District, Felsen, Stanage Edge ohne Lage, Curbar Edge ohne Lage, Froggatt Edge ohne Lage
 - [ ] 192.1 Peilstein, Felsen

@@ -14,6 +14,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 182.1 | Donautal | 991 | 24 | Beide Prüfungen ja. Routen am Schaufelsen lagen bis 200 m daneben, berichtigt. Lage einiger Linien geschätzt. |
 | 181.1 | Battert | 493 | 12 | Beide Prüfungen ja. Alle Wegpunkte lagen daneben, berichtigt. Linien in den Wänden geschätzt. |
 | 38.1 | Sächsische Schweiz | 2.250 | 79 | Beide Prüfungen ja. Lokomotive 85 m, Schrammsteintürme mehrere hundert Meter daneben, berichtigt. Vier Routen ohne Linie, kein Verlauf bekannt. |
+| 188.1 | Krakauer Jura | 351 | 12 | Beide Prüfungen ja. Alle Felsen nachgebaut, keine feinen Höhen erreichbar. Richtige Lage Mirów 50,6155 / 19,4825 und Podlesice 50,5732 / 19,5283. |
 
 ## Hängt
 
