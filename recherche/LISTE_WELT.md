@@ -883,7 +883,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 121.1 Principal Cordillera, Cerro Tupungato (1 Ziele, 3 Einträge)
 
-- [ ] Cerro Tupungato (6570 m), 3, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_TUPUNGATO.json`
+- [x] Cerro Tupungato (6570 m), 3, `recherche/massiv_98/OBJ_ANDES_PRINCIPAL_CORDILLERA_CERRO_TUPUNGATO.json`
 
 ### Stück 123.1 Principal Cordillera, Cerro Juncal (2 Ziele, 4 Einträge)
 
