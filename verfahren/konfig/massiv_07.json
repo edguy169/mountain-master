@@ -178,8 +178,8 @@
   },
   {
    "name": "Weisshorn",
-   "lat": 46.10167,
-   "lon": 7.71611,
+   "lat": 46.101242,
+   "lon": 7.716114,
    "z": 4505,
    "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN"
   },
@@ -277,8 +277,8 @@
   },
   {
    "name": "Vincent Pyramid",
-   "lat": 45.9077,
-   "lon": 7.86209,
+   "lat": 45.907969,
+   "lon": 7.861501,
    "z": 4215,
    "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID"
   },
@@ -434,8 +434,8 @@
   },
   {
    "name": "Besso",
-   "lat": 46.07836,
-   "lon": 7.65944,
+   "lat": 46.077632,
+   "lon": 7.658658,
    "z": 3667,
    "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO"
   },
@@ -746,6 +746,60 @@
    "lat": 46.042005,
    "lon": 7.609083,
    "grund": "direkt unter dem Col auf der Ostseite, die Recherche hatte den Punkt 600 m weiter nördlich, die Linie lief dorthin und denselben Weg zurück"
+  },
+  {
+   "name": "Bivacco Rossi e Volante",
+   "lat": 45.9296739,
+   "lon": 7.7706959,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Biwak Giordano",
+   "lat": 45.9136589,
+   "lon": 7.8580819,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Bossi-Biwak",
+   "lat": 45.9714956,
+   "lon": 7.6692667,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Capanna Gugliermina",
+   "lat": 45.9124463,
+   "lon": 7.8830236,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Resegotti-Biwak am Grat",
+   "lat": 45.9263662,
+   "lon": 7.9003039,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Mischabeljoch-Biwak",
+   "lat": 46.0742104,
+   "lon": 7.8658153,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Berghaus Flue (Fluhalp)",
+   "lat": 46.0127444,
+   "lon": 7.8109183,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Punta Indren (Bergstation)",
+   "lat": 45.890507,
+   "lon": 7.8571703,
+   "grund": "Lage nach OpenStreetMap"
+  },
+  {
+   "name": "Längflue (Bergbahn)",
+   "lat": 46.0845339,
+   "lon": 7.8957889,
+   "grund": "Lage nach OpenStreetMap"
   }
  ],
  "abschnitt_korrektur": [
@@ -782,5 +836,357 @@
   "e16a021": 2
  },
  "eisbruch_ab_grad": 11,
- "eisbruch_wert": 3
+ "eisbruch_wert": 3,
+ "wegpunkte_richtung": [
+  {
+   "ziel": "DENT_BLANCHE",
+   "name": "Fuß der Nordostwand",
+   "richtung": 38,
+   "art": "wand",
+   "grund": "Nordostwand, lag auf der Nordwestseite"
+  },
+  {
+   "ziel": "DENT_BLANCHE",
+   "name": "Wandmitte",
+   "richtung": 38,
+   "art": "wand",
+   "grund": "Nordostwand, lag auf der Nordwestseite"
+  },
+  {
+   "ziel": "DENT_BLANCHE",
+   "name": "Einstieg in den Westgrat",
+   "richtung": 262,
+   "art": "grat",
+   "grund": "Westgrat, lag am Südgrat"
+  },
+  {
+   "ziel": "DENT_BLANCHE",
+   "name": "Großer Pfeiler (Great Buttress)",
+   "richtung": 262,
+   "art": "grat",
+   "grund": "Westgrat, lag am Südgrat"
+  },
+  {
+   "ziel": "DENT_BLANCHE",
+   "name": "Obere Gratfelsen",
+   "richtung": 262,
+   "art": "grat",
+   "grund": "Westgrat, lag am Südgrat"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Roter Gendarm P. 3602",
+   "richtung": 298,
+   "art": "grat",
+   "grund": "Tiefmattengrat, lag in der Südwestflanke"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Turm im Westgrat",
+   "richtung": 296,
+   "art": "grat",
+   "grund": "Tiefmattengrat, lag in der Südwestflanke"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Nordwestgrat vor dem Gipfel",
+   "richtung": 292,
+   "art": "grat",
+   "grund": "Tiefmattengrat, lag in der Südwestflanke"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Fuß der Wand Petit Lumignon",
+   "richtung": 255,
+   "art": "wand",
+   "grund": "Westwand, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Wandmitte Petit Lumignon",
+   "richtung": 255,
+   "art": "wand",
+   "grund": "Westwand, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Fuß der Wand Ammazza Geko",
+   "richtung": 262,
+   "art": "wand",
+   "grund": "Westwand, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Wandmitte Ammazza Geko",
+   "richtung": 266,
+   "art": "wand",
+   "grund": "Westwand, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Fuß der Wand Bon Noel",
+   "richtung": 40,
+   "art": "wand",
+   "grund": "Nordostpfeiler, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Wandmitte Bon Noel",
+   "richtung": 40,
+   "art": "wand",
+   "grund": "Nordostpfeiler, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Fuß der Nordwand",
+   "richtung": 5,
+   "art": "wand",
+   "grund": "Nordwand, die Mitte lag am Westgrat"
+  },
+  {
+   "ziel": "DENT_D_HERENS",
+   "name": "Wandmitte der Nordwand",
+   "richtung": 2,
+   "art": "wand",
+   "grund": "Nordwand, die Mitte lag am Westgrat"
+  },
+  {
+   "ziel": "_DOM",
+   "name": "Vorbei an der Seraczone",
+   "richtung": 335,
+   "art": "wand",
+   "grund": "Nordflanke, lag am Festigrat"
+  },
+  {
+   "ziel": "_DOM",
+   "name": "Gabelsattel",
+   "richtung": 335,
+   "art": "wand",
+   "grund": "Nordflanke, lag am Festigrat"
+  },
+  {
+   "ziel": "HOHBERGHORN",
+   "name": "Fuß der Nordwand",
+   "richtung": 15,
+   "art": "wand",
+   "grund": "Nordwand, lag auf der Ostseite"
+  },
+  {
+   "ziel": "POLLUX",
+   "name": "Grat hinter dem Turmsystem",
+   "richtung": 225,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Westseite"
+  },
+  {
+   "ziel": "POLLUX",
+   "name": "Platte mit Fixseil und Ecke",
+   "richtung": 225,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Westseite"
+  },
+  {
+   "ziel": "POLLUX",
+   "name": "Madonna auf der Schulter",
+   "richtung": 225,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Westseite"
+  },
+  {
+   "ziel": "LA_RUINETTE",
+   "name": "Südostgrat Mitte",
+   "richtung": 130,
+   "art": "grat",
+   "grund": "Südostgrat, lag auf der Südwestseite"
+  },
+  {
+   "ziel": "LA_RUINETTE",
+   "name": "Glacier de la Ruinette",
+   "richtung": 160,
+   "art": "wand",
+   "grund": "Seite nach dem Namen, lag auf der Südseite"
+  },
+  {
+   "ziel": "LA_RUINETTE",
+   "name": "Fuß der Nordwestwand",
+   "richtung": 318,
+   "art": "wand",
+   "grund": "Seite nach dem Namen, lag auf der Südseite"
+  },
+  {
+   "ziel": "LA_RUINETTE",
+   "name": "Wandmitte der Eiswand",
+   "richtung": 318,
+   "art": "wand",
+   "grund": "Seite nach dem Namen, lag auf der Südseite"
+  },
+  {
+   "ziel": "LA_RUINETTE",
+   "name": "Fuß der Westseite",
+   "richtung": 265,
+   "art": "wand",
+   "grund": "Westroute, lag auf der Südseite"
+  },
+  {
+   "ziel": "MONT_BLANC_DE_CHEILON",
+   "name": "Jenkins-Grat Mitte",
+   "richtung": 22,
+   "art": "grat",
+   "grund": "Nordnordostgrat, lag am Nordwestgrat"
+  },
+  {
+   "ziel": "PIGNE_D_AROLLA",
+   "name": "Wandfuß",
+   "richtung": 3,
+   "art": "wand",
+   "grund": "Nordwand, lag auf der Ostseite"
+  },
+  {
+   "ziel": "AIGUILLE_DE_LA_TSA",
+   "name": "Aiguille-Gletscher oberer Teil",
+   "richtung": 95,
+   "art": "wand",
+   "grund": "Ostwand, lag südlich"
+  },
+  {
+   "ziel": "AIGUILLE_DE_LA_TSA",
+   "name": "Fuß der Nadel",
+   "richtung": 90,
+   "art": "wand",
+   "grund": "Ostwand, lag südlich"
+  },
+  {
+   "ziel": "AIGUILLE_DE_LA_TSA",
+   "name": "Fuß der Nordwestwand",
+   "richtung": 308,
+   "art": "wand",
+   "grund": "Nordwestwand, lag auf der Südostseite"
+  },
+  {
+   "ziel": "AIGUILLE_DE_LA_TSA",
+   "name": "Wandmitte",
+   "richtung": 308,
+   "art": "wand",
+   "grund": "Nordwestwand, lag auf der Südostseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Fuß der Nordwestflanke",
+   "richtung": 308,
+   "art": "wand",
+   "grund": "Nordwestseite, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Couloir Mitte",
+   "richtung": 308,
+   "art": "wand",
+   "grund": "Nordwestseite, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Fuß des Nordwestpfeilers",
+   "richtung": 320,
+   "art": "wand",
+   "grund": "Nordwestseite, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Pfeilermitte",
+   "richtung": 320,
+   "art": "wand",
+   "grund": "Nordwestseite, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Fuß des Nordnordwestgrats",
+   "richtung": 338,
+   "art": "grat",
+   "grund": "Nordnordwestgrat, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Gratmitte",
+   "richtung": 338,
+   "art": "grat",
+   "grund": "Nordnordwestgrat, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Gratkopf des Südwestgrats",
+   "richtung": 215,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Südseite"
+  },
+  {
+   "ziel": "BESSO",
+   "name": "Große Stufe",
+   "richtung": 215,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Südseite"
+  },
+  {
+   "ziel": "BISHORN",
+   "name": "Weisshornjoch",
+   "richtung": 215,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Südostseite"
+  },
+  {
+   "ziel": "BISHORN",
+   "name": "Südwestgrat Mitte",
+   "richtung": 215,
+   "art": "grat",
+   "grund": "Südwestgrat, lag auf der Südostseite"
+  },
+  {
+   "ziel": "ZINALROTHORN",
+   "name": "Fuß des Südwestgrats",
+   "richtung": 212,
+   "art": "grat",
+   "grund": "Rothorngrat, lag am Südostgrat"
+  },
+  {
+   "ziel": "ZINALROTHORN",
+   "name": "Randkluft",
+   "richtung": 330,
+   "art": "wand",
+   "grund": "Zustieg zum Nordgrat"
+  },
+  {
+   "ziel": "ZINALROTHORN",
+   "name": "L’Epaule",
+   "richtung": 350,
+   "art": "grat",
+   "grund": "Nordgrat, lag auf der Westseite"
+  },
+  {
+   "ziel": "ZINALROTHORN",
+   "name": "Le Rasoir",
+   "richtung": 350,
+   "art": "grat",
+   "grund": "Nordgrat, lag auf der Westseite"
+  },
+  {
+   "ziel": "RIMPFISCHHORN",
+   "name": "Querung unter P. 3662",
+   "richtung": 325,
+   "art": "wand",
+   "grund": "Westflanke, lag am Nordgrat"
+  },
+  {
+   "ziel": "RIMPFISCHHORN",
+   "name": "Fuß der Gipfelcouloir",
+   "richtung": 262,
+   "art": "wand",
+   "grund": "Westflanke, lag am Nordgrat"
+  },
+  {
+   "ziel": "RIMPFISCHHORN",
+   "name": "Nebengipfel",
+   "richtung": 255,
+   "art": "wand",
+   "grund": "Westflanke, lag am Nordgrat"
+  }
+ ]
 }

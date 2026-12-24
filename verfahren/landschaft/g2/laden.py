@@ -20,8 +20,14 @@ def recherche(K):
     KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json'),encoding='utf8'));st=next(s for g in KA['gebiete'] for s in g['stuecke'] if s['nr']==K['stueck']);zi=set(st['ziele'])|set(K.get('recherche_dazu',[]));aus=[]
     for f in sorted(glob.glob(os.path.join(H,'..','..','..','recherche','massiv_%02d'%K.get('recherche_nr',K['nr']),'*.json'))):
         D=json.load(open(f,encoding='utf8'))
-        if isinstance(D,dict) and D.get('ziel') in zi:aus.append(D)
+        if isinstance(D,dict) and D.get('ziel') in zi:steinschlag(D);aus.append(D)
     return aus
+def steinschlag(D):
+    """Nachtrag vom 24.12.2026: Steinschlag aus der Recherche gilt nur, wo der Fels brüchig heißt, die Stelle eine Rinne ist oder die Gefahr dort eigens beschrieben ist. Sonst zählt die Rechnung aus dem Gelände"""
+    import re
+    for r in D.get('routen',[]):
+        for a in r.get('abschnitte',[]):
+            if a.get('gefahr')=='stein' and not (a.get('fest') in ('brüchig','sehr brüchig') or a.get('baustein')=='Rinne' or re.search('teinschlag|ouloir|Rinne|rinne|brüchig|lose|locker',a.get('name') or '')):a['gefahr']=None
 def nachbar_gebaut(K):
     """fertige Nachbarstücke: Liste aus (Stück, Ordner, Kopf). Gesucht in massive/ und im Kartenprojekt daneben (P312)"""
     KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json'),encoding='utf8'));st=next(s for g in KA['gebiete'] for s in g['stuecke'] if s['nr']==K['stueck']);aus=[]

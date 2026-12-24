@@ -65,6 +65,21 @@ def rechnen(nr):
         for r in D['routen']:
             p=r['wegpunkte'][-1]
             if abs(p['z']-D['hoehe'])<=12 and abs(p['lat']-D['lat'])<2e-3 and abs(p['lon']-D['lon'])<3e-3:fest[(p['name'],p['z'])]=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12)
+    # Himmelsrichtung (Konfig wegpunkte_richtung, mit Grund): der Punkt kommt auf die Seite, die der Name der Route nennt. wand: vom Gipfel aus in dieser Richtung bis zur Höhe des Punkts. grat: dort auf den ausgeprägtesten Grat
+    seite={}
+    def richtung(zg,z,az,grat):
+        i,j=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12);w=300;a=G.z[i-w-6:i+w+7,j-w-6:j+w+7];t=(a-cv2.blur(a,(13,13)))[6:-6,6:-6];a=a[6:-6,6:-6];yy,xx=np.indices(a.shape);dy,dx=w-yy,xx-w;d=np.hypot(dx,dy)*G.r;ab=np.abs((np.degrees(np.arctan2(dx,dy))-az+180)%360-180)
+        if grat:k=np.abs(a-z)*6-np.clip(t,-5,25)*14+d*.12+ab*3+np.where((ab>28)|(d<25),1e6,0)
+        else:k=np.maximum(np.abs(a-z)-6,0)*20+d*.25+ab*4+np.where((ab>25)|(d<15),1e6,0)
+        q=np.unravel_index(k.argmin(),k.shape);return i-w+int(q[0]),j-w+int(q[1])
+    for q in G.K.get('wegpunkte_richtung',[]):
+        for D in RE:
+            if not D['ziel'].endswith(q['ziel']):continue
+            for r in D['routen']:
+                for p in r['wegpunkte']:
+                    if p['name']==q['name']:seite[(D['ziel'],p['name'],p['z'])]=richtung(kg[D['ziel']],p['z'],q['richtung'],q['art']=='grat')
+    fehlt=[(q['ziel'],q['name']) for q in G.K.get('wegpunkte_richtung',[]) if not any(k[0].endswith(q['ziel']) and k[1]==q['name'] for k in seite)]
+    if fehlt:print('ohne Treffer in der Recherche',fehlt)
     for D in RE:
         for p in [p for r in D['routen'] for p in r['wegpunkte']]+D.get('orte',[]):
             k=(p['name'],p['z'])
@@ -77,7 +92,7 @@ def rechnen(nr):
     gesetzt=dict(fest);n_alt=0;schlecht=[]
     ordn=sorted([(({'A':0,'B':1,'C':2}[r['stufe']],0 if r.get('linie_art')=='grat' else 1),D,r) for D in RE for r in D['routen']],key=lambda q:q[0])
     for _,D,r in ordn:
-        wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[gesetzt.get((p['name'],p['z'])) for p in wp]
+        wp=r['wegpunkte'];zs=[p['z'] for p in wp];n=len(wp);cells=[seite.get((D['ziel'],p['name'],p['z'])) or gesetzt.get((p['name'],p['z'])) for p in wp]
         # Wendepunkte (zwischendurch mehr als 40 m bergab) brauchen einen Platz, sonst findet der Weg sie nicht: nächste Stelle mit ihrer Höhe, auf Graten auf dem Grat
         def nahe(p,grat,weit=80):
             i,j=G.ij(p['lat'],p['lon']);a=G.z[i-weit-10:i+weit+11,j-weit-10:j+weit+11];t=(a-cv2.blur(a,(11,11)))[10:-10,10:-10];a=a[10:-10,10:-10];yy,xx=np.indices(a.shape);d=np.hypot(yy-weit,xx-weit)*G.r;k=d+np.maximum(np.abs(a-p['z'])-6,0)*15-(np.clip(t,0,12)*25 if grat else 0);q=np.unravel_index(k.argmin(),k.shape);return i-weit+int(q[0]),j-weit+int(q[1])

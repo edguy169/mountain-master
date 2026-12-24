@@ -32,3 +32,7 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgem
 | `packung.py` | Keine negativen Werte beim Packen | Überlauf an Rändern | ja |
 | Konfig | `wegpunkte_korrektur` und `abschnitt_korrektur` mit Grund, die Recherche bleibt unverändert | einzelne Punkte lagen im falschen Tal | ja |
 | `parallel.sh` | Baut kleine Einheiten zu zweit, große allein | 8 GB Speicher | nein |
+| `seiten.py` (neu) | Vergleicht die Himmelsrichtung im Namen jeder Route mit der Seite, auf der sie liegt, und jede Hütte mit OpenStreetMap | Nachtrag vom 24.12.2026, die beiden Prüfungen merken das nicht | ja |
+| `wegpunkte.py`, Konfig `wegpunkte_richtung` | Ein Wegpunkt kommt auf die Seite, die der Name der Route nennt, auf seine Höhe, bei Graten auf den Grat | die Recherche legt viele Punkte auf die gerade Linie zwischen Hütte und Gipfel | ja |
+| `laden.py`, `steinschlag` | Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo er eigens beschrieben ist | Nachtrag vom 24.12.2026 | ja |
+| `nachbar_anpassen.py` (neu) | Wird ein Nachbarstück erst später fertig, gilt seine Grenze, Lücken werden geschlossen, die Höhen gehen über 150 m weich in seine über | Mont Blanc (3.1) wurde fertig, als 3.4 schon gebaut war | ja |
