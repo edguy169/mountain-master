@@ -1,0 +1,796 @@
+{
+ "ziel": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_RISO_PATRON",
+ "name": "Cerro Riso Patrón",
+ "hoehe": 2550,
+ "lat": -49.5787,
+ "lon": -73.67684,
+ "gestein": [
+  {
+   "was": "Westseite",
+   "gestein": "Fels von schlechter Güte, Art nicht belegt",
+   "fest": "brüchig",
+   "quelle": "https://pataclimb.com/climbingareas/risopatron.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Zentralgipfel",
+   "lat": -49.5787,
+   "lon": -73.67684,
+   "z": 2550,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/climbingareas/risopatron.html"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südgipfel",
+   "lat": -49.58842,
+   "lon": -73.67851,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1988 auf 1300 m",
+   "lat": -49.576,
+   "lon": -73.6585,
+   "z": 1300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198917802/Cerro-Riso-Patrn"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 2018 am Fiordo Falcón",
+   "lat": -49.59,
+   "lon": -73.707,
+   "z": 293,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 2018",
+   "lat": -49.59,
+   "lon": -73.695,
+   "z": 736,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_RISO_PATRON_SOUTHEAST_FACE_FIRST_ASCENT",
+   "name": "Ost-Südost-Eiswand (Erstbesteigung 1988)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Casimiro Ferrari, Bruno Lombardini, Egidio Spreafico",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "sehr schwierige Eiswand",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Ostfuß",
+     "lat": -49.576,
+     "lon": -73.6585,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "lat": -49.58,
+     "lon": -73.665,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -49.5811,
+     "lon": -73.6716,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Eiswand",
+     "lat": -49.5804,
+     "lon": -73.6732,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eiswand",
+     "lat": -49.5795,
+     "lon": -73.675,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Riso Patrón Central",
+     "lat": -49.5787,
+     "lon": -73.67684,
+     "z": 2550,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscheranstieg vom Lager zur Wand",
+     "von_z": 1300,
+     "bis_z": 1900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198917802/Cerro-Riso-Patrn"
+    },
+    {
+     "name": "Steile Eiswand auf der Ost-Südostseite",
+     "von_z": 1900,
+     "bis_z": 2300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198917802/Cerro-Riso-Patrn"
+    },
+    {
+     "name": "Raueis unter dem Gipfelzapfen",
+     "von_z": 2300,
+     "bis_z": 2550,
+     "baustein": "Raueis und Eispilz",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198917802/Cerro-Riso-Patrn"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cerro Riso Patrón first ascent 1988 southeast face Patagonia climbing history",
+    "Riso Patrón 1988 Ferrari Lombardini Spreafico parete est-sud-est salita campo 1300 m lunghezze Ragni Lecco",
+    "Seite geöffnet https://pataclimb.com/climbingareas/risopatron.html Central summit 1988 southeast face",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214000.pdf 1988 line southeast face"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198917802/Cerro-Riso-Patrn",
+    "https://pataclimb.com/climbingareas/risopatron.html",
+    "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+   ],
+   "offen": "Belegt sind Datum (15. August 1988, Winter), Lager auf 1300 m und eine sehr schwierige Eiswand auf der Ost-Südostseite. Grad nicht genannt, Werte und Wegpunkte geschätzt. Der AAJ 1989 nennt rund 3000 m Höhe, heute rund 2550 m."
+  },
+  {
+   "id": "ROUTE_CERRO_RISO_PATRON_EAST_SPUR",
+   "name": "Ostsporn, Hasta las Webas",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Lise Billon, Antoine Moineville, Diego Simari, Jérôme Sullivan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED- (WI5, M5, 90°)",
+   "grad_uiaa": "V (M5)",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M5",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostseite",
+     "lat": -49.577,
+     "lon": -73.661,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sporns",
+     "lat": -49.5777,
+     "lon": -73.6668,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter der Mixedwand",
+     "lat": -49.578,
+     "lon": -73.6706,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Amphitheater",
+     "lat": -49.5781,
+     "lon": -73.6719,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschneide",
+     "lat": -49.5785,
+     "lon": -73.6749,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepilz unter dem höchsten Punkt",
+     "lat": -49.5787,
+     "lon": -73.6762,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Riso Patrón Central",
+     "lat": -49.5787,
+     "lon": -73.67684,
+     "z": 2550,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf dem Gletscher",
+     "von_z": 1350,
+     "bis_z": 1700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Drei Eislängen bis 90 Grad zum Biwak",
+     "von_z": 1700,
+     "bis_z": 1900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Rund 400 m Sporn mit Mixedlängen",
+     "von_z": 1900,
+     "bis_z": 2100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Flache Rinne rechts und Raueislänge zur Schneide",
+     "von_z": 2100,
+     "bis_z": 2300,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Verwächteter Schneegrat",
+     "von_z": 2300,
+     "bis_z": 2470,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Gipfelpilz mit 10 m Raueisüberhang",
+     "von_z": 2470,
+     "bis_z": 2550,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro Riso Patrón first ascent 1988 southeast face Patagonia climbing history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214000.pdf Hasta las Webas East Spur",
+    "Seite geöffnet https://pataclimb.com/climbingareas/risopatron.html Hasta las Webas"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214000.pdf",
+    "https://pataclimb.com/climbingareas/risopatron.html",
+    "https://www.planetmountain.com/en/news/alpinism/french-forge-new-climb-up-cerro-riso-patron-central-in-patagonia.html"
+   ],
+   "offen": "Verlauf und Grad (ED-, rund 1000 m, AI5 M5, 90°) belegt, September 2015. Höhen und Wegpunkte am Gelände geschätzt."
+  },
+  {
+   "id": "ROUTE_CERRO_RISO_PATRON_SOUTH_SUMMIT_SOUTHWEST_FACE",
+   "name": "Südgipfel, Südwestwand, King Kong",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Matteo Della Bordella, Silvan Schüpbach",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M7+ 90°",
+   "grad_uiaa": "VI (M7+)",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": "M7",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Fiordo Falcón",
+     "lat": -49.59,
+     "lon": -73.707,
+     "z": 293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": -49.59,
+     "lon": -73.695,
+     "z": 736,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": -49.58906,
+     "lon": -73.68984,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile kompakte Felsstufe",
+     "lat": -49.58875,
+     "lon": -73.6844,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld",
+     "lat": -49.58866,
+     "lon": -73.68266,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrampe",
+     "lat": -49.58858,
+     "lon": -73.681,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": -49.58842,
+     "lon": -73.67851,
+     "z": 2350,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sumpf, Wald und steile Grashänge zum Wandfuß",
+     "von_z": 293,
+     "bis_z": 1100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+    },
+    {
+     "name": "Rund 300 m mäßiges Mixedgelände",
+     "von_z": 1100,
+     "bis_z": 1450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+    },
+    {
+     "name": "25 m steiler kompakter Fels (M7+)",
+     "von_z": 1450,
+     "bis_z": 1500,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+    },
+    {
+     "name": "Mixedgelände und Schneefeld",
+     "von_z": 1500,
+     "bis_z": 1800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+    },
+    {
+     "name": "Steile Eisrampe bis 90 Grad",
+     "von_z": 1800,
+     "bis_z": 2250,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214754.pdf"
+    },
+    {
+     "name": "Eispilz des Südgipfels",
+     "von_z": 2250,
+     "bis_z": 2350,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214754.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro Riso Patrón first ascent 1988 southeast face Patagonia climbing history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214754.pdf King Kong southwest face",
+    "Seite geöffnet https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html King Kong Riso Patrón Sur"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214754.pdf",
+    "https://planetmountain.com/en/news/alpinism/matteo-della-bordella-talks-king-kong-up-cerro-riso-patron-sur-in-patagonia-climbed-with-silvan-schupbach.html"
+   ],
+   "offen": "Verlauf und Grad (900 m, M7+ 90°, 22. Februar 2018) belegt, Höhen und Wegpunkte geschätzt. Planetmountain nennt die Wand Westwand. Die Linie endet am Südgipfel. Abstieg über den Südgrat und die Westwand.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_RISO_PATRON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostflanke und Nordgrat, geschätzt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Lise Billon, Antoine Moineville, Diego Simari, Jérôme Sullivan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostseite",
+     "lat": -49.577,
+     "lon": -73.661,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -49.575,
+     "lon": -73.668,
+     "z": 1576,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke",
+     "lat": -49.5745,
+     "lon": -73.6745,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat mit Schneepilzen",
+     "lat": -49.5751,
+     "lon": -73.67684,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -49.576,
+     "lon": -73.67684,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Riso Patrón Central",
+     "lat": -49.5787,
+     "lon": -73.67684,
+     "z": 2550,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Randkluft",
+     "von_z": 1350,
+     "bis_z": 1576,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Randkluft und Ostflanke",
+     "von_z": 1576,
+     "bis_z": 1909,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Nordgrat über Schneepilze",
+     "von_z": 1909,
+     "bis_z": 2550,
+     "baustein": "Raueis und Eispilz",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214000.pdf Abstieg Nordgrat Ostflanke",
+    "Seite geöffnet https://pataclimb.com/climbingareas/risopatron.html descended north"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214000.pdf",
+    "https://pataclimb.com/climbingareas/risopatron.html"
+   ],
+   "offen": "Belegt nur als Abstieg der Gruppe von 2015 (Nordgrat über Schneepilze, dann Ostflanke, Randkluft). Als leichtester Weg geschätzt, er wurde in dieser Richtung nie als Aufstieg gemeldet. Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_RISO_PATRON_ABSTIEG",
+   "name": "Abstieg über Nordgrat und Ostflanke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Lise Billon, Antoine Moineville, Diego Simari, Jérôme Sullivan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostseite",
+     "lat": -49.577,
+     "lon": -73.661,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": -49.575,
+     "lon": -73.668,
+     "z": 1576,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostflanke",
+     "lat": -49.5745,
+     "lon": -73.6745,
+     "z": 1909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat mit Schneepilzen",
+     "lat": -49.5751,
+     "lon": -73.67684,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -49.576,
+     "lon": -73.67684,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Riso Patrón Central",
+     "lat": -49.5787,
+     "lon": -73.67684,
+     "z": 2550,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Randkluft",
+     "von_z": 1350,
+     "bis_z": 1576,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Randkluft und Ostflanke",
+     "von_z": 1576,
+     "bis_z": 1909,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    },
+    {
+     "name": "Nordgrat über Schneepilze",
+     "von_z": 1909,
+     "bis_z": 2550,
+     "baustein": "Raueis und Eispilz",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214000.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214000.pdf Abstieg Nordgrat Ostflanke",
+    "Seite geöffnet https://pataclimb.com/climbingareas/risopatron.html descended north"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214000.pdf",
+    "https://pataclimb.com/climbingareas/risopatron.html"
+   ],
+   "offen": "Belegt nur als Abstieg der Gruppe von 2015 (Nordgrat über Schneepilze, dann Ostflanke, Randkluft). Als leichtester Weg geschätzt, er wurde in dieser Richtung nie als Aufstieg gemeldet. Linie und Werte geschätzt."
+  }
+ ]
+}
