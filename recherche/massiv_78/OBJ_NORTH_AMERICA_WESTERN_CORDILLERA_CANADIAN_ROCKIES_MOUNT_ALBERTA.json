@@ -1,0 +1,1215 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_ALBERTA",
+ "name": "Mount Alberta",
+ "hoehe": 3619,
+ "lat": 52.28806,
+ "lon": -117.47625,
+ "offen": "Noch nicht eingetragen: Brazeau–Walsh in der Nordwand und die Westwand (Slawinski und Walsh 2007).",
+ "gestein": [
+  {
+   "was": "Wände und Grate",
+   "gestein": "Kalk und Schiefer",
+   "fest": "sehr brüchig",
+   "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Lloyd-McKay-Hütte",
+   "lat": 52.2745,
+   "lon": -117.45,
+   "z": 2440,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://summitpost.org/japanese-route/163528"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Alberta",
+   "lat": 52.28806,
+   "lon": -117.47625,
+   "z": 3619,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://summitpost.org/japanese-route/163528"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_ALBERTA_JAPANESE_ROUTE_NORTHEAST_RIDGE",
+   "name": "Japanerweg (Ostwand und Gipfelgrat, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "erstbegeher": "Yuko Maki und fünf weitere Japaner mit Schweizer Führern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "V 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lloyd-McKay-Hütte",
+     "lat": 52.2745,
+     "lon": -117.45,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz über den unteren Bändern",
+     "lat": 52.2772,
+     "lon": -117.4665,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 52.279,
+     "lon": -117.47,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": 52.28,
+     "lon": -117.4738,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufe im Gipfelgrat",
+     "lat": 52.2847,
+     "lon": -117.4758,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllbänder und ein leichter Kamin",
+     "von_z": 2440,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Weiter zum Wandfuß",
+     "von_z": 2700,
+     "bis_z": 2880,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Fünf bis acht Seillängen durch die Ostwand",
+     "von_z": 2880,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route/163528"
+    },
+    {
+     "name": "Langer Wechtengrat",
+     "von_z": 3200,
+     "bis_z": 3470,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Stufe von etwa 25 m und Gipfelgrat",
+     "von_z": 3470,
+     "bis_z": 3619,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route/163528"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mount Alberta Japanese route northeast ridge description pitches summit ridge 1925",
+    "Seite geöffnet https://summitpost.org/japanese-route/163528 (Japanese Route)",
+    "Seite geöffnet https://summitpost.org/japanese-route-mt-alberta/169781 (Japanese Route, Tourenbericht)"
+   ],
+   "quellen": [
+    "https://summitpost.org/japanese-route/163528",
+    "https://summitpost.org/japanese-route-mt-alberta/169781",
+    "https://en.wikipedia.org/wiki/Mount_Alberta"
+   ],
+   "offen": "21. Juli 1925. Der alte Name nennt den Nordostgrat, der Japanerweg läuft aber durch die Ostwand auf den Gipfelgrat, der Nordostgrat steht als eigene Route dabei. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ALBERTA_NORDOSTGRAT",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "V 5.10",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lloyd-McKay-Hütte",
+     "lat": 52.2745,
+     "lon": -117.45,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostgrats",
+     "lat": 52.295,
+     "lon": -117.4668,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacheres Stück in halber Höhe",
+     "lat": 52.2931,
+     "lon": -117.4692,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Gipfelwand am Grat",
+     "lat": 52.2914,
+     "lon": -117.4712,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "lat": 52.2897,
+     "lon": -117.4737,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Firn zum Gratfuß",
+     "von_z": 2440,
+     "bis_z": 2830,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html"
+    },
+    {
+     "name": "Brüchiger Schiefer mit Firnflecken",
+     "von_z": 2830,
+     "bis_z": 2960,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html"
+    },
+    {
+     "name": "Gestufter Grat",
+     "von_z": 2960,
+     "bis_z": 3120,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html"
+    },
+    {
+     "name": "Drei Seillängen am Aufschwung, Schlüsselstelle",
+     "von_z": 3120,
+     "bis_z": 3380,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html"
+    },
+    {
+     "name": "Verschneidung, Wasserfall und Wechtengrat",
+     "von_z": 3380,
+     "bis_z": 3619,
+     "baustein": "Firngrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mount Alberta northeast ridge 5.10 first ascent route description pitches headwall summit ridge",
+    "Seite geöffnet https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html (NE Ridge)",
+    "\"Alberta\" NE ridge trip report headwall three pitches hut lower ridge scramble V 5.10 Rockies"
+   ],
+   "quellen": [
+    "https://coryhall89.blogspot.com/2013/07/mt-alberta-ne-ridge-v5.html",
+    "https://alpinist.com/?p=56149",
+    "https://mountainconditions.ca/node/249"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Gilt als der übliche schwere Weg. Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_ALBERTA_NORTH_FACE_BLANCHARDELZINGA",
+   "name": "Nordwestgrat (Blanchard–Elzinga)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "Barry Blanchard, Jim Elzinga",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "V 5.9 A3",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lloyd-McKay-Hütte",
+     "lat": 52.2745,
+     "lon": -117.45,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": 52.2955,
+     "lon": -117.482,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Nordwestgrats",
+     "lat": 52.2903,
+     "lon": -117.495,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 52.2889,
+     "lon": -117.4862,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsaufbau von Westen",
+     "lat": 52.2894,
+     "lon": -117.4788,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch unter die Nordwand",
+     "von_z": 2440,
+     "bis_z": 2540,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39192"
+    },
+    {
+     "name": "Über den Gletscher zum Grat",
+     "von_z": 2540,
+     "bis_z": 2680,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39192"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2680,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56149"
+    },
+    {
+     "name": "Steiler Grat, teils technisch",
+     "von_z": 2950,
+     "bis_z": 3250,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56149"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3250,
+     "bis_z": 3619,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56149"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Alberta north face Blanchard Elzinga 1990 new route line",
+    "Seite geöffnet https://gripped.com/?p=39192 (Northwest Ridge 1990)",
+    "Alberta northwest ridge Blanchard Elzinga 1990 \"A3\" scary pitches ridge description"
+   ],
+   "quellen": [
+    "https://gripped.com/?p=39192",
+    "https://alpinist.com/?p=56149"
+   ],
+   "offen": "Der alte Eintrag nennt die Nordwand. Nach Alpinist und Gripped war es der Nordwestgrat, begangen um den 8. und 9. August 1990. Zum Verlauf am Grat nichts gefunden, Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ALBERTA_NORTH_FACE_LOWEGLIDDEN",
+   "name": "Nordwand (Lowe–Glidden)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "George Lowe, Jock Glidden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A3",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lowe–Glidden",
+     "lat": 52.2928,
+     "lon": -117.4755,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des ersten Felsbands",
+     "lat": 52.2922,
+     "lon": -117.4755,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band",
+     "lat": 52.2911,
+     "lon": -117.4754,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneite Nische über der dritten Länge",
+     "lat": 52.2904,
+     "lon": -117.47535,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Gipfelwand",
+     "lat": 52.2893,
+     "lon": -117.4748,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat unter dem Gipfel",
+     "lat": 52.2886,
+     "lon": -117.4752,
+     "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Felsband",
+     "von_z": 2720,
+     "bis_z": 2830,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Großes Eisfeld",
+     "von_z": 2830,
+     "bis_z": 3070,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Gelbes Band und unterste Längen der Wand",
+     "von_z": 3070,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Senkrechte Gipfelwand",
+     "von_z": 3200,
+     "bis_z": 3450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Ausstieg nach rechts",
+     "von_z": 3450,
+     "bis_z": 3540,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3540,
+     "bis_z": 3619,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mount Alberta north face Lowe Glidden 1972 line description pitches American Alpine Journal",
+    "George Lowe Jock Glidden 1972 Alberta north face headwall pitches bivouac rock bands ice face",
+    "Seite geöffnet https://alpinist.com/?p=55345 (Lage der Lowe-Glidden neben Anderson-House)"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=55345",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 247-250 Connor N America.pdf",
+    "https://alpinist.com/?p=57410"
+   ],
+   "offen": "Zwei Biwaks im Aufstieg. Verlauf nur aus den Berichten über die Nachbarroute und allgemeinen Angaben, Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ALBERTA_NORTH_FACE_ANDERSONHOUSE",
+   "name": "Nordwand (Anderson–House)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Vince Anderson, Steve House",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "VI WI5+ M8 R/X",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Anderson–House",
+     "lat": 52.2928,
+     "lon": -117.4764,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter dem Gelben Band",
+     "lat": 52.292,
+     "lon": -117.4764,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Band, rechter Teil",
+     "lat": 52.2911,
+     "lon": -117.4764,
+     "z": 3070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneite Nische über der dritten Länge",
+     "lat": 52.2904,
+     "lon": -117.47535,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Eissäule",
+     "lat": 52.29,
+     "lon": -117.47555,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Querung",
+     "lat": 52.2897,
+     "lon": -117.4762,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten unter dem Grat",
+     "lat": 52.289,
+     "lon": -117.4761,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat nördlich des höchsten Punkts",
+     "lat": 52.28845,
+     "lon": -117.47625,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei gemischte Längen im ersten Band",
+     "von_z": 2720,
+     "bis_z": 2870,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Schneefeld seilfrei",
+     "von_z": 2870,
+     "bis_z": 3070,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Gelbes Band und zwei harte Längen nach links oben",
+     "von_z": 3070,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Eissäule, zwei Längen",
+     "von_z": 3200,
+     "bis_z": 3280,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Eisverschneidung und Band nach rechts",
+     "von_z": 3280,
+     "bis_z": 3330,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Schuppen, Verschneidungen und Platten",
+     "von_z": 3330,
+     "bis_z": 3470,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Lange Länge zum Gipfelgrat",
+     "von_z": 3470,
+     "bis_z": 3570,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3570,
+     "bis_z": 3619,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=55345"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Mount Alberta north face Anderson House 2008 new route pitches line",
+    "Seite geöffnet https://alpinist.com/?p=55345 (Anderson-House)",
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/house-and-anderson-climb-new-route-on-mt-alberta-canada.html (House-Anderson)"
+   ],
+   "quellen": [
+    "https://alpinist.com/?p=55345",
+    "https://www.planetmountain.com/en/news/alpinism/house-and-anderson-climb-new-route-on-mt-alberta-canada.html"
+   ],
+   "offen": "26. bis 28. März 2008, rund 1000 m, Einstieg etwa 60 m rechts von Lowe–Glidden. Kruk und Lavigne gingen 2012 bis auf etwa drei Viertel der Höhe hier hinauf und dann neu. Punkte geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ALBERTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "V 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lloyd-McKay-Hütte",
+     "lat": 52.2745,
+     "lon": -117.45,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz über den unteren Bändern",
+     "lat": 52.2772,
+     "lon": -117.4665,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 52.279,
+     "lon": -117.47,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": 52.28,
+     "lon": -117.4738,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufe im Gipfelgrat",
+     "lat": 52.2847,
+     "lon": -117.4758,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllbänder und ein leichter Kamin",
+     "von_z": 2440,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Weiter zum Wandfuß",
+     "von_z": 2700,
+     "bis_z": 2880,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Fünf bis acht Seillängen durch die Ostwand",
+     "von_z": 2880,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route/163528"
+    },
+    {
+     "name": "Langer Wechtengrat",
+     "von_z": 3200,
+     "bis_z": 3470,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Stufe von etwa 25 m und Gipfelgrat",
+     "von_z": 3470,
+     "bis_z": 3619,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route/163528"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/japanese-route/163528",
+    "https://summitpost.org/japanese-route-mt-alberta/169781",
+    "https://en.wikipedia.org/wiki/Mount_Alberta"
+   ],
+   "offen": "Wie der Japanerweg.",
+   "gleich_wie": "ROUTE_MOUNT_ALBERTA_JAPANESE_ROUTE_NORTHEAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ALBERTA_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "V 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lloyd-McKay-Hütte",
+     "lat": 52.2745,
+     "lon": -117.45,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz über den unteren Bändern",
+     "lat": 52.2772,
+     "lon": -117.4665,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 52.279,
+     "lon": -117.47,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Gipfelgrat",
+     "lat": 52.28,
+     "lon": -117.4738,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufe im Gipfelgrat",
+     "lat": 52.2847,
+     "lon": -117.4758,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Alberta",
+     "lat": 52.28806,
+     "lon": -117.47625,
+     "z": 3619,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröllbänder und ein leichter Kamin",
+     "von_z": 2440,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Weiter zum Wandfuß",
+     "von_z": 2700,
+     "bis_z": 2880,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Fünf bis acht Seillängen durch die Ostwand",
+     "von_z": 2880,
+     "bis_z": 3200,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route/163528"
+    },
+    {
+     "name": "Langer Wechtengrat",
+     "von_z": 3200,
+     "bis_z": 3470,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route-mt-alberta/169781"
+    },
+    {
+     "name": "Stufe von etwa 25 m und Gipfelgrat",
+     "von_z": 3470,
+     "bis_z": 3619,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/japanese-route/163528"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/japanese-route/163528",
+    "https://summitpost.org/japanese-route-mt-alberta/169781",
+    "https://en.wikipedia.org/wiki/Mount_Alberta"
+   ],
+   "offen": "Wie der Japanerweg.",
+   "gleich_wie": "ROUTE_MOUNT_ALBERTA_JAPANESE_ROUTE_NORTHEAST_RIDGE"
+  }
+ ]
+}
