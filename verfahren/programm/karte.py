@@ -55,7 +55,9 @@ class Karte:
             for q in L[L.index(ab):]:s.S.pop(q,None)
             if ab in ('laden','gefahren','einheiten','bau'):s.S.pop('bau_begonnen',None)
         for q in L:
-            if s.S.get(q):continue
+            if s.S.get(q):
+                if q==bis:break      # der gewünschte Schritt war schon fertig, nicht weiterbauen
+                continue
             s.sag(q);t=time.time()
             if q=='bau':
                 ok=s.bau_mit_merker()

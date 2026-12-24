@@ -26,12 +26,14 @@ def anlegen(st,land=None,zu={}):
     L=laden.LS['landschaften'][land];k0=dict(nr=int(nr[0]),name=s['name'],ordner='massiv_%02d_%s'%(int(nr[0]),slug(s['name'])),stueck=str(st),art=s.get('art','Massiv'),welle=int(s.get('welle',1)),recherche=[int(n) for n in nr],landschaft=land,grenzen=None,epsg=(32600 if la>=0 else 32700)+int((lo+180)//6)+1)
     K=dict(k0,hoehen=hoehen,rgi=rgi(la,lo) if land!='wueste' else None,halbkugel='N' if la>=0 else 'S')
     if la<-20 or abs(la)<20:K['bild_monate']=[1,2,3] if la<-35 else [5,6,7,8] if la<=0 else [12,1,2]
+    if abs(la)<5:K['bild_monate']=list(range(1,13))      # am Äquator gibt es keine sichere trockene Zeit, die klarsten Aufnahmen des ganzen Jahres
     if land in('alpen','sierra','grob','dolomit') and 20<=la:K['bild_monate']=[7,8,9]
     for n in nachbar.nummern(dict(stueck=st)):      # Netz des fertigen Nachbarn
         o=nachbar.ordner(n)
         if o:K['epsg']=o[1]['epsg'];K['res']=o[1]['raster']['res'];break
     if la<-60:K['bild_monate']=[12,1];K['rgi']=19;K['eis_antarktis']=True
     if land!='wueste':K['baumgrenze']=schaetze(la,((0,3700),(15,3900),(30,3800),(38,3000),(46,2100),(60,900),(68,400),(75,0)));K['schneegrenze']=schaetze(la,((0,4900),(15,5400),(30,5300),(38,4000),(46,2900),(60,1600),(70,900),(80,300),(90,0)))
+    if land!='wueste' and abs(la)<12:K['gras_bis']=K['baumgrenze']+900      # Páramo und Puna reichen in den Tropen bis rund 4.600 m, geschätzt
     try:
         import wind;K['hauptwind_grad']=int(round(wind.hauptwind(la,lo,float(np.median([Z[i]['hoehe'] for i in zi if i in Z] or [3000])))[0]))
     except Exception as e:K['hauptwind_grad']=270;print('Wind nicht gefunden, 270 Grad angenommen:',str(e)[:90])
