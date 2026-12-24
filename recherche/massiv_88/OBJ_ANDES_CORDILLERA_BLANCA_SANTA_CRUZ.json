@@ -1,0 +1,2162 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_SANTA_CRUZ",
+ "name": "Santa Cruz",
+ "hoehe": 6259,
+ "lat": -8.89428,
+ "lon": -77.70907,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Nevado Santa Cruz",
+   "lat": -8.89428,
+   "lon": -77.70907,
+   "z": 6259,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Alpamayo Nord",
+   "lat": -8.86347,
+   "lon": -77.67998,
+   "z": 4511,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "lager",
+   "name": "Moränenbiwak Süd",
+   "lat": -8.9095,
+   "lon": -77.7095,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Nordlager nach OpenStreetMap, der Rest geschätzt. Höhen in den Quellen schwanken zwischen 6241 und 6359 m.",
+ "bemerkung_fehlend": "Routen an Santa Cruz Chico und Santa Cruz Norte gehören nicht zu diesem Gipfel. Eine direkte Südostwand aus einem Bericht um 1978 ist nicht als eigene Route aufgenommen.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE",
+   "name": "Nordostwand und Nordgrat (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Frédéric Marmillod",
+    "Ali Szepessy-Schaurek"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Alpamayo Nord",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherlager Nordost",
+     "lat": -8.88,
+     "lon": -77.6968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -8.8878,
+     "lon": -77.703,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": -8.8898,
+     "lon": -77.7076,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -8.8922,
+     "lon": -77.7087,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 5950,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca",
+    "https://en.wikipedia.org/wiki/Santa_Cruz_(mountain)",
+    "https://publications.americanalpineclub.org/articles/12199018701"
+   ],
+   "offen": "20. Juli 1948. 1989 wiederholt. 1993 wegen abgeschmolzener Eisfelder ein Versuch abgebrochen. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Santa_Cruz_(mountain) first ascent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199018701 original 1948 route",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordostwand und Nordgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1948,
+   "erstbegeher": [
+    "Frédéric Marmillod",
+    "Ali Szepessy-Schaurek"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Alpamayo Nord",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherlager Nordost",
+     "lat": -8.88,
+     "lon": -77.6968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -8.8878,
+     "lon": -77.703,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": -8.8898,
+     "lon": -77.7076,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -8.8922,
+     "lon": -77.7087,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Nordostwand",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 5700,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 5950,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199018701",
+    "https://wikipedia.com/wiki/List_of_first_ascents_in_the_Cordillera_Blanca"
+   ],
+   "offen": "Gleich wie die Erstbesteigung. Ob er heute der leichteste ist, ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199018701 original route",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SANTA_CRUZ_HISTORIC_NORMAL_RIDGE_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_ABSTIEG",
+   "name": "Abstieg über Nordgrat und Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Alpamayo Nord",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherlager Nordost",
+     "lat": -8.88,
+     "lon": -77.6968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -8.8878,
+     "lon": -77.703,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zurück zum Basislager",
+     "von_z": 4511,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Gletscher hinab",
+     "von_z": 5000,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701"
+    },
+    {
+     "name": "Abseilen über Wand und Grat",
+     "von_z": 5300,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199018701",
+     "abseilen": true,
+     "hoehe_m": 700
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199018701"
+   ],
+   "offen": "Ablauf und Abseilhöhe geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199018701 descent",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ]
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_NORDSPORN_1977",
+   "name": "Nordsporn (Jaeger, allein)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Nicolas Jaeger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Alpamayo Nord",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherlager Nordost",
+     "lat": -8.88,
+     "lon": -77.6968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordsporns",
+     "lat": -8.8848,
+     "lon": -77.7084,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Nordsporn",
+     "lat": -8.8893,
+     "lon": -77.709,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Nordsporn",
+     "von_z": 5400,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Oberer Sporn",
+     "von_z": 5750,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+   ],
+   "offen": "31. Mai 1977, in siebeneinhalb Stunden. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977 North Ridge Jaeger",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_NORDOSTWAND_1977",
+   "name": "Nordostwand direkt (Ghilini und Prud Homme)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [
+    "René Ghilini",
+    "Bernard Prud Homme"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Alpamayo Nord",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherlager Nordost",
+     "lat": -8.88,
+     "lon": -77.6968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Nordost direkt",
+     "lat": -8.8902,
+     "lon": -77.7032,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostwand",
+     "lat": -8.8916,
+     "lon": -77.7058,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": -8.8932,
+     "lon": -77.7077,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Gletscher",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5450,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5750,
+     "bis_z": 6050,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6050,
+     "bis_z": 6259,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977"
+   ],
+   "offen": "31. Mai 1977, in neuneinhalb Stunden. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197848400/Cordillera-Blanca-1977 Northeast Face",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SANTA_CRUZ_TECHNICAL_FACE_ROUTE",
+   "name": "Südwand direkt (deutsche Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paccharuri Tal",
+     "lat": -8.92,
+     "lon": -77.712,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränenbiwak Süd",
+     "lat": -8.9095,
+     "lon": -77.7095,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd Mitte",
+     "lat": -8.903,
+     "lon": -77.7086,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand Mitte",
+     "lat": -8.8988,
+     "lon": -77.7086,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": -8.8962,
+     "lon": -77.7088,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Moräne",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Gletscher zur Südwand",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Untere Südwand",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Mittlere Südwand",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 5750,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+   ],
+   "offen": "Deutsches Team, Namen nicht genannt. Die alte Liste nennt nur eine Wandroute, die Zuordnung ist angenommen. Ein Bericht nennt zudem eine Südostwand. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/ German direct 1977",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_SUEDWAND_JAEGER_1978",
+   "name": "Südwand, Jaeger mit Varianten",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Nicolas Jaeger"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paccharuri Tal",
+     "lat": -8.92,
+     "lon": -77.712,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränenbiwak Süd",
+     "lat": -8.9095,
+     "lon": -77.7095,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd rechts",
+     "lat": -8.9027,
+     "lon": -77.7074,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Variante rechts der Wandmitte",
+     "lat": -8.899,
+     "lon": -77.7072,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die deutsche Route",
+     "lat": -8.8965,
+     "lon": -77.7084,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Moräne",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Gletscher zur Südwand",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Variante unten",
+     "von_z": 5200,
+     "bis_z": 5520,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Variante oben",
+     "von_z": 5520,
+     "bis_z": 5720,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 5720,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+   ],
+   "offen": "Allein. Wo die Varianten verlaufen, ist nicht beschrieben. Linie frei geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/ Jaeger 1978",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_ECUADOR_ROUTE_1984",
+   "name": "Südwand links und Südwestgrat (Ecuadorianer)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Ramiro Navarrete",
+    "Marco Suarez"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paccharuri Tal",
+     "lat": -8.92,
+     "lon": -77.712,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränenbiwak Süd",
+     "lat": -8.9095,
+     "lon": -77.7095,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Süd links",
+     "lat": -8.9026,
+     "lon": -77.7116,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Wandseite",
+     "lat": -8.899,
+     "lon": -77.712,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat bei 6000 m",
+     "lat": -8.896,
+     "lon": -77.7106,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Moräne",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718903"
+    },
+    {
+     "name": "Gletscher zur Südwand",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718903"
+    },
+    {
+     "name": "Linke Seite der Wand",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718903"
+    },
+    {
+     "name": "Schräg zum Grat",
+     "von_z": 5600,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718903"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 6000,
+     "bis_z": 6259,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718903"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718903",
+    "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+   ],
+   "offen": "4. August 1984. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718903 South Face 1984",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/ Ecuadorian route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_ILLEGAL_2025",
+   "name": "Südwand, Illegal",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2025,
+   "erstbegeher": [
+    "Josue Sanchez",
+    "Nathan Heald"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, AI4, M5, 1000 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paccharuri Tal",
+     "lat": -8.92,
+     "lon": -77.712,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränenbiwak Süd",
+     "lat": -8.9095,
+     "lon": -77.7095,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Illegal",
+     "lat": -8.903,
+     "lon": -77.7104,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der gemischten Längen",
+     "lat": -8.9014,
+     "lon": -77.7103,
+     "z": 5330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneewand oben",
+     "lat": -8.8988,
+     "lon": -77.71,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzte Rinne",
+     "lat": -8.8962,
+     "lon": -77.7097,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat mit Vorgipfeln",
+     "lat": -8.8951,
+     "lon": -77.7097,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Moräne",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Gletscher zur Südwand",
+     "von_z": 4850,
+     "bis_z": 5250,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Zwei steile gemischte Längen",
+     "von_z": 5250,
+     "bis_z": 5330,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Schneewand mit 65 Grad",
+     "von_z": 5330,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Hartes Eis und lockerer Schnee",
+     "von_z": 5550,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Schlussrinne",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Über Spalten und Vorgipfel",
+     "von_z": 6100,
+     "bis_z": 6259,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+   ],
+   "offen": "2. und 3. Juli 2025. Abstieg mit 15 Abseilstellen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/ Illegal 2025",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_SUEDWESTGRAT_1980",
+   "name": "Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Paccharuri Tal",
+     "lat": -8.92,
+     "lon": -77.712,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränenbiwak Süd",
+     "lat": -8.9095,
+     "lon": -77.7095,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": -8.9052,
+     "lon": -77.7185,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "lat": -8.9018,
+     "lon": -77.7158,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter Südwest",
+     "lat": -8.8988,
+     "lon": -77.7128,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat bei 6000 m",
+     "lat": -8.896,
+     "lon": -77.7106,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Moräne",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Querung zum Grat",
+     "von_z": 4850,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Einstieg in den Grat",
+     "von_z": 5200,
+     "bis_z": 5320,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5320,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "von_z": 5650,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6000,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/"
+   ],
+   "offen": "Erste Begehung 1980, Namen nicht genannt. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/nevado-santa-cruz-south-face-illegal/ southwest ridge 1980",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_SUEDWESTWAND_SOMBARDIER",
+   "name": "Südwestwand (Route Sombardier)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Sombardier"
+   ],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -8.9,
+     "lon": -77.727,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südwest",
+     "lat": -8.8998,
+     "lon": -77.7162,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand Mitte",
+     "lat": -8.8976,
+     "lon": -77.713,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südwest",
+     "lat": -8.8955,
+     "lon": -77.711,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4700,
+     "bis_z": 5300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001/South-America-Peru-Alpamayo-Kitaraju-Santa-Cruz"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5300,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001/South-America-Peru-Alpamayo-Kitaraju-Santa-Cruz"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5600,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001/South-America-Peru-Alpamayo-Kitaraju-Santa-Cruz"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 5950,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198218001/South-America-Peru-Alpamayo-Kitaraju-Santa-Cruz"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198218001/South-America-Peru-Alpamayo-Kitaraju-Santa-Cruz"
+   ],
+   "offen": "Nur bekannt durch eine Wiederholung im Juni (Bericht 1982). Jahr der Erstbegehung und Vorname nicht gelesen. Linie frei geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198218001/South-America-Peru-Alpamayo-Kitaraju-Santa-Cruz Sombardier route",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ]
+  },
+  {
+   "id": "ROUTE_SANTA_CRUZ_WEST_FACE_TO_WEST_RIDGE",
+   "name": "Westwand mit Ausstieg über den Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -8.9,
+     "lon": -77.727,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß West",
+     "lat": -8.8944,
+     "lon": -77.7195,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand Mitte",
+     "lat": -8.8941,
+     "lon": -77.7148,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zum Westgrat",
+     "lat": -8.8922,
+     "lon": -77.7126,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": -8.893,
+     "lon": -77.7106,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Untere Westwand",
+     "von_z": 5200,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Querung",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 5750,
+     "bis_z": 6000,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 6000,
+     "bis_z": 6259,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198916701"
+   ],
+   "offen": "Laut Bericht von 1989 querte die erste Gruppe anscheinend zum Westgrat. Jahr und Namen nicht gelesen. Die alte Quelle betraf den Nachbargipfel Santa Cruz Norte. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198916701 West Face original party",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ]
+  },
+  {
+   "id": "MM_NEU_SANTA_CRUZ_WESTWAND_1988",
+   "name": "Westwand direkt",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": -8.9,
+     "lon": -77.727,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß West",
+     "lat": -8.8944,
+     "lon": -77.7195,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Westwand",
+     "lat": -8.895,
+     "lon": -77.715,
+     "z": 5480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westliche Gipfelflanke",
+     "lat": -8.8947,
+     "lon": -77.7119,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Nevado Santa Cruz",
+     "lat": -8.89428,
+     "lon": -77.70907,
+     "z": 6259,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5200,
+     "bis_z": 5480,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Steile Flanke",
+     "von_z": 5480,
+     "bis_z": 5850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    },
+    {
+     "name": "Gipfelwand",
+     "von_z": 5850,
+     "bis_z": 6259,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198916701"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198916701"
+   ],
+   "offen": "13. August, Jahr 1988 aus dem Erscheinungsjahr geschlossen. Name des Begehers nicht gelesen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198916701 West Face",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route",
+    "Santa Cruz 6241 Peru south face OR west face OR southwest ridge new route American Alpine Journal",
+    "Santa Cruz Peru southwest ridge 1980 first ascent OR German direct south face 1977 OR west face original party",
+    "Nevado Santa Cruz 1948 Marmillod cara noreste arista norte ruta original cara oeste primera"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_SANTA_CRUZ_EAST_RIDGE",
+   "name": "Ost Nordostgrat bis zum Großen Gendarm (Italiener)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2011,
+   "erstbegeher": [
+    "Fabrizio Manoni",
+    "Enrico Rosso",
+    "Paolo Stoppini"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Alpamayo Nord",
+     "lat": -8.86347,
+     "lon": -77.67998,
+     "z": 4511,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscherlager Nordost",
+     "lat": -8.88,
+     "lon": -77.6968,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsdreieck am Gratfuß",
+     "lat": -8.89,
+     "lon": -77.6992,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Gendarm",
+     "lat": -8.8915,
+     "lon": -77.7035,
+     "z": 5800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 4511,
+     "bis_z": 5000,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/nevado-santa-cruz-new-routes-in-the-peruvian-andes.html"
+    },
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 5000,
+     "bis_z": 5350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/nevado-santa-cruz-new-routes-in-the-peruvian-andes.html"
+    },
+    {
+     "name": "Fels und Eis zum Gendarm",
+     "von_z": 5350,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/nevado-santa-cruz-new-routes-in-the-peruvian-andes.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/nevado-santa-cruz-new-routes-in-the-peruvian-andes.html",
+    "https://thebmc.co.uk/new-routes-in-cordilleras-blanca-and-vilcanota"
+   ],
+   "offen": "Juni 2011. Ab dem Gendarm wegen Wechten umgekehrt, der Gipfel wurde nicht erreicht. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/nevado-santa-cruz-new-routes-in-the-peruvian-andes.html NE ridge Gran Gendarme",
+    "Seite geöffnet https://thebmc.co.uk/new-routes-in-cordilleras-blanca-and-vilcanota East Ridge",
+    "Nevado Santa Cruz Cordillera Blanca routes first ascent 1948 northeast face north ridge east face new route"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ]
+}

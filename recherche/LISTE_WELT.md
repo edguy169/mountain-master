@@ -807,7 +807,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Artesonraju (6025 m), 3, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_ARTESONRAJU.json`
 - [x] Huandoy (6395 m), 5, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_HUANDOY.json`
 - [x] Chopicalqui (6354 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_CHOPICALQUI.json`
-- [ ] Santa Cruz (6259 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_SANTA_CRUZ.json`
+- [x] Santa Cruz (6259 m), 4, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_SANTA_CRUZ.json`
 - [ ] Quitaraju (6036 m), 3, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_QUITARAJU.json`
 - [ ] Pisco (5752 m), 2, `recherche/massiv_88/OBJ_ANDES_CORDILLERA_BLANCA_PISCO.json`
 
