@@ -1,0 +1,839 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SEERDENGPU",
+ "name": "Seerdengpu (色尔登普峰), Barbarenberg",
+ "hoehe": 5592,
+ "lat": 31.19958,
+ "lon": 102.89403,
+ "gestein": [
+  {
+   "was": "Gipfelturm, Westwand",
+   "gestein": "Granit, stellenweise lose",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216944"
+  },
+  {
+   "was": "Nordnase",
+   "gestein": "Granit mit Steinschlag",
+   "fest": "brüchig",
+   "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Seerdengpu",
+   "lat": 31.19958,
+   "lon": 102.89403,
+   "z": 5592,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216944"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager unter der Ostwand",
+   "lat": 31.1955,
+   "lon": 102.906,
+   "z": 4720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager unter der Ostwand",
+   "lat": 31.1975,
+   "lon": 102.901,
+   "z": 4940,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Shuangqiao Tal",
+   "lat": 31.2055,
+   "lon": 102.884,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216944"
+  },
+  {
+   "art": "lager",
+   "name": "Wandlager 1 am Ende der Rinne",
+   "lat": 31.2016,
+   "lon": 102.8914,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/news/2025/6/24/the-line-coveted-chinese-wall-finally-climbed"
+  },
+  {
+   "art": "lager",
+   "name": "Wandlager 2",
+   "lat": 31.2009,
+   "lon": 102.8923,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/news/2025/6/24/the-line-coveted-chinese-wall-finally-climbed"
+  }
+ ],
+ "bemerkung_orte": "Lagerhöhen 4900, 5100 und 5250 m aus den Berichten, Lagen aus dem Höhengitter geschätzt.",
+ "bemerkung_fehlend": "Nicht einzeln aufgenommen: die vielen abgebrochenen Versuche in der Westwand (sie liegen auf der Linie von Wild Child oder knapp daneben), ein Versuch bis etwa 350 m unter dem Gipfel (Sharratt), 250 m Versuch in der Ostwand 2010. SummitPost nennt eine Süd- und eine Nordwandroute ohne belegte Begehung. Der Bericht von He Chuan 2011 zum Südgrat gehört zum Shark's Fin und nicht hierher. Seiten ließen sich wegen des Stundenlimits kaum öffnen, Angaben aus den Suchtreffern.",
+ "routen": [
+  {
+   "id": "ROUTE_MX_SEERDENGPU_NORTHEAST_RIDGE",
+   "name": "Nordostgrat: Headwaters (Erstbesteigung 2010)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2010,
+   "erstbegeher": "Dylan Johnson, Chad Kellogg",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 A2 M5 80°, 1000 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager unter der Ostwand",
+     "lat": 31.1955,
+     "lon": 102.906,
+     "z": 4720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager unter der Ostwand",
+     "lat": 31.1975,
+     "lon": 102.901,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne zum Nordostgrat",
+     "lat": 31.2,
+     "lon": 102.9,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordostgrat",
+     "lat": 31.2015,
+     "lon": 102.899,
+     "z": 5310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarmen am Nordostgrat",
+     "lat": 31.2007,
+     "lon": 102.8952,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Seerdengpu",
+     "lat": 31.19958,
+     "lon": 102.89403,
+     "z": 5592,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Schnee zum Hochlager",
+     "von_z": 4720,
+     "bis_z": 4940,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Untere Ostwand, Granit mit Schnee",
+     "von_z": 4940,
+     "bis_z": 5090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+    },
+    {
+     "name": "Steile Eis und Mixedlängen auf den Grat",
+     "von_z": 5090,
+     "bis_z": 5310,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Gendarmen, technisch an dünnen Rissen",
+     "von_z": 5310,
+     "bis_z": 5420,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Gipfelgrat mit Mixedstellen",
+     "von_z": 5420,
+     "bis_z": 5592,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201135002/Asia-China-Qonglai-Mountains-Sigunuang-National-Park-Seerdengpu-5592m-Northeast-Ridge-Headwaters-Peak-5086m-Near-Miss",
+    "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/",
+    "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+   ],
+   "gesucht": [
+    "Seerdengpu 5592 first ascent routes AAJ Siguniang northeast ridge south face",
+    "色尔登普峰 攀登 首登 路线 四姑娘山 西壁",
+    "Seerdengpu Headwaters Kellogg Johnson 2010 northeast ridge 5.10 A2 M5",
+    "Wild Child Seerdengpu Ma Fang solo west face camps pitches",
+    "He Chuan 2011 Seerdengpu south face east ridge attempt"
+   ],
+   "offen": "Belegt: 13. September 2010, dritter Anlauf, Alpenstil, 1000 m, Hochlager 4900 m, rund 34 Stunden vom Hochlager und zurück. Zwischenhöhen und Lage der Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SEERDENGPU_WILD_CHILD",
+   "name": "Westwand: Wild Child, erste Route durch die Wand (2024)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2024,
+   "erstbegeher": "Ma Fang (allein)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9+ C2, 1200 m Kletterstrecke",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Shuangqiao Tal",
+     "lat": 31.2055,
+     "lon": 102.884,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Westwand",
+     "lat": 31.203,
+     "lon": 102.889,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne nach den ersten 170 m",
+     "lat": 31.2022,
+     "lon": 102.8905,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Ende der Rinne",
+     "lat": 31.2016,
+     "lon": 102.8914,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 31.2009,
+     "lon": 102.8923,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Wandende",
+     "lat": 31.2002,
+     "lon": 102.8932,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Seerdengpu",
+     "lat": 31.19958,
+     "lon": 102.89403,
+     "z": 5592,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 4600,
+     "bis_z": 4780,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216944"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4780,
+     "bis_z": 4950,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216944"
+    },
+    {
+     "name": "Immer nasse Rinne mit alten Haken",
+     "von_z": 4950,
+     "bis_z": 5100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216944"
+    },
+    {
+     "name": "Risse über dem ersten Wandlager, technisch",
+     "von_z": 5100,
+     "bis_z": 5250,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/news/2025/6/24/the-line-coveted-chinese-wall-finally-climbed"
+    },
+    {
+     "name": "Verschneidung mit dünnem Riss",
+     "von_z": 5250,
+     "bis_z": 5500,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/news/2025/6/24/the-line-coveted-chinese-wall-finally-climbed"
+    },
+    {
+     "name": "Eis und Schutt 200 m zum höchsten Punkt",
+     "von_z": 5500,
+     "bis_z": 5592,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/news/2025/6/24/the-line-coveted-chinese-wall-finally-climbed"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216944",
+    "https://americanalpineclub.org/news/2025/6/24/the-line-coveted-chinese-wall-finally-climbed",
+    "https://pioletsdor.net/index.php/en/archives/2025/2024-significant-first-ascents"
+   ],
+   "gesucht": [
+    "Seerdengpu 5592 first ascent routes AAJ Siguniang northeast ridge south face",
+    "色尔登普峰 攀登 首登 路线 四姑娘山 西壁",
+    "Seerdengpu Headwaters Kellogg Johnson 2010 northeast ridge 5.10 A2 M5",
+    "Wild Child Seerdengpu Ma Fang solo west face camps pitches",
+    "He Chuan 2011 Seerdengpu south face east ridge attempt"
+   ],
+   "offen": "Belegt: 21. bis 26. August 2024, allein, mit Wandzelt, Wand etwa 850 m, Lager 1 um 5100 m, Lager 2 bei 5250 m, zweite Besteigung des Bergs. Abstieg über dieselbe Wand. Übrige Höhen geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SEERDENGPU_NORDNASE_VERSUCH",
+   "name": "Versuche an der Nordnase (2010)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": "Drei Expeditionen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager im Shuangqiao Tal",
+     "lat": 31.208,
+     "lon": 102.892,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordnase",
+     "lat": 31.204,
+     "lon": 102.8935,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrbereich",
+     "lat": 31.202,
+     "lon": 102.8938,
+     "z": 5050,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeilerfuß",
+     "von_z": 4420,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+    },
+    {
+     "name": "Unterer Nordpfeiler mit Steinschlag",
+     "von_z": 4800,
+     "bis_z": 5050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/",
+    "https://publications.americanalpineclub.org/articles/13201216944"
+   ],
+   "gesucht": [
+    "Seerdengpu 5592 first ascent routes AAJ Siguniang northeast ridge south face",
+    "色尔登普峰 攀登 首登 路线 四姑娘山 西壁",
+    "Seerdengpu Headwaters Kellogg Johnson 2010 northeast ridge 5.10 A2 M5",
+    "Wild Child Seerdengpu Ma Fang solo west face camps pitches",
+    "He Chuan 2011 Seerdengpu south face east ridge attempt"
+   ],
+   "offen": "Belegt: 2010 scheiterten drei Expeditionen an Steinschlag, mit Verletzten. Insgesamt vier Seilschaften versuchten die Nordwand. Höchster Punkt und Verlauf geschätzt",
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SEERDENGPU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Dylan Johnson, Chad Kellogg",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 A2 M5",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager unter der Ostwand",
+     "lat": 31.1955,
+     "lon": 102.906,
+     "z": 4720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager unter der Ostwand",
+     "lat": 31.1975,
+     "lon": 102.901,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne zum Nordostgrat",
+     "lat": 31.2,
+     "lon": 102.9,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordostgrat",
+     "lat": 31.2015,
+     "lon": 102.899,
+     "z": 5310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarmen am Nordostgrat",
+     "lat": 31.2007,
+     "lon": 102.8952,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Seerdengpu",
+     "lat": 31.19958,
+     "lon": 102.89403,
+     "z": 5592,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Schnee zum Hochlager",
+     "von_z": 4720,
+     "bis_z": 4940,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Untere Ostwand, Granit mit Schnee",
+     "von_z": 4940,
+     "bis_z": 5090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+    },
+    {
+     "name": "Steile Eis und Mixedlängen auf den Grat",
+     "von_z": 5090,
+     "bis_z": 5310,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Gendarmen, technisch an dünnen Rissen",
+     "von_z": 5310,
+     "bis_z": 5420,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Gipfelgrat mit Mixedstellen",
+     "von_z": 5420,
+     "bis_z": 5592,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201135002/Asia-China-Qonglai-Mountains-Sigunuang-National-Park-Seerdengpu-5592m-Northeast-Ridge-Headwaters-Peak-5086m-Near-Miss",
+    "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+   ],
+   "gesucht": [
+    "Seerdengpu 5592 first ascent routes AAJ Siguniang northeast ridge south face",
+    "色尔登普峰 攀登 首登 路线 四姑娘山 西壁",
+    "Seerdengpu Headwaters Kellogg Johnson 2010 northeast ridge 5.10 A2 M5",
+    "Wild Child Seerdengpu Ma Fang solo west face camps pitches",
+    "He Chuan 2011 Seerdengpu south face east ridge attempt"
+   ],
+   "offen": "Der Berg hat keinen leichten Weg. Der Nordostgrat ist die einzige im Alpenstil in kurzer Zeit begangene Linie",
+   "gleich_wie": "ROUTE_MX_SEERDENGPU_NORTHEAST_RIDGE",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SEERDENGPU_ABSTIEG",
+   "name": "Abstieg über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Dylan Johnson, Chad Kellogg",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 A2 M5",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": "M5",
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager unter der Ostwand",
+     "lat": 31.1955,
+     "lon": 102.906,
+     "z": 4720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager unter der Ostwand",
+     "lat": 31.1975,
+     "lon": 102.901,
+     "z": 4940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne zum Nordostgrat",
+     "lat": 31.2,
+     "lon": 102.9,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordostgrat",
+     "lat": 31.2015,
+     "lon": 102.899,
+     "z": 5310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarmen am Nordostgrat",
+     "lat": 31.2007,
+     "lon": 102.8952,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Seerdengpu",
+     "lat": 31.19958,
+     "lon": 102.89403,
+     "z": 5592,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Schnee zum Hochlager",
+     "von_z": 4720,
+     "bis_z": 4940,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Untere Ostwand, Granit mit Schnee",
+     "von_z": 4940,
+     "bis_z": 5090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.climbing.com/news/americans-climb-big-new-routes-in-china/"
+    },
+    {
+     "name": "Steile Eis und Mixedlängen auf den Grat",
+     "von_z": 5090,
+     "bis_z": 5310,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Gendarmen, technisch an dünnen Rissen",
+     "von_z": 5310,
+     "bis_z": 5420,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    },
+    {
+     "name": "Gipfelgrat mit Mixedstellen",
+     "von_z": 5420,
+     "bis_z": 5592,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201135002/Asia-China-Qonglai-Mountains-Sigunuang-National-Park-Seerdengpu-5592m-Northeast-Ridge-Headwaters-Peak-5086m-Near-Miss",
+    "https://alpinist.com/features/2010-mugs-stump-update-success-tragedy-and-savage-peaks/"
+   ],
+   "gesucht": [
+    "Seerdengpu 5592 first ascent routes AAJ Siguniang northeast ridge south face",
+    "色尔登普峰 攀登 首登 路线 四姑娘山 西壁",
+    "Seerdengpu Headwaters Kellogg Johnson 2010 northeast ridge 5.10 A2 M5",
+    "Wild Child Seerdengpu Ma Fang solo west face camps pitches",
+    "He Chuan 2011 Seerdengpu south face east ridge attempt"
+   ],
+   "offen": "Der Abstieg 2010 ist nicht im Einzelnen belegt, angenommen auf der Aufstiegslinie. Punkte und Abschnitte in Aufstiegsrichtung",
+   "gleich_wie": "ROUTE_MX_SEERDENGPU_NORTHEAST_RIDGE",
+   "verlauf": "gelaende",
+   "jahr_genau": "belegt"
+  }
+ ]
+}
