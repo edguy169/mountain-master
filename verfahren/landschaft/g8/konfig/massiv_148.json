@@ -1,0 +1,1326 @@
+{
+ "nr": 148,
+ "name": "Eldorado Canyon und Flatirons",
+ "ordner": "massiv_148_eldorado_flatirons",
+ "art": "Klettergarten",
+ "welle": 3,
+ "stueck": "183.1",
+ "epsg": 26913,
+ "res": 1,
+ "bild_res": 10,
+ "bild_monate": [
+  6,
+  7,
+  8,
+  9
+ ],
+ "halbkugel": "N",
+ "hoehen_name": "USGS 3DEP, Laserscan 1 m (Denver 2020), weit weg von den Felsen Copernicus 30 m",
+ "laserscan": [
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x47y442_CO_DRCOG_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x47y443_CO_DRCOG_2020_B20.tif"
+ ],
+ "hauptwind_grad": 270,
+ "baumgrenze": 3400,
+ "schneegrenze": 9999,
+ "rgi": null,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 0
+ },
+ "waende_auto": false,
+ "feldgroesse_m": 28,
+ "weg_breite_m": 6,
+ "weg_stueck_m": 250,
+ "weg_einheit_m": 2000,
+ "streifen_m": 100,
+ "kachel_km": 1,
+ "kachel_rand_km": 0.12,
+ "maske_ansicht_teiler": 4,
+ "wege_zwischen": [
+  "weg_eldorado_maiden",
+  "weg_maiden_third",
+  "weg_third_first"
+ ],
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Verbindungswege: Wegsuche mit BRouter auf OpenStreetMap"
+ ],
+ "felsfarbe": [
+  0.7,
+  0.5,
+  0.4
+ ],
+ "felsen": [
+  {
+   "kurz": "redgarden",
+   "nullpunkt": [
+    475560,
+    4420250
+   ],
+   "umkreis_m": 90,
+   "recherche": "NEU_Eldorado Canyon und Flatirons_Redgarden Wall",
+   "name": "Redgarden Wall",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 15,
+   "hoehe_m": 16,
+   "tiefe": 130,
+   "absatz_m": 60,
+   "glatt": 30,
+   "mind_hoehe": 20,
+   "ab_steigung": 1.2,
+   "flanke": 2,
+   "fuss": [
+    [
+     -82,
+     72
+    ],
+    [
+     -72,
+     50
+    ],
+    [
+     -58,
+     28
+    ],
+    [
+     -46,
+     5
+    ],
+    [
+     -36,
+     -20
+    ],
+    [
+     -26,
+     -45
+    ],
+    [
+     -12,
+     -66
+    ],
+    [
+     2,
+     -86
+    ],
+    [
+     18,
+     -106
+    ],
+    [
+     40,
+     -118
+    ],
+    [
+     62,
+     -108
+    ],
+    [
+     80,
+     -98
+    ],
+    [
+     100,
+     -98
+    ],
+    [
+     120,
+     -102
+    ],
+    [
+     140,
+     -104
+    ],
+    [
+     165,
+     -101
+    ],
+    [
+     190,
+     -96
+    ],
+    [
+     208,
+     -86
+    ],
+    [
+     222,
+     -68
+    ],
+    [
+     232,
+     -45
+    ]
+   ],
+   "oben": [
+    [
+     -55,
+     88
+    ],
+    [
+     -35,
+     78
+    ],
+    [
+     -15,
+     60
+    ],
+    [
+     0,
+     38
+    ],
+    [
+     0,
+     12
+    ],
+    [
+     2,
+     -12
+    ],
+    [
+     15,
+     -18
+    ],
+    [
+     30,
+     -22
+    ],
+    [
+     45,
+     -28
+    ],
+    [
+     56,
+     -32
+    ],
+    [
+     68,
+     -34
+    ],
+    [
+     80,
+     -38
+    ],
+    [
+     98,
+     -45
+    ],
+    [
+     115,
+     -55
+    ],
+    [
+     135,
+     -58
+    ],
+    [
+     155,
+     -58
+    ],
+    [
+     172,
+     -55
+    ],
+    [
+     185,
+     -48
+    ],
+    [
+     192,
+     -38
+    ],
+    [
+     205,
+     -25
+    ]
+   ],
+   "weich": 2
+  },
+  {
+   "kurz": "bastille",
+   "nullpunkt": [
+    475840,
+    4420100
+   ],
+   "umkreis_m": 80,
+   "recherche": "NEU_Eldorado Canyon und Flatirons_The Bastille",
+   "name": "The Bastille",
+   "netz_m": 0.5,
+   "breite_m": 11,
+   "hoehe_m": 11,
+   "tiefe": 45,
+   "absatz_m": 8,
+   "glatt": 6,
+   "mind_hoehe": 8,
+   "fuss": [
+    [
+     34,
+     36
+    ],
+    [
+     18,
+     36
+    ],
+    [
+     4,
+     33
+    ],
+    [
+     -10,
+     27
+    ],
+    [
+     -22,
+     20
+    ],
+    [
+     -33,
+     12
+    ],
+    [
+     -41,
+     4
+    ],
+    [
+     -43,
+     -4
+    ],
+    [
+     -38,
+     -13
+    ],
+    [
+     -29,
+     -19
+    ],
+    [
+     -19,
+     -19
+    ],
+    [
+     -14,
+     -26
+    ],
+    [
+     -11,
+     -36
+    ],
+    [
+     -6,
+     -46
+    ],
+    [
+     2,
+     -54
+    ],
+    [
+     12,
+     -61
+    ],
+    [
+     24,
+     -60
+    ]
+   ],
+   "abstand_plus": 22
+  },
+  {
+   "kurz": "wind_tower",
+   "nullpunkt": [
+    475840,
+    4420100
+   ],
+   "umkreis_m": 80,
+   "recherche": "NEU_Eldorado Canyon und Flatirons_Wind Tower",
+   "name": "Wind Tower",
+   "netz_m": 0.5,
+   "breite_m": 13,
+   "hoehe_m": 12,
+   "tiefe": 60,
+   "absatz_m": 10,
+   "glatt": 8,
+   "mind_hoehe": 8,
+   "fuss": [
+    [
+     -8,
+     190
+    ],
+    [
+     -12,
+     175
+    ],
+    [
+     -16,
+     155
+    ],
+    [
+     -20,
+     140
+    ],
+    [
+     -21,
+     128
+    ],
+    [
+     -14,
+     118
+    ],
+    [
+     -8,
+     108
+    ],
+    [
+     -1,
+     97
+    ],
+    [
+     6,
+     91
+    ],
+    [
+     16,
+     93
+    ],
+    [
+     28,
+     99
+    ],
+    [
+     42,
+     106
+    ],
+    [
+     54,
+     114
+    ],
+    [
+     64,
+     126
+    ],
+    [
+     74,
+     142
+    ],
+    [
+     80,
+     158
+    ]
+   ],
+   "oben": [
+    [
+     10,
+     190
+    ],
+    [
+     6,
+     175
+    ],
+    [
+     4,
+     160
+    ],
+    [
+     6,
+     148
+    ],
+    [
+     9,
+     142
+    ],
+    [
+     13,
+     139
+    ],
+    [
+     17,
+     137
+    ],
+    [
+     20,
+     135
+    ],
+    [
+     23,
+     134
+    ],
+    [
+     27,
+     134
+    ],
+    [
+     33,
+     136
+    ],
+    [
+     40,
+     138
+    ],
+    [
+     46,
+     142
+    ],
+    [
+     52,
+     148
+    ],
+    [
+     58,
+     156
+    ],
+    [
+     62,
+     168
+    ]
+   ]
+  },
+  {
+   "kurz": "maiden",
+   "nullpunkt": [
+    475460,
+    4422250
+   ],
+   "umkreis_m": 80,
+   "recherche": "NEU_Eldorado Canyon und Flatirons_The Maiden",
+   "name": "The Maiden",
+   "netz_m": 0.5,
+   "breite_m": 12,
+   "hoehe_m": 11,
+   "tiefe": 12,
+   "absatz_m": 4,
+   "glatt": 3,
+   "fuss": [
+    [
+     -38,
+     -30
+    ],
+    [
+     -28,
+     -31
+    ],
+    [
+     -18,
+     -26
+    ],
+    [
+     -8,
+     -19
+    ],
+    [
+     2,
+     -16
+    ],
+    [
+     10,
+     -17
+    ],
+    [
+     20,
+     -13
+    ],
+    [
+     30,
+     -8
+    ],
+    [
+     37,
+     -4
+    ],
+    [
+     50,
+     -3
+    ],
+    [
+     62,
+     -1
+    ],
+    [
+     72,
+     4
+    ],
+    [
+     75,
+     11
+    ],
+    [
+     66,
+     14
+    ],
+    [
+     52,
+     16
+    ],
+    [
+     38,
+     16
+    ],
+    [
+     26,
+     13
+    ],
+    [
+     14,
+     8
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     -10,
+     -5
+    ],
+    [
+     -22,
+     -12
+    ],
+    [
+     -33,
+     -20
+    ]
+   ],
+   "mind_hoehe": 9,
+   "flanke": 3,
+   "suche_start": 5
+  },
+  {
+   "kurz": "third_flatiron",
+   "nullpunkt": [
+    474960,
+    4426390
+   ],
+   "umkreis_m": 105,
+   "recherche": "NEU_Eldorado Canyon und Flatirons_Flatirons",
+   "name": "Third Flatiron",
+   "ohne_netz": true,
+   "fuss": [
+    [
+     -10,
+     0
+    ],
+    [
+     60,
+     5
+    ],
+    [
+     130,
+     5
+    ]
+   ]
+  },
+  {
+   "kurz": "first_flatiron",
+   "nullpunkt": [
+    474845,
+    4426710
+   ],
+   "umkreis_m": 110,
+   "recherche": "NEU_Eldorado Canyon und Flatirons_First Flatiron",
+   "name": "First Flatiron",
+   "ohne_netz": true,
+   "fuss": [
+    [
+     0,
+     0
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     130,
+     100
+    ]
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_REDGARDEN_WALL_NAKED_EDGE": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     108,
+     -97
+    ],
+    [
+     112,
+     -66
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_T2": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     92,
+     -97
+    ],
+    [
+     88,
+     -46
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_REDGUARD": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     70,
+     -92
+    ],
+    [
+     68,
+     -38
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_RUPER": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     25,
+     -108
+    ],
+    [
+     28,
+     -34
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_GRAND_GIRAFFE": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     8,
+     -95
+    ],
+    [
+     10,
+     -28
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_YELLOW_SPUR": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     -20,
+     -55
+    ],
+    [
+     -10,
+     -17
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_THE_BULGE": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     -34,
+     -28
+    ],
+    [
+     -20,
+     -4
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_GREEN_SPUR": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     -44,
+     0
+    ],
+    [
+     -25,
+     8
+    ]
+   ],
+   "bis": 0.6
+  },
+  "MM_NEU_REDGARDEN_WALL_SWANSON_ARETE": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     -57,
+     25
+    ],
+    [
+     -15,
+     33
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_REWRITTEN": {
+   "wand": "redgarden",
+   "bei": [
+    [
+     -66,
+     40
+    ],
+    [
+     -30,
+     55
+    ]
+   ]
+  },
+  "MM_NEU_REDGARDEN_WALL_LEICHTESTER_WEG": "folgt:MM_NEU_REDGARDEN_WALL_SWANSON_ARETE",
+  "MM_NEU_REDGARDEN_WALL_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     215,
+     10
+    ],
+    [
+     140,
+     15
+    ],
+    [
+     70,
+     20
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_BASTILLE_BASTILLE_CRACK": {
+   "wand": "bastille",
+   "bei": [
+    [
+     -28,
+     15
+    ],
+    [
+     -5,
+     -6
+    ]
+   ]
+  },
+  "MM_NEU_BASTILLE_NORTHWEST_CORNER": {
+   "wand": "bastille",
+   "bei": [
+    [
+     -42,
+     0
+    ],
+    [
+     -25,
+     -3
+    ]
+   ]
+  },
+  "MM_NEU_BASTILLE_WEST_BUTTRESS": {
+   "wand": "bastille",
+   "bei": [
+    [
+     -14,
+     -27
+    ],
+    [
+     -2,
+     -28
+    ]
+   ]
+  },
+  "MM_NEU_BASTILLE_LEICHTESTER_WEG": "folgt:MM_NEU_BASTILLE_BASTILLE_CRACK",
+  "MM_NEU_BASTILLE_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     62,
+     -30
+    ],
+    [
+     47,
+     -52
+    ],
+    [
+     25,
+     -46
+    ],
+    [
+     7,
+     -36
+    ]
+   ]
+  },
+  "MM_NEU_WIND_TOWER_WIND_RIDGE": {
+   "wand": "wind_tower",
+   "bei": [
+    [
+     -19,
+     152
+    ],
+    [
+     1,
+     158
+    ]
+   ]
+  },
+  "MM_NEU_WIND_TOWER_CALYPSO": {
+   "wand": "wind_tower",
+   "bei": [
+    [
+     -14,
+     117
+    ],
+    [
+     8,
+     137
+    ]
+   ]
+  },
+  "MM_NEU_WIND_TOWER_THE_BOMB": {
+   "wand": "wind_tower",
+   "bei": [
+    [
+     12,
+     92
+    ],
+    [
+     30,
+     134
+    ]
+   ]
+  },
+  "MM_NEU_WIND_TOWER_LEICHTESTER_WEG": "folgt:MM_NEU_WIND_TOWER_WIND_RIDGE",
+  "MM_NEU_WIND_TOWER_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -12,
+     187
+    ],
+    [
+     -3,
+     187
+    ],
+    [
+     9,
+     165
+    ]
+   ]
+  },
+  "MM_NEU_THE_MAIDEN_NORTH_FACE": {
+   "wand": "maiden",
+   "bei": [
+    [
+     -28,
+     -18
+    ],
+    [
+     -14,
+     -9
+    ],
+    [
+     -2,
+     -2
+    ],
+    [
+     12,
+     5
+    ],
+    [
+     24,
+     9
+    ],
+    [
+     20,
+     1
+    ]
+   ],
+   "hoehen": [
+    0,
+    1,
+    0.8,
+    0.55,
+    0.7,
+    1
+   ],
+   "spalten": [
+    135,
+    245
+   ]
+  },
+  "MM_NEU_THE_MAIDEN_SOUTH_FACE": {
+   "wand": "maiden",
+   "bei": [
+    [
+     20,
+     -14
+    ],
+    [
+     22,
+     -4
+    ]
+   ],
+   "spalten": [
+    45,
+    110
+   ]
+  },
+  "MM_NEU_THE_MAIDEN_EAST_RIDGE": {
+   "wand": "maiden",
+   "bei": [
+    [
+     74,
+     8
+    ],
+    [
+     66,
+     2
+    ],
+    [
+     50,
+     1
+    ],
+    [
+     36,
+     1
+    ],
+    [
+     28,
+     -1
+    ],
+    [
+     20,
+     -3
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    0.8,
+    0.9,
+    0.9,
+    1
+   ],
+   "spalten": [
+    60,
+    125
+   ]
+  },
+  "MM_NEU_THE_MAIDEN_WEST_OVERHANG": {
+   "wand": "maiden",
+   "bei": [
+    [
+     8,
+     -17
+    ],
+    [
+     13,
+     -8
+    ]
+   ],
+   "spalten": [
+    45,
+    80
+   ]
+  },
+  "MM_NEU_THE_MAIDEN_LEICHTESTER_WEG": "folgt:MM_NEU_THE_MAIDEN_NORTH_FACE",
+  "MM_NEU_THE_MAIDEN_ABSTIEG": {
+   "wand": "maiden",
+   "bei": [
+    [
+     34,
+     -24
+    ],
+    [
+     13,
+     -20
+    ],
+    [
+     9,
+     -16
+    ],
+    [
+     13,
+     -8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0,
+    0.5,
+    1
+   ],
+   "hang_bis": 1,
+   "spalten": [
+    45,
+    80
+   ]
+  },
+  "MM_NEU_FLATIRONS_STANDARD_EAST_FACE": {
+   "hang": 1,
+   "bei": [
+    [
+     125,
+     8
+    ],
+    [
+     92,
+     3
+    ],
+    [
+     45,
+     0
+    ],
+    [
+     26,
+     -2
+    ],
+    [
+     12,
+     0
+    ],
+    [
+     -1,
+     6
+    ]
+   ]
+  },
+  "MM_NEU_FLATIRONS_EAST_FACE_LEFT": {
+   "hang": 1,
+   "bei": [
+    [
+     118,
+     30
+    ],
+    [
+     60,
+     20
+    ],
+    [
+     25,
+     12
+    ],
+    [
+     -1,
+     6
+    ]
+   ]
+  },
+  "MM_NEU_FLATIRONS_FRIDAYS_FOLLY": {
+   "hang": 1,
+   "bei": [
+    [
+     -30,
+     -12
+    ],
+    [
+     -14,
+     -4
+    ],
+    [
+     -2,
+     5
+    ]
+   ]
+  },
+  "MM_NEU_FLATIRONS_LEICHTESTER_WEG": "folgt:MM_NEU_FLATIRONS_STANDARD_EAST_FACE",
+  "MM_NEU_FLATIRONS_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -30,
+     -14
+    ],
+    [
+     -14,
+     -6
+    ],
+    [
+     -10,
+     -8
+    ],
+    [
+     -6,
+     -10
+    ],
+    [
+     -2,
+     2
+    ]
+   ]
+  },
+  "MM_NEU_FIRST_FLATIRON_DIRECT_EAST_FACE": {
+   "hang": 1,
+   "bei": [
+    [
+     175,
+     80
+    ],
+    [
+     150,
+     68
+    ],
+    [
+     128,
+     56
+    ],
+    [
+     98,
+     41
+    ],
+    [
+     68,
+     29
+    ],
+    [
+     28,
+     10
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FIRST_FLATIRON_NORTH_ARETE": {
+   "hang": 1,
+   "bei": [
+    [
+     66,
+     112
+    ],
+    [
+     50,
+     88
+    ],
+    [
+     32,
+     58
+    ],
+    [
+     14,
+     28
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "MM_NEU_FIRST_FLATIRON_BAKERS_WAY": {
+   "hang": 1,
+   "bei": [
+    [
+     175,
+     117
+    ],
+    [
+     90,
+     46
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_FIRST_FLATIRON_LEICHTESTER_WEG": "folgt:MM_NEU_FIRST_FLATIRON_NORTH_ARETE",
+  "MM_NEU_FIRST_FLATIRON_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -14,
+     -15
+    ],
+    [
+     -7,
+     -6
+    ],
+    [
+     1,
+     0
+    ]
+   ]
+  }
+ },
+ "gipfel": [
+  {
+   "id": "NEU|Eldorado Canyon und Flatirons|Redgarden Wall",
+   "name": "Redgarden Wall, Tower One",
+   "lat": 39.932026,
+   "lon": -105.286034,
+   "z": 2074
+  },
+  {
+   "id": "NEU|Eldorado Canyon und Flatirons|The Bastille",
+   "name": "The Bastille",
+   "lat": 39.930359,
+   "lon": -105.28268,
+   "z": 1886
+  },
+  {
+   "id": "NEU|Eldorado Canyon und Flatirons|Wind Tower",
+   "name": "Wind Tower",
+   "lat": 39.932089,
+   "lon": -105.282652,
+   "z": 1882
+  },
+  {
+   "id": "NEU|Eldorado Canyon und Flatirons|The Maiden",
+   "name": "The Maiden",
+   "lat": 39.950008,
+   "lon": -105.286928,
+   "z": 2229
+  },
+  {
+   "id": "NEU|Eldorado Canyon und Flatirons|Flatirons",
+   "name": "Third Flatiron",
+   "lat": 39.987365,
+   "lon": -105.293316,
+   "z": 2199
+  },
+  {
+   "id": "NEU|Eldorado Canyon und Flatirons|First Flatiron",
+   "name": "First Flatiron",
+   "lat": 39.99019,
+   "lon": -105.294652,
+   "z": 2205
+  }
+ ],
+ "scan_flicken": [
+  [
+   [
+    475463,
+    4422237
+   ],
+   [
+    475472,
+    4422236
+   ],
+   [
+    475494,
+    4422247
+   ],
+   [
+    475512,
+    4422253
+   ],
+   [
+    475512,
+    4422260
+   ],
+   [
+    475490,
+    4422256
+   ],
+   [
+    475475,
+    4422253
+   ],
+   [
+    475463,
+    4422247
+   ]
+  ]
+ ]
+}
