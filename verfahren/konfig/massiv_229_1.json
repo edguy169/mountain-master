@@ -1,0 +1,102 @@
+{
+ "nr": 185,
+ "name": "Central Mexican Volcanoes, Pico de Orizaba",
+ "ordner": "massiv_185_central_mexican_volcanoes_pico_de_orizaba",
+ "stueck": "229.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  185
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32614,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "N",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 4000,
+ "schneegrenze": 5000,
+ "hauptwind_grad": 257,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 3,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Pico de Orizaba",
+   "lat": 19.03,
+   "lon": -97.27,
+   "z": 5636,
+   "id": "OBJ_MEXICO_CENTRAL_AMERICA_TRANS_MEXICAN_VOLCANIC_BELT_PICO_DE_ORIZABA",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 4400,
+ "bild_klar": 40,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_berichtigt": {
+  "Hütte Piedra Grande": [
+   19.057683,
+   -97.270084,
+   4260
+  ],
+  "Hütte Fausto González Gomar": [
+   19.015817,
+   -97.27579,
+   4660
+  ]
+ },
+ "orte_korrektur": {
+  "Piedra-Grande-Hütte (Octavio Álvarez)": {
+   "lat": 19.05803,
+   "lon": -97.26995,
+   "z": 4242
+  },
+  "Fausto-González-Gomar-Hütte": {
+   "lat": 19.01664,
+   "lon": -97.2747,
+   "z": 4714
+  }
+ },
+ "wegpunkte_grund": "Hütten nach OpenStreetMap",
+ "offen_punkte": [
+  "Die Linien hat das Programm selbst gelegt, sie sind geschätzt. Beide Hütten stehen nach OpenStreetMap, die Routen beginnen dort.",
+  "Baumgrenze 4000 m und Schneegrenze 5000 m sind geschätzt. Der Gletscher ist auf das heutige Eis im Satellitenbild zugeschnitten (0,8 km²)."
+ ]
+}
