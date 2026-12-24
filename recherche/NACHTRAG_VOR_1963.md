@@ -83,7 +83,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Voie des Dames, Südflanke und Südostgrat (`ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE`)
 - [ ] Lenzspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE.json`
   - Südgrat von der Domhütte (Normalweg) (`ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE`)
-- [ ] Alphubel, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
+- [x] Alphubel, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
   - Ostflanke von der Längflue über den Feegletscher (`ROUTE_ALPHUBEL_EAST_SIDE_VIA_FEEGLETSCHER`)
   - Westgrat (Rotgrat) von der Täschhütte (`ROUTE_ALPHUBEL_ROTGRAT`)
 - [x] Ober Gabelhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN.json`

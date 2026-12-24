@@ -190,10 +190,10 @@
    "name": "Ostflanke von der Längflue über den Feegletscher",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1882,
+   "erstbegeher": "Heinrich Dübi und Karl Munzinger mit Alphons Supersaxo am 29. Juli 1882",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (SummitPost)",
    "grad_uiaa": "II",
    "wert_fels": 0,
@@ -292,26 +292,32 @@
     "https://Summitpost.org/alphubel/150215",
     "https://summitpost.org/alphubel-east-flank-normal-route-from-l-ngflue/872474",
     "https://www.tourentipp.com/portal/touren/1685/pdf/get",
-    "https://www.bergwelten.com/a/bergportrait-alphubel-4-206-m"
+    "https://www.bergwelten.com/a/bergportrait-alphubel-4-206-m",
+    "https://www.summitpost.org/alphubel/150215",
+    "https://www.hoehenfieber.ch/Alphubel/Berge-Schweiz-37",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=2663"
    ],
-   "offen": "Ostflanke (Normalweg von der Längflue, nach SummitPost mit einer großen Spalte; zuerst Richtung Alphubeljoch, dann gerade hinauf bis etwa 35 Grad auf 4206 m oder rechts auf 4125 m für Ski; tourentipp: am Alphubeljoch nordwärts unterhalb des Gipfelaufbaus vorbei). Die ID nennt „East Side via Feegletscher“, in keiner gelesenen Quelle steht der Feegletscher mit dieser Route; die Zuordnung ist eine Annahme. Wer die Ostseite zuerst begangen hat, ist offen: SummitPost nennt die Erstbegeher unbekannt, eine andere SummitPost-Seite spricht von 22 Jahren nach 1860 (H. Dubi und weitere Namen, abgeschnitten), die Platzhalterliste nennt 1860 mit anderem Namen. Die Längflue (2869 m nach SummitPost) hat keine gelesene Koordinate, ihre Lage ist geschätzt. Der Abstieg von der Ostflanke führt laut Bergwelten zuerst auf dem Normalweg nach Osten bis unter den obersten Steilhang, dann nach Süden ins Alphubeljoch. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Ostflanke (Normalweg von der Längflue, nach SummitPost mit einer großen Spalte; zuerst Richtung Alphubeljoch, dann gerade hinauf bis etwa 35 Grad auf 4206 m oder rechts auf 4125 m für Ski; tourentipp: am Alphubeljoch nordwärts unterhalb des Gipfelaufbaus vorbei). Die ID nennt „East Side via Feegletscher“, in keiner gelesenen Quelle steht der Feegletscher mit dieser Route; die Zuordnung ist eine Annahme. Die Längflue (2869 m nach SummitPost) hat keine gelesene Koordinate, ihre Lage ist geschätzt. Der Abstieg von der Ostflanke führt laut Bergwelten zuerst auf dem Normalweg nach Osten bis unter den obersten Steilhang, dann nach Süden ins Alphubeljoch. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste bekannte Begehung von der Ostseite am 29. Juli 1882. SummitPost verschreibt das Jahr an einer Stelle zu 1822 und hält frühere unbekannte Besteiger für möglich.",
    "gesucht": [
     "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
     "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
     "Abruf https://Summitpost.org/alphubel/150215",
-    "Abruf https://summitpost.org/alphubel-east-flank-normal-route-from-l-ngflue/872474"
+    "Abruf https://summitpost.org/alphubel-east-flank-normal-route-from-l-ngflue/872474",
+    "Alphubel Ostflanke Feegletscher Längflue erste Begehung 1882 Dübi Supersaxo erstmals von Saas aus",
+    "Alphubel Rotgrat Erstbegehung Jahr Westgrat Täschalp; Alphubel Erstbesteigung 1860 Ostflanke Feegletscher"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_ALPHUBEL_ROTGRAT",
    "name": "Westgrat (Rotgrat) von der Täschhütte",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1889,
+   "erstbegeher": "George Broke mit Adolf und Xaver Andenmatten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD, III+ (SummitPost)",
    "grad_uiaa": "III",
    "wert_fels": 4,
@@ -449,16 +455,19 @@
     "https://Summitpost.org/alphubel/150215",
     "https://en.wikipedia.org/wiki/Alphubel",
     "https://www.summitpost.org/alphubel/climbers-log/150215",
-    "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997"
+    "https://www.refuges.info/point/2269/refuge-garde/taschhtte/en/geo:46.05154,7.82997",
+    "https://www.hoehenfieber.ch/Alphubel/Berge-Schweiz-37"
    ],
-   "offen": "Westgrat (Rotgrat) von der Täschhütte (SummitPost: interessante gemischte Tour, AD, III+, Schwierigkeit meist im Fels, 1500 m ab Hütte, 6 h; Wikipedia: ein markanter eisfreier Felsgrat, der nach Westen zur Täschhütte abfällt; Logbuch: zwei plattige Seillängen oben). Der Weg geht hinter dem Sattel 3141 m runter auf etwa 3100 m (geschätzt). Begeher und Jahr der Erstbegehung stehen in keiner gelesenen Quelle, deshalb leer (die Platzhalterliste nennt 1895 mit anderem Namen). Höhen 3100 m und 4100 m sind geschätzt. Täschhütte 46.05154 / 7.82997 (refuges.info, Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Westgrat (Rotgrat) von der Täschhütte (SummitPost: interessante gemischte Tour, AD, III+, Schwierigkeit meist im Fels, 1500 m ab Hütte, 6 h; Wikipedia: ein markanter eisfreier Felsgrat, der nach Westen zur Täschhütte abfällt; Logbuch: zwei plattige Seillängen oben). Der Weg geht hinter dem Sattel 3141 m runter auf etwa 3100 m (geschätzt). Höhen 3100 m und 4100 m sind geschätzt. Täschhütte 46.05154 / 7.82997 (refuges.info, Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Begehung des Rotgrats 1889.",
    "gesucht": [
     "Alphubel 4206 Normalweg Täschhütte Alphubeljoch Rotgrat Eisnase Erstbesteigung 1860 Route Grad",
     "refuges.info Täschhütte 2701 coordonnées Lon Lat refuge",
     "Abruf https://Summitpost.org/alphubel/150215",
-    "Abruf https://en.wikipedia.org/wiki/Alphubel"
+    "Abruf https://en.wikipedia.org/wiki/Alphubel",
+    "Alphubel Rotgrat Erstbegehung Jahr Westgrat Täschalp; Alphubel Erstbesteigung 1860 Ostflanke Feegletscher"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_ALPHUBEL_LEICHTESTER_WEG",
