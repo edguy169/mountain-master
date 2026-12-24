@@ -75,7 +75,7 @@ public sealed class EigeneKarte
 
     private byte[]? _eigen;                                         // null, solange er nur weiß, was alle wissen
     private readonly Dictionary<string, Stand> _stand = new(StringComparer.Ordinal);
-    private readonly Dictionary<int, (double Zuschlag, int Bis)> _warnung = new();
+    private readonly Dictionary<int, (double Zuschlag, int Bis)[]> _warnung = new();       // je Feld nur Warnungen, die keine andere ganz überdeckt
     private readonly HashSet<int> _abgesucht = new();
     private readonly Dictionary<int, int> _zugeschaut = new();      // Platz -> Tage
 
@@ -105,7 +105,14 @@ public sealed class EigeneKarte
     public bool Grau(int feld) => Wissen.Schwer(Roh(feld)) == 0;
 
     public IReadOnlyDictionary<string, Stand> Staende => _stand;
-    public IReadOnlyDictionary<int, (double Zuschlag, int Bis)> Warnungen => _warnung;
+    public IEnumerable<KeyValuePair<int, (double Zuschlag, int Bis)>> Warnungen => _warnung.SelectMany(p => p.Value.Select(w => KeyValuePair.Create(p.Key, w)));
+
+    /// <summary>Eine neue Warnung löscht keine, die stärker ist oder länger gilt. Es zählt immer die stärkste, die noch gilt.</summary>
+    private void Warne(int feld, double zuschlag, int bis)
+    {
+        var alt = _warnung.GetValueOrDefault(feld) ?? Array.Empty<(double Zuschlag, int Bis)>();
+        if (!alt.Any(w => w.Zuschlag >= zuschlag && w.Bis >= bis)) _warnung[feld] = alt.Where(w => w.Zuschlag > zuschlag || w.Bis > bis).Append((zuschlag, bis)).OrderByDescending(w => w.Item1).ToArray();
+    }
     public ISet<int> Abgesucht => _abgesucht;
 
     // ---- Lernen ----------------------------------------------------------------------------------------------------------------------
@@ -142,7 +149,7 @@ public sealed class EigeneKarte
     public void Passiert(IReadOnlyCollection<int> felder, int tag, Abgang art, Wissensregeln regeln)
     {
         var (z, d) = regeln.NachAbgang(art);
-        foreach (int f in felder) _warnung[f] = (z, tag + d);
+        foreach (int f in felder) Warne(f, z, d > int.MaxValue - tag ? int.MaxValue : tag + d);
         Lerne(felder, 0, 2);
     }
 
@@ -160,7 +167,7 @@ public sealed class EigeneKarte
             if (s + g > 0) Lerne(f, Wissen.Packe(s, g, s > 0 && Wissen.Griffe(w), g > 0 ? Wissen.Uebersehen(w) : Gefahrenart.Keine));
         }
         foreach (var (f, v) in anderer._warnung)
-            if (Sagt(f) && v.Bis > (_warnung.TryGetValue(f, out var x) ? x.Bis : -1)) _warnung[f] = v;
+            if (Sagt(f)) foreach (var w in v) Warne(f, w.Zuschlag, w.Bis);
         foreach (var (d, s) in anderer._stand)
             if (dinge is null || dinge.Contains(d)) Erfaehrt(d, s.Zustand, s.Tag, anderer.Kennung, s.Feld);
     }
@@ -218,7 +225,7 @@ public sealed class EigeneKarte
                 gefahr[f] = Math.Clamp(wahr + fg[g] * (_irrGefahr[i] + v), 0, 10);
             }
         }
-        foreach (var (f, (z, bis)) in _warnung) if (tag <= bis) gefahr[f] = Math.Min(10, gefahr[f] + z);
+        foreach (var (f, l) in _warnung) foreach (var w in l) if (tag <= w.Bis) { gefahr[f] = Math.Min(10, gefahr[f] + w.Zuschlag); break; }        // die stärkste steht vorn
     }
 
     /// <summary>
@@ -277,7 +284,7 @@ public sealed class EigeneKarte
             if (etwas) o["felder"] = Packen(neu);
         }
         if (_stand.Count > 0) o["stand"] = new JsonObject(_stand.OrderBy(p => p.Key, StringComparer.Ordinal).Select(p => KeyValuePair.Create(p.Key, (JsonNode?)new JsonArray(p.Value.Zustand, p.Value.Tag, p.Value.Von, p.Value.Feld))));
-        if (_warnung.Count > 0) o["warnung"] = new JsonArray(_warnung.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Zuschlag, p.Value.Bis)).ToArray());
+        if (_warnung.Count > 0) o["warnung"] = new JsonArray(Warnungen.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.Zuschlag, p.Value.Bis)).ToArray());
         if (_abgesucht.Count > 0) o["abgesucht"] = new JsonArray(_abgesucht.OrderBy(f => f).Select(f => (JsonNode?)f).ToArray());
         if (_zugeschaut.Count > 0) o["zugeschaut"] = new JsonArray(_zugeschaut.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray());
         return o;
@@ -288,7 +295,7 @@ public sealed class EigeneKarte
         var k = new EigeneKarte(berg, o["kennung"]!.GetValue<string>(), szene);
         if (o["felder"] is JsonValue felder) k._eigen = Auspacken(felder.GetValue<string>(), berg.N);
         if (o["stand"] is JsonObject st) foreach (var (d, a) in st) k._stand[d] = new Stand(a![0]!.GetValue<string>(), a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]!.GetValue<int>());
-        if (o["warnung"] is JsonArray wa) foreach (var a in wa) k._warnung[a![0]!.GetValue<int>()] = (a[1]!.GetValue<double>(), a[2]!.GetValue<int>());
+        if (o["warnung"] is JsonArray wa) foreach (var a in wa) k.Warne(a![0]!.GetValue<int>(), a[1]!.GetValue<double>(), a[2]!.GetValue<int>());
         if (o["abgesucht"] is JsonArray ab) foreach (var a in ab) k._abgesucht.Add(a!.GetValue<int>());
         if (o["zugeschaut"] is JsonArray zu) foreach (var a in zu) k._zugeschaut[a![0]!.GetValue<int>()] = a[1]!.GetValue<int>();
         return k;

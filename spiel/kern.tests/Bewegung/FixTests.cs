@@ -207,4 +207,48 @@ public static class FixTests
         foreach (var st in weg.Stellen) foreach (var s in u.Fixseile.An(st, heute)) { alle++; if (s.Zustand != Geraetezustand.Gut) schlecht++; }
         Ist.Wahr(alle > 30, "genug Seile"); Ist.Gleich(0, schlecht, "frisch ausgebessert"); foreach (var st in weg.Stellen) u.Fixseile.An(st, heute.AddDays(400)); Ist.Wahr(u.Fixseile.Stuecke.Any(s => s.Zustand != Geraetezustand.Gut), "danach altern sie weiter");
     }
+
+    /// <summary>Ein Lawinenhang mit viel frischem Schnee an einem Wintertag am Eiger.</summary>
+    private static (uint Hang, int Feld, DateOnly Tag) VollerHang(Unterwegs u, double cm = 40)
+    {
+        var g = u.Rechnung.G;
+        for (var t = new DateOnly(1966, 1, 5); ; t = t.AddDays(1)) for (int f = 0; f < g.N; f += 37) if (g.LawinenHang[f] != 0 && u.Rechnung.V.Schnee(t, 10).Neuschnee(f) >= cm) return (g.LawinenHang[f], f, t);
+    }
+
+    [Pruefung("gegend")]
+    public static void B9_Nach_der_Lawine_ist_der_Hang_sofort_leer()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var v = u.Rechnung.V; var (hang, f, tag) = VollerHang(u); double voll = v.Schnee(tag, 10.5).Neuschnee(f);
+        u.Welt.Schnee.Abgegangen(hang, tag, 10 + 40 / 60.0);
+        Nahe(voll, v.Schnee(tag, 10.5).Neuschnee(f), 1e-9, "vorher ist er voll"); Ist.Wahr(v.Schnee(tag, 10.7).Neuschnee(f) < .5, "danach sofort leer"); Ist.Wahr(v.Schnee(tag, 10.99).Neuschnee(f) < .5, "die ganze Stunde lang"); Ist.Wahr(v.Schnee(tag, 11.01).Neuschnee(f) < 3, "und danach auch"); Nahe(voll, v.Schnee(tag, 10.5).Neuschnee(f), 1e-9, "wer nach vorher fragt, bekommt vorher");
+        // Ein zweites Mal derselbe Hang, ohne und mit einer Frage dazwischen
+        double Zweimal(bool fragen)
+        {
+            var w = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var x = w.Rechnung.V; var t = tag.AddDays(5); w.Welt.Schnee.Abgegangen(hang, tag, 8); x.Schnee(t, 12.2).Neuschnee(f); w.Welt.Schnee.Abgegangen(hang, t, 10); if (fragen) x.Schnee(t, 15).Neuschnee(f); return x.Schnee(t, 12.2).Neuschnee(f);
+        }
+        Nahe(Zweimal(true), Zweimal(false), 0, "eine Frage dazwischen ändert nichts");
+    }
+
+    [Pruefung("gegend")]
+    public static void B11_Eine_kurze_Warnung_loescht_keine_lange()
+    {
+        var w = BewegungHilfe.Welt(Ort.Yosemite, 1963, 1); double[] s = new double[w.Gelaende.N], g = new double[w.Gelaende.N]; var feld = new[] { 100 };
+        EigeneKarte Karte(string wer) { var k = new EigeneKarte(w.Gelaende.Berg, wer); k.Lerne(feld, 2); return k; }
+        double Gef(EigeneKarte k, int tag) { k.Schaetze(new Blick(), w.Regeln, tag, s, g); return g[100]; }
+        double ohne = Gef(Karte("a"), 1);
+        var a = Karte("a"); a.Passiert(feld, 100, Abgang.Serac, w.Regeln); a.Passiert(feld, 110, Abgang.Steinschlag, w.Regeln);
+        foreach (int t in new[] { 112, 125, 3000 }) Nahe(Math.Min(10, ohne + 3), Gef(a, t), 1e-9, "nach einem Serac drei Stufen für immer");
+        var b = Karte("a"); b.Passiert(feld, 100, Abgang.Spalte, w.Regeln); b.Passiert(feld, 110, Abgang.Lawine, w.Regeln); double stark = Gef(b, 111);
+        Nahe(Math.Min(10, ohne + 2), Gef(b, 3000), 1e-9, "eine Spalte für immer zwei"); Ist.Wahr(stark >= Gef(b, 3000), "solange beide gelten, zählt die stärkere");
+        // Nach dem Laden und beim Erzählen genauso
+        var c = EigeneKarte.Laden((JsonObject)JsonNode.Parse(b.Speichern().ToJsonString())!, w.Gelaende.Berg, b.Szene); foreach (int t in new[] { 111, 3000 }) Nahe(Gef(b, t), Gef(c, t), 0, "nach dem Laden");
+        var d = Karte("a"); d.Passiert(feld, 110, Abgang.Serac, w.Regeln); var e = Karte("a"); e.Passiert(feld, 120, Abgang.Steinschlag, w.Regeln); d.ErzaehltVon(e); Nahe(Math.Min(10, ohne + 3), Gef(d, 3000), 1e-9, "auch Erzähltes löscht nichts");
+    }
+
+    [Pruefung("gegend")]
+    public static void K25_So_oft_erkennt_man_eine_Gefahr()
+    {
+        var r = BewegungHilfe.Welt(Ort.Eiger, 1966, 1).Regeln;
+        foreach (var (k, p) in new[] { (1, .20), (2, .35), (3, .50), (5, .6667), (8, .89), (9, .95), (10, 1.0) }) Nahe(p, r.Erkennt(k), 1e-9, $"Risikoeinschätzung {k}");
+    }
 }

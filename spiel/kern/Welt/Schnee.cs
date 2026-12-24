@@ -121,10 +121,12 @@ public sealed class Schnee
     // ---- Fragen -------------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Der Schnee zu einer Stunde. Gerechnet wird darin nur, wonach man fragt, jede Höhenstufe höchstens einmal.</summary>
+    /// <param name="jetzt">Minute, zu der gefragt wird. Ein Hang, der seit der angegebenen Stunde bis dahin abging, ist schon leer. Ohne Angabe die Stunde selbst.</param>
+    internal Schneelage Lage(DateOnly tag, double stunde, int jetzt) => new(this, tag, Wetter.TagNr(tag), stunde, jetzt);
     public Schneelage Lage(DateOnly tag, double stunde)
     {
         if (stunde is < 0 or > 24) throw new ArgumentOutOfRangeException(nameof(stunde));
-        return new Schneelage(this, tag, Wetter.TagNr(tag), stunde);
+        return new Schneelage(this, tag, Wetter.TagNr(tag), stunde, Minute(tag, stunde));
     }
 
     public Schneestufe Stufe(double cm) => (Schneestufe)Ab(_tiefeAb, cm);
@@ -160,10 +162,20 @@ public sealed class Schnee
     public void Abgegangen(uint hang, DateOnly tag, double stunde)
     {
         if (!_haenge.ContainsKey(hang)) throw new ArgumentException("Diesen Hang gibt es nicht", nameof(hang));
-        lock (_schloss) _abgegangen[hang] = Math.Max(_abgegangen.GetValueOrDefault(hang, int.MinValue), Minute(tag, stunde));
+        lock (_schloss) { int m = Math.Max(_abgegangen.GetValueOrDefault(hang, int.MinValue), Minute(tag, stunde)); _abgegangen[hang] = m; _neuester = Math.Max(_neuester, m); Aenderung++; }
+    }
+    private int _neuester = int.MinValue;
+    /// <summary>Zählt jede Lawine mit, auch wenn derselbe Hang noch einmal abgeht. Wer sich Schnee merkt, sieht daran, dass er neu rechnen muss.</summary>
+    public int Aenderung { get; private set; }
+    /// <summary>Die Minute der letzten Lawine nach <paramref name="von"/> und bis <paramref name="bis"/>, sonst <paramref name="von"/>.</summary>
+    internal int LetzterAbgang(int von, int bis)
+    {
+        if (_neuester <= von) return von;
+        int r = von; lock (_schloss) foreach (int m in _abgegangen.Values) if (m > r && m <= bis) r = m;
+        return r;
     }
     internal IReadOnlyDictionary<uint, int> AbgegangeneHaenge => _abgegangen;
-    internal void SetzeAbgegangen(uint hang, int minute) => _abgegangen[hang] = _haenge.ContainsKey(hang) ? minute : throw new InvalidDataException("Lawine an einem Hang, den es nicht gibt");
+    internal void SetzeAbgegangen(uint hang, int minute) { _abgegangen[hang] = _haenge.ContainsKey(hang) ? minute : throw new InvalidDataException("Lawine an einem Hang, den es nicht gibt"); _neuester = Math.Max(_neuester, minute); Aenderung++; }
     /// <summary>Nach dem Rückblick macht es keinen Unterschied mehr, ob ein Hang einmal leer war.</summary>
     internal void VergissAlte(int minute)
     {
@@ -295,11 +307,14 @@ public sealed class Schnee
     }
 
     /// <summary>Schnee an einem Hang, der abgegangen ist, null wenn das hier keine Rolle (mehr) spielt.</summary>
-    internal Schneewerte? NachAbgang(uint hang, int tag, double stunde)
+    /// <param name="jetzt">Geht der Hang erst nach der Stunde ab, aber bis zu dieser Minute, ist er leer.</param>
+    internal Schneewerte? NachAbgang(uint hang, int tag, double stunde, int jetzt)
     {
         lock (_schloss)
         {
-            if (!_abgegangen.TryGetValue(hang, out int m) || m > tag * 1440 + stunde * 60 || tag * 1440 + stunde * 60 - m > _vorlauf * 1440) return null;
+            if (!_abgegangen.TryGetValue(hang, out int m)) return null;
+            if (m > tag * 1440 + stunde * 60 && m <= jetzt) return new Schneewerte(0, 0, 0);
+            if (m > tag * 1440 + stunde * 60 || tag * 1440 + stunde * 60 - m > _vorlauf * 1440) return null;
             var (nr, r) = _haenge[hang];
             var st = Hole(nr);
             var y = new double[3];
@@ -361,9 +376,9 @@ public sealed class Schneelage
 
     public DateOnly Tag { get; }
     public double Stunde { get; }
-    private readonly int _tag;
+    private readonly int _tag, _jetzt;
 
-    internal Schneelage(Schnee s, DateOnly tag, int nr, double stunde) { _s = s; Tag = tag; _tag = nr; Stunde = stunde; }
+    internal Schneelage(Schnee s, DateOnly tag, int nr, double stunde, int jetzt) { _s = s; Tag = tag; _tag = nr; Stunde = stunde; _jetzt = jetzt; }
 
     private double[] Werte(int stufe)
     {
@@ -376,9 +391,12 @@ public sealed class Schneelage
     private Schneewerte? Leer(uint hang)
     {
         if (hang == 0 || _s.AbgegangeneHaenge.Count == 0) return null;
-        if (!_leer.TryGetValue(hang, out var l)) _leer[hang] = l = _s.NachAbgang(hang, _tag, Stunde);
+        if (!_leer.TryGetValue(hang, out var l)) _leer[hang] = l = _s.NachAbgang(hang, _tag, Stunde, _jetzt);
         return l;
     }
+
+    /// <summary>Ist dieser Lawinenhang abgegangen, so dass dort nur liegt, was seither fiel?</summary>
+    public bool Abgegangen(uint hang) => Leer(hang) is not null;
 
     /// <summary>Lockerer Schnee dieser Klasse in cm.</summary>
     public double Cm(Schneeklasse k) => Werte(k.Hoehenstufe)[3 * k.Richtung + (k.Neigung == Hangneigung.Steil ? 1 : 0)];

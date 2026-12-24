@@ -34,7 +34,7 @@ public sealed class Verhaeltnisse
     private readonly Dictionary<(int Stufe, int Schritt), Wetterschritt> _roh = new();
     private readonly double[] _grenze;
     private Schneelage? _lage;
-    private int _lageTag = -1; private double _lageStunde = -1; private int _lageAbgaenge;
+    private int _lageTag = -1, _lageAbgaenge, _lageJetzt; private double _lageStunde = -1;
     private readonly object _schloss = new();
 
     public Verhaeltnisse(WeltAmBerg welt, Bewegungsregeln regeln, JsonElement wetter)
@@ -134,14 +134,14 @@ public sealed class Verhaeltnisse
         return new Wetterlage(w.Grad, w.Wind, w.Gewitter, w.Nebel, w.RegenMm > 0 || w.SchneeCm > 0, Welt.Wetter.Hell(Welt.Zone, tag) is not var (von, bis) || uhr < von || uhr >= bis, nass, vereist);
     }
 
-    /// <summary>Der Schnee zu dieser Stunde, auf ganze Stunden genau. Dieselbe Stunde wird nur einmal gerechnet.</summary>
+    /// <summary>Der Schnee zu dieser Stunde, auf ganze Stunden genau. Dieselbe Stunde wird nur einmal gerechnet. Nur Lawinen zählen auf die Minute: Ein Hang ist leer, sobald er abgegangen ist.</summary>
     public Schneelage Schnee(DateOnly tag, double uhr)
     {
         (tag, uhr) = Zeit(tag, uhr);
-        double stunde = Math.Floor(uhr); int nr = Wetter.TagNr(tag);
+        double stunde = Math.Floor(uhr); int nr = Wetter.TagNr(tag), jetzt = Welt.Schnee.LetzterAbgang(MountainMaster.Kern.Welt.Schnee.Minute(tag, stunde), MountainMaster.Kern.Welt.Schnee.Minute(tag, uhr));
         lock (_schloss)
         {
-            if (_lage is null || _lageTag != nr || _lageStunde != stunde || _lageAbgaenge != Welt.Schnee.AbgegangeneHaenge.Count) (_lage, _lageTag, _lageStunde, _lageAbgaenge) = (Welt.Schnee.Lage(tag, stunde), nr, stunde, Welt.Schnee.AbgegangeneHaenge.Count);
+            if (_lage is null || _lageTag != nr || _lageStunde != stunde || _lageAbgaenge != Welt.Schnee.Aenderung || _lageJetzt != jetzt) (_lage, _lageTag, _lageStunde, _lageAbgaenge, _lageJetzt) = (Welt.Schnee.Lage(tag, stunde, jetzt), nr, stunde, Welt.Schnee.Aenderung, jetzt);
             return _lage;
         }
     }
