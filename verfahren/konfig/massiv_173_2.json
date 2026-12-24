@@ -1,0 +1,549 @@
+{
+ "nr": 140,
+ "name": "Fisher Towers, The Titan",
+ "ordner": "massiv_140_fisher_towers_the_titan",
+ "stueck": "173.2",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  140
+ ],
+ "landschaft": "wueste",
+ "grenzen": null,
+ "epsg": 32612,
+ "hoehen": [
+  "usa_1m",
+  "usa"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "hauptwind_grad": 254,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "The Titan",
+   "lat": 38.71711,
+   "lon": -109.29954,
+   "z": 1863,
+   "id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_FISHER_TOWERS_THE_TITAN",
+   "suche_m": 150
+  }
+ ],
+ "waende": [
+  {
+   "name": "The Titan",
+   "kurz": "titan",
+   "art": "nadel",
+   "schneide": [
+    [
+     38.71709,
+     -109.299516
+    ],
+    [
+     38.717117,
+     -109.299515
+    ],
+    [
+     38.717145,
+     -109.299512
+    ],
+    [
+     38.717172,
+     -109.299508
+    ],
+    [
+     38.717199,
+     -109.299502
+    ],
+    [
+     38.717225,
+     -109.299496
+    ],
+    [
+     38.717252,
+     -109.299488
+    ],
+    [
+     38.717278,
+     -109.29948
+    ],
+    [
+     38.717304,
+     -109.29947
+    ],
+    [
+     38.717329,
+     -109.299458
+    ],
+    [
+     38.717354,
+     -109.299446
+    ],
+    [
+     38.71738,
+     -109.299431
+    ],
+    [
+     38.717403,
+     -109.299416
+    ],
+    [
+     38.717426,
+     -109.299399
+    ],
+    [
+     38.717448,
+     -109.299381
+    ],
+    [
+     38.71747,
+     -109.299361
+    ],
+    [
+     38.717491,
+     -109.29934
+    ],
+    [
+     38.71751,
+     -109.299318
+    ],
+    [
+     38.717529,
+     -109.299293
+    ],
+    [
+     38.717547,
+     -109.299266
+    ],
+    [
+     38.717563,
+     -109.29924
+    ],
+    [
+     38.717579,
+     -109.299209
+    ],
+    [
+     38.717593,
+     -109.299179
+    ],
+    [
+     38.717605,
+     -109.299145
+    ]
+   ],
+   "fein": 130,
+   "netz_m": 1,
+   "feld_m": 16,
+   "faecher_grad": 2,
+   "rinne_m": 25,
+   "fuss_sprung": 2.5,
+   "fuss_grad": 50
+  }
+ ],
+ "leichteste_frei": {},
+ "res": 4,
+ "bild_res": 8,
+ "wandform": null,
+ "laserscan": [
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x64y429_UT_FEMA_FS_FlamingGorge_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x64y428_UT_FEMA_FS_FlamingGorge_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x65y429_UT_FEMA_FS_FlamingGorge_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x64y430_UT_FEMA_FS_FlamingGorge_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x65y430_UT_FEMA_FS_FlamingGorge_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x65y428_UT_FEMA_FS_FlamingGorge_2020_B20.tif"
+ ],
+ "nadeln": [
+  {
+   "name": "The Titan",
+   "lat": 38.71720757281938,
+   "lon": -109.29950448804084,
+   "m": 60,
+   "anteil": 0.85
+  }
+ ],
+ "orte_korrektur": {
+  "Biwakband über dem Duck": {
+   "lat": 38.717467,
+   "lon": -109.299383,
+   "z": 1799
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_THE_TITAN_FINGER_OF_FATE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Titan Trail südlich des Turms",
+     38.716103,
+     -109.299784,
+     1601
+    ],
+    [
+     "Punkt auf 1611 m",
+     38.716483,
+     -109.299844,
+     1611
+    ],
+    [
+     "Punkt auf 1620 m",
+     38.716679,
+     -109.299713,
+     1620
+    ],
+    [
+     "Punkt auf 1639 m",
+     38.716712,
+     -109.299539,
+     1639
+    ],
+    [
+     "Punkt auf 1640 m",
+     38.716683,
+     -109.29939,
+     1640
+    ],
+    [
+     "Punkt auf 1623 m",
+     38.716688,
+     -109.299068,
+     1623
+    ],
+    [
+     "Punkt auf 1612 m",
+     38.716899,
+     -109.298741,
+     1612
+    ],
+    [
+     "Punkt auf 1610 m",
+     38.717345,
+     -109.298432,
+     1610
+    ],
+    [
+     "Punkt auf 1624 m",
+     38.717795,
+     -109.298363,
+     1624
+    ],
+    [
+     "Punkt auf 1627 m",
+     38.7182,
+     -109.298354,
+     1627
+    ],
+    [
+     "Punkt auf 1630 m",
+     38.718488,
+     -109.298358,
+     1630
+    ],
+    [
+     "Punkt auf 1627 m",
+     38.718649,
+     -109.298228,
+     1627
+    ],
+    [
+     "Punkt auf 1640 m",
+     38.718793,
+     -109.298213,
+     1640
+    ],
+    [
+     "Punkt auf 1663 m",
+     38.718777,
+     -109.298363,
+     1663
+    ],
+    [
+     "Punkt auf 1665 m",
+     38.718617,
+     -109.298539,
+     1665
+    ],
+    [
+     "Punkt auf 1671 m",
+     38.718439,
+     -109.29867,
+     1671
+    ],
+    [
+     "Punkt auf 1678 m",
+     38.718315,
+     -109.298834,
+     1678
+    ],
+    [
+     "Sattel zwischen Oracle und Titan",
+     38.718156,
+     -109.29901,
+     1680
+    ],
+    [
+     "Punkt auf 1682 m",
+     38.717922,
+     -109.299039,
+     1682
+    ],
+    [
+     "Nische im Risssystem am Nordende",
+     38.717743,
+     -109.299135,
+     1694
+    ],
+    [
+     "Flache Rissrinne",
+     38.71768,
+     -109.299148,
+     1727
+    ],
+    [
+     "Band am Fuß des Fingers",
+     38.717653,
+     -109.299172,
+     1748
+    ],
+    [
+     "Hinter dem Finger",
+     38.717573,
+     -109.29922,
+     1783
+    ],
+    [
+     "Grat vor dem Duck",
+     38.71752,
+     -109.299313,
+     1798
+    ],
+    [
+     "Biwakband über dem Duck",
+     38.717467,
+     -109.299383,
+     1799
+    ],
+    [
+     "Stand auf der Westseite",
+     38.717378,
+     -109.299431,
+     1837
+    ],
+    [
+     "Deckfels unter dem höchsten Punkt",
+     38.717324,
+     -109.299467,
+     1851
+    ],
+    [
+     "Gipfel The Titan",
+     38.717109,
+     -109.299518,
+     1863
+    ]
+   ],
+   "enden": [
+    1680,
+    1694,
+    1727,
+    1748,
+    1783,
+    1798,
+    1799,
+    1837,
+    1851
+   ]
+  },
+  "ROUTE_THE_TITAN_SUNDEVIL_CHIMNEY": {
+   "punkte": [
+    [
+     "Titan Trail südlich des Turms",
+     38.716103,
+     -109.299784,
+     1601
+    ],
+    [
+     "Punkt auf 1611 m",
+     38.716483,
+     -109.299844,
+     1611
+    ],
+    [
+     "Punkt auf 1620 m",
+     38.716679,
+     -109.299713,
+     1620
+    ],
+    [
+     "Punkt auf 1639 m",
+     38.716712,
+     -109.299539,
+     1639
+    ],
+    [
+     "Fuß der Südwand",
+     38.716865,
+     -109.299513,
+     1641
+    ],
+    [
+     "Geriffeltes Kaminsystem",
+     38.716903,
+     -109.29965,
+     1694
+    ],
+    [
+     "Biwakband",
+     38.716939,
+     -109.299603,
+     1769
+    ],
+    [
+     "Oberer Kamin",
+     38.71701,
+     -109.299521,
+     1820
+    ],
+    [
+     "Gipfel The Titan",
+     38.717109,
+     -109.299518,
+     1863
+    ]
+   ],
+   "enden": [
+    1641,
+    1694,
+    1769,
+    1820
+   ]
+  },
+  "MM_NEU_THE_TITAN_WORLDS_END": {
+   "punkte": [
+    [
+     "Titan Trail südlich des Turms",
+     38.716103,
+     -109.299784,
+     1601
+    ],
+    [
+     "Punkt auf 1611 m",
+     38.716483,
+     -109.299844,
+     1611
+    ],
+    [
+     "Punkt auf 1620 m",
+     38.716679,
+     -109.299713,
+     1620
+    ],
+    [
+     "Punkt auf 1639 m",
+     38.716712,
+     -109.299539,
+     1639
+    ],
+    [
+     "Punkt auf 1638 m",
+     38.716837,
+     -109.299421,
+     1638
+    ],
+    [
+     "Fuß der Südwand rechts vom Sundevil",
+     38.716926,
+     -109.299385,
+     1644
+    ],
+    [
+     "Untere Nagelrisse",
+     38.716903,
+     -109.29965,
+     1694
+    ],
+    [
+     "Biwakband",
+     38.716939,
+     -109.299603,
+     1769
+    ],
+    [
+     "Oberer Kamin",
+     38.71701,
+     -109.299521,
+     1820
+    ],
+    [
+     "Gipfel The Titan",
+     38.717109,
+     -109.299518,
+     1863
+    ]
+   ],
+   "enden": [
+    1644,
+    1694,
+    1769,
+    1820
+   ]
+  }
+ },
+ "wegpunkte_grund": "Laserscan mit 1 m, Beschreibung bei SummitPost und Mountain Project",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "felsfarbe": [
+  0.66,
+  0.36,
+  0.25
+ ],
+ "ohne_waende": [
+  {
+   "name": "Rund um The Titan",
+   "grund": "Der Turm hat ein eigenes Netz rundherum, Netze von vorn standen daneben in der Luft",
+   "umriss": [
+    [
+     38.716802,
+     -109.300089
+    ],
+    [
+     38.716782,
+     -109.298744
+    ],
+    [
+     38.717863,
+     -109.298718
+    ],
+    [
+     38.717883,
+     -109.300064
+    ]
+   ]
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_THE_TITAN_FINGER_OF_FATE_FIRST_ASCENT_ROUTE",
+   "abschnitt": "Kante mit alten Bohrhaken",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Als Felsgrat suchte das Programm ein Gratfeld im Gelände und sprang vom Turm hinunter. Die Schwierigkeit 6 bleibt"
+  }
+ ],
+ "hoehen_name": "USGS 3DEP, Laserscan 1 m (UT FEMA FS Flaming Gorge 2020), auf 4 m gemittelt, The Titan als eigenes Netz mit 1 m",
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)"
+ ],
+ "offen_punkte": [
+  "Die Linien von Finger of Fate, Sundevil Chimney und World’s End sind nach den Beschreibungen und dem Laserscan gelegt. Der genaue Verlauf in der Wand bleibt geschätzt.",
+  "Die Finger of Fate beginnt in der Nische am Nordende des Turms auf rund 1.695 m. Die Recherche nannte 1.640 m, das ist nach dem Laserscan zu tief.",
+  "Der Zustieg zur Finger of Fate führt südlich um den Turm, dann unter der Ostseite nach Norden und über steilen Schutt unter The Oracle auf den Sattel. Beschrieben ist er so, die genaue Spur ist geschätzt.",
+  "Der Fels ist überall als brüchiger Sandstein eingetragen. In echt wechseln sich Sandstein und weicher Schlammstein ab.",
+  "Kingfisher, Echo Tower, Cottontail Tower, The Oracle und Ancient Art stehen als Gelände auf der Karte, ihre Routen sind noch nicht recherchiert.",
+  "Welche Flächen loser Sand und welche fester Boden sind, ist aus der Farbe im Satellitenbild geschätzt."
+ ]
+}

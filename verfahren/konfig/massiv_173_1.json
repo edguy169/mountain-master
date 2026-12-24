@@ -1,0 +1,836 @@
+{
+ "nr": 139,
+ "name": "Castleton Tower",
+ "ordner": "massiv_139_castleton_tower",
+ "art": "Klettergarten",
+ "welle": 3,
+ "stueck": "173.1",
+ "landschaft": "klettergarten",
+ "recherche": [
+  139
+ ],
+ "epsg": 32612,
+ "res": 1,
+ "bild_res": 10,
+ "bild_monate": [
+  4,
+  5,
+  9,
+  10
+ ],
+ "halbkugel": "N",
+ "hoehen_name": "USGS 3DEP, Laserscan 1 m (UT FEMA FS Flaming Gorge 2020), weit weg vom Fels Copernicus 30 m",
+ "laserscan": [
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x64y428_UT_FEMA_FS_FlamingGorge_2020_B20.tif",
+  "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/UT_FEMA_FS_FlamingGorge_2020_B20/TIFF/USGS_1M_12_x64y429_UT_FEMA_FS_FlamingGorge_2020_B20.tif"
+ ],
+ "hauptwind_grad": 254,
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "rgi": null,
+ "gestein": {
+  "standard": "Wingate-Sandstein",
+  "fest": 0
+ },
+ "waende_auto": false,
+ "feldgroesse_m": 28,
+ "weg_breite_m": 6,
+ "weg_stueck_m": 250,
+ "weg_einheit_m": 2000,
+ "streifen_m": 100,
+ "kachel_km": 1,
+ "kachel_rand_km": 0.12,
+ "maske_ansicht_teiler": 4,
+ "wege_zwischen": [
+  "weg_zustieg"
+ ],
+ "hinweise_hoehen": [
+  "Höhen: U.S. Geological Survey, 3D Elevation Program (gemeinfrei)",
+  "Höhen abseits des Felsens: Copernicus DEM GLO-30 (ESA, DLR, Airbus)",
+  "Zustieg: Castleton Tower Trail aus OpenStreetMap"
+ ],
+ "felsfarbe": [
+  0.72,
+  0.42,
+  0.29
+ ],
+ "wueste": {
+  "fels_ab_m": 5,
+  "fels_ab_grad": 34
+ },
+ "griffe_passend": true,
+ "bild_hell": 0.62,
+ "fels_im_bild": 0.8,
+ "offen_punkte": [
+  "Seiten und Reihenfolge der Einstiege sind belegt oder aus den Beschreibungen abgeleitet. Der genaue Verlauf in der Wand bleibt bei allen Routen geschätzt, der Laserscan zeigt die großen Risse und Kamine.",
+  "Beim North Chimney ist angenommen, dass er der tiefe Einschnitt in der Nordwand ist, den der Laserscan zeigt.",
+  "Bei der West Face ist angenommen, dass sie den großen Spalt in der Westwand hinaufführt.",
+  "Für The Ivory Tower nennt keine Quelle die Seite. Die Linie liegt an der Nordostkante und ist geschätzt.",
+  "Die Abseilpiste liegt neben der North Face, die genauen Haken sind nicht belegt.",
+  "Hinter der losen Schuppe in der Westwand ist in echt ein offener Spalt. Im Modell ist er oben geschlossen.",
+  "Auf der Karte steht nur der Castleton Tower mit seinem Zustieg vom Parkplatz. The Rectory, The Priest und The Nuns liegen nördlich davon und haben noch keine Recherche."
+ ],
+ "felsen": [
+  {
+   "kurz": "castleton",
+   "name": "Castleton Tower",
+   "nullpunkt": [
+    642025,
+    4279350
+   ],
+   "umkreis_m": 115,
+   "recherche": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_CASTLE_VALLEY_CASTLETON_TOWER",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 12,
+   "hoehe_m": 13,
+   "tiefe": 22,
+   "absatz_m": 14,
+   "flanke": 6,
+   "streifen": [
+    {
+     "name": "North Chimney",
+     "bei": [
+      5,
+      23.5
+     ]
+    },
+    {
+     "name": "North Face",
+     "bei": [
+      -7.5,
+      21.5
+     ]
+    },
+    {
+     "name": "Sacred Ground",
+     "bei": [
+      -14,
+      18
+     ]
+    },
+    {
+     "name": "West Face",
+     "bei": [
+      -19,
+      7
+     ]
+    },
+    {
+     "name": "Kor-Ingalls",
+     "bei": [
+      0,
+      -17
+     ]
+    },
+    {
+     "name": "Stardust Cowboy",
+     "bei": [
+      8,
+      -15.3
+     ]
+    },
+    {
+     "name": "Hollowpoint",
+     "bei": [
+      15,
+      -13.7
+     ]
+    },
+    {
+     "name": "Burning Inside",
+     "bei": [
+      22,
+      -11.5
+     ]
+    },
+    {
+     "name": "Ivory Tower",
+     "bei": [
+      25,
+      12
+     ]
+    }
+   ],
+   "glatt": 3,
+   "mind_hoehe": 8,
+   "rund": true,
+   "fuss": [
+    [
+     17,
+     21.5
+    ],
+    [
+     11,
+     23
+    ],
+    [
+     3,
+     24
+    ],
+    [
+     -4,
+     22
+    ],
+    [
+     -12,
+     19
+    ],
+    [
+     -16.5,
+     14.5
+    ],
+    [
+     -18,
+     9
+    ],
+    [
+     -19,
+     7
+    ],
+    [
+     -19.5,
+     2
+    ],
+    [
+     -20.5,
+     -5
+    ],
+    [
+     -18,
+     -12
+    ],
+    [
+     -12.5,
+     -18.5
+    ],
+    [
+     -5,
+     -16.5
+    ],
+    [
+     1,
+     -17
+    ],
+    [
+     6,
+     -16.5
+    ],
+    [
+     12,
+     -14.5
+    ],
+    [
+     20,
+     -12.5
+    ],
+    [
+     25.5,
+     -8
+    ],
+    [
+     27,
+     0
+    ],
+    [
+     25,
+     10
+    ],
+    [
+     21.5,
+     15.5
+    ]
+   ],
+   "oben": [
+    [
+     13.5,
+     14
+    ],
+    [
+     9,
+     12.5
+    ],
+    [
+     3.5,
+     10.5
+    ],
+    [
+     -2,
+     11.5
+    ],
+    [
+     -11,
+     12.5
+    ],
+    [
+     -14,
+     10.5
+    ],
+    [
+     -12.5,
+     9
+    ],
+    [
+     -10,
+     7.6
+    ],
+    [
+     -6,
+     1
+    ],
+    [
+     -8,
+     -4
+    ],
+    [
+     -10.5,
+     -10
+    ],
+    [
+     -9.5,
+     -12.5
+    ],
+    [
+     -7,
+     -9
+    ],
+    [
+     -2,
+     -6.5
+    ],
+    [
+     2,
+     -3
+    ],
+    [
+     6,
+     0
+    ],
+    [
+     11.5,
+     1
+    ],
+    [
+     15,
+     2.5
+    ],
+    [
+     19,
+     5
+    ],
+    [
+     19.5,
+     8
+    ],
+    [
+     15,
+     12.5
+    ]
+   ],
+   "oben_plus": 2,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  }
+ ],
+ "linien": {
+  "ROUTE_CASTLETON_TOWER_KORINGALLS_FIRST_ASCENT_ROUTE": {
+   "wand": "castleton",
+   "bei": [
+    [
+     0,
+     -17
+    ],
+    [
+     0,
+     -12
+    ],
+    [
+     -1,
+     -9
+    ],
+    [
+     -2,
+     -7.5
+    ],
+    [
+     -2,
+     -6.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.57,
+    0.86,
+    1
+   ],
+   "weiter": [
+    [
+     0,
+     0
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "ROUTE_CASTLETON_TOWER_NORTH_CHIMNEY": {
+   "wand": "castleton",
+   "bei": [
+    [
+     5,
+     23.5
+    ],
+    [
+     4.5,
+     18
+    ],
+    [
+     3.5,
+     13
+    ],
+    [
+     3.5,
+     10.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.42,
+    0.9,
+    1
+   ],
+   "weiter": [
+    [
+     5,
+     9
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "ROUTE_CASTLETON_TOWER_WEST_FACE": {
+   "wand": "castleton",
+   "bei": [
+    [
+     -19,
+     7
+    ],
+    [
+     -16,
+     7
+    ],
+    [
+     -13,
+     7
+    ],
+    [
+     -11,
+     7.3
+    ],
+    [
+     -10,
+     7.6
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.25,
+    0.52,
+    0.83,
+    1
+   ],
+   "weiter": [
+    [
+     -9,
+     10.5
+    ],
+    [
+     -4,
+     10
+    ],
+    [
+     -3,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_NORTH_FACE": {
+   "wand": "castleton",
+   "bei": [
+    [
+     -7.5,
+     21.5
+    ],
+    [
+     -7,
+     18
+    ],
+    [
+     -5,
+     14
+    ],
+    [
+     -5,
+     11.8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.36,
+    0.72,
+    1
+   ],
+   "weiter": [
+    [
+     -4,
+     10
+    ],
+    [
+     -3,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_SACRED_GROUND": {
+   "wand": "castleton",
+   "bei": [
+    [
+     -14,
+     18
+    ],
+    [
+     -13,
+     16
+    ],
+    [
+     -11,
+     14
+    ],
+    [
+     -10,
+     13
+    ],
+    [
+     -10,
+     12.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.27,
+    0.55,
+    0.8,
+    1
+   ],
+   "weiter": [
+    [
+     -9,
+     11
+    ],
+    [
+     -4,
+     10
+    ],
+    [
+     -3,
+     5
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_IVORY_TOWER": {
+   "wand": "castleton",
+   "bei": [
+    [
+     25,
+     12
+    ],
+    [
+     22,
+     11
+    ],
+    [
+     21,
+     9
+    ],
+    [
+     20,
+     8.5
+    ],
+    [
+     19.5,
+     8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.33,
+    0.62,
+    0.85,
+    1
+   ],
+   "weiter": [
+    [
+     12,
+     8
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_BLACK_SUN": {
+   "wand": "castleton",
+   "bei": [
+    [
+     0,
+     -17
+    ],
+    [
+     5,
+     -9
+    ],
+    [
+     6,
+     -6
+    ],
+    [
+     6,
+     -2
+    ],
+    [
+     6,
+     0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.5,
+    0.78,
+    1
+   ],
+   "weiter": [
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_BURNING_INSIDE": {
+   "wand": "castleton",
+   "bei": [
+    [
+     22,
+     -11.5
+    ],
+    [
+     6,
+     -9
+    ],
+    [
+     6,
+     -6
+    ],
+    [
+     6,
+     -2
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.3,
+    0.5,
+    0.78,
+    1
+   ],
+   "weiter": [
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_STARDUST_COWBOY": {
+   "wand": "castleton",
+   "bei": [
+    [
+     8,
+     -15.3
+    ],
+    [
+     12,
+     -8
+    ],
+    [
+     15,
+     -3
+    ],
+    [
+     16,
+     1
+    ],
+    [
+     15,
+     2.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.27,
+    0.53,
+    0.78,
+    1
+   ],
+   "weiter": [
+    [
+     12,
+     6
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_HOLLOWPOINT": {
+   "wand": "castleton",
+   "bei": [
+    [
+     15,
+     -13.7
+    ],
+    [
+     15,
+     -10
+    ],
+    [
+     15,
+     -7
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.28,
+    0.4
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_THE_ARROWHEAD": {
+   "wand": "castleton",
+   "bei": [
+    [
+     26.3,
+     -3
+    ],
+    [
+     23,
+     -2
+    ],
+    [
+     20,
+     0
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.22,
+    0.42
+   ]
+  },
+  "MM_NEU_CASTLETON_TOWER_LEICHTESTER_WEG": "folgt:ROUTE_CASTLETON_TOWER_NORTH_CHIMNEY",
+  "MM_NEU_CASTLETON_TOWER_ABSTIEG": {
+   "wand": "castleton",
+   "bei": [
+    [
+     -1.2,
+     22.5
+    ],
+    [
+     -1,
+     21
+    ],
+    [
+     -1,
+     16
+    ],
+    [
+     -1,
+     12
+    ],
+    [
+     -1,
+     11.5
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.05,
+    0.6,
+    0.95,
+    1
+   ],
+   "weiter": [
+    [
+     -2,
+     8
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     8
+    ]
+   ]
+  }
+ },
+ "gipfel": [
+  {
+   "id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_CASTLE_VALLEY_CASTLETON_TOWER",
+   "name": "Castleton Tower",
+   "lat": 38.651409,
+   "lon": -109.367791,
+   "z": 2030
+  }
+ ],
+ "orte_lage": {
+  "Grat zwischen Castleton Tower und Rectory": {
+   "lon": -109.367658,
+   "lat": 38.651714,
+   "z": 1907
+  }
+ }
+}
