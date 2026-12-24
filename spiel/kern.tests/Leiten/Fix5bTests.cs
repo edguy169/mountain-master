@@ -145,6 +145,16 @@ public static class Fix5bTests
         Ist.Gleich(e.TagNr + 3, e.PauseBis, "das Team ruht drei Tage"); Ist.Gleich(e.TagNr + 5, freund.TrauertBis, "der enge Freund fünf"); Ist.Wahr(kl.Skip(2).All(x => x.TrauertBis <= e.TagNr), "sonst niemand"); Ist.Gleich(vor - 5, e.Beziehungen.Sympathie(weich.Nummer, kalt.Nummer), "der Abgebrühte verliert bei dem, der mitfühlt"); Ist.Gleich(anders, e.Beziehungen.Sympathie(freund.Nummer, kalt.Nummer), "sonst nicht");
     }
 
+    /// <summary>Auf einer Tour ohne Lager ist es genauso, und je Totem zählt es einmal.</summary>
+    [Pruefung]
+    public static void Nach_einem_Todesfall_auf_einer_Tour()
+    {
+        using var k = KletterHilfe.Neu(5); Ist.Wahr(k.Betrete(Ort.Eiger).Ok, "Gegend"); k.BaueWelt(1966, 5); const string guggi = "ROUTE_JUNGFRAU_GUGGI_ROUTE"; var r = k.Gelaende!.Route(guggi)!; var tag = new DateOnly(1966, 7, 1); var leute = Leute(k, guggi, 4, tag); foreach (var l in leute) typeof(Mitglied).GetField("<Wesen>k__BackingField", Innen)!.SetValue(l, Wesen.Keines);
+        typeof(Mitglied).GetField("<Wesen>k__BackingField", Innen)!.SetValue(leute[1], Wesen.Abgebrueht); typeof(Mitglied).GetField("<Wesen>k__BackingField", Innen)!.SetValue(leute[2], Wesen.Mitfuehlend);
+        var auf = Weg.Auf(k.Gelaende, r, k.Unterwegs.Regeln, false, k.Welt!.Jahr.Steht); var t = k.NeueTour(new Tourverlauf { Gegend = k.Welt.Gelaende.Ordner, Beginn = tag, BeginnUhr = 4, Ausgangspunkt = auf.Stellen[0].FeldVon }); var g = new Berggruppe { Auf = auf, Ab = Weg.Auf(k.Gelaende, r, k.Unterwegs.Regeln, true, k.Welt.Jahr.Steht), Beginn = tag.ToDateTime(new TimeOnly(4, 0)) }; g.Leute.AddRange(leute); t.Beginne(g); k.Beziehungen.Verbinde(leute);
+        leute[3].Koerper.Setze_("Ursache", Todesursache.Sturz); Ist.Wahr(!leute[3].Lebt, "einer ist tot"); var schwer = typeof(Spielkern).GetMethod("SchwererTag", Innen)!; double Vor() => k.Beziehungen.Sympathie(leute[2].Nummer, leute[1].Nummer); double a = Vor(); t.Zusammenhalt.NeuerToter(-1); schwer.Invoke(k, new object[] { g, Tourlage.VerletztOderTot }); double b = Vor(); schwer.Invoke(k, new object[] { g, Tourlage.VerletztOderTot }); Ist.Gleich(b, Vor(), "je Totem einmal"); Console.WriteLine($"       Sympathie vorher {a:0}, nachher {b:0}"); Ist.Wahr(b < a, "der Abgebrühte verliert bei dem, der mitfühlt");
+    }
+
     /// <summary>Im Sturm fragt es den Spieler im Lager, ob er hinausgeht. Antwortet er nicht, entscheidet seine Figur, und es geht weiter. Ungesicherte Zelte gehen öfter kaputt (P118).</summary>
     [Pruefung("test")]
     public static void Zelte_im_Sturm()
