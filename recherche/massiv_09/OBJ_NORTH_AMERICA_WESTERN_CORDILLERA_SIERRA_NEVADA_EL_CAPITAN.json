@@ -4832,6 +4832,918 @@
    "quellen": [],
    "offen": "Lage der Linie geschätzt, die Höhen der Wegpunkte stammen aus dem Höhenmodell. Abschnitte nach Dritteln geschätzt, haken aus dem technischen Grad. Leichtester Weg auf den Gipfel, Verlauf geschätzt. Steht nicht in daten/routen.json.",
    "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_REACH_FOR_THE_SKY",
+   "name": "Reach for the Sky",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "Jim Beyer (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.11 A4",
+   "grad_uiaa": "frei VII+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -860,
+   "verzweigt_von": [
+    "WEST_FACE"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg über den Klemmblöcken in der Rinne",
+     "lat": 37.73475,
+     "lon": -119.64233,
+     "z": 1783,
+     "genau": "geschätzt",
+     "saeule_m": -860
+    },
+    {
+     "name": "Untere Freikletterwand",
+     "lat": 37.73439,
+     "lon": -119.64091,
+     "z": 1900,
+     "genau": "geschätzt",
+     "saeule_m": -830
+    },
+    {
+     "name": "Quergang zur Salami Ledge",
+     "lat": 37.73401,
+     "lon": -119.6407,
+     "z": 2000,
+     "genau": "geschätzt",
+     "saeule_m": -790
+    },
+    {
+     "name": "Salami Ledge, rechtes Ende",
+     "lat": 37.73379,
+     "lon": -119.6407,
+     "z": 2040,
+     "genau": "geschätzt",
+     "saeule_m": -765
+    },
+    {
+     "name": "Thanksgiving Ledge",
+     "lat": 37.73354,
+     "lon": -119.64036,
+     "z": 2100,
+     "genau": "geschätzt",
+     "saeule_m": -740
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73356,
+     "lon": -119.63997,
+     "z": 2188,
+     "genau": "geschätzt",
+     "saeule_m": -745
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Freikletterei mit Cliffstellen",
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199117001",
+     "haken": 2,
+     "von_z": 1783
+    },
+    {
+     "name": "Weg zur Salami Ledge",
+     "bis_z": 2100,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199117001",
+     "haken": 2,
+     "von_z": 2000
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2100,
+     "bis_z": 2188,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39445",
+     "haken": 0
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199117001",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "Reach for the Sky El Capitan West Face Jim Beyer 1989 route"
+   ],
+   "offen": "Belegt: Beginn einige hundert Yards links der West Face über den großen Klemmblöcken der Rinne, 8 Bohrhaken, zu neun Zehnteln frei, Anschluss an die West Face am rechten Ende der Salami Ledge. Dazwischen ist der Verlauf geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_MR_MIDWEST",
+   "name": "Mr. Midwest",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Bill Russell, Doug McDonald",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A3, frei 5.13b (Bissell, King 2016), 15 Seillängen",
+   "grad_uiaa": "frei X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -810,
+   "verzweigt_von": [
+    "WEST_FACE"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg rund 60 m oberhalb der West Face",
+     "lat": 37.7343,
+     "lon": -119.64242,
+     "z": 1756,
+     "genau": "geschätzt",
+     "saeule_m": -810
+    },
+    {
+     "name": "Goldene Verschneidung",
+     "lat": 37.73413,
+     "lon": -119.64119,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -800
+    },
+    {
+     "name": "Breite Verschneidung, Quergang zur West Face",
+     "lat": 37.73381,
+     "lon": -119.64106,
+     "z": 1860,
+     "genau": "geschätzt",
+     "saeule_m": -762
+    },
+    {
+     "name": "El Cap Arms",
+     "lat": 37.73397,
+     "lon": -119.64082,
+     "z": 1940,
+     "genau": "geschätzt",
+     "saeule_m": -785
+    },
+    {
+     "name": "Stand an der West Face",
+     "lat": 37.7337,
+     "lon": -119.64085,
+     "z": 1980,
+     "genau": "geschätzt",
+     "saeule_m": -752
+    },
+    {
+     "name": "Black Corner",
+     "lat": 37.73343,
+     "lon": -119.64074,
+     "z": 2030,
+     "genau": "geschätzt",
+     "saeule_m": -725
+    },
+    {
+     "name": "Thanksgiving Ledge",
+     "lat": 37.73354,
+     "lon": -119.64036,
+     "z": 2100,
+     "genau": "geschätzt",
+     "saeule_m": -740
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73356,
+     "lon": -119.63997,
+     "z": 2188,
+     "genau": "geschätzt",
+     "saeule_m": -745
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte und goldene Verschneidung",
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119449092/mr-midwest",
+     "haken": 2,
+     "von_z": 1756
+    },
+    {
+     "name": "Breite Verschneidung und große Schuppe",
+     "bis_z": 1900,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119449092/mr-midwest",
+     "haken": 1,
+     "von_z": 1800
+    },
+    {
+     "name": "Goldene Wand und El Cap Arms",
+     "bis_z": 1940,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119449092/mr-midwest",
+     "haken": 2,
+     "von_z": 1900
+    },
+    {
+     "name": "Rinne und Quergang zur West Face",
+     "bis_z": 1980,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119449092/mr-midwest",
+     "haken": 2,
+     "von_z": 1940
+    },
+    {
+     "name": "Black Corner und Platte",
+     "bis_z": 2040,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119449092/mr-midwest",
+     "haken": 2,
+     "von_z": 1980
+    },
+    {
+     "name": "Dach und überhängender Riss zur Thanksgiving Ledge",
+     "bis_z": 2100,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/119449092/mr-midwest",
+     "haken": 1,
+     "von_z": 2040
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2100,
+     "bis_z": 2188,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39445",
+     "haken": 0
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/119449092/mr-midwest",
+    "https://publications.americanalpineclub.org/articles/12198615703",
+    "https://gripped.com/profiles/alex-honnold-returns-to-el-capitan"
+   ],
+   "gesucht": [
+    "Mr. Midwest El Capitan west face route Russell McDonald 1985 free Mountain Project"
+   ],
+   "offen": "Verlauf aus der Beschreibung der freien Länge für Länge. Die letzten Längen über der Thanksgiving Ledge sind nicht beschrieben, hier wie bei der West Face. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_MIRAGE",
+   "name": "Mirage",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Jim Bridwell, Kim Schmitz, Jim Pettigrew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A4",
+   "grad_uiaa": "V+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -690,
+   "verzweigt_von": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg unten in der El Cap Gully",
+     "lat": 37.73329,
+     "lon": -119.64342,
+     "z": 1673,
+     "genau": "geschätzt",
+     "saeule_m": -690
+    },
+    {
+     "name": "Drei Pendel nach rechts zur linksseitigen Verschneidung",
+     "lat": 37.73294,
+     "lon": -119.64156,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": -665
+    },
+    {
+     "name": "Dehnender Bogen",
+     "lat": 37.73301,
+     "lon": -119.64133,
+     "z": 1780,
+     "genau": "geschätzt",
+     "saeule_m": -675
+    },
+    {
+     "name": "Dach und Verschneidungssystem",
+     "lat": 37.73308,
+     "lon": -119.64096,
+     "z": 1940,
+     "genau": "geschätzt",
+     "saeule_m": -685
+    },
+    {
+     "name": "Oberes Ende der Bogenverschneidung",
+     "lat": 37.73311,
+     "lon": -119.64077,
+     "z": 2010,
+     "genau": "geschätzt",
+     "saeule_m": -690
+    },
+    {
+     "name": "Thanksgiving Ledge",
+     "lat": 37.73318,
+     "lon": -119.64038,
+     "z": 2095,
+     "genau": "geschätzt",
+     "saeule_m": -700
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73324,
+     "lon": -119.63992,
+     "z": 2194,
+     "genau": "geschätzt",
+     "saeule_m": -710
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pendel und Verschneidung mit Bohrstiften",
+     "bis_z": 1700,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105877594/mirage",
+     "haken": 2,
+     "von_z": 1673
+    },
+    {
+     "name": "Dehnender Bogen und Querung",
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105877594/mirage",
+     "haken": 2,
+     "von_z": 1700
+    },
+    {
+     "name": "Verschneidungen und Hakenlängen",
+     "bis_z": 1900,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105877594/mirage",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Dach und Verschneidungen",
+     "bis_z": 2010,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105877594/mirage",
+     "haken": 1,
+     "von_z": 1900
+    },
+    {
+     "name": "Rinne und Risslänge zur Thanksgiving Ledge",
+     "bis_z": 2095,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105877594/mirage",
+     "haken": 2,
+     "von_z": 2010
+    },
+    {
+     "name": "Vier freie Längen zum Ausstieg",
+     "bis_z": 2194,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105877594/mirage",
+     "haken": 0,
+     "von_z": 2095
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105877594/mirage",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-mirage/",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "Mirage El Capitan 1976 Bridwell Schmitz Pettigrew route starts"
+   ],
+   "offen": "Lage zwischen West Face und Lurking Fear belegt, Längenbeschreibung von einem Wiederholer. Das Jahrbuch nennt 33 Bohrlöcher. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_SQUEEZE_PLAY",
+   "name": "Squeeze Play",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Corbett, Edmondson, Albuschkat",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A3, 18 Seillängen, rund 520 m",
+   "grad_uiaa": "V+ und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -590,
+   "verzweigt_von": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Lost World rechts der Lurking Fear",
+     "lat": 37.73227,
+     "lon": -119.64179,
+     "z": 1548,
+     "genau": "geschätzt",
+     "saeule_m": -590
+    },
+    {
+     "name": "Breite Platte mit Nieten",
+     "lat": 37.73249,
+     "lon": -119.64151,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": -592
+    },
+    {
+     "name": "Fuß der zwei großen Verschneidungen",
+     "lat": 37.73257,
+     "lon": -119.64128,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -590
+    },
+    {
+     "name": "Linke Verschneidung, Schlüssellänge 8",
+     "lat": 37.7327,
+     "lon": -119.64117,
+     "z": 1870,
+     "genau": "geschätzt",
+     "saeule_m": -593
+    },
+    {
+     "name": "Band unter dem West Buttress Quergang",
+     "lat": 37.73268,
+     "lon": -119.64082,
+     "z": 1990,
+     "genau": "geschätzt",
+     "saeule_m": -575
+    },
+    {
+     "name": "Thanksgiving Ledge",
+     "lat": 37.73303,
+     "lon": -119.64044,
+     "z": 2085,
+     "genau": "geschätzt",
+     "saeule_m": -585
+    },
+    {
+     "name": "Ausstieg bei der Limber Pine",
+     "lat": 37.73333,
+     "lon": -119.64007,
+     "z": 2162,
+     "genau": "geschätzt",
+     "saeule_m": -600
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Frei und technisch in flacheren Rissen",
+     "bis_z": 1650,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108092932/squeeze-play",
+     "haken": 1,
+     "von_z": 1548
+    },
+    {
+     "name": "Platte und Nietenleiter",
+     "bis_z": 1800,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108092932/squeeze-play",
+     "haken": 4,
+     "von_z": 1650
+    },
+    {
+     "name": "Linke große Verschneidung",
+     "bis_z": 1900,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108092932/squeeze-play",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Weg zum Band unter dem West Buttress",
+     "bis_z": 1990,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108092932/squeeze-play",
+     "haken": 1,
+     "von_z": 1900
+    },
+    {
+     "name": "West Buttress Quergang zur Thanksgiving Ledge",
+     "bis_z": 2085,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108092932/squeeze-play",
+     "haken": 1,
+     "von_z": 1990
+    },
+    {
+     "name": "Leichte Platten zum Ausstieg",
+     "bis_z": 2162,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108092932/squeeze-play",
+     "haken": 0,
+     "von_z": 2085
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108092932/squeeze-play",
+    "https://montblanclines.com/product-page/el-capitan",
+    "https://www.summitpost.org/el-capitan/150993"
+   ],
+   "gesucht": [
+    "Squeeze Play El Capitan 1982 Corbett Edmondson Albuschkat route",
+    "Lost World Squeeze Play El Capitan route description Thanksgiving Ledge West Buttress pitches topo"
+   ],
+   "offen": "Verlauf bis zum Band unter dem West Buttress beschrieben, der Ausstieg folgt dem üblichen Weg mit Lurking Fear. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_NEVER_NEVER_LAND",
+   "name": "Never Never Land",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Bruce Hawkins, Mark Chapman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A3, 20 Seillängen, rund 610 m",
+   "grad_uiaa": "V+ und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -500,
+   "verzweigt_von": [
+    "AQUARIAN_WALL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen West Buttress und Dihedral Wall",
+     "lat": 37.73167,
+     "lon": -119.6411,
+     "z": 1492,
+     "genau": "geschätzt",
+     "saeule_m": -500
+    },
+    {
+     "name": "Timbuktu",
+     "lat": 37.73195,
+     "lon": -119.64072,
+     "z": 1720,
+     "genau": "geschätzt",
+     "saeule_m": -505
+    },
+    {
+     "name": "Flache senkrechte Verschneidung",
+     "lat": 37.73205,
+     "lon": -119.64093,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -525
+    },
+    {
+     "name": "Long Ledge",
+     "lat": 37.7321,
+     "lon": -119.64094,
+     "z": 1870,
+     "genau": "geschätzt",
+     "saeule_m": -528
+    },
+    {
+     "name": "Pinnacle of Hammerdom",
+     "lat": 37.73218,
+     "lon": -119.64091,
+     "z": 1945,
+     "genau": "geschätzt",
+     "saeule_m": -532
+    },
+    {
+     "name": "Rampe und Riss",
+     "lat": 37.7323,
+     "lon": -119.6408,
+     "z": 2020,
+     "genau": "geschätzt",
+     "saeule_m": -540
+    },
+    {
+     "name": "Thanksgiving Ledge",
+     "lat": 37.73265,
+     "lon": -119.64041,
+     "z": 2085,
+     "genau": "geschätzt",
+     "saeule_m": -550
+    },
+    {
+     "name": "Ausstieg über den West Buttress",
+     "lat": 37.73297,
+     "lon": -119.64015,
+     "z": 2166,
+     "genau": "geschätzt",
+     "saeule_m": -562
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bohrhaken- und Nietenleitern nach Timbuktu",
+     "von_z": 1492,
+     "bis_z": 1720,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123368030/aquarian-wall",
+     "haken": 4
+    },
+    {
+     "name": "Haken und Pendel zur Verschneidung",
+     "bis_z": 1800,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108082293/never-never-land",
+     "haken": 2,
+     "von_z": 1720
+    },
+    {
+     "name": "Verschneidungsriss",
+     "bis_z": 1870,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108082293/never-never-land",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Weiter zur Pinnacle of Hammerdom",
+     "bis_z": 1945,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108082293/never-never-land",
+     "haken": 2,
+     "von_z": 1870
+    },
+    {
+     "name": "Rampe und durchgehender Riss",
+     "bis_z": 2085,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108082293/never-never-land",
+     "haken": 1,
+     "von_z": 1945
+    },
+    {
+     "name": "Ausstieg",
+     "bis_z": 2166,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108082293/never-never-land",
+     "haken": 0,
+     "von_z": 2085
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108082293/never-never-land",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "Never Never Land El Capitan 1978 Hawkins Chapman route description pitches"
+   ],
+   "offen": "Gemeinsamer Anfang mit der Aquarian Wall bis Timbuktu. Ausstieg über der Thanksgiving Ledge ist nicht beschrieben. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
   }
- ]
+ ],
+ "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden."
 }
