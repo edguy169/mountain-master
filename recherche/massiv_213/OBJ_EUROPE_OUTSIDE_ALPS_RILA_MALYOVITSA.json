@@ -1,0 +1,1657 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_RILA_MALYOVITSA",
+ "name": "Malyovitsa",
+ "hoehe": 2729,
+ "lat": 42.17386,
+ "lon": 23.36308,
+ "gestein": [
+  {
+   "was": "Nordostwand",
+   "gestein": "Granit mit Schiefer und Gneis",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/malyovitsa/155165"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Maliovitsa-Hütte",
+   "lat": 42.195,
+   "lon": 23.376,
+   "z": 1962,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Malyovitsa",
+   "lat": 42.17386,
+   "lon": 23.36308,
+   "z": 2729,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Malyovitsa"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_MALYOVITSA_NORTH_WALL",
+   "name": "Nordostwand, Klassische Führe (Nordwand der Liste)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Konstantin Savadzhiev und Georgi Stoimenov, August 1938",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5+ (5b)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg unter die Nordostwand",
+     "lat": 42.1775,
+     "lon": 23.3668,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Klassische Führe",
+     "lat": 42.1749,
+     "lon": 23.3646,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Klassische Führe",
+     "lat": 42.1744,
+     "lon": 23.3639,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt",
+     "von_z": 1962,
+     "bis_z": 2370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingguidebg.com/bg/cdb-info?idroute=620"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbingguidebg.com/bg/cdb-info?idroute=620"
+    },
+    {
+     "name": "Unterer Wandteil (Klassische Führe)",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.climbingguidebg.com/bg/cdb-info?idroute=620"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2560,
+     "bis_z": 2729,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.climbingguidebg.com/bg/cdb-info?idroute=620"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbingguidebg.com/bg/cdb-info?idroute=620",
+    "https://www.summitpost.org/malyovitsa/155165",
+    "https://en.wikipedia.org/wiki/Malyovitsa"
+   ],
+   "offen": "Die Angaben zur Wandhöhe schwanken zwischen 124 und 300 m, Wikipedia nennt etwa 200 m. Erste Winterbegehung 1959 durch Atanasov und Beshev. Verlauf in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.climbingguidebg.com/bg/cdb-info?idroute=620 (Klassische Führe)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Malyovitsa (Nordwand)",
+    "Мальовица северна стена 1938 първо изкачване алпинизъм маршрут Рила",
+    "climbingguidebg Мальовица Северна стена маршрути Саваджиев Стоименов 1938 категория въжета Вежди класически тур Безенги",
+    "Malyovitsa north face climbing routes grades Savadzhiev route V+ Vezhdite ridge climbing"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_DIAGONALA",
+   "name": "Nordostwand, Diagonale",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht angegeben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4c (bulgarisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg unter die Nordostwand",
+     "lat": 42.1775,
+     "lon": 23.3668,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Diagonale",
+     "lat": 42.175,
+     "lon": 23.3652,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Diagonale",
+     "lat": 42.1743,
+     "lon": 23.364,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt",
+     "von_z": 1962,
+     "bis_z": 2370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Unterer Wandteil (Diagonale)",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2560,
+     "bis_z": 2729,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+   ],
+   "offen": "Nur Name und Grad belegt. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_NASKO",
+   "name": "Nordostwand, Nasko",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht angegeben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5b (bulgarisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg unter die Nordostwand",
+     "lat": 42.1775,
+     "lon": 23.3668,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Nasko",
+     "lat": 42.175,
+     "lon": 23.3638,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nasko",
+     "lat": 42.1745,
+     "lon": 23.3635,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt",
+     "von_z": 1962,
+     "bis_z": 2370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Unterer Wandteil (Nasko)",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2560,
+     "bis_z": 2729,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+   ],
+   "offen": "Nur Name und Grad belegt. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_KAMINITE",
+   "name": "Nordostwand, Kaminite (die Kamine)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht angegeben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a (bulgarisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg unter die Nordostwand",
+     "lat": 42.1775,
+     "lon": 23.3668,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Kaminite (die Kamine)",
+     "lat": 42.1751,
+     "lon": 23.3643,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Kaminite (die Kamine)",
+     "lat": 42.1746,
+     "lon": 23.3637,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt",
+     "von_z": 1962,
+     "bis_z": 2370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Unterer Wandteil (Kaminite (die Kamine))",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2560,
+     "bis_z": 2729,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+   ],
+   "offen": "Nur Name und Grad belegt. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_KAVKAZ",
+   "name": "Nordostwand, Kavkaz",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht angegeben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5c+ (bulgarisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg unter die Nordostwand",
+     "lat": 42.1775,
+     "lon": 23.3668,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Kavkaz",
+     "lat": 42.1748,
+     "lon": 23.3633,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Kavkaz",
+     "lat": 42.1743,
+     "lon": 23.3633,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt",
+     "von_z": 1962,
+     "bis_z": 2370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Unterer Wandteil (Kavkaz)",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2560,
+     "bis_z": 2729,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+   ],
+   "offen": "Nur Name und Grad belegt. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_SINEVA",
+   "name": "Nordostwand, Sineva",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht angegeben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a+/b (bulgarisch)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zustieg unter die Nordostwand",
+     "lat": 42.1775,
+     "lon": 23.3668,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Sineva",
+     "lat": 42.175,
+     "lon": 23.3629,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Sineva",
+     "lat": 42.1744,
+     "lon": 23.363,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Schutt",
+     "von_z": 1962,
+     "bis_z": 2370,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Unterer Wandteil (Sineva)",
+     "von_z": 2430,
+     "bis_z": 2560,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2560,
+     "bis_z": 2729,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+   ],
+   "offen": "Nur Name und Grad belegt. Linie ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Routenliste)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_NORDWESTGRAT",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Nicht angegeben",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3c (bulgarisch)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Balkon West",
+     "lat": 42.187,
+     "lon": 23.368,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 42.1765,
+     "lon": 23.36,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg ins Tal",
+     "von_z": 1962,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Kar unter der Westseite",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    },
+    {
+     "name": "Grat",
+     "von_z": 2500,
+     "bis_z": 2729,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide"
+   ],
+   "offen": "Nur Name und Grad belegt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/fr/grimper/bulgaria/area/3442749402/guide (Nordwestwand)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_NORDOSTGRAT",
+   "name": "Direkt über den Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Winterweg, steil",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Balkon",
+     "lat": 42.19,
+     "lon": 23.3735,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Balkon",
+     "lat": 42.1855,
+     "lon": 23.371,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar am Hirschsee",
+     "lat": 42.178,
+     "lon": 23.369,
+     "z": 2465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel Malyovitsa und Orlovets",
+     "lat": 42.1755,
+     "lon": 23.3665,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum ersten Balkon",
+     "von_z": 1962,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Zweite Stufe",
+     "von_z": 2100,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Ins Kar am Hirschsee",
+     "von_z": 2220,
+     "bis_z": 2465,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 2465,
+     "bis_z": 2580,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Steiler Grat, bis 60 Grad",
+     "von_z": 2580,
+     "bis_z": 2729,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.10adventures.com/hikes/rila/malyovitsa-hike/",
+    "https://www.summitpost.org/malyovitsa/climbers-log/155165"
+   ],
+   "offen": "Vor allem im Winter begangen, weil lawinensicher. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (Nordostgrat)",
+    "Malyovitsa north face climbing routes grades Savadzhiev route V+ Vezhdite ridge climbing"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_OSTGRAT",
+   "name": "Winterweg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Balkon",
+     "lat": 42.19,
+     "lon": 23.3735,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Balkon",
+     "lat": 42.1855,
+     "lon": 23.371,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar am Hirschsee",
+     "lat": 42.178,
+     "lon": 23.369,
+     "z": 2465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat des Gipfelkamms",
+     "lat": 42.172,
+     "lon": 23.3668,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum ersten Balkon",
+     "von_z": 1962,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Zweite Stufe",
+     "von_z": 2100,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Ins Kar am Hirschsee",
+     "von_z": 2220,
+     "bis_z": 2465,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Ostgrat, anfangs steil",
+     "von_z": 2465,
+     "bis_z": 2670,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 2670,
+     "bis_z": 2729,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+   ],
+   "offen": "Länger, dafür weniger Lawinen. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (Ostgrat)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_RILAKLOSTER",
+   "name": "Von Süden vom Rilakloster über Damga",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rilakloster",
+     "lat": 42.1335,
+     "lon": 23.3405,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drushlyavitsa-Tal",
+     "lat": 42.155,
+     "lon": 23.345,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Damga",
+     "lat": 42.175,
+     "lon": 23.34,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm westlich des Gipfels",
+     "lat": 42.1735,
+     "lon": 23.357,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg",
+     "von_z": 1150,
+     "bis_z": 1900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malyovitsa/155165"
+    },
+    {
+     "name": "Aufstieg zum Damga",
+     "von_z": 1900,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malyovitsa/155165"
+    },
+    {
+     "name": "Höhenweg nach Osten",
+     "von_z": 2600,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malyovitsa/155165"
+    },
+    {
+     "name": "Gipfelanstieg",
+     "von_z": 2620,
+     "bis_z": 2729,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/malyovitsa/155165"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/malyovitsa/155165"
+   ],
+   "offen": "Etwa vier Stunden bis zum Damga. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/malyovitsa/155165 (Zugänge)"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über Hirschsee und Nordrücken",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Üblicher Sommerweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Balkon",
+     "lat": 42.19,
+     "lon": 23.3735,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Balkon",
+     "lat": 42.1855,
+     "lon": 23.371,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar am Hirschsee",
+     "lat": 42.178,
+     "lon": 23.369,
+     "z": 2465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm beim Hirschgipfel",
+     "lat": 42.1728,
+     "lon": 23.367,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum ersten Balkon",
+     "von_z": 1962,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Zweite Stufe",
+     "von_z": 2100,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Ins Kar am Hirschsee",
+     "von_z": 2220,
+     "bis_z": 2465,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Nordrücken zum Kamm",
+     "von_z": 2465,
+     "bis_z": 2670,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 2670,
+     "bis_z": 2729,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.10adventures.com/hikes/rila/malyovitsa-hike/",
+    "https://en.wikipedia.org/wiki/Malyovitsa"
+   ],
+   "offen": "Etwa zwei bis drei Stunden von der Hütte.",
+   "gesucht": [
+    "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (üblicher Weg)",
+    "Мальовица северна стена 1938 първо изкачване алпинизъм маршрут Рила"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MALYOVITSA_ABSTIEG",
+   "name": "Abstieg über den Nordrücken zur Hütte",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Maliovitsa-Hütte",
+     "lat": 42.195,
+     "lon": 23.376,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Balkon",
+     "lat": 42.19,
+     "lon": 23.3735,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Balkon",
+     "lat": 42.1855,
+     "lon": 23.371,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar am Hirschsee",
+     "lat": 42.178,
+     "lon": 23.369,
+     "z": 2465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm beim Hirschgipfel",
+     "lat": 42.1728,
+     "lon": 23.367,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Malyovitsa",
+     "lat": 42.17386,
+     "lon": 23.36308,
+     "z": 2729,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Hütte",
+     "von_z": 1962,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Zweite Stufe",
+     "von_z": 2100,
+     "bis_z": 2220,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Aus dem Kar",
+     "von_z": 2220,
+     "bis_z": 2465,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Vom Kamm ins Kar",
+     "von_z": 2465,
+     "bis_z": 2670,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 2670,
+     "bis_z": 2729,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.10adventures.com/hikes/rila/malyovitsa-hike/"
+   ],
+   "offen": "Abschnitte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet https://www.10adventures.com/hikes/rila/malyovitsa-hike/ (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
