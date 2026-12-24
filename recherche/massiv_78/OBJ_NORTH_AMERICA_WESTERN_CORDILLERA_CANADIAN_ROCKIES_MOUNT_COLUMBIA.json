@@ -1,0 +1,1522 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_COLUMBIA",
+ "name": "Mount Columbia",
+ "hoehe": 3747,
+ "lat": 52.14711,
+ "lon": -117.44163,
+ "offen": "Der Westgrat aus dem alten Bestand ist nicht belegt.",
+ "gestein": [
+  {
+   "was": "Nordseite und Grate",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "The Trench",
+   "lat": 52.1351,
+   "lon": -117.35602,
+   "z": 2678,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Columbia",
+   "lat": 52.14711,
+   "lon": -117.44163,
+   "z": 3747,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.summitpost.org/mount-columbia/150402"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_COLUMBIA_EAST_FACE_SASKATCHEWAN_GLACIER_ROUTE",
+   "name": "Ostwand (über Athabasca- oder Saskatchewan-Gletscher, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "PD, Grade III, Wand etwa 45 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld bei Little Snow Dome",
+     "lat": 52.1627,
+     "lon": -117.29066,
+     "z": 2855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Trench",
+     "lat": 52.1351,
+     "lon": -117.35602,
+     "z": 2678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anstieg aus dem Trench",
+     "lat": 52.14025,
+     "lon": -117.40817,
+     "z": 3021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 52.14263,
+     "lon": -117.43381,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband in der Ostwand",
+     "lat": 52.14547,
+     "lon": -117.43794,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe mit Spalten, Seracs vom Snow Dome",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Weit über das Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2855,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Eisfeld nach Südwesten",
+     "von_z": 2855,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Hinab in den Trench",
+     "von_z": 2897,
+     "bis_z": 2678,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Hinauf zur Ostwand",
+     "von_z": 2678,
+     "bis_z": 3021,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "An den Südrand der Wand",
+     "von_z": 3021,
+     "bis_z": 3238,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Ostwand, in der Mitte am steilsten",
+     "von_z": 3238,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Kurzer windgepresster Grat",
+     "von_z": 3505,
+     "bis_z": 3747,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/east-face-in-summer/1047281 (East Face)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Columbia_(Canada) (Normalweg Ostwand)",
+    "Seite geöffnet https://www.summitpost.org/mount-columbia/150402 (East Face)",
+    "Mount Columbia Alberta routes East Face North Ridge West Ridge summitpost"
+   ],
+   "quellen": [
+    "https://summitpost.org/east-face-in-summer/1047281",
+    "https://en.wikipedia.org/wiki/Mount_Columbia_(Canada)"
+   ],
+   "offen": "Erstbegeher und Jahr der Ostwand in keiner gelesenen Quelle. Das alte Jahr 1912 ist nicht belegt. Vom Saskatchewan-Gletscher ist der Zustieg länger. In den Trench geht es ein Stück runter. Linie folgt dem kartierten Weg.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_COLUMBIA_NORTH_RIDGE",
+   "name": "Nordwand und Nordgrat (Jones–Thompson)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Chris Jones, Graham Thompson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "vor_1963": false,
+   "grad_original": "V 5.7 WI3, rund 2000 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Gletscherzunge",
+     "lat": 52.172,
+     "lon": -117.442,
+     "z": 1814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die Nordwand",
+     "lat": 52.1625,
+     "lon": -117.4375,
+     "z": 2214,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Serac im unteren Eisfeld",
+     "lat": 52.1585,
+     "lon": -117.4385,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrampe unter den Seracs",
+     "lat": 52.156,
+     "lon": -117.439,
+     "z": 2717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Eisfeld",
+     "lat": 52.1545,
+     "lon": -117.44,
+     "z": 2884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Nordgrat",
+     "lat": 52.1532,
+     "lon": -117.4435,
+     "z": 3194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlussturms",
+     "lat": 52.151,
+     "lon": -117.4448,
+     "z": 3432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des Schlussturms",
+     "lat": 52.149,
+     "lon": -117.4435,
+     "z": 3657,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Einstieg",
+     "von_z": 1814,
+     "bis_z": 2214,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Unterstes Eisfeld",
+     "von_z": 2214,
+     "bis_z": 2430,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Senkrechte Seillänge über den Serac",
+     "von_z": 2430,
+     "bis_z": 2717,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Stufen nach links zur Rampe",
+     "von_z": 2717,
+     "bis_z": 2884,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Zweites Eisfeld zur Scharte",
+     "von_z": 2884,
+     "bis_z": 3194,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Firn- und Eisschneide, dann loser Fels",
+     "von_z": 3194,
+     "bis_z": 3432,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Schlussturm mit zwei harten Längen und Quergang",
+     "von_z": 3432,
+     "bis_z": 3657,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    },
+    {
+     "name": "Flache Eiskappe",
+     "von_z": 3657,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/ (North Ridge)",
+    "Seite geöffnet https://mountainproject.com/route/106999906/north-facenorth-ridge (North Face/North Ridge)",
+    "Mount Columbia North Ridge 1970 Chris Jones Graham Thompson ascent description"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mount-columbia-from-the-north/",
+    "https://mountainproject.com/route/106999906/north-facenorth-ridge",
+    "https://www.summitpost.org/mount-columbia/150402"
+   ],
+   "offen": "15. bis 17. August 1970 mit drei Biwaks. 1975 kam ein Zustieg über ein Band von Westen dazu. Linie nach dem Bericht geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_COLUMBIA_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westseite unter dem Berg",
+     "lat": 52.144,
+     "lon": -117.462,
+     "z": 2738,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "lat": 52.145,
+     "lon": -117.454,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Westgrat",
+     "lat": 52.1455,
+     "lon": -117.449,
+     "z": 3199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": 52.1462,
+     "lon": -117.445,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg an den Gratfuß",
+     "von_z": 2738,
+     "bis_z": 2935,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/106998822/mount-columbia-3747m"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2935,
+     "bis_z": 3199,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/106998822/mount-columbia-3747m"
+    },
+    {
+     "name": "Oberer Grat mit Schnee",
+     "von_z": 3199,
+     "bis_z": 3450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/106998822/mount-columbia-3747m"
+    },
+    {
+     "name": "Gipfelschnee",
+     "von_z": 3450,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/area/106998822/mount-columbia-3747m"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Columbia Alberta routes East Face North Ridge West Ridge summitpost",
+    "Mount Columbia 1972 West Ridge first ascent Columbia Icefield climb American Alpine Journal",
+    "\"Mount Columbia\" \"west ridge\" first ascent 1972 Canadian Rockies",
+    "Seite geöffnet https://www.summitpost.org/mount-columbia/150402 (Routenliste ohne Westgrat)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-columbia/150402",
+    "https://mountainproject.com/area/106998822/mount-columbia-3747m"
+   ],
+   "offen": "In keiner gelesenen Seite als Route beschrieben. Linie, Gelände und Schwierigkeit geschätzt, das alte Jahr 1972 ist nicht belegt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COLUMBIA_SUEDGRAT",
+   "name": "Südgrat (Erstbegehung 1902)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1902,
+   "erstbegeher": "James Outram, Christian Kaufmann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 52.127,
+     "lon": -117.44,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Südgrat",
+     "lat": 52.1367,
+     "lon": -117.4421,
+     "z": 2744,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstück im Südgrat",
+     "lat": 52.14,
+     "lon": -117.4421,
+     "z": 3256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südschulter",
+     "lat": 52.1433,
+     "lon": -117.4425,
+     "z": 3459,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Fuß auf den Grat",
+     "von_z": 2385,
+     "bis_z": 2744,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-columbia/150402"
+    },
+    {
+     "name": "Steilstück",
+     "von_z": 2744,
+     "bis_z": 3256,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-columbia/150402"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3256,
+     "bis_z": 3459,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195225000"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 3459,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195225000"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-columbia/150402 (South ridge)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-columbia/150402",
+    "https://publications.americanalpineclub.org/articles/12195225000"
+   ],
+   "offen": "1902 vom Thompson Pass aus. Zustieg vom Pass nicht eingezeichnet. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_COLUMBIA_SUEDOSTGRAT",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1940,
+   "erstbegeher": "J. Atkin, D.R. Crosby, P. Lagerström",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 52.1381,
+     "lon": -117.42,
+     "z": 3064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": 52.13806,
+     "lon": -117.43792,
+     "z": 3226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Südostgrat",
+     "lat": 52.14194,
+     "lon": -117.4425,
+     "z": 3395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südostgrat",
+     "lat": 52.14583,
+     "lon": -117.4425,
+     "z": 3628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    },
+    {
+     "name": "Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    },
+    {
+     "name": "Zum Gratfuß",
+     "von_z": 2897,
+     "bis_z": 3064,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    },
+    {
+     "name": "Auf den Grat",
+     "von_z": 3064,
+     "bis_z": 3226,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 3226,
+     "bis_z": 3395,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3395,
+     "bis_z": 3628,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    },
+    {
+     "name": "Gipfel",
+     "von_z": 3628,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12194131301/North-America-Canada-Rocky-Mountains-of-Canada-Mt-Columbia"
+   ],
+   "offen": "1940 direkt vom Haus am Eisfeld aus. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_COLUMBIA_WESTWAND",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1951,
+   "erstbegeher": "George Ball, David Michael",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unter der Westwand",
+     "lat": 52.14861,
+     "lon": -117.46292,
+     "z": 2631,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Westwand",
+     "lat": 52.14806,
+     "lon": -117.45417,
+     "z": 2858,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Westwand",
+     "lat": 52.1475,
+     "lon": -117.44833,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Westwand",
+     "lat": 52.14722,
+     "lon": -117.44292,
+     "z": 3645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Wandfuß",
+     "von_z": 2631,
+     "bis_z": 2858,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-columbia/150402"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2858,
+     "bis_z": 3260,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-columbia/150402"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 3260,
+     "bis_z": 3645,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-columbia/150402"
+    },
+    {
+     "name": "Gipfelschnee",
+     "von_z": 3645,
+     "bis_z": 3747,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-columbia/150402"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/mount-columbia/150402 (West Face)",
+    "Mount Columbia West Face 1951 George Ball David Michael climb Bryce Creek"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/mount-columbia/150402"
+   ],
+   "offen": "Nur Jahr und Namen belegt. Linie, Gelände und Schwierigkeit geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_COLUMBIA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "PD, Grade III, Wand etwa 45 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld bei Little Snow Dome",
+     "lat": 52.1627,
+     "lon": -117.29066,
+     "z": 2855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Trench",
+     "lat": 52.1351,
+     "lon": -117.35602,
+     "z": 2678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anstieg aus dem Trench",
+     "lat": 52.14025,
+     "lon": -117.40817,
+     "z": 3021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 52.14263,
+     "lon": -117.43381,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband in der Ostwand",
+     "lat": 52.14547,
+     "lon": -117.43794,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe mit Spalten, Seracs vom Snow Dome",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Weit über das Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2855,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Eisfeld nach Südwesten",
+     "von_z": 2855,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Hinab in den Trench",
+     "von_z": 2897,
+     "bis_z": 2678,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Hinauf zur Ostwand",
+     "von_z": 2678,
+     "bis_z": 3021,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "An den Südrand der Wand",
+     "von_z": 3021,
+     "bis_z": 3238,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Ostwand, in der Mitte am steilsten",
+     "von_z": 3238,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Kurzer windgepresster Grat",
+     "von_z": 3505,
+     "bis_z": 3747,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/east-face-in-summer/1047281",
+    "https://en.wikipedia.org/wiki/Mount_Columbia_(Canada)"
+   ],
+   "offen": "Wie die Ostwand. In den Trench geht es ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_COLUMBIA_EAST_FACE_SASKATCHEWAN_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_COLUMBIA_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "PD, Grade III, Wand etwa 45 Grad",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Athabasca-Gletscher",
+     "lat": 52.20729,
+     "lon": -117.23424,
+     "z": 1975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zum Columbia-Eisfeld",
+     "lat": 52.18467,
+     "lon": -117.2712,
+     "z": 2319,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Columbia-Eisfeld bei Little Snow Dome",
+     "lat": 52.1627,
+     "lon": -117.29066,
+     "z": 2855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Höhe auf dem Eisfeld",
+     "lat": 52.1519,
+     "lon": -117.32897,
+     "z": 2897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Trench",
+     "lat": 52.1351,
+     "lon": -117.35602,
+     "z": 2678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anstieg aus dem Trench",
+     "lat": 52.14025,
+     "lon": -117.40817,
+     "z": 3021,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 52.14263,
+     "lon": -117.43381,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband in der Ostwand",
+     "lat": 52.14547,
+     "lon": -117.43794,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Columbia",
+     "lat": 52.14711,
+     "lon": -117.44163,
+     "z": 3747,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherrampe mit Spalten, Seracs vom Snow Dome",
+     "von_z": 1975,
+     "bis_z": 2319,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Weit über das Eisfeld",
+     "von_z": 2319,
+     "bis_z": 2855,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Eisfeld nach Südwesten",
+     "von_z": 2855,
+     "bis_z": 2897,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Hinab in den Trench",
+     "von_z": 2897,
+     "bis_z": 2678,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Hinauf zur Ostwand",
+     "von_z": 2678,
+     "bis_z": 3021,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "An den Südrand der Wand",
+     "von_z": 3021,
+     "bis_z": 3238,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Ostwand, in der Mitte am steilsten",
+     "von_z": 3238,
+     "bis_z": 3505,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    },
+    {
+     "name": "Kurzer windgepresster Grat",
+     "von_z": 3505,
+     "bis_z": 3747,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face-in-summer/1047281"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/east-face-in-summer/1047281",
+    "https://en.wikipedia.org/wiki/Mount_Columbia_(Canada)"
+   ],
+   "offen": "Wie die Ostwand. In den Trench geht es ein Stück runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_COLUMBIA_EAST_FACE_SASKATCHEWAN_GLACIER_ROUTE"
+  }
+ ]
+}
