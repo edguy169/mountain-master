@@ -1,0 +1,757 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR",
+ "name": "Buachaille Etive Mòr",
+ "hoehe": 1022,
+ "lat": 56.64623,
+ "lon": -4.90033,
+ "gestein": [
+  {
+   "was": "Stob Dearg, Kletterfelsen",
+   "gestein": "Rhyolith",
+   "fest": "fest",
+   "quelle": "https://www.abacusmountainguides.com/blog/glen-coe-mixed-climbs"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Stob Dearg",
+   "lat": 56.64623,
+   "lon": -4.90033,
+   "z": 1022,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Buachaille_Etive_M%C3%B2r"
+  },
+  {
+   "art": "huette",
+   "name": "Lagangarbh (SMC-Hütte)",
+   "lat": 56.659,
+   "lon": -4.902,
+   "z": 295,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bighex.org/buchaille-etive-mor.php"
+  },
+  {
+   "art": "markant",
+   "name": "Crowberry Tower",
+   "lat": 56.647,
+   "lon": -4.8987,
+   "z": 990,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/the-curved-ridge/530817"
+  },
+  {
+   "art": "markant",
+   "name": "Rannoch Wall",
+   "lat": 56.6479,
+   "lon": -4.8967,
+   "z": 890,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/107337825/agags-groove"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel oben in der Coire na Tulaich",
+   "lat": 56.6445,
+   "lon": -4.91,
+   "z": 868,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BUACHAILLE_ETIVE_MR_CURVED_RIDGE",
+   "name": "Curved Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1898,
+   "erstbegeher": "G. T. Glover und R. G. Napier, 11. April 1898",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Grade 3 Scramble (Winter III,3)",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Crowberry-Mulde",
+     "lat": 56.6486,
+     "lon": -4.8942,
+     "z": 677,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat neben der Easy Gully",
+     "lat": 56.6479,
+     "lon": -4.8958,
+     "z": 817,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende am Fuß des Crowberry Tower",
+     "lat": 56.6471,
+     "lon": -4.8976,
+     "z": 928,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stob Dearg",
+     "lat": 56.64623,
+     "lon": -4.90033,
+     "z": 1022,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil mit Wandstufen",
+     "von_z": 677,
+     "bis_z": 817,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-curved-ridge/530817"
+    },
+    {
+     "name": "Geschwungener Grat über der Easy Gully, abgegriffene Griffe",
+     "von_z": 817,
+     "bis_z": 928,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-curved-ridge/530817"
+    },
+    {
+     "name": "Scharte beim Crowberry Tower und kurze Kletterei zum Gipfel",
+     "von_z": 928,
+     "bis_z": 1022,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-curved-ridge/530817"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Buachaille Etive Mor Curved Ridge, Crowberry Ridge Direct, Agag's Groove, North Buttress first ascent history",
+    "Curved Ridge scramble route description from Lagangarbh Waterslab to Crowberry Tower summit Stob Dearg",
+    "Seite geöffnet: https://www.summitpost.org/the-curved-ridge/530817 (Curved Ridge)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/the-curved-ridge/530817",
+    "https://www.trekandmountain.com/2017/10/19/great-british-mountain-days-curved-ridge/",
+    "https://www.bighex.org/buchaille-etive-mor.php"
+   ],
+   "offen": "Die Erstbegeher und das Datum stehen nur bei Trek and Mountain. SummitPost nennt nur, dass der Grat bis 1896 begangen war, das widerspricht dem. Big Hex nennt für den Grat G. B. Gibbs. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BUACHAILLE_ETIVE_MR_CROWBERRY_RIDGE_DIRECT",
+   "name": "Crowberry Ridge Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1900,
+   "erstbegeher": "Brüder Abraham mit Puttrell und Baker",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Severe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Crowberry Ridge",
+     "lat": 56.6487,
+     "lon": -4.8955,
+     "z": 760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abraham-Band (Abraham’s Ledge)",
+     "lat": 56.6481,
+     "lon": -4.8968,
+     "z": 889,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Grats am Crowberry Tower",
+     "lat": 56.6472,
+     "lon": -4.8984,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stob Dearg",
+     "lat": 56.64623,
+     "lon": -4.90033,
+     "z": 1022,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat bis zum Abraham-Band",
+     "von_z": 760,
+     "bis_z": 889,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/forums/hill_talk/recommend_me_some_scrambles_on_buachaille_etive_mor-300227"
+    },
+    {
+     "name": "Steile Seillänge vom Band über den direkten Grat",
+     "von_z": 889,
+     "bis_z": 968,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?f=1&t=22658"
+    },
+    {
+     "name": "Über den Tower zum Gipfel",
+     "von_z": 968,
+     "bis_z": 1022,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-curved-ridge/530817"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Buachaille Etive Mor Curved Ridge, Crowberry Ridge Direct, Agag's Groove, North Buttress first ascent history",
+    "Agag's Groove Rannoch Wall and Crowberry Ridge Direct route description pitches Abraham 1900",
+    "Crowberry Ridge Direct Route Severe pitches Abraham's Ledge Pedestal Route description Glencoe"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Buachaille_Etive_M%C3%B2r",
+    "https://www.walkhighlands.co.uk/Forum/viewtopic.php?f=1&t=22658",
+    "https://www.ukhillwalking.com/forums/hill_talk/recommend_me_some_scrambles_on_buachaille_etive_mor-300227"
+   ],
+   "offen": "Grad Severe laut Wikipedia. Ein anderes Ergebnis nennt für 1900 A. W. Wakeford, W. H. Baker und J. A. Slack als Begleiter. Die erste, leichtere Führe stammt laut Forum von Naismith. Seillängen im Einzelnen nicht gefunden. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BUACHAILLE_ETIVE_MR_AGAG_S_GROOVE",
+   "name": "Agag's Groove",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": "Hamish Hamilton, Alex Anderson und Alex Small",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VD",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "verschneidung",
+   "wegpunkte": [
+    {
+     "name": "Block am rechten Ende der Rannoch Wall",
+     "lat": 56.6482,
+     "lon": -4.8964,
+     "z": 865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Block am Fuß des breiten Risses",
+     "lat": 56.64795,
+     "lon": -4.8967,
+     "z": 885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band an der freien Kante",
+     "lat": 56.64775,
+     "lon": -4.8972,
+     "z": 910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Crowberry Ridge",
+     "lat": 56.64755,
+     "lon": -4.89765,
+     "z": 930,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss über dem Block in die Verschneidung, dann leichte Rampe",
+     "von_z": 865,
+     "bis_z": 885,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107337825/agags-groove"
+    },
+    {
+     "name": "Hinaus auf die freie Nase, steile Rissverschneidung",
+     "von_z": 885,
+     "bis_z": 910,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107337825/agags-groove"
+    },
+    {
+     "name": "Dünne Risse mit großen Griffen zum Ausstieg",
+     "von_z": 910,
+     "bis_z": 930,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107337825/agags-groove"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Buachaille Etive Mor Curved Ridge, Crowberry Ridge Direct, Agag's Groove, North Buttress first ascent history",
+    "Agag's Groove Rannoch Wall and Crowberry Ridge Direct route description pitches Abraham 1900",
+    "Seite geöffnet: https://www.mountainproject.com/route/107337825/agags-groove (Agag's Groove)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/107337825/agags-groove",
+    "http://www.scotclimb.org.uk/agag.shtml"
+   ],
+   "offen": "Länge 105 m, 4 Seillängen. Endet auf dem Crowberry Ridge, nicht am Gipfel. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_BUACHAILLE_ETIVE_MR_NORTH_BUTTRESS",
+   "name": "North Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1895,
+   "erstbegeher": "W. Brown, Rose und W. Tough, Juli 1895",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Moderate",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Zwei große Blöcke am Einstieg",
+     "lat": 56.6499,
+     "lon": -4.8973,
+     "z": 726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräger Kamin in Pfeilermitte",
+     "lat": 56.6492,
+     "lon": -4.8982,
+     "z": 801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Kaminreihe",
+     "lat": 56.6484,
+     "lon": -4.899,
+     "z": 860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stob Dearg",
+     "lat": 56.64623,
+     "lon": -4.90033,
+     "z": 1022,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mitte des Pfeilers über die steilsten Stufen",
+     "von_z": 726,
+     "bis_z": 801,
+     "baustein": "Steile Wand",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bighex.org/buchaille-etive-mor.php"
+    },
+    {
+     "name": "Nach rechts zum schrägen Kamin und Kaminreihe",
+     "von_z": 801,
+     "bis_z": 860,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bighex.org/buchaille-etive-mor.php"
+    },
+    {
+     "name": "Leichte Kletterei zum Gipfel",
+     "von_z": 860,
+     "bis_z": 1022,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bighex.org/buchaille-etive-mor.php"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Buachaille Etive Mor Curved Ridge, Crowberry Ridge Direct, Agag's Groove, North Buttress first ascent history",
+    "North Buttress Buachaille Etive Mor climb description first ascent 1895 Coire na Tulaich normal route",
+    "Seite geöffnet: https://www.bighex.org/buchaille-etive-mor.php (North Buttress West Route)"
+   ],
+   "quellen": [
+    "https://www.bighex.org/buchaille-etive-mor.php",
+    "https://www.ukhillwalking.com/forums/hill_talk/recommend_me_some_scrambles_on_buachaille_etive_mor-300227"
+   ],
+   "offen": "Gemeint ist die ursprüngliche West Route, 300 m. Big Hex nennt Moderate, das Buch Scrambles in Lochaber führt den Pfeiler laut Forum als Gehgelände-Kletterei Grad 3. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Coire na Tulaich)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit kurzer Kraxelei",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Altnafeadh, Brücke über den Coupall",
+     "lat": 56.66,
+     "lon": -4.903,
+     "z": 286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang in die Coire na Tulaich",
+     "lat": 56.652,
+     "lon": -4.9085,
+     "z": 526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge oben in der Mulde",
+     "lat": 56.647,
+     "lon": -4.9115,
+     "z": 779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Kamm",
+     "lat": 56.6445,
+     "lon": -4.91,
+     "z": 868,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm nach Osten",
+     "lat": 56.6445,
+     "lon": -4.906,
+     "z": 946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stob Dearg",
+     "lat": 56.64623,
+     "lon": -4.90033,
+     "z": 1022,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über die Brücke in die Mulde",
+     "von_z": 286,
+     "bis_z": 526,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml"
+    },
+    {
+     "name": "Sehr steiler Geröllweg mit kurzer Felsstufe oben",
+     "von_z": 526,
+     "bis_z": 868,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.everymunro.co.uk/guides/buachaille-etive-mor/"
+    },
+    {
+     "name": "Blockiger Kamm zum Gipfel",
+     "von_z": 868,
+     "bis_z": 1022,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "North Buttress Buachaille Etive Mor climb description first ascent 1895 Coire na Tulaich normal route",
+    "Buachaille Etive Mor Curved Ridge, Crowberry Ridge Direct, Agag's Groove, North Buttress first ascent history"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml",
+    "https://www.everymunro.co.uk/guides/buachaille-etive-mor/",
+    "https://www.summitpost.org/buachaille-etive-mor/151013"
+   ],
+   "offen": "Erstbegehung unbekannt. Bei Schnee lawinengefährlich, 2009 ging dort eine große Lawine ab. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR_ABSTIEG"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR_ABSTIEG",
+   "name": "Abstieg (Coire na Tulaich)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit kurzer Kraxelei",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Altnafeadh, Brücke über den Coupall",
+     "lat": 56.66,
+     "lon": -4.903,
+     "z": 286,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang in die Coire na Tulaich",
+     "lat": 56.652,
+     "lon": -4.9085,
+     "z": 526,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enge oben in der Mulde",
+     "lat": 56.647,
+     "lon": -4.9115,
+     "z": 779,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Kamm",
+     "lat": 56.6445,
+     "lon": -4.91,
+     "z": 868,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm nach Osten",
+     "lat": 56.6445,
+     "lon": -4.906,
+     "z": 946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Stob Dearg",
+     "lat": 56.64623,
+     "lon": -4.90033,
+     "z": 1022,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über die Brücke in die Mulde",
+     "von_z": 286,
+     "bis_z": 526,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml"
+    },
+    {
+     "name": "Sehr steiler Geröllweg mit kurzer Felsstufe oben",
+     "von_z": 526,
+     "bis_z": 868,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.everymunro.co.uk/guides/buachaille-etive-mor/"
+    },
+    {
+     "name": "Blockiger Kamm zum Gipfel",
+     "von_z": 868,
+     "bis_z": 1022,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "North Buttress Buachaille Etive Mor climb description first ascent 1895 Coire na Tulaich normal route"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/fortwilliam/buachailleetivemor.shtml",
+    "https://www.summitpost.org/buachaille-etive-mor/151013"
+   ],
+   "offen": "Derselbe Weg wie der Anstieg, hier abwärts. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR_LEICHTESTER_WEG"
+  }
+ ]
+}

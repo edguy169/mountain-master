@@ -304,7 +304,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 56.1 Ben Nevis und Glencoe (2 Ziele, 21 Einträge)
 
 - [ ] Ben Nevis (1345 m), 17, `recherche/massiv_60/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS.json`
-- [ ] Buachaille Etive Mòr (1022 m), 4, `recherche/massiv_61/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR.json`
+- [x] Buachaille Etive Mòr (1022 m), 4, `recherche/massiv_61/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BUACHAILLE_ETIVE_MOR.json`
 
 ### Stück 57.1 Central Cairngorms (2 Ziele, 8 Einträge)
 
