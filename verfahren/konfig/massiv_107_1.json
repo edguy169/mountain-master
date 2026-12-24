@@ -33,12 +33,12 @@
  "gipfel": [
   {
    "name": "Panchachuli II",
-   "lat": 30.214427,
-   "lon": 80.426593,
+   "lat": 30.213616,
+   "lon": 80.426805,
    "z": 6904,
    "id": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_PANCHACHULI_II",
    "suche_m": 150,
-   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 94 m neben der Kartenliste"
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 92 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -60,17 +60,17 @@
   ],
   "Zeltplatz unter einem Serakriegel": [
    30.214,
-   80.423,
+   80.4232,
    6610
   ],
   "Lager unter der Gipfelkuppe": [
-   30.2136,
-   80.4239,
+   30.213,
+   80.4244,
    6730
   ],
   "Einmündung in den Südwestgrat rund 150 m unter dem Gipfel": [
-   30.2126,
-   80.4245,
+   30.2116,
+   80.4257,
    6750
   ],
   "Ende der Fixseile der ersten Tage": [
@@ -79,22 +79,47 @@
    6100
   ],
   "Ostgrat unter der Wechte": [
-   30.215,
+   30.2141,
    80.428,
    6750
   ],
   "Lager 1 auf Schutt südlich der Rippe": [
-   30.21065,
-   80.4705,
+   30.210642,
+   80.470668,
    4570
   ],
   "Lager 1 unter dem Felsgrat zwischen Meola- und Sona-Gletscher": [
    30.2269,
    80.4707,
    4650
+  ],
+  "Gletscherlager": [
+   30.21186,
+   80.3585,
+   3900
+  ],
+  "Nordschulter über dem Nordsattel": [
+   30.220374,
+   80.424376,
+   6400
+  ],
+  "Lager 3 am Südwestgrat": [
+   30.2077,
+   80.4223,
+   6400
+  ],
+  "Oberes Felsband": [
+   30.2103,
+   80.4245,
+   6600
+  ],
+  "Vereinigung mit dem Südgrat": [
+   30.2119,
+   80.4256,
+   6800
   ]
  },
- "wegpunkte_grund": "nach Satellitenbild, Höhen und Beschreibung der Recherche: Westsporn auf die Rippe der Westflanke, Ostgrat und Südostflanke auf die Meolaseite, Lager auf die genannte Höhe",
+ "wegpunkte_grund": "nach Satellitenbild, NASA-Höhen und Beschreibung der Recherche: Westsporn auf die Rippe der Westflanke, Ostgrat auf die Gratkante und Südostflanke auf die Meolaseite, Lager auf die genannte Höhe",
  "zwischenpunkte": [
   {
    "von": "Basislager an der Zunge des Uttari-Balati-Gletschers",
@@ -127,5 +152,7 @@
    ],
    "grund": "Die gerade Linie liefe über den Bergsporn östlich des Tals, der Weg folgt dem Talboden und der schuttbedeckten Zunge (Satellitenbild)"
   }
- ]
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
 }

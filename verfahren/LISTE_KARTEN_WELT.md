@@ -359,7 +359,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 88.1 Transili-Alatau | 2 | 299 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 105.1 Garhwal Himalaya, Meru Peak | 12 | 1208 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 106.1 Nanda Devi und Kumaon | 8 | 1126 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 107.1 Garhwal Himalaya, Panchachuli II | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 107.1 Garhwal Himalaya, Panchachuli II | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 124.1 Central Tien Shan | 6 | 757 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 134.1 Rakaposhi-Haramosh Mountains, Rakaposhi | 5 | 1117 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 134.2 Hispar Muztagh, Kunyang Chhish | 6 | 962 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
