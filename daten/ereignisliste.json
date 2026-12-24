@@ -1,8 +1,79 @@
 {
  "stand": "v448",
  "regel": "Ein Ereignis ist eine Lage, die sich geändert hat (P39). Jede neue Regel trägt ihre Ereignisse sofort hier ein. Die Sätze sind nur Beispiele, im Spiel sind sie auf Englisch",
- "fertig_fuer": "P230 bis P309",
- "fehlt_noch": "P1 bis P229, Arbeitspunkt A49",
+ "fertig_fuer": "P230 bis P309, dazu seit 24.12.2026 alles, was am Berg im Prototyp vorkommt (S5.2)",
+ "fehlt_noch": "P1 bis P229 abseits des Bergs und der Anmarsch mit Trägern, Arbeitspunkt A49",
+ "am_berg": {
+  "was": "Jedes Ereignis mit einer Kennung hat englische Sätze in spiel/texte/berg.en.json. Die feste Liste im Spiel ist Bergereignis.cs von S4a, was hier darüber hinausgeht, steht in spiel/BERICHT_S5T.md",
+  "haeufig": "Kommt auf fast jeder Tour vor und hat mindestens acht Fassungen, für jede Person einzeln gezählt. Seltene haben mindestens drei",
+  "person": "du heißt, der Spieler ist wer. dich heißt, der Spieler ist wen. er heißt, es geht um andere. Fassungen ohne Person passen immer",
+  "luecken": {
+   "wer": "Name dessen, um den es geht oder der etwas tut",
+   "wen": "Name des anderen",
+   "ort": "Name eines Orts, Lagers oder Gipfels auf Englisch, ohne Vorwort und ohne Artikel",
+   "linie": "Name der Route oder der eigenen Linie",
+   "uhr": "Uhrzeit als kurzer Text auf Englisch, zum Beispiel 2 pm"
+  },
+  "bedingungen": {
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ],
+   "spricht": "Der Satz ist wörtlich gesprochen, von wer. Er steht mit Bild über der Auswahl (Konzept Oberfläche)",
+   "gelaende": "Einer der 20 Geländebausteine, wie er im Verzeichnis der Karte steht",
+   "boden": {
+    "schnee": "Es liegt Schnee, Firn oder Eis"
+   },
+   "wetter": {
+    "klar": "Phase gut, trocken, ohne Nebel",
+    "trueb": "Wolken, aber trocken",
+    "wind": "Windstufe kräftig",
+    "sturm": "Windstufe Sturm oder Orkan",
+    "schneefall": "Es schneit",
+    "regen": "Es regnet",
+    "nebel": "Nebel",
+    "gewitter": "Gewitter",
+    "frost": "Unter null Grad",
+    "kalt": "Gefühlt unter minus 20 Grad"
+   },
+   "zeit": {
+    "nacht": "Dunkel (P303)",
+    "frueh": "Die Stunde vor und nach dem Hellwerden",
+    "morgen": "Hell, bis 11 Uhr",
+    "mittag": "11 bis 14 Uhr",
+    "nachmittag": "14 Uhr bis eine Stunde vor dem Dunkelwerden",
+    "abend": "Die letzte Stunde vor dem Dunkelwerden"
+   },
+   "eigenschaft": "Wer spricht oder wer gemeint ist, hat mindestens eine davon. Namen wie in kletterer.eig_",
+   "leute": {
+    "allein": "Der Spieler ist ohne andere unterwegs",
+    "gruppe": "Mindestens einer ist dabei"
+   },
+   "richtung": {
+    "auf": "Im Aufstieg",
+    "ab": "Im Abstieg"
+   },
+   "schnee": [
+    "knoecheltief",
+    "knietief",
+    "hueftief",
+    "brusttief"
+   ],
+   "hoehe_ab": "Meter über dem Meer",
+   "jahr_ab": "Erstes Jahr",
+   "jahr_bis": "Letztes Jahr",
+   "teil": "Ausrüstung wie in welt.teil_, dazu hammer, handschuh und brille (P125, P65)",
+   "zustand": "Wie in koerper.zustand_, dazu verbunden und geschient beim Versorgen",
+   "unterkunft": "Wie in lager.unterkunft_",
+   "ursache": "Wie in koerper.tod_",
+   "stelle": "Name des Orts, wie er in orte.json der Karte steht",
+   "hilfe": [
+    "funk",
+    "bote"
+   ]
+  }
+ },
  "ereignisse": [
   {
    "nr": 1,
@@ -150,7 +221,18 @@
     "hinnehmen",
     "streiten"
    ],
-   "beispiel": "Dein Name fällt nicht"
+   "beispiel": "Dein Name fällt nicht",
+   "kennung": "berg.nicht_im_gipfelteam",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
   },
   {
    "nr": 12,
@@ -164,7 +246,18 @@
     "streiten",
     "auf eigene Faust gehen"
    ],
-   "beispiel": "Du hast es mir versprochen"
+   "beispiel": "Du hast es mir versprochen",
+   "kennung": "berg.versprechen_gebrochen",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
   },
   {
    "nr": 13,
@@ -177,7 +270,13 @@
     "Jemanden einteilen",
     "unbesetzt lassen"
    ],
-   "beispiel": "Am Funk sitzt keiner"
+   "beispiel": "Am Funk sitzt keiner",
+   "kennung": "berg.posten_frei",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   },
   {
    "nr": 14,
@@ -189,7 +288,17 @@
    "auswahl": [
     "Warnung weitergeben"
    ],
-   "beispiel": "Über euch hängt eine Wolke, die mir nicht gefällt"
+   "beispiel": "Über euch hängt eine Wolke, die mir nicht gefällt",
+   "kennung": "berg.warnung_funk",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
   },
   {
    "nr": 15,
@@ -202,7 +311,17 @@
     "Glauben",
     "nachfragen"
    ],
-   "beispiel": "Oben links ist der Fels besser, hat er gesagt"
+   "beispiel": "Oben links ist der Fels besser, hat er gesagt",
+   "kennung": "berg.erzaehlt_vom_berg",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
   },
   {
    "nr": 16,
@@ -217,7 +336,13 @@
     "schweigen",
     "weitererzählen"
    ],
-   "beispiel": "Den Riss, von dem er sprach, gibt es nicht"
+   "beispiel": "Den Riss, von dem er sprach, gibt es nicht",
+   "kennung": "berg.luege_gemerkt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   },
   {
    "nr": 17,
@@ -1461,7 +1586,13 @@
     "getrennt weiter",
     "vorlassen"
    ],
-   "beispiel": "Da ist schon eine Spur. Und sie ist nicht von uns"
+   "beispiel": "Da ist schon eine Spur. Und sie ist nicht von uns",
+   "kennung": "berg.konkurrenten",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   },
   {
    "nr": 114,
@@ -1488,7 +1619,15 @@
     "beim Freund mitgehen",
     "heimfahren"
    ],
-   "beispiel": "Wir haben noch zwölf Tage und sehr viele Linsen"
+   "beispiel": "Wir haben noch zwölf Tage und sehr viele Linsen",
+   "kennung": "berg.anderes_ziel",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
   },
   {
    "nr": 116,
@@ -1810,7 +1949,18 @@
     "warten",
     "auf der eigenen Spur zurück"
    ],
-   "beispiel": "Hier müsste ein Band sein. Hier ist kein Band"
+   "beispiel": "Hier müsste ein Band sein. Hier ist kein Band",
+   "kennung": "berg.verirrt",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
   },
   {
    "nr": 140,
@@ -1824,7 +1974,18 @@
     "Weiter",
     "umkehren"
    ],
-   "beispiel": "Der Nebel reißt auf. Ihr steht zwei Rinnen zu weit links"
+   "beispiel": "Der Nebel reißt auf. Ihr steht zwei Rinnen zu weit links",
+   "kennung": "berg.weg_gefunden",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
   },
   {
    "nr": 141,
@@ -1895,7 +2056,13 @@
     "begraben",
     "in Ruhe lassen"
    ],
-   "beispiel": "In der Jacke steckt eine Rechnung aus einem Hotel, zwanzig Jahre alt"
+   "beispiel": "In der Jacke steckt eine Rechnung aus einem Hotel, zwanzig Jahre alt",
+   "kennung": "berg.toter_gefunden",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   },
   {
    "nr": 147,
@@ -1919,7 +2086,6831 @@
     "Partner geht als Dritter mit",
     "Selbst allein los (nur für sich selbst)"
    ],
-   "beispiel": "Werner kann nicht. Und jetzt stehst du ohne Partner da"
+   "beispiel": "Werner kann nicht. Und jetzt stehst du ohne Partner da",
+   "kennung": "berg.partner_faellt_aus",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 149,
+   "regel": [
+    "P176",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht vom Ausgangspunkt, aus dem Lager oder aus der Hütte los",
+   "auswahl": [],
+   "beispiel": "Die Schuhe sind noch steif, und keiner sagt viel",
+   "kennung": "berg.aufbruch",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 150,
+   "regel": [
+    "P39",
+    "P27",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Gelände wird anders, ein neuer Geländebaustein beginnt",
+   "auswahl": [
+    "weiter",
+    "rasten"
+   ],
+   "beispiel": "Ab hier wird aus dem Hang ein Grat",
+   "kennung": "berg.gelaende_neu",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": [],
+   "unterschieden_nach": "gelaende"
+  },
+  {
+   "nr": 151,
+   "regel": [
+    "P170",
+    "P37",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es wird schwerer, und jemand muss vorsteigen oder man geht ohne Seil",
+   "auswahl": [
+    "jemand steigt vor",
+    "ohne Seil",
+    "gleichzeitig am Seil",
+    "gesichert",
+    "Haken",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Ab hier ist Schluss mit Gehen",
+   "kennung": "berg.neue_stelle",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 152,
+   "regel": [
+    "P110",
+    "P168",
+    "P221"
+   ],
+   "wo": "Am Berg",
+   "wann": "Vor Ort zeigt sich, dass die Stelle schwerer ist, als man dachte",
+   "auswahl": [
+    "weiter",
+    "Haken",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Von unten sah das nach Stufen aus",
+   "kennung": "berg.stelle_schwerer_als_gedacht",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 153,
+   "regel": [
+    "P110",
+    "P168"
+   ],
+   "wo": "Am Berg",
+   "wann": "Vor Ort zeigt sich, dass die Stelle leichter ist, als man dachte",
+   "auswahl": [],
+   "beispiel": "Davor hattest du Angst, und jetzt ist es eine Treppe",
+   "kennung": "berg.stelle_leichter_als_gedacht",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 154,
+   "regel": [
+    "P44",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine schwere Stelle ist geschafft",
+   "auswahl": [
+    "weiter",
+    "rasten"
+   ],
+   "beispiel": "Oben merkst du erst, dass du die Luft angehalten hast",
+   "kennung": "berg.stelle_geschafft",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 155,
+   "regel": [
+    "P167",
+    "P36"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein leichtes Stück läuft von selbst und wird in einem Satz erzählt",
+   "auswahl": [],
+   "beispiel": "Ohne ein Wort seid ihr eine Stunde höher",
+   "kennung": "berg.leicht_voran",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 156,
+   "regel": [
+    "P44",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand kommt an einer Stelle nicht hoch und muss zurück oder rasten",
+   "auswahl": [
+    "noch einmal",
+    "ein anderer steigt vor",
+    "rasten",
+    "Haken",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Zwei Züge fehlen, und die Finger gehen auf",
+   "kennung": "berg.gescheitert",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 157,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Derselbe Versuch scheitert schon zum dritten Mal oder öfter",
+   "auswahl": [
+    "noch einmal",
+    "ein anderer steigt vor",
+    "rasten",
+    "Haken",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Beim vierten Mal wird aus Mut langsam Trotz",
+   "kennung": "berg.gescheitert_wieder",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 158,
+   "regel": [
+    "P37",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein anderer übernimmt den Vorstieg",
+   "auswahl": [],
+   "beispiel": "Gib her, sagt er, und nimmt dir das Seil ab",
+   "kennung": "berg.andere_steigt_vor",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 159,
+   "regel": [
+    "P45"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer zieht den anderen am Seil über eine Stelle",
+   "auswahl": [],
+   "beispiel": "Von oben kommt Zug, und du nimmst ihn dankbar an",
+   "kennung": "berg.ziehen",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 160,
+   "regel": [
+    "P126",
+    "P97"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man gibt das freie Klettern auf und zieht sich an Haken hoch",
+   "auswahl": [],
+   "beispiel": "Der Griff ist aus Eisen, und er ist sehr gut",
+   "kennung": "berg.umgestellt_auf_haken",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 161,
+   "regel": [
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Vorsteiger erkennt, dass er kaum etwas zum Sichern hineinbekommt",
+   "auswahl": [
+    "weiter",
+    "mit Haken klettern",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Hier geht nichts rein. Pass gut auf",
+   "kennung": "berg.kaum_sicherung",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 162,
+   "regel": [
+    "P71",
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Griff oder Tritt bricht aus, und man hält sich gerade noch",
+   "auswahl": [
+    "weiter",
+    "vorsichtig gehen",
+    "umkehren"
+   ],
+   "beispiel": "Auf einmal hast du den Griff in der Hand und den Berg nicht mehr",
+   "kennung": "berg.griff_bricht",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 163,
+   "regel": [
+    "P124",
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand stürzt und das Seil hält",
+   "auswahl": [
+    "weiter",
+    "ein anderer steigt vor",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Erst ist da nichts, und dann ist da das Seil",
+   "kennung": "berg.sturz_gehalten",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 164,
+   "regel": [
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Beim Sturz reißen ein oder mehrere Haken aus, der nächste hält",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Einer fliegt, noch einer fliegt, dann hält einer",
+   "kennung": "berg.haken_reisst",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 165,
+   "regel": [
+    "P99",
+    "P309"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand rutscht im Schnee ab und fängt sich noch",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "ans Seil gehen"
+   ],
+   "beispiel": "Du liegst auf dem Pickel und rutschst, und dann nicht mehr",
+   "kennung": "berg.firn_gefangen",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 166,
+   "regel": [
+    "P124",
+    "P126"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man setzt einen Bohrhaken, weil sonst nichts hält",
+   "auswahl": [],
+   "beispiel": "Eine Ewigkeit Hämmern für ein kleines Loch",
+   "kennung": "berg.bohrhaken",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 167,
+   "regel": [
+    "P139",
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man findet alte, verrostete Haken",
+   "auswahl": [],
+   "beispiel": "Ein rostiger Haken, und du freust dich wie über einen Brief",
+   "kennung": "berg.alte_haken",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 168,
+   "regel": [
+    "P37",
+    "P71"
+   ],
+   "wo": "Am Berg",
+   "wann": "Hinter einem liegt ein Stück, über das man kaum wieder zurückkommt",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Ab jetzt ist oben der kürzere Weg nach unten",
+   "kennung": "berg.kein_zurueck",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 169,
+   "regel": [
+    "P170",
+    "P136"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht um eine Stelle herum",
+   "auswahl": [],
+   "beispiel": "Außen herum ist es länger, aber dort lebt man",
+   "kennung": "berg.umweg",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 170,
+   "regel": [
+    "P136",
+    "P110",
+    "P333"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die gedachte Linie geht hier nicht weiter",
+   "auswahl": [
+    "Umweg suchen",
+    "zurück",
+    "umkehren"
+   ],
+   "beispiel": "Hier hört die Linie auf, auf dem Papier ging sie weiter",
+   "kennung": "berg.sackgasse",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 171,
+   "regel": [
+    "P136",
+    "P333"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man klettert dort, wo noch niemand war",
+   "auswahl": [],
+   "beispiel": "Kein Haken, keine Spur, kein Name",
+   "kennung": "berg.neue_linie",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 172,
+   "regel": [
+    "P37",
+    "P309"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man legt das Seil an",
+   "auswahl": [],
+   "beispiel": "Ab hier gehört ihr zusammen",
+   "kennung": "berg.ans_seil",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 173,
+   "regel": [
+    "P71"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man klettert ohne Seil in Gelände, wo ein Sturz tödlich wäre",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Kein Seil, kein Fehler",
+   "kennung": "berg.ohne_seil",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 174,
+   "regel": [
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man macht Pause",
+   "auswahl": [
+    "weiter",
+    "länger rasten"
+   ],
+   "beispiel": "Ein Stück Brot, und die Welt ist wieder in Ordnung",
+   "kennung": "berg.rast",
+   "gruppe": "Unterwegs",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 175,
+   "regel": [
+    "P66"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand trägt mehr, als ihm guttut",
+   "auswahl": [
+    "Last verteilen",
+    "etwas dalassen",
+    "weiter"
+   ],
+   "beispiel": "Der Rucksack will zurück ins Tal",
+   "kennung": "berg.last_zu_schwer",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 176,
+   "regel": [
+    "P71",
+    "P96"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht absichtlich schnell",
+   "auswahl": [],
+   "beispiel": "Nicht denken, gehen",
+   "kennung": "berg.schnell",
+   "gruppe": "Unterwegs",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 177,
+   "regel": [
+    "P58",
+    "P96"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Schnee wird tief, und es liegt keine Spur",
+   "auswahl": [
+    "weiter spuren",
+    "abwechseln",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Bis zum Knie, und das bei jedem Schritt",
+   "kennung": "berg.spuren",
+   "gruppe": "Schnee und Boden",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 178,
+   "regel": [
+    "P58"
+   ],
+   "wo": "Am Berg",
+   "wann": "Beim Spuren wird gewechselt",
+   "auswahl": [],
+   "beispiel": "Du trittst zur Seite und lässt die anderen vorbei",
+   "kennung": "berg.spuren_wechsel",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 179,
+   "regel": [
+    "P58",
+    "P115"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man stößt auf eine Spur von anderen",
+   "auswahl": [],
+   "beispiel": "Jemand hat die Arbeit schon gemacht",
+   "kennung": "berg.fremde_spur",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 180,
+   "regel": [
+    "P58"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Spur ist zugeschneit oder verweht",
+   "auswahl": [],
+   "beispiel": "Von der Spur ist nichts mehr da",
+   "kennung": "berg.spur_weg",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 181,
+   "regel": [
+    "P26",
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Schnee wird weich, die Sonne steht darin oder es ist zu warm",
+   "auswahl": [
+    "weiter",
+    "warten bis es friert",
+    "umkehren"
+   ],
+   "beispiel": "Der Hang, der heute früh trug, ist jetzt Brei",
+   "kennung": "berg.schnee_weich",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 182,
+   "regel": [
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Firn ist hart gefroren und trägt",
+   "auswahl": [],
+   "beispiel": "Die Eisen beißen, und es klingt gut",
+   "kennung": "berg.firn_hart",
+   "gruppe": "Schnee und Boden",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 183,
+   "regel": [
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Schnee trägt nicht mehr ganz, man bricht bei jedem Schritt ein",
+   "auswahl": [],
+   "beispiel": "Er trägt, er trägt, er trägt nicht",
+   "kennung": "berg.bruchharsch",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 184,
+   "regel": [
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Wo sonst Firn liegt, ist blankes Eis",
+   "auswahl": [
+    "sichern",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Grau und glatt, wo Schnee sein sollte",
+   "kennung": "berg.blankeis",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 185,
+   "regel": [
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Fels ist nass",
+   "auswahl": [
+    "weiter",
+    "warten bis es trocknet",
+    "umkehren"
+   ],
+   "beispiel": "Die Griffe sind da, nur fest sind sie nicht",
+   "kennung": "berg.fels_nass",
+   "gruppe": "Schnee und Boden",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 186,
+   "regel": [
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Fels ist mit Eis überzogen",
+   "auswahl": [
+    "Steigeisen anlegen",
+    "warten",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Als hätte jemand den Berg glasiert",
+   "kennung": "berg.fels_vereist",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 187,
+   "regel": [
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Eis ist sehr kalt und splittert",
+   "auswahl": [],
+   "beispiel": "Jeder Schlag gibt einen Teller",
+   "kennung": "berg.eis_hart",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 188,
+   "regel": [
+    "P27",
+    "P139"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Eis ist zu warm und hält schlecht",
+   "auswahl": [
+    "warten bis es friert",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Das Eis tropft, und die Schrauben auch",
+   "kennung": "berg.eis_weich",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 189,
+   "regel": [
+    "P103",
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Fels ist brüchig",
+   "auswahl": [
+    "vorsichtig gehen",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Der Berg ist hier nur gestapelt",
+   "kennung": "berg.fels_bruechig",
+   "gruppe": "Schnee und Boden",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 190,
+   "regel": [
+    "P302",
+    "P303",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand merkt vorher, dass das Wetter schlechter wird",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "biwakieren",
+    "umkehren"
+   ],
+   "beispiel": "Im Westen steht etwas, das heute früh noch nicht da war",
+   "kennung": "berg.wetter_kippt",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 191,
+   "regel": [
+    "P302",
+    "P303",
+    "P104"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nebel zieht auf und nimmt die Sicht",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Eben war da noch ein Berg",
+   "kennung": "berg.nebel",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 192,
+   "regel": [
+    "P302",
+    "P303"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Nebel reißt auf, und man sieht wieder",
+   "auswahl": [],
+   "beispiel": "Auf einmal ist alles wieder da",
+   "kennung": "berg.sicht_frei",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 193,
+   "regel": [
+    "P302",
+    "P303"
+   ],
+   "wo": "Am Berg",
+   "wann": "Kräftiger Wind kommt auf",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Der Wind redet dir ins Wort",
+   "kennung": "berg.wind",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 194,
+   "regel": [
+    "P302",
+    "P58"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es fängt an zu schneien",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Die ersten Flocken sehen immer harmlos aus",
+   "kennung": "berg.schneefall",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 195,
+   "regel": [
+    "P302",
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es fängt an zu regnen",
+   "auswahl": [
+    "weiter",
+    "unterstellen",
+    "umkehren"
+   ],
+   "beispiel": "Erst einzelne Tropfen, dann alle",
+   "kennung": "berg.regen",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 196,
+   "regel": [
+    "P302",
+    "P170",
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Sturm bricht los",
+   "auswahl": [
+    "warten",
+    "biwakieren",
+    "umkehren",
+    "absteigen"
+   ],
+   "beispiel": "Jetzt ist er da, und er ist nicht allein gekommen",
+   "kennung": "berg.sturm",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 197,
+   "regel": [
+    "P302",
+    "P101"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Sturm lässt nach",
+   "auswahl": [
+    "weiter",
+    "noch warten",
+    "umkehren"
+   ],
+   "beispiel": "Die Stille weckt dich",
+   "kennung": "berg.sturm_vorbei",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 198,
+   "regel": [
+    "P302",
+    "P177",
+    "P78"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Wetter wird gut",
+   "auswahl": [
+    "losgehen",
+    "noch warten"
+   ],
+   "beispiel": "Blau, von einem Ende bis zum anderen",
+   "kennung": "berg.wetter_besser",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 199,
+   "regel": [
+    "P125",
+    "P302"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Gewitter zieht auf oder ist da",
+   "auswahl": [
+    "vom Grat hinunter",
+    "warten",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Du zählst, und du kommst nicht weit",
+   "kennung": "berg.gewitter",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 200,
+   "regel": [
+    "P125"
+   ],
+   "wo": "Am Berg",
+   "wann": "Auf dem Grat oder Gipfel schlägt der Blitz ganz in der Nähe ein",
+   "auswahl": [
+    "hinunter",
+    "sich hinkauern"
+   ],
+   "beispiel": "Der Pickel summt",
+   "kennung": "berg.blitz_nah",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 201,
+   "regel": [
+    "P63",
+    "P302"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es wird sehr kalt",
+   "auswahl": [
+    "weiter",
+    "einpacken",
+    "Schutz suchen",
+    "umkehren"
+   ],
+   "beispiel": "Der Atem gefriert im Schal",
+   "kennung": "berg.grosse_kaelte",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 202,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es ist sehr heiß",
+   "auswahl": [
+    "weiter",
+    "Schatten suchen",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Der Fels ist ein Ofen",
+   "kennung": "berg.hitze",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 203,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Sonne steht auf dem Schnee, und man hat keine Brille",
+   "auswahl": [
+    "Augen verbinden",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Ohne Brille ist die Welt aus Messern",
+   "kennung": "berg.sonne_auf_schnee",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 204,
+   "regel": [
+    "P170",
+    "P303"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es wird dunkel, bevor man am Platz ist",
+   "auswahl": [
+    "weiter",
+    "warten",
+    "biwakieren",
+    "umkehren"
+   ],
+   "beispiel": "Der Tag ist kürzer als der Weg",
+   "kennung": "berg.wird_dunkel",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 205,
+   "regel": [
+    "P170",
+    "P303"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht oder klettert im Dunkeln weiter",
+   "auswahl": [
+    "weiter",
+    "biwakieren"
+   ],
+   "beispiel": "Ein heller Fleck, und du mittendrin",
+   "kennung": "berg.dunkel_weiter",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 206,
+   "regel": [
+    "P39",
+    "P303"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Sonne geht auf, während man unterwegs ist",
+   "auswahl": [],
+   "beispiel": "Erst werden die Gipfel rosa, dann du",
+   "kennung": "berg.wird_hell",
+   "gruppe": "Wetter",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 207,
+   "regel": [
+    "P80",
+    "P302"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Wetter ist anders, als es vorhergesagt war",
+   "auswahl": [],
+   "beispiel": "Davon hat im Radio keiner etwas gesagt",
+   "kennung": "berg.vorhersage_falsch",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 208,
+   "regel": [
+    "P103",
+    "P104",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand erkennt, dass hier Steine herunterkommen",
+   "auswahl": [
+    "schnell durch",
+    "warten bis es friert",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Der Schnee unter der Rinne ist voller Löcher",
+   "kennung": "berg.steinschlag_voraus",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 209,
+   "regel": [
+    "P103",
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Steine fallen und verfehlen einen",
+   "auswahl": [
+    "weiter",
+    "schneller",
+    "Deckung suchen",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Erst das Pfeifen, dann der Knall, dann du",
+   "kennung": "berg.steinschlag",
+   "gruppe": "Gefahr",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 210,
+   "regel": [
+    "P103"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Stein trifft jemanden",
+   "auswahl": [
+    "versorgen",
+    "weiter",
+    "Deckung suchen",
+    "umkehren"
+   ],
+   "beispiel": "Es fühlt sich an wie ein Hammer",
+   "kennung": "berg.stein_trifft",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 211,
+   "regel": [
+    "P101",
+    "P104"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand erkennt, dass der Hang abgehen kann",
+   "auswahl": [
+    "Umweg",
+    "einzeln queren",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Der Hang hat Wumm gesagt",
+   "kennung": "berg.lawinenhang_voraus",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 212,
+   "regel": [
+    "P101",
+    "P103"
+   ],
+   "wo": "Am Berg",
+   "wann": "In Sichtweite geht eine Lawine ab, ohne jemanden zu treffen",
+   "auswahl": [
+    "weiter",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Erst siehst du sie, dann hörst du sie",
+   "kennung": "berg.lawine",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 213,
+   "regel": [
+    "P101",
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine Lawine erfasst einen oder mehrere",
+   "auswahl": [],
+   "beispiel": "Der Hang ist weg, und du bist drauf",
+   "kennung": "berg.lawine_trifft",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 214,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Lawine steht, und derjenige liegt obenauf oder schaut noch heraus",
+   "auswahl": [
+    "die anderen suchen",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Schnee in den Ohren, aber Himmel über dir",
+   "kennung": "berg.lawine_obenauf",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 215,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand liegt ganz unter dem Schnee",
+   "auswahl": [
+    "graben",
+    "Hilfe holen"
+   ],
+   "beispiel": "Dunkel, eng und sehr still",
+   "kennung": "berg.verschuettet",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 216,
+   "regel": [
+    "P72",
+    "P139"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man sucht und gräbt nach einem Verschütteten",
+   "auswahl": [],
+   "beispiel": "Du gräbst mit allem, was eine Fläche hat",
+   "kennung": "berg.graben",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 217,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Verschütteter wird lebend ausgegraben",
+   "auswahl": [
+    "versorgen",
+    "umkehren"
+   ],
+   "beispiel": "Erst kommt Licht, dann ein Handschuh, dann Luft",
+   "kennung": "berg.ausgegraben",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 218,
+   "regel": [
+    "P102",
+    "P104"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand erkennt, dass über einem Eis abbrechen kann",
+   "auswahl": [
+    "schnell durch",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Das Eis hängt da und wartet auf nichts Bestimmtes",
+   "kennung": "berg.serac_voraus",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 219,
+   "regel": [
+    "P102",
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Serac oder Eis bricht ab und verfehlt einen",
+   "auswahl": [
+    "schneller",
+    "umkehren"
+   ],
+   "beispiel": "Es klingt wie ein Zug, und er fährt vorbei",
+   "kennung": "berg.eisschlag",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 220,
+   "regel": [
+    "P102"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eis trifft jemanden",
+   "auswahl": [
+    "versorgen",
+    "umkehren"
+   ],
+   "beispiel": "Ein Brocken, und alles ist weiß und laut",
+   "kennung": "berg.eis_trifft",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 221,
+   "regel": [
+    "P111",
+    "P112",
+    "P104"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand erkennt Spalten auf dem Weg",
+   "auswahl": [
+    "herumgehen",
+    "über die Brücke",
+    "anseilen",
+    "umkehren"
+   ],
+   "beispiel": "Eine kleine Delle im Schnee, und sie geht sehr weit",
+   "kennung": "berg.spalten_voraus",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 222,
+   "regel": [
+    "P112"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht über eine Schneebrücke",
+   "auswahl": [],
+   "beispiel": "Du gehst, als wärst du aus Glas",
+   "kennung": "berg.schneebruecke",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 223,
+   "regel": [
+    "P112",
+    "P113"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand bricht in eine Spalte ein, und die anderen halten ihn",
+   "auswahl": [
+    "herausziehen",
+    "selbst hochsteigen"
+   ],
+   "beispiel": "Bis zu den Schultern im Schnee, und die Füße sind woanders",
+   "kennung": "berg.spalte_gehalten",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 224,
+   "regel": [
+    "P112",
+    "P113"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand fällt tief in eine Spalte",
+   "auswahl": [
+    "hinausklettern",
+    "unten einen Ausgang suchen",
+    "Hilfe holen"
+   ],
+   "beispiel": "Oben ist ein heller Strich, und der ist weit weg",
+   "kennung": "berg.in_der_spalte",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 225,
+   "regel": [
+    "P113"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand kommt aus der Spalte heraus",
+   "auswahl": [
+    "rasten",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Erst eine Hand, dann ein Gesicht, dann ein Fluch",
+   "kennung": "berg.aus_der_spalte",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 226,
+   "regel": [
+    "P113"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Versuch, aus der Spalte zu kommen, scheitert",
+   "auswahl": [
+    "noch einmal",
+    "unten einen Ausgang suchen",
+    "warten",
+    "Hilfe holen"
+   ],
+   "beispiel": "Zurück auf Anfang, und es ist kälter geworden",
+   "kennung": "berg.spalte_fest",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 227,
+   "regel": [
+    "P111",
+    "P112"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht über die Randkluft",
+   "auswahl": [
+    "über die Brücke",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Ein großer Schritt, und dann gehört man der Wand",
+   "kennung": "berg.randkluft",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 228,
+   "regel": [
+    "P114",
+    "P104"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand erkennt eine Wechte",
+   "auswahl": [
+    "weiter unten gehen",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Der Rand gehört nicht zum Berg",
+   "kennung": "berg.wechte_voraus",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 229,
+   "regel": [
+    "P114"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine Wechte bricht, und jemand stürzt ins Seil oder kann gerade noch zurück",
+   "auswahl": [
+    "hochziehen",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Neben dir ist auf einmal kein Grat mehr",
+   "kennung": "berg.wechte_bricht",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 230,
+   "regel": [
+    "P99",
+    "P176"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand sieht, dass ein Fixseil beschädigt ist",
+   "auswahl": [
+    "trotzdem dranhängen",
+    "selbst klettern",
+    "flicken",
+    "umkehren"
+   ],
+   "beispiel": "Der Mantel ist durch, und der Kern schaut dich an",
+   "kennung": "berg.altes_fixseil",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 231,
+   "regel": [
+    "P99"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Fixseil reißt, und der nächste Anker hält den Sturz",
+   "auswahl": [
+    "weiter",
+    "umkehren",
+    "versorgen"
+   ],
+   "beispiel": "Ein Ruck, und das Seil in deiner Hand gehört zu nichts mehr",
+   "kennung": "berg.fixseil_reisst",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 232,
+   "regel": [
+    "P99",
+    "P69",
+    "P102"
+   ],
+   "wo": "Am Berg",
+   "wann": "Fixseile sind weg oder begraben",
+   "auswahl": [
+    "neu legen",
+    "ohne Seil klettern",
+    "umkehren"
+   ],
+   "beispiel": "Da war ein Seil",
+   "kennung": "berg.fixseile_weg",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 233,
+   "regel": [
+    "P103",
+    "P27"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es ist gefroren, und wo sonst Steine fallen, ist es still",
+   "auswahl": [
+    "jetzt durch"
+   ],
+   "beispiel": "Der Frost hält die Steine fest",
+   "kennung": "berg.rinne_ruhig",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 234,
+   "regel": [
+    "P103"
+   ],
+   "wo": "Am Berg",
+   "wann": "Von einer Seilschaft weiter oben kommen Steine",
+   "auswahl": [
+    "rufen",
+    "warten",
+    "ausweichen",
+    "umkehren"
+   ],
+   "beispiel": "Über euch klettert jemand, und man merkt es",
+   "kennung": "berg.andere_ueber_ihnen",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 235,
+   "regel": [
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Leute aus einem anderen Team warnen vor etwas weiter oben",
+   "auswahl": [
+    "darauf hören",
+    "weitergehen"
+   ],
+   "beispiel": "Da oben ist vorhin alles heruntergekommen",
+   "kennung": "berg.warnung_rufen",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 236,
+   "regel": [
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man steht am Fuß der Kletterei",
+   "auswahl": [
+    "anseilen",
+    "ohne Seil los",
+    "warten",
+    "umkehren"
+   ],
+   "beispiel": "Du legst die Hand an den Fels, als müsste man sich vorstellen",
+   "kennung": "berg.einstieg",
+   "gruppe": "Weg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "linie"
+   ],
+   "person": []
+  },
+  {
+   "nr": 237,
+   "regel": [
+    "P167",
+    "P96"
+   ],
+   "wo": "Am Berg",
+   "wann": "Aus dem Gehen wird Klettern",
+   "auswahl": [
+    "anseilen",
+    "ohne Seil weiter",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Die Hände kommen aus den Taschen",
+   "kennung": "berg.wird_steiler",
+   "gruppe": "Weg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 238,
+   "regel": [
+    "P167",
+    "P96"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Kletterei hört auf, und man kann wieder gehen",
+   "auswahl": [
+    "weiter",
+    "rasten"
+   ],
+   "beispiel": "Du stehst auf beiden Füßen und brauchst keine Hand dafür",
+   "kennung": "berg.wird_leichter",
+   "gruppe": "Weg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 239,
+   "regel": [
+    "P167",
+    "P123"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man erreicht einen Sattel, einen Biwakplatz oder einen Absatz",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "hier bleiben"
+   ],
+   "beispiel": "Hier kann man stehen, ohne sich festzuhalten",
+   "kennung": "berg.platz_erreicht",
+   "gruppe": "Weg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 240,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man hat den Weg gesucht und nicht gefunden",
+   "auswahl": [
+    "weiter suchen",
+    "warten",
+    "auf der eigenen Spur zurück"
+   ],
+   "beispiel": "Links war es nicht. Rechts war es auch nicht",
+   "kennung": "berg.weg_nicht_gefunden",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 241,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein schöner oder stiller Moment, ändert nichts",
+   "auswahl": [],
+   "beispiel": "Es ist so still, dass du dein Herz hörst",
+   "kennung": "berg.ruhiger_moment",
+   "gruppe": "Weg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 242,
+   "regel": [
+    "P39",
+    "P325"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand macht einen Witz oder sagt etwas Albernes, ändert nichts",
+   "auswahl": [],
+   "beispiel": "Zuhause sagen sie, wir machen Urlaub",
+   "kennung": "berg.heiterer_moment",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 243,
+   "regel": [
+    "P124",
+    "P71"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand stürzt und ist danach verletzt",
+   "auswahl": [
+    "versorgen",
+    "umkehren",
+    "Hilfe holen"
+   ],
+   "beispiel": "Es ist kurz und laut, und danach tut es weh",
+   "kennung": "berg.sturz",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 244,
+   "regel": [
+    "P71",
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nichts hält, jemand stürzt in die Tiefe",
+   "auswahl": [],
+   "beispiel": "Dann ist da keiner mehr",
+   "kennung": "berg.absturz",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 245,
+   "regel": [
+    "P37",
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer reißt die ganze Seilschaft mit",
+   "auswahl": [],
+   "beispiel": "Das Seil macht keinen Unterschied zwischen euch",
+   "kennung": "berg.absturz_seilschaft",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 246,
+   "regel": [
+    "P69",
+    "P176"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Stück Fixseil ist gelegt",
+   "auswahl": [
+    "weiter legen",
+    "zurück ins Lager"
+   ],
+   "beispiel": "Wer nach euch kommt, hat es leichter",
+   "kennung": "berg.fixseil_liegt",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 247,
+   "regel": [
+    "P125"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man seilt ab",
+   "auswahl": [
+    "weiter abseilen",
+    "abklettern",
+    "rasten"
+   ],
+   "beispiel": "Rückwärts über die Kante, und nicht darüber nachdenken",
+   "kennung": "berg.abseilen",
+   "gruppe": "Seil und Sturz",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 248,
+   "regel": [
+    "P170",
+    "P45"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man klettert eine schwere Stelle hinunter",
+   "auswahl": [],
+   "beispiel": "Hinunter sieht man nie, wo der Fuß hin soll",
+   "kennung": "berg.abklettern",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 249,
+   "regel": [
+    "P125"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Seil lässt sich nicht abziehen",
+   "auswahl": [
+    "hinaufklettern und lösen",
+    "abschneiden"
+   ],
+   "beispiel": "Ihr hängt euch zu zweit dran, und es rührt sich nicht",
+   "kennung": "berg.seil_klemmt",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 250,
+   "regel": [
+    "P125"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man musste das Seil abschneiden und hat nur noch einen Teil davon",
+   "auswahl": [],
+   "beispiel": "Der Rest hängt oben und bleibt dort",
+   "kennung": "berg.seil_kuerzer",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 251,
+   "regel": [
+    "P125",
+    "P139"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemandem fällt etwas hinunter",
+   "auswahl": [
+    "weiter ohne",
+    "sich etwas leihen",
+    "umkehren"
+   ],
+   "beispiel": "Du siehst ihm nach, und es winkt noch einmal",
+   "kennung": "berg.teil_verloren",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "teil"
+   ],
+   "person": [
+    "du",
+    "er"
+   ],
+   "unterschieden_nach": "teil"
+  },
+  {
+   "nr": 252,
+   "regel": [
+    "P10",
+    "P139",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Teil der Ausrüstung ist kaputt",
+   "auswahl": [
+    "flicken",
+    "ohne weiter",
+    "sich etwas leihen",
+    "umkehren"
+   ],
+   "beispiel": "Am linken Steigeisen ist ein Riemen gerissen",
+   "kennung": "berg.teil_kaputt",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "teil"
+   ],
+   "person": [
+    "du",
+    "er"
+   ],
+   "unterschieden_nach": "teil"
+  },
+  {
+   "nr": 253,
+   "regel": [
+    "P10",
+    "P139"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Teil ist angeschlagen, hält aber noch",
+   "auswahl": [
+    "flicken",
+    "weiter benutzen"
+   ],
+   "beispiel": "Es hält noch. Schön ist es nicht",
+   "kennung": "berg.teil_alt",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 254,
+   "regel": [
+    "P10",
+    "P139",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Etwas Kaputtes ist geflickt",
+   "auswahl": [],
+   "beispiel": "Draht, Schnur und gutes Zureden",
+   "kennung": "berg.teil_geflickt",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "teil"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 255,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Flicken klappt nicht",
+   "auswahl": [
+    "noch einmal",
+    "ohne weiter",
+    "umkehren"
+   ],
+   "beispiel": "Es hält, bis du es ansiehst",
+   "kennung": "berg.flicken_misslingt",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 256,
+   "regel": [
+    "P125"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Blitz schlägt ein und trifft jemanden",
+   "auswahl": [
+    "versorgen",
+    "hinunter"
+   ],
+   "beispiel": "Weiß, und dann liegst du woanders",
+   "kennung": "berg.blitz",
+   "gruppe": "Gefahr",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 257,
+   "regel": [
+    "P170",
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Etwas ist gerade noch gut gegangen",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Das war eine Handbreit",
+   "kennung": "berg.beinahe",
+   "gruppe": "Gefahr",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 258,
+   "regel": [
+    "P63",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Kraft lässt deutlich nach",
+   "auswahl": [
+    "weiter",
+    "Pause",
+    "essen",
+    "biwakieren",
+    "umkehren"
+   ],
+   "beispiel": "Du merkst, dass du unsauber trittst",
+   "kennung": "berg.muede",
+   "gruppe": "Körper",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 259,
+   "regel": [
+    "P63",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist fast am Ende seiner Kraft",
+   "auswahl": [
+    "Pause",
+    "essen",
+    "biwakieren",
+    "hinunter"
+   ],
+   "beispiel": "Der nächste Stein ist das Ziel. Dann der nächste",
+   "kennung": "berg.erschoepft",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 260,
+   "regel": [
+    "P63"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand kann nicht mehr weiter",
+   "auswahl": [
+    "biwakieren",
+    "versorgen",
+    "hinunterbringen",
+    "Hilfe holen"
+   ],
+   "beispiel": "Du setzt dich, und das war es",
+   "kennung": "berg.leer",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 261,
+   "regel": [
+    "P63"
+   ],
+   "wo": "Am Berg",
+   "wann": "Finger oder Zehen werden taub",
+   "auswahl": [
+    "aufwärmen",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Die Zehen sagen nichts mehr",
+   "kennung": "berg.kalt",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 262,
+   "regel": [
+    "P63"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man sieht nach und findet Erfrierungen",
+   "auswahl": [
+    "aufwärmen",
+    "weiter",
+    "hinunter"
+   ],
+   "beispiel": "Der Zeh ist weiß und hart wie Kerzenwachs",
+   "kennung": "berg.erfroren",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 263,
+   "regel": [
+    "P63"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer wärmt dem anderen die Füße oder Hände",
+   "auswahl": [],
+   "beispiel": "Zwei Eisklötze auf deinem Bauch",
+   "kennung": "berg.fuesse_waermen",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 264,
+   "regel": [
+    "P63"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand kühlt aus",
+   "auswahl": [
+    "aufwärmen",
+    "Schutz suchen",
+    "hinunter"
+   ],
+   "beispiel": "Du zitterst, dass die Zähne schlagen",
+   "kennung": "berg.unterkuehlt",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 265,
+   "regel": [
+    "P63",
+    "P123"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist völlig durchnässt",
+   "auswahl": [
+    "trocknen",
+    "weiter",
+    "Schutz suchen",
+    "umkehren"
+   ],
+   "beispiel": "Das Wasser läuft oben hinein und unten heraus",
+   "kennung": "berg.durchnaesst",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 266,
+   "regel": [
+    "P65",
+    "P192"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es fehlt Essen, und man spürt es",
+   "auswahl": [
+    "einteilen",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Du denkst in Bratkartoffeln",
+   "kennung": "berg.hunger",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 267,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es gibt nichts mehr zu trinken",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Die Zunge klebt am Gaumen",
+   "kennung": "berg.durst",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 268,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Hitze macht jemandem zu schaffen",
+   "auswahl": [
+    "Schatten suchen",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Dir ist heiß, und du schwitzt nicht mehr",
+   "kennung": "berg.hitze_krank",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 269,
+   "regel": [
+    "P64",
+    "P175"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist leicht höhenkrank",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "hinunter",
+    "etwas sagen",
+    "verschweigen"
+   ],
+   "beispiel": "Ein Nagel hinter der Stirn",
+   "kennung": "berg.kopfweh",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 270,
+   "regel": [
+    "P64",
+    "P175"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist mittel oder schwer höhenkrank",
+   "auswahl": [
+    "hinunter",
+    "rasten",
+    "Flasche",
+    "weiter"
+   ],
+   "beispiel": "Der Schnee schwankt, oder du",
+   "kennung": "berg.hoehenkrank",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 271,
+   "regel": [
+    "P64"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand hat ein Ödem in Lunge oder Kopf und muss sofort hinunter",
+   "auswahl": [
+    "hinunter",
+    "Flasche",
+    "Medizin"
+   ],
+   "beispiel": "In der Brust kocht etwas",
+   "kennung": "berg.oedem",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ],
+   "unterschieden_nach": "zustand"
+  },
+  {
+   "nr": 272,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist krank",
+   "auswahl": [
+    "rasten",
+    "Medizin",
+    "weiter",
+    "hinunter"
+   ],
+   "beispiel": "Der Husten klingt wie ein Hund im Keller",
+   "kennung": "berg.krank",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ],
+   "unterschieden_nach": "zustand"
+  },
+  {
+   "nr": 273,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Beim Husten bricht eine Rippe",
+   "auswahl": [
+    "weiter",
+    "hinunter"
+   ],
+   "beispiel": "Es macht knack, und das warst du",
+   "kennung": "berg.rippe_vom_husten",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 274,
+   "regel": [
+    "P65",
+    "P326"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine offene Wunde hat sich entzündet",
+   "auswahl": [
+    "versorgen",
+    "hinunter"
+   ],
+   "beispiel": "Sie ist rot, und sie klopft",
+   "kennung": "berg.wunde_entzuendet",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 275,
+   "regel": [
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand sieht nach langer Sonne auf dem Schnee fast nichts mehr",
+   "auswahl": [
+    "Augen verbinden",
+    "führen lassen",
+    "warten",
+    "hinunter"
+   ],
+   "beispiel": "Sand in den Augen, und zwar ein Eimer voll",
+   "kennung": "berg.schneeblind",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 276,
+   "regel": [
+    "P121",
+    "P322"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand hat sich leicht verletzt",
+   "auswahl": [
+    "versorgen",
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Es blutet mehr, als es ist",
+   "kennung": "berg.verletzt_leicht",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "verletzung"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 277,
+   "regel": [
+    "P121",
+    "P322"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand hat sich ernsthaft verletzt",
+   "auswahl": [
+    "versorgen",
+    "begleiten",
+    "tragen",
+    "Hilfe holen"
+   ],
+   "beispiel": "Da ist ein Gelenk, wo keins hingehört",
+   "kennung": "berg.verletzt_schwer",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "verletzung"
+   ],
+   "person": [
+    "du",
+    "er"
+   ],
+   "unterschieden_nach": "zustand"
+  },
+  {
+   "nr": 278,
+   "regel": [
+    "P326",
+    "P120"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand wird versorgt, verbunden, geschient oder gewärmt",
+   "auswahl": [],
+   "beispiel": "Zwei Stöcke und ein Schal, und das Bein ist wieder gerade",
+   "kennung": "berg.versorgt",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 279,
+   "regel": [
+    "P326",
+    "P120"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand bekommt Medizin gegen ein Ödem",
+   "auswahl": [],
+   "beispiel": "Es macht nicht gesund, es macht Zeit",
+   "kennung": "berg.medizin",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 280,
+   "regel": [
+    "P121"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand nimmt Schmerztabletten oder Aufputschmittel",
+   "auswahl": [],
+   "beispiel": "Es tut nicht mehr weh, und das ist gelogen",
+   "kennung": "berg.tabletten",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 281,
+   "regel": [
+    "P121"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand hat zu viele Tabletten genommen",
+   "auswahl": [
+    "rasten",
+    "hinunter"
+   ],
+   "beispiel": "Das Herz rennt, und du sitzt",
+   "kennung": "berg.tabletten_zu_viel",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 282,
+   "regel": [
+    "P64",
+    "P121",
+    "P63"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemandem geht es wieder besser",
+   "auswahl": [],
+   "beispiel": "Du hast Hunger, das ist ein gutes Zeichen",
+   "kennung": "berg.besser",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 283,
+   "regel": [
+    "P64"
+   ],
+   "wo": "Am Berg",
+   "wann": "Weiter unten lässt die Höhenkrankheit oder das Ödem nach",
+   "auswahl": [],
+   "beispiel": "Mit jedem Schritt hinunter kommt Luft zurück",
+   "kennung": "berg.tiefer_besser",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 284,
+   "regel": [
+    "P9",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand nimmt die Sauerstoffflasche",
+   "auswahl": [],
+   "beispiel": "Auf einmal ist wieder Farbe in der Welt",
+   "kennung": "berg.flasche_an",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 285,
+   "regel": [
+    "P9"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Flasche ist leer",
+   "auswahl": [
+    "Flasche wechseln",
+    "ohne weiter",
+    "umkehren"
+   ],
+   "beispiel": "Jemand hat den Berg um ein Stockwerk angehoben",
+   "kennung": "berg.flasche_leer",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 286,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Atemgerät geht nicht mehr",
+   "auswahl": [
+    "flicken",
+    "ohne weiter",
+    "umkehren"
+   ],
+   "beispiel": "Das Ventil ist eingefroren",
+   "kennung": "berg.flasche_kaputt",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 287,
+   "regel": [
+    "P64",
+    "P173"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand kommt mit der Höhe gut zurecht",
+   "auswahl": [],
+   "beispiel": "Du hast geschlafen wie zuhause",
+   "kennung": "berg.angepasst",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 288,
+   "regel": [
+    "P175"
+   ],
+   "wo": "Am Berg",
+   "wann": "Dem eigenen Kletterer geht es schlecht, und die anderen wissen es nicht",
+   "auswahl": [
+    "etwas sagen",
+    "verschweigen"
+   ],
+   "beispiel": "Alles gut, sagst du, und das war gelogen",
+   "kennung": "berg.verschweigt",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 289,
+   "regel": [
+    "P175"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand merkt, dass ein anderer eine Krankheit verschwiegen hat",
+   "auswahl": [
+    "es dem Leiter sagen",
+    "für sich behalten"
+   ],
+   "beispiel": "Wie lange geht das schon so?",
+   "kennung": "berg.fliegt_auf",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 290,
+   "regel": [
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand erschrickt und muss sich sammeln",
+   "auswahl": [],
+   "beispiel": "Deine Knie haben eine eigene Meinung",
+   "kennung": "berg.schreck",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 291,
+   "regel": [
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand steht unter Schock und sitzt nur noch da",
+   "auswahl": [
+    "bei ihm bleiben",
+    "warten",
+    "hinunter"
+   ],
+   "beispiel": "Du hörst sie reden, aber sie meinen wohl jemand anderen",
+   "kennung": "berg.schock",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 292,
+   "regel": [
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand gerät in Panik und klammert sich fest",
+   "auswahl": [
+    "beruhigen",
+    "führen",
+    "warten"
+   ],
+   "beispiel": "Du kannst nicht vor, und du kannst nicht zurück",
+   "kennung": "berg.panik",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 293,
+   "regel": [
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand rennt in Panik ungesichert los",
+   "auswahl": [
+    "hinterher",
+    "rufen"
+   ],
+   "beispiel": "Weg hier, nur weg",
+   "kennung": "berg.panik_rennt",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 294,
+   "regel": [
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Panik ist vorbei",
+   "auswahl": [],
+   "beispiel": "Du bist wieder du, und es ist dir peinlich",
+   "kennung": "berg.panik_vorbei",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 295,
+   "regel": [
+    "P129"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand beruhigt einen anderen",
+   "auswahl": [],
+   "beispiel": "Schau mich an. Nur mich",
+   "kennung": "berg.beruhigt",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 296,
+   "regel": [
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Kopf ist müde, jemand zögert",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "reden",
+    "umkehren"
+   ],
+   "beispiel": "Du prüfst denselben Griff zum vierten Mal",
+   "kennung": "berg.zoegert",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 297,
+   "regel": [
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Verfassung ist schlecht, man klettert deshalb schlechter",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Du glaubst dir selbst nicht mehr",
+   "kennung": "berg.kopf_muede",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 298,
+   "regel": [
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist mit den Nerven am Ende und will nur noch hinunter",
+   "auswahl": [
+    "hinunter",
+    "gut zureden"
+   ],
+   "beispiel": "Mir ist der Gipfel egal",
+   "kennung": "berg.will_nur_runter",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 299,
+   "regel": [
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand trauert um einen Toten",
+   "auswahl": [],
+   "beispiel": "Du deckst für einen zu viel",
+   "kennung": "berg.trauert",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 300,
+   "regel": [
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man ist länger allein am Berg",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Du sagst dir guten Morgen",
+   "kennung": "berg.allein",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 301,
+   "regel": [
+    "P119"
+   ],
+   "wo": "Basislager",
+   "wann": "Jemand macht einem anderen Mut",
+   "auswahl": [],
+   "beispiel": "Morgen sieht das anders aus",
+   "kennung": "berg.mut_gemacht",
+   "gruppe": "Kopf",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 302,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will weitergehen",
+   "auswahl": [
+    "zustimmen",
+    "widersprechen"
+   ],
+   "beispiel": "Jetzt noch umdrehen? Wegen dem bisschen Wind?",
+   "kennung": "berg.will_weiter",
+   "gruppe": "Entscheidung",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 303,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will umkehren",
+   "auswahl": [
+    "zustimmen",
+    "widersprechen",
+    "teilen"
+   ],
+   "beispiel": "Der Berg steht nächstes Jahr auch noch da",
+   "kennung": "berg.will_umkehren",
+   "gruppe": "Entscheidung",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 304,
+   "regel": [
+    "P170",
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will warten",
+   "auswahl": [
+    "zustimmen",
+    "widersprechen"
+   ],
+   "beispiel": "Eine Stunde. Dann wissen wir mehr",
+   "kennung": "berg.will_warten",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 305,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will hier die Nacht verbringen",
+   "auswahl": [
+    "zustimmen",
+    "weitergehen"
+   ],
+   "beispiel": "Hier ist es schlecht, aber hier ist es",
+   "kennung": "berg.will_biwakieren",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 306,
+   "regel": [
+    "P170",
+    "P333"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will außen herum",
+   "auswahl": [
+    "zustimmen",
+    "direkt gehen"
+   ],
+   "beispiel": "Lieber eine Stunde länger als gar nicht",
+   "kennung": "berg.will_umweg",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 307,
+   "regel": [
+    "P126",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will die Stelle mit Haken klettern",
+   "auswahl": [
+    "zustimmen",
+    "frei versuchen",
+    "Umweg"
+   ],
+   "beispiel": "Ich nehm das Eisen. Mir gibt keiner Noten",
+   "kennung": "berg.will_haken",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 308,
+   "regel": [
+    "P37"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand will ans Seil",
+   "auswahl": [
+    "anseilen",
+    "ohne Seil weiter"
+   ],
+   "beispiel": "Ich will jetzt ein Seil",
+   "kennung": "berg.will_seil",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 309,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es wird jemandem zu gefährlich, er geht aber noch mit",
+   "auswahl": [
+    "weiter",
+    "umkehren",
+    "Umweg",
+    "warten"
+   ],
+   "beispiel": "Noch gehe ich mit. Noch",
+   "kennung": "berg.wird_zu_heiss",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 310,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Wünsche in der Gruppe gehen auseinander",
+   "auswahl": [
+    "nachgeben",
+    "darauf bestehen",
+    "teilen"
+   ],
+   "beispiel": "Einer zeigt hinauf, einer zeigt hinunter",
+   "kennung": "berg.uneinig",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 311,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand geht mit, ist aber nicht einverstanden",
+   "auswahl": [],
+   "beispiel": "Von mir aus. Aber merk dir, dass ich es gesagt habe",
+   "kennung": "berg.murrt",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 312,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand widerspricht laut, geht aber mit",
+   "auswahl": [
+    "erklären",
+    "nachgeben",
+    "darauf bestehen"
+   ],
+   "beispiel": "Das ist falsch, und ich will, dass es jeder hört",
+   "kennung": "berg.widerspricht",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 313,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand weigert sich mitzugehen",
+   "auswahl": [
+    "nachgeben",
+    "teilen",
+    "darauf bestehen"
+   ],
+   "beispiel": "Nein. Ich gehe da nicht hin",
+   "kennung": "berg.weigert_sich",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 314,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Nach verschiedenen Meinungen ist man sich einig",
+   "auswahl": [],
+   "beispiel": "Dann also so",
+   "kennung": "berg.einig",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 315,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Führer hat das letzte Wort",
+   "auswahl": [],
+   "beispiel": "Ich hab euch gehört. Wir machen es so",
+   "kennung": "berg.fuehrer_entscheidet",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er",
+    "du"
+   ]
+  },
+  {
+   "nr": 316,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Führer lässt sich umstimmen",
+   "auswahl": [],
+   "beispiel": "Gut, du hast recht",
+   "kennung": "berg.fuehrer_umgestimmt",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 317,
+   "regel": [
+    "P170",
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Gruppe kehrt um",
+   "auswahl": [],
+   "beispiel": "Ihr dreht um, und der Berg sagt nichts dazu",
+   "kennung": "berg.umkehr",
+   "gruppe": "Entscheidung",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 318,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die ausgemachte Uhrzeit zum Umkehren ist erreicht",
+   "auswahl": [
+    "umkehren",
+    "weitergehen"
+   ],
+   "beispiel": "Ausgemacht ist ausgemacht",
+   "kennung": "berg.umkehrzeit",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "uhr"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 319,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand geht trotz der ausgemachten Uhrzeit weiter",
+   "auswahl": [
+    "mitgehen",
+    "umkehren"
+   ],
+   "beispiel": "Auf eine Stunde kommt es nicht an, sagt er",
+   "kennung": "berg.umkehrzeit_gebrochen",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "uhr"
+   ],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 320,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Gruppe teilt sich, ein Teil geht hinauf, ein Teil hinunter",
+   "auswahl": [],
+   "beispiel": "Ihr teilt das Seil und das Essen, und keiner sagt etwas Kluges",
+   "kennung": "berg.teilt_sich",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 321,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand geht allein weiter",
+   "auswahl": [],
+   "beispiel": "Dann eben ohne euch",
+   "kennung": "berg.allein_weiter",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 322,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man macht Treffpunkt und Uhrzeit aus",
+   "auswahl": [],
+   "beispiel": "Bei der Hütte. Und wer nicht kommt, wird gesucht",
+   "kennung": "berg.treffpunkt",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 323,
+   "regel": [
+    "P49",
+    "P119"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es kracht zwischen zweien",
+   "auswahl": [
+    "sich entschuldigen",
+    "nachgeben",
+    "stehen lassen"
+   ],
+   "beispiel": "Jetzt sind Dinge gesagt, die man nicht mehr einpacken kann",
+   "kennung": "berg.streit",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 324,
+   "regel": [
+    "P119",
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Zwei haben sich wieder vertragen",
+   "auswahl": [],
+   "beispiel": "Er hält dir den Tee hin, und damit ist es gut",
+   "kennung": "berg.vertragen",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 325,
+   "regel": [
+    "P119"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand entschuldigt sich, und der andere nimmt es nicht an",
+   "auswahl": [],
+   "beispiel": "Er hört zu, und dann dreht er sich um",
+   "kennung": "berg.entschuldigung_abgelehnt",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 326,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand hat Steine losgetreten oder etwas verschuldet und gibt es zu",
+   "auswahl": [],
+   "beispiel": "Das war ich. Tut mir leid",
+   "kennung": "berg.steine_losgetreten",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 327,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand hat etwas verschuldet und redet sich heraus",
+   "auswahl": [],
+   "beispiel": "Der war schon locker",
+   "kennung": "berg.ausrede",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 328,
+   "regel": [
+    "P49",
+    "P96"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer geht zu schnell und lässt die anderen zurück",
+   "auswahl": [
+    "rufen",
+    "Tempo ausmachen",
+    "hinterher"
+   ],
+   "beispiel": "Von ihm sieht man nur noch die Spur",
+   "kennung": "berg.rennt_davon",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 329,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es zeigt sich, dass jemand mit seiner Meinung recht hatte",
+   "auswahl": [],
+   "beispiel": "Ich sag ja nichts",
+   "kennung": "berg.recht_behalten",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 330,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand bedankt sich, weil man ihm geholfen hat",
+   "auswahl": [],
+   "beispiel": "Das vergesse ich dir nicht",
+   "kennung": "berg.dank",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 331,
+   "regel": [
+    "P49",
+    "P66"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer nimmt dem anderen Last ab",
+   "auswahl": [],
+   "beispiel": "Gib schon her",
+   "kennung": "berg.last_abgenommen",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 332,
+   "regel": [
+    "P69",
+    "P176"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Lager ist aufgebaut",
+   "auswahl": [
+    "bleiben",
+    "hinunter"
+   ],
+   "beispiel": "Ein Zelt, und schon heißt der Ort Lager",
+   "kennung": "berg.lager_steht",
+   "gruppe": "Lager und Nacht",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 333,
+   "regel": [
+    "P167",
+    "P78"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man kommt im Lager oder in der Hütte an",
+   "auswahl": [
+    "rasten",
+    "schlafen",
+    "essen",
+    "weiter"
+   ],
+   "beispiel": "Schuhe aus. Mehr verlangst du nicht vom Leben",
+   "kennung": "berg.lager_erreicht",
+   "gruppe": "Lager und Nacht",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 334,
+   "regel": [
+    "P169"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Hütte ist voll, man schläft auf dem Boden",
+   "auswahl": [],
+   "beispiel": "Zwischen zwei Rucksäcken und einem Schnarcher",
+   "kennung": "berg.huette_voll",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 335,
+   "regel": [
+    "P167",
+    "P123",
+    "P98"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man richtet sich für die Nacht im Freien oder in der Wand ein",
+   "auswahl": [
+    "schlafen",
+    "essen",
+    "weitergehen"
+   ],
+   "beispiel": "Es ist hart, es ist schief, und es ist euer Bett",
+   "kennung": "berg.biwak",
+   "gruppe": "Lager und Nacht",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 336,
+   "regel": [
+    "P98",
+    "P123"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man schläft im Seil, in der Hängematte oder im Portaledge",
+   "auswahl": [],
+   "beispiel": "Unter deinem Bett ist erst einmal nichts",
+   "kennung": "berg.biwak_im_seil",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": [],
+   "unterschieden_nach": "unterkunft"
+  },
+  {
+   "nr": 337,
+   "regel": [
+    "P63",
+    "P65"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine Nacht am Berg vergeht",
+   "auswahl": [],
+   "beispiel": "Du schaust auf die Uhr. Es sind zwanzig Minuten vergangen",
+   "kennung": "berg.nacht",
+   "gruppe": "Lager und Nacht",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 338,
+   "regel": [
+    "P63",
+    "P303"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Morgen nach einer Nacht am Berg",
+   "auswahl": [
+    "losgehen",
+    "liegen bleiben",
+    "umkehren"
+   ],
+   "beispiel": "Alles ist steif, sogar der Tee",
+   "kennung": "berg.morgen",
+   "gruppe": "Lager und Nacht",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 339,
+   "regel": [
+    "P61",
+    "P177",
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Sturm hält alle im Lager oder Biwak fest",
+   "auswahl": [
+    "warten",
+    "absteigen",
+    "essen",
+    "schlafen"
+   ],
+   "beispiel": "Ihr kennt jede Naht im Zelt",
+   "kennung": "berg.sitzen_fest",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "tage"
+   ],
+   "person": []
+  },
+  {
+   "nr": 340,
+   "regel": [
+    "P49",
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Zwei sitzen lange im selben Zelt und gehen sich auf die Nerven",
+   "auswahl": [],
+   "beispiel": "Du kaust so laut",
+   "kennung": "berg.zelt_eng",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 341,
+   "regel": [
+    "P49",
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Zwei sitzen lange im selben Zelt und verstehen sich gut",
+   "auswahl": [],
+   "beispiel": "Ich hab schon schlechter gewohnt",
+   "kennung": "berg.zelt_freunde",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 342,
+   "regel": [
+    "P69",
+    "P123"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Schneehöhle ist fertig",
+   "auswahl": [],
+   "beispiel": "Von außen ein Loch, von innen ein Palast",
+   "kennung": "berg.schneehoehle",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 343,
+   "regel": [
+    "P69",
+    "P123"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Schneehöhle ist misslungen",
+   "auswahl": [
+    "noch einmal graben",
+    "ohne Schutz bleiben",
+    "weitergehen"
+   ],
+   "beispiel": "Die Decke liegt jetzt auf dem Boden",
+   "kennung": "berg.schneehoehle_misslingt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 344,
+   "regel": [
+    "P123"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man baut eine Mauer aus Schnee gegen den Wind",
+   "auswahl": [],
+   "beispiel": "Hinter der Mauer ist es nur noch kalt",
+   "kennung": "berg.windmauer",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 345,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Sturm hat ein Zelt zerstört",
+   "auswahl": [
+    "flicken",
+    "zusammenrücken",
+    "hinunter"
+   ],
+   "beispiel": "Es klingt wie ein Schuss, und dann schneit es herein",
+   "kennung": "berg.zelt_kaputt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 346,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Zelt ist angeschlagen, steht aber noch",
+   "auswahl": [
+    "flicken",
+    "so lassen"
+   ],
+   "beispiel": "Eine Stange ist krumm, die Naht ist offen",
+   "kennung": "berg.zelt_beschaedigt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 347,
+   "regel": [
+    "P118",
+    "P78"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand geht im Sturm hinaus und sichert das Zelt",
+   "auswahl": [],
+   "beispiel": "Als er wieder hereinkommt, ist er ein Schneemann",
+   "kennung": "berg.zelt_gesichert",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 348,
+   "regel": [
+    "P118",
+    "P101",
+    "P102"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Lager ist weg, von einer Lawine, vom Eis oder vom Wind",
+   "auswahl": [
+    "suchen",
+    "neu bauen",
+    "hinunter"
+   ],
+   "beispiel": "Hier war das Lager. Hier ist jetzt nichts",
+   "kennung": "berg.lager_weg",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 349,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Lager liegt unter Schnee",
+   "auswahl": [
+    "freilegen",
+    "suchen",
+    "weiter"
+   ],
+   "beispiel": "Eine Stange schaut heraus",
+   "kennung": "berg.lager_verschneit",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 350,
+   "regel": [
+    "P118",
+    "P115"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man findet ein altes Lager von anderen",
+   "auswahl": [
+    "benutzen",
+    "mitnehmen",
+    "liegen lassen"
+   ],
+   "beispiel": "Ein Löffel, eine Dose, ein Stück gelber Stoff",
+   "kennung": "berg.lager_verlassen",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 351,
+   "regel": [
+    "P68",
+    "P176",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Essen oder Gas reicht nicht mehr lange",
+   "auswahl": [
+    "einteilen",
+    "Nachschub holen",
+    "hinunter"
+   ],
+   "beispiel": "Du legst alles in eine Reihe. Es ist eine kurze Reihe",
+   "kennung": "berg.vorrat_knapp",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 352,
+   "regel": [
+    "P65",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es ist nichts mehr zu essen da",
+   "auswahl": [
+    "hinunter",
+    "weiter ohne"
+   ],
+   "beispiel": "Der Sack ist leer, auch wenn man ihn umdreht",
+   "kennung": "berg.vorrat_leer",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 353,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ab jetzt gibt es halbe Rationen",
+   "auswahl": [],
+   "beispiel": "Eine Suppe, vier Löffel",
+   "kennung": "berg.halbe_rationen",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 354,
+   "regel": [
+    "P118",
+    "P176"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man legt die Last ab und lässt sie dort",
+   "auswahl": [],
+   "beispiel": "Ihr legt es unter Steine und hofft, dass ihr es wiederfindet",
+   "kennung": "berg.depot",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 355,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man findet das Depot wieder",
+   "auswahl": [],
+   "beispiel": "Da ist es, sogar die Schokolade",
+   "kennung": "berg.depot_gefunden",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 356,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Das Depot ist nicht zu finden oder weggeweht",
+   "auswahl": [
+    "weiter suchen",
+    "ohne weiter",
+    "umkehren"
+   ],
+   "beispiel": "Hier muss es sein. Hier ist es nicht",
+   "kennung": "berg.depot_weg",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 357,
+   "regel": [
+    "P78",
+    "P119"
+   ],
+   "wo": "Basislager",
+   "wann": "Ein ruhiger Tag im Basislager, in der Hütte oder auf dem Zeltplatz",
+   "auswahl": [
+    "ausruhen",
+    "flicken",
+    "reden",
+    "Fernglas",
+    "andere besuchen",
+    "kleine Tour"
+   ],
+   "beispiel": "Socken auf der Leine, und niemand will etwas",
+   "kennung": "berg.ruhetag",
+   "gruppe": "Lager und Nacht",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 358,
+   "regel": [
+    "P78",
+    "P119"
+   ],
+   "wo": "Basislager",
+   "wann": "Im Lager wird Ausrüstung geflickt",
+   "auswahl": [],
+   "beispiel": "Nadel, Faden, Zunge zwischen den Zähnen",
+   "kennung": "berg.ausruestung_geflickt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 359,
+   "regel": [
+    "P176",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Funkmeldung zur festen Zeit klappt",
+   "auswahl": [],
+   "beispiel": "Es rauscht, und dann sagt jemand Guten Abend",
+   "kennung": "berg.funk_meldung",
+   "gruppe": "Funk und Leiten",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 360,
+   "regel": [
+    "P176",
+    "P13"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Funk bleibt stumm",
+   "auswahl": [
+    "noch einmal versuchen",
+    "ohne weitermachen"
+   ],
+   "beispiel": "Du rufst, und es rauscht zurück",
+   "kennung": "berg.funk_stumm",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 361,
+   "regel": [
+    "P176",
+    "P178"
+   ],
+   "wo": "Basislager",
+   "wann": "Von einer anderen Gruppe kommt zum zweiten Mal keine Meldung",
+   "auswahl": [
+    "weiter warten",
+    "mit dem Fernglas suchen",
+    "losgehen"
+   ],
+   "beispiel": "Zwei Mal nichts. Einer sagt, das hat nichts zu heißen",
+   "kennung": "berg.funk_nichts_von_ihnen",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 362,
+   "regel": [
+    "P178",
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man erfährt über Funk oder von anderen, dass am Berg etwas passiert ist",
+   "auswahl": [
+    "helfen gehen",
+    "warten",
+    "weiter"
+   ],
+   "beispiel": "Der Satz ist kurz, und danach sagt keiner etwas",
+   "kennung": "berg.unfall_gehoert",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 363,
+   "regel": [
+    "P67",
+    "P182"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Leiter sagt, wie es weitergeht",
+   "auswahl": [
+    "zustimmen",
+    "nachfragen",
+    "ablehnen"
+   ],
+   "beispiel": "So machen wir es, wenn das Wetter mitspielt",
+   "kennung": "berg.plan_steht",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 364,
+   "regel": [
+    "P178",
+    "P225"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Leiter ändert den Plan",
+   "auswahl": [
+    "zustimmen",
+    "widersprechen"
+   ],
+   "beispiel": "Vergesst, was ich gestern gesagt habe",
+   "kennung": "berg.plan_geaendert",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 365,
+   "regel": [
+    "P67",
+    "P119"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Leiter gibt jemandem einen Auftrag",
+   "auswahl": [
+    "annehmen",
+    "ablehnen"
+   ],
+   "beispiel": "Du gehst nach oben und bringst das Seil hin",
+   "kennung": "berg.auftrag",
+   "gruppe": "Funk und Leiten",
+   "haeufig": true,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [
+    "ort"
+   ],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 366,
+   "regel": [
+    "P68",
+    "P119"
+   ],
+   "wo": "Basislager",
+   "wann": "Jemand lehnt einen Auftrag ab",
+   "auswahl": [
+    "hinnehmen",
+    "jemand anderen fragen",
+    "darauf bestehen"
+   ],
+   "beispiel": "Heute nicht. Frag den Franz",
+   "kennung": "berg.auftrag_abgelehnt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 367,
+   "regel": [
+    "P49"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine Aufgabe ist gut erledigt",
+   "auswahl": [],
+   "beispiel": "Es liegt alles oben. Fast alles",
+   "kennung": "berg.auftrag_erledigt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 368,
+   "regel": [
+    "P236"
+   ],
+   "wo": "Basislager",
+   "wann": "Das Gipfelteam wird bestimmt, und derjenige ist dabei",
+   "auswahl": [],
+   "beispiel": "Dein Name fällt, und du hörst ihn zweimal",
+   "kennung": "berg.gipfelteam",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 369,
+   "regel": [
+    "P78",
+    "P119",
+    "P181"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Leiter sagt Ja, wenn man sich für eine Gruppe oder den Gipfel meldet",
+   "auswahl": [],
+   "beispiel": "Gut. Pack deine Sachen",
+   "kennung": "berg.melden_ja",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 370,
+   "regel": [
+    "P78",
+    "P119",
+    "P181"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Leiter lehnt ab, wenn man sich meldet, und sagt warum",
+   "auswahl": [
+    "hinnehmen",
+    "nachfragen"
+   ],
+   "beispiel": "Du bist noch nicht so weit, sagt er, und er hat einen Grund",
+   "kennung": "berg.melden_nein",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 371,
+   "regel": [
+    "P177",
+    "P78"
+   ],
+   "wo": "Basislager",
+   "wann": "Es soll gut werden, die Gruppe bricht zum Gipfel auf",
+   "auswahl": [
+    "losgehen",
+    "noch warten"
+   ],
+   "beispiel": "Drei Tage, sagt das Radio. Das muss reichen",
+   "kennung": "berg.gutes_wetter_kommt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 372,
+   "regel": [
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand geht ohne Auftrag in Richtung Gipfel los",
+   "auswahl": [
+    "aufhalten",
+    "mitgehen",
+    "ziehen lassen"
+   ],
+   "beispiel": "Sein Schlafsack ist leer, und das Seil hängt noch da",
+   "kennung": "berg.auf_eigene_faust",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 373,
+   "regel": [
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand steigt einem, der vorne geht, ohne Auftrag nach",
+   "auswahl": [
+    "warten und mitnehmen",
+    "zurückschicken",
+    "allein weiter"
+   ],
+   "beispiel": "Da kommt jemand, und er kommt schnell",
+   "kennung": "berg.hinterher",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 374,
+   "regel": [
+    "P176",
+    "P170"
+   ],
+   "wo": "Basislager",
+   "wann": "Die Hochträger gehen heute nicht",
+   "auswahl": [
+    "anderer Weg",
+    "mehr zahlen",
+    "lassen"
+   ],
+   "beispiel": "Sie sitzen auf den Lasten und trinken Tee",
+   "kennung": "berg.hochtraeger_weigern_sich",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 375,
+   "regel": [
+    "P176"
+   ],
+   "wo": "Basislager",
+   "wann": "Einer der Hochträger bleibt unten, die anderen gehen",
+   "auswahl": [],
+   "beispiel": "Einer stellt die Last wieder hin",
+   "kennung": "berg.ein_hochtraeger_bleibt",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 376,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Leiter lässt die Gruppe oben selbst entscheiden",
+   "auswahl": [],
+   "beispiel": "Ihr seid oben, ihr seht es. Macht, was ihr für richtig haltet",
+   "kennung": "berg.freie_hand",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 377,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man fragt über Funk, und der Leiter ist einverstanden",
+   "auswahl": [],
+   "beispiel": "Gut, macht das. Und meldet euch",
+   "kennung": "berg.leiter_sagt_ja",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 378,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man fragt über Funk, und der Leiter ist dagegen",
+   "auswahl": [
+    "sich fügen",
+    "trotzdem gehen"
+   ],
+   "beispiel": "Nein. Ihr kommt herunter",
+   "kennung": "berg.leiter_sagt_nein",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 379,
+   "regel": [
+    "P120"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Arzt sagt, dass jemand hinunter muss",
+   "auswahl": [
+    "darauf hören",
+    "übergehen"
+   ],
+   "beispiel": "Der muss runter, und zwar heute",
+   "kennung": "berg.arzt_rat",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 380,
+   "regel": [
+    "P78",
+    "P104",
+    "P171"
+   ],
+   "wo": "Basislager",
+   "wann": "Man hat den Berg lange mit dem Fernglas angesehen",
+   "auswahl": [],
+   "beispiel": "Nach einer Stunde hast du einen Krampf und eine Idee",
+   "kennung": "berg.fernglas",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 381,
+   "regel": [
+    "P171"
+   ],
+   "wo": "Basislager",
+   "wann": "Eine Erkundung ist zurück und weiß mehr über den Weg",
+   "auswahl": [],
+   "beispiel": "Es geht, sagen sie, bis auf ein Stück",
+   "kennung": "berg.erkundung_zurueck",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 382,
+   "regel": [
+    "P67",
+    "P98"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Lasten sind im oberen Lager",
+   "auswahl": [],
+   "beispiel": "Wieder ein Stück Berg voller Suppe",
+   "kennung": "berg.lasten_oben",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 383,
+   "regel": [
+    "P178"
+   ],
+   "wo": "Basislager",
+   "wann": "Nach einem Todesfall ist ein paar Tage Pause",
+   "auswahl": [],
+   "beispiel": "Keiner packt, keiner redet vom Weitergehen",
+   "kennung": "berg.pause_nach_tod",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 384,
+   "regel": [
+    "P178"
+   ],
+   "wo": "Basislager",
+   "wann": "Nach einem Todesfall wird jeder gefragt, ob er weitermacht",
+   "auswahl": [
+    "weitermachen",
+    "unten bleiben",
+    "heimgehen"
+   ],
+   "beispiel": "Es wird reihum gefragt, und keiner schaut auf",
+   "kennung": "berg.wer_macht_weiter",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 385,
+   "regel": [
+    "P181",
+    "P178"
+   ],
+   "wo": "Basislager",
+   "wann": "Jemand verlässt die Tour und geht heim",
+   "auswahl": [
+    "verabschieden",
+    "aufhalten"
+   ],
+   "beispiel": "Er gibt jedem die Hand, sogar dem Koch",
+   "kennung": "berg.heimgehen",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 386,
+   "regel": [
+    "P181"
+   ],
+   "wo": "Basislager",
+   "wann": "Der Leiter bricht ab",
+   "auswahl": [],
+   "beispiel": "Wir gehen heim. Ich hab lang genug gerechnet",
+   "kennung": "berg.abbruch",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 387,
+   "regel": [
+    "P181"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Lager wird abgebaut",
+   "auswahl": [],
+   "beispiel": "Ein heller Fleck im Schnee, mehr bleibt nicht",
+   "kennung": "berg.abbau",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 388,
+   "regel": [
+    "P303",
+    "P116"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man sieht andere Leute am Berg",
+   "auswahl": [],
+   "beispiel": "Vier Punkte, und sie bewegen sich",
+   "kennung": "berg.andere_gesehen",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 389,
+   "regel": [
+    "P170",
+    "P80"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man trifft eine andere Gruppe",
+   "auswahl": [
+    "reden",
+    "zusammengehen",
+    "vorbeilassen",
+    "überholen",
+    "weiter"
+   ],
+   "beispiel": "Woher, wohin, wie ist der Schnee",
+   "kennung": "berg.andere_gruppe",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 390,
+   "regel": [
+    "P167",
+    "P239"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine Gruppe kommt von oben und erzählt, wie es dort ist",
+   "auswahl": [
+    "fragen",
+    "weiter"
+   ],
+   "beispiel": "Oben ist es hart. Mehr sagen sie nicht",
+   "kennung": "berg.andere_kommen_herunter",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 391,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine andere Gruppe fragt, ob man zusammen weitergeht",
+   "auswahl": [
+    "zusammengehen",
+    "getrennt weiter"
+   ],
+   "beispiel": "Zu viert spurt es sich leichter",
+   "kennung": "berg.zusammen_frage",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 392,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Beide Gruppen gehen zusammen weiter",
+   "auswahl": [],
+   "beispiel": "Ab hier seid ihr mehr, und die Spur ist breiter",
+   "kennung": "berg.zusammengeschlossen",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 393,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jede Gruppe geht für sich",
+   "auswahl": [],
+   "beispiel": "Viel Glück, sagt ihr, und meint es sogar",
+   "kennung": "berg.getrennt_weiter",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 394,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man lässt eine schnellere Gruppe vorbei",
+   "auswahl": [],
+   "beispiel": "Sie riechen nach Seife. Unverschämt",
+   "kennung": "berg.vorbeigelassen",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 395,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht an einer langsameren Gruppe vorbei",
+   "auswahl": [],
+   "beispiel": "Du versuchst, dabei nicht zu schnaufen",
+   "kennung": "berg.ueberholt",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 396,
+   "regel": [
+    "P170",
+    "P285"
+   ],
+   "wo": "Am Berg",
+   "wann": "An einer Engstelle muss man auf eine andere Gruppe warten",
+   "auswahl": [
+    "warten",
+    "Umweg",
+    "umkehren"
+   ],
+   "beispiel": "Schlange stehen, mitten am Berg",
+   "kennung": "berg.engstelle",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 397,
+   "regel": [
+    "P180",
+    "P280"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine andere Gruppe war zuerst oben",
+   "auswahl": [
+    "weiter",
+    "anderes Ziel",
+    "heimgehen"
+   ],
+   "beispiel": "Sie winken von oben. Ausgerechnet",
+   "kennung": "berg.andere_waren_zuerst",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 398,
+   "regel": [
+    "P180"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man darf Seile, Spur oder Lager einer anderen Gruppe benutzen",
+   "auswahl": [],
+   "beispiel": "Nehmt das Seil, aber lasst es dran",
+   "kennung": "berg.teilen_erlaubt",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 399,
+   "regel": [
+    "P180"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine andere Gruppe erlaubt nicht, dass man ihre Seile oder ihr Lager benutzt",
+   "auswahl": [
+    "hinnehmen",
+    "trotzdem benutzen"
+   ],
+   "beispiel": "Das Seil ist unseres, sagen sie",
+   "kennung": "berg.teilen_abgelehnt",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 400,
+   "regel": [
+    "P239",
+    "P240"
+   ],
+   "wo": "Am Berg",
+   "wann": "Etwas ist anders, als es ausgemacht war, etwa steht das Lager woanders",
+   "auswahl": [
+    "rufen",
+    "suchen",
+    "umkehren"
+   ],
+   "beispiel": "Hier sollte ein Zelt stehen",
+   "kennung": "berg.anders_als_abgemacht",
+   "gruppe": "Andere",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 401,
+   "regel": [
+    "P170",
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand kommt nicht mehr allein hinunter",
+   "auswahl": [
+    "begleiten",
+    "tragen",
+    "Hilfe holen",
+    "dableiben"
+   ],
+   "beispiel": "Allein geht hier gar nichts mehr",
+   "kennung": "berg.braucht_hilfe",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 402,
+   "regel": [
+    "P167",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man hört Rufe oder sieht ein Notsignal",
+   "auswahl": [
+    "hingehen",
+    "rufen",
+    "Hilfe holen",
+    "weitergehen"
+   ],
+   "beispiel": "Das war kein Vogel",
+   "kennung": "berg.notruf_gehoert",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 403,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand aus einer anderen Gruppe braucht Hilfe",
+   "auswahl": [
+    "begleiten",
+    "tragen",
+    "versorgen",
+    "Hilfe holen",
+    "weitergehen"
+   ],
+   "beispiel": "Du kennst ihn nicht. Er schaut dich an",
+   "kennung": "berg.fremder_in_not",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 404,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand meldet sich, um einen Verletzten hinunterzubringen oder zu suchen",
+   "auswahl": [],
+   "beispiel": "Ich geh mit ihm runter",
+   "kennung": "berg.hilfe_angeboten",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 405,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand traut sich nicht zu helfen",
+   "auswahl": [],
+   "beispiel": "Wenn ich da runtergehe, dann liegen zwei dort",
+   "kennung": "berg.hilfe_verweigert",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 406,
+   "regel": [
+    "P72",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Einer bringt einen anderen hinunter",
+   "auswahl": [],
+   "beispiel": "Arm um die Schulter, und dann Schritt für Schritt",
+   "kennung": "berg.wird_begleitet",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 407,
+   "regel": [
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand wird getragen, gezogen oder abgelassen",
+   "auswahl": [],
+   "beispiel": "Vier Leute, zwanzig Schritte, Pause",
+   "kennung": "berg.wird_getragen",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 408,
+   "regel": [
+    "P72",
+    "P151",
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Hilfe ist gerufen",
+   "auswahl": [
+    "warten",
+    "weiter hinunter"
+   ],
+   "beispiel": "Jetzt wissen sie es unten",
+   "kennung": "berg.hilfe_gerufen",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 409,
+   "regel": [
+    "P151",
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Von außen kann oder wird niemand kommen",
+   "auswahl": [
+    "selbst hinunterbringen",
+    "warten"
+   ],
+   "beispiel": "Hier kommt keiner. Hier seid nur ihr",
+   "kennung": "berg.keine_hilfe",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 410,
+   "regel": [
+    "P151"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Hubschrauber kann bei diesem Wetter oder bei Nacht nicht fliegen",
+   "auswahl": [
+    "warten",
+    "weiter hinunter"
+   ],
+   "beispiel": "Bei dem Wetter fliegt keiner",
+   "kennung": "berg.hubschrauber_wartet",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 411,
+   "regel": [
+    "P151"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Hubschrauber kommt",
+   "auswahl": [],
+   "beispiel": "Erst hörst du ihn, und dann glaubst du ihn",
+   "kennung": "berg.hubschrauber_da",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 412,
+   "regel": [
+    "P151",
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Rettung zu Fuß ist da",
+   "auswahl": [],
+   "beispiel": "Sechs Leute, die wissen, was sie tun",
+   "kennung": "berg.rettung_da",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 413,
+   "regel": [
+    "P54",
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man konnte jemandem nicht mehr helfen",
+   "auswahl": [],
+   "beispiel": "Ihr habt alles getan. Es war nicht genug",
+   "kennung": "berg.rettung_gescheitert",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 414,
+   "regel": [
+    "P54",
+    "P72"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist in Sicherheit",
+   "auswahl": [],
+   "beispiel": "Er liegt im Warmen und schimpft über die Suppe",
+   "kennung": "berg.gerettet",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 415,
+   "regel": [
+    "P178",
+    "P176"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist überfällig",
+   "auswahl": [
+    "warten",
+    "mit dem Fernglas suchen",
+    "losgehen"
+   ],
+   "beispiel": "Er wollte um vier hier sein",
+   "kennung": "berg.vermisst",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 416,
+   "regel": [
+    "P170",
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man sucht jemanden",
+   "auswahl": [
+    "weiter suchen",
+    "umkehren"
+   ],
+   "beispiel": "Ihr ruft, und dann haltet ihr alle die Luft an",
+   "kennung": "berg.suche",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 417,
+   "regel": [
+    "P170",
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Suche hat nichts gebracht",
+   "auswahl": [
+    "weiter suchen",
+    "am Morgen weiter",
+    "aufgeben"
+   ],
+   "beispiel": "Ihr kommt zurück, und keiner fragt",
+   "kennung": "berg.suche_nichts",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 418,
+   "regel": [
+    "P178",
+    "P308"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Suche wird aufgegeben, der Gesuchte gilt als verschwunden",
+   "auswahl": [],
+   "beispiel": "Irgendwann sagt einer den Satz",
+   "kennung": "berg.suche_aufgegeben",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wen"
+   ],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 419,
+   "regel": [
+    "P170",
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Gesuchter wird lebend gefunden",
+   "auswahl": [
+    "versorgen",
+    "begleiten",
+    "tragen",
+    "Hilfe holen"
+   ],
+   "beispiel": "Da sitzt er und fragt, wo ihr bleibt",
+   "kennung": "berg.gefunden_lebend",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 420,
+   "regel": [
+    "P170",
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Gesuchter wird tot gefunden",
+   "auswahl": [
+    "begraben",
+    "hinunterbringen",
+    "liegen lassen"
+   ],
+   "beispiel": "Er sitzt da, als hätte er sich nur kurz ausgeruht",
+   "kennung": "berg.gefunden_tot",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 421,
+   "regel": [
+    "P130",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand lässt einen anderen zurück",
+   "auswahl": [],
+   "beispiel": "Du drehst dich nicht um. Das wirst du noch oft tun",
+   "kennung": "berg.zurueckgelassen",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 422,
+   "regel": [
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand bleibt bei einem Sterbenden",
+   "auswahl": [],
+   "beispiel": "Du erzählst ihm vom Sommer",
+   "kennung": "berg.bleibt_bei_ihm",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "dich",
+    "er"
+   ]
+  },
+  {
+   "nr": 423,
+   "regel": [
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein Verletzter oder Kranker hält noch durch",
+   "auswahl": [],
+   "beispiel": "Geht schon. Red weiter",
+   "kennung": "berg.haelt_durch",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 424,
+   "regel": [
+    "P192"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man kommt allein zurück, und die anderen sind schon fort",
+   "auswahl": [
+    "Reste suchen",
+    "allein losgehen",
+    "warten"
+   ],
+   "beispiel": "Der Platz ist da, nur das Lager nicht",
+   "kennung": "berg.leeres_lager",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 425,
+   "regel": [
+    "P192"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man kommt nach langem Fehlen zurück, und die anderen sind noch da",
+   "auswahl": [],
+   "beispiel": "Einem fällt die Tasse herunter",
+   "kennung": "berg.noch_jemand_da",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du"
+   ]
+  },
+  {
+   "nr": 426,
+   "regel": [
+    "P192"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand, den alle für tot hielten, kommt zurück",
+   "auswahl": [],
+   "beispiel": "Da kommt einer den Hang herunter, und den gibt es gar nicht mehr",
+   "kennung": "berg.todgeglaubter_zurueck",
+   "gruppe": "Not und Rettung",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 427,
+   "regel": [
+    "P7",
+    "P72",
+    "P178"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand ist tot",
+   "auswahl": [],
+   "beispiel": "Es wird still, und es bleibt still",
+   "kennung": "berg.tot",
+   "gruppe": "Tod",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [
+    "ursache"
+   ],
+   "person": [
+    "du",
+    "er"
+   ],
+   "unterschieden_nach": "ursache"
+  },
+  {
+   "nr": 428,
+   "regel": [
+    "P178",
+    "P308"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine ganze Seilschaft kommt nicht zurück oder stirbt zusammen",
+   "auswahl": [],
+   "beispiel": "Von denen kommt keiner mehr",
+   "kennung": "berg.seilschaft_tot",
+   "gruppe": "Tod",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 429,
+   "regel": [
+    "P178",
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man nimmt Abschied von einem Toten",
+   "auswahl": [],
+   "beispiel": "Ein paar Steine, ein Name, und keiner weiß, was man sagt",
+   "kennung": "berg.abschied",
+   "gruppe": "Tod",
+   "haeufig": false,
+   "leute": [
+    "wer",
+    "wen"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 430,
+   "regel": [
+    "P177",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Bis zum Gipfel fehlt nicht mehr viel",
+   "auswahl": [
+    "weiter",
+    "umkehren"
+   ],
+   "beispiel": "Da vorn hört der Berg auf",
+   "kennung": "berg.gipfel_nah",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 431,
+   "regel": [
+    "P170",
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man steht oben",
+   "auswahl": [
+    "gleich hinunter",
+    "kurz bleiben",
+    "länger bleiben"
+   ],
+   "beispiel": "Höher geht es nicht. Also bleibt ihr stehen",
+   "kennung": "berg.gipfel",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 432,
+   "regel": [
+    "P39",
+    "P325"
+   ],
+   "wo": "Am Berg",
+   "wann": "Jemand sagt oben etwas",
+   "auswahl": [],
+   "beispiel": "Und dafür der ganze Aufwand",
+   "kennung": "berg.gipfel_worte",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": true,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "er"
+   ]
+  },
+  {
+   "nr": 433,
+   "regel": [
+    "P316",
+    "P211"
+   ],
+   "wo": "Am Berg",
+   "wann": "Vor einem war noch nie jemand hier",
+   "auswahl": [],
+   "beispiel": "Keine Dose, kein Steinmann, nichts",
+   "kennung": "berg.erste_oben",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 434,
+   "regel": [
+    "P39",
+    "P115"
+   ],
+   "wo": "Am Berg",
+   "wann": "Oben findet man Zeichen, dass schon andere hier waren",
+   "auswahl": [],
+   "beispiel": "Ein Steinmann und ein paar Namen",
+   "kennung": "berg.andere_waren_hier",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 435,
+   "regel": [
+    "P215",
+    "P190"
+   ],
+   "wo": "Am Berg",
+   "wann": "Es ist nur der Vorgipfel, oder die Kraft reicht nicht weiter",
+   "auswahl": [
+    "weiter zum Hauptgipfel",
+    "umkehren"
+   ],
+   "beispiel": "Da hinten steht noch einer, und der ist höher",
+   "kennung": "berg.vorgipfel",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 436,
+   "regel": [
+    "P170",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht hinunter",
+   "auswahl": [
+    "abklettern",
+    "abseilen",
+    "leichterer Weg",
+    "rasten"
+   ],
+   "beispiel": "Oben sein ist die Hälfte, und zwar die leichtere",
+   "kennung": "berg.abstieg_beginnt",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 437,
+   "regel": [
+    "P167",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Abstieg zieht sich",
+   "auswahl": [
+    "weiter",
+    "rasten",
+    "biwakieren"
+   ],
+   "beispiel": "Das Tal kommt nicht näher, es tut nur so",
+   "kennung": "berg.abstieg_lang",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 438,
+   "regel": [
+    "P5",
+    "P170"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man nimmt einen anderen Weg hinunter als geplant",
+   "auswahl": [],
+   "beispiel": "Hinunter geht es woanders, und dort kennt ihr nichts",
+   "kennung": "berg.anderer_abstieg",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 439,
+   "regel": [
+    "P170",
+    "P286"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Abstieg ist nicht der, den man wollte",
+   "auswahl": [
+    "weiter",
+    "zurück hinauf",
+    "Weg suchen"
+   ],
+   "beispiel": "Hier geht es hinunter, nur nicht dorthin",
+   "kennung": "berg.falsch_abgestiegen",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 440,
+   "regel": [
+    "P323",
+    "P54"
+   ],
+   "wo": "Am Berg",
+   "wann": "Alle sind wieder am Ausgangspunkt",
+   "auswahl": [],
+   "beispiel": "Der Boden ist gerade. Das ist sehr merkwürdig",
+   "kennung": "berg.zurueck",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": true,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 441,
+   "regel": [
+    "P54",
+    "P323"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man kommt zurück, und nicht alle sind dabei",
+   "auswahl": [],
+   "beispiel": "Es sind zu wenig Leute um den Tisch",
+   "kennung": "berg.zurueck_ohne",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 442,
+   "regel": [
+    "P323"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Tour ist vorbei",
+   "auswahl": [],
+   "beispiel": "Der Berg steht noch da. Du auch",
+   "kennung": "berg.tour_zu_ende",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 443,
+   "regel": [
+    "P139",
+    "P124"
+   ],
+   "wo": "Am Berg",
+   "wann": "Hier stecken Haken von früher, die gut aussehen",
+   "auswahl": [],
+   "beispiel": "Jemand hat die Arbeit für euch gemacht",
+   "kennung": "berg.haken_stecken",
+   "gruppe": "Seil und Sturz",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 444,
+   "regel": [
+    "P39"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man kommt an eine Stelle, die in der Karte einen Namen hat",
+   "auswahl": [],
+   "beispiel": "Das ist sie also, die Weiße Spinne",
+   "kennung": "berg.markante_stelle",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": [],
+   "unterschieden_nach": "stelle"
+  },
+  {
+   "nr": 445,
+   "regel": [
+    "P323",
+    "P167"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht vom Ausgangspunkt zum Fuß des Bergs",
+   "auswahl": [],
+   "beispiel": "Der Berg wird größer, und das Reden wird weniger",
+   "kennung": "berg.zustieg",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 446,
+   "regel": [
+    "P170",
+    "P177"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man hat die leichteste Linie verfehlt und steht an einer schwereren Stelle",
+   "auswahl": [
+    "hier hinauf",
+    "zurück",
+    "Umweg suchen"
+   ],
+   "beispiel": "Hier war nie der richtige Weg",
+   "kennung": "berg.verstiegen",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 447,
+   "regel": [
+    "P316",
+    "P5"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man geht vom einen Gipfel weiter zum nächsten",
+   "auswahl": [
+    "weiter",
+    "hinunter"
+   ],
+   "beispiel": "Andere gehen jetzt hinunter",
+   "kennung": "berg.ueberschreitung",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 448,
+   "regel": [
+    "P113"
+   ],
+   "wo": "Am Berg",
+   "wann": "Der Partner wird beim Spaltensturz mit hineingerissen",
+   "auswahl": [],
+   "beispiel": "Jetzt seid ihr beide unten",
+   "kennung": "berg.beide_in_der_spalte",
+   "gruppe": "Weg",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 449,
+   "regel": [
+    "P176",
+    "P80"
+   ],
+   "wo": "Basislager",
+   "wann": "Die Vorhersage kündigt schlechtes Wetter an",
+   "auswahl": [
+    "warten",
+    "trotzdem los",
+    "umkehren"
+   ],
+   "beispiel": "Das Radio sagt es, und keiner will es gehört haben",
+   "kennung": "berg.vorhersage_schlecht",
+   "gruppe": "Wetter",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 450,
+   "regel": [
+    "P65",
+    "P121",
+    "P64"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine Verletzung oder Krankheit wird schlimmer",
+   "auswahl": [
+    "versorgen",
+    "rasten",
+    "hinunter"
+   ],
+   "beispiel": "Gestern hast du es noch wegreden können",
+   "kennung": "berg.wird_schlimmer",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 451,
+   "regel": [
+    "P121"
+   ],
+   "wo": "Am Berg",
+   "wann": "Eine alte Verletzung bricht wieder auf",
+   "auswahl": [
+    "versorgen",
+    "rasten",
+    "umkehren"
+   ],
+   "beispiel": "Das kennst du, das hattest du schon einmal",
+   "kennung": "berg.alte_verletzung",
+   "gruppe": "Körper",
+   "haeufig": false,
+   "leute": [
+    "wer"
+   ],
+   "werte": [],
+   "person": [
+    "du",
+    "er"
+   ]
+  },
+  {
+   "nr": 452,
+   "regel": [
+    "P177"
+   ],
+   "wo": "Basislager",
+   "wann": "Man macht vor dem Gipfeltag eine Uhrzeit zum Umkehren aus",
+   "auswahl": [
+    "wie vorgeschlagen",
+    "früher",
+    "später"
+   ],
+   "beispiel": "Um diese Zeit drehen wir um, egal, wo wir stehen",
+   "kennung": "berg.umkehrzeit_ausgemacht",
+   "gruppe": "Entscheidung",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "uhr"
+   ],
+   "person": []
+  },
+  {
+   "nr": 453,
+   "regel": [
+    "P169"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Hütte ist zu, nur der Winterraum ist offen",
+   "auswahl": [],
+   "beispiel": "Eine Tür ist offen, dahinter ist es kälter als draußen",
+   "kennung": "berg.winterraum",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
+  },
+  {
+   "nr": 454,
+   "regel": [
+    "P118"
+   ],
+   "wo": "Am Berg",
+   "wann": "Man legt die Zelte flach, bevor man das Lager verlässt oder ein Sturm kommt",
+   "auswahl": [],
+   "beispiel": "Flach auf den Boden, dann hat der Wind nichts zu greifen",
+   "kennung": "berg.zelte_flachgelegt",
+   "gruppe": "Lager und Nacht",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
+  },
+  {
+   "nr": 455,
+   "regel": [
+    "P69",
+    "P99"
+   ],
+   "wo": "Am Berg",
+   "wann": "Ein schlechtes Stück Fixseil ist ausgebessert",
+   "auswahl": [],
+   "beispiel": "Jetzt kann man sich wieder dranhängen, ohne zu beten",
+   "kennung": "berg.fixseil_ausgebessert",
+   "gruppe": "Funk und Leiten",
+   "haeufig": false,
+   "leute": [],
+   "werte": [],
+   "person": []
   }
  ]
 }
