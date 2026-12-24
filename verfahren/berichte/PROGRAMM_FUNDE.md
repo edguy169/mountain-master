@@ -41,3 +41,5 @@
 - **Nachformen braucht bei sehr großen Karten zu viel Speicher (Liste G, 25.12.2026, nicht geändert).** `wandform.py` und `tuerme.py` mit `profil` rechnen über die ganze Karte und brechen bei rund 600 km² auf 5 m ab. Vorschlag: nur im Ausschnitt rechnen. Umgehung: `formen`, `grat_nachformen`, `tuerme` ohne `profil`.
 
 - **Löcher in den groben Höhen, Kanada (Liste G, 25.12.2026).** An sehr steilen Bergen fehlen bis 530 m. Das frei nutzbare CDEM von NRCan hat dort Werte, Beispiel `verfahren/nacht/flicken_83_1.py`. Vorschlag: eigene Quelle `quellen/cdem.py`.
+
+- **Routen laufen über Seen (Nacht D, 25.12.2026, Karte 211.1 Monte Sarmiento).** Die Routensuche behandelt Wasserfelder als begehbar. Die Route von 1993 läuft rund 150 m über das Westende eines Sees. Vorschlag: Wasserfelder in der Wegsuche sperren oder sehr teuer machen. Karte so hochgeladen.
