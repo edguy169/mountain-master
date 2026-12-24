@@ -121,6 +121,33 @@ async def tempo_vorher(neu,ok,ordner):
             await s.miss(c,n)
             if runde==0:await s.koepfe()
 
+async def halten(neu,ok,ordner):
+    """Ein Pfeil blättert nur, solange man ihn hält, egal wie das Halten endet (RED-C, C8)."""
+    s=await neu(1600,900);g=s.g;await s.klick(css='.start .gross.haupt',nach='ziel');c=await g.context.new_cdp_session(g)
+    jahr=lambda:g.evaluate('[...document.querySelectorAll(".zeile .wert")].map(e=>+e.textContent.trim()).find(z=>z>1900)')
+    async def finger(art,p=None):await c.send('Input.dispatchTouchEvent',dict(type=art,touchPoints=[dict(x=p[0],y=p[1])] if p else []))
+    async def ort():
+        b=await g.locator('[data-merk="jahr1"]').bounding_box();return b['x']+b['width']/2,b['y']+b['height']/2
+    async def blaettern(was,anfang,ende):
+        a=await jahr();await anfang();await g.wait_for_timeout(1000);m=await jahr();await ende();await g.wait_for_timeout(250);x=await jahr();await g.wait_for_timeout(700);y=await jahr()
+        ok((m-a)%58>=3,f'{was}, gehalten blättert der Pfeil, {a} nach {m}');ok(x==y,f'{was}, danach steht er still, {x} und {y}');await g.mouse.up();await g.mouse.click(800,30);await g.wait_for_timeout(100)
+    x,y=await ort()
+    async def maus():await g.mouse.move(x,y);await g.mouse.down()
+    async def tipp():await finger('touchStart',(x,y))
+    await blaettern('Maus losgelassen',maus,lambda:g.mouse.up())
+    await blaettern('Finger weg',tipp,lambda:finger('touchEnd'))
+    await blaettern('Finger abgebrochen, etwa beim Wischen',tipp,lambda:finger('touchCancel'))
+    await blaettern('Fenster verliert den Fokus',maus,lambda:g.evaluate('window.dispatchEvent(new Event("blur"))'))
+    async def weg():await g.evaluate('Object.defineProperty(document,"hidden",{get:()=>true,configurable:true});document.dispatchEvent(new Event("visibilitychange"))')
+    await blaettern('Fenster verkleinert',maus,weg);await g.evaluate('delete document.hidden')
+    # Ein langsamer Klick direkt nach dem Schreiben geht nicht verloren, obwohl die Seite dazwischen neue Werte bekommt
+    await s.klick(css='.fuss .haupt',nach='team');await s.klick('Create new',nach='heimat');await s.klick(css='.fuss .haupt',nach='aussehen')
+    await g.locator('input').first.fill('Ludwig');b=await g.locator('.fuss .haupt').bounding_box();await g.mouse.move(b['x']+20,b['y']+20);await g.mouse.down();await g.wait_for_timeout(300);await g.mouse.up()
+    try:await g.wait_for_function('document.body.getAttribute("data-steht")==="talent"',timeout=3000);da=True
+    except Exception:da=False
+    ok(da and 'Ludwig' in await g.evaluate('document.body.innerText'),'langsamer Klick auf Weiter direkt nach dem Schreiben zählt')
+    ok(not s.fehler,'keine Fehler '+' | '.join(s.fehler[:3]))
+
 async def tempo_tour(neu,ok,ordner):
     s=await neu(1600,900);F='.fuss .haupt';M=lambda m:f'[data-merk="{m}"]'
     for runde in range(3):
@@ -168,4 +195,4 @@ async def fotos_tour(neu,ok,ordner):
             await auf_tour(s,ok,wie,lambda n:f'{n}.jpg' if not deutsch and w==1920 else f'pruefung/{n}_{"de" if deutsch else "en"}_{w}.jpg')
             ok(not s.fehler,f'{wie}, keine Fehler '+' | '.join(s.fehler[:3]));await s.g.close()
 
-ABLAUF=[('durchklicken',durchklicken),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]
+ABLAUF=[('durchklicken',durchklicken),('halten',halten),('tempo_vorher',tempo_vorher),('fotos_vorher',fotos_vorher),('tempo_tour',tempo_tour),('fotos_tour',fotos_tour)]

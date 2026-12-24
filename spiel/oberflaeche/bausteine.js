@@ -68,8 +68,9 @@
 
   var laeuft = null, blaettert = false;
   function stopp() { clearTimeout(laeuft); laeuft = null; blaettert = false; }
-  window.addEventListener('pointerup', stopp);
-  window.addEventListener('blur', stopp);
+  // Das Halten endet auch, wenn der Finger wischt, das Fenster den Fokus verliert oder verschwindet
+  ['pointerup', 'pointercancel', 'blur', 'dragend'].forEach(function (n) { window.addEventListener(n, stopp); });
+  document.addEventListener('visibilitychange', stopp);
   function halten(knopf, tun) {
     knopf.addEventListener('click', tun);
     knopf.addEventListener('pointerdown', function () {

@@ -34,7 +34,9 @@
     gedrueckt = false;
     if (wartet) setTimeout(function () { var w = wartet; wartet = null; if (w) w(); }, 0);
   }
-  ['pointerup', 'pointercancel', 'blur', 'dragend'].forEach(function (n) { window.addEventListener(n, los, true); });
+  // blur nur vom Fenster selbst. Verliert beim Drücken nur ein Textfeld den Fokus, ist die Maus noch unten
+  ['pointerup', 'pointercancel', 'dragend'].forEach(function (n) { window.addEventListener(n, los, true); });
+  window.addEventListener('blur', los);
   function angekommen(seite) {
     if (seite === darueber) { oben.hidden = false; baue(oben, seite); }
     else if (seite === gezeigt) baue(unten, seite);
