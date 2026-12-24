@@ -198,12 +198,12 @@
    "name": "Überschreitung Bionnassay bis Mont Blanc (Aufstieg über den Südgrat)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1898,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "John Percy Farrar und Daniel Maquignaz im August 1898 (camptocamp)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD (Auswahlliste eines Führers bei adventurebooks), Überschreitung mit Ostgrat, Dôme du Goûter und Bosses",
    "grad_uiaa": "Fels III, Eis 42 Grad, geschätzt",
    "wert_fels": 3,
@@ -303,14 +303,16 @@
     "https://www.thebmc.co.uk/5-of-the-best-alpine-routes-to-aspire-to",
     "https://www.adventurebooks.com/cdn/shop/files/Mountaineering.pdf",
     "https://www.gulliver.it/?p=311904",
-    "https://www.ukclimbing.com/logbook/crags/aiguille_du_bionnassay-2372/aiguille_de_bionnassay_traverse-294136"
+    "https://www.ukclimbing.com/logbook/crags/aiguille_du_bionnassay-2372/aiguille_de_bionnassay_traverse-294136",
+    "https://www.camptocamp.org/routes/181855/fr/mont-blanc-traversee-aiguille-de-bionnassay-mont-blanc-depuis-le-refuge-durier"
    ],
    "gesucht": [
     "Aiguille de Bionnassay first ascent 1865 Buxton Grove Michel Payot Jean-Pierre Cachat south ridge Goûter hut Col de Miage",
     "Aiguille de Bionnassay north-west face Tête Rousse Col de Bionnassay couloir route description AD 45 degrees height gain",
-    "Aiguille de Bionnassay south ridge Durier hut Col de Miage PD+ route description hours rock pitches snow ridge"
+    "Aiguille de Bionnassay south ridge Durier hut Col de Miage PD+ route description hours rock pitches snow ridge",
+    "Aiguille de Bionnassay Mont Blanc traversée première arête sud 1890 Güssfeldt Rey première traversée Bionnassay Mont Blanc date"
    ],
-   "offen": "Nur der Teil bis zum Gipfel der Aiguille de Bionnassay ist hier eingetragen, die Fortsetzung gehört zum Mont Blanc. Nach Wikipedia führt die Überschreitung über den Südgrat, den Ostgrat hinunter zum Col de Bionnassay, über den Westgrat des Dôme du Goûter an der Vallot-Hütte vorbei und über die Bosses zum Mont Blanc. Datum der ersten Überschreitung ist nicht gefunden, Wikipedia nennt keines. Die Ostgrat-Erstbegehung (im Abstieg) war am 13. August 1888 durch Katharine Richardson, Emile Rey und Jean-Baptiste Bich auf einer Überschreitung der Dômes de Miage.",
+   "offen": "Nur der Teil bis zum Gipfel der Aiguille de Bionnassay ist hier eingetragen, die Fortsetzung gehört zum Mont Blanc. Nach Wikipedia führt die Überschreitung über den Südgrat, den Ostgrat hinunter zum Col de Bionnassay, über den Westgrat des Dôme du Goûter an der Vallot-Hütte vorbei und über die Bosses zum Mont Blanc. Die Ostgrat-Erstbegehung (im Abstieg) war am 13. August 1888 durch Katharine Richardson, Emile Rey und Jean-Baptiste Bich auf einer Überschreitung der Dômes de Miage. Nachtrag 1963. camptocamp nennt die erste Überschreitung Aiguille de Bionnassay zum Mont Blanc im August 1898.",
    "gleich_wie": "ROUTE_AIGUILLE_DE_BIONNASSAY_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
   },
   {
