@@ -1,0 +1,2029 @@
+{
+ "ziel": "OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO",
+ "name": "Monte San Lorenzo",
+ "hoehe": 3706,
+ "lat": -47.59091,
+ "lon": -72.31085,
+ "gestein": [
+  {
+   "was": "West und Nordseite",
+   "gestein": "schlechte Felsqualität, Art nicht belegt",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198817300/South-America-Argentine-Chilean-Patagonia-San-Lorenzo-Attempt-from-Chile"
+  },
+  {
+   "was": "Südpfeiler",
+   "gestein": "stark zerklüfteter Granit",
+   "fest": "sehr brüchig",
+   "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte San Lorenzo",
+   "lat": -47.59091,
+   "lon": -72.31085,
+   "z": 3706,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Toni Rohrer",
+   "lat": -47.515,
+   "lon": -72.31,
+   "z": 1018,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+  },
+  {
+   "art": "scharte",
+   "name": "Paso del Comedor",
+   "lat": -47.552,
+   "lon": -72.325,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager am Fuß des Ostgrats",
+   "lat": -47.58782,
+   "lon": -72.28485,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südgipfel (Cumbre Buscaini)",
+   "lat": -47.61353,
+   "lon": -72.33479,
+   "z": 3385,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel",
+   "lat": -47.58464,
+   "lon": -72.32562,
+   "z": 3567,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_SAN_LORENZO_ITALIAN_ROUTE_FIRST_ASCENT_LINE",
+   "name": "De-Agostini-Route (Erstbesteigung 1943)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "erstbegeher": "Alberto Maria de Agostini, Alex Hemmi, Heriberto Schmoll",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Gletschertour, Eis bis 55°",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Campamento De Agostini",
+     "lat": -47.515,
+     "lon": -72.31,
+     "z": 1018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherzunge Richtung Paso Comedor",
+     "lat": -47.548,
+     "lon": -72.32,
+     "z": 1553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso del Comedor",
+     "lat": -47.552,
+     "lon": -72.325,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 oberhalb des Passes",
+     "lat": -47.558,
+     "lon": -72.345,
+     "z": 2272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Calluqueo-Gletscher",
+     "lat": -47.574,
+     "lon": -72.352,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Eisbruch",
+     "lat": -47.578,
+     "lon": -72.345,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro Norte",
+     "lat": -47.5805,
+     "lon": -72.333,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Nordgipfel",
+     "lat": -47.59,
+     "lon": -72.322,
+     "z": 3334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zur Gletscherzunge",
+     "von_z": 1018,
+     "bis_z": 1553,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Gletscher zum Paso del Comedor",
+     "von_z": 1553,
+     "bis_z": 1900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Anstieg über den Pass zum ersten Lager",
+     "von_z": 1900,
+     "bis_z": 2272,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Abstieg auf den Calluqueo-Gletscher",
+     "von_z": 2272,
+     "bis_z": 2225,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cerro-san-lorenzo/379726"
+    },
+    {
+     "name": "Eisbruch vom Gletscher aufwärts",
+     "von_z": 2225,
+     "bis_z": 2560,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Serakstufe am Hombro Norte, 45 bis 55°",
+     "von_z": 2560,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Weites Gipfelplateau",
+     "von_z": 3150,
+     "bis_z": 3334,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Gipfelhang mit Eispilz",
+     "von_z": 3334,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Monte San Lorenzo ruta normal De Agostini glaciar Calluqueo refugio Toni Rohrer campamentos cumbre descripción",
+    "San Lorenzo ruta De Agostini Paso del Comedor Brecha de la Cornisa glaciar Calluqueo Hombro Norte campamento cumbre hongo",
+    "Seite geöffnet https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo De Agostini route 1943",
+    "Seite geöffnet https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483 Agostini normal route",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/ De Agostini route 1971 repeat"
+   ],
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo",
+    "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483",
+    "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/",
+    "https://publications.americanalpineclub.org/articles/12198720901"
+   ],
+   "offen": "Belegt sind De Agostini, 17. Dezember 1943, die Seite Chile, Paso del Comedor, der Calluqueo-Gletscher, zwei Lager bei 2000 und 2500 m und die Serakstufe. Zwischen den Lagern geht es kurz runter auf den Gletscher. Wegpunkte am Gelände geschätzt."
+  },
+  {
+   "id": "ROUTE_MONTE_SAN_LORENZO_EAST_RIDGE",
+   "name": "Ostgrat, Sudafricana",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": "Paul Fatti, Erwin Müller, Russell Dodding, Hans Peter Bokker",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ (Fels V+, Eis)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lagune im Osten",
+     "lat": -47.585,
+     "lon": -72.255,
+     "z": 1387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß des Ostgrats",
+     "lat": -47.58782,
+     "lon": -72.28485,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": -47.58907,
+     "lon": -72.29535,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsaufschwung",
+     "lat": -47.58963,
+     "lon": -72.30008,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Ostgrat",
+     "lat": -47.58991,
+     "lon": -72.30245,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "lat": -47.59029,
+     "lon": -72.3056,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Schneepilz am Gipfelgrat",
+     "lat": -47.5906,
+     "lon": -72.30822,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Lagune",
+     "von_z": 1387,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Fels und Schnee am Gratfuß",
+     "von_z": 2000,
+     "bis_z": 2400,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    },
+    {
+     "name": "Langer Eis und Mixedgrat",
+     "von_z": 2400,
+     "bis_z": 2700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Felsaufschwung bis V+",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198720901"
+    },
+    {
+     "name": "Mixedgrat",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Verwächteter Gipfelgrat",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    },
+    {
+     "name": "Schneepilze zum höchsten Punkt",
+     "von_z": 3500,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "San Lorenzo east ridge South African first ascent 1980s Patagonia South African Ridge",
+    "Seite geöffnet https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo East Ridge 1986",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html Sudafricana",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198720901 east ridge V+",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentine-chilean-patagonia-san-lorenzo-east-ridge/ East Ridge Ferrari"
+   ],
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo",
+    "https://pataclimb.com/climbingareas/sanlorenzo.html",
+    "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483",
+    "https://publications.americanalpineclub.org/articles/12198720901"
+   ],
+   "offen": "Verlauf und Grad (TD+, Fels bis V+) belegt, 1986, rund 1500 m, erste Versuche seit 1980. Höhen und Wegpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MONTE_SAN_LORENZO_SOUTH_FACE",
+   "name": "Südwand (Versuch 2009)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Mick Fowler, Es Tressider",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Versuch",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lagune im Osten",
+     "lat": -47.585,
+     "lon": -72.255,
+     "z": 1387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": -47.62,
+     "lon": -72.32,
+     "z": 1627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr unter dem Bergschrund",
+     "lat": -47.61483,
+     "lon": -72.335,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Wandfuß",
+     "von_z": 1387,
+     "bis_z": 1627,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-09-20.pdf"
+    },
+    {
+     "name": "Schneehang in der Rinne zum Bergschrund",
+     "von_z": 1627,
+     "bis_z": 2450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-09-20.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "pataclimb Cerro San Lorenzo routes Ruta de Agostini south ridge climbing history",
+    "Buscaini Metzeltin 1986 San Lorenzo south summit south face west arête Cumbre Sur first ascent",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-09-20.pdf South Face attempt 2009",
+    "Cerro San Lorenzo south face unclimbed attempt Fowler Tressider 2009",
+    "San Lorenzo pared sur intento británico 2009 seracs",
+    "San Lorenzo east ridge South African first ascent 1980s Patagonia South African Ridge"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-09-20.pdf"
+   ],
+   "offen": "Die Südwand ist laut Bericht nie durchstiegen. Die Briten hielten sie wegen Seraks für zu gefährlich und versuchten die Rinne zwischen Pilar Sur und Südgipfel, Umkehr unter dem Bergschrund. Höhe und Lage geschätzt. Die Liste führt die Südwand als Route von 1955."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_NORDAFRICANA",
+   "name": "Nordostwand, Nordafricana (Risky Business)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2008,
+   "erstbegeher": "Oriol Baró, Jordi Corominas",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lagune im Osten",
+     "lat": -47.585,
+     "lon": -72.255,
+     "z": 1387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -47.57857,
+     "lon": -72.29256,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bruchzone und Eisrampe",
+     "lat": -47.58353,
+     "lon": -72.29991,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Rinne",
+     "lat": -47.58595,
+     "lon": -72.3035,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisfall in der Nordostwand",
+     "lat": -47.58748,
+     "lon": -72.30576,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Ostgrat",
+     "lat": -47.59029,
+     "lon": -72.3056,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepilz 100 m unter dem höchsten Punkt",
+     "lat": -47.5906,
+     "lon": -72.30822,
+     "z": 3600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 1387,
+     "bis_z": 2000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    },
+    {
+     "name": "Spalte, vier Längen und steile Schneerampe",
+     "von_z": 2000,
+     "bis_z": 2700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    },
+    {
+     "name": "Zentrale Rinne und zweiteiliger Wasserfall",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    },
+    {
+     "name": "Labyrinth aus Türmen und Rinnen",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    },
+    {
+     "name": "Zwei Längen Ostgrat bis zum Schneepilz",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/ Nord Africana",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html Nordafricana",
+    "San Lorenzo Nordafricana Baró Corominas 2008",
+    "San Lorenzo east ridge South African first ascent 1980s Patagonia South African Ridge"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/risky-business-on-san-lorenzo-a-single-push-new-route-on-patagonias-second-highest-peak/",
+    "https://pataclimb.com/climbingareas/sanlorenzo.html",
+    "https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo"
+   ],
+   "offen": "Verlauf und Grad (ED1, rund 1500 m, 1. Oktober 2008) belegt. Ende etwa 100 m unter dem höchsten Punkt. Höhen und Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_CAFE_CORTADO",
+   "name": "Nordwand, Variante Café Cortado",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Hervé Barmasse, Matteo Bernasconi, Lorenzo Lanfranchi, Giovanni Ongaro",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 80°",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": -47.572,
+     "lon": -72.3,
+     "z": 2153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eislängen unter der Rinne",
+     "lat": -47.579,
+     "lon": -72.308,
+     "z": 2528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Rinne",
+     "lat": -47.58462,
+     "lon": -72.31085,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "S-Rinne unter dem Eispilz",
+     "lat": -47.58749,
+     "lon": -72.31085,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Nordwand",
+     "lat": -47.58965,
+     "lon": -72.31085,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 2153,
+     "bis_z": 2528,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/"
+    },
+    {
+     "name": "Zwei Eislängen um 80°",
+     "von_z": 2528,
+     "bis_z": 3000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/"
+    },
+    {
+     "name": "Große Rinne",
+     "von_z": 3000,
+     "bis_z": 3200,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/"
+    },
+    {
+     "name": "Kurze schwere S-Rinne",
+     "von_z": 3200,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/"
+    },
+    {
+     "name": "Eispilz",
+     "von_z": 3500,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/ Café Cortado",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html Variante Café Cortado",
+    "San Lorenzo north face Barmasse Bernasconi Café Cortado 2006",
+    "pataclimb Cerro San Lorenzo routes Ruta de Agostini south ridge climbing history"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentina-and-chile-central-patagonia-argentina-san-lorenzo-cafe-cortado/",
+    "https://pataclimb.com/climbingareas/sanlorenzo.html",
+    "https://planetmountain.com/en/news/alpinism/san-lorenzo-new-route.html"
+   ],
+   "offen": "Verlauf belegt, 28. März 2006, etwa 10 Stunden. Unterer Teil wie die amerikanische Linie von 1987. Grad nicht genannt, Werte und Wegpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_NO_FIESTA",
+   "name": "Ostwand rechts, No Fiesta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Dejan Koren, Rok Kurinčič, Boštjan Mikuž",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der rechten Ostwand",
+     "lat": -47.59801,
+     "lon": -72.2926,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Eisfall",
+     "lat": -47.59649,
+     "lon": -72.29653,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zwischen den Seraks",
+     "lat": -47.5955,
+     "lon": -72.29907,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Serak",
+     "lat": -47.59397,
+     "lon": -72.303,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr am Ostgrat",
+     "lat": -47.592,
+     "lon": -72.3048,
+     "z": 3450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehänge bis 70°",
+     "von_z": 2000,
+     "bis_z": 2400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-san-lorenzo-new-slovenian-climbs-in-patagonia.html"
+    },
+    {
+     "name": "Mixed und fünf sehr schwere Eislängen",
+     "von_z": 2400,
+     "bis_z": 3000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-san-lorenzo-new-slovenian-climbs-in-patagonia.html"
+    },
+    {
+     "name": "Zum Ostgrat",
+     "von_z": 3000,
+     "bis_z": 3450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/cerro-san-lorenzo-new-slovenian-climbs-in-patagonia.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://www.planetmountain.com/en/news/alpinism/cerro-san-lorenzo-new-slovenian-climbs-in-patagonia.html No Fiesta",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html No Fiesta southeast face",
+    "Cerro San Lorenzo No Fiesta Koren Kurinčič Mikuž ED+",
+    "San Lorenzo east ridge South African first ascent 1980s Patagonia South African Ridge"
+   ],
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/cerro-san-lorenzo-new-slovenian-climbs-in-patagonia.html",
+    "https://pataclimb.com/climbingareas/sanlorenzo.html"
+   ],
+   "offen": "Verlauf und Grad (ED+, 1600 m, 20. und 21. November 2015) belegt, Umkehr auf etwa 3450 m am Ostgrat. Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_BUSCAINI_METZELTIN",
+   "name": "Südgipfel, Südwand und Westgrat (Buscaini-Metzeltin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "Gino Buscaini, Silvia Metzeltin Buscaini",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 80°",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher südwestlich des Südgipfels",
+     "lat": -47.6255,
+     "lon": -72.355,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand des Südgipfels",
+     "lat": -47.619,
+     "lon": -72.343,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": -47.6143,
+     "lon": -72.338,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel (Cumbre Buscaini)",
+     "lat": -47.61353,
+     "lon": -72.33479,
+     "z": 3385,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Südwand",
+     "von_z": 2300,
+     "bis_z": 2750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    },
+    {
+     "name": "Südwand bis 80°",
+     "von_z": 2750,
+     "bis_z": 3100,
+     "baustein": "Eiswand",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3100,
+     "bis_z": 3385,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213828"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Buscaini Metzeltin 1986 San Lorenzo south summit south face west arête Cumbre Sur first ascent",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html Buscaini-Metzeltin Route",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201213828 Buscaini-Metzeltin 1986"
+   ],
+   "quellen": [
+    "https://pataclimb.com/climbingareas/sanlorenzo.html",
+    "https://publications.americanalpineclub.org/articles/13201213828"
+   ],
+   "offen": "Belegt sind 1986, Südwand und Westgrat, rund 1700 m, bis 80°. Endet auf dem Südgipfel. Verlauf im Einzelnen geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_LA_MILAGROSA",
+   "name": "El Faro (Pilar Sur), La Milagrosa",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Martín Elías, François Poncet, Jérôme Sullivan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a M7 A3",
+   "grad_uiaa": "VI-",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": "M7",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fuß der Ostwand",
+     "lat": -47.649,
+     "lon": -72.341,
+     "z": 1625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schnee und Eisrampe",
+     "lat": -47.645,
+     "lon": -72.345,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsblöcke über der Rampe",
+     "lat": -47.642,
+     "lon": -72.351,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Pilar",
+     "lat": -47.64,
+     "lon": -72.355,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilar Sur, El Faro",
+     "lat": -47.63881,
+     "lon": -72.35535,
+     "z": 3152,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mixed am Wandfuß",
+     "von_z": 1625,
+     "bis_z": 2000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214925.pdf"
+    },
+    {
+     "name": "500 bis 600 m Schnee und Eisrampe",
+     "von_z": 2000,
+     "bis_z": 2650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214925.pdf"
+    },
+    {
+     "name": "80 m verschneite Blöcke, Drytooling",
+     "von_z": 2650,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 8,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214925.pdf"
+    },
+    {
+     "name": "Nordseite mit Raueis zum Pfeilerkopf",
+     "von_z": 2950,
+     "bis_z": 3152,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214925.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201214925.pdf La Milagrosa",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html El Faro La Milagrosa",
+    "San Lorenzo El Faro La Milagrosa 2018 Sullivan Elias Poncet"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214925.pdf",
+    "https://pataclimb.com/climbingareas/sanlorenzo.html"
+   ],
+   "offen": "Verlauf und Grad (1200 m, 6a M7 A3, Oktober 2018) belegt. Endet auf dem Pilar Sur, einem Nebenturm. Höhen und Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_NORDGRAT_CALVO",
+   "name": "Nordgrat (Calvo, de la Cruz)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Ramiro Calvo, Nicolás de la Cruz",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Campamento De Agostini",
+     "lat": -47.515,
+     "lon": -72.31,
+     "z": 1018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": -47.548,
+     "lon": -72.32,
+     "z": 1553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": -47.566,
+     "lon": -72.33,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro Norte",
+     "lat": -47.5805,
+     "lon": -72.333,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Nordgipfel",
+     "lat": -47.59,
+     "lon": -72.322,
+     "z": 3334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg vom Lager",
+     "von_z": 1018,
+     "bis_z": 1553,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    },
+    {
+     "name": "Nordgrat unten",
+     "von_z": 1553,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    },
+    {
+     "name": "Nordgrat oben",
+     "von_z": 2500,
+     "bis_z": 3150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 3150,
+     "bis_z": 3334,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Eispilz",
+     "von_z": 3334,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Ramiro Calvo Nicolás de la Cruz San Lorenzo arista norte primera ascensión ruta",
+    "pataclimb Cerro San Lorenzo routes Ruta de Agostini south ridge climbing history",
+    "Monte San Lorenzo ruta normal De Agostini glaciar Calluqueo refugio Toni Rohrer campamentos cumbre descripción",
+    "San Lorenzo ruta De Agostini Paso del Comedor Brecha de la Cornisa glaciar Calluqueo Hombro Norte campamento cumbre hongo",
+    "Seite geöffnet https://pataclimb.com/climbingareas/sanlorenzo.html Calvo-de la Cruz north ridge"
+   ],
+   "quellen": [
+    "https://pataclimb.com/climbingareas/sanlorenzo.html"
+   ],
+   "offen": "Nur belegt, dass es die Route gibt (Anfang der 2000er, Start am Campamento De Agostini). Jahr, Verlauf und Grad fehlen, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_SUEDGRAT",
+   "name": "Südgrat über den Südgipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht bekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lagune am Ende des Calluqueo",
+     "lat": -47.625,
+     "lon": -72.39,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisflanke zum Südgrat",
+     "lat": -47.622,
+     "lon": -72.355,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
+     "lat": -47.614,
+     "lon": -72.342,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlich um den Südgipfel",
+     "lat": -47.611,
+     "lon": -72.33,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Gipfelgrat",
+     "lat": -47.6,
+     "lon": -72.318,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscher",
+     "von_z": 1400,
+     "bis_z": 2450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Eisflanke zum Südgrat",
+     "von_z": 2450,
+     "bis_z": 3000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Querung des Südgipfels",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Grat und Eispilz",
+     "von_z": 3300,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483 south ridge",
+    "pataclimb Cerro San Lorenzo routes Ruta de Agostini south ridge climbing history",
+    "Monte San Lorenzo ruta normal De Agostini glaciar Calluqueo refugio Toni Rohrer campamentos cumbre descripción"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+   ],
+   "offen": "Nur eine kurze Erwähnung: Zugang über den Río del Salto, Eisflanke zum Südgrat, Südgipfel nach Osten umgehen. Begeher und Jahr fehlen."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (De-Agostini-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "erstbegeher": "Alberto Maria de Agostini, Alex Hemmi, Heriberto Schmoll",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Gletschertour, Eis bis 55°",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Campamento De Agostini",
+     "lat": -47.515,
+     "lon": -72.31,
+     "z": 1018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherzunge Richtung Paso Comedor",
+     "lat": -47.548,
+     "lon": -72.32,
+     "z": 1553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso del Comedor",
+     "lat": -47.552,
+     "lon": -72.325,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 oberhalb des Passes",
+     "lat": -47.558,
+     "lon": -72.345,
+     "z": 2272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Calluqueo-Gletscher",
+     "lat": -47.574,
+     "lon": -72.352,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Eisbruch",
+     "lat": -47.578,
+     "lon": -72.345,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro Norte",
+     "lat": -47.5805,
+     "lon": -72.333,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Nordgipfel",
+     "lat": -47.59,
+     "lon": -72.322,
+     "z": 3334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zur Gletscherzunge",
+     "von_z": 1018,
+     "bis_z": 1553,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Gletscher zum Paso del Comedor",
+     "von_z": 1553,
+     "bis_z": 1900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Anstieg über den Pass zum ersten Lager",
+     "von_z": 1900,
+     "bis_z": 2272,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Abstieg auf den Calluqueo-Gletscher",
+     "von_z": 2272,
+     "bis_z": 2225,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cerro-san-lorenzo/379726"
+    },
+    {
+     "name": "Eisbruch vom Gletscher aufwärts",
+     "von_z": 2225,
+     "bis_z": 2560,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Serakstufe am Hombro Norte, 45 bis 55°",
+     "von_z": 2560,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Weites Gipfelplateau",
+     "von_z": 3150,
+     "bis_z": 3334,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Gipfelhang mit Eispilz",
+     "von_z": 3334,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo normal route descent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198720901 easy route of the first ascent",
+    "San Lorenzo ruta De Agostini Paso del Comedor Brecha de la Cornisa glaciar Calluqueo Hombro Norte campamento cumbre hongo"
+   ],
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo",
+    "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483",
+    "https://publications.americanalpineclub.org/articles/12198720901"
+   ],
+   "offen": "Belegt sind De Agostini, 17. Dezember 1943, die Seite Chile, Paso del Comedor, der Calluqueo-Gletscher, zwei Lager bei 2000 und 2500 m und die Serakstufe. Zwischen den Lagern geht es kurz runter auf den Gletscher. Wegpunkte am Gelände geschätzt.",
+   "gleich_wie": "ROUTE_MONTE_SAN_LORENZO_ITALIAN_ROUTE_FIRST_ASCENT_LINE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_ABSTIEG",
+   "name": "Abstieg über die De-Agostini-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "erstbegeher": "Alberto Maria de Agostini, Alex Hemmi, Heriberto Schmoll",
+   "vor_1963": true,
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Gletschertour, Eis bis 55°",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Campamento De Agostini",
+     "lat": -47.515,
+     "lon": -72.31,
+     "z": 1018,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherzunge Richtung Paso Comedor",
+     "lat": -47.548,
+     "lon": -72.32,
+     "z": 1553,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso del Comedor",
+     "lat": -47.552,
+     "lon": -72.325,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 oberhalb des Passes",
+     "lat": -47.558,
+     "lon": -72.345,
+     "z": 2272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Calluqueo-Gletscher",
+     "lat": -47.574,
+     "lon": -72.352,
+     "z": 2225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 am Eisbruch",
+     "lat": -47.578,
+     "lon": -72.345,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hombro Norte",
+     "lat": -47.5805,
+     "lon": -72.333,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter dem Nordgipfel",
+     "lat": -47.59,
+     "lon": -72.322,
+     "z": 3334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte San Lorenzo",
+     "lat": -47.59091,
+     "lon": -72.31085,
+     "z": 3706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne zur Gletscherzunge",
+     "von_z": 1018,
+     "bis_z": 1553,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Gletscher zum Paso del Comedor",
+     "von_z": 1553,
+     "bis_z": 1900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Anstieg über den Pass zum ersten Lager",
+     "von_z": 1900,
+     "bis_z": 2272,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Abstieg auf den Calluqueo-Gletscher",
+     "von_z": 2272,
+     "bis_z": 2225,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cerro-san-lorenzo/379726"
+    },
+    {
+     "name": "Eisbruch vom Gletscher aufwärts",
+     "von_z": 2225,
+     "bis_z": 2560,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-san-lorenzo/"
+    },
+    {
+     "name": "Serakstufe am Hombro Norte, 45 bis 55°",
+     "von_z": 2560,
+     "bis_z": 3150,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Weites Gipfelplateau",
+     "von_z": 3150,
+     "bis_z": 3334,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483"
+    },
+    {
+     "name": "Gipfelhang mit Eispilz",
+     "von_z": 3334,
+     "bis_z": 3706,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/sanlorenzo.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo normal route descent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198720901 easy route of the first ascent",
+    "Monte San Lorenzo ruta normal De Agostini glaciar Calluqueo refugio Toni Rohrer campamentos cumbre descripción"
+   ],
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/37/San_Lorenzo",
+    "https://www.summitpost.org/cerro-san-lorenzo-cochrane/250483",
+    "https://publications.americanalpineclub.org/articles/12198720901"
+   ],
+   "offen": "Belegt sind De Agostini, 17. Dezember 1943, die Seite Chile, Paso del Comedor, der Calluqueo-Gletscher, zwei Lager bei 2000 und 2500 m und die Serakstufe. Zwischen den Lagern geht es kurz runter auf den Gletscher. Wegpunkte am Gelände geschätzt.",
+   "gleich_wie": "ROUTE_MONTE_SAN_LORENZO_ITALIAN_ROUTE_FIRST_ASCENT_LINE"
+  }
+ ]
+}

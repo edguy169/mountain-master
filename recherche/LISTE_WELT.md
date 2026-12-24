@@ -1452,7 +1452,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 252.1 Northern Patagonian Icefield, Monte San Lorenzo (1 Ziele, 3 Einträge)
 
-- [ ] Monte San Lorenzo (3706 m), 3, `recherche/massiv_202/OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO.json`
+- [x] Monte San Lorenzo (3706 m), 3, `recherche/massiv_202/OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO.json`
 
 ### Stück 253.1 Northern Patagonian Icefield, Monte San Valentín (1 Ziele, 3 Einträge)
 
