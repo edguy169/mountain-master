@@ -164,7 +164,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 29.1 Vercors und Chartreuse, Dent de Crolles (1 Ziele, 0 Einträge)
 
-- [ ] Dent de Crolles (2062 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Dent de Crolles.json`
+- [x] Dent de Crolles (2062 m), 0, `recherche/massiv_34/NEU_Vercors und Chartreuse_Dent de Crolles.json`
 
 ## Stück 30.1 Grajische Alpen (1 Ziele, 12 Einträge)
 

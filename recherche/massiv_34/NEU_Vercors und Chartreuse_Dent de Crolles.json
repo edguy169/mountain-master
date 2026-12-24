@@ -1,0 +1,1022 @@
+{
+ "ziel": "NEU|Vercors und Chartreuse|Dent de Crolles",
+ "name": "Dent de Crolles",
+ "hoehe": 2062,
+ "lat": 45.30833,
+ "lon": 5.85528,
+ "gestein": [
+  {
+   "was": "Kalk, teils brüchig",
+   "gestein": "Kalk",
+   "fest": "normal",
+   "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "startort",
+   "name": "Col du Coq",
+   "lat": 45.301,
+   "lon": 5.837,
+   "z": 1434,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Pas de l'Oeille)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Pas de l'Oeille",
+     "lat": 45.309,
+     "lon": 5.849,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pas de l'Oeille",
+     "lat": 45.311,
+     "lon": 5.854,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1434,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    },
+    {
+     "name": "Grashang",
+     "von_z": 1800,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    },
+    {
+     "name": "Plateau",
+     "von_z": 2010,
+     "bis_z": 2062,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.label-rando.fr/rando-dent-de-crolles/",
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "Normalweg vom Col du Coq.",
+   "gleich_wie": "MM_NEU_DENT_DE_CROLLES_PAS_DE_L_OEILLE"
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_ABSTIEG",
+   "name": "Abstieg über den Pas de l'Oeille",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Pas de l'Oeille",
+     "lat": 45.309,
+     "lon": 5.849,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pas de l'Oeille",
+     "lat": 45.311,
+     "lon": 5.854,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1434,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    },
+    {
+     "name": "Grashang",
+     "von_z": 1800,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    },
+    {
+     "name": "Plateau",
+     "von_z": 2010,
+     "bis_z": 2062,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.label-rando.fr/rando-dent-de-crolles/",
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "MM_NEU_DENT_DE_CROLLES_PAS_DE_L_OEILLE"
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_PAS_DE_L_OEILLE",
+   "name": "Über den Pas de l'Oeille",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Pas de l'Oeille",
+     "lat": 45.309,
+     "lon": 5.849,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pas de l'Oeille",
+     "lat": 45.311,
+     "lon": 5.854,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1434,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    },
+    {
+     "name": "Grashang",
+     "von_z": 1800,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    },
+    {
+     "name": "Plateau",
+     "von_z": 2010,
+     "bis_z": 2062,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.label-rando.fr/rando-dent-de-crolles/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.label-rando.fr/rando-dent-de-crolles/",
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "Normalweg vom Col du Coq."
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_VOIE_DU_JB",
+   "name": "Ostwand, Voie du JB",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Besse, Flahu und Flick",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "AD (geschätzt)",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südostwand Crolles",
+     "lat": 45.306,
+     "lon": 5.859,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte JB",
+     "lat": 45.3075,
+     "lon": 5.8572,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 1434,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Trou_du_Glaz"
+    },
+    {
+     "name": "Rinnen unten",
+     "von_z": 1650,
+     "bis_z": 1860,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Trou_du_Glaz"
+    },
+    {
+     "name": "Bänder oben",
+     "von_z": 1860,
+     "bis_z": 2062,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Trou_du_Glaz"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Trou_du_Glaz",
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Quelle nennt 1921 oder 1922."
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_NEUF_CHEMINEES",
+   "name": "Voie des Neuf Cheminées",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1926,
+   "jahr_genau": "belegt",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (geschätzt)",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südostwand Crolles",
+     "lat": 45.306,
+     "lon": 5.859,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Neuf Cheminées",
+     "lat": 45.3075,
+     "lon": 5.8564,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 1434,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+    },
+    {
+     "name": "Untere Kamine",
+     "von_z": 1650,
+     "bis_z": 1860,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+    },
+    {
+     "name": "Obere Kamine",
+     "von_z": 1860,
+     "bis_z": 2062,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-9-cheminees-0.pdf"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "Leichteste Route der Südostwand. Erstbegeher hier nicht belegt."
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_Y_DE_GAUCHE",
+   "name": "Y de Gauche",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Serge Coupé und Frau Brésard",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+ (geschätzt)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südostwand Crolles",
+     "lat": 45.306,
+     "lon": 5.859,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Y de Gauche",
+     "lat": 45.3075,
+     "lon": 5.8553999999999995,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 1434,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-y-de-gauche-0.pdf"
+    },
+    {
+     "name": "Athletische Stufen",
+     "von_z": 1650,
+     "bis_z": 1860,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-y-de-gauche-0.pdf"
+    },
+    {
+     "name": "Grasige Querungen",
+     "von_z": 1860,
+     "bis_z": 2062,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-y-de-gauche-0.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-y-de-gauche-0.pdf"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "1954. 7 Seillängen."
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_VOIE_DES_TRAVERSEES",
+   "name": "Voie des Traversées",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "S. Gluck, V. Mathias, Y. Morin und A. Pêcher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 6b+",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südostwand Crolles",
+     "lat": 45.306,
+     "lon": 5.859,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Traversées",
+     "lat": 45.3075,
+     "lon": 5.8548,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 1434,
+     "bis_z": 1650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://carnet-de-montagne.com/dent-de-crolles-voie-des-traversees/"
+    },
+    {
+     "name": "Dieder und Platten",
+     "von_z": 1650,
+     "bis_z": 1860,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://carnet-de-montagne.com/dent-de-crolles-voie-des-traversees/"
+    },
+    {
+     "name": "Lange Querungen",
+     "von_z": 1860,
+     "bis_z": 2062,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://carnet-de-montagne.com/dent-de-crolles-voie-des-traversees/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://carnet-de-montagne.com/dent-de-crolles-voie-des-traversees/",
+    "https://whympr.com/fr/route/21097-dent-de-crolles-voie-des-traversees"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "1965. 400 m."
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_PILIER_SUD",
+   "name": "Südpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 6c (A0)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pas des Terreaux",
+     "lat": 45.3045,
+     "lon": 5.849,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Aufschwung",
+     "lat": 45.306,
+     "lon": 5.854,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Terreaux",
+     "von_z": 1434,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://montagnechambery.free.fr/chambe/index_files/dent_crolles_pilier_sud.php"
+    },
+    {
+     "name": "Erster Pfeileraufschwung",
+     "von_z": 1750,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://montagnechambery.free.fr/chambe/index_files/dent_crolles_pilier_sud.php"
+    },
+    {
+     "name": "Gipfelbastion",
+     "von_z": 1900,
+     "bis_z": 2062,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://montagnechambery.free.fr/chambe/index_files/dent_crolles_pilier_sud.php"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://montagnechambery.free.fr/chambe/index_files/dent_crolles_pilier_sud.php",
+    "https://lepitonrouille.over-blog.fr/article-35665312.html"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "350 m, 9 Seillängen. Jahr unbekannt. Fels unten schlecht."
+  },
+  {
+   "id": "MM_NEU_DENT_DE_CROLLES_POUSSEZ_PAS_DERRIERE",
+   "name": "Westseite, Poussez pas derrière",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. M. und T. Peuzin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, 5b",
+   "grad_uiaa": 4,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Col du Coq",
+     "lat": 45.301,
+     "lon": 5.837,
+     "z": 1434,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Poussez pas derrière",
+     "lat": 45.308,
+     "lon": 5.851,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder der Westseite",
+     "lat": 45.3082,
+     "lon": 5.853,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dent de Crolles",
+     "lat": 45.30833,
+     "lon": 5.85528,
+     "z": 2062,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg West",
+     "von_z": 1434,
+     "bis_z": 1880,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-poussez-pas-derriere.pdf"
+    },
+    {
+     "name": "Platten",
+     "von_z": 1880,
+     "bis_z": 1970,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-poussez-pas-derriere.pdf"
+    },
+    {
+     "name": "Kamine und Überhang",
+     "von_z": 1970,
+     "bis_z": 2062,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-poussez-pas-derriere.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://who.rocq.inria.fr/Jean-Charles.Gilbert/escalades/dent-de-crolles-poussez-pas-derriere.pdf",
+    "http://sports.montagnes.free.fr/dentdecrolles.htm"
+   ],
+   "gesucht": [
+    "Mont Aiguille voies classiques escalade voie normale 1492, arête des Vires, Diables, Freychet-Gauthier, pilier sud cotation première ascension",
+    "Grand Veymont escalade voies face ouest; Vercors Gerbier voies; Grand Veymont arête, voie normale Pas de la Ville",
+    "Dent de Crolles escalade voies classiques pilier sud, voie du 3e pilier, Arc-en-ciel, première ascension cotation; voie normale Pas de l'Oeille trou du Glaz",
+    "Dent de Crolles voie des Grenoblois, Ramuz, Gousseault, Rhône-Alpes, voie des Sangles première ascension Chartreuse escalade histoire"
+   ],
+   "offen": "September 1985. 150 m."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Weitere neuere Sportrouten nicht aufgenommen."
+}
