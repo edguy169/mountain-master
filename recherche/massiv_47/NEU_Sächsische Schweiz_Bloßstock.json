@@ -1,7 +1,7 @@
 {
  "ziel": "NEU|Sächsische Schweiz|Bloßstock",
  "name": "Bloßstock",
- "hoehe": 340,
+ "hoehe": 352,
  "lat": 50.92002,
  "lon": 14.23596,
  "gestein": [
@@ -18,11 +18,11 @@
    "name": "Gipfel Bloßstock",
    "lat": 50.92002,
    "lon": 14.23596,
-   "z": 340,
+   "z": 352,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://trek.zone/en/germany/places/340672/blossstock"
+   "quelle": "https://de.wikipedia.org/wiki/Blo%C3%9Fstock"
   }
  ],
  "routen": [
@@ -37,7 +37,7 @@
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "V",
+   "grad_original": "V (KC Sebnitz nennt VI)",
    "grad_uiaa": "V",
    "wert_fels": 5,
    "wert_eis": 0,
@@ -45,14 +45,21 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Wandfuß Südseite",
-     "lat": 50.91977,
-     "lon": 14.23596,
-     "z": 292,
+     "name": "Einstieg Ostseite Kreuzturm",
+     "lat": 50.91952,
+     "lon": 14.23616,
+     "z": 285,
      "genau": "geschätzt"
     },
     {
-     "name": "Schartenkluft",
+     "name": "Nische in der Westseite",
+     "lat": 50.91972,
+     "lon": 14.23576,
+     "z": 308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bloßstockscharte",
      "lat": 50.9199,
      "lon": 14.23596,
      "z": 315,
@@ -62,47 +69,47 @@
      "name": "Gipfel Bloßstock",
      "lat": 50.92002,
      "lon": 14.23596,
-     "z": 340,
+     "z": 352,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zur Scharte",
-     "von_z": 292,
-     "bis_z": 313,
+     "name": "Kamin und Schrofen am Kreuzturm, Kluft zur Nische",
+     "von_z": 285,
+     "bis_z": 308,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
     },
     {
-     "name": "Übertritt über die Schartenkluft",
-     "von_z": 313,
+     "name": "Band um den Kreuzturm zur Scharte",
+     "von_z": 308,
      "bis_z": 315,
      "baustein": "Quergang",
-     "fels": 5,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 85,
+     "steil_grad": 20,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
     },
     {
-     "name": "Kamin zum Gipfel",
+     "name": "Übertritt und Kamin zum Gipfel",
      "von_z": 315,
-     "bis_z": 340,
+     "bis_z": 352,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -113,16 +120,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://trek.zone/en/germany/places/340672/blossstock"
+    "https://trek.zone/en/germany/places/340672/blossstock",
+    "https://kcb-sebnitz.de/blossstock/",
+    "https://de.wikipedia.org/wiki/Blo%C3%9Fstock"
    ],
-   "offen": "Belegt: über die Schartenkluft (bei der Erstbegehung mit einem Baumstamm), dann Kamin zum Gipfel. Höhen, Seite und Gipfelhöhe geschätzt.",
+   "offen": "Verlauf belegt (28.5.1899). Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
-    "Bloßstock Affensteine Wenzelweg Fehrmannweg Gipfelstürmerweg Verlauf Kletterweg"
+    "Bloßstock Affensteine Wenzelweg Fehrmannweg Gipfelstürmerweg Verlauf Kletterweg",
+    "Bloßstock Affensteine \"Wenzelweg\" Beschreibung Gipfelbuch Sandsteinklettern"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
@@ -137,23 +147,79 @@
    "wichtig": "C",
    "jahr": 1906,
    "jahr_genau": "belegt",
-   "erstbegeher": "Rudolf Fehrmann",
+   "erstbegeher": "Rudolf Fehrmann, Oliver Perry-Smith",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "unbekannt",
-   "grad_uiaa": null,
-   "wert_fels": null,
+   "grad_original": "VI",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://trek.zone/en/germany/places/340672/blossstock"
+   "wegpunkte": [
+    {
+     "name": "Bloßstockscharte",
+     "lat": 50.9199,
+     "lon": 14.23596,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss über der Scharte",
+     "lat": 50.91992,
+     "lon": 14.23596,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23592,
+     "z": 350,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Riss aus der Scharte",
+     "von_z": 315,
+     "bis_z": 330,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Kamin zum Mittelgipfel",
+     "von_z": 330,
+     "bis_z": 350,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://trek.zone/en/germany/places/340672/blossstock",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "Riss und Kamin mit einem Ring zum Mittelgipfel belegt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock Affensteine Wenzelweg Fehrmannweg Gipfelstürmerweg Verlauf Kletterweg"
    ],
@@ -162,7 +228,7 @@
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_GIPFELSTUERMERWEG",
@@ -171,23 +237,111 @@
    "wichtig": "C",
    "jahr": 1911,
    "jahr_genau": "belegt",
-   "erstbegeher": "Max Matthäus",
+   "erstbegeher": "Max Matthäus, O. Hermann, F. Gnass, W. Klammke, H. Wagner",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "unbekannt",
-   "grad_uiaa": null,
-   "wert_fels": null,
+   "grad_original": "VI",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://trek.zone/en/germany/places/340672/blossstock"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestkante",
+     "lat": 50.9202,
+     "lon": 14.23578,
+     "z": 272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang an der Nordkante",
+     "lat": 50.92014,
+     "lon": 14.23586,
+     "z": 310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23596,
+     "z": 352,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Nordwestkante mit Eisenplatten",
+     "von_z": 272,
+     "bis_z": 305,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Quergang",
+     "von_z": 305,
+     "bis_z": 310,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Riss",
+     "von_z": 310,
+     "bis_z": 328,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Hoher Kamin",
+     "von_z": 328,
+     "bis_z": 352,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://trek.zone/en/germany/places/340672/blossstock",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "Nordwestkante, Eisenplatten, Quergang, Riss und hoher Kamin belegt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock Affensteine Wenzelweg Fehrmannweg Gipfelstürmerweg Verlauf Kletterweg"
    ],
@@ -195,8 +349,7 @@
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_FEHRMANN_GEDAECHTNISWEG",
@@ -205,23 +358,79 @@
    "wichtig": "C",
    "jahr": 1950,
    "jahr_genau": "belegt",
-   "erstbegeher": "Dietrich Hasse",
+   "erstbegeher": "Dietrich Hasse, W. Schlenkrich, C. Hasse",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "VIIIb",
    "grad_uiaa": "VII",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   "wegpunkte": [
+    {
+     "name": "Bloßstockscharte",
+     "lat": 50.9199,
+     "lon": 14.23596,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand mit drei Ringen",
+     "lat": 50.91992,
+     "lon": 14.23588,
+     "z": 336,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23588,
+     "z": 350,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Wand aus der Scharte",
+     "von_z": 315,
+     "bis_z": 336,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Rinne zum Westgipfel",
+     "von_z": 336,
+     "bis_z": 350,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "Wand mit 3 Ringen und Rinne zum Westgipfel belegt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock \"Walpertrisse\" \"Fehrmann-Gedächtnisweg\" \"Schöneweg\" Nordwand Arnold Klettern Affensteine"
    ],
@@ -230,7 +439,7 @@
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
    ],
-   "ohne_linie": true
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_NORDWAND",
@@ -239,23 +448,102 @@
    "wichtig": "C",
    "jahr": 1958,
    "jahr_genau": "belegt",
-   "erstbegeher": "Herbert Richter",
+   "erstbegeher": "Herbert Richter, R. Steuer, L. Galilaer, W. Schiller",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "VIIIa",
+   "grad_original": "VIIIa (IXa)",
    "grad_uiaa": "VII-",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://trek.zone/en/germany/places/340672/blossstock"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwandmitte",
+     "lat": 50.92022,
+     "lon": 14.23596,
+     "z": 272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisenplatte in Wandmitte",
+     "lat": 50.92015,
+     "lon": 14.23596,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte am Gipfelstürmerweg",
+     "lat": 50.92009,
+     "lon": 14.23593,
+     "z": 338,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23596,
+     "z": 352,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. Die Nordwand ist über 90 m hoch.",
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand",
+     "von_z": 272,
+     "bis_z": 305,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Gerade Linie zur Platte",
+     "von_z": 305,
+     "bis_z": 338,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Platte und Ausstieg",
+     "von_z": 338,
+     "bis_z": 352,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://trek.zone/en/germany/places/340672/blossstock",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "Mitte der Nordwand, Eisenplatte, gerade zur Platte des Gipfelstürmerwegs belegt. Ringzahl geschätzt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock \"Walpertrisse\" \"Fehrmann-Gedächtnisweg\" \"Schöneweg\" Nordwand Arnold Klettern Affensteine"
    ],
@@ -263,8 +551,7 @@
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_WALPERTRISSE",
@@ -273,23 +560,95 @@
    "wichtig": "C",
    "jahr": 1958,
    "jahr_genau": "belegt",
-   "erstbegeher": "Gerhard Walpert",
+   "erstbegeher": "Gerhard Walpert, F. Eske, H. Öhme, H. Walpert, H. Henzel",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "VIIIa (VIIIb)",
    "grad_uiaa": "VII-",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostwand",
+     "lat": 50.92002,
+     "lon": 14.23618,
+     "z": 285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des hohen Risses",
+     "lat": 50.92008,
+     "lon": 14.23608,
+     "z": 322,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23596,
+     "z": 352,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Hoher Riss der Ostwand",
+     "von_z": 285,
+     "bis_z": 322,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Eisenplatte am Schöneweg",
+     "von_z": 322,
+     "bis_z": 330,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Gewundener Kamin",
+     "von_z": 330,
+     "bis_z": 352,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "Ostwand, hoher Riss zum Schöneweg, Eisenplatte, gewundener Kamin belegt. Ringzahl geschätzt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock \"Walpertrisse\" \"Fehrmann-Gedächtnisweg\" \"Schöneweg\" Nordwand Arnold Klettern Affensteine"
    ],
@@ -297,33 +656,104 @@
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_SCHOENEWEG",
-   "name": "Schöneweg mit Variante",
+   "name": "Linke Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1960,
    "jahr_genau": "belegt",
-   "erstbegeher": "Uwe Siegert",
+   "erstbegeher": "Uwe Siegert, E. Wesnik, P. Eichler",
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
    "grad_original": "VIIIa (VIIIb)",
    "grad_uiaa": "VII-",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß linke Nordwand",
+     "lat": 50.92022,
+     "lon": 14.23608,
+     "z": 272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissfolge der linken Nordwand",
+     "lat": 50.92012,
+     "lon": 14.23608,
+     "z": 315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23596,
+     "z": 352,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name, Grad und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Wand",
+     "von_z": 272,
+     "bis_z": 300,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Rissfolge zum Schöneweg",
+     "von_z": 300,
+     "bis_z": 330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Ausstieg über den Schöneweg",
+     "von_z": 330,
+     "bis_z": 352,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "Auch als Schöneweg mit Variante geführt. 12 m links der Zentralen Nordwand, Wand und Rissfolge zum Schöneweg belegt. Ringzahl geschätzt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock \"Walpertrisse\" \"Fehrmann-Gedächtnisweg\" \"Schöneweg\" Nordwand Arnold Klettern Affensteine"
    ],
@@ -331,33 +761,120 @@
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_MITTLERE_NORDWAND",
-   "name": "Mittlere Nordwand",
+   "name": "Zentrale Nordwand",
    "art": "ROUTE",
    "wichtig": "C",
    "jahr": 1977,
    "jahr_genau": "belegt",
-   "erstbegeher": "Bernd Arnold",
+   "erstbegeher": "Bernd Arnold, G. Lamm, K. Schäfer, J. Cruse, G. Ludewig",
    "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "unbekannt",
-   "grad_uiaa": null,
-   "wert_fels": null,
+   "grad_original": "IXa",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
-   "stufe": "C",
-   "quellen": [
-    "https://trek.zone/en/germany/places/340672/blossstock"
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Zentrale Nordwand",
+     "lat": 50.92022,
+     "lon": 14.23601,
+     "z": 272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang zum Schöneweg",
+     "lat": 50.92012,
+     "lon": 14.23602,
+     "z": 328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bloßstock",
+     "lat": 50.92002,
+     "lon": 14.23596,
+     "z": 352,
+     "genau": "geschätzt"
+    }
    ],
-   "offen": "Nur Name und Erstbegehung belegt, kein Verlauf gefunden, deshalb ohne Linie. ",
+   "abschnitte": [
+    {
+     "name": "Rippe",
+     "von_z": 272,
+     "bis_z": 295,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Riss",
+     "von_z": 295,
+     "bis_z": 322,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Quergang zum Schöneweg",
+     "von_z": 322,
+     "bis_z": 328,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 328,
+     "bis_z": 352,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://trek.zone/en/germany/places/340672/blossstock",
+    "https://kcb-sebnitz.de/blossstock/"
+   ],
+   "offen": "In der Liste vorher Mittlere Nordwand. Rippe, Riss und Quergang belegt. Ringzahl geschätzt. Linie geschätzt, Lage und Höhen nicht belegt. ",
    "gesucht": [
     "Bloßstock \"Walpertrisse\" \"Fehrmann-Gedächtnisweg\" \"Schöneweg\" Nordwand Arnold Klettern Affensteine"
    ],
@@ -365,8 +882,7 @@
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_BLOSSSTOCK_LEICHTESTER_WEG",
@@ -379,7 +895,7 @@
    "vor_1963": true,
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "V",
+   "grad_original": "V (KC Sebnitz nennt VI)",
    "grad_uiaa": "V",
    "wert_fels": 5,
    "wert_eis": 0,
@@ -387,14 +903,21 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Wandfuß Südseite",
-     "lat": 50.91977,
-     "lon": 14.23596,
-     "z": 292,
+     "name": "Einstieg Ostseite Kreuzturm",
+     "lat": 50.91952,
+     "lon": 14.23616,
+     "z": 285,
      "genau": "geschätzt"
     },
     {
-     "name": "Schartenkluft",
+     "name": "Nische in der Westseite",
+     "lat": 50.91972,
+     "lon": 14.23576,
+     "z": 308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bloßstockscharte",
      "lat": 50.9199,
      "lon": 14.23596,
      "z": 315,
@@ -404,47 +927,47 @@
      "name": "Gipfel Bloßstock",
      "lat": 50.92002,
      "lon": 14.23596,
-     "z": 340,
+     "z": 352,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zur Scharte",
-     "von_z": 292,
-     "bis_z": 313,
+     "name": "Kamin und Schrofen am Kreuzturm, Kluft zur Nische",
+     "von_z": 285,
+     "bis_z": 308,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
     },
     {
-     "name": "Übertritt über die Schartenkluft",
-     "von_z": 313,
+     "name": "Band um den Kreuzturm zur Scharte",
+     "von_z": 308,
      "bis_z": 315,
      "baustein": "Quergang",
-     "fels": 5,
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 85,
+     "steil_grad": 20,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
     },
     {
-     "name": "Kamin zum Gipfel",
+     "name": "Übertritt und Kamin zum Gipfel",
      "von_z": 315,
-     "bis_z": 340,
+     "bis_z": 352,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -455,16 +978,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": null
+     "quelle": "https://kcb-sebnitz.de/blossstock/"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://trek.zone/en/germany/places/340672/blossstock"
+    "https://trek.zone/en/germany/places/340672/blossstock",
+    "https://kcb-sebnitz.de/blossstock/",
+    "https://de.wikipedia.org/wiki/Blo%C3%9Fstock"
    ],
    "offen": "Annahme, dass der Wenzelweg der leichteste ist, keine Quelle sagt das.",
    "gesucht": [
-    "Bloßstock Affensteine Wenzelweg Fehrmannweg Gipfelstürmerweg Verlauf Kletterweg"
+    "Bloßstock Affensteine Wenzelweg Fehrmannweg Gipfelstürmerweg Verlauf Kletterweg",
+    "Bloßstock Affensteine \"Wenzelweg\" Beschreibung Gipfelbuch Sandsteinklettern"
    ],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
@@ -492,32 +1018,32 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Wandfuß Abseilseite",
+     "name": "Bloßstockscharte Abseilseite",
      "lat": 50.92002,
      "lon": 14.23631,
-     "z": 292,
+     "z": 315,
      "genau": "geschätzt"
     },
     {
      "name": "Zwischenabsatz beim Abseilen",
      "lat": 50.92002,
      "lon": 14.23614,
-     "z": 316,
+     "z": 333,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Bloßstock",
      "lat": 50.92002,
      "lon": 14.23596,
-     "z": 340,
+     "z": 352,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Untere Abseilstrecke",
-     "von_z": 292,
-     "bis_z": 316,
+     "von_z": 315,
+     "bis_z": 333,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -530,12 +1056,12 @@
      "alle_tage": null,
      "quelle": null,
      "abseilen": true,
-     "hoehe_m": 24
+     "hoehe_m": 18
     },
     {
      "name": "Obere Abseilstrecke",
-     "von_z": 316,
-     "bis_z": 340,
+     "von_z": 333,
+     "bis_z": 352,
      "baustein": "Steile Wand",
      "fels": 0,
      "eis": 0,
@@ -548,7 +1074,7 @@
      "alle_tage": null,
      "quelle": null,
      "abseilen": true,
-     "hoehe_m": 24
+     "hoehe_m": 19
     }
    ],
    "stufe": "C",
