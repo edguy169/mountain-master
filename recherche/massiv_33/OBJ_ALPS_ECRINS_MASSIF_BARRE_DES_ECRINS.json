@@ -1,0 +1,1973 @@
+{
+ "ziel": "OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS",
+ "name": "Barre des Écrins",
+ "hoehe": 4102,
+ "lat": 44.92216,
+ "lon": 6.35955,
+ "gestein": [
+  {
+   "was": "Gneis, Granit und Migmatit, in der Südwand oft brüchig",
+   "gestein": "Gneis",
+   "fest": "brüchig",
+   "quelle": "https://www.camptocamp.org/routes/53824/fr/barre-des-ecrins-pilier-s"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refuge des Écrins",
+   "lat": 44.9375,
+   "lon": 6.364,
+   "z": 3170,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+  },
+  {
+   "art": "biwak",
+   "name": "Balmes de François Blanc",
+   "lat": 44.914,
+   "lon": 6.39,
+   "z": 2445,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://whympr.com/fr/route/22791-barre-des-ecrins-voie-gamma"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_NORMAL_NORTH_SLOPE_WEST_RIDGE",
+   "name": "Normalweg über Nordhang und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3b",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Blanc unter der Nordwand",
+     "lat": 44.929,
+     "lon": 6.36,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Lory",
+     "lat": 44.9233,
+     "lon": 6.356,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    },
+    {
+     "name": "Nordhang unter Séracs",
+     "von_z": 3450,
+     "bis_z": 3974,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3974,
+     "bis_z": 4102,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/",
+    "https://en.wikipedia.org/wiki/Barre_des_%C3%89crins"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Heutiger Normalweg."
+  },
+  {
+   "id": "MM_NEU_BARRE_DES_ECRINS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordhang und Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3b",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Blanc unter der Nordwand",
+     "lat": 44.929,
+     "lon": 6.36,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Lory",
+     "lat": 44.9233,
+     "lon": 6.356,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    },
+    {
+     "name": "Nordhang unter Séracs",
+     "von_z": 3450,
+     "bis_z": 3974,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3974,
+     "bis_z": 4102,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/",
+    "https://en.wikipedia.org/wiki/Barre_des_%C3%89crins"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Wie der Normalweg.",
+   "gleich_wie": "ROUTE_BARRE_DES_ECRINS_NORMAL_NORTH_SLOPE_WEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_BARRE_DES_ECRINS_ABSTIEG",
+   "name": "Abstieg über Westgrat und Nordhang",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 3b",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Blanc unter der Nordwand",
+     "lat": 44.929,
+     "lon": 6.36,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche Lory",
+     "lat": 44.9233,
+     "lon": 6.356,
+     "z": 3974,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    },
+    {
+     "name": "Nordhang unter Séracs",
+     "von_z": 3450,
+     "bis_z": 3974,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 3974,
+     "bis_z": 4102,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/",
+    "https://en.wikipedia.org/wiki/Barre_des_%C3%89crins"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_BARRE_DES_ECRINS_NORMAL_NORTH_SLOPE_WEST_RIDGE"
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864",
+   "name": "Whymper Couloir und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward Whymper, A. W. Moore und Horace Walker mit Michel Croz und Christian Almer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Whymper Couloirs",
+     "lat": 44.9245,
+     "lon": 6.3615,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat am Couloirausstieg",
+     "lat": 44.9223,
+     "lon": 6.3615,
+     "z": 3980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Blanc bis unter die Wand",
+     "von_z": 3170,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    },
+    {
+     "name": "Whymper Couloir",
+     "von_z": 3750,
+     "bis_z": 3980,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Barre_des_%C3%89crins"
+    },
+    {
+     "name": "Ausgesetzter Ostgrat",
+     "von_z": 3980,
+     "bis_z": 4102,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Barre_des_%C3%89crins",
+    "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/",
+    "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "25. Juni 1864, erste Besteigung des Berges."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_COOLIDGE_DIRECT_1870",
+   "name": "Couloir Coolidge, direkte Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1870,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge mit Führern",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, 50 bis 55 Grad",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge des Écrins",
+     "lat": 44.9375,
+     "lon": 6.364,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Nordwand",
+     "lat": 44.9245,
+     "lon": 6.3595,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Gipfelgrat",
+     "lat": 44.9226,
+     "lon": 6.3595,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Blanc",
+     "von_z": 3170,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    },
+    {
+     "name": "Steile Nordwand",
+     "von_z": 3750,
+     "bis_z": 4060,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 53,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4060,
+     "bis_z": 4102,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes",
+    "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/",
+    "https://en.wikipedia.org/wiki/Barre_des_%C3%89crins"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Juli 1870, mit 500 gehackten Stufen."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_PETITE_TRAVERSEE_E_W",
+   "name": "Kleine Überschreitung von der Brèche des Écrins",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1881,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt mit Alexander Burgener",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+, 3b, M2",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier des Barres",
+     "lat": 44.929,
+     "lon": 6.376,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche des Écrins",
+     "lat": 44.9238,
+     "lon": 6.3665,
+     "z": 3661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter",
+     "lat": 44.9225,
+     "lon": 6.362,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Brèche",
+     "von_z": 3000,
+     "bis_z": 3661,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 3661,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4000,
+     "bis_z": 4102,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "18. Juni 1881. Richtung Ost nach West."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_BARRE_NOIRE_COULOIR_EAST_RIDGE",
+   "name": "Barre Noire Couloir und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Glacier Noir am Couloirfuss",
+     "lat": 44.919,
+     "lon": 6.37,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche des Écrins",
+     "lat": 44.9238,
+     "lon": 6.3665,
+     "z": 3661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter",
+     "lat": 44.9225,
+     "lon": 6.362,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Barre Noire Couloir",
+     "von_z": 3300,
+     "bis_z": 3661,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 53,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/740751"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 3661,
+     "bis_z": 4000,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4000,
+     "bis_z": 4102,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Barre-des-Ecrins-4102m-Couloir-de-Barre-Noire-et-traversee-des-aretes",
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://summitpost.org/mountain/740751"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Jahr aus der Liste. 300 m Eis, 50 bis 60 Grad."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_SOUTH_RIDGE_DUHAMEL_GASPARD_1880",
+   "name": "Südgrat, Traversée über die Südseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Henri Duhamel mit Pierre Gaspard Vater und Sohn",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD, 4b",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge Temple Écrins",
+     "lat": 44.922,
+     "lon": 6.328,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Avalanches",
+     "lat": 44.915,
+     "lon": 6.361,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat unter dem Pic Lory",
+     "lat": 44.9195,
+     "lon": 6.357,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Col des Avalanches",
+     "von_z": 2410,
+     "bis_z": 3499,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+    },
+    {
+     "name": "Grat mit Fixseilen",
+     "von_z": 3499,
+     "bis_z": 3900,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3900,
+     "bis_z": 4102,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614",
+    "https://www.alpes-isere.com/sit/les-ecrins-versant-nord-ouest-762054/"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Einige Stellen mit Fixseilen."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_ARETE_ROUGE_1926",
+   "name": "Arête Rouge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1926,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Toumayeff und Jean Vernet",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+, 4c",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Arête Rouge",
+     "lat": 44.9175,
+     "lon": 6.36255,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Arête Rouge",
+     "lat": 44.92,
+     "lon": 6.36135,
+     "z": 3451,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 2800,
+     "bis_z": 3451,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Oberer roter Grat",
+     "von_z": 3451,
+     "bis_z": 4102,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614",
+    "https://www.benjaminvedrines.com/post/solo-int%C3%A9grale-face-sud-barre-des-%C3%A9crins-4102"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "1100 bis 1200 m. Eine Quelle nennt 1921."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_DIAGONALE_FRENDO_HERAUD_1941",
+   "name": "Diagonale mit direktem Ausstieg (Frendo und Héraud)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1941,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Édouard Frendo und P. Héraud",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, 5b",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Diagonale mit direktem Ausstieg (Frendo und Héraud)",
+     "lat": 44.9175,
+     "lon": 6.3645499999999995,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Diagonale mit direktem Ausstieg (Frendo und Héraud)",
+     "lat": 44.92,
+     "lon": 6.36255,
+     "z": 3426,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 2750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Sockelsporn",
+     "von_z": 2750,
+     "bis_z": 3426,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Schräge Bänder und Ausstieg",
+     "von_z": 3426,
+     "bis_z": 4102,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/",
+    "https://www.benjaminvedrines.com/post/solo-int%C3%A9grale-face-sud-barre-des-%C3%A9crins-4102"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "August 1941. 1500 m mit Sockelsporn."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_SOUTH_PILLAR_FRANCO_1944",
+   "name": "Südpfeiler (Jean und Jeanne Franco)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean und Jeanne Franco",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "TD, 5c, A0",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südpfeiler (Jean und Jeanne Franco)",
+     "lat": 44.9175,
+     "lon": 6.36055,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südpfeiler (Jean und Jeanne Franco)",
+     "lat": 44.92,
+     "lon": 6.36015,
+     "z": 3451,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/53824/fr/barre-des-ecrins-pilier-s"
+    },
+    {
+     "name": "Unterer Pfeiler mit Verschneidungen",
+     "von_z": 2800,
+     "bis_z": 3451,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/53824/fr/barre-des-ecrins-pilier-s"
+    },
+    {
+     "name": "Bastion und Tête Rouge",
+     "von_z": 3451,
+     "bis_z": 4102,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/53824/fr/barre-des-ecrins-pilier-s"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.camptocamp.org/routes/53824/fr/barre-des-ecrins-pilier-s",
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "15. August 1944. 1250 bis 1300 m."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_GAMMA_1992",
+   "name": "Voie Gamma",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Michele Frigerio, Eugenio Manni, Riccardo Milani und Manuele Panzeri",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 6b+",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Voie Gamma",
+     "lat": 44.9175,
+     "lon": 6.36175,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Voie Gamma",
+     "lat": 44.92,
+     "lon": 6.360869999999999,
+     "z": 3421,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 2740,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/22791-barre-des-ecrins-voie-gamma"
+    },
+    {
+     "name": "Wasserstreifen und Platten",
+     "von_z": 2740,
+     "bis_z": 3421,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/22791-barre-des-ecrins-voie-gamma"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3421,
+     "bis_z": 4102,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/22791-barre-des-ecrins-voie-gamma"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://whympr.com/fr/route/22791-barre-des-ecrins-voie-gamma",
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://www.planetmountain.com/en/news/alpinism/winter-ascent-directe-gamma-barre-des-ecrins-antoine-bouqueret-charles-dubouloz.html"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "1100 m, Einstieg unter schwarzem Überhang bei 2740 m."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_GABARROU_MARSIGNY_1980",
+   "name": "Goulotte Gabarrou und Marsigny",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1980,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Patrick Gabarrou und Marsigny",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (geschätzt)",
+   "grad_uiaa": 5,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Avalanches",
+     "lat": 44.915,
+     "lon": 6.361,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Goulottenfuss",
+     "lat": 44.919,
+     "lon": 6.3585,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Südgrat",
+     "lat": 44.9208,
+     "lon": 6.3585,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir zum Col des Avalanches",
+     "von_z": 2445,
+     "bis_z": 3499,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/7426-barre-des-ecrins-goulotte-gabarrou-marsigny"
+    },
+    {
+     "name": "Zustieg in der Nebenrinne",
+     "von_z": 3499,
+     "bis_z": 3560,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/7426-barre-des-ecrins-goulotte-gabarrou-marsigny"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 3560,
+     "bis_z": 3950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3950,
+     "bis_z": 4102,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/7426-barre-des-ecrins-goulotte-gabarrou-marsigny"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://whympr.com/fr/route/7426-barre-des-ecrins-goulotte-gabarrou-marsigny",
+    "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Nur Name und Jahr belegt. Grad geschätzt."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_COUP_DE_BARRE_2012",
+   "name": "Coup de Barre, j'Écrins le pire",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Max Bonniot, Mat Détrie und Pierre Labbre",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 6b, M6+",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col des Avalanches",
+     "lat": 44.915,
+     "lon": 6.361,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Coup de Barre",
+     "lat": 44.9192,
+     "lon": 6.3592,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Coup de Barre",
+     "lat": 44.9205,
+     "lon": 6.3593,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Couloir zum Col des Avalanches",
+     "von_z": 2445,
+     "bis_z": 3499,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/7426-barre-des-ecrins-goulotte-gabarrou-marsigny"
+    },
+    {
+     "name": "Kurzer Quergang",
+     "von_z": 3499,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/7426-barre-des-ecrins-goulotte-gabarrou-marsigny"
+    },
+    {
+     "name": "Mixedrinnen",
+     "von_z": 3500,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3800,
+     "bis_z": 4102,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins",
+    "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "700 m."
+  },
+  {
+   "id": "ROUTE_BARRE_DES_ECRINS_REYNIER_1893_ATTEMPT_LINE",
+   "name": "Voie Reynier (grosse Diagonale)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1893,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Auguste Reynier mit Maximin Gaspard und Joseph Turc",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Reynier",
+     "lat": 44.9175,
+     "lon": 6.3645,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosse Diagonale",
+     "lat": 44.9195,
+     "lon": 6.362,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Diagonale",
+     "lat": 44.921,
+     "lon": 6.362,
+     "z": 3850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Bänder in der Südostwand",
+     "von_z": 2900,
+     "bis_z": 3450,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Obere Bänder",
+     "von_z": 3450,
+     "bis_z": 3850,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/",
+    "https://www.larousse.fr/encyclopedie/mont/barre_des_%C3%89crins/117614"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Erreicht nach einer Quelle den Gipfel nicht. Verlauf geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_BARRE_DES_ECRINS_OR_EN_BARRE",
+   "name": "L'Or en Barre",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Nicolas Jean, Benjamin Védrines und Julien Cruvellier de Luze",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg L'Or en Barre",
+     "lat": 44.9175,
+     "lon": 6.361249999999999,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte L'Or en Barre",
+     "lat": 44.92,
+     "lon": 6.360569999999999,
+     "z": 3501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 2900,
+     "bis_z": 3501,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3501,
+     "bis_z": 4102,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/",
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "Nur Name und Grad belegt. Januar 2023, 1000 m, rechts vom Südpfeiler."
+  },
+  {
+   "id": "MM_NEU_BARRE_DES_ECRINS_LA_BARRETASSE",
+   "name": "La Barretasse",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Victor Garcin, Nicolas Jean und Baptiste Obino",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 6b+, WI5, M5, A1",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Balmes de François Blanc",
+     "lat": 44.914,
+     "lon": 6.39,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg La Barretasse",
+     "lat": 44.9175,
+     "lon": 6.363549999999999,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte La Barretasse",
+     "lat": 44.92,
+     "lon": 6.361949999999999,
+     "z": 3551,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Barre des Écrins",
+     "lat": 44.92216,
+     "lon": 6.35955,
+     "z": 4102,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glacier Noir zum Einstieg",
+     "von_z": 2445,
+     "bis_z": 3000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Eis und Mixed",
+     "von_z": 3000,
+     "bis_z": 3551,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    },
+    {
+     "name": "Ausstieg über Rampe",
+     "von_z": 3551,
+     "bis_z": 4102,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinemag.fr/ouverture-face-sud-barre-des-ecrins-victor-garcin-nicolas-jean-baptiste-obino/",
+    "https://www.camptocamp.org/waypoints/38591/fr/barre-des-ecrins"
+   ],
+   "gesucht": [
+    "Barre des Écrins face sud voies pilier sud Franco Gabarrou-Marsigny Diagonale Reynier arête sud Gamma Coup de barre cotation hauteur",
+    "Barre des Écrins voie normale Dôme de Neige arête ouest PD; couloir Coolidge direct 1870; couloir Whymper 1864; petite traversée; couloir de Barre Noire",
+    "Barre des Écrins Pilier Sud Franco 1944; Gabarrou Marsigny 1980; Gamma 1992; Coup de Barre 2012; Arête Rouge 1926; Diagonale Frendo 1941; Reynier 1893",
+    "Barre des Écrins voie Diagonale Frendo Héraud 1941; petite traversée 1881; couloir de Barre Noire 1949; arête sud Duhamel 1880 traversée versant sud"
+   ],
+   "offen": "30. November und 1. Dezember 2024, 900 m."
+  }
+ ],
+ "bemerkung_orte": "Lage der Einstiege geschätzt.",
+ "bemerkung_fehlend": "Weitere Varianten der Südostwand (Vernet 1932, Cambon und Francou 1971, Direkte) nicht einzeln aufgenommen."
+}
