@@ -55,10 +55,10 @@
    "name": "Nordwestgrat (Normalweg) von der Cabane de Moiry",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1873,
+   "erstbegeher": "Th. Bornand und Élie Peter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "AD-, III (SummitPost), PD+ (Wikipedia)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -191,26 +191,29 @@
     "https://cavac.at/cavacopedia/Grand%20Cornier",
     "https://summitpost.org/grand-cornier/climbers-log/150266",
     "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/GrandCornier-Hochtour.723.pdf",
-    "https://www.refuges.info/point/1947/refuge-garde/cabane-de-Moiry/en/geo:46.0907,7.59549"
+    "https://www.refuges.info/point/1947/refuge-garde/cabane-de-Moiry/en/geo:46.0907,7.59549",
+    "https://wikiwand.com/fr/Grand_Cornier"
    ],
-   "offen": "Nordwestgrat (Normalweg) von der Cabane de Moiry (SummitPost: AD-, UIAA III, G 6 in der 10., G 7 in der 12. Auflage des Führers, der Autor hält G 7 für zu hoch; 50-m-Seil, einzelne Haken; Vorgipfel 3843 m nach etwa 3 h von der Hütte, vom Vorgipfel etwa 1 h ohne Sicherung oder rund 3 h mit Sicherung; Wikipedia: leichteste Route PD+, Aufstiegshütten Mountet und Moiry). Die Erstbesteigung am 16. Juni 1865 durch Edward Whymper, Christian Almer, Michel Croz und F. Biner ging nach dem Wikipedia-Spiegel (cavac) über den Ostgrat; wer den Nordwestgrat zuerst begangen hat, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1865 mit anderem Namen). Die Höhen von Gletschereinstieg (2950 m), oberem Gletscher (3500 m und 3700 m) sind geschätzt, ebenso alle Lagen. Cabane de Moiry 2825 m, Lage 46.0907 / 7.59549 (refuges.info, Luftbild). Mountain-forecast und Bergwelten nennen 3961 m, hier gilt 3962 m (Massivliste, Wikipedia). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordwestgrat (Normalweg) von der Cabane de Moiry (SummitPost: AD-, UIAA III, G 6 in der 10., G 7 in der 12. Auflage des Führers, der Autor hält G 7 für zu hoch; 50-m-Seil, einzelne Haken; Vorgipfel 3843 m nach etwa 3 h von der Hütte, vom Vorgipfel etwa 1 h ohne Sicherung oder rund 3 h mit Sicherung; Wikipedia: leichteste Route PD+, Aufstiegshütten Mountet und Moiry). Die Höhen von Gletschereinstieg (2950 m), oberem Gletscher (3500 m und 3700 m) sind geschätzt, ebenso alle Lagen. Cabane de Moiry 2825 m, Lage 46.0907 / 7.59549 (refuges.info, Luftbild). Mountain-forecast und Bergwelten nennen 3961 m, hier gilt 3962 m (Massivliste, Wikipedia). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Die Erstbesteigung 1865 ging über den Ostgrat. Den Nordwestgrat begingen zuerst Th. Bornand und Élie Peter 1873.",
    "gesucht": [
     "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
     "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
     "Abruf https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
-    "Abruf https://en.wikipedia.org/wiki/Grand_Cornier"
+    "Abruf https://en.wikipedia.org/wiki/Grand_Cornier",
+    "Grand Cornier first ascent 1865 Whymper route arête nord-ouest arête sud-ouest Col de la Dent Blanche première ascension"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_GRAND_CORNIER_SOUTHWEST_RIDGE",
    "name": "Südwestgrat vom Biwak am Col de la Dent Blanche",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1879,
+   "erstbegeher": "Alfred Barran und Frederick Corbett mit Joseph Langen und Johann Petrus",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "ZS (SummitPost), G 7 (Waeber)",
    "grad_uiaa": "IV",
    "wert_fels": 4,
@@ -303,16 +306,19 @@
     "https://summitpost.org/sunrise-on-grand-cornier-sw/34061/c-34061",
     "https://www.bergwelten.com/t/b/35348",
     "https://www.summitpost.org/route/156990/nw-ridge-normal-route.html",
-    "https://summitpost.org/grand-cornier/climbers-log/150266"
+    "https://summitpost.org/grand-cornier/climbers-log/150266",
+    "https://wikiwand.com/fr/Grand_Cornier"
    ],
-   "offen": "Südwestgrat vom Biwak am Col de la Dent Blanche 3540 m (SummitPost: ZS oder S, hauptsächlich Fels, guter Fels, G 7 laut SummitPost-Routenseite des Nordwestgrats; ein Kommentar auf der Routenseite nennt TD+ ohne Beleg; Bergwelten: bis P. 3733 ist der Grat leicht, dann luftig mit ausgesetzter Ecke unter einem blockigen Turm, Abstieg über den Nordwestgrat). Der Grat steigt, nach der Beschreibung der Routenseite, hinter P. 3733 über einen Turm, von dem man 3 bis 4 m über eine Verschneidung auf der Mountet-Seite abklettert; diese kleine Gegenstufe ist im Profil nicht gesetzt. Begeher und Jahr stehen nirgends (die Platzhalterliste nennt 1905 mit anderem Namen). Fels IV ist aus der Angabe ZS abgeleitet, nicht belegt. Das Biwak (3540 m) hat keine gelesene Koordinate, seine Lage am Col de la Dent Blanche ist geschätzt, die Lage von Rippe und P. 3733 ebenso. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Südwestgrat vom Biwak am Col de la Dent Blanche 3540 m (SummitPost: ZS oder S, hauptsächlich Fels, guter Fels, G 7 laut SummitPost-Routenseite des Nordwestgrats; ein Kommentar auf der Routenseite nennt TD+ ohne Beleg; Bergwelten: bis P. 3733 ist der Grat leicht, dann luftig mit ausgesetzter Ecke unter einem blockigen Turm, Abstieg über den Nordwestgrat). Der Grat steigt, nach der Beschreibung der Routenseite, hinter P. 3733 über einen Turm, von dem man 3 bis 4 m über eine Verschneidung auf der Mountet-Seite abklettert; diese kleine Gegenstufe ist im Profil nicht gesetzt. Fels IV ist aus der Angabe ZS abgeleitet, nicht belegt. Das Biwak (3540 m) hat keine gelesene Koordinate, seine Lage am Col de la Dent Blanche ist geschätzt, die Lage von Rippe und P. 3733 ebenso. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. Erste Begehung des Südwestgrats 1879.",
    "gesucht": [
     "Grand Cornier 3962 voie normale arête nord-ouest Mountet première 1865 arête sud-ouest Gänsefuss",
     "Grand Cornier south-west ridge Dent Blanche bivouac Col de la Dent Blanche route grade east ridge Gänsefuss summitpost",
     "Abruf https://www.summitpost.org/route/156438/south-ridge.html",
-    "Abruf https://www.bergwelten.com/t/b/35348"
+    "Abruf https://www.bergwelten.com/t/b/35348",
+    "Grand Cornier first ascent 1865 Whymper route arête nord-ouest arête sud-ouest Col de la Dent Blanche première ascension"
    ],
-   "vor_1963": null
+   "vor_1963": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "ROUTE_GRAND_CORNIER_EAST_RIDGE_G_NSEFUSS",
