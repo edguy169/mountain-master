@@ -2628,6 +2628,13 @@
   "3": "Only that one rise. You have said that before, but this time it is true.",
   "4": {"hoehe_ab": 7000, "text": "You see the top. Between you and it lie a hundred breaths, or a thousand."}
  },
+ "berg.route_zu_ende": {
+  "1": "This is where the climb ends. The wall goes on without you.",
+  "2": "You clip into the last anchor and look up. There is more rock up there, and today it is none of your business.",
+  "3": "No summit, no view from the top, just an anchor in the middle of a wall. This is what you came for.",
+  "4": "It is {uhr}, and the route is done. Somebody pats the rock, as you would pat a horse.",
+  "5": "The last hold, the last anchor, the end of the line. Now you only have to get down again."
+ },
  "berg.gipfel": {
   "1": "{ort}. There is no higher. So you stop.",
   "2": "You are on the top. You had imagined it bigger, and you had imagined not being this tired.",

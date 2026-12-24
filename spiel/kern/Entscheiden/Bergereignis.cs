@@ -305,6 +305,7 @@ public static class Bergereignisse
         // Gipfel
         new("berg.gipfel_nah", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Es fehlt nicht mehr viel"),
         new("berg.gipfel", Ereignisgruppe.Gipfel, true, Keine, new[] { "ort", "uhr" }, "Sie stehen oben"),
+        new("berg.route_zu_ende", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort", "uhr" }, "Die Route ist mitten in der Wand zu Ende, einen Gipfel gibt es nicht (P340)"),
         new("berg.erste_oben", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Vor ihnen war noch nie jemand hier"),
         new("berg.vorgipfel", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Es ist nur der Vorgipfel, oder die Kraft reicht nicht weiter"),
         new("berg.abstieg_beginnt", Ereignisgruppe.Gipfel, true, Keine, new[] { "ort", "uhr" }, "Sie gehen hinunter"),

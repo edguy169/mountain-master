@@ -26,6 +26,10 @@ public sealed partial class Bergtour
     public Spielerfrage? Frage { get; private set; }
     /// <summary>Sucht einen Umweg um das Stück vor ihnen (S4.3), null wenn es keinen gibt. Gefragt wird erst, wenn sich jemand mit keiner anderen Möglichkeit wohlfühlt. Gibt die ganze Linie samt dem Teil, der schon hinter ihnen liegt, und die Stelle, vor der sie darauf stehen.</summary>
     public Func<Berggruppe, (Weg Weg, int Stelle)?>? Umweg { get; set; }
+    /// <summary>Hört eine Route an diesem Feld mitten in der Wand auf (P340)? Ohne Angabe nie.</summary>
+    public Func<int, bool>? InDerWand { get; set; }
+    /// <summary>Trägt die geplante Linie ein, wenn sie auf keiner Karte steht, und gibt ihre Kennung.</summary>
+    public Func<Weg, string?>? Eintragen { get; set; }
     /// <summary>Ausrüstung im Einsatz und in der Nacht nutzt sich ab (P139). Den Würfel dafür hat der Kern.</summary>
     public Action<Geher, IReadOnlyList<Geher>, Stueck>? Nutzt { get; set; }
     public Action<Geher, Unterkunft, DateOnly>? NutztNachts { get; set; }
@@ -49,6 +53,12 @@ public sealed partial class Bergtour
     /// <summary>Eine Gruppe geht los. Vorher wird die ganze Strecke einmal durchgerechnet, danach nur noch nachgesehen.</summary>
     public void Beginne(Berggruppe g)
     {
+        if (!g.NurHin && !g.NurHinunter)
+        {
+            // Was geplant war, steht ab jetzt fest. Umplanen am Berg ändert daran nichts, sonst wäre jede Umkehr eine neue Route (P340)
+            Verlauf.Ziellinie ??= g.Auf.Route?.Id ?? (Eintragen is null ? g.Auf.Stellen[0].Linie : Eintragen(g.Auf));
+            if (InDerWand?.Invoke(g.Auf.Stellen[^1].FeldBis) == true) g.Ab = g.Auf.Abgeseilt();
+        }
         g.Nr = Gruppen.Count; g.Weg = g.Auf; g.GesehenUm = g.Beginn; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(g.Beginn.Hour < 6 ? -2 : -1); Gruppen.Add(g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g);
@@ -172,11 +182,11 @@ public sealed partial class Bergtour
         }
         g.ObenUm = g.Jetzt; int ort = -1; foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "gipfel") ort = o;
         if (ort >= 0) Verlauf.Gipfel.Add(new Gipfelgang(ort, feld, tag, uhr, leute.Select(l => l.Nummer).ToArray(), g.Fuehrer?.Nummer));
-        Melde(g, "berg.gipfel", null, new object[] { OrtAn(feld), Uhr(g) });
+        bool wand = g.SeiltAb; Melde(g, wand ? "berg.route_zu_ende" : "berg.gipfel", null, new object[] { OrtAn(feld), Uhr(g) });
         foreach (var l in leute) Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.ZielGeschafft, g.Jetzt, _w, (int)l.Ziel);
         // Bleiben kostet nur Zeit, sie gehen gleich hinunter (P170)
         g.Abwaerts = true; g.Weg = g.Ab; g.Stelle = 0; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel; g.GefragtAn = -1;
-        Melde(g, "berg.abstieg_beginnt", null, new object[] { OrtAn(feld), Uhr(g) });
+        if (wand) Melde(g, "berg.abseilen"); else Melde(g, "berg.abstieg_beginnt", null, new object[] { OrtAn(feld), Uhr(g) });
     }
 
     // ---- Umkehrzeit (P177) ------------------------------------------------------------------------------------------------------------------------

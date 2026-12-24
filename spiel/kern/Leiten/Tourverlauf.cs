@@ -103,9 +103,9 @@ public sealed class Tourverlauf
     public bool FreiGeplant { get; init; }
     /// <summary>Hat eine Expedition diese Tour ausgerichtet? Dann hat sie immer einen Leiter, auch zu zweit (P189).</summary>
     public bool Expedition { get; init; }
-    /// <summary>Ziel laut Plan: Gipfel als Nummer in Orte und die Kennung von Route oder Linie, je null wenn egal.</summary>
+    /// <summary>Ziel laut Plan: Gipfel als Nummer in Orte und die Kennung von Route oder Linie, je null wenn egal. Die Linie trägt die Tour beim Losgehen ein, danach ändert sie niemand mehr (P340).</summary>
     public int? Zielgipfel { get; init; }
-    public string? Ziellinie { get; init; }
+    public string? Ziellinie { get; set; }
 
     public List<Tourteilnehmer> Teilnehmer { get; } = new();
     public List<Tourstueck> Stuecke { get; } = new();

@@ -8423,6 +8423,25 @@
    "person": []
   },
   {
+   "nr": 456,
+   "regel": [
+    "P340"
+   ],
+   "wo": "Am Berg",
+   "wann": "Die Route ist mitten in der Wand zu Ende, einen Gipfel gibt es nicht",
+   "auswahl": [],
+   "beispiel": "Weiter hinauf geht es ein andermal. Jetzt wird abgeseilt",
+   "kennung": "berg.route_zu_ende",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort",
+    "uhr"
+   ],
+   "person": []
+  },
+  {
    "nr": 432,
    "regel": [
     "P39",

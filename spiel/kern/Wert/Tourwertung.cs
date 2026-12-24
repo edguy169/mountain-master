@@ -102,19 +102,18 @@ public sealed class Tourwertung
     }
 
     /// <summary>
-    /// Die eigene Linie aus dem Plan, die ohne Gipfel aufhört (P340). Es muss dort zu Ende sein, wo es vor dem Losgehen geplant war, und in der Wand muss man dort abseilen können. Wer nur ein Stück einer bekannten Route klettert, hat nichts Neues gemacht.
+    /// Die Linie aus dem Plan, die ohne Gipfel aufhört (P340). Es muss dort zu Ende sein, wo es vor dem Losgehen geplant war, und in der Wand muss man dort abseilen können. Wer nur ein Stück einer bekannten Route klettert, hat nichts Neues gemacht.
     /// </summary>
     private Ankunft? Geplant(Tourverlauf v, Tourstueck[] auf, HashSet<int> felder)
     {
-        if (v.Ziellinie is not { } id || _linie(id) is not { Route: null } l || !felder.Contains(l.Ziel)) return null;
-        if (Neuheit.Neu(Neuheit.Zaehlt(_g, l.Felder), felder) >= _l.NeuAb) return null;
-        if (Ende(l.Ziel) == Linienende.InDerWand && !KannAbseilen(l.Ziel, auf.Any(s => s.Bohrhaken + s.BohrhakenAmStand > 0 && s.Felder.Contains(l.Ziel)))) return null;
+        if (v.Ziellinie is not { } id || (_g.Route(id) is { Felder.Length: > 1 } karte ? Linie.Aus(karte) : _linie(id)) is not { } l || !felder.Contains(l.Ziel)) return null;
+        if (l.Route is not null && Ende(l.Ziel) != Linienende.InDerWand) return null;             // was bis oben geht, zählt wie immer
+        if (l.Route is null && Ende(l.Ziel) == Linienende.InDerWand && !KannAbseilen(l.Ziel, auf.Any(s => s.Bohrhaken + s.BohrhakenAmStand > 0 && s.Felder.Contains(l.Ziel)))) return null;
         var s = auf.Last(x => x.Felder.Contains(l.Ziel)); var (tag, uhr) = Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden); double um = v.Seit(tag, uhr);
-        var kette = Kette(auf.Where(x => Zeit(v, x) < um));
-        var w = Weg(kette, id, -1);
-        if (!w.Neu && Buch.AnRoute(w.Id).Begangen == 0 || !w.Neu && _g.Route(w.Id) is not null) return null;
-        int ort = v.Zielgipfel ?? (ZielDerWand(_g.Wand[l.Ziel] - 1) is { } ziel ? _gipfelNachId.GetValueOrDefault(ziel, -1) : -1);
-        return ort < 0 ? null : new Ankunft(um, tag, -1, ort, s.Leute, null);
+        int ort = v.Zielgipfel ?? ((l.Route?.Ziel ?? ZielDerWand(_g.Wand[l.Ziel] - 1)) is { } ziel ? _gipfelNachId.GetValueOrDefault(ziel, -1) : -1); if (ort < 0) return null;
+        // Wie er dorthin kam, ist egal, auch mit einem Umweg. Neu muss sein, was er wirklich geklettert ist
+        var z = new Ankunft(um, tag, -1, ort, s.Leute, null); var kette = Kette(auf.Where(x => Zeit(v, x) < um)); var w = Weg(kette, LinieVon(auf, z, kette), -1);
+        return !w.Neu && (Buch.AnRoute(w.Id).Begangen == 0 || _g.Route(w.Id) is not null) ? null : z;
     }
 
     private readonly Dictionary<int, Linienende> _ende = new();

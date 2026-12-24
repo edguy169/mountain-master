@@ -66,6 +66,17 @@ public static class Ort
         return ziel;
     }
 
+    /// <summary>Ein Hauptordner mit genau einer Karte aus dem Kartenprojekt, damit ein ganzer Kern dort spielen kann. Danach <see cref="Aufraeumen"/>.</summary>
+    public static string MitKarte(string ordner)
+    {
+        string karte = Karte(ordner) ?? throw new PruefungFaelltAus($"die Karte {ordner} liegt nur in mountain-master-maps und ist hier nicht da"), w = Wurzel(), ziel = Path.Combine(Path.GetTempPath(), "mm_test_" + Guid.NewGuid().ToString("N")[..10]);
+        void Kopiere(string von, string nach) { Directory.CreateDirectory(nach); foreach (string f in Directory.GetFiles(von)) File.Copy(f, Path.Combine(nach, Path.GetFileName(f))); foreach (string d in Directory.GetDirectories(von)) if (Path.GetFileName(d) != "bilder") Kopiere(d, Path.Combine(nach, Path.GetFileName(d))); }
+        Directory.CreateDirectory(Path.Combine(ziel, "daten")); foreach (string f in Directory.GetFiles(Path.Combine(w, "daten"), "*.json")) File.Copy(f, Path.Combine(ziel, "daten", Path.GetFileName(f)));
+        Kopiere(karte, Path.Combine(ziel, "massive", ordner)); Kopiere(Path.Combine(w, "spiel", "texte"), Path.Combine(ziel, "spiel", "texte"));
+        using var ix = System.Text.Json.JsonDocument.Parse(File.ReadAllText(Path.Combine(karte, "..", "index.json"))); File.WriteAllText(Path.Combine(ziel, "massive", "index.json"), "[" + string.Join(",", ix.RootElement.EnumerateArray().Where(e => e.GetProperty("ordner").GetString() == ordner).Select(e => e.GetRawText())) + "]");
+        return ziel;
+    }
+
     public static void Aufraeumen(string ordner)
     {
         try { Directory.Delete(ordner, true); } catch (IOException) { }

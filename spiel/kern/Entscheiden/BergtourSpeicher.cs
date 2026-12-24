@@ -40,6 +40,7 @@ public sealed partial class Bergtour
         };
     }
 
+    private const string Abseilen = "abseilen";       // statt eines Wegs hinunter: auf der eigenen Linie abgeseilt (P340)
     // Eine Route aus der Karte steht nur mit ihrer Kennung da, eine eigene Linie mit ihren Feldern
     private static JsonNode Speichern(Weg w) => w.Route is { } r ? JsonValue.Create(r.Id) : new JsonObject { ["linie"] = w.Stellen[0].Linie, ["felder"] = Feld(w.Stellen.SelectMany(s => s.Glieder).Select(x => x.Feld)) };
     private Weg LadeWeg(JsonNode n, bool ab) => n is JsonObject o ? Weg.Ueber(_g, Nummern(o["felder"]), _u.Regeln, _welt.Jahr.Steht, o["linie"]?.GetValue<string>())
@@ -54,7 +55,7 @@ public sealed partial class Bergtour
         var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() };
         var o = new JsonObject
         {
-            ["leute"] = new JsonArray(g.Leute.Select(l => (JsonNode?)Speichern(l)).ToArray()), ["art"] = (int)g.Art, ["auf"] = Speichern(g.Auf), ["ab"] = Speichern(g.Ab), ["weg"] = Array.FindIndex(wege, w => ReferenceEquals(w, g.Weg)), ["stelle"] = g.Stelle, ["jetzt"] = g.Jetzt, ["beginn"] = g.Beginn, ["technik"] = (int)g.Technik, ["stand"] = (int)g.Stand,
+            ["leute"] = new JsonArray(g.Leute.Select(l => (JsonNode?)Speichern(l)).ToArray()), ["art"] = (int)g.Art, ["auf"] = Speichern(g.Auf), ["ab"] = g.SeiltAb ? JsonValue.Create(Abseilen) : Speichern(g.Ab), ["weg"] = Array.FindIndex(wege, w => ReferenceEquals(w, g.Weg)), ["stelle"] = g.Stelle, ["jetzt"] = g.Jetzt, ["beginn"] = g.Beginn, ["technik"] = (int)g.Technik, ["stand"] = (int)g.Stand,
             ["merker"] = Feld(new[] { g.Abwaerts, g.Umgekehrt, g.Zelt, g.Frei, g.Neuland, g.Nachziehen, g.Auftrag, g.NeuEntscheiden || offen is not null, g.UmkehrGefragt, g.Kletterten, g.KartenNeu, g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen, g.Gipfeltag, g.NurHin, g.NurHinunter, g.Funk }), ["zahlen"] = Feld(new[] { (int)(offen ?? g.Anlass), (int)g.LetztesWetter, g.LetzterKoerper, g.GefragtAn, g.TagFertig.DayNumber, g.Warten, g.Zusammengebrochen, g.OhneFortschritt - (offen is null ? 0 : 1), g.NachtFuer }), ["haken"] = g.Haken,
             ["dunkel_gefragt"] = g.DunkelGefragt, ["gut"] = g.Gut, ["nacht"] = Feld(g.NachtBringt), ["plan"] = new JsonArray(Speichern(g.PlanAuf!), Speichern(g.PlanAb!), Speichern(g.PlanZurueck!)),
             ["schlafplatz"] = new JsonArray(wege.Select(w => (JsonNode?)string.Concat(Enumerable.Range(0, w.Stellen.Count).Select(i => g.Schlafplatz.TryGetValue((w, i), out bool ja) ? ja ? '1' : '0' : '-'))).ToArray()),
@@ -72,7 +73,7 @@ public sealed partial class Bergtour
         foreach (var x in o["gruppen"]!.AsArray())
         {
             var m = x!["merker"]!.AsArray().Select(y => y!.GetValue<bool>()).ToArray(); var z = Nummern(x["zahlen"]);
-            var g = new Berggruppe { Auf = t.LadeWeg(x["auf"]!, false), Ab = t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16], Funk = m.Length > 17 && m[17] };
+            var auf = t.LadeWeg(x["auf"]!, false); var g = new Berggruppe { Auf = auf, Ab = x["ab"] is JsonValue ab && ab.TryGetValue(out string? wie) && wie == Abseilen ? auf.Abgeseilt() : t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16], Funk = m.Length > 17 && m[17] };
             g.Nr = t.Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => t.LadeMitglied(y!.AsObject(), geher, alle))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
             var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
             (g.Abwaerts, g.Umgekehrt, g.NeuEntscheiden, g.UmkehrGefragt, g.Kletterten, g.KartenNeu) = (m[0], m[1], m[7], m[8], m[9], m[10]); (g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen) = (m[11], m[12], m[13]); g.Anlass = (Lagenart)z[0]; g.LetztesWetter = (Bergwetter)z[1]; (g.LetzterKoerper, g.GefragtAn, g.TagFertig, g.Warten, g.Zusammengebrochen, g.OhneFortschritt, g.NachtFuer) = (z[2], z[3], DateOnly.FromDayNumber(z[4]), z[5], z[6], z[7], z[8]);

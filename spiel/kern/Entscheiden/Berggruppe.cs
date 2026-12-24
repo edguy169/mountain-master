@@ -45,8 +45,9 @@ public sealed class Berggruppe
     public Person? Leiter { get; init; }
 
     public required Weg Auf { get; set; }
-    /// <summary>Der geplante Abstieg vom Ziel.</summary>
-    public required Weg Ab { get; init; }
+    /// <summary>Der geplante Abstieg vom Ziel. Hört der Aufstieg mitten in der Wand auf, setzt ihn die Tour beim Losgehen selbst: Dann wird auf derselben Linie abgeseilt (P340).</summary>
+    public required Weg Ab { get; set; }
+    internal bool SeiltAb => ReferenceEquals(Ab, Auf.Abgeseilt());
     /// <summary>Der Weg, auf dem sie gerade sind, und die Stelle, vor der sie stehen.</summary>
     public Weg Weg { get; internal set; } = null!;
     public int Stelle { get; internal set; }
