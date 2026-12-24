@@ -1,0 +1,3564 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU",
+ "name": "Picu Urriellu",
+ "hoehe": 2519,
+ "lat": 43.1997,
+ "lon": -4.8178,
+ "gestein": [
+  {
+   "was": "ganzer Turm",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refugio Vega de Urriellu",
+   "lat": 43.2031,
+   "lon": -4.8199,
+   "z": 1953,
+   "genau": "geschätzt",
+   "baujahr": 1954,
+   "lager": null,
+   "quelle": "https://multilargo.com/via/via-leiva"
+  },
+  {
+   "art": "markant",
+   "name": "Tiros de la Torca",
+   "lat": 43.19935,
+   "lon": -4.81835,
+   "z": 2290,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://bulnesland.blogspot.com/2008/01/leiva-1979.html"
+  },
+  {
+   "art": "markant",
+   "name": "Loch der Cepeda",
+   "lat": 43.19958,
+   "lon": -4.8176,
+   "z": 2445,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Picu Urriellu",
+   "lat": 43.1997,
+   "lon": -4.8178,
+   "z": 2519,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PICU_URRIELLU_PIDAL_CAINEJO",
+   "name": "Vía Pidal-Cainejo (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "erstbegeher": "Pedro Pidal und Gregorio Pérez «el Cainejo», 5. August 1904",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V (IV+ obligatorisch)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom Ypsilon der Ostwand",
+     "lat": 43.2002,
+     "lon": -4.817,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische an der Llambrialina",
+     "lat": 43.20028,
+     "lon": -4.8174,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter",
+     "lat": 43.20035,
+     "lon": -4.8182,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine mit den Bäuchen",
+     "lat": 43.20015,
+     "lon": -4.81805,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosse Terrasse",
+     "lat": 43.1999,
+     "lon": -4.818,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waagrechte Quergänge zur Nische",
+     "von_z": 2170,
+     "bis_z": 2210,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    },
+    {
+     "name": "Schräg hinauf zur Nordwestschulter",
+     "von_z": 2210,
+     "bis_z": 2260,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+    },
+    {
+     "name": "Kamine und die Panza de burra",
+     "von_z": 2260,
+     "bis_z": 2360,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    },
+    {
+     "name": "Kamine und Rinne nach oben",
+     "von_z": 2360,
+     "bis_z": 2430,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    },
+    {
+     "name": "Kletterei im dritten Grad zum Gipfel",
+     "von_z": 2430,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara sur vía Pidal-Cainejo 1904 vía Víctor 1928 Directa de los Martínez 1944 reseña largos",
+    "Naranjo de Bulnes cara norte espolón noroeste Régil 1955 vía Carlos Rey 1953 vía Teo 1958 apertura reseña",
+    "Urriellu Pidal-Cainejo y Paso Horizontal largos recorrido descripción croquis"
+   ],
+   "quellen": [
+    "https://www.komandokroketa.org/Urriellu/Urriellu.html",
+    "https://blogbrandsmountain.com/via-pidal-cainejo/",
+    "https://blogbrandsmountain.com/via-pidal-cainejo/",
+    "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+   ],
+   "offen": "Länge je nach Quelle 400 bis 600 m. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_ESPOLON_NOROESTE_REGIL",
+   "name": "Espolón Noroeste, Vía Hermanos Régil",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Andrés und José María Régil, 14. Juli 1955",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V (nach Quelle einzelne Stellen V)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Nordwestsporn von der Vega",
+     "lat": 43.20085,
+     "lon": -4.8188,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter",
+     "lat": 43.20035,
+     "lon": -4.8182,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine mit den Bäuchen",
+     "lat": 43.20015,
+     "lon": -4.81805,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosse Terrasse",
+     "lat": 43.1999,
+     "lon": -4.818,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordwestsporn ohne die Canal de la Celada",
+     "von_z": 2030,
+     "bis_z": 2260,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2007/11/quinta-apertura-1936-francisco-gonzalez.html"
+    },
+    {
+     "name": "Kamine der Pidal-Route",
+     "von_z": 2260,
+     "bis_z": 2360,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    },
+    {
+     "name": "Kamine nach oben",
+     "von_z": 2360,
+     "bis_z": 2430,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2430,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Naranjo de Bulnes cara norte espolón noroeste Régil 1955 vía Carlos Rey 1953 vía Teo 1958 apertura reseña",
+    "Naranjo de Bulnes 1953 Alfonso Martínez Carlos Rey Paco Pérez espolón noroeste apertura vía",
+    "Naranjo de Bulnes vía Hermanos Régil 1955 espolón noroeste itinerario desde la Vega"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2007/11/quinta-apertura-1936-francisco-gonzalez.html",
+    "https://cuarzofeldespatoymica.blogspot.com/2008/07/un-paso-de-gigantes.html",
+    "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+   ],
+   "offen": "Francisco González soll den Weg 1936 allein weitgehend vorweggenommen haben (BulnesLand, dort als Vermutung). Grad nur aus dieser Erzählung. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_VIA_CARLOS_REY",
+   "name": "Vía Carlos Rey (Nordwestsporn vom tiefsten Punkt)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1953,
+   "erstbegeher": "Alfonso Martínez, Carlos Rey (Carletto Ré) und Francisco Pérez, 1953",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Tiefster Punkt des Nordwestsporns",
+     "lat": 43.20125,
+     "lon": -4.81845,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Régil-Route",
+     "lat": 43.2006,
+     "lon": -4.8185,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter",
+     "lat": 43.20035,
+     "lon": -4.8182,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosse Terrasse",
+     "lat": 43.1999,
+     "lon": -4.818,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sporn",
+     "von_z": 1990,
+     "bis_z": 2150,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2007/11/quinta-apertura-1936-francisco-gonzalez.html"
+    },
+    {
+     "name": "Hinauf zur Schulter",
+     "von_z": 2150,
+     "bis_z": 2260,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2007/11/quinta-apertura-1936-francisco-gonzalez.html"
+    },
+    {
+     "name": "Kamine der Pidal-Route",
+     "von_z": 2260,
+     "bis_z": 2430,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2430,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blogbrandsmountain.com/via-pidal-cainejo/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Naranjo de Bulnes cara norte espolón noroeste Régil 1955 vía Carlos Rey 1953 vía Teo 1958 apertura reseña",
+    "Naranjo de Bulnes 1953 Alfonso Martínez Carlos Rey Paco Pérez espolón noroeste apertura vía",
+    "Naranjo de Bulnes vía Carlos Rey y vía Teógenes recorrido historia apertura",
+    "Urriellu vía Carlos Rey 1953 y Martínez-Somoano cara este reseña",
+    "Naranjo de Bulnes 1953 Carlos Rey Alfonso Martínez Paco Pérez nueva vía espolón noroeste historia Picu"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2007/11/quinta-apertura-1936-francisco-gonzalez.html",
+    "https://www.cantabrialiberal.com/p/la-oeste-del-naranjo-de-bulnes-un-infierno-en-invierno,267796.html",
+    "https://cuarzofeldespatoymica.blogspot.com/2008/07/un-paso-de-gigantes.html"
+   ],
+   "offen": "Grad nicht gefunden, hier angenommen. Eine Quelle nennt Nordostwand, zwei den Nordwestsporn. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_DIRECTA_DE_LOS_MART_NEZ",
+   "name": "Directa de los Martínez (Südwand, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "erstbegeher": "Alfonso und Juan Tomás Martínez, 13. August 1944",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V- (IV obligatorisch)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand Mitte",
+     "lat": 43.19915,
+     "lon": -4.81778,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand an der Nische",
+     "lat": 43.1992,
+     "lon": -4.81779,
+     "z": 2318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canalizos",
+     "lat": 43.19932,
+     "lon": -4.8178,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge über glatten Fels zur Nische",
+     "von_z": 2300,
+     "bis_z": 2318,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    },
+    {
+     "name": "Querung und Verschneidungen",
+     "von_z": 2318,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    },
+    {
+     "name": "Wasserrillen zum Amphitheater",
+     "von_z": 2400,
+     "bis_z": 2450,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    },
+    {
+     "name": "Amphitheater und Grat",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara sur vía Pidal-Cainejo 1904 vía Víctor 1928 Directa de los Martínez 1944 reseña largos",
+    "Urriellu Pájaro Loco y Directa de los Martínez reseña largo a largo",
+    "Naranjo de Bulnes Directa Martínez y Murciana 78 historia de la apertura recorrido"
+   ],
+   "quellen": [
+    "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+    "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+    "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+   ],
+   "offen": "Eine Quelle nennt weitere Teilnehmer der Seilschaft. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_PASO_HORIZONTAL_VICTOR_ROUTE",
+   "name": "Vía del Paso Horizontal (Südwand rechts)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1928,
+   "erstbegeher": "Manuel Martínez Campillo, allein, 8. August 1928",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "V-",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am rechten Rand der Südwand",
+     "lat": 43.19918,
+     "lon": -4.81745,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diedro-Kamin",
+     "lat": 43.19925,
+     "lon": -4.81752,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechte Querung nach links",
+     "lat": 43.19933,
+     "lon": -4.81772,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung und Kamin",
+     "von_z": 2270,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://enlavertical.blogspot.com/2017/09/el-paso-horizontal-en-el-urriello.html"
+    },
+    {
+     "name": "Weiter zur Querung",
+     "von_z": 2350,
+     "bis_z": 2385,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://msalvads.blogspot.com/2015/09/por-el-paso-horizontal-250m-v-al.html"
+    },
+    {
+     "name": "Langer Quergang und gemeinsame Ausstiegslängen mit der Víctor",
+     "von_z": 2385,
+     "bis_z": 2450,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://enlavertical.blogspot.com/2017/09/el-paso-horizontal-en-el-urriello.html"
+    },
+    {
+     "name": "Amphitheater und Grat",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara sur vía Pidal-Cainejo 1904 vía Víctor 1928 Directa de los Martínez 1944 reseña largos",
+    "Urriellu cara sur vía Víctor 1924 Paso Horizontal 1928 reseña por dónde discurre anfiteatro grado",
+    "Urriellu Pidal-Cainejo y Paso Horizontal largos recorrido descripción croquis"
+   ],
+   "quellen": [
+    "http://enlavertical.blogspot.com/2017/09/el-paso-horizontal-en-el-urriello.html",
+    "http://msalvads.blogspot.com/2015/09/por-el-paso-horizontal-250m-v-al.html",
+    "https://www.thecrag.com/es/escalar/spain/naranjo-de-bulnes/area/2204353353"
+   ],
+   "offen": "Der Listeneintrag fasst zwei Wege zusammen. Hier steht der Paso Horizontal von 1928, die Vía Víctor von 1924 ist ein eigener Eintrag. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU_VIA_VICTOR",
+   "name": "Vía Víctor (Südwand links)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1924,
+   "erstbegeher": "Víctor Martínez, 19. August 1924",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV+ (eine Stelle V)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand links",
+     "lat": 43.19912,
+     "lon": -4.81805,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand",
+     "lat": 43.19922,
+     "lon": -4.81795,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch zum Amphitheater",
+     "lat": 43.19935,
+     "lon": -4.81785,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Teil der Wand",
+     "von_z": 2300,
+     "bis_z": 2370,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.entrelatierrayelcielo.com/2021/07/urriellu-victor-170-m-dif-v/"
+    },
+    {
+     "name": "Zum Loch",
+     "von_z": 2370,
+     "bis_z": 2430,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.entrelatierrayelcielo.com/2021/07/urriellu-victor-170-m-dif-v/"
+    },
+    {
+     "name": "Ins Amphitheater",
+     "von_z": 2430,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mendikat.net/mount/picu-urriellu-asturias-espana/8358"
+    },
+    {
+     "name": "Amphitheater und Grat",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Picu Urriellu cara sur vía Pidal-Cainejo 1904 vía Víctor 1928 Directa de los Martínez 1944 reseña largos",
+    "Urriellu cara sur vía Víctor 1924 Paso Horizontal 1928 reseña por dónde discurre anfiteatro grado"
+   ],
+   "quellen": [
+    "https://www.entrelatierrayelcielo.com/2021/07/urriellu-victor-170-m-dif-v/",
+    "https://mendikat.net/mount/picu-urriellu-asturias-espana/8358",
+    "https://www.thecrag.com/es/escalar/spain/naranjo-de-bulnes/area/2204353353"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_VIA_TEO",
+   "name": "Vía Teógenes (Südwand rechts)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1958,
+   "erstbegeher": "Teógenes Díaz, Florencio Fuentes und Adolfo Herráez, 22. Juli 1958",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D sup, V+/A0 (6b+ frei)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Sporn rechts",
+     "lat": 43.1991,
+     "lon": -4.81758,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische unter dem grossen Dach",
+     "lat": 43.19925,
+     "lon": -4.81765,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sporn und Wand",
+     "von_z": 2280,
+     "bis_z": 2380,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.esferavertical.com/2015/07/teogenes-naranjo-de-bulnes-picos-de.html"
+    },
+    {
+     "name": "Über den grossen Überhang",
+     "von_z": 2380,
+     "bis_z": 2450,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.xabigaton.com/2018/09/picu-urriellu-2519m-cara-sur-via.html"
+    },
+    {
+     "name": "Amphitheater",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.xabigaton.com/2018/09/picu-urriellu-2519m-cara-sur-via.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Naranjo de Bulnes cara norte espolón noroeste Régil 1955 vía Carlos Rey 1953 vía Teo 1958 apertura reseña",
+    "\"vía Teo\" Urriellu Naranjo de Bulnes 1958 aperturistas cara este OR sur grado",
+    "Naranjo de Bulnes vía Carlos Rey y vía Teógenes recorrido historia apertura"
+   ],
+   "quellen": [
+    "http://www.xabigaton.com/2018/09/picu-urriellu-2519m-cara-sur-via.html",
+    "https://www.esferavertical.com/2015/07/teogenes-naranjo-de-bulnes-picos-de.html"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_CEPEDA",
+   "name": "Vía Cepeda (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Udaondo, Aldecoa und Cepeda, 21. September 1955",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V+",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links vom Ypsilon",
+     "lat": 43.2,
+     "lon": -4.8169,
+     "z": 2160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Ypsilon",
+     "lat": 43.1999,
+     "lon": -4.81705,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Cepeda",
+     "lat": 43.19965,
+     "lon": -4.81735,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch der Cepeda",
+     "lat": 43.19958,
+     "lon": -4.8176,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungsriss links vom Ypsilon",
+     "von_z": 2160,
+     "bis_z": 2280,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Platte und Querung nach rechts zum grossen Diedro",
+     "von_z": 2280,
+     "bis_z": 2390,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Gemeinsame Ausstiegslängen der Cepeda durch das Loch",
+     "von_z": 2390,
+     "bis_z": 2445,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Amphitheater und Grat zum Gipfel",
+     "von_z": 2445,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara este vía Cepeda 1955 reseña largos Amistad con el Diablo apertura grado",
+    "vía Cepeda Urriellu cara este largo a largo Y diedro travesía agujero arista cumbre oriental",
+    "Naranjo de Bulnes vía Cepeda 1955 Udaondo cara este apertura recorrido croquis largos"
+   ],
+   "quellen": [
+    "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/",
+    "https://bulnesland.blogspot.com/2007/11/sexta-apertura-1955-cepeda-pedro.html",
+    "https://www.arcoguia.com/cepeda-cara-este-del-picu-urriello/",
+    "https://www.tocandocumbre.com/actividades-detalle.asp?id=207&lang=es"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_MART_NEZ_SOMOANO",
+   "name": "Vía Martínez-Somoano (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Tomás Martínez Carretero und Juan Luis Somoano, 14. August 1974",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gemeinsamer Einstieg unter dem Dach",
+     "lat": 43.19972,
+     "lon": -4.81688,
+     "z": 2160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Nische",
+     "lat": 43.19968,
+     "lon": -4.81708,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diedro unter den grossen Dächern",
+     "lat": 43.19978,
+     "lon": -4.81725,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Cepeda",
+     "lat": 43.19965,
+     "lon": -4.81735,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch der Cepeda",
+     "lat": 43.19958,
+     "lon": -4.8176,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wasserrillen und Wand zur Nische",
+     "von_z": 2160,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2015/10/picu-urriellu-martinez-samoano.html"
+    },
+    {
+     "name": "Ansteigender Quergang",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2015/10/picu-urriellu-martinez-samoano.html"
+    },
+    {
+     "name": "Verschneidung zur Cepeda",
+     "von_z": 2350,
+     "bis_z": 2390,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2015/10/picu-urriellu-martinez-samoano.html"
+    },
+    {
+     "name": "Gemeinsame Ausstiegslängen der Cepeda durch das Loch",
+     "von_z": 2390,
+     "bis_z": 2445,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Amphitheater und Grat zum Gipfel",
+     "von_z": 2445,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Urriellu Directísima 1974 vía Nani Marisi cara sureste Martínez-Somoano cara norte apertura historia",
+    "Martínez-Somoano Urriellu largos canalizos nicho central travesía ascendente agujero Cepeda",
+    "Urriellu Martínez-Somoano y Amistad con el Diablo cara este comparación recorrido",
+    "Urriellu vía Carlos Rey 1953 y Martínez-Somoano cara este reseña"
+   ],
+   "quellen": [
+    "https://lagarafa.blogspot.com/2015/10/picu-urriellu-martinez-samoano.html",
+    "http://www.xabigaton.com/2024/07/picu-urriellu-2519m-cara-este-martinez.html",
+    "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/martinez-somoano-y-espejismo-de-verano-cara-este-del-picu-urriellu/"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_AMISTAD_CON_EL_DIABLO",
+   "name": "Amistad con el Diablo (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Íñiguez und Marín, 9. August 1980",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+ (MD)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gemeinsamer Einstieg unter dem Dach",
+     "lat": 43.19972,
+     "lon": -4.81688,
+     "z": 2160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgedrehte Schuppe",
+     "lat": 43.19962,
+     "lon": -4.81702,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentralplatte",
+     "lat": 43.19957,
+     "lon": -4.81718,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Cepeda",
+     "lat": 43.19965,
+     "lon": -4.81735,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch der Cepeda",
+     "lat": 43.19958,
+     "lon": -4.8176,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge wie Somoano",
+     "von_z": 2160,
+     "bis_z": 2230,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://lagarafa.blogspot.com/2016/10/picu-urriellu-amistad-con-el-diablo.html"
+    },
+    {
+     "name": "Kompakte Zentralplatte",
+     "von_z": 2230,
+     "bis_z": 2320,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://escaladadeportiva.es/download/naranjo-bulnes-cara-este-amistad-diablo/"
+    },
+    {
+     "name": "Weiter gerade zur Cepeda",
+     "von_z": 2320,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://lagarafa.blogspot.com/2016/10/picu-urriellu-amistad-con-el-diablo.html"
+    },
+    {
+     "name": "Gemeinsame Ausstiegslängen der Cepeda durch das Loch",
+     "von_z": 2390,
+     "bis_z": 2445,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Amphitheater und Grat zum Gipfel",
+     "von_z": 2445,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara este vía Cepeda 1955 reseña largos Amistad con el Diablo apertura grado",
+    "Amistad con el Diablo Urriellu desglose largos L1 L2 L3 L4 L5 reuniones Cepeda",
+    "Urriellu Martínez-Somoano y Amistad con el Diablo cara este comparación recorrido"
+   ],
+   "quellen": [
+    "http://lagarafa.blogspot.com/2016/10/picu-urriellu-amistad-con-el-diablo.html",
+    "https://escaladadeportiva.es/download/naranjo-bulnes-cara-este-amistad-diablo/"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_CAINEJO",
+   "name": "Vía Cainejo (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Alfredo Fernández und Claudio Sánchez, 4. Juli 1980",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A1/6b (frei 7a)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom Vuelo del Dragón",
+     "lat": 43.19948,
+     "lon": -4.8169,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Orangefarbener Block",
+     "lat": 43.19942,
+     "lon": -4.8172,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberteil vor der Cepeda",
+     "lat": 43.19955,
+     "lon": -4.81732,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch der Cepeda",
+     "lat": 43.19958,
+     "lon": -4.8176,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs Längen neben dem Vuelo del Dragón",
+     "von_z": 2165,
+     "bis_z": 2340,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/cainejo-1980.html"
+    },
+    {
+     "name": "Block rechts umgehen",
+     "von_z": 2340,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/cainejo-1980.html"
+    },
+    {
+     "name": "Gemeinsame Ausstiegslängen der Cepeda durch das Loch",
+     "von_z": 2390,
+     "bis_z": 2445,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Amphitheater und Grat zum Gipfel",
+     "von_z": 2445,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Urriellu vía Cainejo cara oeste 1980 apertura aperturistas grado largos",
+    "Urriellu vía Nani y vía Cainejo descripción largo a largo",
+    "Naranjo de Bulnes vía Cainejo y Zunbeltz aperturistas historia recorrido"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/01/cainejo-1980.html",
+    "https://guiascumbre.com/resena/via-cainejo-picu-urriellu-naranjo-bulnes/"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_P_JARO_LOCO",
+   "name": "Pájaro Loco (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Jesús Gálvez und Ricardo Estrada, Juli 1981",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Espejismo de Verano und Somoano",
+     "lat": 43.19985,
+     "lon": -4.81689,
+     "z": 2165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Ostwand",
+     "lat": 43.1998,
+     "lon": -4.81712,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Cepeda",
+     "lat": 43.19965,
+     "lon": -4.81735,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch der Cepeda",
+     "lat": 43.19958,
+     "lon": -4.8176,
+     "z": 2445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungsriss am Beginn",
+     "von_z": 2165,
+     "bis_z": 2290,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2021/07/picu-urriellu-pajaro-loco.html"
+    },
+    {
+     "name": "Wand bis zur Cepeda",
+     "von_z": 2290,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2021/07/picu-urriellu-pajaro-loco.html"
+    },
+    {
+     "name": "Gemeinsame Ausstiegslängen der Cepeda durch das Loch",
+     "von_z": 2390,
+     "bis_z": 2445,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    },
+    {
+     "name": "Amphitheater und Grat zum Gipfel",
+     "von_z": 2445,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/cepeda-cara-este-del-picu-urriellu/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Urriellu vía Mediterráneo cara oeste Pájaro Loco apertura 1980 1981 aperturistas largos grado",
+    "Urriellu Pájaro Loco y Directa de los Martínez reseña largo a largo",
+    "Naranjo de Bulnes vías Nani y Pájaro Loco cara este dónde empiezan"
+   ],
+   "quellen": [
+    "https://lagarafa.blogspot.com/2021/07/picu-urriellu-pajaro-loco.html",
+    "https://multilargo.com/via/via-leiva"
+   ],
+   "offen": "Die Lage zur Cepeda ist nur aus der Nachbarschaft geschlossen. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_NANI",
+   "name": "Vía Nani (Südostkante)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Hernán Llanos und Alfredo Díaz, 23. August 1974",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rechter der zwei Risse an der Kante Süd zu Ost",
+     "lat": 43.19925,
+     "lon": -4.81712,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diedro-Kamin der Nani",
+     "lat": 43.19928,
+     "lon": -4.81725,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Orangefarbener Block",
+     "lat": 43.19942,
+     "lon": -4.8172,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Platte",
+     "von_z": 2200,
+     "bis_z": 2290,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/nani-1974.html"
+    },
+    {
+     "name": "Platten mit Löchern",
+     "von_z": 2290,
+     "bis_z": 2340,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/nani-1974.html"
+    },
+    {
+     "name": "Am orangefarbenen Block, schwerste Stelle",
+     "von_z": 2340,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/nani-1974.html"
+    },
+    {
+     "name": "Querung zum letzten Stand der Directa",
+     "von_z": 2390,
+     "bis_z": 2450,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/nani-1974.html"
+    },
+    {
+     "name": "Trittstufen zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/nani-1974.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Urriellu Directísima 1974 vía Nani Marisi cara sureste Martínez-Somoano cara norte apertura historia",
+    "Urriellu vía Nani y vía Cainejo descripción largo a largo",
+    "Naranjo de Bulnes vías Nani y Pájaro Loco cara este dónde empiezan",
+    "Naranjo de Bulnes vía Nani 1974 Llanos Díaz reseña croquis cara sureste"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/01/nani-1974.html",
+    "https://fernandozamoraguiadepicos.com/es/resenas-escalada-picos-de-europa/nani-marisi-cara-sur-este-del-picu-urriellu/"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_RABAD_NAVARRO",
+   "name": "Vía Rabadá-Navarro (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Alberto Rabadá und Ernesto Navarro, Gipfel am 21. August 1962",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a/A1",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand Rabadá",
+     "lat": 43.19965,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Diedro",
+     "lat": 43.19955,
+     "lon": -4.81865,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cicatriz",
+     "lat": 43.19935,
+     "lon": -4.8185,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiros de la Torca",
+     "lat": 43.19935,
+     "lon": -4.81835,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gran Travesía",
+     "lat": 43.1997,
+     "lon": -4.8184,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste harte Längen",
+     "von_z": 2020,
+     "bis_z": 2150,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro"
+    },
+    {
+     "name": "Grosser Diedro",
+     "von_z": 2150,
+     "bis_z": 2230,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro"
+    },
+    {
+     "name": "Schräger Riss Cicatriz",
+     "von_z": 2230,
+     "bis_z": 2290,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro"
+    },
+    {
+     "name": "Grosse Querung nach links",
+     "von_z": 2290,
+     "bis_z": 2350,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro"
+    },
+    {
+     "name": "Risse und Verschneidungen zum Grat",
+     "von_z": 2350,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara oeste Rabadá-Navarro 1962 reseña largos travesía gran travesía Tiros de la Torca",
+    "Urriellu Rabadá-Navarro y Directísima largo a largo cara oeste recorrido",
+    "Urriellu Directísima cara oeste largos descripción situación a la izquierda de Rabadá Mediterráneo Sueños de Invierno croquis pared"
+   ],
+   "quellen": [
+    "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro",
+    "https://www.todovertical.com/resena/7/cara-o-via-rabada-navarro",
+    "https://www.komandokroketa.org/Urriellu/Urriellu.html"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_DIRECT_SIMA",
+   "name": "Directísima (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "M. A. García Gallego, C. del Campo, M. Cantabella und J. Carriello, 1974",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a/A2",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand Directísima",
+     "lat": 43.19978,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit der Rabadá",
+     "lat": 43.19962,
+     "lon": -4.81852,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 43.19968,
+     "lon": -4.8182,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil mit vielen Bohrhaken",
+     "von_z": 2020,
+     "bis_z": 2220,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2022/07/picu-urrielli-directisima.html"
+    },
+    {
+     "name": "Über der Rabadá",
+     "von_z": 2220,
+     "bis_z": 2370,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2022/07/picu-urrielli-directisima.html"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 2370,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2022/07/picu-urrielli-directisima.html"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lagarafa.blogspot.com/2022/07/picu-urrielli-directisima.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Urriellu Directísima 1974 vía Nani Marisi cara sureste Martínez-Somoano cara norte apertura historia",
+    "Urriellu Directísima cara oeste largos descripción situación a la izquierda de Rabadá Mediterráneo Sueños de Invierno croquis pared",
+    "Urriellu Rabadá-Navarro y Directísima largo a largo cara oeste recorrido"
+   ],
+   "quellen": [
+    "https://lagarafa.blogspot.com/2022/07/picu-urrielli-directisima.html",
+    "https://lagarafa.blogspot.com/2022/07/picu-urrielli-directisima.html",
+    "https://victorsanchezguiadepicos.wordpress.com/via-mediterraneo/"
+   ],
+   "offen": "Lage in der Wand geschätzt, nur die Kreuzung mit der Rabadá ist gesagt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_MURCIANA_78",
+   "name": "Murciana 78 (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "J. L. und J. C. García Gallego, Ferrer Almansa und Cerdán, August 1978",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a/A1 (frei 7c+)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts der Lastra Ifach",
+     "lat": 43.19952,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosses Dach der dritten Länge",
+     "lat": 43.1995,
+     "lon": -4.81882,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band nach der siebten Länge",
+     "lat": 43.1995,
+     "lon": -4.8185,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil Murciana",
+     "lat": 43.19958,
+     "lon": -4.81825,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rissverschneidung am Anfang",
+     "von_z": 2020,
+     "bis_z": 2090,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/murciana-1978.html"
+    },
+    {
+     "name": "Überhang und Wände mit grossen Löchern",
+     "von_z": 2090,
+     "bis_z": 2280,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/murciana-1978.html"
+    },
+    {
+     "name": "Senkrechte Lochwände",
+     "von_z": 2280,
+     "bis_z": 2400,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/murciana-1978.html"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 2400,
+     "bis_z": 2470,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/murciana-1978.html"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/murciana-1978.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Urriellu cara oeste vía Leiva 1979 Murciana 1978 apertura aperturistas reseña largos grado",
+    "Urriellu vía Murciana y vía Leiva reseña largo a largo recorrido pared oeste",
+    "Naranjo de Bulnes Directa Martínez y Murciana 78 historia de la apertura recorrido"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/01/murciana-1978.html",
+    "http://bulnesland.blogspot.com/2008/01/murciana-1978.html",
+    "https://mendikat.net/mount/picu-urriellu-asturias-espana/8358"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_LEIVA",
+   "name": "Vía Leiva (Westwand rechts)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "M. A. Díez Vives und F. Gómez de León, Juli 1979",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A1/6b (frei 7b)",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Sagitario und Cherokee Way",
+     "lat": 43.19915,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Rinne",
+     "lat": 43.1992,
+     "lon": -4.8187,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiros de la Torca",
+     "lat": 43.19935,
+     "lon": -4.81835,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Diedro von 150 m",
+     "lat": 43.19955,
+     "lon": -4.81825,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechter Anfang",
+     "von_z": 2020,
+     "bis_z": 2130,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://multilargo.com/via/via-leiva"
+    },
+    {
+     "name": "Schräg hinauf zu den Tiros de la Torca",
+     "von_z": 2130,
+     "bis_z": 2290,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/01/leiva-1979.html"
+    },
+    {
+     "name": "Zwei schwere Längen nach links",
+     "von_z": 2290,
+     "bis_z": 2360,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://multilargo.com/via/via-leiva"
+    },
+    {
+     "name": "Grosser Ausstiegsdiedro",
+     "von_z": 2360,
+     "bis_z": 2519,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://multilargo.com/via/via-leiva"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Urriellu cara oeste vía Leiva 1979 Murciana 1978 apertura aperturistas reseña largos grado",
+    "Urriellu vía Murciana y vía Leiva reseña largo a largo recorrido pared oeste",
+    "Naranjo de Bulnes Marejada y Leiva cara oeste historia Tiros de la Torca"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/01/leiva-1979.html",
+    "https://multilargo.com/via/via-leiva"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_MEDITERR_NEO",
+   "name": "Vía Mediterráneo (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "M. A., J. L. und C. García Gallego mit Ángel Ortiz, Juli 1980",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a+/A3",
+   "grad_uiaa": 7,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand Mediterráneo",
+     "lat": 43.1999,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Künstliche Längen im Mittelteil",
+     "lat": 43.19985,
+     "lon": -4.8187,
+     "z": 2190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil Mediterráneo",
+     "lat": 43.19978,
+     "lon": -4.81835,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand, ausgesetzt",
+     "von_z": 2020,
+     "bis_z": 2190,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://victorsanchezguiadepicos.wordpress.com/via-mediterraneo/"
+    },
+    {
+     "name": "Freikletterstellen im Mittelteil",
+     "von_z": 2190,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://victorsanchezguiadepicos.wordpress.com/via-mediterraneo/"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 2350,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://victorsanchezguiadepicos.wordpress.com/via-mediterraneo/"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://victorsanchezguiadepicos.wordpress.com/via-mediterraneo/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Urriellu vía Mediterráneo cara oeste Pájaro Loco apertura 1980 1981 aperturistas largos grado",
+    "Urriellu Directísima cara oeste largos descripción situación a la izquierda de Rabadá Mediterráneo Sueños de Invierno croquis pared",
+    "Urriellu vía Mediterráneo y Sueños de Invierno cara oeste recorrido línea largos",
+    "Naranjo de Bulnes Mediterráneo y Sueños de Invierno García Gallego escalada historia desnivel"
+   ],
+   "quellen": [
+    "https://victorsanchezguiadepicos.wordpress.com/via-mediterraneo/",
+    "https://www.regmurcia.com/servlet/s.Sl?sit=c%2C373%2Cm%2C3707&r=ReP-23863-DETALLE_REPORTAJESPADRE"
+   ],
+   "offen": "Verlauf in der Wand nicht gefunden, Linie frei geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_SUENOS_DE_INVIERNO",
+   "name": "Sueños de Invierno (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "J. L. García Gallego und M. A. Díez Vives, 1. März bis 8. Mai 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a/A4+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand Sueños",
+     "lat": 43.19983,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Westwand Sueños",
+     "lat": 43.1998,
+     "lon": -4.81862,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil Sueños",
+     "lat": 43.19973,
+     "lon": -4.81828,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange künstliche Längen",
+     "von_z": 2020,
+     "bis_z": 2230,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/05/sueos-de-invierno-1983.html"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 2230,
+     "bis_z": 2380,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/05/sueos-de-invierno-1983.html"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 2380,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/05/sueos-de-invierno-1983.html"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/05/sueos-de-invierno-1983.html"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Pilar del Cantábrico 1981 Sueños de Invierno 1983 Urriellu aperturistas cara oeste largos grado",
+    "Urriellu Directísima cara oeste largos descripción situación a la izquierda de Rabadá Mediterráneo Sueños de Invierno croquis pared",
+    "Urriellu vía Mediterráneo y Sueños de Invierno cara oeste recorrido línea largos",
+    "Naranjo de Bulnes Mediterráneo y Sueños de Invierno García Gallego escalada historia desnivel"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/05/sueos-de-invierno-1983.html",
+    "https://www.desnivel.com/escalada-roca/suenos-de-invierno-el-naranjo-a-la-hora-rusa/"
+   ],
+   "offen": "Verlauf in der Wand nicht gefunden, Linie frei geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_PILAR_DEL_CANTABRICO",
+   "name": "Pilar del Cantábrico (Westwand links)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "erstbegeher": "A. Gómez Bohórquez und J. Gálvez, August 1981",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6a/A2+ (frei 8a+)",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Überhang der Bermeja Pilar",
+     "lat": 43.20025,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der acht Bermeja-Längen",
+     "lat": 43.20025,
+     "lon": -4.8187,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spornkante",
+     "lat": 43.20015,
+     "lon": -4.8184,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Acht Längen durch den Überhang der Bermeja",
+     "von_z": 2020,
+     "bis_z": 2250,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html"
+    },
+    {
+     "name": "Zwei Längen zur Kante",
+     "von_z": 2250,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html"
+    },
+    {
+     "name": "Spornkante zur Rabadá",
+     "von_z": 2350,
+     "bis_z": 2470,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Pilar del Cantábrico 1981 Sueños de Invierno 1983 Urriellu aperturistas cara oeste largos grado",
+    "Urriellu Pilar del Cantábrico y Zunbeltz recorrido largos Bermeja",
+    "Naranjo de Bulnes Orbayu y Pilar del Cantábrico escalada libre largos descripción línea",
+    "Pilar del Cantábrico y Zunbeltz Urriellu desnivel repetición pared oeste Bermeja"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html",
+    "https://www.desnivel.com/escalada-roca/siebe-vanhee-hace-el-pilar-del-cantabrico-500-m-8a-del-urriellu-en-solitario-y-en-el-dia/"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_ZUNBELTZ",
+   "name": "Zunbeltz (Westwand links)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Antxon Alonso, Juan Antonio Olarra und Aitor Fernández, Winter 1989",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links am Überhang Zunbeltz",
+     "lat": 43.20045,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Teil der Bermeja",
+     "lat": 43.20042,
+     "lon": -4.8187,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Pilar del Cantábrico",
+     "lat": 43.20025,
+     "lon": -4.81855,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spornkante",
+     "lat": 43.20015,
+     "lon": -4.8184,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Teil des Überhangs",
+     "von_z": 2020,
+     "bis_z": 2180,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/07/zumbeltz-1989.html"
+    },
+    {
+     "name": "Künstliche Längen zum Pilar",
+     "von_z": 2180,
+     "bis_z": 2300,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/07/zumbeltz-1989.html"
+    },
+    {
+     "name": "Gemeinsame Längen mit dem Pilar",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/07/zumbeltz-1989.html"
+    },
+    {
+     "name": "Spornkante zur Rabadá",
+     "von_z": 2350,
+     "bis_z": 2470,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://bulnesland.blogspot.com/2008/03/pilar-del-cantbrico-1981.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Urriellu cara oeste Marejada fuerza 6 apertura 1985 Zunbeltz 1989 aperturistas reseña",
+    "Urriellu Pilar del Cantábrico y Zunbeltz recorrido largos Bermeja",
+    "Naranjo de Bulnes vía Cainejo y Zunbeltz aperturistas historia recorrido",
+    "Pilar del Cantábrico y Zunbeltz Urriellu desnivel repetición pared oeste Bermeja"
+   ],
+   "quellen": [
+    "http://bulnesland.blogspot.com/2008/07/zumbeltz-1989.html",
+    "https://desnivel.com/alpinismo/pelut-y-tato-esquirol-repeticion-invernal-de-zunbeltz-al-picu-urriellu"
+   ],
+   "offen": " Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_MAREJADA_FUERZA_6",
+   "name": "Marejada Fuerza 6 (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "J. M. de la Fuente und M. González, Sommer 1985",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4 (frei 8a+)",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bermeja Marejada",
+     "lat": 43.20012,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grösster Überhang der Westwand",
+     "lat": 43.2001,
+     "lon": -4.81875,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil Marejada",
+     "lat": 43.2,
+     "lon": -4.8184,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhang der Bermeja",
+     "von_z": 2020,
+     "bis_z": 2200,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/268/pdf/pyrenaica_268_66.pdf"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2200,
+     "bis_z": 2360,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.barrabes.com/blog/pou-colom-liberan-marejada-fuerza-6-8a/a-8718"
+    },
+    {
+     "name": "Ausstiegslängen",
+     "von_z": 2360,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/268/pdf/pyrenaica_268_66.pdf"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/268/pdf/pyrenaica_268_66.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Urriellu cara oeste Marejada fuerza 6 apertura 1985 Zunbeltz 1989 aperturistas reseña",
+    "Urriellu Marejada Fuerza 6 y Orbayu por dónde suben línea en la cara oeste",
+    "Naranjo de Bulnes Marejada y Leiva cara oeste historia Tiros de la Torca"
+   ],
+   "quellen": [
+    "https://pyrenaica.emf.eus/wp-content/uploads/hemeroteka/268/pdf/pyrenaica_268_66.pdf",
+    "https://www.barrabes.com/blog/pou-colom-liberan-marejada-fuerza-6-8a/a-8718"
+   ],
+   "offen": "Oberhalb der Bermeja nicht genau gefunden. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PICU_URRIELLU_ORBAYU",
+   "name": "Orbayu (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Iker und Eneko Pou, August 2009",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8c+/9a",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bermeja Orbayu",
+     "lat": 43.20003,
+     "lon": -4.819,
+     "z": 2020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vier neue Längen durch die Bermeja",
+     "lat": 43.2,
+     "lon": -4.8188,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Längen der Mediterráneo",
+     "lat": 43.19985,
+     "lon": -4.8186,
+     "z": 2260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roca Solano",
+     "lat": 43.1999,
+     "lon": -4.8183,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Grat",
+     "lat": 43.19975,
+     "lon": -4.818,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier neue Längen am Überhang",
+     "von_z": 2020,
+     "bis_z": 2130,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/orbayu-8c-9a-on-naranjo-de-bulnes-for-iker-and-eneko-pou.html"
+    },
+    {
+     "name": "Längen der Mediterráneo mit der Schlüsselstelle",
+     "von_z": 2130,
+     "bis_z": 2260,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/orbayu-8c-9a-on-naranjo-de-bulnes-for-iker-and-eneko-pou.html"
+    },
+    {
+     "name": "Platten und Verschneidungen nach Roca Solano",
+     "von_z": 2260,
+     "bis_z": 2390,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/orbayu-8c-9a-on-naranjo-de-bulnes-for-iker-and-eneko-pou.html"
+    },
+    {
+     "name": "Längen der Rabadá",
+     "von_z": 2390,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/orbayu-8c-9a-on-naranjo-de-bulnes-for-iker-and-eneko-pou.html"
+    },
+    {
+     "name": "Oberster Grat",
+     "von_z": 2470,
+     "bis_z": 2519,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/orbayu-8c-9a-on-naranjo-de-bulnes-for-iker-and-eneko-pou.html"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Orbayu Urriellu 2009 Iker Pou Eneko Pou 8c largos vía nueva cara oeste",
+    "Urriellu Marejada Fuerza 6 y Orbayu por dónde suben línea en la cara oeste",
+    "Naranjo de Bulnes Orbayu y Pilar del Cantábrico escalada libre largos descripción línea",
+    "Orbayu Urriellu Iker y Eneko Pou 2009 nueva vía cara oeste desnivel largos"
+   ],
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/orbayu-8c-9a-on-naranjo-de-bulnes-for-iker-and-eneko-pou.html",
+    "https://www.desnivel.com/escalada-roca/orbayu-8c9a500m-en-el-picu/"
+   ],
+   "offen": "Länge je nach Quelle 13 oder 16 Seillängen. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU_LEICHTESTER_WEG",
+   "name": "Südwand, Directa de los Martínez (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "erstbegeher": "Alfonso und Juan Tomás Martínez, 1944",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V-",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand Mitte",
+     "lat": 43.19915,
+     "lon": -4.81778,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand an der Nische",
+     "lat": 43.1992,
+     "lon": -4.81779,
+     "z": 2318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canalizos",
+     "lat": 43.19932,
+     "lon": -4.8178,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge über glatten Fels zur Nische",
+     "von_z": 2300,
+     "bis_z": 2318,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    },
+    {
+     "name": "Querung und Verschneidungen",
+     "von_z": 2318,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    },
+    {
+     "name": "Wasserrillen zum Amphitheater",
+     "von_z": 2400,
+     "bis_z": 2450,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    },
+    {
+     "name": "Amphitheater und Grat",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara sur vía Pidal-Cainejo 1904 vía Víctor 1928 Directa de los Martínez 1944 reseña largos",
+    "Naranjo de Bulnes Directa Martínez y Murciana 78 historia de la apertura recorrido"
+   ],
+   "quellen": [
+    "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+    "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+   ],
+   "offen": "Gleiche Linie wie die Directa. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PICU_URRIELLU_DIRECTA_DE_LOS_MART_NEZ"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PICOS_DE_EUROPA_PICU_URRIELLU_ABSTIEG",
+   "name": "Abstieg: Abseilen über die Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1944,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwand Mitte",
+     "lat": 43.19915,
+     "lon": -4.81778,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand an der Nische",
+     "lat": 43.1992,
+     "lon": -4.81779,
+     "z": 2318,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Canalizos",
+     "lat": 43.19932,
+     "lon": -4.8178,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südamphitheater",
+     "lat": 43.19945,
+     "lon": -4.81778,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Picu Urriellu",
+     "lat": 43.1997,
+     "lon": -4.8178,
+     "z": 2519,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge über glatten Fels zur Nische",
+     "von_z": 2300,
+     "bis_z": 2318,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+     "abseilen": true
+    },
+    {
+     "name": "Querung und Verschneidungen",
+     "von_z": 2318,
+     "bis_z": 2400,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+     "abseilen": true
+    },
+    {
+     "name": "Wasserrillen zum Amphitheater",
+     "von_z": 2400,
+     "bis_z": 2450,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+     "abseilen": true
+    },
+    {
+     "name": "Amphitheater und Grat",
+     "von_z": 2450,
+     "bis_z": 2519,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Picu Urriellu cara sur vía Pidal-Cainejo 1904 vía Víctor 1928 Directa de los Martínez 1944 reseña largos",
+    "Naranjo de Bulnes Directa Martínez y Murciana 78 historia de la apertura recorrido"
+   ],
+   "quellen": [
+    "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html",
+    "https://christianpau.blogspot.com/2019/10/directa-de-los-martinez-al-urriellu-d-v.html"
+   ],
+   "offen": "Abstieg durch Abseilen über die Südwand angenommen, nicht eigens nachgelesen. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_PICU_URRIELLU_DIRECTA_DE_LOS_MART_NEZ"
+  }
+ ]
+}
