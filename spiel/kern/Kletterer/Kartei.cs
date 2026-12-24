@@ -28,10 +28,14 @@ public sealed partial class Kartei
     /// <summary>Nimmt jemanden heraus, der nicht mehr gebraucht wird. Seine Nummer bekommt niemand mehr, sein Name ist wieder frei.</summary>
     internal void Entferne(Kletterer k)
     {
+        if (Bleibt?.Invoke(k.Nummer) == true) return;
         if (!_nachNummer.Remove(k.Nummer)) return;
         _alle.Remove(k);
         _namen.Remove(k.Name);
     }
+
+    /// <summary>Wer zur Welt einer laufenden Karriere gehört, geht nicht verloren, wenn eine Tour aufräumt oder eine neue beginnt (WM-G). Ohne Karriere leer.</summary>
+    internal Func<int, bool>? Bleibt { get; set; }
 
     /// <summary>Gab es je jemanden? Auch in einer leeren Kartei zählt die Nummer weiter.</summary>
     internal bool GabEsWelche => _naechste > 1;
@@ -51,6 +55,13 @@ public sealed partial class Kartei
     public IReadOnlySet<string> Namen => _namen;
 
     public void Leeren()
+    {
+        if (Bleibt is not null && _alle.Any(k => Bleibt(k.Nummer))) { foreach (var k in _alle.ToArray()) Entferne(k); return; }
+        LeereGanz();
+    }
+
+    /// <summary>Wirklich alles, auch die Leute einer Karriere. Nur beim Laden.</summary>
+    internal void LeereGanz()
     {
         _nachNummer.Clear();
         _alle.Clear();
@@ -88,7 +99,7 @@ public sealed partial class Kartei
                 throw new SpielstandException(x, "kletterer.spielstand_kaputt", ("grund", x.Message));
             }
         }
-        Leeren();
+        LeereGanz();
         foreach (var k in gelesen) Trage(k);
         _naechste = naechste;
     }

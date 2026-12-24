@@ -27,11 +27,15 @@ public sealed partial class Spielkern
     public Karrierewelt BeginneKarriere(Karriereangaben? angaben = null)
     {
         Karrierewelt = Karrierewelt.Neu(this, angaben ?? new());
+        HalteLeute();
         Seiten.Karriere.Karriereseiten.MeldeAn(this);
         return Karrierewelt;
     }
 
     public void BeendeKarriere() => Karrierewelt = null;
+
+    /// <summary>Die Touren des Prototyps räumen ihre Leute danach aus der Kartei. Wer zur Welt gehört, bleibt.</summary>
+    private void HalteLeute() => Kartei.Bleibt = nr => Karrierewelt?.Bestand.Finde(nr) is not null;
 
     // ---- Wenn der Spieler am Berg ist (P78) -----------------------------------------------------------------------------------
 
@@ -67,6 +71,8 @@ public sealed partial class Spielkern
     private void LadeKarriere(JsonObject stand)
     {
         Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o) : null;
-        if (Karrierewelt is not null) Seiten.Karriere.Karriereseiten.MeldeAn(this);
+        if (Karrierewelt is null) return;
+        HalteLeute();
+        Seiten.Karriere.Karriereseiten.MeldeAn(this);
     }
 }

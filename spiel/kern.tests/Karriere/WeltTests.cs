@@ -39,8 +39,8 @@ public static class WeltTests
     public static void Zwei_Wochen_mit_tausend_Leuten_dauern_hoechstens_zwei_Sekunden()
     {
         var k = Weltprobe.Neu(1000);
-        var (ruhig, sommer, langsam) = Weltprobe.ZweiWochen(k, 1963);
-        Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  Ruhige Woche {ruhig * 1000:0} ms, Hochsommer {sommer * 1000:0} ms. Am längsten: {langsam}"));
+        var (ruhig, sommer, unterwegs, langsam) = Weltprobe.ZweiWochen(k, 1963);
+        Console.WriteLine(string.Create(CultureInfo.InvariantCulture, $"  Ruhige Woche {ruhig * 1000:0} ms, Hochsommer {sommer * 1000:0} ms mit {unterwegs} Leuten unterwegs. Am längsten: {langsam}"));
         Ist.Wahr(ruhig + sommer <= ZweiWochenHoechstens, string.Create(CultureInfo.InvariantCulture, $"zwei Wochen dauern {ruhig + sommer:0.00} s, am längsten: {langsam}"));
     }
 
@@ -51,7 +51,7 @@ public static class WeltTests
         var messung = new List<(int Jahr, double Zeit, int Groesse, int Leute, int Chronik, double JeStueck)>();
         foreach (int jahr in new[] { 1963, 1973, 1993, 2013 })
         {
-            var (a, b, _) = Weltprobe.ZweiWochen(k, jahr);
+            var (a, b, _, _) = Weltprobe.ZweiWochen(k, jahr);
             Weltprobe.Laufe(k, new DateOnly(jahr + 1, 1, 1));
             // Zum World Mode gehört auch die Kartei, in der die Leute mit Namen und Können stehen
             int groesse = k.Kern.Speicherstand().Stand.ToJsonString().Length;

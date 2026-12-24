@@ -341,6 +341,55 @@ public static class GeruestTests
         Ist.Wahr(k.Fahrten.Frei(l[3], tag, tag.AddDays(1)), "danach ist jeder wieder frei");
     }
 
+    [Pruefung]
+    public static void Eine_einzelne_Tour_des_Prototyps_nimmt_der_Welt_niemanden_weg()
+    {
+        var k = Weltprobe.Neu(200, 1, Platz, mitSpieler: true);
+        var kern = k.Kern;
+        k.Weiter(5);
+        string vorher = Weltprobe.Stand(k);
+        kern.Werte.NeueTour();
+        Ist.Gleich(202, kern.Kartei.Anzahl, "die 200 der Welt und die zwei des neuen Teams");
+        kern.Werte.NeueTour();
+        Ist.Gleich(202, kern.Kartei.Anzahl, "die zwei vom letzten Mal sind weg");
+        k.Bestand[k.Bestand.Lebende[7].Nummer].Kletterer.Koennen[0] = 5;
+        foreach (var p in k.Bestand.Alle) Ist.Wahr(kern.Kartei.Finde(p.Nummer) == p.Kletterer, p.Name + " steht noch in der Kartei");
+        Ist.Gleich(vorher, Weltprobe.Stand(k), "an der Welt hat sich nichts geändert");
+        Ist.Gleich(vorher, Weltprobe.Stand(Weltprobe.NachDemLaden(k)), "und sie lässt sich speichern");
+        kern.BeendeKarriere();
+        kern.Werte.NeueTour();
+        Ist.Gleich(2, kern.Kartei.Anzahl, "ohne Karriere räumt der Prototyp auf wie immer");
+    }
+
+    /// <summary>Der echte Anmarsch aus S4e führt den Tag, und die Welt zieht nach.</summary>
+    [Pruefung]
+    public static void Am_Berg_fuehrt_der_vorhandene_Kern_und_die_Welt_zieht_nach()
+    {
+        var themen = Platz.Statt("seiten", () => new SpielerSeiten()).Statt("zeit", () => new FesteReise());
+        var kern = KletterHilfe.Neu(1);
+        Ist.Wahr(kern.Betrete(Ort.Eiger).Ok, "die Gegend ist da");
+        kern.BaueWelt(1963, 1);
+        var ich = Weltprobe.Spieler(kern);
+        var k = kern.BeginneKarriere(new Karriereangaben(200, ich.Nummer, 1, themen));
+        var fahrt = k.Fahrten.Plane(new Fahrtplan("probe", Fahrtart.Expedition, Everest, "", ich.Nummer, new[] { ich.Nummer }, new DateOnly(1963, 2, 1), 60)).Fahrt!;
+        while (k.SpielerAmBerg is null) k.Weiter(31);
+        Ist.Gleich(null, kern.Bergtag, "am Berg läuft noch nichts");
+        kern.KarriereFolgtDemBerg();
+        Ist.Gleich(fahrt.BergAb, k.Heute, "dann bleibt der Tag stehen");
+        var leute = new[] { kern.Mitglied(ich.Nummer, MountainMaster.Kern.Bewegung.Ausstattung.Neueste(kern.Welt!.Jahr, "biwaksack", "schlafsack"), 6) };
+        var m = kern.BeginneAnmarsch(kern.Marschregeln.Weg("Everest Süd", 1963)!, leute, ich.Nummer, k.Heute, 0, 60);
+        for (int tag = 0; !m.Angekommen && tag < 80; tag++)
+        {
+            while (m.Frage is { } f) kern.BeantworteMarschfrage(f.Wahlen[0]);
+            kern.MarschTag();
+            kern.KarriereFolgtDemBerg();
+            Ist.Gleich(m.Heute, k.Heute, "derselbe Tag im Tal und in der Welt");
+        }
+        Ist.Wahr(k.Heute > fahrt.BergAb.AddDays(10), "es sind Tage vergangen");
+        kern.KarriereVomBerg(Bergergebnis.Umgekehrt); kern.BeendeMarsch();
+        Ist.Gleich(Lebenslage.Reise, k.Lage, "danach geht es heim");
+    }
+
     // ---- Spielstand --------------------------------------------------------------------------------------------------------------
 
     [Pruefung]

@@ -65,7 +65,7 @@ public sealed partial class Spielkern
     private void LadeKletterer(JsonObject stand)
     {
         var gespeichert = stand[Kartei.ImStand] as JsonObject;
-        if (gespeichert is null) Kartei.Leeren();
+        if (gespeichert is null) Kartei.LeereGanz();
         else Kartei.Laden(gespeichert, Eigenschaften);
     }
 }

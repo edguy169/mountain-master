@@ -46,15 +46,15 @@ public sealed class Texte
     public static IReadOnlyDictionary<string, string> Werte(params (string Name, object Wert)[] werte) =>
         werte.ToDictionary(w => w.Name, w => Convert.ToString(w.Wert, CultureInfo.InvariantCulture) ?? "");
 
-    /// <summary>Liest en.json und de.json, dazu berg.en.json und, wenn es sie gibt, berg.de.json. Probleme kommen mit Dateiname in den Bericht, der Kern läuft trotzdem.</summary>
+    /// <summary>Liest en.json und de.json, die Dateien der Themen im World Mode, dazu berg.en.json und, wenn es sie gibt, berg.de.json. Probleme kommen mit Dateiname in den Bericht, der Kern läuft trotzdem.</summary>
     public static Texte Lade(string ordner, LadeBericht bericht)
     {
         var t = new Texte();
         t._en = LeseDatei(ordner, "en", bericht, fehlendIstFehler: true);
         t._de = LeseDatei(ordner, "de", bericht, fehlendIstFehler: false);
+        if (t._en.Count == 0) t._en = new(t._de.Where(p => p.Value.Length > 0), StringComparer.Ordinal);   // ohne Englisch bleibt Deutsch, sonst könnte niemand lesen, was kaputt ist
         LeseKarriere(ordner, "en", t._en, bericht);
         LeseKarriere(ordner, "de", t._de, bericht);
-        if (t._en.Count == 0) t._en = new(t._de.Where(p => p.Value.Length > 0), StringComparer.Ordinal);   // ohne Englisch bleibt Deutsch, sonst könnte niemand lesen, was kaputt ist
         foreach (var (schluessel, text) in t._de.ToList())
         {
             if (text.Length == 0) { t._de.Remove(schluessel); continue; }   // leer heißt: noch nicht übersetzt
