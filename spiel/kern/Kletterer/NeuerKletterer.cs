@@ -55,6 +55,9 @@ public sealed class NeuerKletterer
     /// <summary>Kommt der Entwurf aus einer Vorlage, zählen keine Punkte, nur die Grenzen des Talents.</summary>
     public Vorlage? Vorlage { get; private set; }
 
+    /// <summary>Gewürfelte Mitkletterer kommen nach den Länderanteilen (P82), der Spieler würfelt jedes Land gleich oft.</summary>
+    private bool _wieAndere;
+
     public NeuerKletterer(Anlage anlage, Kartei kartei, int jahr = Startregeln.ErstesJahr)
     {
         _a = anlage;
@@ -64,9 +67,9 @@ public sealed class NeuerKletterer
     }
 
     /// <summary>Ein vollständig gewürfelter Entwurf, so geht die erste Seite auf.</summary>
-    public static NeuerKletterer Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, int jahr = Startregeln.ErstesJahr)
+    public static NeuerKletterer Gewuerfelt(Anlage anlage, Kartei kartei, Zufall r, int jahr = Startregeln.ErstesJahr, bool wieAndere = false)
     {
-        var n = new NeuerKletterer(anlage, kartei, jahr);
+        var n = new NeuerKletterer(anlage, kartei, jahr) { _wieAndere = wieAndere };
         n.WuerflePerson(r, false);
         n.WuerfleTalent(r);
         n.WuerfleCharakter(r);
@@ -77,9 +80,9 @@ public sealed class NeuerKletterer
     /// Ein Entwurf aus einer Vorlage (P323): das Können steht fest, Talent und Charakter sind gewürfelt wie bei jedem
     /// neuen Kletterer. Ändern kann man danach alles.
     /// </summary>
-    public static NeuerKletterer AusVorlage(Anlage anlage, Kartei kartei, Zufall r, Vorlage vorlage, int jahr = Startregeln.ErstesJahr, bool frau = false)
+    public static NeuerKletterer AusVorlage(Anlage anlage, Kartei kartei, Zufall r, Vorlage vorlage, int jahr = Startregeln.ErstesJahr, bool frau = false, bool wieAndere = false)
     {
-        var n = new NeuerKletterer(anlage, kartei, jahr) { Vorlage = vorlage };
+        var n = new NeuerKletterer(anlage, kartei, jahr) { Vorlage = vorlage, _wieAndere = wieAndere };
         n.WuerflePerson(r, frau);
         n.Schwerpunkt = vorlage.Schwerpunkt;
         n.WuerfleTalent(r);
@@ -143,11 +146,10 @@ public sealed class NeuerKletterer
 
     // ---- Zufall je Seite ---------------------------------------------------------------------------------------------
 
-    /// <summary>Land, Ort und Alter. Jedes Land mit gleicher Chance, der Ort nach P82.</summary>
+    /// <summary>Land, Ort und Alter. Der Spieler bekommt jedes Land mit gleicher Chance, der Ort nach P82.</summary>
     public void WuerfleHeimat(Zufall r)
     {
-        var laender = _a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList();
-        string land = r.Choice(laender);
+        string land = _wieAndere ? _a.WuerfleLandNachAnteil(r, Jahr) : r.Choice(_a.Laender.Where(l => Startregeln.Aufnahme(l, Jahr)).ToList());
         SetzeHeimat(land, _a.WuerfleOrt(r, land));
         Alter = r.Choice(Startregeln.Alter(land, Jahr));
         var anteile = _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18));

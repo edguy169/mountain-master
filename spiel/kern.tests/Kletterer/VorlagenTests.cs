@@ -65,6 +65,17 @@ public static class VorlagenTests
     }
 
     [Pruefung]
+    public static void Mitkletterer_kommen_nach_den_Laenderanteilen()
+    {
+        var kern = KletterHilfe.Neu(44);
+        Ist.Gleich(13.0, kern.Anlage.LandAnteil("SWISS", 1963), "Schweiz 1963");
+        Ist.Wahr(Math.Abs(kern.Anlage.LandAnteil("SPANISH", 1975) - 1.875) < 1e-9, "zwischen den Jahren gleichmäßig");
+        var team = kern.Zufallsteam(3000);
+        double schweiz = team.Count(k => k.Land == "SWISS") / 30.0;
+        Ist.Wahr(schweiz is > 10 and < 16, $"Schweizer {schweiz:0.0} %");
+    }
+
+    [Pruefung]
     public static void Aus_einer_Vorlage_laesst_sich_noch_alles_aendern()
     {
         var kern = KletterHilfe.Neu(43);

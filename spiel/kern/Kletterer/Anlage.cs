@@ -30,6 +30,8 @@ public sealed class Anlage
     /// <summary>Namen der vorgefertigten Figuren, sie sind in jeder Welt schon vergeben.</summary>
     public IReadOnlySet<string> Figurennamen { get; }
 
+    private readonly List<(string Land, (int Jahr, double Anteil)[] Reihe)> _anteile = new();
+
     public Anlage(Datenbestand daten) : this(name => daten[name]) { }
 
     public Anlage(Func<string, JsonElement> daten)
@@ -42,6 +44,11 @@ public sealed class Anlage
         Gesichter = new Gesichter(gesichter, namen, Namen);
         Profile = new Profile(herkunft);
         Laender = Namen.Laender.ToArray();
+
+        foreach (var x in herkunft.GetProperty("anteile_prozent").EnumerateObject())
+            _anteile.Add((x.Name, x.Value.EnumerateObject().Where(p => int.TryParse(p.Name, out _))
+                .Select(p => (Jahr: int.Parse(p.Name, System.Globalization.CultureInfo.InvariantCulture), Anteil: p.Value.GetDouble()))
+                .OrderBy(p => p.Jahr).ToArray()));
 
         foreach (var x in herkunft.GetProperty("wohnort").GetProperty("liste").EnumerateArray())
         {
@@ -95,6 +102,27 @@ public sealed class Anlage
     public (long Zahl, double Mager) Gesicht(string typ, bool frau, int nr) => _gesichter[typ + (frau ? "1" : "0")][nr];
 
     // ---- Würfel -------------------------------------------------------------------------------------------------------
+
+    /// <summary>
+    /// Wie viel Prozent der anderen Kletterer in diesem Jahr aus dem Land kommen (P82, daten/herkunft.json), zwischen
+    /// zwei Jahren der Tabelle gleichmäßig. Länder ohne Zeile haben 0.
+    /// </summary>
+    public double LandAnteil(string land, int jahr)
+    {
+        var reihe = _anteile.FirstOrDefault(a => a.Land == land).Reihe;
+        if (reihe is null) return 0;
+        if (jahr <= reihe[0].Jahr) return reihe[0].Anteil;
+        for (int i = 1; i < reihe.Length; i++)
+            if (jahr <= reihe[i].Jahr)
+                return reihe[i - 1].Anteil + (reihe[i].Anteil - reihe[i - 1].Anteil) * (jahr - reihe[i - 1].Jahr) / (reihe[i].Jahr - reihe[i - 1].Jahr);
+        return reihe[^1].Anteil;
+    }
+
+    public string WuerfleLandNachAnteil(Zufall r, int jahr)
+    {
+        var laender = Laender.Where(l => Startregeln.Aufnahme(l, jahr)).ToList();
+        return r.Choices(laender, laender.Select(l => LandAnteil(l, jahr)).ToList())[0];
+    }
 
     /// <summary>Wohnort im Land (P82), wie in verfahren/spiel/namen.py: meist eine Stadt, sonst eine Bergregion, häufige neunmal so oft wie seltene.</summary>
     public string WuerfleOrt(Zufall r, string land)
