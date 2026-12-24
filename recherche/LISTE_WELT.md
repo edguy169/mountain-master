@@ -495,7 +495,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 171.1 Smith Rock State Park (2 Ziele, 5 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Monkey Face (894 m), 3, `recherche/massiv_137/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_MONKEY_FACE.json`
+- [x] Monkey Face (894 m), 3, `recherche/massiv_137/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_MONKEY_FACE.json`
 - [ ] The Dihedrals (839 m), 2, `recherche/massiv_137/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_THE_DIHEDRALS.json`
 
 ### Stück 173.1 Castleton Tower (1 Ziele, 3 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).

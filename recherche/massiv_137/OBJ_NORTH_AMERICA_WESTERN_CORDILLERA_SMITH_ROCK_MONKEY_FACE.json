@@ -1,0 +1,1530 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SMITH_ROCK_MONKEY_FACE",
+ "name": "Monkey Face",
+ "hoehe": 999,
+ "lat": 44.37055,
+ "lon": -121.14349,
+ "gestein": [
+  {
+   "was": "ganzer Turm",
+   "gestein": "verschweißter Tuff (vulkanische Asche)",
+   "fest": "normal",
+   "quelle": "https://spokesman.com/stories/2007/jun/24/face-of-stone"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Monkey Face",
+   "lat": 44.37055,
+   "lon": -121.14349,
+   "z": 999,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/smith-monkey-face/151478",
+   "bemerkung": "Höhe aus Boden im Höhenraster (892 m) plus rund 107 m Turmhöhe geschätzt."
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen Turm und Hauptfels",
+   "lat": 44.37052,
+   "lon": -121.14334,
+   "z": 938,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+  },
+  {
+   "art": "markant",
+   "name": "Absatz Bohn Street",
+   "lat": 44.37049,
+   "lon": -121.14341,
+   "z": 968,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/157716/pioneer-route.html"
+  },
+  {
+   "art": "markant",
+   "name": "Mundhöhle",
+   "lat": 44.37051,
+   "lon": -121.14345,
+   "z": 983,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+  },
+  {
+   "art": "markant",
+   "name": "Westhöhle",
+   "lat": 44.37056,
+   "lon": -121.14355,
+   "z": 978,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/smith-monkey-face/151478"
+  },
+  {
+   "art": "markant",
+   "name": "Nasenblock",
+   "lat": 44.37052,
+   "lon": -121.14346,
+   "z": 991,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütten oder Lager am Fels. Brutschutz sperrt meist Februar bis August.",
+ "bemerkung_fehlend": "Der Turm hat laut Spokesman (2007) 37 Routen nach 1960 und 24 Varianten, erfasst sind 9. Nicht erfasst sind zum Beispiel Spank the Monkey, Rising Expectations, Northwest Passage und Monkey Off My Back. Massivliste nennt 894 m, das ist der Boden am Turmfuß. SummitPost nennt 1036 m. Das 30-m-Höhenraster zeigt den Turm nicht.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_MONKEY_FACE_PIONEER_ROUTE",
+   "name": "Pioneer Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Dave Bohn",
+    "Jim Fraser",
+    "Vivian Staender"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5.7 C0 (YDS), 5 Seillängen, 76 m",
+   "grad_uiaa": "V+, C0",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pioneer Route (Südostseite)",
+     "lat": 44.37048,
+     "lon": -121.14332,
+     "z": 923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Turm und Hauptfels",
+     "lat": 44.37052,
+     "lon": -121.14334,
+     "z": 938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz Bohn Street",
+     "lat": 44.37049,
+     "lon": -121.14341,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mundhöhle",
+     "lat": 44.37051,
+     "lon": -121.14345,
+     "z": 983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenblock",
+     "lat": 44.37052,
+     "lon": -121.14346,
+     "z": 991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Absätze und eine Rampe zum senkrechten Riss in die Scharte",
+     "von_z": 923,
+     "bis_z": 938,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Um die Ecke und die Wand mit alten Haken zur Bohn Street",
+     "von_z": 938,
+     "bis_z": 968,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Bohrhakenleiter durch die überhängende rote Wand in die Mundhöhle",
+     "von_z": 968,
+     "bis_z": 983,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Panic Point, aus der Höhle an Bohrhaken auf den Nasenblock",
+     "von_z": 983,
+     "bis_z": 991,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Über den Nasenblock zum Gipfelabsatz und leicht zum Gipfel",
+     "von_z": 991,
+     "bis_z": 999,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105791058/pioneer-route",
+    "https://www.summitpost.org/route/157716/pioneer-route.html",
+    "https://www.summitpost.org/smith-monkey-face/151478",
+    "https://spokesman.com/stories/2007/jun/24/face-of-stone"
+   ],
+   "offen": "Widerspruch in den Quellen. Mountain Project und Spokesman nennen die Pioneer Route die erste Linie auf den Turm (1. Januar 1960). SummitPost sagt, die erste Begehung lief über eine alte Hakenleiter an der Nordwestecke und die Westhöhle. Jahr und Namen der Erstbegehung sind belegt, die Linie der Erstbegehung nicht sicher. Alpinstil (Rang 4) und alle Höhen sind geschätzt.",
+   "gesucht": [
+    "Monkey Face Pioneer Route Smith Rock bolt ladder mouth pitch description first ascent January 1960 Staender",
+    "Monkey Face first ascent 1960 original line northwest corner West Side Cave Bohn Fraser Staender history Pioneer Route",
+    "Monkey Face Pioneer Route topo Bohn Street Panic Point 5.7 A0 beta"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONKEY_FACE_EAST_FACE",
+   "name": "East Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": [
+    "Kim Schmitz",
+    "Gerald Bjorkman"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13d frei (YDS), technisch C2, 3 Seillängen, 91 m",
+   "grad_uiaa": "X+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg East Face am Band",
+     "lat": 44.37055,
+     "lon": -121.14334,
+     "z": 908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlingenstand erste Seillänge",
+     "lat": 44.37056,
+     "lon": -121.14337,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über dem dünnen Riss",
+     "lat": 44.37057,
+     "lon": -121.1434,
+     "z": 953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünner Riss an einem festen Haken vorbei zum Hängestand",
+     "von_z": 908,
+     "bis_z": 930,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/east-face/278476"
+    },
+    {
+     "name": "Steiler Riss mit alten Hakennarben, oben nach rechts, vier Bohrhaken",
+     "von_z": 930,
+     "bis_z": 953,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105918222/east-face"
+    },
+    {
+     "name": "Alte Bohrhakenreihe über einen früheren Stand und eine Platte zum Gipfel",
+     "von_z": 953,
+     "bis_z": 999,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105918222/east-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105918222/east-face",
+    "https://summitpost.org/east-face/278476",
+    "https://gripped.com/news/mike-doyle-trad-climbs-east-face-monkey-face-5-13d/",
+    "https://climbingnarc.com/2009/05/will-stanhope-does-2nd-all-gear-ascent-of-east-face-of-monkey-face/"
+   ],
+   "offen": "Jahr der freien Begehung durch Alan Watts widersprüchlich (Gripped nach Watts 1983 untere und 1984 obere Seillänge, Climbing Narcissist 1985, SummitPost 1986). Stände und Höhen geschätzt.",
+   "gesucht": [
+    "Monkey Face East Face Smith Rock first ascent 1964 aid route pitches free 1985 Monkey Space",
+    "Monkey Face East Face crack Watts first free 1985 Trotter redpoint pitch 2 5.13d topo",
+    "Monkey Face East Face aid climb trip report pitch 3 to summit Schmitz Bjorkman"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MONKEY_FACE_JUST_DO_IT",
+   "name": "Just Do It",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": [
+    "Jean-Baptiste Tribout"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.14c (YDS), 8c+ französisch, 42 m, 18 Bohrhaken",
+   "grad_uiaa": "XI",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Just Do It",
+     "lat": 44.3705,
+     "lon": -121.14332,
+     "z": 908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der hellen Gesteinszone",
+     "lat": 44.37051,
+     "lon": -121.14335,
+     "z": 925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselquergang im violetten Fels",
+     "lat": 44.37052,
+     "lon": -121.14337,
+     "z": 937,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umlenker Just Do It",
+     "lat": 44.37052,
+     "lon": -121.14339,
+     "z": 950,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flachere helle Zone, technisch an kleinen Leisten und Löchern",
+     "von_z": 908,
+     "bis_z": 925,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/109007955/just-do-it"
+    },
+    {
+     "name": "Violetter Fels mit weiten Zügen und blindem Quergang",
+     "von_z": 925,
+     "bis_z": 937,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/109007955/just-do-it"
+    },
+    {
+     "name": "Steiler Schlussteil mit kurzer schwerster Stelle an sehr schmalen Leisten",
+     "von_z": 937,
+     "bis_z": 950,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/109007955/just-do-it"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/109007955/just-do-it",
+    "https://www.planetmountain.com/en/news/climbing/adam-ondra-onsights-just-do-it-smith-rock-america-first-8c-plus.html",
+    "https://climbing-history.org/climb/69"
+   ],
+   "offen": "Alan Watts bohrte die Linie 1989 ein, erste freie und damit erste Begehung April 1992. Endet am Umlenker unter dem Gipfel. Höhen geschätzt.",
+   "gesucht": [
+    "\"Just Do It\" 5.14c Monkey Face Tribout 1992 route length description crux Watts",
+    "Just Do It Monkey Face 18 bolts east arete white rock red headwall beta Ondra onsight",
+    "Alan Watts history Just Do It bolted 1989 Tribout redpoint April 1992 Smith Rock"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_WEST_FACE",
+   "name": "West Face (technisch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.6 C2, frei 5.12a A1 (YDS), 121 m",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg West Face an den fünf Bohrhaken",
+     "lat": 44.37055,
+     "lon": -121.14366,
+     "z": 878,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über dem Westriss",
+     "lat": 44.37055,
+     "lon": -121.14362,
+     "z": 913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlingenstand in der Hakenleiter",
+     "lat": 44.37055,
+     "lon": -121.14358,
+     "z": 945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhöhle",
+     "lat": 44.37056,
+     "lon": -121.14355,
+     "z": 978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünf Bohrhaken zum Spaltriss, finger- bis handbreit, oben Wandkletterei",
+     "von_z": 878,
+     "bis_z": 913,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122708669/west-face-crack-west-face-p1"
+    },
+    {
+     "name": "Bohrhakenleiter zum Schlingenstand",
+     "von_z": 913,
+     "bis_z": 945,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/oregon/smith_rock/monkey_face/105824076"
+    },
+    {
+     "name": "Weitere Bohrhaken und Gehkletterei in die große Westhöhle",
+     "von_z": 945,
+     "bis_z": 978,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/oregon/smith_rock/monkey_face/105824076"
+    },
+    {
+     "name": "An Bohrhaken aus der Höhle und freie Meter zum Gipfel",
+     "von_z": 978,
+     "bis_z": 999,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/oregon/smith_rock/monkey_face/105824076"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/oregon/smith_rock/monkey_face/105824076",
+    "https://www.summitpost.org/route/166514/west-face-aid-route.html",
+    "https://www.mountainproject.com/route/122708669/west-face-crack-west-face-p1",
+    "https://www.summitpost.org/smith-monkey-face/151478"
+   ],
+   "offen": "Jahr und Erstbegeher der technischen Route nicht gefunden. Alan Watts kletterte die erste Seillänge 1981 frei. Ob dies die alte Linie von 1960 ist, sagt keine Quelle. Seillängenzahl widersprüchlich (3 oder 4). Höhen geschätzt.",
+   "gesucht": [
+    "Monkey Face West Face aid route Smith Rock first ascent pitches West Side Cave summitpost"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_WEST_FACE_VARIATION",
+   "name": "West Face Variation",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": [
+    "Tom Bauman",
+    "Bob Ashworth"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8+ C0 (YDS), 5 Seillängen",
+   "grad_uiaa": "VI-, C0",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg West Face Variation an der angelehnten Schuppe",
+     "lat": 44.37044,
+     "lon": -121.1436,
+     "z": 890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Stand über der Schuppe",
+     "lat": 44.37045,
+     "lon": -121.14355,
+     "z": 925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand in der breiten Rinne",
+     "lat": 44.37046,
+     "lon": -121.1435,
+     "z": 948,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz Bohn Street",
+     "lat": 44.37049,
+     "lon": -121.14341,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mundhöhle",
+     "lat": 44.37051,
+     "lon": -121.14345,
+     "z": 983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenblock",
+     "lat": 44.37052,
+     "lon": -121.14346,
+     "z": 991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spreizen und Handriss an der angelehnten Schuppe",
+     "von_z": 890,
+     "bis_z": 925,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=160082"
+    },
+    {
+     "name": "Flacher Hang und breite Rinne mit einem Haken und einem Bohrhaken",
+     "von_z": 925,
+     "bis_z": 948,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=160082"
+    },
+    {
+     "name": "Luftiger Quergang nach links über eine Platte an dünnem Riss zur Bohn Street",
+     "von_z": 948,
+     "bis_z": 968,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/108226292"
+    },
+    {
+     "name": "Bohrhakenleiter durch die überhängende rote Wand in die Mundhöhle",
+     "von_z": 968,
+     "bis_z": 983,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Panic Point, aus der Höhle an Bohrhaken auf den Nasenblock",
+     "von_z": 983,
+     "bis_z": 991,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Über den Nasenblock zum Gipfelabsatz und leicht zum Gipfel",
+     "von_z": 991,
+     "bis_z": 999,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/108226292",
+    "https://www.summitpost.org/view_object.php?object_id=160082"
+   ],
+   "offen": "Erste freie Begehung 1967 durch dieselben. Ab Bohn Street wie die Pioneer Route. Höhen geschätzt.",
+   "gesucht": [
+    "Monkey Face West Face Variation Bauman Ashworth 1965 free 1967 pitch description"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_MONKEY_SPACE",
+   "name": "Monkey Space",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Bob McGown"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11b (YDS), ab Bohn Street 2 Seillängen, 30 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pioneer Route (Südostseite)",
+     "lat": 44.37048,
+     "lon": -121.14332,
+     "z": 923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Turm und Hauptfels",
+     "lat": 44.37052,
+     "lon": -121.14334,
+     "z": 938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz Bohn Street",
+     "lat": 44.37049,
+     "lon": -121.14341,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhöhle",
+     "lat": 44.37056,
+     "lon": -121.14355,
+     "z": 978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante an der Nordseite über der Höhle",
+     "lat": 44.3706,
+     "lon": -121.14353,
+     "z": 992,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Absätze und eine Rampe zum senkrechten Riss in die Scharte",
+     "von_z": 923,
+     "bis_z": 938,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Um die Ecke und die Wand mit alten Haken zur Bohn Street",
+     "von_z": 938,
+     "bis_z": 968,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Von der Bohn Street nach links und hinauf in die Westhöhle",
+     "von_z": 968,
+     "bis_z": 978,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791523/monkey-space"
+    },
+    {
+     "name": "Kräftige steile Züge an der Nordseite der Höhle",
+     "von_z": 978,
+     "bis_z": 992,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791523/monkey-space"
+    },
+    {
+     "name": "Platte zum Gipfel",
+     "von_z": 992,
+     "bis_z": 999,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791523/monkey-space"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105791523/monkey-space",
+    "https://www.summitpost.org/route/164404/monkey-space.html"
+   ],
+   "offen": "Erste freie Begehung April 1979 durch Chris Jones und Bill Ramsey. SummitPost zählt 3 Seillängen samt der ersten der Pioneer Route. Höhen und Grad der Schlussplatte geschätzt.",
+   "gesucht": [
+    "Monkey Space Monkey Face 5.11b free route McGown 1978 Chris Jones Bill Ramsey 1979 pitches"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_NORTHWEST_CORNER",
+   "name": "The Northwest Corner",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Alan Watts"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12a (YDS), 3 Seillängen, 121 m",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Zustieg über das Band an der Nordseite",
+     "lat": 44.37068,
+     "lon": -121.14345,
+     "z": 878,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Risssystems Nordwestecke",
+     "lat": 44.37066,
+     "lon": -121.14358,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westhöhle",
+     "lat": 44.37056,
+     "lon": -121.14355,
+     "z": 978,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung über das brüchige Band unter Spank the Monkey",
+     "von_z": 878,
+     "bis_z": 900,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105892190/the-northwest-corner"
+    },
+    {
+     "name": "Langes Risssystem an der Nordwestecke, am Ende Querung in die Westhöhle",
+     "von_z": 900,
+     "bis_z": 978,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105892190/the-northwest-corner"
+    },
+    {
+     "name": "Ausstieg aus der Westhöhle zum Gipfel",
+     "von_z": 978,
+     "bis_z": 999,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105892190/the-northwest-corner"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105892190/the-northwest-corner",
+    "https://www.mountainproject.com/route/105892190/the-north-face?print=1"
+   ],
+   "offen": "Jahr nicht gefunden. Vor 1963 ausgeschlossen, weil Watts erst später kletterte. Die Seillänge nach der Westhöhle ist in der Quelle nicht beschrieben, sie ist geschätzt wie bei Monkey Space. Höhen geschätzt.",
+   "gesucht": [
+    "The Northwest Corner Monkey Face 5.12a three pitches Alan Watts first ascent year pitch grades"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_ASTRO_MONKEY",
+   "name": "Astro Monkey",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11d (YDS), 5 oder 6 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Astro Monkey am Weg unter der Westwand",
+     "lat": 44.37049,
+     "lon": -121.14368,
+     "z": 875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Guter Absatz über der ersten Seillänge",
+     "lat": 44.37048,
+     "lon": -121.14362,
+     "z": 902,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterhalb der Bohn Street",
+     "lat": 44.37047,
+     "lon": -121.1435,
+     "z": 945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz Bohn Street",
+     "lat": 44.37049,
+     "lon": -121.14341,
+     "z": 968,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Haarriss mit drei Bohrhaken",
+     "von_z": 875,
+     "bis_z": 902,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/117983209/moving-in-stereo"
+    },
+    {
+     "name": "Weitere Risse an der Westseite, Verlauf nicht beschrieben",
+     "von_z": 902,
+     "bis_z": 945,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461"
+    },
+    {
+     "name": "Letzter Aufschwung zur Bohn Street, Verlauf nicht beschrieben",
+     "von_z": 945,
+     "bis_z": 968,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://rakkup.com/guidebook/smith-rock-climbing/astro-monkey/c10461",
+    "https://rockclimbing.com/routes/North_America/United_States/Oregon/Smith_Rock/10__Monkey_Face_Area",
+    "https://www.mountainproject.com/route/117983209/moving-in-stereo"
+   ],
+   "offen": "Nur Name, Wandseite, Grad und der Einstieg sind belegt. Linie geschätzt. Welche Seillänge die schwerste ist, ist offen. Ein Bildtext sagt, dass Kletterer von hier in Monkey Space weiterstiegen, deshalb endet die Linie an der Bohn Street. Mountain Project nennt womöglich 5.12a.",
+   "gesucht": [
+    "Astro Monkey Monkey Face Smith Rock 6 pitches 5.12a first ascent pitch description"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_THE_BACKBONE",
+   "name": "The Backbone",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Alan Watts",
+    "Ron Kauk"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13a (YDS), 4 Seillängen, 121 m",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Zustieg über das Band zur Kante",
+     "lat": 44.37046,
+     "lon": -121.14336,
+     "z": 908,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der ausgesetzten Kante",
+     "lat": 44.37044,
+     "lon": -121.14345,
+     "z": 920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig des Schuppenrisses der Nordwand",
+     "lat": 44.37045,
+     "lon": -121.14347,
+     "z": 945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der schwersten Stelle",
+     "lat": 44.37048,
+     "lon": -121.14348,
+     "z": 965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung über das brüchige Band auf die Kante",
+     "von_z": 908,
+     "bis_z": 920,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105891922/the-backbone"
+    },
+    {
+     "name": "Ausgesetzte Leistenkletterei an der Kante",
+     "von_z": 920,
+     "bis_z": 945,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105891922/the-backbone"
+    },
+    {
+     "name": "Erste schwere Stelle nach der Rast am Schuppenriss",
+     "von_z": 945,
+     "bis_z": 965,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105891922/the-backbone"
+    },
+    {
+     "name": "Obere Kante zum Gipfel",
+     "von_z": 965,
+     "bis_z": 999,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105891922/the-backbone"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105891922/the-backbone",
+    "https://stg.openbeta.io/climb/05ff66ef-9dbc-5a6d-a712-64735cb35e46/the-backbone"
+   ],
+   "offen": "Jahr nicht gefunden. Vor 1963 ausgeschlossen (Watts und Kauk). Grad der oberen Kante und alle Höhen geschätzt. Der Direkteinstieg ganz von unten ist nicht erfasst.",
+   "gesucht": [
+    "The Backbone 5.13a Monkey Face Ron Kauk first ascent Alan Watts arete four pitches"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Pioneer Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Dave Bohn",
+    "Jim Fraser",
+    "Vivian Staender"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5.7 C0 (YDS), 5 Seillängen, 76 m",
+   "grad_uiaa": "V+, C0",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pioneer Route (Südostseite)",
+     "lat": 44.37048,
+     "lon": -121.14332,
+     "z": 923,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Turm und Hauptfels",
+     "lat": 44.37052,
+     "lon": -121.14334,
+     "z": 938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz Bohn Street",
+     "lat": 44.37049,
+     "lon": -121.14341,
+     "z": 968,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mundhöhle",
+     "lat": 44.37051,
+     "lon": -121.14345,
+     "z": 983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenblock",
+     "lat": 44.37052,
+     "lon": -121.14346,
+     "z": 991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Absätze und eine Rampe zum senkrechten Riss in die Scharte",
+     "von_z": 923,
+     "bis_z": 938,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Um die Ecke und die Wand mit alten Haken zur Bohn Street",
+     "von_z": 938,
+     "bis_z": 968,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Bohrhakenleiter durch die überhängende rote Wand in die Mundhöhle",
+     "von_z": 968,
+     "bis_z": 983,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Panic Point, aus der Höhle an Bohrhaken auf den Nasenblock",
+     "von_z": 983,
+     "bis_z": 991,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    },
+    {
+     "name": "Über den Nasenblock zum Gipfelabsatz und leicht zum Gipfel",
+     "von_z": 991,
+     "bis_z": 999,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105791058/pioneer-route",
+    "https://www.summitpost.org/route/157716/pioneer-route.html",
+    "https://www.summitpost.org/smith-monkey-face/151478",
+    "https://spokesman.com/stories/2007/jun/24/face-of-stone"
+   ],
+   "offen": "Gleiche Linie wie die Pioneer Route.",
+   "gesucht": [],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MONKEY_FACE_PIONEER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONKEY_FACE_ABSTIEG",
+   "name": "Abstieg über den Nasenblock mit freiem Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehklettern zum Nasenblock, dann Abseilen mit zwei 60-m-Seilen",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Abseilfahrt auf der Schutthalde",
+     "lat": 44.37046,
+     "lon": -121.1433,
+     "z": 932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasenblock",
+     "lat": 44.37052,
+     "lon": -121.14346,
+     "z": 991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monkey Face",
+     "lat": 44.37055,
+     "lon": -121.14349,
+     "z": 999,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Freies Abseilen vom Nasenblock auf die Schutthalde",
+     "von_z": 932,
+     "bis_z": 991,
+     "baustein": "Dach und Überhang",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route",
+     "abseilen": true,
+     "hoehe_m": 59
+    },
+    {
+     "name": "Vom Gipfel leicht hinab zum Nasenblock, im Aufstiegssinn eingetragen",
+     "von_z": 991,
+     "bis_z": 999,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105791058/pioneer-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105791058/pioneer-route"
+   ],
+   "offen": "Höhen geschätzt. Andere Möglichkeit ist kurzes Abseilen in die Höhle und eine Seilbrücke zum Hauptfels.",
+   "gesucht": [],
+   "vor_1963": null
+  }
+ ]
+}
