@@ -1,0 +1,889 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LEFROY",
+ "name": "Mount Lefroy",
+ "hoehe": 3423,
+ "lat": 51.36179,
+ "lon": -116.27996,
+ "offen": "Die Abbot Pass Hut (gebaut 1922) wurde 2022 abgerissen, 1963 stand sie.",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Sedimentgestein aus dem Kambrium",
+   "fest": "brüchig",
+   "quelle": "https://wikipedia.com/wiki/Mt._Lefroy"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Lefroy",
+   "lat": 51.36179,
+   "lon": -116.27996,
+   "z": 3423,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/154350"
+  },
+  {
+   "art": "scharte",
+   "name": "Abbot Pass",
+   "lat": 51.36398,
+   "lon": -116.28944,
+   "z": 2925,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Abbot_Pass_hut"
+  },
+  {
+   "art": "huette",
+   "name": "Abbot Pass Hut",
+   "lat": 51.36398,
+   "lon": -116.28944,
+   "z": 2925,
+   "genau": "belegt",
+   "baujahr": 1922,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Abbot_Pass_hut"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Mitre und Lefroy",
+   "lat": 51.3648,
+   "lon": -116.267,
+   "z": 2627,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/mountain/154350"
+  },
+  {
+   "art": "markant",
+   "name": "Senkrechte Wand mit tiefer Rinne",
+   "lat": 51.3715,
+   "lon": -116.2782,
+   "z": 2935,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_LEFROY_WEST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Westwand (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1897,
+   "erstbegeher": "Harold Dixon, Charles Fay, Arthur Michael, J. R. Vanderlip, Charles Noyes, Charles Thompson, Herschel Parker, J. Norman Collie, Peter Sarbach",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "UIAA II, 40 bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Abbot Pass (Platz der früheren Hütte)",
+     "lat": 51.36398,
+     "lon": -116.28944,
+     "z": 2925,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 51.36295,
+     "lon": -116.28583,
+     "z": 3014,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, Mitte",
+     "lat": 51.36181,
+     "lon": -116.28286,
+     "z": 3179,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinnen",
+     "lat": 51.36168,
+     "lon": -116.2812,
+     "z": 3323,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lefroy",
+     "lat": 51.36179,
+     "lon": -116.27996,
+     "z": 3423,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll oder Schnee vom Pass zum Wandfuß",
+     "von_z": 2925,
+     "bis_z": 3014,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    },
+    {
+     "name": "Unterer Firnhang mit Randkluft",
+     "von_z": 3014,
+     "bis_z": 3179,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/mount-lefroy/"
+    },
+    {
+     "name": "Steiler Firnhang, spät im Jahr Blankeis und Felsstufen",
+     "von_z": 3179,
+     "bis_z": 3323,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainconditions.ca/node/4136"
+    },
+    {
+     "name": "Steile Rinnen, kurzer Felsbuckel und Wechtengrat",
+     "von_z": 3323,
+     "bis_z": 3423,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://cdnalpine.blogspot.com/2010/07/mt-lefroy-glacier-peak-with-sara.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Mount Lefroy west face route Abbot hut snow couloir description bergschrund",
+    "Mount Lefroy first ascent August 3 1897 Dixon Collie Sarbach line snow slope from Abbot Pass account",
+    "Mount Lefroy Fuhrmann ledges west face Deathtrap climb guide 45 degrees summit ridge cornice"
+   ],
+   "quellen": [
+    "https://summitpost.org/mountain/154350",
+    "https://wikiwand.com/en/Mount_Lefroy",
+    "https://stevensong.com/mount-lefroy/",
+    "https://cdnalpine.blogspot.com/2010/07/mt-lefroy-glacier-peak-with-sara.html",
+    "https://mountainconditions.ca/node/4136"
+   ],
+   "offen": "Linie folgt dem Weg in OpenStreetMap. 3. August 1897. Kurze Stellen nach Quellen bis 50 Grad, oben Wechten.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_LEFROY_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Mitre und Lefroy",
+     "lat": 51.3648,
+     "lon": -116.267,
+     "z": 2627,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Ostgrat",
+     "lat": 51.36389,
+     "lon": -116.27125,
+     "z": 2890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 51.36389,
+     "lon": -116.27458,
+     "z": 3141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostschulter",
+     "lat": 51.36389,
+     "lon": -116.27708,
+     "z": 3307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lefroy",
+     "lat": 51.36179,
+     "lon": -116.27996,
+     "z": 3423,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufschwung aus dem Sattel",
+     "von_z": 2627,
+     "bis_z": 2890,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    },
+    {
+     "name": "Brüchiger Gratrücken",
+     "von_z": 2890,
+     "bis_z": 3141,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    },
+    {
+     "name": "Schnee und Fels zur Schulter",
+     "von_z": 3141,
+     "bis_z": 3307,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    },
+    {
+     "name": "Gipfelschneide",
+     "von_z": 3307,
+     "bis_z": 3423,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Lefroy east ridge first ascent 1903 climbing route",
+    "Lefroy east ridge Mitre col climb Kaufmann 1903 ascent from Paradise Valley",
+    "Mount Lefroy east side route Mitre glacier ridge climbers report first ascent east arete",
+    "\"Mount Lefroy\" \"east ridge\" climb",
+    "Selected Alpine Climbs Canadian Rockies Mount Lefroy routes west face east ridge north face"
+   ],
+   "quellen": [
+    "https://summitpost.org/mountain/154350"
+   ],
+   "offen": "Zu dieser Route keine Quelle gefunden, auch nicht zum alten Jahr 1903. Die angegebene Quelle belegt nur den Berg. Linie dem Grat im Höhenraster nachgezogen, Werte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_LEFROY_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": 51.37271,
+     "lon": -116.26989,
+     "z": 2269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft der Nordwand",
+     "lat": 51.37037,
+     "lon": -116.27205,
+     "z": 2614,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand, Mitte",
+     "lat": 51.36803,
+     "lon": -116.2742,
+     "z": 3053,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Nordwand",
+     "lat": 51.36506,
+     "lon": -116.27753,
+     "z": 3321,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lefroy",
+     "lat": 51.36179,
+     "lon": -116.27996,
+     "z": 3423,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 2269,
+     "bis_z": 2614,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mattruta.com/2021/05/04/mt-lefroy/"
+    },
+    {
+     "name": "Über der Randkluft in die Wand",
+     "von_z": 2614,
+     "bis_z": 3053,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mattruta.com/2021/05/04/mt-lefroy/"
+    },
+    {
+     "name": "Eiswand mit Felsriegeln",
+     "von_z": 3053,
+     "bis_z": 3321,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mattruta.com/2021/05/04/mt-lefroy/"
+    },
+    {
+     "name": "Ausstieg zum Gipfelgrat",
+     "von_z": 3321,
+     "bis_z": 3423,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Mount Lefroy north face ice climb first ascent route couloir Canadian Rockies",
+    "Mt Lefroy north face skiing bergschrund couloir line from Victoria Glacier",
+    "Lefroy \"north face\" first ascent 1960s 1970s Canadian Alpine Journal serac ice wall Lake Louise"
+   ],
+   "quellen": [
+    "https://mattruta.com/2021/05/04/mt-lefroy/",
+    "https://summitpost.org/mountain/154350"
+   ],
+   "offen": "Belegt ist nur, dass die Nordwand begangen wird (Versuch über der Randkluft abgebrochen, 2021). Zum alten Jahr 1950 und zu Erstbegehern nichts gefunden. Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LEFROY_NORDGRAT_AEMMER",
+   "name": "Nordgrat (Aemmer)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Rudolf Aemmer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Victoria-Gletscher unter dem Nordgrat",
+     "lat": 51.373,
+     "lon": -116.278,
+     "z": 2744,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senkrechte Wand mit tiefer Rinne",
+     "lat": 51.3715,
+     "lon": -116.2782,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hänge über der Wand",
+     "lat": 51.37,
+     "lon": -116.2782,
+     "z": 3056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat erreicht",
+     "lat": 51.367,
+     "lon": -116.2778,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 51.364,
+     "lon": -116.2782,
+     "z": 3343,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lefroy",
+     "lat": 51.36179,
+     "lon": -116.27996,
+     "z": 3423,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Stufen über dem Gletscher",
+     "von_z": 2744,
+     "bis_z": 2935,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+    },
+    {
+     "name": "Rinne an der Wand, Ausweichen auf den Fels links",
+     "von_z": 2935,
+     "bis_z": 3056,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+    },
+    {
+     "name": "Brüchige Rippen, Geröll und Eis",
+     "von_z": 3056,
+     "bis_z": 3230,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+    },
+    {
+     "name": "Langes Stufenschlagen im Eis am Grat",
+     "von_z": 3230,
+     "bis_z": 3343,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+    },
+    {
+     "name": "Fast waagrechter Gipfelgrat",
+     "von_z": 3343,
+     "bis_z": 3423,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1923_files/AJ%201923%20Vol%2035%2041-44%20Fynn%20Canada.pdf"
+   ],
+   "offen": "Laut Alpine Journal 1923 erstmals rund zehn Jahre davor begangen, genaues Jahr nicht genannt. Fynn und Escher stiegen am 31. Juli 1920 durch die Rinne selbst. Verlauf in Worten belegt, Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_LEFROY_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1897,
+   "erstbegeher": "Harold Dixon, Charles Fay, Arthur Michael, J. R. Vanderlip, Charles Noyes, Charles Thompson, Herschel Parker, J. Norman Collie, Peter Sarbach",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "UIAA II, 40 bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Abbot Pass (Platz der früheren Hütte)",
+     "lat": 51.36398,
+     "lon": -116.28944,
+     "z": 2925,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 51.36295,
+     "lon": -116.28583,
+     "z": 3014,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, Mitte",
+     "lat": 51.36181,
+     "lon": -116.28286,
+     "z": 3179,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinnen",
+     "lat": 51.36168,
+     "lon": -116.2812,
+     "z": 3323,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lefroy",
+     "lat": 51.36179,
+     "lon": -116.27996,
+     "z": 3423,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll oder Schnee vom Pass zum Wandfuß",
+     "von_z": 2925,
+     "bis_z": 3014,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    },
+    {
+     "name": "Unterer Firnhang mit Randkluft",
+     "von_z": 3014,
+     "bis_z": 3179,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/mount-lefroy/"
+    },
+    {
+     "name": "Steiler Firnhang, spät im Jahr Blankeis und Felsstufen",
+     "von_z": 3179,
+     "bis_z": 3323,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainconditions.ca/node/4136"
+    },
+    {
+     "name": "Steile Rinnen, kurzer Felsbuckel und Wechtengrat",
+     "von_z": 3323,
+     "bis_z": 3423,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://cdnalpine.blogspot.com/2010/07/mt-lefroy-glacier-peak-with-sara.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/mountain/154350",
+    "https://wikiwand.com/en/Mount_Lefroy",
+    "https://stevensong.com/mount-lefroy/",
+    "https://cdnalpine.blogspot.com/2010/07/mt-lefroy-glacier-peak-with-sara.html",
+    "https://mountainconditions.ca/node/4136"
+   ],
+   "offen": "Gleiche Linie wie die Westwand.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_LEFROY_WEST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_LEFROY_ABSTIEG",
+   "name": "Abstieg (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1897,
+   "erstbegeher": "Harold Dixon, Charles Fay, Arthur Michael, J. R. Vanderlip, Charles Noyes, Charles Thompson, Herschel Parker, J. Norman Collie, Peter Sarbach",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "vor_1963": true,
+   "grad_original": "UIAA II, 40 bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Abbot Pass (Platz der früheren Hütte)",
+     "lat": 51.36398,
+     "lon": -116.28944,
+     "z": 2925,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 51.36295,
+     "lon": -116.28583,
+     "z": 3014,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand, Mitte",
+     "lat": 51.36181,
+     "lon": -116.28286,
+     "z": 3179,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinnen",
+     "lat": 51.36168,
+     "lon": -116.2812,
+     "z": 3323,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lefroy",
+     "lat": 51.36179,
+     "lon": -116.27996,
+     "z": 3423,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll oder Schnee vom Pass zum Wandfuß",
+     "von_z": 2925,
+     "bis_z": 3014,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/154350"
+    },
+    {
+     "name": "Unterer Firnhang mit Randkluft",
+     "von_z": 3014,
+     "bis_z": 3179,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://stevensong.com/mount-lefroy/"
+    },
+    {
+     "name": "Steiler Firnhang, spät im Jahr Blankeis und Felsstufen",
+     "von_z": 3179,
+     "bis_z": 3323,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainconditions.ca/node/4136"
+    },
+    {
+     "name": "Steile Rinnen, kurzer Felsbuckel und Wechtengrat",
+     "von_z": 3323,
+     "bis_z": 3423,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://cdnalpine.blogspot.com/2010/07/mt-lefroy-glacier-peak-with-sara.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [],
+   "quellen": [
+    "https://summitpost.org/mountain/154350",
+    "https://wikiwand.com/en/Mount_Lefroy",
+    "https://stevensong.com/mount-lefroy/",
+    "https://cdnalpine.blogspot.com/2010/07/mt-lefroy-glacier-peak-with-sara.html",
+    "https://mountainconditions.ca/node/4136"
+   ],
+   "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung. Spät im Jahr wird an Eisstellen abgeseilt.",
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MOUNT_LEFROY_WEST_FACE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
