@@ -188,7 +188,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Ludwigshöhe (4341 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
 - [x] Stecknadelhorn (4240 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN.json`
 - [x] Hohberghorn (4218 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
-- [ ] Vincent Pyramid (4215 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID.json`
+- [x] Vincent Pyramid (4215 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID.json`
 - [x] Dürrenhorn / Dirruhorn (4035 m), 1, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
 - [x] Liskamm Westgipfel (4479 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Liskamm Westgipfel.json`
 - [x] Schwarzhorn (Corno Nero) (4321 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Schwarzhorn (Corno Nero).json`
@@ -196,7 +196,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Östliches Breithorn (4138 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`
 - [x] Breithorn, Gendarm (4106 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Gendarm.json`
 - [x] Breithorn, Roccia Nera (4075 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Breithorn, Roccia Nera.json`
-- [ ] Punta Giordani (4046 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
+- [x] Punta Giordani (4046 m), 0, `recherche/massiv_07/NEU_Walliser Alpen_Punta Giordani.json`
 
 ## Stück 3.5 Walliser Alpen, Weissmies (3 Ziele, 11 Einträge)
 

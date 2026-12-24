@@ -1,0 +1,542 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID",
+ "name": "Vincent Pyramid",
+ "hoehe": 4215,
+ "lat": 45.90778,
+ "lon": 7.86194,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, der Normalweg läuft auf Gletscher und Firn, Fels nur am Südostgrat (SummitPost)",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Vincent Pyramid",
+   "lat": 45.90778,
+   "lon": 7.86194,
+   "z": 4215,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Vincent_Pyramid"
+  },
+  {
+   "art": "huette",
+   "name": "Capanna Gnifetti",
+   "lat": 45.89982,
+   "lon": 7.84999,
+   "z": 3647,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_GNIFETTI",
+   "quelle": "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Città di Mantova",
+   "lat": 45.89532,
+   "lon": 7.84793,
+   "z": 3470,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/1569/refuge-garde/refuge-Citta-di-Mantova-Guide-di-Gressoney/en/geo:45.89532,7.84793"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4215 m, 45.9077 / 7.86209, Wikipedia 45.90778 / 7.86194). Capanna Gnifetti 3647 m, Lage 45.89982 / 7.84999 (refuges.info, Luftbild). Rifugio Città di Mantova 3470 m (refuges.info, Bergwelten und Planetmountain nennen 3498 m), Lage 45.89532 / 7.84793 (refuges.info, Luftbild). Colle Vincent und alle Zwischenpunkte geschätzt (Höhen belegt).",
+ "bemerkung_fehlend": "Fehlt: Route der Erstbesteigung von 1819 (nur Südosthang genannt), Neigungen des Normalwegs in Zahlen, Beschreibung des Südostgrats außer der kurzen SummitPost-Seite, Zeiten ab der Hütte.",
+ "routen": [
+  {
+   "id": "ROUTE_VINCENT_PYRAMID_NORMAL_ROUTE_FROM_COL_VINCENT",
+   "name": "Normalweg über den Colle Vincent von der Capanna Gnifetti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1851,
+   "erstbegeher": "Adolph und Hermann Schlagintweit mit Peter Beck, 1851",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lysgletscher unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Vincent",
+     "lat": 45.91027,
+     "lon": 7.86196,
+     "z": 4087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vincent Pyramid",
+     "lat": 45.90778,
+     "lon": 7.86194,
+     "z": 4215,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Lysgletscher zuerst nach Nordosten, dann nach Norden, sanfte Eishänge, Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    },
+    {
+     "name": "Steilerer Abschnitt vor dem Abbiegen, fast unter dem Fels des Balmenhorns",
+     "von_z": 3900,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    },
+    {
+     "name": "Scharf nach rechts Richtung Colle Vincent",
+     "von_z": 4000,
+     "bis_z": 4087,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m"
+    },
+    {
+     "name": "Über die sanften Nordwesthänge zum breiten, flachen Gipfel",
+     "von_z": 4087,
+     "bis_z": 4215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656",
+    "https://www.summitpost.org/mountain/rock/150642/piramide-vincent.html",
+    "https://www.summitpost.org/view_object.php?object_id=150642",
+    "https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m",
+    "https://light.zermatt.ch/en/Media/Attractions/Vincent-Pyramide",
+    "https://zermatt.swiss/p/vincent-pyramide-01tVj000005DpxxIAC",
+    "https://lovevda.it/en/database/7/alpinism/gressoney-la-trinite/vincent-pyramid/2683",
+    "https://www.davplus.de/uploads/images/Nh9ZaraBmjcKgFONWILE1g/spaghettirunde_klein.pdf",
+    "https://en.wikipedia.org/wiki/Vincent_Pyramid",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "Normalweg über die Nordwestseite von der Capanna Gnifetti (SummitPost: F, 600 m Aufstieg ab Gnifetti-Hütte (dort mit 3611 m gesetzt) und 750 m ab Rifugio Mantova, etwa ein halber Tag; Lysgletscher zuerst nach Nordosten, dann nach Norden über sanfte Eishänge, bei etwa 4000 m fast unter dem Balmenhorn scharf rechts Richtung Colle Vincent, dann über die sanften Nordwesthänge zum breiten flachen Gipfel; Bergwelten: von der Hütte über den Gletscherboden Richtung Lysjoch bis unter das Balmenhorn, nach Osten über den Colle Vincent (4087 m) zum Gipfel; DAV-Tourenblatt: bei etwa 4000 m rechts zum Colle Vincent und auf die Vincentpyramide). SummitPost schreibt, die Route erreiche den Colle Vincent nicht, Bergwelten und das DAV-Blatt führen sie über den Sattel, hier steht der Sattel als Wegpunkt. Zermatt.ch nennt den Weg vom Colle Vincent zur Vincentpyramide den meistbegangenen Weg im ganzen Monte-Rosa-Massiv, zuerst benutzt 1851 von den Brüdern Adolph und Hermann Schlagintweit und Peter Beck, deshalb Jahr 1851. Die Erstbesteigung des Berges war am 5. August 1819 durch Johann Nikolaus Vincent mit Jacques Castel und zwei Minenarbeitern über den Südosthang (SummitPost, zermatt.swiss, Bergwelten), Wikipedia nennt den 15. August 1819 und die Brüder Nicolas und Joseph Vincent, hier gilt der 5. August. Rang 4 und frei true für 1851 sind Annahmen (Partie mit einem Führer). Höhe 4215 m (Wikipedia, SummitPost, Bergwelten, zermatt.swiss), Colle Vincent 4087 m (Bergwelten, DAV-Blatt, zermatt.ch). Hütte 3647 m (refuges.info), SummitPost nennt 3611 m. Lage der Wegpunkte geschätzt, die Neigungen nennt SummitPost nicht in Zahlen, die Höhe 3900 m des steileren Abschnitts ist geschätzt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Vincent Pyramid 4215 Normalweg Colle Vincent Erstbesteigung 1819 Schwierigkeit Capanna Gnifetti",
+    "Abruf https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656",
+    "Abruf https://light.zermatt.ch/en/Media/Attractions/Vincent-Pyramide",
+    "Abruf https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VINCENT_PYRAMID_SUEDOSTGRAT_PUNTA_GIORDANI",
+   "name": "Südostgrat von der Punta Giordani (Cresta del Soldato)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III (UIAA, SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punta Giordani",
+     "lat": 45.90576,
+     "lon": 7.8678,
+     "z": 4046,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vincent Pyramid",
+     "lat": 45.90778,
+     "lon": 7.86194,
+     "z": 4215,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Südwestgrat und Indrengletscher zur Punta Giordani",
+     "von_z": 3647,
+     "bis_z": 4046,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/p-giordani-sw-flank-and-p-v-se-ridge/164044"
+    },
+    {
+     "name": "Südostgrat, großer Block rechts umgehen, kurze Schneestücke zwischen steileren Felsen",
+     "von_z": 4046,
+     "bis_z": 4215,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/p-giordani-sw-flank-and-p-v-se-ridge/164044"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/p-giordani-sw-flank-and-p-v-se-ridge/164044",
+    "https://Summitpost.org/piramide-vincent-cresta-del-soldato/160948"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost führt eine Route 'Cresta del Soldato' am Südostgrat und beschreibt in einer anderen Seite Südwestflanke der Punta Giordani und Südostgrat der Vincent Pyramid: von der Gnifetti-Hütte, der Südwestgrat der Punta Giordani wird bis etwa 3800 m begangen, dort nach rechts zum Indrengletscher, Gesamtschwierigkeit UIAA III, der Autor bewertet den Fels des Südostgrats mit G 4 bis 5 und das UIAA II, G 3 des Waeber-Führers als zu leicht, der Südwestgrat ist blockig, leicht, aber lose, am Südostgrat wird ein großer Block rechts umgangen und an der Kante geklettert, dazwischen kurze Schneestücke. SummitPost nennt außerdem den Südosthang als Weg der Erstbesteigung 1819, das ist hier nicht gleichgesetzt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Vincent Pyramid 4215 Normalweg Colle Vincent Erstbesteigung 1819 Schwierigkeit Capanna Gnifetti",
+    "Abruf https://summitpost.org/p-giordani-sw-flank-and-p-v-se-ridge/164044"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_VINCENT_PYRAMID_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg über den Colle Vincent",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1851,
+   "erstbegeher": "Adolph und Hermann Schlagintweit mit Peter Beck, 1851",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lysgletscher unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Vincent",
+     "lat": 45.91027,
+     "lon": 7.86196,
+     "z": 4087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vincent Pyramid",
+     "lat": 45.90778,
+     "lon": 7.86194,
+     "z": 4215,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Lysgletscher zuerst nach Nordosten, dann nach Norden, sanfte Eishänge, Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    },
+    {
+     "name": "Steilerer Abschnitt vor dem Abbiegen, fast unter dem Fels des Balmenhorns",
+     "von_z": 3900,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    },
+    {
+     "name": "Scharf nach rechts Richtung Colle Vincent",
+     "von_z": 4000,
+     "bis_z": 4087,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m"
+    },
+    {
+     "name": "Über die sanften Nordwesthänge zum breiten, flachen Gipfel",
+     "von_z": 4087,
+     "bis_z": 4215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656",
+    "https://www.summitpost.org/mountain/rock/150642/piramide-vincent.html",
+    "https://www.summitpost.org/view_object.php?object_id=150642",
+    "https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m",
+    "https://light.zermatt.ch/en/Media/Attractions/Vincent-Pyramide",
+    "https://zermatt.swiss/p/vincent-pyramide-01tVj000005DpxxIAC",
+    "https://lovevda.it/en/database/7/alpinism/gressoney-la-trinite/vincent-pyramid/2683",
+    "https://www.davplus.de/uploads/images/Nh9ZaraBmjcKgFONWILE1g/spaghettirunde_klein.pdf",
+    "https://en.wikipedia.org/wiki/Vincent_Pyramid",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "SummitPost: F. Gleiche Linie wie ROUTE_VINCENT_PYRAMID_NORMAL_ROUTE_FROM_COL_VINCENT.",
+   "gesucht": [
+    "Vincent Pyramid 4215 Normalweg Colle Vincent Erstbesteigung 1819 Schwierigkeit Capanna Gnifetti",
+    "Abruf https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656",
+    "Abruf https://light.zermatt.ch/en/Media/Attractions/Vincent-Pyramide",
+    "Abruf https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_VINCENT_PYRAMID_NORMAL_ROUTE_FROM_COL_VINCENT"
+  },
+  {
+   "id": "MM_NEU_VINCENT_PYRAMID_ABSTIEG",
+   "name": "Üblicher Abstieg: über die Aufstiegsroute zur Capanna Gnifetti",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1851,
+   "erstbegeher": "Adolph und Hermann Schlagintweit mit Peter Beck, 1851",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "F (SummitPost)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Capanna Gnifetti",
+     "lat": 45.89982,
+     "lon": 7.84999,
+     "z": 3647,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lysgletscher unter dem Balmenhorn",
+     "lat": 45.91073,
+     "lon": 7.8554,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle Vincent",
+     "lat": 45.91027,
+     "lon": 7.86196,
+     "z": 4087,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vincent Pyramid",
+     "lat": 45.90778,
+     "lon": 7.86194,
+     "z": 4215,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Lysgletscher zuerst nach Nordosten, dann nach Norden, sanfte Eishänge, Spalten oft verdeckt, Anseilen nötig",
+     "von_z": 3647,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    },
+    {
+     "name": "Steilerer Abschnitt vor dem Abbiegen, fast unter dem Fels des Balmenhorns",
+     "von_z": 3900,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    },
+    {
+     "name": "Scharf nach rechts Richtung Colle Vincent",
+     "von_z": 4000,
+     "bis_z": 4087,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m"
+    },
+    {
+     "name": "Über die sanften Nordwesthänge zum breiten, flachen Gipfel",
+     "von_z": 4087,
+     "bis_z": 4215,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656",
+    "https://www.summitpost.org/mountain/rock/150642/piramide-vincent.html",
+    "https://www.summitpost.org/view_object.php?object_id=150642",
+    "https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m",
+    "https://light.zermatt.ch/en/Media/Attractions/Vincent-Pyramide",
+    "https://zermatt.swiss/p/vincent-pyramide-01tVj000005DpxxIAC",
+    "https://lovevda.it/en/database/7/alpinism/gressoney-la-trinite/vincent-pyramid/2683",
+    "https://www.davplus.de/uploads/images/Nh9ZaraBmjcKgFONWILE1g/spaghettirunde_klein.pdf",
+    "https://en.wikipedia.org/wiki/Vincent_Pyramid",
+    "https://www.refuges.info/point/2066/refuge-garde/refuge-Giovanni-Gnifetti/en/geo:45.89982,7.84999"
+   ],
+   "offen": "SummitPost: Abstieg in umgekehrter Richtung auf demselben Weg, runter bis zur Hütte. Gleiche Linie wie ROUTE_VINCENT_PYRAMID_NORMAL_ROUTE_FROM_COL_VINCENT.",
+   "gesucht": [
+    "Vincent Pyramid 4215 Normalweg Colle Vincent Erstbesteigung 1819 Schwierigkeit Capanna Gnifetti",
+    "Abruf https://www.summitpost.org/piramide-vincent-nw-slope-normal-route/922656",
+    "Abruf https://light.zermatt.ch/en/Media/Attractions/Vincent-Pyramide",
+    "Abruf https://www.bergwelten.com/a/bergportrait-vincentpyramide-4-215-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_VINCENT_PYRAMID_NORMAL_ROUTE_FROM_COL_VINCENT"
+  }
+ ]
+}
