@@ -330,7 +330,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 67.1 Katalonische Berge, Pedraforca (1 Ziele, 0 Einträge)
 
-- [ ] Pedraforca (2506 m), 0, `recherche/massiv_72/NEU_Katalonische Berge_Pedraforca.json`
+- [x] Pedraforca (2506 m), 0, `recherche/massiv_72/NEU_Katalonische Berge_Pedraforca.json`
 
 ### Stück 154.1 Korsika (1 Ziele, 3 Einträge)
 
