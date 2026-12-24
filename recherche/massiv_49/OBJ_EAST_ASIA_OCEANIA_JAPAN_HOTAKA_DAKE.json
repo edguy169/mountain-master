@@ -1,0 +1,2174 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_HOTAKA_DAKE",
+ "name": "Hotaka-dake",
+ "hoehe": 3190,
+ "lat": 36.28917,
+ "lon": 137.64806,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oku Hotaka",
+   "lat": 36.28917,
+   "lon": 137.64806,
+   "z": 3190,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  },
+  {
+   "art": "huette",
+   "name": "Hotakadake Berghütte",
+   "lat": 36.2927,
+   "lon": 137.6515,
+   "z": 2983,
+   "genau": "geschätzt",
+   "baujahr": 1924,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  },
+  {
+   "art": "huette",
+   "name": "Dakesawa Hütte",
+   "lat": 36.273,
+   "lon": 137.6462,
+   "z": 2180,
+   "genau": "geschätzt",
+   "baujahr": 1956,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  },
+  {
+   "art": "huette",
+   "name": "Karasawa Hütte",
+   "lat": 36.2993,
+   "lon": 137.6628,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": 1939,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  },
+  {
+   "art": "markant",
+   "name": "Gendarme",
+   "lat": 36.2871,
+   "lon": 137.6442,
+   "z": 3163,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HOTAKA_DAKE_KARASAWA_NORMAL_ROUTE",
+   "name": "Normalweg durch das Karasawa über den Zaiten Rücken (ザイテングラート)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Leitern und Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Karasawa Berghaus im Karasawa",
+     "lat": 36.2993,
+     "lon": 137.6628,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karasawa Fuß des Zaiten Rückens",
+     "lat": 36.2953,
+     "lon": 137.657,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karasawa Berghütte im Shiradashi Sattel",
+     "lat": 36.2927,
+     "lon": 137.6515,
+     "z": 2983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kar unter dem Rücken",
+     "von_z": 2350,
+     "bis_z": 2485,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Zaiten Rücken",
+     "von_z": 2485,
+     "bis_z": 2983,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Leitern und Ketten über der Hütte",
+     "von_z": 2983,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=251471",
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf"
+   ],
+   "offen": "Der übliche Weg auf den Oku Hotaka. 1906 erste bekannte Besteigung durch 阿部郡治, sein Weg ist nicht belegt, daher kein Jahr. Punkte nach Geländehöhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (ザイテングラート)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=251471 (ザイテングラート 奥穂高)",
+    "Treffer der Websuche https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf (奥穂高 登山道)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Karasawa und Zaiten Rücken)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Leicht Berghaus im Karasawa",
+     "lat": 36.2993,
+     "lon": 137.6628,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Fuß des Zaiten Rückens",
+     "lat": 36.2953,
+     "lon": 137.657,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Berghütte im Shiradashi Sattel",
+     "lat": 36.2927,
+     "lon": 137.6515,
+     "z": 2983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kar unter dem Rücken",
+     "von_z": 2350,
+     "bis_z": 2485,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Zaiten Rücken",
+     "von_z": 2485,
+     "bis_z": 2983,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Leitern und Ketten über der Hütte",
+     "von_z": 2983,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=251471"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (涸沢から奥穂高)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=251471 (奥穂高 涸沢)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_HOTAKA_DAKE_KARASAWA_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_ABSTIEG",
+   "name": "Abstieg über den Zaiten Rücken ins Karasawa",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Berghaus im Karasawa",
+     "lat": 36.2993,
+     "lon": 137.6628,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Fuß des Zaiten Rückens",
+     "lat": 36.2953,
+     "lon": 137.657,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Berghütte im Shiradashi Sattel",
+     "lat": 36.2927,
+     "lon": 137.6515,
+     "z": 2983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kar unter dem Rücken",
+     "von_z": 2350,
+     "bis_z": 2485,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Zaiten Rücken",
+     "von_z": 2485,
+     "bis_z": 2983,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Leitern und Ketten über der Hütte",
+     "von_z": 2983,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=251471"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=251471 (ザイテングラート 下り)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_HOTAKA_DAKE_KARASAWA_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_HOTAKA_DAKE_KITAKAMA_RIDGE_TRAVERSE",
+   "name": "Höhenweg vom Yari über die Gratlinie zum Oku Hotaka (槍穂高縦走)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg, sehr ausgesetzt",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Traverse Hütte unter dem Yari",
+     "lat": 36.3406,
+     "lon": 137.6473,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traverse Minamidake",
+     "lat": 36.3188,
+     "lon": 137.6512,
+     "z": 3033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traverse Tiefster Punkt der Scharte",
+     "lat": 36.312,
+     "lon": 137.6505,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traverse Kita Hotaka Hütte",
+     "lat": 36.3033,
+     "lon": 137.6529,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Traverse Karasawadake",
+     "lat": 36.2955,
+     "lon": 137.6492,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat über Nakadake",
+     "von_z": 3080,
+     "bis_z": 3033,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Abstieg in die große Scharte",
+     "von_z": 3033,
+     "bis_z": 2750,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Zackengrat und Steilstufe",
+     "von_z": 2750,
+     "bis_z": 3090,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Schmaler Grat mit Leitern",
+     "von_z": 3090,
+     "bis_z": 3110,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Über die Hütte zum Gipfel",
+     "von_z": 3110,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=2006",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=305415"
+   ],
+   "offen": "In der alten Liste steht hier der Name Kitakama Gratüberschreitung. Der Kitakama Grat gehört zum Yari, eine eigene Route dieses Namens am Hotaka wurde nicht gefunden. Eingetragen ist der Gratweg vom Yari zum Hotaka. Dabei geht es mehrmals runter. Jahr nicht belegt, Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (槍穂高 縦走)",
+    "Treffer der Websuche https://www.yamakei-online.com/yama-ya/detail.php?id=2006 (大キレット 縦走)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=305415 (大キレット ジャンダルム 縦走)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_JUTARO",
+   "name": "Jutaro Weg und Hängegrat über den Maehotaka (重太郎新道・吊尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Leitern und Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Jutaro Berghütte Dakesawa",
+     "lat": 36.273,
+     "lon": 137.6462,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jutaro Aussicht Kamoshika",
+     "lat": 36.2757,
+     "lon": 137.6562,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jutaro Kimiko Ebene",
+     "lat": 36.2808,
+     "lon": 137.659,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jutaro Tiefster Punkt Hängegrat",
+     "lat": 36.285,
+     "lon": 137.6545,
+     "z": 2935,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Weg mit Leitern",
+     "von_z": 2180,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Platten mit Ketten",
+     "von_z": 2500,
+     "bis_z": 2910,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Querung am Hängegrat",
+     "von_z": 2910,
+     "bis_z": 2935,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Aufschwung zum Gipfel",
+     "von_z": 2935,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://yamap.com/activities/8267087"
+   ],
+   "offen": "Von Kamikochi durch das Dakesawa. Leitern und eine plattige Stufe mit Kette. Baujahr hier nicht belegt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (重太郎新道 吊尾根)",
+    "Treffer der Websuche https://yamap.com/activities/8267087 (重太郎新道)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_SHIRADASHI",
+   "name": "Weg durch die Shiradashi Schlucht (白出沢)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg, steiler Schutt",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Shiradashi Eingang der Schlucht",
+     "lat": 36.2942,
+     "lon": 137.622,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiradashi Brücke Jutaro",
+     "lat": 36.2931,
+     "lon": 137.6265,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiradashi Alte Lastenhütte",
+     "lat": 36.2932,
+     "lon": 137.633,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiradashi Obere Schuttrinne",
+     "lat": 36.2926,
+     "lon": 137.642,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiradashi Berghütte im Shiradashi Sattel",
+     "lat": 36.2927,
+     "lon": 137.6515,
+     "z": 2983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg",
+     "von_z": 1770,
+     "bis_z": 1890,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19852154/images/269341655"
+    },
+    {
+     "name": "Querungen am Fels",
+     "von_z": 1890,
+     "bis_z": 2200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19852154/images/269341655"
+    },
+    {
+     "name": "Steile Schuttrinne",
+     "von_z": 2200,
+     "bis_z": 2620,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19852154/images/269341655"
+    },
+    {
+     "name": "Oberer Teil zum Sattel",
+     "von_z": 2620,
+     "bis_z": 2983,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19852154/images/269341655"
+    },
+    {
+     "name": "Leitern zum Gipfel",
+     "von_z": 2983,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19852154/images/269341655"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/19852154/images/269341655",
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf"
+   ],
+   "offen": "Von Shin Hotaka. Höhen von Brücke, alter Hütte und Sattel nach einem Tourenbericht. Jahr nicht gefunden. Lage geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://yamap.com/activities/19852154/images/269341655 (白出沢ルート)",
+    "Treffer der Websuche https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf (白出沢)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_NISHIHO",
+   "name": "Grat vom Nishihotaka über den Gendarme (西穂高から奥穂高)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": [
+    "鵜殿正雄"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg ohne Sicherungen an den Schlüsselstellen",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westgrat Gipfel Nishihotaka",
+     "lat": 36.27917,
+     "lon": 137.63007,
+     "z": 2909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Sattel Tengu",
+     "lat": 36.2838,
+     "lon": 137.6385,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Gendarme",
+     "lat": 36.2871,
+     "lon": 137.6442,
+     "z": 3163,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat Pferderücken Umanose",
+     "lat": 36.2884,
+     "lon": 137.6463,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zackengrat mit schrägen Platten",
+     "von_z": 2909,
+     "bis_z": 2830,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Aufschwung zum Gendarme",
+     "von_z": 2830,
+     "bis_z": 3163,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Eselsohr und Pferderücken",
+     "von_z": 3163,
+     "bis_z": 3150,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3190,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=280024",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=136803"
+   ],
+   "offen": "Gilt als der schwerste normale Bergweg. 1912 erstmals durch 鵜殿正雄 begangen. Es geht vielfach runter und wieder hinauf. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (西穂高 奥穂高 縦走)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=280024 (ジャンダルム 馬の背)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=136803 (西穂高 奥穂高)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_TENGUSAWA",
+   "name": "Durch die Tengu Schlucht zum Gendarme (天狗沢)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Tengu Berghütte Dakesawa West",
+     "lat": 36.2732,
+     "lon": 137.6458,
+     "z": 2175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Schlucht Mitte",
+     "lat": 36.28,
+     "lon": 137.6425,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Sattel Tengu West",
+     "lat": 36.2838,
+     "lon": 137.6385,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Gendarme West",
+     "lat": 36.2871,
+     "lon": 137.6442,
+     "z": 3163,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Schuttschlucht",
+     "von_z": 2175,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19947510"
+    },
+    {
+     "name": "Loser Schutt zum Sattel",
+     "von_z": 2500,
+     "bis_z": 2830,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19947510"
+    },
+    {
+     "name": "Gratfelsen zum Gendarme",
+     "von_z": 2830,
+     "bis_z": 3163,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19947510"
+    },
+    {
+     "name": "Pferderücken zum Gipfel",
+     "von_z": 3163,
+     "bis_z": 3190,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/19947510"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/19947510",
+    "https://www.yamakei-online.com/cl_record/detail.php?id=318343"
+   ],
+   "offen": "Von Kamikochi über die Dakesawa Hütte. Die oberste Schlucht ist loser Schutt. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://yamap.com/activities/19947510 (天狗沢ルート ジャンダルム)",
+    "Treffer der Websuche https://www.yamakei-online.com/cl_record/detail.php?id=318343 (天狗沢 天狗のコル)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_NISHIONE",
+   "name": "Westrippe des Karasawadake im Winter (涸沢岳西尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Wintertour",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Winter Talgrund bei Shirade",
+     "lat": 36.294,
+     "lon": 137.6215,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winter Kamm Kamata Fuji",
+     "lat": 36.295,
+     "lon": 137.634,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winter Gipfel Karasawadake",
+     "lat": 36.2955,
+     "lon": 137.6492,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winter Hütte unter dem Oku",
+     "lat": 36.2927,
+     "lon": 137.6515,
+     "z": 2983,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bewaldeter Rücken",
+     "von_z": 1750,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2350,
+     "bis_z": 3110,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 3110,
+     "bis_z": 2983,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf"
+    },
+    {
+     "name": "Eisige Leitern zum Gipfel",
+     "von_z": 2983,
+     "bis_z": 3190,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf",
+    "https://www.kojitusanso.jp/tozan-report/detail/?fm=5532"
+   ],
+   "offen": "Der übliche Winterzugang von Shin Hotaka. Vom Karasawadake geht es kurz runter zum Sattel. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Treffer der Websuche https://www.pref.gifu.lg.jp/uploaded/attachment/362812.pdf (涸沢岳西尾根)",
+    "Treffer der Websuche https://www.kojitusanso.jp/tozan-report/detail/?fm=5532 (涸沢岳西尾根 冬期)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_MINAMIRYO",
+   "name": "Südgrat des Oku Hotaka (奥穂高南稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": [
+    "Walter Weston"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Kletterroute, Grad nicht angegeben",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Suedgrat Schneefeld Dakesawa",
+     "lat": 36.276,
+     "lon": 137.647,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suedgrat Einstieg Südgrat",
+     "lat": 36.2815,
+     "lon": 137.6488,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suedgrat Wendeltreppe",
+     "lat": 36.2848,
+     "lon": 137.6486,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suedgrat Kopf des Südgrats",
+     "lat": 36.2879,
+     "lon": 137.6483,
+     "z": 3095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld mit Spalten",
+     "von_z": 2200,
+     "bis_z": 2480,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33069635/article"
+    },
+    {
+     "name": "Latschen und Felsstufen",
+     "von_z": 2480,
+     "bis_z": 2830,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33069635/article"
+    },
+    {
+     "name": "Ausgesetzte Aufschwünge",
+     "von_z": 2830,
+     "bis_z": 3095,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33069635/article"
+    },
+    {
+     "name": "Grasfleck und Gipfelgrat",
+     "von_z": 3095,
+     "bis_z": 3190,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33069635/article"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/33069635/article",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1912 erstmals durch Walter Weston. Vom Dakesawa, mit dichtem Latschengestrüpp und losem Gestein oben. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamap.com/activities/33069635/article (奥穂高南稜)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (奥穂南稜)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_KOBUONE",
+   "name": "Kobu Grat (コブ尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kobu Fuß des Kobu Grats",
+     "lat": 36.2825,
+     "lon": 137.6443,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kobu Kopf der Kobu",
+     "lat": 36.2854,
+     "lon": 137.6447,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Gratstufen",
+     "von_z": 2740,
+     "bis_z": 2860,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/8267087"
+    },
+    {
+     "name": "Übergang zum Gipfel",
+     "von_z": 2860,
+     "bis_z": 3190,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/8267087"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://yamap.com/activities/8267087"
+   ],
+   "offen": "Nur der Name ist belegt. Lage, Linie und Grad geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "Treffer der Websuche https://yamap.com/activities/8267087 (コブ尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_HIDAONE",
+   "name": "Hida Grat am Gendarme (ジャンダルム飛騨尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": [
+    "北上四郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hida Fuß des Hida Grats",
+     "lat": 36.2887,
+     "lon": 137.6408,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hida Hida Grat Mitte",
+     "lat": 36.2878,
+     "lon": 137.6424,
+     "z": 3060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hida Gendarme Nordwest",
+     "lat": 36.2872,
+     "lon": 137.6441,
+     "z": 3163,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.28917,
+     "lon": 137.64806,
+     "z": 3190,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2930,
+     "bis_z": 3060,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Obere Türme",
+     "von_z": 3060,
+     "bis_z": 3163,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Gratweg zum Gipfel",
+     "von_z": 3163,
+     "bis_z": 3190,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "1930 erstmals durch 北上四郎 im Alleingang. Linie, Höhen und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (ジャンダルム飛騨尾根)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_HOTAKA_MAEHO_KITAONE",
+   "name": "Nordgrat des Maehotaka (前穂高北尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1924,
+   "erstbegeher": [
+    "慶應義塾大学"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "III bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nordgrat Kessel Karasawa unten",
+     "lat": 36.294,
+     "lon": 137.668,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Sattel zwischen fünf und sechs",
+     "lat": 36.2866,
+     "lon": 137.6692,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Turm Fünf",
+     "lat": 36.2855,
+     "lon": 137.6683,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Turm Vier",
+     "lat": 36.2845,
+     "lon": 137.6668,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Turm Drei",
+     "lat": 36.2835,
+     "lon": 137.6648,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat Gipfel Maehotaka",
+     "lat": 36.2818,
+     "lon": 137.661,
+     "z": 3090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee und Schutt zum Sattel",
+     "von_z": 2320,
+     "bis_z": 2500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    },
+    {
+     "name": "Fünfter Turm",
+     "von_z": 2500,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    },
+    {
+     "name": "Steile Stelle am vierten Turm",
+     "von_z": 2600,
+     "bis_z": 2750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    },
+    {
+     "name": "Block und Riss",
+     "von_z": 2750,
+     "bis_z": 2880,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    },
+    {
+     "name": "Letzte Türme",
+     "von_z": 2880,
+     "bis_z": 3090,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://yamap.com/activities/33618117/article",
+    "https://yamap.com/activities/12314958",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "Die klassische Gratkletterei am Hotaka. 1924 erstmals durch Studenten der Universität Keio. Endet auf dem Maehotaka, von dort über den Hängegrat weiter. Viel loses Gestein. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamap.com/activities/33618117/article (前穂高北尾根)",
+    "Treffer der Websuche https://yamap.com/activities/12314958 (前穂北尾根)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (前穂北尾根)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOTAKA_4MINE_HOJO",
+   "name": "Ostwand des vierten Turms, Hojo Shinmura Route (前穂四峰正面壁北条・新村)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "erstbegeher": [
+    "北条",
+    "新村"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hojo Wandfuß Turm Vier",
+     "lat": 36.2838,
+     "lon": 137.6687,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hojo Unter dem Überhang",
+     "lat": 36.2841,
+     "lon": 137.6678,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hojo Ausstieg am Turm",
+     "lat": 36.2845,
+     "lon": 137.6668,
+     "z": 2750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2390,
+     "bis_z": 2580,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Überhang und obere Wand",
+     "von_z": 2580,
+     "bis_z": 2750,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "1933 erstmals begangen, erste Winterbegehung 1957 an der Wand durch 芳野満彦. Die genaue Linie ist nicht belegt, Punkte und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (4峰正面壁北条新村)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (前穂IV峰正面壁)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOTAKA_4MINE_MATSUTAKA",
+   "name": "Ostwand des vierten Turms, Matsutaka Route (前穂四峰正面壁松高)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1938,
+   "erstbegeher": [
+    "松本高等学校"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Matsutaka Wandfuß rechts",
+     "lat": 36.2842,
+     "lon": 137.669,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Matsutaka Bänder in Wandmitte",
+     "lat": 36.2845,
+     "lon": 137.6679,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Matsutaka Ausstieg rechts",
+     "lat": 36.2848,
+     "lon": 137.6668,
+     "z": 2745,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen",
+     "von_z": 2410,
+     "bis_z": 2600,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2600,
+     "bis_z": 2745,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1938 erstmals durch die Matsumoto Oberschule. Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (4峰正面壁松高)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOTAKA_MAEHO_UGANRYO",
+   "name": "Rechter Felsgrat der Maehotaka Ostwand (前穂東壁右岩稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ostwand Fuß des rechten Felsgrats",
+     "lat": 36.2808,
+     "lon": 137.6665,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Felsgrat Mitte",
+     "lat": 36.2812,
+     "lon": 137.6645,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand Ausstieg Ostwand",
+     "lat": 36.2816,
+     "lon": 137.662,
+     "z": 3020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Felsgrat",
+     "von_z": 2580,
+     "bis_z": 2820,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Oberer Felsgrat",
+     "von_z": 2820,
+     "bis_z": 3020,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "Von der Okumatashiro Seite. Name aus der Übersicht zum Berg, Linie, Grad und Höhen geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (前穂東壁 右岩稜)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOTAKA_MAEHO_DFACE",
+   "name": "D Flanke der Maehotaka Ostwand (前穂東壁Dフェース)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dflanke Fuß der D Flanke",
+     "lat": 36.2812,
+     "lon": 137.6655,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dflanke D Flanke Mitte",
+     "lat": 36.2814,
+     "lon": 137.6638,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dflanke Ausstieg D Flanke",
+     "lat": 36.2817,
+     "lon": 137.662,
+     "z": 3010,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Flanke",
+     "von_z": 2660,
+     "bis_z": 2850,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 2850,
+     "bis_z": 3010,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "Nur der Name ist belegt. Linie und Grad geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (前穂東壁Dフェース)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOTAKA_MYOJIN_SHURYO",
+   "name": "Hauptgrat des Myojin zum Maehotaka (明神岳主稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Gratkletterei",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Myojin Fuß des Südwestgrats",
+     "lat": 36.27,
+     "lon": 137.655,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myojin Myojin Hauptgipfel",
+     "lat": 36.2756,
+     "lon": 137.6645,
+     "z": 2931,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myojin Myojin zweiter Turm",
+     "lat": 36.2768,
+     "lon": 137.6638,
+     "z": 2940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myojin Gipfel Maehotaka",
+     "lat": 36.2818,
+     "lon": 137.661,
+     "z": 3090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldrücken",
+     "von_z": 2100,
+     "bis_z": 2931,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    },
+    {
+     "name": "Wand und Platten am zweiten Turm",
+     "von_z": 2931,
+     "bis_z": 2940,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    },
+    {
+     "name": "Brüchiger Grat zum Maehotaka",
+     "von_z": 2940,
+     "bis_z": 3090,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/33618117/article"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/33618117/article",
+    "https://yamap.com/activities/12314958"
+   ],
+   "offen": "Ein Bericht beschreibt den Grat im Abstieg vom Maehotaka, mit dem zweiten Turm als schwerster Stelle. Endet hier auf dem Maehotaka. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamap.com/activities/33618117/article (明神主稜)",
+    "Treffer der Websuche https://yamap.com/activities/12314958 (明神主稜)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Weitere Wände am Maehotaka (A bis C Flanke, Südostwand, Vorderwand) nennt Wikipedia nur als Wand, einzelne Routen dort sind nicht belegt. Gestein nicht belegt."
+}
