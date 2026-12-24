@@ -1,0 +1,2381 @@
+{
+ "hinweis": "Am Laserscan mit 1 m neu gesetzte Lagen (G8). Reihenfolge der Routen nach Mountain Project und sierraphotography.com, The Trough nach OpenStreetMap",
+ "feldlinien_hinweis": "Risse und Verschneidungen, denen die Felder am Fels folgen (Breitengrad, Längengrad, Höhe), schnitte sind die Höhen, an denen sich die Kletterei ändert",
+ "feldlinien": [
+  {
+   "linie": [
+    [
+     33.760419,
+     -116.684743,
+     2258
+    ],
+    [
+     33.760302,
+     -116.684654,
+     2280
+    ],
+    [
+     33.760189,
+     -116.684597,
+     2302
+    ]
+   ],
+   "schnitte": [
+    2280
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.76017,
+     -116.684621,
+     2306
+    ],
+    [
+     33.76007,
+     -116.684633,
+     2320
+    ],
+    [
+     33.759999,
+     -116.684647,
+     2334
+    ]
+   ],
+   "schnitte": []
+  },
+  {
+   "linie": [
+    [
+     33.760118,
+     -116.684569,
+     2321
+    ],
+    [
+     33.76005,
+     -116.684543,
+     2345
+    ],
+    [
+     33.759933,
+     -116.684468,
+     2371
+    ]
+   ],
+   "schnitte": [
+    2347
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.760315,
+     -116.68485,
+     2256
+    ],
+    [
+     33.760214,
+     -116.684819,
+     2282
+    ],
+    [
+     33.760113,
+     -116.684761,
+     2306
+    ],
+    [
+     33.759987,
+     -116.684748,
+     2330
+    ]
+   ],
+   "schnitte": [
+    2283,
+    2310
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.760209,
+     -116.684982,
+     2255
+    ],
+    [
+     33.760136,
+     -116.684952,
+     2279
+    ]
+   ],
+   "schnitte": []
+  },
+  {
+   "linie": [
+    [
+     33.760133,
+     -116.684935,
+     2283
+    ],
+    [
+     33.760053,
+     -116.684898,
+     2306
+    ],
+    [
+     33.759941,
+     -116.68487,
+     2330
+    ]
+   ],
+   "schnitte": [
+    2306
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.760046,
+     -116.685017,
+     2286
+    ],
+    [
+     33.759952,
+     -116.684993,
+     2309
+    ],
+    [
+     33.759866,
+     -116.684964,
+     2332
+    ]
+   ],
+   "schnitte": [
+    2320
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.760146,
+     -116.685102,
+     2249
+    ],
+    [
+     33.760065,
+     -116.685078,
+     2275
+    ],
+    [
+     33.760005,
+     -116.685089,
+     2289
+    ]
+   ],
+   "schnitte": [
+    2272
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.759961,
+     -116.685115,
+     2296
+    ],
+    [
+     33.759913,
+     -116.685082,
+     2308
+    ]
+   ],
+   "schnitte": []
+  },
+  {
+   "linie": [
+    [
+     33.759844,
+     -116.68511,
+     2314
+    ],
+    [
+     33.759719,
+     -116.685014,
+     2334
+    ]
+   ],
+   "schnitte": []
+  },
+  {
+   "linie": [
+    [
+     33.760055,
+     -116.685223,
+     2250
+    ],
+    [
+     33.759983,
+     -116.685193,
+     2276
+    ],
+    [
+     33.759939,
+     -116.685163,
+     2290
+    ]
+   ],
+   "schnitte": [
+    2272
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.759989,
+     -116.68534,
+     2249
+    ],
+    [
+     33.75995,
+     -116.685315,
+     2263
+    ],
+    [
+     33.759887,
+     -116.685266,
+     2283
+    ]
+   ],
+   "schnitte": [
+    2268
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.759905,
+     -116.685452,
+     2245
+    ],
+    [
+     33.759845,
+     -116.685378,
+     2270
+    ],
+    [
+     33.759803,
+     -116.685253,
+     2293
+    ],
+    [
+     33.759782,
+     -116.685161,
+     2309
+    ]
+   ],
+   "schnitte": [
+    2269
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.760338,
+     -116.684577,
+     2284
+    ],
+    [
+     33.760244,
+     -116.684484,
+     2310
+    ],
+    [
+     33.760235,
+     -116.68446,
+     2330
+    ],
+    [
+     33.760176,
+     -116.684444,
+     2352
+    ],
+    [
+     33.760019,
+     -116.684357,
+     2374
+    ]
+   ],
+   "schnitte": [
+    2310,
+    2329,
+    2351
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.760347,
+     -116.68446,
+     2291
+    ],
+    [
+     33.760365,
+     -116.684421,
+     2306
+    ],
+    [
+     33.760332,
+     -116.684375,
+     2328
+    ],
+    [
+     33.760291,
+     -116.684376,
+     2352
+    ],
+    [
+     33.760131,
+     -116.684314,
+     2380
+    ]
+   ],
+   "schnitte": [
+    2306,
+    2329,
+    2352
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.759415,
+     -116.685336,
+     2253
+    ],
+    [
+     33.759464,
+     -116.685268,
+     2277
+    ],
+    [
+     33.759505,
+     -116.685238,
+     2298
+    ],
+    [
+     33.759547,
+     -116.685156,
+     2316
+    ],
+    [
+     33.759615,
+     -116.685,
+     2342
+    ]
+   ],
+   "schnitte": [
+    2277,
+    2298,
+    2318
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.759368,
+     -116.68519,
+     2259
+    ],
+    [
+     33.759377,
+     -116.685151,
+     2288
+    ],
+    [
+     33.759424,
+     -116.685107,
+     2306
+    ],
+    [
+     33.759501,
+     -116.685039,
+     2324
+    ],
+    [
+     33.759593,
+     -116.684929,
+     2343
+    ]
+   ],
+   "schnitte": [
+    2282,
+    2306,
+    2325
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.759396,
+     -116.684843,
+     2282
+    ],
+    [
+     33.759437,
+     -116.684837,
+     2303
+    ],
+    [
+     33.75951,
+     -116.684793,
+     2326
+    ],
+    [
+     33.75958,
+     -116.684716,
+     2346
+    ]
+   ],
+   "schnitte": [
+    2303,
+    2326
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.761274,
+     -116.683668,
+     2224
+    ],
+    [
+     33.761097,
+     -116.68358,
+     2260
+    ],
+    [
+     33.760957,
+     -116.683486,
+     2292
+    ],
+    [
+     33.760846,
+     -116.683403,
+     2322
+    ],
+    [
+     33.760749,
+     -116.68335,
+     2352
+    ],
+    [
+     33.760639,
+     -116.683325,
+     2384
+    ],
+    [
+     33.760512,
+     -116.68327,
+     2412
+    ]
+   ],
+   "schnitte": [
+    2260,
+    2292,
+    2322,
+    2352,
+    2384
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.761182,
+     -116.683766,
+     2232
+    ],
+    [
+     33.761021,
+     -116.683674,
+     2262
+    ],
+    [
+     33.760869,
+     -116.683597,
+     2290
+    ],
+    [
+     33.760801,
+     -116.683567,
+     2318
+    ],
+    [
+     33.760728,
+     -116.68357,
+     2342
+    ],
+    [
+     33.760585,
+     -116.683566,
+     2378
+    ],
+    [
+     33.760466,
+     -116.683572,
+     2412
+    ]
+   ],
+   "schnitte": [
+    2262,
+    2290,
+    2318,
+    2342,
+    2368,
+    2392
+   ]
+  },
+  {
+   "linie": [
+    [
+     33.76101,
+     -116.684392,
+     2252
+    ],
+    [
+     33.760841,
+     -116.684342,
+     2272
+    ],
+    [
+     33.760787,
+     -116.68425,
+     2290
+    ],
+    [
+     33.760644,
+     -116.68412,
+     2316
+    ],
+    [
+     33.76055,
+     -116.684067,
+     2345
+    ],
+    [
+     33.760399,
+     -116.684129,
+     2380
+    ],
+    [
+     33.760273,
+     -116.684143,
+     2394
+    ]
+   ],
+   "schnitte": [
+    2272,
+    2295,
+    2320,
+    2345,
+    2368
+   ]
+  }
+ ],
+ "wege": {
+  "ROUTE_TAHQUITZ_ROCK_THE_TROUGH": {
+   "name": "The Trough",
+   "wegpunkte": [
+    [
+     "Einstieg am linken Ende der Westwand",
+     33.760409,
+     -116.684733,
+     2260
+    ],
+    [
+     "Baum nach dem Quergang",
+     33.760302,
+     -116.684654,
+     2280
+    ],
+    [
+     "Rinne zwischen Westwand und Bulge",
+     33.760181,
+     -116.684618,
+     2304
+    ],
+    [
+     "Große Kiefer auf dem Band",
+     33.760087,
+     -116.684622,
+     2319
+    ],
+    [
+     "Runde Platte",
+     33.759981,
+     -116.684642,
+     2338
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759887,
+     -116.684577,
+     2362
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2260,
+     "bis_z": 2280
+    },
+    {
+     "aus": 1,
+     "von_z": 2280,
+     "bis_z": 2319
+    },
+    {
+     "aus": 2,
+     "von_z": 2319,
+     "bis_z": 2375
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_ROCK_LEICHTESTER_WEG": {
+   "name": "The Trough",
+   "wegpunkte": [
+    [
+     "Einstieg am linken Ende der Westwand",
+     33.760409,
+     -116.684733,
+     2260
+    ],
+    [
+     "Baum nach dem Quergang",
+     33.760302,
+     -116.684654,
+     2280
+    ],
+    [
+     "Rinne zwischen Westwand und Bulge",
+     33.760181,
+     -116.684618,
+     2304
+    ],
+    [
+     "Große Kiefer auf dem Band",
+     33.760087,
+     -116.684622,
+     2319
+    ],
+    [
+     "Runde Platte",
+     33.759981,
+     -116.684642,
+     2338
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759887,
+     -116.684577,
+     2362
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2260,
+     "bis_z": 2280
+    },
+    {
+     "aus": 1,
+     "von_z": 2280,
+     "bis_z": 2319
+    },
+    {
+     "aus": 2,
+     "von_z": 2319,
+     "bis_z": 2375
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_PITON_POOPER": {
+   "name": "Piton Pooper",
+   "wegpunkte": [
+    [
+     "Einstieg rechts neben The Trough",
+     33.760339,
+     -116.684803,
+     2258
+    ],
+    [
+     "Schräge Verschneidung",
+     33.76026,
+     -116.684753,
+     2284
+    ],
+    [
+     "Schmale Stelle über der Verschneidung",
+     33.760152,
+     -116.684701,
+     2306
+    ],
+    [
+     "Platten unter dem Rücken",
+     33.760017,
+     -116.684609,
+     2340
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759924,
+     -116.684599,
+     2356
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2258,
+     "bis_z": 2284
+    },
+    {
+     "aus": 1,
+     "von_z": 2284,
+     "bis_z": 2310
+    },
+    {
+     "aus": 2,
+     "von_z": 2310,
+     "bis_z": 2375
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_UPPER_ROYALS_ARCH": {
+   "name": "Upper Royal's Arch",
+   "wegpunkte": [
+    [
+     "Einstieg wie Piton Pooper",
+     33.760339,
+     -116.684803,
+     2258
+    ],
+    [
+     "Quergang nach links oben",
+     33.760279,
+     -116.684743,
+     2281
+    ],
+    [
+     "Kiefer am Fuß des Bogens",
+     33.760157,
+     -116.68458,
+     2310
+    ],
+    [
+     "Unter dem Bogen",
+     33.760085,
+     -116.684578,
+     2332
+    ],
+    [
+     "Kopfwand über dem Bogen",
+     33.760035,
+     -116.684542,
+     2350
+    ],
+    [
+     "Ausstieg über große Blöcke",
+     33.759932,
+     -116.684468,
+     2371
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2258,
+     "bis_z": 2310
+    },
+    {
+     "aus": 1,
+     "von_z": 2310,
+     "bis_z": 2350
+    },
+    {
+     "aus": 2,
+     "von_z": 2350,
+     "bis_z": 2380
+    },
+    {
+     "aus": 3,
+     "von_z": 2380,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_DAVES_DEVIATION": {
+   "name": "Dave's Deviation",
+   "wegpunkte": [
+    [
+     "Einstieg am geraden Riss",
+     33.760284,
+     -116.68489,
+     2257
+    ],
+    [
+     "Fingerriss",
+     33.760192,
+     -116.684854,
+     2282
+    ],
+    [
+     "Zweite Länge",
+     33.760105,
+     -116.684794,
+     2305
+    ],
+    [
+     "Obere Verschneidung",
+     33.759978,
+     -116.684781,
+     2328
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759871,
+     -116.684771,
+     2349
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2257,
+     "bis_z": 2282
+    },
+    {
+     "aus": 1,
+     "von_z": 2282,
+     "bis_z": 2328
+    },
+    {
+     "aus": 2,
+     "von_z": 2328,
+     "bis_z": 2375
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_THE_BLANK": {
+   "name": "The Blank",
+   "wegpunkte": [
+    [
+     "Verschneidung links von Angel’s Fright",
+     33.760221,
+     -116.684968,
+     2256
+    ],
+    [
+     "Großes Band",
+     33.760147,
+     -116.684936,
+     2280
+    ],
+    [
+     "Rechts über den Überhang",
+     33.760059,
+     -116.684889,
+     2306
+    ],
+    [
+     "Breite Verschneidung",
+     33.759946,
+     -116.684875,
+     2328
+    ],
+    [
+     "Ausstieg nach links",
+     33.759823,
+     -116.684823,
+     2349
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2256,
+     "bis_z": 2280,
+     "name": "Verschneidung nach links zu einem großen Band (5.9)",
+     "baustein": "Verschneidung",
+     "steil_grad": 75,
+     "griffe": null,
+     "gefahr": null
+    },
+    {
+     "aus": 1,
+     "von_z": 2280,
+     "bis_z": 2328,
+     "name": "Rechts über einen Überhang, dann breite Verschneidung in Gegendruck (5.10a)",
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "steil_grad": 80,
+     "griffe": null,
+     "gefahr": null
+    },
+    {
+     "aus": 2,
+     "von_z": 2328,
+     "bis_z": 2375,
+     "name": "Zu einem Haken, dann nach links ins leichte Gelände"
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "angaben": {
+    "grad_original": "YDS 5.10a",
+    "grad_uiaa": "VII-",
+    "wert_fels": 7,
+    "jahr": 1954,
+    "jahr_genau": "belegt",
+    "erstbegeher": [
+     "Royal Robbins",
+     "Jerry Gallwas"
+    ],
+    "vor_1963": true
+   },
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt. Die Route beginnt nach https://www.mountainproject.com/route/105800062/the-blank rund 6 m links von Angel’s Fright, also in der Westwand und nicht in der Südwand. Grad 5.10a und die Erstbegeher von derselben Seite."
+  },
+  "ROUTE_TAHQUITZ_ROCK_JONAH": {
+   "name": "Jonah",
+   "wegpunkte": [
+    [
+     "Kleiner Pfeiler links vom Kamin",
+     33.760185,
+     -116.685,
+     2255
+    ],
+    [
+     "Band mit Baum",
+     33.760115,
+     -116.684973,
+     2280
+    ],
+    [
+     "Dünner Riss und Überlappung",
+     33.760004,
+     -116.684989,
+     2300
+    ],
+    [
+     "Band mit Büschen",
+     33.759912,
+     -116.684996,
+     2320
+    ],
+    [
+     "Letzte Platte",
+     33.759794,
+     -116.68492,
+     2344
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2255,
+     "bis_z": 2280
+    },
+    {
+     "aus": 1,
+     "von_z": 2280,
+     "bis_z": 2320
+    },
+    {
+     "aus": 2,
+     "von_z": 2320,
+     "bis_z": 2375
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "angaben": {
+    "erstbegeher": [
+     "Tom Higgins",
+     "R. Coats",
+     "Mike Cohen"
+    ],
+    "jahr_genau": "belegt"
+   },
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt. Die Route beginnt nach https://www.mountainproject.com/route/105805135/jonah gleich links vom Kamin von Angel’s Fright, also in der Westwand und nicht in der Südwand."
+  },
+  "MM_NEU_TAHQUITZ_ANGELS_FRIGHT": {
+   "name": "Angel's Fright",
+   "wegpunkte": [
+    [
+     "Fuß des Kamins über Lunch Rock",
+     33.760145,
+     -116.685102,
+     2249
+    ],
+    [
+     "Stand über dem Kamin",
+     33.760066,
+     -116.685078,
+     2275
+    ],
+    [
+     "Kleiner Baum in der Verschneidung",
+     33.760005,
+     -116.685088,
+     2289
+    ],
+    [
+     "Lunch Ledge",
+     33.759943,
+     -116.685069,
+     2303
+    ],
+    [
+     "Schräger Riss",
+     33.759824,
+     -116.685062,
+     2324
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.75973,
+     -116.684982,
+     2338
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2249,
+     "bis_z": 2275
+    },
+    {
+     "aus": 1,
+     "von_z": 2275,
+     "bis_z": 2289
+    },
+    {
+     "aus": 2,
+     "von_z": 2289,
+     "bis_z": 2303
+    },
+    {
+     "aus": 3,
+     "von_z": 2303,
+     "bis_z": 2375
+    },
+    {
+     "aus": 4,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_FINGERTRIP": {
+   "name": "Fingertrip",
+   "wegpunkte": [
+    [
+     "Rote Verschneidung hinter der Kiefer",
+     33.760055,
+     -116.685223,
+     2250
+    ],
+    [
+     "Band mit der großen Kiefer",
+     33.759987,
+     -116.685182,
+     2276
+    ],
+    [
+     "Hängender Stand unter dem Bogen",
+     33.759939,
+     -116.685163,
+     2290
+    ],
+    [
+     "Lunch Ledge",
+     33.759943,
+     -116.685069,
+     2303
+    ],
+    [
+     "Orange Kopfwand",
+     33.759809,
+     -116.685076,
+     2324
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759703,
+     -116.684984,
+     2338
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2250,
+     "bis_z": 2276
+    },
+    {
+     "aus": 1,
+     "von_z": 2276,
+     "bis_z": 2290
+    },
+    {
+     "aus": 2,
+     "von_z": 2290,
+     "bis_z": 2303
+    },
+    {
+     "aus": 3,
+     "von_z": 2303,
+     "bis_z": 2375
+    },
+    {
+     "aus": 4,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_FINGERTIP_TRAVERSE": {
+   "name": "Fingertip Traverse",
+   "wegpunkte": [
+    [
+     "Rinne rechts von Fingertrip",
+     33.759989,
+     -116.68534,
+     2249
+    ],
+    [
+     "Baum unter dem Überhang",
+     33.75995,
+     -116.685315,
+     2263
+    ],
+    [
+     "Stand vor dem Quergang",
+     33.759894,
+     -116.685273,
+     2281
+    ],
+    [
+     "Quergang nach links",
+     33.759886,
+     -116.685181,
+     2296
+    ],
+    [
+     "Lunch Ledge",
+     33.759943,
+     -116.685069,
+     2303
+    ],
+    [
+     "Rinne rechts über der Lunch Ledge",
+     33.759763,
+     -116.6851,
+     2322
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759665,
+     -116.685016,
+     2335
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2249,
+     "bis_z": 2263
+    },
+    {
+     "aus": 1,
+     "von_z": 2263,
+     "bis_z": 2281
+    },
+    {
+     "aus": 2,
+     "von_z": 2281,
+     "bis_z": 2303
+    },
+    {
+     "aus": 3,
+     "von_z": 2303,
+     "bis_z": 2375
+    },
+    {
+     "aus": 4,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_FINGERGRIP": {
+   "name": "Fingergrip",
+   "wegpunkte": [
+    [
+     "Fuß der Verschneidungen",
+     33.759904,
+     -116.685453,
+     2245
+    ],
+    [
+     "Lange Verschneidung",
+     33.759845,
+     -116.685378,
+     2270
+    ],
+    [
+     "Schlüsselstelle",
+     33.759803,
+     -116.685252,
+     2293
+    ],
+    [
+     "Rampe über der Schlüsselstelle",
+     33.759775,
+     -116.685154,
+     2311
+    ],
+    [
+     "Platten zum Ausstieg",
+     33.759717,
+     -116.685082,
+     2326
+    ],
+    [
+     "Ausstieg am Rücken",
+     33.759641,
+     -116.685035,
+     2336
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2245,
+     "bis_z": 2270
+    },
+    {
+     "aus": 1,
+     "von_z": 2270,
+     "bis_z": 2311
+    },
+    {
+     "aus": 2,
+     "von_z": 2311,
+     "bis_z": 2375
+    },
+    {
+     "aus": 3,
+     "von_z": 2375,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_OPEN_BOOK": {
+   "name": "Open Book",
+   "wegpunkte": [
+    [
+     "Fuß der großen Verschneidung",
+     33.759421,
+     -116.685332,
+     2254
+    ],
+    [
+     "Nische am ersten Stand",
+     33.759464,
+     -116.685268,
+     2277
+    ],
+    [
+     "Unter dem Dach",
+     33.759505,
+     -116.685238,
+     2298
+    ],
+    [
+     "Verschneidung über dem Dach",
+     33.759547,
+     -116.685157,
+     2316
+    ],
+    [
+     "Ausstieg aus der Südwand",
+     33.759626,
+     -116.684984,
+     2344
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2254,
+     "bis_z": 2277
+    },
+    {
+     "aus": 1,
+     "von_z": 2277,
+     "bis_z": 2298
+    },
+    {
+     "aus": 2,
+     "von_z": 2298,
+     "bis_z": 2350
+    },
+    {
+     "aus": 3,
+     "von_z": 2350,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_MECHANICS_ROUTE": {
+   "name": "Mechanic's Route",
+   "wegpunkte": [
+    [
+     "Einstieg am Fuß des Open Book",
+     33.759418,
+     -116.685305,
+     2255
+    ],
+    [
+     "Quergang nach rechts zum kleinen Band",
+     33.75938,
+     -116.685173,
+     2274
+    ],
+    [
+     "Riss über dem Band",
+     33.759377,
+     -116.685151,
+     2290
+    ],
+    [
+     "Gute Schuppe",
+     33.759424,
+     -116.685108,
+     2306
+    ],
+    [
+     "Standhaken über der Verschneidung",
+     33.759501,
+     -116.685038,
+     2324
+    ],
+    [
+     "Ausstieg aus der Südwand",
+     33.759604,
+     -116.684913,
+     2345
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2255,
+     "bis_z": 2290
+    },
+    {
+     "aus": 1,
+     "von_z": 2290,
+     "bis_z": 2306
+    },
+    {
+     "aus": 2,
+     "von_z": 2306,
+     "bis_z": 2350
+    },
+    {
+     "aus": 3,
+     "von_z": 2350,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_CHINGADERA": {
+   "name": "Chingadera",
+   "wegpunkte": [
+    [
+     "Einstieg rechts der Ski Tracks",
+     33.759398,
+     -116.684842,
+     2283
+    ],
+    [
+     "Plattenzone",
+     33.759437,
+     -116.684837,
+     2303
+    ],
+    [
+     "Oberer Wandteil",
+     33.75951,
+     -116.684793,
+     2326
+    ],
+    [
+     "Ausstieg aus der Südwand",
+     33.759584,
+     -116.684714,
+     2347
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2283,
+     "bis_z": 2303
+    },
+    {
+     "aus": 1,
+     "von_z": 2303,
+     "bis_z": 2326
+    },
+    {
+     "aus": 2,
+     "von_z": 2326,
+     "bis_z": 2360
+    },
+    {
+     "aus": 3,
+     "von_z": 2360,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_SUPER_POOPER": {
+   "name": "Super Pooper",
+   "wegpunkte": [
+    [
+     "Einstieg am Bulge über The Trough",
+     33.760382,
+     -116.68465,
+     2266
+    ],
+    [
+     "Band links unter dem Bulge",
+     33.760337,
+     -116.684478,
+     2288
+    ],
+    [
+     "Unter der Schlüsselverschneidung",
+     33.760366,
+     -116.684423,
+     2305
+    ],
+    [
+     "Schlüsselverschneidung",
+     33.760333,
+     -116.684374,
+     2328
+    ],
+    [
+     "Oberes Ende der Verschneidungen",
+     33.76029,
+     -116.684376,
+     2352
+    ],
+    [
+     "Ausstieg aus dem Bulge",
+     33.760127,
+     -116.68431,
+     2381
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2266,
+     "bis_z": 2305
+    },
+    {
+     "aus": 1,
+     "von_z": 2305,
+     "bis_z": 2352
+    },
+    {
+     "aus": 2,
+     "von_z": 2352,
+     "bis_z": 2382
+    },
+    {
+     "aus": 3,
+     "von_z": 2382,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_THE_VAMPIRE": {
+   "name": "The Vampire",
+   "wegpunkte": [
+    [
+     "Einstieg rechts am Bulge",
+     33.760362,
+     -116.684644,
+     2270
+    ],
+    [
+     "Unter dem Bat Crack",
+     33.760324,
+     -116.684563,
+     2287
+    ],
+    [
+     "Stand über dem Bat Crack",
+     33.760245,
+     -116.684484,
+     2310
+    ],
+    [
+     "Stand nach dem Batwalk",
+     33.760236,
+     -116.684462,
+     2328
+    ],
+    [
+     "Stand über der Verschneidung",
+     33.76018,
+     -116.684447,
+     2350
+    ],
+    [
+     "Ausstieg aus dem Bulge",
+     33.760019,
+     -116.684357,
+     2374
+    ],
+    [
+     "Rücken über der Westwand",
+     33.759941,
+     -116.684235,
+     2381
+    ],
+    [
+     "Stufen auf dem Rücken",
+     33.760031,
+     -116.684052,
+     2388
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2270,
+     "bis_z": 2310
+    },
+    {
+     "aus": 1,
+     "von_z": 2310,
+     "bis_z": 2328
+    },
+    {
+     "aus": 2,
+     "von_z": 2328,
+     "bis_z": 2350
+    },
+    {
+     "aus": 3,
+     "von_z": 2350,
+     "bis_z": 2380
+    },
+    {
+     "aus": 4,
+     "von_z": 2380,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "MM_NEU_TAHQUITZ_WHITE_MAIDENS_WALKWAY": {
+   "name": "White Maiden's Walkway",
+   "wegpunkte": [
+    [
+     "Linke Seite des Maiden Buttress",
+     33.761301,
+     -116.684391,
+     2228
+    ],
+    [
+     "Kante unter dem Felszahn",
+     33.76101,
+     -116.684392,
+     2252
+    ],
+    [
+     "Am Felszahn",
+     33.76084,
+     -116.684342,
+     2272
+    ],
+    [
+     "Ausgesetzte Ecke nach links",
+     33.760787,
+     -116.68425,
+     2290
+    ],
+    [
+     "Leichte Länge",
+     33.760644,
+     -116.684119,
+     2316
+    ],
+    [
+     "Rampe nach rechts",
+     33.760549,
+     -116.684067,
+     2345
+    ],
+    [
+     "Letzter Quergang nach rechts",
+     33.7604,
+     -116.684129,
+     2380
+    ],
+    [
+     "Ausstieg aus der Wand",
+     33.760273,
+     -116.684142,
+     2394
+    ],
+    [
+     "Blöcke unter dem Gipfel",
+     33.760283,
+     -116.683845,
+     2408
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2228,
+     "bis_z": 2272
+    },
+    {
+     "aus": 1,
+     "von_z": 2272,
+     "bis_z": 2380
+    },
+    {
+     "aus": 2,
+     "von_z": 2380,
+     "bis_z": 2398
+    },
+    {
+     "aus": 3,
+     "von_z": 2398,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_WHODUNIT": {
+   "name": "Whodunit",
+   "wegpunkte": [
+    [
+     "Fuß der Northwest Recess links",
+     33.761273,
+     -116.683668,
+     2224
+    ],
+    [
+     "Stand nach der ersten Länge",
+     33.761096,
+     -116.68358,
+     2260
+    ],
+    [
+     "Lange Verschneidung",
+     33.760957,
+     -116.683486,
+     2292
+    ],
+    [
+     "Unter dem Kamin",
+     33.760845,
+     -116.683403,
+     2322
+    ],
+    [
+     "Ausstieg aus dem Kamin",
+     33.760749,
+     -116.68335,
+     2352
+    ],
+    [
+     "Unter dem letzten Dach",
+     33.760638,
+     -116.683325,
+     2384
+    ],
+    [
+     "Leichte Platten",
+     33.760511,
+     -116.68327,
+     2412
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2224,
+     "bis_z": 2260
+    },
+    {
+     "aus": 1,
+     "von_z": 2260,
+     "bis_z": 2322
+    },
+    {
+     "aus": 2,
+     "von_z": 2322,
+     "bis_z": 2352
+    },
+    {
+     "aus": 3,
+     "von_z": 2352,
+     "bis_z": 2384
+    },
+    {
+     "aus": 4,
+     "von_z": 2384,
+     "bis_z": 2432
+    },
+    {
+     "aus": 5,
+     "von_z": 2432,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt."
+  },
+  "ROUTE_TAHQUITZ_ROCK_THE_SWALLOW": {
+   "name": "The Swallow",
+   "wegpunkte": [
+    [
+     "Fuß der Northwest Recess Mitte",
+     33.761182,
+     -116.683767,
+     2232
+    ],
+    [
+     "Einstiegsrisse",
+     33.761021,
+     -116.683673,
+     2262
+    ],
+    [
+     "Enger Kamin",
+     33.760869,
+     -116.683597,
+     2290
+    ],
+    [
+     "Unter der Schlüsselstelle",
+     33.760801,
+     -116.683567,
+     2318
+    ],
+    [
+     "Über der Schlüsselstelle",
+     33.760728,
+     -116.683571,
+     2342
+    ],
+    [
+     "Obere Risse",
+     33.760586,
+     -116.683566,
+     2378
+    ],
+    [
+     "Ausstieg aus der Wand",
+     33.760466,
+     -116.683573,
+     2412
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2232,
+     "bis_z": 2318,
+     "name": "Einstiegsrisse und enger Kamin",
+     "griffe": null
+    },
+    {
+     "aus": 1,
+     "von_z": 2318,
+     "bis_z": 2342,
+     "name": "Schlüsselstelle in Gegendruck",
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "steil_grad": 80,
+     "fest": "fest",
+     "griffe": null
+    },
+    {
+     "aus": 2,
+     "von_z": 2342,
+     "bis_z": 2425
+    },
+    {
+     "aus": 3,
+     "von_z": 2425,
+     "bis_z": 2440
+    }
+   ],
+   "angaben": {
+    "grad_original": "YDS 5.10a (früher 5.8+)",
+    "grad_uiaa": "VII-",
+    "wert_fels": 7
+   },
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt. Die Route liegt nach zwei Führern in der Northwest Recess, nicht in der Westwand. Grad 5.10a nach dem Führer von 2001 (https://www.sierraphotography.com/tahquitz/northwestrecess.htm), auf Mountain Project 5.9+. Sechs Seillängen, ein enger Kamin (5.7) in der dritten, darüber die Schlüsselstelle in Gegendruck."
+  },
+  "MM_NEU_TAHQUITZ_ROCK_ABSTIEG": {
+   "name": "Abstieg über die Nordseite",
+   "wegpunkte": [
+    [
+     "Fuß der Nordrinne",
+     33.761698,
+     -116.680072,
+     2173
+    ],
+    [
+     "Untere Nordrinne",
+     33.76095,
+     -116.680366,
+     2230
+    ],
+    [
+     "Mitte der Nordrinne",
+     33.760537,
+     -116.680907,
+     2276
+    ],
+    [
+     "Obere Nordrinne",
+     33.760286,
+     -116.681502,
+     2323
+    ],
+    [
+     "Rinne unter dem Sattel",
+     33.76017,
+     -116.681945,
+     2361
+    ],
+    [
+     "Sattel östlich des Gipfels",
+     33.759963,
+     -116.682367,
+     2400
+    ],
+    [
+     "Rücken zum Gipfel",
+     33.760162,
+     -116.682701,
+     2413
+    ],
+    [
+     "Tahquitz Rock",
+     33.760236,
+     -116.683252,
+     2440
+    ]
+   ],
+   "abschnitte": [
+    {
+     "aus": 0,
+     "von_z": 2173,
+     "bis_z": 2258
+    },
+    {
+     "aus": 1,
+     "von_z": 2258,
+     "bis_z": 2400
+    },
+    {
+     "aus": 2,
+     "von_z": 2400,
+     "bis_z": 2440
+    }
+   ],
+   "grund": "Die Wegpunkte der Recherche waren geschätzt, die Linie ist am Laserscan neu gesetzt. Die Nordrinne liegt im Laserscan östlich des Felsens und beginnt am Sattel östlich des Gipfels."
+  }
+ },
+ "orte_berichtigt": {
+  "Tahquitz Rock": {
+   "lat": 33.760236,
+   "lon": -116.683252,
+   "z": 2440,
+   "genau": "belegt",
+   "bemerkung": "Höhe aus dem Laserscan (2.439,7 m), auf der Landkarte 2.439 m."
+  },
+  "Lunch Ledge": {
+   "lat": 33.759943,
+   "lon": -116.685069,
+   "z": 2303,
+   "genau": "geschätzt",
+   "bemerkung": "Band mit Kiefer in der Westwand, am Laserscan gesetzt."
+  },
+  "Fuß der Westwand": {
+   "lat": 33.760106,
+   "lon": -116.685228,
+   "z": 2244,
+   "genau": "belegt",
+   "bemerkung": "Ende des Zustiegs auf der Landkarte, am Fuß der Westwand."
+  }
+ },
+ "orte_zusatz": [
+  {
+   "art": "markant",
+   "name": "Lunch Rock",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105798864/west-face",
+   "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK",
+   "lat": 33.760404,
+   "lon": -116.685627,
+   "z": 2210,
+   "genau": "geschätzt",
+   "bemerkung": "Großer flacher Block unter der Westwand, im Laserscan gefunden."
+  }
+ ]
+}

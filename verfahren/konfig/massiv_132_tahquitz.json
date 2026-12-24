@@ -1,0 +1,295 @@
+{
+ "nr": 132,
+ "name": "Tahquitz",
+ "ordner": "massiv_132_tahquitz",
+ "stueck": "166.1",
+ "recherche": [
+  132
+ ],
+ "art": "Massiv",
+ "welle": 3,
+ "grenzen": null,
+ "epsg": 32611,
+ "res": 4,
+ "hoehen": "scan",
+ "hoehen_name": "USGS 3DEP, Laserscan mit 1 m (2018 und 2023), auf 4 m gemittelt",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program",
+ "laserscan": [
+  "CA_SoCal_Wildfires_B1_2018/TIFF/USGS_one_meter_x52y374_CA_SoCal_Wildfires_B1_2018.tif",
+  "CA_SoCal_Wildfires_B1_2018/TIFF/USGS_one_meter_x53y374_CA_SoCal_Wildfires_B1_2018.tif",
+  "CA_SoCal_Wildfires_B1_2018/TIFF/USGS_one_meter_x52y373_CA_SoCal_Wildfires_B1_2018.tif",
+  "CA_SoCal_Wildfires_B1_2018/TIFF/USGS_one_meter_x53y373_CA_SoCal_Wildfires_B1_2018.tif",
+  "CA_SoCal_Wildfires_B1_2018/TIFF/USGS_one_meter_x52y375_CA_SoCal_Wildfires_B1_2018.tif",
+  "CA_SoCal_Wildfires_B1_2018/TIFF/USGS_one_meter_x53y375_CA_SoCal_Wildfires_B1_2018.tif",
+  "CA_CaliforniaGaps_B23/TIFF/USGS_1M_11_x52y374_CA_CaliforniaGaps_B23.tif",
+  "CA_CaliforniaGaps_B23/TIFF/USGS_1M_11_x53y374_CA_CaliforniaGaps_B23.tif",
+  "CA_CaliforniaGaps_B23/TIFF/USGS_1M_11_x53y373_CA_CaliforniaGaps_B23.tif",
+  "CA_CaliforniaGaps_B23/TIFF/USGS_1M_11_x52y375_CA_CaliforniaGaps_B23.tif",
+  "CA_CaliforniaGaps_B23/TIFF/USGS_1M_11_x53y375_CA_CaliforniaGaps_B23.tif",
+  "CA_SoCAL_Wildfires_TL_2018/TIFF/USGS_one_meter_x52y373_CA_SoCAL_Wildfires_TL_2018.tif",
+  "CA_SoCAL_Wildfires_TL_2018/TIFF/USGS_one_meter_x53y373_CA_SoCAL_Wildfires_TL_2018.tif"
+ ],
+ "rgi": null,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 8,
+ "halbkugel": "N",
+ "hauptwind_grad": 289,
+ "schneegrenze": 9999,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.0,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "baumgrenze": 3300,
+ "gipfel": [
+  {
+   "name": "Tahquitz Rock",
+   "lat": 33.760236,
+   "lon": -116.683252,
+   "z": 2440,
+   "id": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grenze": {
+  "prom": 12,
+  "umriss": [
+   [
+    33.715,
+    -116.735
+   ],
+   [
+    33.797,
+    -116.735
+   ],
+   [
+    33.797,
+    -116.655
+   ],
+   [
+    33.76,
+    -116.645
+   ],
+   [
+    33.715,
+    -116.655
+   ]
+  ],
+  "glatt_m": 300,
+  "vorland_z": 1450,
+  "vorland_grad": 8
+ },
+ "einheit_km2": 50,
+ "einheit_prom": 15,
+ "feine_wand": {
+  "mitte": [
+   33.76028,
+   -116.6838
+  ],
+  "umkreis_m": 330,
+  "ds": 2,
+  "feld_m": 14,
+  "feld_gelaende_m": 28,
+  "steil": 55,
+  "hoch": 40,
+  "teile": [
+   {
+    "name": "Tahquitz Rock, Südwand",
+    "umriss": [
+     [
+      33.759277,
+      -116.685577
+     ],
+     [
+      33.759493,
+      -116.685511
+     ],
+     [
+      33.75952,
+      -116.685338
+     ],
+     [
+      33.759511,
+      -116.685252
+     ],
+     [
+      33.759564,
+      -116.685101
+     ],
+     [
+      33.759615,
+      -116.683934
+     ],
+     [
+      33.759903,
+      -116.683393
+     ],
+     [
+      33.759541,
+      -116.682963
+     ],
+     [
+      33.758912,
+      -116.683829
+     ],
+     [
+      33.758914,
+      -116.684909
+     ]
+    ]
+   },
+   {
+    "name": "Tahquitz Rock, Westwand",
+    "umriss": [
+     [
+      33.759549,
+      -116.686202
+     ],
+     [
+      33.759493,
+      -116.685511
+     ],
+     [
+      33.75952,
+      -116.685338
+     ],
+     [
+      33.759511,
+      -116.685252
+     ],
+     [
+      33.759564,
+      -116.685101
+     ],
+     [
+      33.759815,
+      -116.684473
+     ],
+     [
+      33.760014,
+      -116.684516
+     ],
+     [
+      33.760231,
+      -116.684645
+     ],
+     [
+      33.760465,
+      -116.684795
+     ],
+     [
+      33.760539,
+      -116.685335
+     ]
+    ]
+   },
+   {
+    "name": "Tahquitz Rock, West Face Bulge",
+    "umriss": [
+     [
+      33.759815,
+      -116.684473
+     ],
+     [
+      33.760014,
+      -116.684516
+     ],
+     [
+      33.760231,
+      -116.684645
+     ],
+     [
+      33.760465,
+      -116.684795
+     ],
+     [
+      33.760646,
+      -116.684686
+     ],
+     [
+      33.760554,
+      -116.68432
+     ],
+     [
+      33.760356,
+      -116.684148
+     ],
+     [
+      33.760085,
+      -116.684041
+     ]
+    ]
+   },
+   {
+    "name": "Tahquitz Rock, Northwest Recess",
+    "umriss": [
+     [
+      33.760646,
+      -116.684686
+     ],
+     [
+      33.760554,
+      -116.68432
+     ],
+     [
+      33.760356,
+      -116.684148
+     ],
+     [
+      33.760264,
+      -116.683608
+     ],
+     [
+      33.760444,
+      -116.683305
+     ],
+     [
+      33.761346,
+      -116.683302
+     ],
+     [
+      33.761437,
+      -116.68382
+     ],
+     [
+      33.76144,
+      -116.684791
+     ]
+    ]
+   }
+  ]
+ },
+ "leichteste_frei": {
+  "Tahquitz Rock, Northwest Recess": 6
+ },
+ "leichteste_frei_grund": {
+  "Tahquitz Rock, Northwest Recess": "Die leichtesten Routen gerade durch die Northwest Recess sind 5.8 (The Long Climb) und 5.9 (Whodunit), also 6. White Maiden’s Walkway (4) beginnt am Maiden Buttress und quert die Wand nur am Rand."
+ },
+ "leichteste_frei_netz": {},
+ "felsfarbe": [
+  0.74,
+  0.69,
+  0.61
+ ],
+ "bild_korrektur": {
+  "knie": 0.42,
+  "hub": 0.3,
+  "weite": 0.5,
+  "schatten": 0.7,
+  "schattenton": [
+   1.0,
+   0.95,
+   0.86
+  ]
+ },
+ "wege_ohne": [
+  "walkoff"
+ ]
+}
