@@ -36,7 +36,7 @@ public static class SzenenTests
                 foreach (var x in f.Tagebuch)
                 {
                     var saetze = x.Saetze.ToArray(); Ist.Wahr(saetze.Length is >= 1 and <= 4, $"höchstens vier Sätze, nicht {saetze.Length}"); Sauber(f.Kopf(x), t.Name);
-                    foreach (var y in saetze) { string text = f.Text(y); Sauber(text, t.Name + " " + y.Schluessel); Ist.Wahr(char.IsUpper(text.First(char.IsLetterOrDigit)) || char.IsDigit(text[0]), "großer Anfang: " + text); Ist.Wahr(!letzte.TakeLast(12).Contains(y.Schluessel), $"kein Satz kurz hintereinander zweimal: {y.Schluessel} in {t.Name} {i}"); letzte.Add(y.Schluessel); if (y.Kennung.Length > 0) kam[y.Kennung[5..]] = kam.GetValueOrDefault(y.Kennung[5..]) + 1; }
+                    foreach (var y in saetze) { string text = f.Text(y); Sauber(text, t.Name + " " + y.Schluessel); Ist.Wahr(char.IsUpper(text.First(char.IsLetterOrDigit)) || char.IsDigit(text[0]), "großer Anfang: " + text); Ist.Wahr(!letzte.TakeLast(12).Contains(y.Schluessel), $"kein Satz kurz hintereinander zweimal: {y.Schluessel} in {t.Name} {i}"); letzte.Add(y.Schluessel); if (y.Kennung.Length > 0) kam[y.Kennung.Replace("berg.", "")] = kam.GetValueOrDefault(y.Kennung.Replace("berg.", "")) + 1; }
                     foreach (var w in x.Wahlen) { Sauber(f.Text(w), t.Name); if (w.Meinung is { } m) Sauber(k.Texte.Hole(m), t.Name); if (w.Grund is { } g) Sauber(k.Texte.Hole(g), t.Name); }
                     Ist.Gleich(x.Wahlen.Count(w => w.Geht), x.Wahlen.Where(w => w.Geht).Select(f.Text).Distinct().Count(), "jeder Knopf sagt etwas anderes: " + string.Join(" | ", x.Wahlen.Select(f.Text))); if (x.Wahlen.Count > 0) { fragen++; Ist.Wahr(x.Wahlen.Count(w => w.Rat) == 1, "ein Rat"); } szenen++;
                 }
@@ -89,7 +89,7 @@ public static class SzenenTests
         {
             using var k = Szenentouren.Kern(Szenentouren.Alle[1 + i % 2], 200 + i, Spielweise.BeiGefahr, 2, 6 - i % 2); var f = k.Szenen!; while (f.Weiter() is { } s)
             {
-                if (s.Wahlen.Count == 0) continue; fragen++; var q = k.Bergtour!.Frage!; bool wohl = q.Rat.Art == Wunschart.Gern;
+                if (s.Wahlen.Count == 0) continue; fragen++; if (k.Bergtour!.Frage is not { } q) { Ist.Wahr(k.Bergtour.Notfrage is not null && s.Notfall, "sonst geht es um jemanden in Not"); f.Waehle(Szenentouren.Rat(s)); continue; } bool wohl = q.Rat.Art == Wunschart.Gern;
                 if (wohl) { bool grund = q.Lage is Lagenart.Not or Lagenart.Umkehrzeit || q.Lage == Lagenart.Koerper && q.Gruppe.Lebende.Any(l => l.Jetzt(q.Gruppe.Jetzt).Verletzt > 0) || !q.Moeglich[q.Rat.Nr].ZumZiel; Ist.Wahr(grund, "fühlt er sich wohl, fragt er nur bei Verletzten, Not oder wenn der Plan nicht mehr geht"); if (q.Lage == Lagenart.Koerper) verletzt++; else umkehr++; }
                 f.Waehle(Szenentouren.Rat(s));
             }
@@ -148,7 +148,7 @@ public static class SzenenTests
             using var k = Szenentouren.Kern(Szenentouren.Alle[0], 300 + i, Spielweise.Selbst); var f = k.Szenen!; (int Wert, bool Ab, double Gefahr, Was Was)? z = null; var g = k.Bergtour!.Gruppen[0]; stellen += g.Auf.Stellen.Count(s => s.Klettern);
             while (f.Weiter() is { } s)
             {
-                if (s.Wahlen.Count == 0) continue; gefragt++; var q = k.Bergtour.Frage!; int nr = Szenentouren.Rat(s), tour = s.Wahlen[nr].Nr;
+                if (s.Wahlen.Count == 0) continue; gefragt++; if (k.Bergtour.Frage is not { } q) { f.Waehle(Szenentouren.Rat(s)); z = null; continue; } int nr = Szenentouren.Rat(s), tour = s.Wahlen[nr].Nr;
                 if (z is { } v && q.Lage == Lagenart.NeueStelle && v.Ab == q.Gruppe.Abwaerts && q.Gruppe.Naechste.Wert <= v.Wert && q.Gruppe.Seile.All(x => x.Fehlversuche == 0) && !s.Notfall && s.Ort < 0) { int gleich = Enumerable.Range(0, q.Moeglich.Count).FirstOrDefault(j => q.Moeglich[j].Art == v.Was, -1); Ist.Wahr(gleich < 0 || q.Gefahr[gleich] > v.Gefahr + 5, "bei gleich schweren Stellen wird nicht noch einmal gefragt"); }
                 z = q.Moeglich[tour].Art is Was.Weiter or Was.Haken or Was.Schnell or Was.Abstieg ? (q.Gruppe.Naechste.Wert, q.Gruppe.Abwaerts, q.Gefahr[tour], q.Moeglich[tour].Art) : null; f.Waehle(nr);
             }

@@ -1,5 +1,6 @@
 using System.Text.Json.Nodes;
 using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Notfall;
 
 namespace MountainMaster.Kern.Szenen;
 
@@ -9,11 +10,12 @@ namespace MountainMaster.Kern.Szenen;
 /// <param name="Dauer">Geschätzte Dauer in Worten.</param>
 /// <param name="Meinung">Was der eigene Kletterer davon hält.</param>
 /// <param name="Rat">Das täte er von sich aus.</param>
-public sealed record Szenenwahl(int Nr, Was Art, string Was, TextRef? Dauer, string? Meinung, bool Rat = false, string? Grund = null)
+/// <param name="Hilfe">Geht es um jemanden in Not, was man für ihn tut. <paramref name="Art"/> zählt dann nicht.</param>
+public sealed record Szenenwahl(int Nr, Was Art, string Was, TextRef? Dauer, string? Meinung, bool Rat = false, string? Grund = null, Nothandlung? Hilfe = null)
 {
     public bool Geht => Nr >= 0;
-    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Dauer?.Werte.GetValueOrDefault("zahl"), Meinung, Rat, Grund);
-    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]?.GetValue<string>() is { } d ? a[4]?.GetValue<string>() is { } z ? TextRef.Von(d, ("zahl", z)) : TextRef.Von(d) : null, a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>()); }
+    internal JsonArray Speichern() => new(Nr, (int)Art, Was, Dauer?.Schluessel, Dauer?.Werte.GetValueOrDefault("zahl"), Meinung, Rat, Grund, (int?)Hilfe);
+    internal static Szenenwahl Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<int>(), (Was)a[1]!.GetValue<int>(), a[2]!.GetValue<string>(), a[3]?.GetValue<string>() is { } d ? a[4]?.GetValue<string>() is { } z ? TextRef.Von(d, ("zahl", z)) : TextRef.Von(d) : null, a[5]?.GetValue<string>(), a[6]!.GetValue<bool>(), a[7]?.GetValue<string>(), a.Count > 8 && a[8] is { } h ? (Nothandlung)h.GetValue<int>() : null); }
 }
 
 /// <summary>

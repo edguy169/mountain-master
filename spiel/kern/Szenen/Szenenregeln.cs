@@ -14,7 +14,7 @@ public sealed class Szenenregeln
 
     public Szenenregeln(JsonElement d)
     {
-        foreach (string liste in new[] { "szene", "satz" }) foreach (var x in d.GetProperty(liste).EnumerateArray()) { string k = Bergereignisse.Hole(x.GetString()!).Kennung; if (!_rang.TryAdd(k, _rang.Count)) throw new InvalidDataException("szenen: " + k + " steht zweimal"); if (liste == "szene") _szene.Add(k); }
+        foreach (string liste in new[] { "szene", "satz" }) foreach (var x in d.GetProperty(liste).EnumerateArray()) { string k = x.GetString()!; if (!k.StartsWith("notfall.", StringComparison.Ordinal)) k = Bergereignisse.Hole(k).Kennung; if (!_rang.TryAdd(k, _rang.Count)) throw new InvalidDataException("szenen: " + k + " steht zweimal"); if (liste == "szene") _szene.Add(k); }
         HashSet<string> Menge(string n) => d.GetProperty(n).EnumerateArray().Select(x => Bergereignisse.Hole(x.GetString()!).Kennung).ToHashSet(StringComparer.Ordinal); _notfall = Menge("notfall"); _einmal = Menge("einmal");
         double Z(string n) => d.GetProperty(n).GetDouble(); var p = d.GetProperty("pause_stunden"); _pauseSzene = p.GetProperty("szene").GetDouble(); _pauseSatz = p.GetProperty("satz").GetDouble(); foreach (var x in p.GetProperty("einzeln").EnumerateObject()) _pause[Bergereignisse.Hole(x.Name).Kennung] = x.Value.GetDouble();
         Saetze = (int)Z("saetze"); SaetzeVomWeg = (int)Z("saetze_vom_weg"); Wiederholung = (int)Z("wiederholung_saetze"); WiederholungMindestens = (int)Z("wiederholung_mindestens"); GefahrAb = (int)Z("gefahr_erkannt_ab_stufe"); GruendeHoechstens = (int)Z("gruende_hoechstens");

@@ -83,6 +83,8 @@ public sealed class Beobachter
     public List<Beobachtung> Schau()
     {
         var aus = new List<Beobachtung>(); var g = Gruppe; if (g is null) { _t.Ereignisse.Clear(); _t.Meldungen.Clear(); return aus; }
+        // Meist ist gerade ein anderes Team dran, dann hat sich hier nichts getan
+        if (_vor is { } v && v.Jetzt == g.Jetzt && v.Stand == g.Stand && v.Stelle == g.Stelle && ReferenceEquals(v.Weg, g.Weg) && v.Stuecke == _t.Verlauf.Stuecke.Count && _t.Ereignisse.Count + _t.Meldungen.Count + _unfaelle.Count + _beratungen.Count == 0) return aus;
         // Beim ersten Mal gibt es noch kein Vorher
         var vor = _vor; bool erst = vor is null; vor ??= Nimm(g); var jetzt = Nimm(g); var leute = g.Leute.ToDictionary(l => l.Nummer); var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); int feld = g.Feld;
         void Neu(string kennung, int? wer = null, object[]? werte = null, int? wen = null, string? zustand = null, string? unterkunft = null, DateTime? wann = null, int? wo = null)
@@ -114,6 +116,7 @@ public sealed class Beobachter
                 case "berg.wetter_besser" when vor.Wetter == Bergwetter.Nebel: Statt("berg.sicht_frei"); break;
                 case "berg.biwak_im_seil": aus.Add(new(e, null, Bett(g))); break;
                 case "berg.gipfel": aus.Add(new(e)); Oben(g, Statt); break;
+                case "berg.route_zu_ende": aus.Add(new(e)); if (g.Lebende.FirstOrDefault(l => l.Nummer != _spieler) is { } spricht) Statt("berg.gipfel_worte", spricht.Nummer); break;
                 default: aus.Add(new(e)); break;
             }
         }
