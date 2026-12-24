@@ -84,3 +84,9 @@ Aus `BERICHT_S4c.md`, „Was noch fehlt“:
 4. Auch grob gerechnete Gruppen ohne den Spieler werden überfällig und gesucht.
 5. Die Ereignisse der Zeile S4e Expedition aus beiden Tabellen in `BERICHT_S5a.md` auslösen, soweit das Konzept die Regel hat.
 6. `berg.erkundung_zurueck` in `daten/szenen.json` eintragen, falls S5a es noch nicht getan hat.
+7. **Gut zusammengearbeitet** zählt einmal je Woche für alle, die an mindestens drei Tagen im selben Trupp waren.
+8. **Schwere Tage** (zusammenwachsen oder Streit) zählen auf jeder Tour, nicht nur auf Expeditionen, soweit das Konzept es so sagt.
+
+## Abnahme S4e vom 24.12.2026
+
+Die Expedition ist angenommen, alle eigenen Prüfungen sind grün. Die vier Fragen gelten wie vorgeschlagen. Offen für das Eichen: Der erste Gipfel am Everest kommt rund drei Wochen später als geplant, deshalb scheitern mittelgroße, starke Teams 1963 zu oft (T3).
