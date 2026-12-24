@@ -60,8 +60,8 @@
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
    "grad_original": "III, teils Drahtseile",
-   "grad_uiaa": "III",
-   "wert_fels": 5,
+   "grad_uiaa": 3,
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "rinne",
@@ -70,28 +70,42 @@
      "name": "Italienische Tribulaunhütte",
      "lat": 46.9805,
      "lon": 11.3212,
-     "z": 2368,
+     "z": 2369,
      "genau": "geschätzt"
     },
     {
-     "name": "Sandesjoch",
-     "lat": 46.9872,
-     "lon": 11.3295,
-     "z": 2599,
+     "name": "Einstieg der Schlucht",
+     "lat": 46.983,
+     "lon": 11.3262,
+     "z": 2500,
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
-     "lat": 46.9858,
-     "lon": 11.3345,
-     "z": 2780,
+     "name": "Sandesjoch am Westgrat",
+     "lat": 46.986,
+     "lon": 11.3318,
+     "z": 2750,
      "genau": "geschätzt"
     },
     {
-     "name": "Südschlucht",
+     "name": "Schulter am Grat",
+     "lat": 46.9856,
+     "lon": 11.335,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Mittelwand",
+     "lat": 46.985,
+     "lon": 11.3372,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
      "lat": 46.9848,
-     "lon": 11.3378,
-     "z": 2950,
+     "lon": 11.3386,
+     "z": 3040,
      "genau": "geschätzt"
     },
     {
@@ -99,86 +113,118 @@
      "lat": 46.9853,
      "lon": 11.3389,
      "z": 3097,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig zum Joch",
-     "von_z": 2368,
-     "bis_z": 2599,
+     "name": "Pfad unter der Wand zur Schlucht",
+     "von_z": 2369,
+     "bis_z": 2500,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     },
     {
-     "name": "Brüchiger Grat",
-     "von_z": 2599,
-     "bis_z": 2780,
-     "baustein": "Felsgrat",
-     "fels": 3,
+     "name": "Schlucht, Bänder, kurze Wand und schräge Platte",
+     "von_z": 2500,
+     "bis_z": 2750,
+     "baustein": "Rinne",
+     "fels": 2,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     },
     {
-     "name": "Einstieg in die Südflanke",
-     "von_z": 2780,
-     "bis_z": 2950,
-     "baustein": "Quergang",
-     "fels": 5,
+     "name": "Langer Grat und schräges Band um die Schulter",
+     "von_z": 2750,
+     "bis_z": 2830,
+     "baustein": "Felsgrat",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 30,
      "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
+    },
+    {
+     "name": "Lose Bänder mit kurzem Kamin",
+     "von_z": 2830,
+     "bis_z": 2920,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
+    },
+    {
+     "name": "Mittelwand mit Drahtseil, Platten und Riss",
+     "von_z": 2920,
+     "bis_z": 3040,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     },
     {
-     "name": "Schlucht zum höchsten Punkt",
-     "von_z": 2950,
+     "name": "Gratstufen und Kamin zum höchsten Punkt",
+     "von_z": 3040,
      "bis_z": 3097,
-     "baustein": "Rinne",
-     "fels": 4,
+     "baustein": "Felsgrat",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun",
+    "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf",
     "https://www.suedtirolalpin.com/bergfuehrer-suedtirol/historische-pfade/tribulaun/normalweg",
+    "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun",
     "http://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=12484",
     "https://austria-forum.org/af/AustriaWiki/Pflerscher_Tribulaun"
    ],
-   "offen": "Sehr brüchig. Punkte geschätzt",
+   "offen": "Sehr brüchig. Die Höhen zwischen Hütte und höchstem Punkt nennt keine Quelle, sie sind geschätzt",
    "gesucht": [
-    "Pflerscher Tribulaun Erstbesteigung Normalweg Routen Südwand Nordwand Ostgrat Erstbegeher Jahr Tribulaunhütte",
-    "Pflerscher Tribulaun Nordwand Erstbegehung 1900er Südostwand Südpfeiler Kletterroute Innerkofler OR Auckenthaler OR Mariner Tribulaun"
+    "Pflerscher Tribulaun Normalweg Sandesjoch Verlauf Rinne Band Kletterstellen Tourenbericht"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -194,7 +240,7 @@
    "frei_bis_1962": null,
    "grad_original": "III",
    "grad_uiaa": "III",
-   "wert_fels": 5,
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "rinne",
@@ -203,28 +249,42 @@
      "name": "Italienische Tribulaunhütte",
      "lat": 46.9805,
      "lon": 11.3212,
-     "z": 2368,
+     "z": 2369,
      "genau": "geschätzt"
     },
     {
-     "name": "Sandesjoch",
-     "lat": 46.9872,
-     "lon": 11.3295,
-     "z": 2599,
+     "name": "Einstieg der Schlucht",
+     "lat": 46.983,
+     "lon": 11.3262,
+     "z": 2500,
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat",
-     "lat": 46.9858,
-     "lon": 11.3345,
-     "z": 2780,
+     "name": "Sandesjoch am Westgrat",
+     "lat": 46.986,
+     "lon": 11.3318,
+     "z": 2750,
      "genau": "geschätzt"
     },
     {
-     "name": "Südschlucht",
+     "name": "Schulter am Grat",
+     "lat": 46.9856,
+     "lon": 11.335,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Mittelwand",
+     "lat": 46.985,
+     "lon": 11.3372,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat",
      "lat": 46.9848,
-     "lon": 11.3378,
-     "z": 2950,
+     "lon": 11.3386,
+     "z": 3040,
      "genau": "geschätzt"
     },
     {
@@ -232,84 +292,119 @@
      "lat": 46.9853,
      "lon": 11.3389,
      "z": 3097,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig zum Joch",
-     "von_z": 2368,
-     "bis_z": 2599,
+     "name": "Pfad unter der Wand zur Schlucht",
+     "von_z": 2369,
+     "bis_z": 2500,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     },
     {
-     "name": "Brüchiger Grat",
-     "von_z": 2599,
-     "bis_z": 2780,
-     "baustein": "Felsgrat",
-     "fels": 3,
+     "name": "Schlucht, Bänder, kurze Wand und schräge Platte",
+     "von_z": 2500,
+     "bis_z": 2750,
+     "baustein": "Rinne",
+     "fels": 2,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     },
     {
-     "name": "Einstieg in die Südflanke",
-     "von_z": 2780,
-     "bis_z": 2950,
-     "baustein": "Quergang",
-     "fels": 5,
+     "name": "Langer Grat und schräges Band um die Schulter",
+     "von_z": 2750,
+     "bis_z": 2830,
+     "baustein": "Felsgrat",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 30,
      "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
+    },
+    {
+     "name": "Lose Bänder mit kurzem Kamin",
+     "von_z": 2830,
+     "bis_z": 2920,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
+    },
+    {
+     "name": "Mittelwand mit Drahtseil, Platten und Riss",
+     "von_z": 2920,
+     "bis_z": 3040,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
      "haken": 1,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     },
     {
-     "name": "Schlucht zum höchsten Punkt",
-     "von_z": 2950,
+     "name": "Gratstufen und Kamin zum höchsten Punkt",
+     "von_z": 3040,
      "bis_z": 3097,
-     "baustein": "Rinne",
-     "fels": 4,
+     "baustein": "Felsgrat",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 60,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun"
+     "quelle": "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Pflerscher_Tribulaun",
-    "https://www.gipfelbuch.ch/gipfelbuch/detail/id/44011/archiv/2"
+    "https://www.gipfelbuch.ch/gipfelbuch/detail/id/44011/archiv/2",
+    "https://www.vienormali.it/public/Tribulaun-di-Fleres.pdf",
+    "https://www.suedtirolalpin.com/bergfuehrer-suedtirol/historische-pfade/tribulaun/normalweg",
+    "http://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=12484",
+    "https://austria-forum.org/af/AustriaWiki/Pflerscher_Tribulaun"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Pflerscher Tribulaun Erstbesteigung Normalweg Routen Südwand Nordwand Ostgrat Erstbegeher Jahr Tribulaunhütte",
-    "Pflerscher Tribulaun Nordwand Erstbegehung 1900er Südostwand Südpfeiler Kletterroute Innerkofler OR Auckenthaler OR Mariner Tribulaun"
+    "Pflerscher Tribulaun Normalweg Sandesjoch Verlauf Rinne Band Kletterstellen Tourenbericht"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_PFLERSCHER_TRIBULAUN_LEICHTESTER_WEG"
@@ -325,7 +420,7 @@
    "frei_bis_1962": true,
    "grad_original": "V",
    "grad_uiaa": "V",
-   "wert_fels": 6,
+   "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -365,7 +460,7 @@
      "von_z": 2550,
      "bis_z": 2780,
      "baustein": "Verschneidung",
-     "fels": 6,
+     "fels": 5,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 3,
@@ -381,7 +476,7 @@
      "von_z": 2780,
      "bis_z": 2960,
      "baustein": "Riss",
-     "fels": 6,
+     "fels": 5,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
@@ -403,7 +498,7 @@
      "griffe": 3,
      "haken": 1,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=620"
@@ -413,10 +508,10 @@
    "quellen": [
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=620"
    ],
-   "offen": "Nur eine Quelle. Verlauf geschätzt",
+   "offen": "Nur eine Quelle. Verlauf geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "Pflerscher Tribulaun Erstbesteigung Normalweg Routen Südwand Nordwand Ostgrat Erstbegeher Jahr Tribulaunhütte",
-    "Pflerscher Tribulaun Nordwand Erstbegehung 1900er Südostwand Südpfeiler Kletterroute Innerkofler OR Auckenthaler OR Mariner Tribulaun"
+    "Tribulaun di Fleres parete nord-ovest 1945 via arrampicata",
+    "Pflerscher Tribulaun Nordwestwand 1945 Erstbegehung Kletterroute"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
