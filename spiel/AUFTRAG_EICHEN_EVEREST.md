@@ -1,4 +1,4 @@
-# Auftrag Eichen am Everest, Kraft und Erholung (S4e, wartet auf FIX-6)
+# Auftrag Eichen am Everest, Kraft und Erholung (S4e, wartet auf FIX-6 und die Kälte im Zelt aus FIX-W)
 
 **Entscheidung des Auftraggebers (24.12.2026).** Eingestellt werden Kraft und Erholung **für alle**, nicht nur für die Hochträger. Alle benutzen dasselbe System, es gibt keine eigene Regel für Hochträger. An den Tagen im Planer wird nicht gedreht, bis das System stimmt. Verglichen wird mit echten Expeditionen.
 
@@ -32,5 +32,8 @@ Weitere Tagesabläufe dürfen dazu, zuerst Himalayan Journal, Alpine Journal, Am
 3. **Getrennt davon die Werte der einfachen Hochträger prüfen.** Das ist nicht das System, sondern ihr Können: Mindestens Kraft 3 und Höhe 3, aber Ausdauer oft nur 2,5. Wer von Beruf Lasten trägt, braucht auch eine Mindestausdauer. Vorschlag mit Zahlen in den Bericht, noch nicht ändern.
 4. **Ziel.** Je 30 Expeditionen: 19 und 37 Leute mit Können 8 rund 80 %, 12 und 20 mit Können 8 rund die Hälfte, kleine Teams nur mit Elite-Können und selten. Erster Gipfel meist Tag 40 bis 55. Tote wie bisher, eher weniger als mehr.
 5. **Nichts anderes kaputt machen.** Weil es für alle gilt, vorher und nachher auf demselben Stand: je 1.000 Touren The Nose, Eiger-Nordwand, Westflanke, dazu die Abenteuer mit den längsten Wegen und die Vergleichszeiten aus dem Konzept (Messner und Habeler am Eiger und ab Südsattel).
+
+6. **Eine Schätzung für Etappen** (aus S6.4). Beim Einteilen steht „Camp 1, about 9 hours“, unterwegs schätzt der Kletterer dasselbe Stück auf 3 bis 7 Tage, weil er im Eisbruch jeden Fehlversuch mitrechnet. Oft kehrt die Gruppe dann um. Für beides dieselbe Schätzung nehmen und prüfen, ob das auch in den Expeditionen ohne Spieler Umkehren auslöst.
+7. **Zu zweit, der andere will nicht mit** (aus S6.4). Leitet der Spieler, fragt das Spiel, ob er allein weitergeht oder abbricht, statt die Expedition zu beenden.
 
 Bericht `spiel/BERICHT_EICHEN_EVEREST.md`.

@@ -101,6 +101,10 @@ Rechner mit zwei Kernen, ohne Grafikkarte. Gemessen ist deshalb alles außer dem
 4. **Wie lange eine Etappe dauert.** Beim Einteilen steht „Prepare the route, Camp 1, about 9 hours“, unterwegs schätzt der Kletterer für dasselbe Stück 3 bis 7 Tage, weil er im Eisbruch jeden Fehlversuch mitrechnet. Oft kehrt die Gruppe dann um, und selbst geht es schlechter als gerechnet. Vorschlag: S4e nimmt für beides dieselbe Schätzung.
 5. **Namen von Routen.** Einige Routen in den Karten tragen noch Notizen im Namen („Briten und Italiener 1958: Weg nur dem Namen nach belegt“), und viele haben keinen englischen Namen. Vorschlag: Der Kartenbau trennt die Notiz ab und liefert englische Namen mit.
 
+### Abnahme S6.4 durch den Betreuer (25.12.2026)
+
+Angenommen, Fragen wie vorgeschlagen. 1 und 4 macht S4e (`AUFTRAG_EICHEN_EVEREST.md`), 2 und 3 nach der Pause, 5 nach dem Kartenbau der Nacht. Der Nachtrag (Rollen, Frage im Sturm, Nachrichten) kommt nach der Pause.
+
 ## Offen aus S6.4
 
 - Der Lauf des Fensters unter Windows, dabei auch die Ladezeit am Eiger messen.
