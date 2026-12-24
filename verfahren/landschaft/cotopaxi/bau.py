@@ -530,6 +530,16 @@ class Massiv:
                             for o_ in (q_-1,q_+1):
                                 if 0<=o_<len(ket) and sek[o_]!=sek[q_] and not hart(sek[o_]) and (o_<q_ or all(sek[t_]==sek[q_] for t_ in range(q_,o_))):sek[q_]=sek[o_];ge=True;break
                         if not ge:break
+                    # Fuß und Oberkante einer Wand im Gletscher (Yanasacha): ein steiles Wandfeld gehört zum Felsabschnitt daneben, flaches Eis vor oder über der Wand zum Eisabschnitt daneben
+                    fw_=lambda j_:int(ab[j_].get('fels') or 0)>=3
+                    for _ in range(len(ket)):
+                        ge=False
+                        for q_ in range(len(ket)):
+                            f_=ket[q_];steil_=F['wand'][f_]>0 and F['steil'][f_]>=60;eis_=F['wand'][f_]==0 and F['boden'][f_] in (4,5) and F['steil'][f_]<50
+                            if not((steil_ and not fw_(sek[q_])) or (eis_ and fw_(sek[q_]))):continue
+                            for o_ in (q_-1,q_+1):
+                                if 0<=o_<len(ket) and abs(int(sek[o_])-int(sek[q_]))==1 and fw_(sek[o_])!=fw_(sek[q_]):sek=np.array(sek);sek[q_]=sek[o_];ge=True;break
+                        if not ge:break
                     # quert ein schwerer Abschnitt mitten drin einen Wanderweg, geht die Kette um den Weg herum ueber Felder daneben (hoechstens 12 Felder),
                     # sonst wuerde der schmale Weg zum Kletterfeld ohne Form (Schritt 4c). Gibt es keinen Umweg, bleibt es wie bisher
                     q_=1

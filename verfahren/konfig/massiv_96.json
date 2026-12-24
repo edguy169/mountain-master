@@ -311,14 +311,14 @@
  "hinweise": [
   "Höhen: Copernicus DEM GLO-30 © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt unter COPERNICUS durch die Europäische Union und ESA",
   "Bild: enthält veränderte Copernicus-Sentinel-Daten",
-  "Gletscher: Randolph Glacier Inventory 6.0 (CC BY 4.0), beschnitten nach dem Satellitenbild",
+  "Gletscher: Randolph Glacier Inventory 6.2 (CC BY 4.0), beschnitten nach dem Satellitenbild",
   "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende",
   "Wind: NOAA PSL, NCEP-Reanalyse"
  ],
  "quellen_dazu": [
   {
    "was": "Gletscher",
-   "name": "Randolph Glacier Inventory 6.0, beschnitten nach Sentinel-2 (2020 bis 2026)"
+   "name": "Randolph Glacier Inventory 6.2, beschnitten nach Sentinel-2 (2020 bis 2026)"
   }
  ],
  "hauptwind_grad": 91,
