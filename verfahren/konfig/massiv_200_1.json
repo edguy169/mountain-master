@@ -1,0 +1,724 @@
+{
+ "nr": 166,
+ "name": "Saint Elias Mountains, Mount Logan",
+ "ordner": "massiv_166_saint_elias_mountains_mount_logan",
+ "stueck": "200.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  166
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32607,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 1,
+ "halbkugel": "N",
+ "baumgrenze": 1000,
+ "schneegrenze": 1600,
+ "hauptwind_grad": 228,
+ "gestein": {
+  "standard": "Granodiorit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Logan",
+   "lat": 60.567166,
+   "lon": -140.405779,
+   "z": 5959,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_LOGAN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 31 m neben der Kartenliste"
+  },
+  {
+   "name": "King Peak",
+   "lat": 60.583486,
+   "lon": -140.655518,
+   "z": 5173,
+   "id": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_KING_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 102 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a250": 4,
+  "e02a363": 4
+ },
+ "hinweise_hoehen": [
+  "Höhen: ArcticDEM v4.1, Polar Geospatial Center (CC BY 4.0), auf Meereshöhe berichtigt",
+  "Höhen in zwei Flicken der Südwand: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grob_rand": [
+  0.15,
+  0.27,
+  0.15,
+  0.32
+ ],
+ "res": 10,
+ "grenze_punkte": [
+  {
+   "name": "Logan-Gletscher Nord",
+   "lat": 60.682,
+   "lon": -140.5,
+   "art": "tal"
+  },
+  {
+   "name": "Logan-Gletscher Mitte",
+   "lat": 60.672,
+   "lon": -140.36,
+   "art": "tal"
+  },
+  {
+   "name": "Logan-Gletscher Ost",
+   "lat": 60.655,
+   "lon": -140.265,
+   "art": "tal"
+  },
+  {
+   "name": "Becken unter dem McArthur-Sattel",
+   "lat": 60.635,
+   "lon": -140.24,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel zwischen Catenary Ridge und McArthur Peak",
+   "lat": 60.602,
+   "lon": -140.243,
+   "art": "pass"
+  },
+  {
+   "name": "Hubbard-Gletscher",
+   "lat": 60.578,
+   "lon": -140.2,
+   "art": "tal"
+  },
+  {
+   "name": "Hubbard-Gletscher Ost",
+   "lat": 60.566,
+   "lon": -140.14,
+   "art": "tal"
+  },
+  {
+   "name": "Seitengletscher unter dem HubSew Ridge",
+   "lat": 60.545,
+   "lon": -140.165,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel zwischen Hubbard und Seward",
+   "lat": 60.534,
+   "lon": -140.182,
+   "art": "pass"
+  },
+  {
+   "name": "Seward-Gletscher Nordost",
+   "lat": 60.515,
+   "lon": -140.2,
+   "art": "tal"
+  },
+  {
+   "name": "Seward-Gletscher Ost",
+   "lat": 60.49,
+   "lon": -140.25,
+   "art": "tal"
+  },
+  {
+   "name": "Seward-Gletscher Südost",
+   "lat": 60.455,
+   "lon": -140.33,
+   "art": "tal"
+  },
+  {
+   "name": "Seward-Gletscher Süd",
+   "lat": 60.445,
+   "lon": -140.45,
+   "art": "tal"
+  },
+  {
+   "name": "Seward-Gletscher Südwest",
+   "lat": 60.445,
+   "lon": -140.6,
+   "art": "tal"
+  },
+  {
+   "name": "Seward-Gletscher West",
+   "lat": 60.452,
+   "lon": -140.74,
+   "art": "tal"
+  },
+  {
+   "name": "Seitengletscher West 1",
+   "lat": 60.468,
+   "lon": -140.775,
+   "art": "tal"
+  },
+  {
+   "name": "Seitengletscher West 2",
+   "lat": 60.49,
+   "lon": -140.775,
+   "art": "tal"
+  },
+  {
+   "name": "Seitengletscher West 3",
+   "lat": 60.51,
+   "lon": -140.783,
+   "art": "tal"
+  },
+  {
+   "name": "Seitengletscher West 4",
+   "lat": 60.528,
+   "lon": -140.785,
+   "art": "tal"
+  },
+  {
+   "name": "Südlicher Schneesattel im Westen",
+   "lat": 60.537,
+   "lon": -140.797,
+   "art": "pass"
+  },
+  {
+   "name": "Firnbecken im Westen",
+   "lat": 60.547,
+   "lon": -140.815,
+   "art": "tal"
+  },
+  {
+   "name": "Nördlicher Schneesattel im Westen",
+   "lat": 60.557,
+   "lon": -140.815,
+   "art": "pass"
+  },
+  {
+   "name": "Quintino-Sella-Gletscher Süd",
+   "lat": 60.572,
+   "lon": -140.84,
+   "art": "tal"
+  },
+  {
+   "name": "Quintino-Sella-Gletscher",
+   "lat": 60.595,
+   "lon": -140.855,
+   "art": "tal"
+  },
+  {
+   "name": "Auslauf des King Trench",
+   "lat": 60.615,
+   "lon": -140.825,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel zwischen Quintino Sella und Ogilvie",
+   "lat": 60.634,
+   "lon": -140.787,
+   "art": "pass"
+  },
+  {
+   "name": "Ogilvie-Gletscher",
+   "lat": 60.66,
+   "lon": -140.775,
+   "art": "tal"
+  },
+  {
+   "name": "Seitengletscher des Ogilvie",
+   "lat": 60.672,
+   "lon": -140.7,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel zum Logan-Gletscher",
+   "lat": 60.67,
+   "lon": -140.657,
+   "art": "pass"
+  },
+  {
+   "name": "Oberster Logan-Gletscher",
+   "lat": 60.672,
+   "lon": -140.61,
+   "art": "tal"
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "Lager 1 über den Eisbrüchen (13.000 Fuß)": [
+   60.59129,
+   -140.6527,
+   3962
+  ],
+  "Schneeband unter den Eisüberhängen": [
+   60.58854,
+   -140.66477,
+   4400
+  ],
+  "Hochsattel am Westgrat (15.000 Fuß)": [
+   60.58721,
+   -140.67227,
+   4572
+  ],
+  "Basislager auf dem Quintino-Sella-Gletscher (8.850 Fuß)": [
+   60.562,
+   -140.712,
+   2914
+  ],
+  "Vereinigung mit dem Südgrat am Schneekopf (12.500 Fuß)": [
+   60.55831,
+   -140.67603,
+   3810
+  ],
+  "Südgipfel (15.400 Fuß)": [
+   60.56482,
+   -140.65991,
+   4611
+  ],
+  "Sattel hinter dem Südgipfel (14.425 Fuß)": [
+   60.57218,
+   -140.65655,
+   4397
+  ],
+  "Wandfuß der großen Felswand": [
+   60.58725,
+   -140.65402,
+   4350
+  ],
+  "Oberer Teil der Nordwand": [
+   60.58501,
+   -140.65422,
+   4800
+  ],
+  "Lager am Nunatak südlich des King Peak (6.500 Fuß)": [
+   60.49704,
+   -140.59655,
+   1981
+  ],
+  "Lager am Gletscherschluss unter dem Südostkessel (9.500 Fuß)": [
+   60.5703,
+   -140.62501,
+   2896
+  ],
+  "Hochlager auf der Spitze der Ostschulter (13.000 Fuß)": [
+   60.58089,
+   -140.62562,
+   3962
+  ],
+  "Gendarm 60 m unter dem Gipfel": [
+   60.58303,
+   -140.6526,
+   5110
+  ],
+  "Lager 1 am Fuß des Westgrats (10.000 Fuß)": [
+   60.60002,
+   -140.74299,
+   3048
+  ],
+  "Lager 2 auf dem Westgrat (11.000 Fuß)": [
+   60.6045,
+   -140.73748,
+   3353
+  ],
+  "Lager 4 auf dem Schneedom (14.200 Fuß)": [
+   60.59046,
+   -140.68191,
+   4328
+  ],
+  "Lager 5 am Ende der Querung (14.400 Fuß)": [
+   60.58928,
+   -140.67627,
+   4389
+  ],
+  "Lager 6 am Westgrat (15.100 Fuß)": [
+   60.58729,
+   -140.66844,
+   4602
+  ],
+  "Beginn der Schlüsselrinne über dem kleinen Eisbruch": [
+   60.57895,
+   -140.67162,
+   4110
+  ],
+  "Ende der Schlüsselrinne": [
+   60.58254,
+   -140.6725,
+   4265
+  ],
+  "Lager 1 im King Trench (10.800 Fuß)": [
+   60.60703,
+   -140.70001,
+   3292
+  ],
+  "Lager 3 am Football Field (15.800 Fuß)": [
+   60.6047,
+   -140.59831,
+   4816
+  ],
+  "Prospector Col (18.100 Fuß)": [
+   60.60265,
+   -140.52237,
+   5517
+  ],
+  "Plateaulager (16.500 Fuß)": [
+   60.60101,
+   -140.44661,
+   5029
+  ],
+  "Nordostgrat des Westgipfels (17.500 Fuß)": [
+   60.58603,
+   -140.40817,
+   5334
+  ],
+  "Westgipfel (Philippe Peak)": [
+   60.57879,
+   -140.43495,
+   5925
+  ],
+  "Ostgipfel (Stuart Peak)": [
+   60.57543,
+   -140.36749,
+   5898
+  ],
+  "Hauptgipfel (Central Peak)": [
+   60.56717,
+   -140.40578,
+   5959
+  ],
+  "Lager am Fuß des Ostgrats (7.200 Fuß)": [
+   60.575,
+   -140.2235,
+   2393
+  ],
+  "Lager 4 auf dem Messergrat (11.000 Fuß)": [
+   60.57569,
+   -140.26092,
+   3353
+  ],
+  "Lager 5 am Eisabbruch (12.300 Fuß)": [
+   60.577,
+   -140.27093,
+   3749
+  ],
+  "Lager 6 an der Spaltenlippe (13.500 Fuß)": [
+   60.57661,
+   -140.28152,
+   4115
+  ],
+  "Lager 7 auf der Kuppel (14.000 Fuß)": [
+   60.57556,
+   -140.28593,
+   4267
+  ],
+  "Snow Dome (13.000 Fuß)": [
+   60.53142,
+   -140.40279,
+   3962
+  ],
+  "Ende der Wechtenquerung (Shovel Traverse)": [
+   60.53976,
+   -140.40154,
+   3989
+  ],
+  "Plateau unter dem Hauptgipfel (19.300 Fuß)": [
+   60.56608,
+   -140.40416,
+   5883
+  ],
+  "Lager 1 am Fuß der Südwand (2.400 m)": [
+   60.51566,
+   -140.39233,
+   2400
+  ],
+  "Gendarm (11.000 Fuß)": [
+   60.53562,
+   -140.3413,
+   3353
+  ],
+  "Wand auf 15.000 Fuß": [
+   60.55762,
+   -140.34304,
+   4572
+  ],
+  "Sattel unter dem Ostgipfel (17.500 Fuß)": [
+   60.56802,
+   -140.35797,
+   5334
+  ],
+  "Basislager auf dem Logan-Gletscher unter dem Catenary Ridge (7.500 Fuß)": [
+   60.628,
+   -140.27,
+   2389
+  ],
+  "Lager 1 am Aufstieg zum Grat (10.250 Fuß)": [
+   60.61744,
+   -140.27605,
+   3124
+  ],
+  "Catenary Peak (13.500 Fuß)": [
+   60.6101,
+   -140.29777,
+   4090
+  ],
+  "Catenary Col": [
+   60.604,
+   -140.322,
+   3423
+  ],
+  "Lager 7 am Serac (16.350 Fuß)": [
+   60.58998,
+   -140.34987,
+   4983
+  ],
+  "Lager 8 nördlich des Ostgipfels (17.500 Fuß)": [
+   60.58464,
+   -140.36038,
+   5334
+  ],
+  "Lager im Sattel (10.500 Fuß)": [
+   60.55337,
+   -140.268,
+   3200
+  ],
+  "Wechtenlager (13.000 Fuß)": [
+   60.56633,
+   -140.2896,
+   3962
+  ],
+  "Venturi-Lager auf dem Ostgrat (14.500 Fuß)": [
+   60.57137,
+   -140.29259,
+   4420
+  ],
+  "Lager 1 am Independence Ridge (9.650 Fuß)": [
+   60.64148,
+   -140.40021,
+   2941
+  ],
+  "Lager 5 auf dem Gipfelgletscher (15.850 Fuß)": [
+   60.62769,
+   -140.44853,
+   4831
+  ],
+  "Nordostgipfel (North Peak)": [
+   60.62084,
+   -140.46637,
+   5486
+  ],
+  "Lager 1 am Centennial Ridge (10.000 Fuß)": [
+   60.63547,
+   -140.38149,
+   3048
+  ],
+  "Lager 2 am Centennial Ridge (13.300 Fuß)": [
+   60.62861,
+   -140.41287,
+   4054
+  ],
+  "Lager 5 am Centennial Ridge (16.100 Fuß)": [
+   60.62948,
+   -140.4485,
+   4907
+  ],
+  "Lager 6 auf dem Plateau (17.400 Fuß)": [
+   60.61,
+   -140.462,
+   5072
+  ],
+  "Lager 7 bei den Felsen am Westgipfel (19.410 Fuß)": [
+   60.57878,
+   -140.43458,
+   5916
+  ],
+  "Ausstieg der 750-m-Rinne auf den Grat": [
+   60.54382,
+   -140.42699,
+   3505
+  ],
+  "Basislager im westlichsten Kessel des oberen Logan-Gletschers (8.500 Fuß)": [
+   60.66144,
+   -140.59687,
+   2591
+  ],
+  "Lager 3, wo der Eissporn auf den Grat trifft (12.200 Fuß)": [
+   60.64991,
+   -140.58769,
+   3719
+  ],
+  "Lager 4 auf der Gratschulter (12.400 Fuß)": [
+   60.64892,
+   -140.58533,
+   3780
+  ],
+  "Ausstieg auf das Plateau am Nordwestgrat": [
+   60.63515,
+   -140.54803,
+   5050
+  ],
+  "Einstieg der Rinne im King Trench": [
+   60.59012,
+   -140.58772,
+   3920
+  ],
+  "Grathöhe über der 750-m-Rinne": [
+   60.59706,
+   -140.56956,
+   4682
+  ],
+  "Ausstieg des Westgrats auf das Plateau": [
+   60.60725,
+   -140.52851,
+   5560
+  ],
+  "Plateaulager unter dem Westgipfel": [
+   60.59858,
+   -140.46619,
+   5250
+  ],
+  "Fuß des Nordsporns auf dem Logan-Gletscher (7.500 Fuß)": [
+   60.6678,
+   -140.51299,
+   2286
+  ],
+  "Sporn auf 12.000 Fuß": [
+   60.64778,
+   -140.51219,
+   3658
+  ],
+  "Oberkante des Eisabbruchs (14.500 Fuß)": [
+   60.64039,
+   -140.5059,
+   4420
+  ],
+  "Fuß des Orion Spur (2.600 m)": [
+   60.61897,
+   -140.32973,
+   2600
+  ],
+  "Ausstieg auf das Plateau (4.800 m)": [
+   60.59171,
+   -140.35494,
+   4800
+  ],
+  "Einstieg in die Südwand unter dem Ostgipfel": [
+   60.54833,
+   -140.37149,
+   3350
+  ],
+  "Beginn des Schlüsselkamins": [
+   60.55676,
+   -140.36932,
+   4100
+  ],
+  "Spaltenlager (17.000 Fuß)": [
+   60.56308,
+   -140.4168,
+   5182
+  ],
+  "Windy Camp (17.000 Fuß)": [
+   60.60779,
+   -140.58184,
+   5182
+  ]
+ },
+ "wegpunkte_grund": "Recherche nur geschätzt. Nach dem Höhenmodell auf die passende Höhe und auf den richtigen Grat gerückt (Ostgrat, Gipfel der Hochfläche, Lager am King Peak)",
+ "leichteste_frei_grund": {
+  "e01a250": "Die Route „Westgrat zum Westgipfel“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a363": "Durch diese Wand läuft ein Band oder eine Rampe (aus den Laserhöhen gemessen, unter 70 Grad). Der leichteste Weg darüber ist 4, schwerer lässt sich der Fels dort nicht machen, ohne das Gelände zu ändern. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a250": 4,
+  "e02a363": 4
+ },
+ "namen_dazu": [
+  {
+   "name": "Philippe Peak (Westgipfel)",
+   "lat": 60.57879,
+   "lon": -140.43495,
+   "z": 5925
+  },
+  {
+   "name": "Stuart Peak (Ostgipfel)",
+   "lat": 60.57543,
+   "lon": -140.36749,
+   "z": 5898
+  },
+  {
+   "name": "Houston's Peak",
+   "lat": 60.58462,
+   "lon": -140.4562,
+   "z": 5740
+  },
+  {
+   "name": "Prospector Peak",
+   "lat": 60.59956,
+   "lon": -140.51182,
+   "z": 5644
+  },
+  {
+   "name": "AINA Peak",
+   "lat": 60.6087,
+   "lon": -140.53105,
+   "z": 5630
+  },
+  {
+   "name": "Russell Peak",
+   "lat": 60.59228,
+   "lon": -140.48674,
+   "z": 5580
+  },
+  {
+   "name": "Tudor Peak",
+   "lat": 60.61673,
+   "lon": -140.49348,
+   "z": 5559
+  },
+  {
+   "name": "Saxon Peak (Nordostgipfel)",
+   "lat": 60.62084,
+   "lon": -140.46637,
+   "z": 5500
+  },
+  {
+   "name": "Queen Peak",
+   "lat": 60.61004,
+   "lon": -140.58564,
+   "z": 5380
+  },
+  {
+   "name": "Catenary Peak",
+   "lat": 60.6101,
+   "lon": -140.29777,
+   "z": 4100
+  }
+ ],
+ "offen_punkte": [
+  "**Grenze von Hand.** Der Kasten der Kartenliste (250 km²) schnitt Hochfläche und Grate ab. Die Grenze läuft jetzt rundherum in den Gletschertälern (Logan, Hubbard, Seward, Quintino Sella, Ogilvie) und nur an sechs Sätteln über einen Kamm. Die Karte hat 808 km².",
+  "**Höhen.** ArcticDEM hat in der Südwand zwei rechteckige Flicken, die bis 1.000 m falsch liegen (am Hummingbird Ridge und am Warbler Ridge, zusammen 9 km²). Dort gelten die groben Höhen von Copernicus (30 m), die Wände sind dort glatter als in Wahrheit. Das Herausnehmen geschah mit einem Hilfsprogramm am Zwischenstand, nicht mit einem Schalter. Wer neu lädt, muss es wiederholen (flick.py bei den Bildern der Nacht).",
+  "**Gipfelhöhen im Modell.** Mount Logan 5.953 m (echt 5.959), King Peak 5.151 m (echt 5.173), Westgipfel 5.919 m (5.925), Ostgipfel 5.898 m.",
+  "**Lagen der Recherche.** Von 102 Wegpunkten sind 75 von Hand auf die passende Höhe oder den richtigen Grat gerückt, 29 davon um mehr als 300 m, der weiteste um 2,3 km. Größte Fehler waren das Lager 1 im King Trench (lag auf dem Westgrat des King Peak), zwei Lager des Ostgrats (lagen 1,7 km südlich auf dem HubSew Ridge), Windy Camp (lag hinter dem Kamm) und der Nordostgipfel.",
+  "**Südsüdwestgrat.** Die Recherche legte ihn auf den Grat 4 km westlich des Gipfels. Er liegt jetzt als Sporn links neben dem Hummingbird Ridge, wie es der Name sagt. Die genaue Linie ist geschätzt.",
+  "**Linien.** Zwischen den Wegpunkten sind alle Routen ins Gelände gelegt (Gletscher im flachen Grund, Grate auf dem Kamm). Die Linien der Nordseite (Independence, Centennial, Nordsporn, Nordwestgrat) und am King Peak folgen den geschätzten Lagen der Recherche, eine Landkarte mit Routen gibt es dort nicht.",
+  "**Nordwestgrat.** Die Lageprüfung meldet ihn zum Ansehen. Sein Einstieg liegt wirklich nordwestlich des Gipfels im westlichsten Kessel des Logan-Gletschers, die Linie führt danach lange über die Hochfläche.",
+  "**Lager am King Peak Ostgrat.** Das Lager am Nunatak (6.500 Fuß) liegt jetzt auf dem Gletscher östlich des Felsriegels auf 1.975 m, in der Recherche lag es 1,5 km daneben und 260 m zu hoch in einer Nachbarbucht.",
+  "**Firn.** Die Schneegrenze steht auf 1.600 m, damit auch der Seward-Gletscher Firn ist. Er ist ein Nährgebiet.",
+  "**Gestein.** Überall Granodiorit mittlerer Festigkeit, wie die Recherche es für das Gipfelmassiv nennt. Eine geologische Karte ist nicht eingearbeitet.",
+  "**Gipfelnamen.** Die Nebengipfel der Hochfläche sind aus dem Gedächtnis nach der bekannten Liste benannt und am Höhenmodell geprüft (jeder Name sitzt auf einer eigenen Spitze)."
+ ],
+ "quelle_ohne": {
+  "arktis": [
+   [
+    60.512,
+    -140.42,
+    60.561,
+    -140.386
+   ],
+   [
+    60.527,
+    -140.354,
+    60.559,
+    -140.314
+   ]
+  ]
+ }
+}

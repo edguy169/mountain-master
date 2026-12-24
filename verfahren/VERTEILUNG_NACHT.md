@@ -154,7 +154,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 
 ## Liste F, Yukon, Baffin, Grönland, Ellesmere
 
-- [ ] 200.1 Saint Elias Mountains, Mount Logan, 250 km²
+- [x] 200.1 Saint Elias Mountains, Mount Logan, 250 km²
 - [x] 201.1 Saint Elias Mountains, Mount Fairweather, 133 km², Gipfel weit weg: Mount Quincy Adams 4,4 km
 - [x] 202.1 Saint Elias Mountains, Mount Saint Elias, 113 km²
 - [ ] 203.1 Saint Elias Mountains, Mount Blackburn, 113 km²
