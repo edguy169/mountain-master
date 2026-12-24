@@ -892,7 +892,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 93.1 Cordón del Plata (2 Ziele, 0 Einträge)
 
-- [ ] Cerro El Plata (5968 m), 0, `recherche/massiv_86/NEU_Cordón del Plata_Cerro El Plata.json`
+- [x] Cerro El Plata (5968 m), 0, `recherche/massiv_86/NEU_Cordón del Plata_Cerro El Plata.json`
 - [ ] Cerro Vallecitos (5461 m), 0, `recherche/massiv_86/NEU_Cordón del Plata_Cerro Vallecitos.json`
 
 ### Stück 120.1 Principal Cordillera, Aconcagua (1 Ziele, 6 Einträge)
