@@ -110,7 +110,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1963/PDF/AAJ_1963_13_2_484b.pdf"
+     "quelle": "https://en.wikipedia.org/wiki/Kor-Ingalls_Route"
     },
     {
      "name": "Rissverschneidung mit Haken am Beginn",
@@ -129,7 +129,7 @@
      "quelle": "https://www.summitpost.org/route/157878/kor-ingalls.html"
     },
     {
-     "name": "Glatter Kalkspat-Kamin mit breitem Riss und losen Blöcken, schwerste Stelle",
+     "name": "Kalkspat-Kamin mit breitem Riss, schwerste Stelle",
      "von_z": 1982,
      "bis_z": 2012,
      "baustein": "Kamin",
@@ -142,10 +142,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://aac-publications.s3.amazonaws.com/documents/aaj/1963/PDF/AAJ_1963_13_2_484b.pdf"
+     "quelle": "https://en.wikipedia.org/wiki/Kor-Ingalls_Route"
     },
     {
-     "name": "Gebrochene Risse und Schuppen nach rechts zum Gipfel",
+     "name": "Wandkletterei nach links zum Gipfel",
      "von_z": 2012,
      "bis_z": 2030,
      "baustein": "Leichter Fels",
@@ -163,15 +163,16 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://aac-publications.s3.amazonaws.com/documents/aaj/1963/PDF/AAJ_1963_13_2_484b.pdf",
+    "https://en.wikipedia.org/wiki/Kor-Ingalls_Route",
     "https://www.summitpost.org/route/157878/kor-ingalls.html",
-    "https://en.wikipedia.org/wiki/Kor-Ingalls_Route"
+    "https://lamountaineers.org/NAC/browserf/climbs/castletn/beta.htm",
+    "https://www.mountainproject.com/v/110547073"
    ],
-   "offen": "Ingalls nennt im AAJ den 15. und 16. September 1961, SummitPost den 14. und 15. Erste freie Begehung 1962 durch Harvey Carter und Cleve McCarty (Wikipedia). Alpinstil (Rang 4) ist eingeschätzt. Höhen und Lage geschätzt.",
+   "offen": "SummitPost nennt den 14. und 15. September 1961, eine andere Seite den 15. und 16. Erste freie Begehung 1962 durch Harvey Carter und Cleve McCarty (Wikipedia). Alpinstil (Rang 4) ist eingeschätzt. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Kor-Ingalls route Castleton Tower pitch by pitch 5.9 calcite chimney description length",
-    "Castleton Tower first ascent September 1961 Layton Kor Huntley Ingalls",
-    "Kor-Ingalls Castleton south side offwidth topo trip report rappel route"
+    "Kor-Ingalls route Castleton Tower 1961 first ascent pitches 5.9 chimney",
+    "Kor-Ingalls Castleton pitch by pitch dihedral offwidth belay anchors trip report",
+    "Carter McCarty 1962 first free ascent Kor-Ingalls Castleton Tower"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -226,7 +227,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Zwei schmale Risse in der Verschneidung, Handriss",
+     "name": "Risse in der Verschneidung",
      "von_z": 1909,
      "bis_z": 1955,
      "baustein": "Riss",
@@ -294,13 +295,14 @@
    "quellen": [
     "https://www.mountainproject.com/v/north-chimney/105717307",
     "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney",
-    "https://summitpost.org/north-chimney/160728"
+    "https://summitpost.org/north-chimney/160728",
+    "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/"
    ],
    "offen": "Manche nennen 5.8. Das AAJ gibt 1962 als Jahr der Erstbesteigung des Turms an, das widerspricht allen anderen Quellen. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Castleton Tower North Chimney 5.9 route pitches description",
-    "Castleton North Chimney first ascent 1970 American Alpine Journal Utah",
-    "Castleton North Chimney beta chockstone rappel line north side"
+    "Castleton Tower North Chimney Burgette Erickson 1970 pitches 5.9",
+    "North Chimney Castleton pitch description squeeze chockstone notch summit block",
+    "Castleton North Chimney trip report rappel North Face 70m rope base"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -431,13 +433,14 @@
    "quellen": [
     "https://www.mountainproject.com/route/105717826/west-face",
     "https://www.goodreads.com/author_blog_posts/16968864-1971-first-ascent-of-castleton-tower-s-west-face",
-    "https://publications.americanalpineclub.org/articles/12197853003/North-America-United-States-Utah-Moab-Area"
+    "https://publications.americanalpineclub.org/articles/12197853003/North-America-United-States-Utah-Moab-Area",
+    "https://www.mountainproject.com/area/classics/105716850/castleton-tower"
    ],
    "offen": "Ende November 1971, damals mit technischen Stellen. Wo die schwerste Stelle liegt, ist geschätzt. Höhen und Lage geschätzt.",
    "gesucht": [
     "Castleton Tower West Face Dunn Green Westbay 1971 first ascent",
-    "Castleton West Face 5.11 pitches corner finger crack description",
-    "West Face route Castleton Tower free ascent history Green Westbay climbing.com 60 years"
+    "Castleton West Face 5.11 crack pitches free climbing description",
+    "Jimmie Dunn 1971 Castleton west face A3 first free ascent later"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -508,7 +511,7 @@
      "quelle": "https://www.mountainproject.com/route/105717319/north-face"
     },
     {
-     "name": "Handriss mit kurzem breitem Stück",
+     "name": "Fingerriss in eine Nische, dann schmaler Handriss",
      "von_z": 1949,
      "bis_z": 1990,
      "baustein": "Riss",
@@ -542,13 +545,15 @@
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.mountainproject.com/v/106040699",
     "https://www.mountainproject.com/route/105717319/north-face",
+    "https://summitpost.org/north-face/158216",
+    "https://stephabegg.com/?p=54770",
     "https://publications.americanalpineclub.org/articles/12197853003/North-America-United-States-Utah-Moab-Area"
    ],
-   "offen": "Das AAJ 1978 berichtet von einer früheren Begehung der Nordwand mit technischen Mitteln durch unbekannte Franzosen, kurz vor Jim Dunn und Doug Snively, ohne Jahr. Ob das dieselbe Linie ist, ist offen. Das eingetragene Jahr gilt für Webster und Norden. Höhen und Lage geschätzt.",
+   "offen": "Das American Alpine Journal berichtet von einer früheren Begehung der Nordwand mit technischen Mitteln durch unbekannte Franzosen, ohne Jahr. Ob das dieselbe Linie ist, ist offen. Das eingetragene Jahr gilt für Webster und Norden. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Castleton Tower North Face 5.11 first free ascent history Dunn Wiggins",
-    "Castleton North Face Webster Norden 1979 first free ascent French aid ascent 1976"
+    "Castleton Tower North Face 5.11 Webster Norden 1979 free ascent"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -558,7 +563,7 @@
    "name": "Sacred Ground",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": 1994,
+   "jahr": null,
    "erstbegeher": [
     "Jay Smith"
    ],
@@ -579,21 +584,21 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Gemeinsames Band mit North Face",
+     "name": "Erster Stand Sacred Ground",
      "lat": 38.65141,
      "lon": -109.36798,
      "z": 1940,
      "genau": "geschätzt"
     },
     {
-     "name": "Stand über dem Dach",
+     "name": "Zweiter Stand Sacred Ground",
      "lat": 38.65137,
      "lon": -109.368,
      "z": 1970,
      "genau": "geschätzt"
     },
     {
-     "name": "Stand vor der letzten Wand",
+     "name": "Dritter Stand Sacred Ground",
      "lat": 38.65133,
      "lon": -109.36799,
      "z": 2000,
@@ -609,7 +614,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Fingerriss und Wandkletterei",
+     "name": "Technischer Fingerriss",
      "von_z": 1909,
      "bis_z": 1940,
      "baustein": "Riss",
@@ -625,7 +630,7 @@
      "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
     },
     {
-     "name": "Riss durch Kalkspat zum Dach",
+     "name": "Zweite Seillänge, Verlauf geschätzt",
      "von_z": 1940,
      "bis_z": 1970,
      "baustein": "Dach und Überhang",
@@ -641,7 +646,7 @@
      "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
     },
     {
-     "name": "Kurze Querung und Verschneidung",
+     "name": "Dritte Seillänge, Verlauf geschätzt",
      "von_z": 1970,
      "bis_z": 2000,
      "baustein": "Verschneidung",
@@ -657,7 +662,7 @@
      "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
     },
     {
-     "name": "Gebohrte Wand mit zwei schweren Stellen",
+     "name": "Letzte Seillänge, Verlauf geschätzt",
      "von_z": 2000,
      "bis_z": 2030,
      "baustein": "Steile Wand",
@@ -673,14 +678,15 @@
      "quelle": "https://www.mountainproject.com/route/105717517/sacred-ground"
     }
    ],
-   "stufe": "B",
+   "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/route/105717517/sacred-ground"
+    "https://www.mountainproject.com/route/105717517/sacred-ground",
+    "https://stg.openbeta.io/climb/68f5e1b5-8b72-57e2-ac47-b4d82aa961c3/sacred-ground",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/1777"
    ],
-   "offen": "Beginnt etwa 6 m rechts der North Face. Höhen und Lage geschätzt.",
+   "offen": "Jahr nicht belegt. Beginnt etwa 6 m rechts der North Face, der weitere Verlauf ist geschätzt. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Sacred Ground Castleton Tower first ascent 5.12 route",
-    "Jay Smith Castleton new routes 1990s Burning Inside Hollowpoint Sacred Ground Climbing magazine history"
+    "Sacred Ground Castleton Tower 5.12 Jay Smith first ascent"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -697,7 +703,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.13b (YDS), 4 Seillängen, 121 m",
+   "grad_original": "5.13b (YDS), 4 Seillängen",
    "grad_uiaa": "IX+",
    "wert_fels": 8,
    "wert_eis": 0,
@@ -755,7 +761,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+     "quelle": "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower"
     },
     {
      "name": "Ausgesetzte Kante, schwerste Seillänge",
@@ -771,7 +777,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+     "quelle": "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower"
     },
     {
      "name": "Kante und schräger Riss",
@@ -787,7 +793,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+     "quelle": "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower"
     },
     {
      "name": "Zwei kurze Boulderstellen zum Gipfel",
@@ -803,17 +809,18 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/113802134/the-ivory-tower"
+     "quelle": "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower"
     }
    ],
-   "stufe": "B",
+   "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/route/113802134/the-ivory-tower",
-    "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower"
+    "https://stg.openbeta.io/climb/d53ce61f-2066-506a-9194-07c7dd5e306b/the-ivory-tower",
+    "https://www.mountainproject.com/area/classics/105716850/castleton-tower"
    ],
-   "offen": "Beginnt etwa 12 m links des North Chimney, Begehung 22.10.2012. Ob die Route genau am höchsten Punkt endet, ist nicht sicher gelesen. Höhen und Lage geschätzt.",
+   "offen": "Begehung 22.10.2012. Verlauf, Länge und Einstieg sind nicht belegt, die Linie ist geschätzt. Höhen und Lage geschätzt.",
    "gesucht": [
-    "\"Ivory Tower\" Castleton Tower 5.13 free first ascent"
+    "The Ivory Tower Castleton 5.13 Sam Lightner Chris Kalous 2012",
+    "Ivory Tower free route Castleton desert climbing first ascent Lightner"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -823,7 +830,7 @@
    "name": "Black Sun",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": 1977,
+   "jahr": null,
    "erstbegeher": [
     "Ed Webster",
     "Mark Hopkins",
@@ -853,14 +860,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Stand unter dem ausgestellten Kamin",
+     "name": "Zweiter Stand Black Sun",
      "lat": 38.65117,
      "lon": -109.36779,
      "z": 1975,
      "genau": "geschätzt"
     },
     {
-     "name": "Stand auf dem Block",
+     "name": "Dritter Stand Black Sun",
      "lat": 38.6512,
      "lon": -109.36782,
      "z": 2004,
@@ -876,7 +883,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Wie Kor-Ingalls hinauf, dann nach rechts zum Band",
+     "name": "Wie Kor-Ingalls hinauf bis zum Abzweig",
      "von_z": 1916,
      "bis_z": 1955,
      "baustein": "Verschneidung",
@@ -889,7 +896,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+     "quelle": "https://www.mountainproject.com/v/112848766"
     },
     {
      "name": "Breiter Riss mit Wandgriffen",
@@ -905,10 +912,10 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+     "quelle": "https://www.mountainproject.com/v/112848766"
     },
     {
-     "name": "Ausgestellter Kamin mit breitem Riss, schwerste Stelle",
+     "name": "Dritte Seillänge, schwerste Stelle",
      "von_z": 1975,
      "bis_z": 2004,
      "baustein": "Kamin",
@@ -921,10 +928,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+     "quelle": "https://www.mountainproject.com/v/112848766"
     },
     {
-     "name": "Faustriss, Blöcke und Ausstieg zur Kor-Ingalls",
+     "name": "Letzte Seillänge zum Gipfel",
      "von_z": 2004,
      "bis_z": 2030,
      "baustein": "Riss",
@@ -937,17 +944,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105717817/black-sun"
+     "quelle": "https://www.mountainproject.com/v/112848766"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105717817/black-sun",
-    "https://www.mountainproject.com/route/105717946/burning-inside"
+    "https://www.mountainproject.com/v/112848766",
+    "https://www.mountainproject.com/route/105717946",
+    "https://www.mountainproject.com/area/classics/105716850/castleton-tower"
    ],
-   "offen": "November 1977. Die Seite beschreibt Black Sun als Abzweig der Kor-Ingalls. Höhen und Lage geschätzt.",
+   "offen": "Jahr nicht belegt. Zweigt nach etwa 45 m von der Kor-Ingalls ab. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Black Sun Castleton Tower 5.10 first ascent route description"
+    "Black Sun Castleton Tower Webster Hopkins Coyne 1977",
+    "mountainproject Black Sun 5.10 Castleton Tower trad 4 pitches"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -987,14 +996,14 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Stand unter dem ausgestellten Kamin",
+     "name": "Zweiter Stand Black Sun",
      "lat": 38.65117,
      "lon": -109.36779,
      "z": 1975,
      "genau": "geschätzt"
     },
     {
-     "name": "Stand auf dem Block",
+     "name": "Dritter Stand Black Sun",
      "lat": 38.6512,
      "lon": -109.36782,
      "z": 2004,
@@ -1010,7 +1019,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Loser Fels in eine Nische, dünner Piazriss, schwerste Stelle",
+     "name": "Knifflige Wandzüge an kleinen Sicherungen, schwerste Stelle",
      "von_z": 1922,
      "bis_z": 1955,
      "baustein": "Riss",
@@ -1042,7 +1051,7 @@
      "quelle": "https://www.mountainproject.com/route/105717946/burning-inside"
     },
     {
-     "name": "Ausgestellter Kamin mit breitem Riss",
+     "name": "Dritte Seillänge wie Black Sun",
      "von_z": 1975,
      "bis_z": 2004,
      "baustein": "Kamin",
@@ -1058,7 +1067,7 @@
      "quelle": "https://www.mountainproject.com/route/105717946/burning-inside"
     },
     {
-     "name": "Dünner Riss, Handquerung und vier Haken in der Wand",
+     "name": "Letzte Seillänge in brüchigem Fels",
      "von_z": 2004,
      "bis_z": 2030,
      "baustein": "Steile Wand",
@@ -1076,12 +1085,14 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105717946/burning-inside"
+    "https://www.mountainproject.com/route/105717946/burning-inside",
+    "https://www.mountainproject.com/route/105717946",
+    "https://stg.openbeta.io/climb/23f2a170-b3cc-5822-a292-3aad78adc02e/burning-inside"
    ],
-   "offen": "Mai 1994. Zweite und dritte Seillänge gemeinsam mit Black Sun. Lockerer Fels in der letzten Länge. Höhen und Lage geschätzt.",
+   "offen": "Mai 1994. Zweite und dritte Seillänge gemeinsam mit Black Sun. Brüchiger Fels in der letzten Länge. Höhen und Lage geschätzt.",
    "gesucht": [
-    "\"Burning Inside\" Castleton Tower route first ascent",
-    "Jay Smith Castleton new routes 1990s Burning Inside Hollowpoint Sacred Ground Climbing magazine history"
+    "Burning Inside Castleton Tower 5.11 Jay Smith Teare Novellino 1994",
+    "mountainproject Burning Inside Castleton Tower trad route climbing"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1098,7 +1109,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5.11- (YDS), mit Hakenleiter, 121 m",
+   "grad_original": "5.11- (YDS), mit Hakenleiter",
    "grad_uiaa": "VII+",
    "wert_fels": 7,
    "wert_eis": 0,
@@ -1156,10 +1167,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+     "quelle": "https://stg.openbeta.io/climb/fc81e10a-16e6-5f1e-a2de-e2449f168966/stardust-cowboy"
     },
     {
-     "name": "Plattenkante und brüchige Piazschuppe",
+     "name": "Zweite Seillänge zum großen Band",
      "von_z": 1950,
      "bis_z": 1978,
      "baustein": "Verschneidung",
@@ -1172,7 +1183,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+     "quelle": "https://stg.openbeta.io/climb/fc81e10a-16e6-5f1e-a2de-e2449f168966/stardust-cowboy"
     },
     {
      "name": "Hakenleiter",
@@ -1188,7 +1199,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+     "quelle": "https://stg.openbeta.io/climb/fc81e10a-16e6-5f1e-a2de-e2449f168966/stardust-cowboy"
     },
     {
      "name": "Querung in den North Chimney und Ausstieg",
@@ -1204,16 +1215,19 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+     "quelle": "https://stg.openbeta.io/climb/fc81e10a-16e6-5f1e-a2de-e2449f168966/stardust-cowboy"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/106403449/stardust-cowboy"
+    "https://stg.openbeta.io/climb/fc81e10a-16e6-5f1e-a2de-e2449f168966/stardust-cowboy",
+    "https://www.mountainproject.com/route/105718309/the-arrowhead?print=1",
+    "https://www.mountainproject.com/area/classics/105716850/castleton-tower"
    ],
-   "offen": "Die Seite nennt 3 Seillängen und beschreibt vier. Die Hakenleiter ist vielleicht nicht frei kletterbar, die Stufe dort ist geschätzt. Höhen und Lage geschätzt.",
+   "offen": "Die Übersicht nennt 3 Seillängen, die Beschreibung vier. Die Hakenleiter ist vielleicht nicht frei kletterbar, die Stufe dort ist geschätzt. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Stardust Cowboy Castleton Tower first ascent 5.11 route"
+    "Stardust Cowboy Castleton Tower Webster Dreiman 1982",
+    "mountainproject Stardust Cowboy route Castleton Tower bolt ladder"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1245,7 +1259,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Am zweiten Dach Hollowpoint",
+     "name": "Unter dem Dach Hollowpoint",
      "lat": 38.65114,
      "lon": -109.36774,
      "z": 1950,
@@ -1261,7 +1275,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Schwere Stelle kurz über dem Boden, dann Fingerriss",
+     "name": "Unterer Teil bis unter das Dach",
      "von_z": 1922,
      "bis_z": 1950,
      "baustein": "Riss",
@@ -1277,7 +1291,7 @@
      "quelle": "https://www.mountainproject.com/route/105718357/hollowpoint"
     },
     {
-     "name": "Unter dem Dach nach links, Tasche und Platten",
+     "name": "Leichtere Platten zum Abseilstand",
      "von_z": 1950,
      "bis_z": 1964,
      "baustein": "Quergang",
@@ -1295,13 +1309,12 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105718357/hollowpoint"
+    "https://www.mountainproject.com/route/105718357/hollowpoint",
+    "https://www.mountainproject.com/route/105718357/hollowpoint?print=1"
    ],
    "offen": "Jahr nicht gefunden. Endet an einer Abseilstelle am Stardust Cowboy. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Hollowpoint Castleton Tower Jay Smith Paul Teare first ascent year",
-    "Jay Smith Castleton new routes 1990s Burning Inside Hollowpoint Sacred Ground Climbing magazine history",
-    "Hollowpoint 5.11d Castle Valley 1994 Jay Smith new route Castleton south face"
+    "Hollowpoint 5.11d Castleton Tower Jay Smith Paul Teare"
    ],
    "vor_1963": false,
    "endet_unter_gipfel": true
@@ -1362,7 +1375,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105718309/the-arrowhead"
+     "quelle": "https://www.mountainproject.com/route/105718309/the-arrowhead?print=1"
     },
     {
      "name": "Oberer Teil am abgelösten Block, Kamin (Lage geschätzt)",
@@ -1378,16 +1391,17 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105718309/the-arrowhead"
+     "quelle": "https://www.mountainproject.com/route/105718309/the-arrowhead?print=1"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105718309/the-arrowhead"
+    "https://www.mountainproject.com/route/105718309/the-arrowhead?print=1",
+    "https://stg.openbeta.io/climb/ba0bdaac-500a-5eee-a601-3aed0ac19afb/the-arrowhead"
    ],
    "offen": "Endet an einer Abseilstelle unter dem Gipfel. Der Vorname von Dreiman stammt von der Seite zu Stardust Cowboy. Höhen und Lage geschätzt.",
    "gesucht": [
-    "The Arrowhead route Castleton Tower Webster Dreiman 1982 climb"
+    "The Arrowhead Castleton Tower Webster Dreiman 5.10+"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt",
@@ -1443,7 +1457,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Zwei schmale Risse in der Verschneidung, Handriss",
+     "name": "Risse in der Verschneidung",
      "von_z": 1909,
      "bis_z": 1955,
      "baustein": "Riss",
@@ -1511,7 +1525,8 @@
    "quellen": [
     "https://www.mountainproject.com/v/north-chimney/105717307",
     "https://publications.americanalpineclub.org/articles/12197136803/North-America-United-States-Utah-Castleton-Tower-North-Chimney",
-    "https://summitpost.org/north-chimney/160728"
+    "https://summitpost.org/north-chimney/160728",
+    "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/"
    ],
    "offen": "Gleiche Linie wie der North Chimney.",
    "gesucht": [],
@@ -1664,9 +1679,11 @@
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/v/north-chimney/105717307",
-    "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/"
+    "https://stephabegg.com/trip-reports/utah/castleton-north-chimney/",
+    "https://www.mountainproject.com/v/112271124",
+    "https://stephabegg.com/?p=54770"
    ],
-   "offen": "Abseillängen aus Mountain Project, Höhen geschätzt.",
+   "offen": "Vier Abseilfahrten mit 70-m-Seil sind belegt. Ein Forumsbeitrag warnt, dass ein 70-m-Seil nicht überall reicht. Höhen geschätzt.",
    "gesucht": [],
    "vor_1963": null
   }
