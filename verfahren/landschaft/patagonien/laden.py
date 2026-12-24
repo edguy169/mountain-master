@@ -35,7 +35,25 @@ def laden_30m(K,B,ziel,form):
     import rasterio
     from rasterio.warp import Resampling
     m=.02;fs=[rasterio.open(f) for f in d.copernicus(B[0]-m,B[1]-m,B[2]+m,B[3]+m)];a,at=merge(fs,bounds=(B[1]-m,B[0]-m,B[3]+m,B[2]+m));z=d.auf(a[0],'EPSG:4326',at,ziel,K['epsg'],form,None,Resampling.cubic_spline)
+    for q in K.get('loecher',[]):z=loch(z,q,ziel,K)
     return ndi.gaussian_filter(z,1.5).astype('f4')
+def loch(z,q,ziel,K):
+    """Copernicus hat an sehr steilen Gipfeln Löcher, die nur glatt aufgefüllt sind. Dort gelten die Höhen von ALOS World 3D (30 m, frei auch für Verkauf, mit Nennung der JAXA).
+    Am Rand des Lochs wird der Unterschied weich hineingezogen, damit keine Stufe entsteht."""
+    import urllib.request,rasterio
+    from rasterio.warp import reproject,Resampling
+    from pyproj import Transformer
+    from scipy import ndimage as ndi
+    D=os.path.expanduser('~/mm_daten/alos/');os.makedirs(D,exist_ok=True);api='https://planetarycomputer.microsoft.com/api/';m=.02
+    S=json.load(urllib.request.urlopen(api+'stac/v1/search?collections=alos-dem&bbox=%f,%f,%f,%f'%(q['lon0']-m,q['lat0']-m,q['lon1']+m,q['lat1']+m),timeout=60));al=np.full(z.shape,np.nan,'f4')
+    for f in S['features']:
+        p=D+f['id']+'.tif'
+        if not os.path.exists(p):urllib.request.urlretrieve(json.load(urllib.request.urlopen(api+'sas/v1/sign?href='+f['assets']['data']['href'],timeout=60))['href'],p)
+        r=rasterio.open(p);a=r.read(1).astype('f4');a[a<-100]=np.nan;t=np.full(z.shape,np.nan,'f4');reproject(a,t,src_transform=r.transform,src_crs=4326,dst_transform=ziel,dst_crs=K['epsg'],resampling=Resampling.bilinear,src_nodata=np.nan,dst_nodata=np.nan);al=np.where(np.isfinite(t),t,al)
+    T=Transformer.from_crs(4326,K['epsg'],always_xy=True);E=[~ziel*T.transform(lo,la) for la in (q['lat0'],q['lat1']) for lo in (q['lon0'],q['lon1'])];i0,i1=int(min(e[1] for e in E)),int(max(e[1] for e in E));j0,j1=int(min(e[0] for e in E)),int(max(e[0] for e in E))
+    g=60;s=(slice(max(0,i0-g),i1+g),slice(max(0,j0-g),j1+g));c,a=z[s],al[s];a=np.where(np.isfinite(a),a,c);M=np.zeros(c.shape,bool);M[g:-g,g:-g]=True
+    dist,ix=ndi.distance_transform_edt(M,return_indices=True);dd=ndi.gaussian_filter(c-a,4)[ix[0],ix[1]]*np.exp(-dist*K['res']/110.);aus=np.where(M,a+dd,c)
+    print('Loch gefüllt',c.shape,'geändert bis',round(float(np.abs(aus-c).max())),'m',flush=True);z=z.copy();z[s]=aus;return z
 
 def laden_stueck(nr,was=('z','eis','bild','osm')):
     """Ein Stück aus daten/karten.json (P312): Grenze im Tal aus groben Höhen, dazu 2 km Streifen der Nachbarn. Alles als Raster in ~/mm_arbeit/NN/.
@@ -48,7 +66,7 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
     K=konfig(nr);A=arbeit(nr);KA=json.load(open(os.path.join(H,'..','..','..','daten','karten.json')));st=next(s for g in KA['gebiete'] for s in g['stuecke'] if s['nr']==K['stueck']);b=st['grenzen']
     if not os.path.exists(A+'grob.npy'):
         B0=(b[0]-.05,b[1]-.1,b[2]+.06,b[3]+.09);z,zl,_=d.dem(*B0,K['epsg'],30,hma=False);np.save(A+'grob.npy',z);json.dump(dict(ziel=list(zl)[:6],form=list(z.shape),B=B0),open(A+'grob.json','w'))
-    if not os.path.exists(A+'grenze.json'):grenze.stueck(nr)
+    if not os.path.exists(A+'grenze.json'):(grenze.stueck_punkte if K.get('grenze_punkte') else grenze.stueck)(nr)
     G=json.load(open(A+'grob.json'));stg=np.load(A+'stueck.npy');x0,y1,rg=G['ziel'][2],G['ziel'][5],G['ziel'][0];fern=ndi.distance_transform_edt(~stg)*rg<=2000;rr,cc=np.nonzero(fern)
     Ti=Transformer.from_crs(K['epsg'],4326,always_xy=True);T=Transformer.from_crs(4326,K['epsg'],always_xy=True)
     xa,xb,ya,yb=x0+cc.min()*rg-100,x0+cc.max()*rg+100,y1-rr.max()*rg-100,y1-rr.min()*rg+100;res=K['res'];xa,yb=math.floor(xa/100)*100,math.ceil(yb/100)*100;w,h=int((xb-xa)//res),int((yb-ya)//res);ziel=from_origin(xa,yb,res,res);form=(h,w)

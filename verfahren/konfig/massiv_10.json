@@ -152,45 +152,37 @@
  "waende": [],
  "markant": [],
  "leichteste_frei": {
-  "Aguja Guillaumet, Ostwand": 4,
-  "Aguja Guillaumet, Westwand": 4,
-  "Aguja Mermoz, Westwand": 5,
-  "Aguja Mermoz, Nordwand 2": 5,
-  "Aguja Mermoz, Südwand": 6,
-  "Fitz Roy, Südwand": 7,
-  "Aguja Rafael Juárez, Nordwand": 5,
-  "Fitz Roy, Nordwand": 5,
-  "Aguja Guillaumet, Nordwand": 6,
-  "e01a039": 3,
+  "Fitz Roy, Nordostwand": 4,
+  "Aguja de l'S, Südwestwand": 5,
+  "Aguja Guillaumet, Westwand": 5,
+  "Aguja Rafael Juárez, Ostwand": 6,
+  "Aguja Mermoz, Nordwand": 7,
+  "Aguja Guillaumet, Nordwand": 5,
+  "Aguja Poincenot, Südwand 2": 2,
   "e01a041": 3,
   "e01a043": 3,
-  "e01a044": 4,
   "e01a046": 3,
+  "e01a054": 4,
   "e01a063": 4,
-  "e01a088": 3,
   "Aguja Standhardt, Ostwand": 4,
-  "El Mocho, Nordwand": 6,
+  "Aguja Standhardt, Südostwand": 5,
   "Cerro Torre, Südostwand 2": 4
  },
  "leichteste_frei_grund": {
-  "Aguja Guillaumet, Ostwand": "Die Route „Vol de Nuit (Ostwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Guillaumet, Westwand": "Die Routen „Comesaña-Fonrouge (Nordwestgrat)“, „Rosasco-Cuiñas (Variante am Nordwestgrat)“, „Giordani Sit Start (Nordwestgrat)“, „Polaca (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Mermoz, Westwand": "Die Routen „Cosas Patagónicas (Nordwestwand)“, „Hypermermoz (Nordwestwand)“, „Barriga Patagónica (Westwand)“, „Filo Noroeste (Nordwestgrat, North Pillar)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Mermoz, Nordwand 2": "Die Routen „Argentina (Nordwestwand und Nordgrat)“, „Cosas Patagónicas (Nordwestwand)“, „Hypermermoz (Nordwestwand)“, „Barriga Patagónica (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Mermoz, Südwand": "Die Routen „Barriga Patagónica (Westwand)“, „Padre Viento (Ostwand)“, „Vol de Nuit (Ostwand)“, „Ferrari-Ceballos (Ostwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 6. (aus den echten Routen, stueck.py wandwerte)",
-  "Fitz Roy, Südwand": "Die Route „Californiana (Südwestpfeiler, Fun-Hog-Route)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Rafael Juárez, Nordwand": "Die Routen „Anglo-Americana (Westwand)“, „Anglo-Americana, Variante directa“, „Kearney-Harrington (Variante der Anglo-Americana)“, „Quilombo (Variante der Anglo-Americana)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
-  "Fitz Roy, Nordwand": "Die Route „Francesa Cara Norte (Nordwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Guillaumet, Nordwand": "Die Routen „Comesaña-Fonrouge (Nordwestgrat)“, „Rosasco-Cuiñas (Variante am Nordwestgrat)“, „Giordani Sit Start (Nordwestgrat)“, „Polaca (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 6. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a039": "Die Routen „Cara Este (rote Verschneidung, erste Besteigung)“, „Josh Aike (Südostwand links)“, „Baby Face (Querung der Ostwand)“, „Voie Fisher (roter Pfeiler)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a041": "Die Routen „Jugo de Hielo (Westwand, Eisrinne)“, „Thaws not Houlding Wright (Westwand, breiter Pfeiler)“, „Línea Roja (Westwand, obere Steilwand)“, „The Art of War (Südwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a043": "Die Routen „Piola-Anker (Nordgrat)“, „De Klerk-Brugger (Variante der Piola-Anker)“, „Bonapace-Hevia (Variante der Piola-Anker)“, „Los Sanjuaniños (Nordwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a044": "Die Routen „Los del Maipo (Westwand)“, „Jugo de Hielo (Westwand, Eisrinne)“, „Thaws not Houlding Wright (Westwand, breiter Pfeiler)“, „The Art of War (Südwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a046": "Die Routen „Carrington-Rouse (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a063": "Die Routen „Polaca (Westwand)“, „Anónimo años 80 (Westwand)“, „Patagonian Werewolfs (Westwand)“, „Tee Pitelka (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a088": "Die Routen „Giordani Sit Start (Nordwestgrat)“, „Argentina (Nordwestwand und Nordgrat)“, „Cosas Patagónicas (Nordwestwand)“, „Hypermermoz (Nordwestwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
-  "Aguja Standhardt, Ostwand": "Die Routen „Exocet (Ostwand)“, „Scud / Desarmada (Ostwand)“, „Chimenea Este (Versuch 1974)“, „Tomahawk (Ostwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "El Mocho, Nordwand": "Die Routen „Voie des Bénitiers (Ostpfeiler)“, „Bizcochuelo (Ostpfeiler)“, „Jingus (Variante der Bizcochuelo)“, „Grey Yellow Arrow (Nordwand links)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 6. (aus den echten Routen, stueck.py wandwerte)",
+  "Fitz Roy, Nordostwand": "Die Routen „Casarotto (Goretta-Pfeiler)“, „Polaca (Nordseite, Verschneidung rechts vom Goretta-Pfeiler)“, „Al Abordaje! (Nordwestwand des Goretta-Pfeilers)“, „Francesa Cara Norte (Nordwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja de l'S, Südwestwand": "Die Routen „Los del Maipo (Westwand)“, „Jugo de Hielo (Westwand, Eisrinne)“, „Thaws not Houlding Wright (Westwand, breiter Pfeiler)“, „Línea Roja (Westwand, obere Steilwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Guillaumet, Westwand": "Die Routen „Comesaña-Fonrouge (Nordwestgrat)“, „Giordani Sit Start (Nordwestgrat)“, „Polaca (Westwand)“, „Anónimo años 80 (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Rafael Juárez, Ostwand": "Die Routen „Sperone degli Italiani (Südostwand)“, „Vía Russo (Südostwand)“, „Bagual Bigwall (Südostwand)“, „Lüthi-Dominguez (Ostwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 6. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Mermoz, Nordwand": "Die Route „Argentina (Nordwestwand und Nordgrat)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 7. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Guillaumet, Nordwand": "Die Routen „Comesaña-Fonrouge (Nordwestgrat)“, „Rosasco-Cuiñas (Variante am Nordwestgrat)“, „Giordani Sit Start (Nordwestgrat)“, „Polaca (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Poincenot, Südwand 2": "Die Route „Filo Este (Ostgrat, erste Besteigung)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a041": "Die Routen „Francesa (Südflanke, französische Route)“, „Californiana (Südwestpfeiler, Fun-Hog-Route)“, „Californian Roulette (Dean Potters Alleingang 2002 auf der Californiana-Linie)“, „The Washington Route (Südwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a043": "Die Routen „Anglo-Americana (Westwand)“, „Anglo-Americana, Variante directa“, „Kearney-Harrington (Variante der Anglo-Americana)“, „Quilombo (Variante der Anglo-Americana)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a046": "Die Routen „Argentina (Nordwestwand und Nordgrat)“, „Cosas Patagónicas (Nordwestwand)“, „Hypermermoz (Nordwestwand)“, „Barriga Patagónica (Westwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a054": "Die Routen „Piola-Anker (Nordgrat)“, „De Klerk-Brugger (Variante der Piola-Anker)“, „Bonapace-Hevia (Variante der Piola-Anker)“, „Los Sanjuaniños (Nordwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a063": "Die Routen „Puerta Blanca (Ostseite)“, „Nordpfeiler (alter Eintrag, wahrscheinlich Puerta Blanca)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Standhardt, Ostwand": "Die Route „Torre Traverse, Stück an der Aguja Standhardt (Aufstieg über die Exocet)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Aguja Standhardt, Südostwand": "Die Routen „Exocet (Ostwand)“, „Scud / Desarmada (Ostwand)“, „Chimenea Este (Versuch 1974)“, „Tomahawk (Ostwand)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
   "Cerro Torre, Südostwand 2": "Die Route „Badlands (Südwand)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "grenze_punkte": [
@@ -411,25 +403,21 @@
  "hoehen_hinweis": "Höhen: Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch COPERNICUS von der Europäischen Union und der ESA, verändert (Türme nachgeformt)",
  "gletscher_name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)",
  "leichteste_frei_netz": {
-  "e01a007": 4,
   "e01a008": 4,
   "e01a012": 5,
   "e01a013": 5,
   "e01a016": 6,
   "e01a017": 7,
-  "e01a030": 5,
-  "e01a031": 5,
-  "e01a036": 6,
-  "e01a039": 3,
+  "e01a033": 5,
+  "e01a036": 2,
   "e01a041": 3,
   "e01a043": 3,
-  "e01a044": 4,
   "e01a046": 3,
+  "e01a054": 4,
   "e01a063": 4,
-  "e01a088": 3,
-  "e03a003": 4,
-  "e03a013": 6,
-  "e03a071": 4
+  "e03a005": 4,
+  "e03a013": 5,
+  "e03a066": 4
  },
  "abschnitt_korrektur": [
   {
@@ -599,17 +587,52 @@
     null,
     null,
     [
-     -49.25974,
-     -73.03122,
+     -49.259506,
+     -73.031609,
      2245
     ],
     [
-     -49.25996,
-     -73.0321,
+     -49.259913,
+     -73.032515,
      2400
     ]
    ],
-   "grund": "An der Ostwand liegen 20 Routen auf 200 m Breite. Diese steht jetzt am rechten Rand der Wand auf ihrem eigenen Pfeiler, dort ist noch Platz"
+   "grund": "An der Ostwand liegen 20 Routen auf 200 m Breite. Diese steht jetzt am rechten Rand der Wand, dort ist noch Platz"
+  },
+  {
+   "route": "MM_NEU_AGUJA_SAINT_EXUPERY_ITALIANA",
+   "punkte": [
+    null,
+    [
+     -49.288379,
+     -73.032918,
+     1860
+    ],
+    [
+     -49.288423,
+     -73.035501,
+     2150
+    ],
+    null
+   ],
+   "grund": "Der Ostpfeiler liegt etwas nördlich der Südostwand. In der Recherche lagen Italiana, Kozulj-Magaldi und El Zorro y la Rosa auf derselben geschätzten Linie, die Italiana hatte dort keinen Platz"
+  },
+  {
+   "route": "MM_NEU_AGUJA_SAINT_EXUPERY_ABSTIEG",
+   "punkte": [
+    [
+     -49.288379,
+     -73.032918,
+     1860
+    ],
+    [
+     -49.288446,
+     -73.036821,
+     2358
+    ],
+    null
+   ],
+   "grund": "wie die Italiana"
   }
  ],
  "tuerme": [
@@ -692,15 +715,15 @@
       ],
       [
        340.0,
-       2225.0
+       2230
       ],
       [
        420.0,
-       2205.0
+       2165
       ],
       [
        480.0,
-       2120.0
+       2090
       ],
       [
        560.0,
@@ -749,15 +772,15 @@
       ],
       [
        300.0,
-       2215.0
+       2235
       ],
       [
        500.0,
-       2205.0
+       2105
       ],
       [
        545.0,
-       2140.0
+       2060
       ],
       [
        600.0,
@@ -1325,15 +1348,15 @@
       ],
       [
        440.0,
-       2110.0
+       2095
       ],
       [
        540.0,
-       2090.0
+       2030
       ],
       [
        600.0,
-       2010.0
+       1970
       ],
       [
        680.0,
@@ -1894,15 +1917,15 @@
       ],
       [
        400.0,
-       2215.0
+       2190
       ],
       [
        512.0,
-       2198.0
+       2120
       ],
       [
        560.0,
-       2080.0
+       2050
       ],
       [
        640.0,

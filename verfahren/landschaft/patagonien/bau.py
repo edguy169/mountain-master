@@ -1386,7 +1386,16 @@ class Massiv:
                         if r['id']==q['route']:
                             for p,v_ in zip(r['wegpunkte'],q['punkte']):
                                 if v_ is None:continue
-                                la,lo,z_=v_;p['lat'],p['lon'],p['z'],p['genau']=la,lo,z_,'geschätzt'
+                                la,lo,z_=v_
+                                for a_ in r['abschnitte']:      # die Abschnitte beginnen und enden an derselben Stelle
+                                    for k_ in ('von_z','bis_z'):
+                                        if a_.get(k_)==p['z'] and k_+'_neu' not in a_:a_[k_+'_neu']=z_
+                                p['lat'],p['lon'],p['z'],p['genau']=la,lo,z_,'geschätzt'
+            for D in s._rech:
+                for r in D['routen']:
+                    for a_ in r['abschnitte']:
+                        for k_ in ('von_z','bis_z'):
+                            if k_+'_neu' in a_:a_[k_]=a_.pop(k_+'_neu')
             for q in s.K.get('abschnitt_korrektur',[]):      # Abschnitte, die nicht zum Gelände passen (Konfig, mit Grund)
                 for D in s._rech:
                     for r in D['routen']:

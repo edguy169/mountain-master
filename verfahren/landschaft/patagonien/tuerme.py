@@ -30,6 +30,10 @@ def turm(t,X,Y,zdem,res,n):
     ph=lambda m:(w[:,None]*m/360.+wd)%m
     muster=2.5*rausch1(ph(m1),saat+1,m1)+1.*rausch1(ph(m2),saat+2,m2)
     li=np.interp(hh,np.arange(hmin-100,zg+100,38.)[::1],np.cumsum(np.random.default_rng(saat+3).uniform(-1,1,len(np.arange(hmin-100,zg+100,38.))))*0+np.random.default_rng(saat+3).uniform(-1,1,len(np.arange(hmin-100,zg+100,38.))));absatz=4.*li[None,:]*(.6+.4*rausch1((w*9/360.)[:,None]%9,saat+4,9))
+    # Absaetze und Schultern: in echt schraeg und unregelmaessig, nie eine waagerechte Platte. Der Umriss wird ueber die Hoehe verschliffen (je Himmelsrichtung verschieden stark) und rund um den Turm in der Hoehe verschoben.
+    # Gipfel (oberste 40 m) und Fuss bleiben, wo sie sind
+    ob=np.clip((zg-hh-40)/160.,0,1)[None,:];g1=ndi.gaussian_filter1d(RR,11.,axis=1,mode='nearest');g2=ndi.gaussian_filter1d(RR,26.,axis=1,mode='nearest');mw=.5+.5*rausch1((w*7/360.)[:,None]%7,saat+5,7);fl=np.gradient(RR,DH,axis=1)>1/math.tan(math.radians(48));fl=np.clip(ndi.gaussian_filter(ndi.maximum_filter1d(fl.astype('f4'),31,axis=1),(3,9),mode=('wrap','nearest'))*1.4,.12,1);ob2=ob*fl;RR=RR*(1-ob2)+(g1*(1-mw)+g2*mw)*ob2      # nur wo ein Absatz ist, steile Waende behalten ihre Kanten
+    hub=(26.*rausch1(w*5/360.,saat+6,5)+16.*rausch1(w*13/360.,saat+7,13)+8.*rausch1(w*31/360.,saat+8,31));fw_=np.clip((ff[:,None]-RR)/120.,0,1)*ob;RR=np.array([np.interp(np.arange(len(hh))+hub[n_]*fw_[n_]/DH*n,np.arange(len(hh)),q) for n_,q in enumerate(RR)])
     unten=np.clip((RR<ff[:,None])*1.,0,1);nah=np.clip((ff[:,None]-RR)/40.,0,1)*unten      # am Fuss laeuft das Muster aus
     RR=np.maximum(RR+(muster+absatz)*tief*nah*np.clip(RR/45.,0,1)*n,RR*.55);RR=np.maximum.accumulate(RR,1)+1e-4*np.arange(len(hh))[None,:]
     # Pfeiler, Kanten und Rinnen des Granits: der Ort wird verzogen, ueberall gleich auf jeder Hoehe, deshalb laufen sie senkrecht durch die Wand. Am Gipfel und am Fuss schwaecher
@@ -41,7 +45,8 @@ def turm(t,X,Y,zdem,res,n):
         s=o[g[q]:g[q+1]]
         if not len(s):continue
         a_=np.interp(DR[s],RR[q],hh);b_=np.interp(DR[s],RR[(q+1)%k],hh);ZR[s]=a_*(1-FW[s])+b_*FW[s]
-    return ZR.reshape(X.shape),D0<=rf
+    ZR=ZR.reshape(X.shape);wg=np.clip((zg-ZR-40)/220.,0,1)*np.clip((rf-D0)/90.,0,1)*n;ZR=ZR+wg*(15.*rausch2(XF/95.,YF/95.,saat+60)+7.*rausch2(XF/38.,YF/38.,saat+61))      # auch in der Flaeche geneigt und buckelig
+    return ZR,D0<=rf
 def formen(nr,z):
     from pyproj import Transformer
     K=konfig(nr);A=arbeit(nr);G=json.load(open(A+'gitter.json'));x0,y1,res=G['ziel'][2],G['ziel'][5],float(K['res']);T=Transformer.from_crs(4326,K['epsg'],always_xy=True);z=z.astype('f4').copy();ny,nx=z.shape
@@ -58,13 +63,14 @@ def formen(nr,z):
         Z,F=turm(t,X,Y,zdem,res,float(K.get('turm_muster',1.)));neu=Z>oben[sl];oben[sl]=np.where(neu,Z,oben[sl]);wer[sl]=np.where(neu&F,n,wer[sl]);fuss[sl]|=F
         W=np.degrees(np.arctan2(X,Y))%360;D=np.hypot(X,Y)
         if t.get('kappe'):eis[sl]|=(D<=t['kappe']*1.9);pilz[sl]|=(D<=t['kappe']*1.9)      # Gipfel aus Raueis und Eispilzen
-        for a,b in t.get('eis') or []:eis[sl]|=F&(W>=a)&(W<=b)&(D<680)&(Z>=t['z']-650)&neu;pilz[sl]|=F&(W>=a)&(W<=b)&(D<330)&(Z>=t.get('pilz_ab',t['z']-280))&neu      # vereiste Seiten (Westseite des Cerro Torre)
+        zn=70*rausch2(X/80.,Y/80.,91)+30*rausch2(X/25.,Y/25.,92)      # der Eisrand verlaeuft unregelmaessig
+        for a,b in t.get('eis') or []:eis[sl]|=F&(W>=a)&(W<=b)&(D<680+zn)&(Z>=t['z']-650+zn)&neu;pilz[sl]|=F&(W>=a)&(W<=b)&(D<330)&(Z>=t.get('pilz_ab',t['z']-280))&neu      # vereiste Seiten (Westseite des Cerro Torre)
     neu=np.where(fuss,oben,basis);dd=np.where(fuss,oben-basis,0);rand=fuss&~ndi.binary_erosion(fuss);sm=ndi.gaussian_filter(np.where(rand,dd,0),4);sw=ndi.gaussian_filter(rand.astype('f4'),4);dg=np.where(sw>1e-6,sm/np.maximum(sw,1e-6),0)
-    # am Fuss: der Unterschied zum Hoehenmodell laeuft aus wie eine gespannte Haut (Laplace mit Abklingen ueber rund 90 m), gerechnet auf 10 m
+    # am Fuss: der Unterschied zum Hoehenmodell laeuft aus wie eine gespannte Haut (Laplace mit Abklingen, mal ueber 50 m, mal ueber 140 m, damit der Fuss unregelmaessig ist), gerechnet auf 10 m
     from scipy.sparse import coo_matrix
     from scipy.sparse.linalg import spsolve
     dist,ix=ndi.distance_transform_edt(~fuss,return_indices=True);dist=dist*res;h2,w2=ny//2,nx//2;fk=fuss[:h2*2,:w2*2].reshape(h2,2,w2,2).any((1,3));_,ik=ndi.distance_transform_edt(~rand,return_indices=True);wk=dg[ik[0],ik[1]][:h2*2,:w2*2].reshape(h2,2,w2,2).mean((1,3));del ik
-    un=(~fk)&(ndi.distance_transform_edt(~fk)*2*res<700);nr_=np.full((h2,w2),-1,np.int64);nr_[un]=np.arange(un.sum());ii,jj=np.nonzero(un);c0=np.arange(len(ii));k2=(2*res/90.)**2;R_=[c0];C_=[c0];V_=[np.full(len(ii),4+k2)];rs=np.zeros(len(ii))
+    un=(~fk)&(ndi.distance_transform_edt(~fk)*2*res<700);nr_=np.full((h2,w2),-1,np.int64);nr_[un]=np.arange(un.sum());ii,jj=np.nonzero(un);c0=np.arange(len(ii));yq,xq=ii*2*res,jj*2*res;k2=(2*res/(95.+45.*rausch2(xq/130.,yq/130.,77)))**2;R_=[c0];C_=[c0];V_=[4+k2];rs=np.zeros(len(ii))
     for di,dj in ((1,0),(-1,0),(0,1),(0,-1)):
         a_,b_=np.clip(ii+di,0,h2-1),np.clip(jj+dj,0,w2-1);m_=nr_[a_,b_]>=0;R_.append(c0[m_]);C_.append(nr_[a_,b_][m_]);V_.append(np.full(int(m_.sum()),-1.));q_=fk[a_,b_];rs[q_]+=wk[a_,b_][q_]
     U=np.where(fk,wk,0).astype('f8');U[un]=spsolve(coo_matrix((np.concatenate(V_),(np.concatenate(R_),np.concatenate(C_))),shape=(len(ii),len(ii))).tocsr(),rs)
@@ -78,7 +84,10 @@ def eis_setzen(nr):
     """Das Gletscherarchiv zählt die Türme samt ihren Felswänden zum Eis. An den Türmen ist Eis nur auf flachen Absätzen (unter 45 Grad), auf den Gipfelpilzen und an der Westseite des Cerro Torre"""
     A=arbeit(nr);roh=A+'eis_roh.npy'
     if not os.path.exists(roh):os.replace(A+'eis.npy',roh)
-    e=np.load(roh).astype(bool);t=np.load(A+'turm.npz');z=np.load(A+'z.npy',mmap_mode='r');res=float(konfig(nr)['res']);f=t['fuss'];gy,gx=np.gradient(ndi.gaussian_filter(np.asarray(z),1.5),res);flach=np.hypot(gx,gy)<1.
-    e=np.where(f,(e&flach)|t['eis'],e);e|=t['eis'];e=np.where(f&~t['eis'],ndi.binary_opening(e,np.ones((3,3))),e);np.save(A+'eis.npy',e);print('Gletscher km²',round(float(e.sum())*res*res/1e6,1),flush=True)
+    from skimage.morphology import remove_small_objects
+    e=np.load(roh).astype(bool);t=np.load(A+'turm.npz');z=np.asarray(np.load(A+'z.npy',mmap_mode='r'));res=float(konfig(nr)['res']);f=t['fuss'];zg=ndi.gaussian_filter(z,2.5);gy,gx=np.gradient(zg,res);st=np.degrees(np.arctan(np.hypot(gx,gy)))
+    # Schnee haelt sich am Turm nur, wo es flach genug ist und er liegen bleibt: in Mulden und unter Waenden bis rund 45 Grad, auf Ruecken und Kanten nur bis rund 30 Grad, dazu unregelmaessig
+    mul=np.clip((ndi.gaussian_filter(z,9)-zg)/12.,-1,1);r=ndi.gaussian_filter(np.random.default_rng(9).normal(0,1,z.shape).astype('f4'),3);r/=r.std();flach=st<37+8*mul+3*r
+    s=f&(e&flach);s=remove_small_objects(ndi.binary_opening(s,np.ones((3,3))),max_size=int(1200/res/res));e=np.where(f,s,e)|t['eis'];np.save(A+'eis.npy',e);print('Gletscher km²',round(float(e.sum())*res*res/1e6,1),'davon an Türmen',round(float((e&f).sum())*res*res/1e6,2),flush=True)
 if __name__=='__main__':
     nr=int(sys.argv[1]);A=arbeit(nr);z=formen(nr,np.load(A+'z_roh.npy'));np.save(A+'z.npy',z.astype('f4'));eis_setzen(nr)

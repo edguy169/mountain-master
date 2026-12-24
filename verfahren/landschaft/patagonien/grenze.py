@@ -64,7 +64,7 @@ def stueck(nr,rand_km=2.0):
     print('Stück',ich['nr'],'km²',round(km2),'Kasten',round(la0,3),round(lo0,3),round(la1,3),round(lo1,3),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()),'selbständige Berge',len(P),'innen',sum(1 for x in info if x[2]));print(sorted(info,reverse=True)[:60])
     return st
 def stueck_punkte(nr):
-    """Patagonien: Am Inlandeis gibt es im Westen kein Tal, und die Türme sind im groben Höhenmodell zu niedrig. Das Gebiet nach selbständigen Bergen schneidet deshalb mitten durch
+    """Am Inlandeis gibt es im Westen kein Tal, und die Türme sind im groben Höhenmodell zu niedrig. Das Gebiet nach selbständigen Bergen schneidet deshalb mitten durch
     den Cerro Torre. Hier nennt die Konfig Punkte im Tal, auf Pässen und auf dem flachen Eis (grenze_punkte), dazwischen sucht sich die Grenze den tiefsten Weg."""
     from pyproj import Transformer
     from skimage.graph import route_through_array
@@ -75,7 +75,7 @@ def stueck_punkte(nr):
     from skimage.draw import polygon
     L=np.array(L);st=np.zeros(z.shape,bool);r,c=polygon(L[:,0],L[:,1],z.shape);st[r,c]=True;st=ndi.binary_opening(st,iterations=2);lab,_=ndi.label(st);st=lab==np.bincount(lab[st]).argmax();st=ndi.binary_fill_holes(st);np.save(A+'stueck.npy',st)
     km2=float(st.sum()*res*res/1e6);c=max(measure.find_contours(st.astype(float),.5),key=len)[::4];c=np.vstack([c,c[:1]]);lo,la=Ti.transform(x0+(c[:,1]+.5)*res,y1-(c[:,0]+.5)*res);hz=ndi.map_coordinates(z,[c[:,0],c[:,1]],order=1)
-    json.dump(dict(stueck=KARTE[nr],km2=round(km2,1),regel='Tallinie rund um die Fitz-Roy- und die Torre-Gruppe: Río Eléctrico, Río de las Vueltas, Río Túnel, Paso del Viento, im Westen auf dem flachen Inlandeis, Paso Marconi',quelle='Copernicus DEM 30 m',linie=[[round(float(a),5),round(float(b),5),int(h)] for a,b,h in zip(la,lo,hz)]),open(A+'grenze.json','w'))
+    json.dump(dict(stueck=KARTE[nr],km2=round(km2,1),regel=K.get('grenze_regel') or 'Tallinie rund um die Fitz-Roy- und die Torre-Gruppe: Río Eléctrico, Río de las Vueltas, Río Túnel, Paso del Viento, im Westen auf dem flachen Inlandeis, Paso Marconi',quelle='Copernicus DEM 30 m',linie=[[round(float(a),5),round(float(b),5),int(h)] for a,b,h in zip(la,lo,hz)]),open(A+'grenze.json','w'))
     print('Stück',KARTE[nr],'km²',round(km2,1),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()))
-KARTE={6:'3.2',9:'5.1',10:'6.1'}
+KARTE={6:'3.2',9:'5.1',10:'6.1',15:'13.1'}
 if __name__=='__main__':stueck_punkte(int(sys.argv[1]))
