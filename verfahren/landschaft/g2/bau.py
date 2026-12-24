@@ -262,6 +262,11 @@ class Massiv:
             da_=np.isfinite(WX);x=WX[da_].astype('f8');y=WY[da_].astype('f8');hz=np.broadcast_to(hh[:,None],WX.shape)[da_];stg=(s.zbei(x+d[0]*.25,y+d[1]*.25)-s.zbei(x-d[0]*.25,y-d[1]*.25))/.5
             dt=np.clip((hz-s.zbei(x,y))/np.maximum(stg,.2),-1,1);WX[da_]=x+d[0]*dt;WY[da_]=y+d[1]*dt;WT[da_]+=dt
         g=np.isfinite(WX);g&=~bel[np.clip(np.round(np.nan_to_num(WY)/res).astype(int),0,s.ny-1),np.clip(np.round(np.nan_to_num(WX)/res).astype(int),0,s.nx-1)]      # was schon ein anderes Wandnetz zeigt, nicht doppelt
+        sp_=np.hypot(np.diff(WX,axis=1),np.diff(WY,axis=1))>100      # springt eine Zeile um mehr als 100 m zu einem anderen Hang, bleibt nur die laengere Seite, sonst haengt ein Feld ohne Form am Rand
+        for v_ in np.flatnonzero((sp_&g[:,1:]&g[:,:-1]).any(1)):
+            k_=int(np.flatnonzero(sp_[v_])[0])+1
+            if g[v_,:k_].sum()<=g[v_,k_:].sum():g[v_,:k_]=False
+            else:g[v_,k_:]=False
         g=ndi.binary_opening(g,np.ones((3,5)))      # Arme unter 5 Saeulen Breite (20 m) und Zipfel unter 3 Punkten Hoehe gehoeren nicht ins Netz, sie bleiben Gelaende oder kommen zum Nachbarnetz
         cl,nc=ndi.label(g)
         if nc>1:gr=np.bincount(cl.ravel());gr[0]=0;g&=cl==gr.argmax()
@@ -276,8 +281,26 @@ class Massiv:
     # ---------- alles zusammen ----------
     def bauen(s):
         s.bauen_form();s.bauen_routen()
+    def eisbruch(s):
+        """Ein Eisbruch ist nirgends Gehgelände, auch wo er im Mittel flach ist: Gletscher mit sehr vielen Spalten ab eisbruch_ab_grad (Konfig) bekommt überall den Wert eisbruch_wert, nicht nur auf der Route.
+        Sonst liefe man neben der Route einfach hindurch. Orte der Recherche bleiben Plätze"""
+        F=s.F;ab=s.K.get('eisbruch_ab_grad')
+        if not ab:return
+        m=(F['gletscher']>0)&(F['spalten']==3)&(F['steil']>=ab)&(F['art']==1);m[[int(o['feld']) for o in s.orte if o['art']!='gipfel']]=False
+        F['art'][m]=2;F['eis'][m]=np.maximum(F['eis'][m],int(s.K.get('eisbruch_wert',3)));F['fels'][m]=0;F['griffe'][m]=0;F['haken'][m]=0;F['anteil_eis'][m]=100;F['baustein'][m]=2;F['h_eis'][m]=3;print('Eisbruch: Felder zum Klettern gemacht',int(m.sum()),flush=True)
+    def steile_wege(s):
+        """Ein Wanderweg durch einen Hang ueber 50 Grad (bis 60) zaehlt in der Statistik als Fels. Haelt das schmale Stueck Weg dann als Kletterfeld die Form nicht, bleibt es Weg:
+        der Weg selbst ist nie steiler als 50 Grad, nur der Hang im Gitter"""
+        F=s.F;n=s.n0;res=s.res;gy,gx=np.gradient(s.z,res);g=(s.lab>=0)&~s.maske;l=s.lab[g];i,j=np.nonzero(g);S,lo,hi=form.summen(l,(j*res).astype('f8'),(i*res).astype('f8'),s.z[g],(res*res*np.sqrt(1+gx*gx+gy*gy))[g],n);M=form.masse(S,lo,hi)
+        eng,_=form.verstoss(M,(F['grat'][:n]==1)|(F['art'][:n]!=2),None);k=np.flatnonzero(eng&(F['steil'][:n]>50)&(F['steil'][:n]<=60)&(F['gletscher'][:n]==0));m=[]
+        for f in k.tolist():
+            nb=np.r_[s.P[s.P[:,0]==f,1],s.P[s.P[:,1]==f,0]]
+            if (F['art'][nb]==0).sum()>=2:m.append(f)
+        F['art'][m]=0;F['boden'][m]=8;F['steil'][m]=50;F['steil_leicht'][m]=np.minimum(F['steil_leicht'][m],50);F['steil_schwer'][m]=np.minimum(F['steil_schwer'][m],60);F['baustein'][m]=0
+        for k_ in ('fels','eis','griffe','haken','lager'):F[k_][m]=0
+        if m:print('Steile Stücke Wanderweg bleiben Weg',len(m),flush=True)
     def bauen_routen(s):
-        s.routen_felder();s.waende_sperren()
+        s.steile_wege();s.eisbruch();s.routen_felder();s.waende_sperren()
     def bauen_form(s):
         K=s.K;res=s.res;s.gelaende();s.W=[w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
@@ -1022,7 +1045,13 @@ class Massiv:
     def form_retten(s):
         """Schlussschritt der Form (Schritt 4c), nach rest_aufloesen: was nach dem Mass der Pruefung noch zu schmal, zu lang oder zu hoch ist, kommt mit einem Nachbarn zusammen,
         und beide zusammen werden so geteilt, dass jedes Stueck die Regeln haelt (form.retten). Gelaende und selbst gefundene Wandnetze, Wasser, Wege, Grate und Orte bleiben"""
-        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res*np.sqrt(1+(s.n[0]/np.maximum(s.n[2],.05))**2+(s.n[1]/np.maximum(s.n[2],.05))**2)).astype('f4');F=s.F;n=s.n0
+        res=s.res;xx,yy=np.meshgrid(np.arange(s.nx,dtype='f4')*res,np.arange(s.ny,dtype='f4')*res);area=(res*res*np.sqrt(1+(s.n[0]/np.maximum(s.n[2],.05))**2+(s.n[1]/np.maximum(s.n[2],.05))**2)).astype('f4')
+        # die Pruefung misst je Kachel (512 Punkte), in der ersten Zeile und Spalte einer Kachel deshalb nur nach einer Seite. Hier genauso, sonst faellt dort ein knappes Feld durch
+        gy_,gx_=np.gradient(s.z,res);zi=[i for i in range((-s.fen[0])%512,s.ny-1,512)];sj=[j for j in range((-s.fen[2])%512,s.nx-1,512)]
+        for i in zi:gy_[i]=(s.z[i+1]-s.z[i])/res
+        for j in sj:gx_[:,j]=(s.z[:,j+1]-s.z[:,j])/res
+        a_=(res*res*np.sqrt(1+gx_*gx_+gy_*gy_)).astype('f4');area[zi]=a_[zi];area[:,sj]=a_[:,sj]
+        F=s.F;n=s.n0
         s.lab[s.maske]=-1;ort=[o['feld'] for o in s.orte if o['art']!='gipfel'];o_=np.zeros(s.nf,bool);o_[[f for f in ort if f<s.nf]]=True
         frei=(F['grat']==1)|(F['art']==3)|(F['art']==0)|o_;freih=(F['art']==3)|o_;ge,off=form.retten(s.lab,xx,yy,s.z,s.zlo,s.zhi,area,n,frei[:n],freih[:n])
         # was an der Grenze der Einheit haengt und hier nicht passt, meldet stueck.py weiter: der Zipfel kommt zur Einheit daneben

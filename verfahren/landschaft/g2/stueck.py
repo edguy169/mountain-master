@@ -261,6 +261,12 @@ def routen_verbinden(routen,P,F,raus,verschoben):
                     for q_ in z_:li.append([round(float(v),1) for v in xyz[q_]])
                     F['routen'][z_]+=1;k+=z_
                     if ab:ab[-1]['felder_bis']+=len(z_)
+                    if ab and max(int(ab[-1].get('fels') or 0),int(ab[-1].get('eis') or 0))>=3 and not ab[-1].get('abseilen'):      # wie in bau.py (Nachtrag 17.12.2026): ein Gehfeld in einem schweren Abschnitt bekommt den Wert, den seine Steilheit hergibt
+                        for q_ in z_:
+                            if F['art'][q_]!=1:continue
+                            st_=int(F['steil'][q_]);kf=2 if st_<30 else 3 if st_<40 else 5;eis_=int(F['boden'][q_]) in (4,5) or F['gletscher'][q_]>0;af=min(int(ab[-1].get('fels') or 0),kf);ae=min(int(ab[-1].get('eis') or 0),kf)
+                            if eis_ and ae>0:F['art'][q_]=2;F['eis'][q_]=ae;F['h_eis'][q_]=1;F['baustein'][q_]=4;F['anteil_eis'][q_]=100
+                            elif af>0 and not eis_:F['art'][q_]=2;F['fels'][q_]=af;F['h_fels'][q_]=1;F['griffe'][q_]=4 if st_>=30 else 3;F['h_griffe'][q_]=3;F['baustein'][q_]=10;F['boden'][q_]=0
                 off=len(k)
             k+=f;li+=r['linie'];wp+=r['wegpunkte'];mit=[dict(a,_j=j) for a,j in zip(r['abschnitte'],r['_j']) if a['felder_bis']>=a['felder_von']];mit.sort(key=lambda a:a['felder_von'])
             for a in mit:
