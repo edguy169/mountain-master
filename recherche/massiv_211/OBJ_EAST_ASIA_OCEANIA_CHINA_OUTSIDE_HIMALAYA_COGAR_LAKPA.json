@@ -1,0 +1,323 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_COGAR_LAKPA",
+ "name": "Cogar Lakpa",
+ "hoehe": 6509,
+ "lat": 28.51278,
+ "lon": 98.60694,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cogar Lakpa",
+   "lat": 28.51278,
+   "lon": 98.60694,
+   "z": 6509,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://peakbook.org/peakbook-element/65721/Cogar+Laka.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_COGAR_LAKPA_FIRST_ASCENT_ROUTE",
+   "name": "Flanke zum Grat (amerikanischer Versuch 1993)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Amerikanische Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Keine Angabe",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher (etwa 4800 m)",
+     "lat": 28.51,
+     "lon": 98.63,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gratflanke",
+     "lat": 28.512,
+     "lon": 98.618,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1993 (etwa 6100 m)",
+     "lat": 28.5125,
+     "lon": 98.612,
+     "z": 6100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    },
+    {
+     "name": "Flanke mit Lawinengefahr, oben Schneewand und Wechte",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725",
+    "https://peakbook.org/peakbook-element/65721/Cogar+Laka.html",
+    "https://en.wikipedia.org/wiki/Meili_Xue_Shan"
+   ],
+   "offen": "Abbruch bei etwa 6100 m wegen Lawinen, Schneewand und Wechte. Eine Erstbesteigung 2015, wie in der alten Liste, ist nirgends belegt, der Gipfel gilt als unbestiegen. Die Lage in der Liste liegt rund 18 km daneben. Linie ganz geschätzt.",
+   "gesucht": [
+    "Cogar Lakpa 6509 first ascent 2015 Meili Deqin AAJ Cogar Lapka",
+    "梅里雪山 粗归腊卡峰 6509 首登",
+    "\"Peak 6509\" Meili 1993 American attempt AAJ second highest Kawagebo avalanche cornice 6100",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Meili_Xue_Shan (unbestiegen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_COGAR_LAKPA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (unbestiegen): Linie von 1993 bis zum Gipfel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand, unbestiegen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher (etwa 4800 m)",
+     "lat": 28.51,
+     "lon": 98.63,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gratflanke",
+     "lat": 28.512,
+     "lon": 98.618,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1993 (etwa 6100 m)",
+     "lat": 28.5125,
+     "lon": 98.612,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cogar Lakpa",
+     "lat": 28.51278,
+     "lon": 98.60694,
+     "z": 6509,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    },
+    {
+     "name": "Flanke mit Lawinengefahr, oben Schneewand und Wechte",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    },
+    {
+     "name": "Grat zum Gipfel, nie begangen",
+     "von_z": 6100,
+     "bis_z": 6509,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+   ],
+   "offen": "Unbestiegen. Alles geschätzt.",
+   "gesucht": [
+    "\"Peak 6509\" Meili 1993 American attempt AAJ second highest Kawagebo avalanche cornice 6100"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_COGAR_LAKPA_ABSTIEG",
+   "name": "Abstieg auf der Linie von 1993",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Niemand",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager am Gletscher (etwa 4800 m)",
+     "lat": 28.51,
+     "lon": 98.63,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gratflanke",
+     "lat": 28.512,
+     "lon": 98.618,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1993 (etwa 6100 m)",
+     "lat": 28.5125,
+     "lon": 98.612,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cogar Lakpa",
+     "lat": 28.51278,
+     "lon": 98.60694,
+     "z": 6509,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    },
+    {
+     "name": "Abseilen über die Flanke",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725",
+     "abseilen": true,
+     "hoehe_m": 450
+    },
+    {
+     "name": "Vom Gipfel, nie begangen",
+     "von_z": 6100,
+     "bis_z": 6509,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/3725"
+   ],
+   "offen": "Vom Gipfel ist nie jemand abgestiegen. Geschätzt, Abschnitte in Aufstiegsrichtung.",
+   "gesucht": [
+    "\"Peak 6509\" Meili 1993 American attempt AAJ second highest Kawagebo avalanche cornice 6100"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

@@ -1228,7 +1228,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 263.1 Meili Snow Mountains (3 Ziele, 4 Einträge)
 
 - [x] Kawagebo (6740 m), 2, `recherche/massiv_211/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_KAWAGEBO.json`
-- [ ] Cogar Lakpa (6516 m), 1, `recherche/massiv_211/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_COGAR_LAKPA.json`
+- [x] Cogar Lakpa (6516 m), 1, `recherche/massiv_211/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_COGAR_LAKPA.json`
 - [ ] Mianzimu (6054 m), 1, `recherche/massiv_211/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MIANZIMU.json`
 
 ### Stück 285.1 Huangshan Massif (1 Ziele, 2 Einträge)
