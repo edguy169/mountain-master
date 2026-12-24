@@ -1,0 +1,1316 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_DAMPIER",
+ "name": "Mount Dampier",
+ "hoehe": 3440,
+ "lat": -43.5852,
+ "lon": 170.1416,
+ "gestein": [
+  {
+   "was": "South Ridge",
+   "gestein": "nicht benannt, lose",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Dampier",
+   "lat": -43.5852,
+   "lon": 170.1416,
+   "z": 3440,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Dampier"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_DAMPIER_ORIGINAL_NORMAL_RIDGE_ROUTE",
+   "name": "Linda Gletscher und South Ridge (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Freda du Faur, Peter Graham, C. Milne",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Linda Gletscher",
+     "lat": -43.59,
+     "lon": 170.149,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Green Saddle",
+     "lat": -43.5882,
+     "lon": 170.1448,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loser Südgrat",
+     "lat": -43.5868,
+     "lon": 170.1433,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Green Saddle",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    },
+    {
+     "name": "Steiler loser Grat",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3300,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0",
+    "https://en.wikipedia.org/wiki/Mount_Dampier",
+    "https://de.wikipedia.org/wiki/Mount_Dampier"
+   ],
+   "offen": "März 1912. Wikipedia nennt du Faur und Peter Graham, die deutsche Wikipedia am 31. März Freda du Faur mit Peter und Alexander Graham. Wohl der beste Abstieg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Freda du Faur first ascent Mount Dampier March 1912 route Peter Graham Hooker side",
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (South Ridge)"
+   ],
+   "jahr_genau": "belegt",
+   "fest": "lose"
+  },
+  {
+   "id": "ROUTE_MOUNT_DAMPIER_DAMPIERHICKS_RIDGE",
+   "name": "Dampier-Hicks Ridge (West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Syd Brookes, Jack Cox, Marjorie Edgar-Jones",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Hicks und Dampier",
+     "lat": -43.5865,
+     "lon": 170.135,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrund am Westgrat",
+     "lat": -43.5861,
+     "lon": 170.137,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Firn unter dem Gipfelfels",
+     "lat": -43.5856,
+     "lon": 170.1392,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat zum Schrund",
+     "von_z": 3080,
+     "bis_z": 3200,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/west-ridge-hicks-dampier-traverse"
+    },
+    {
+     "name": "Steiler Firn",
+     "von_z": 3200,
+     "bis_z": 3340,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/west-ridge-hicks-dampier-traverse"
+    },
+    {
+     "name": "Durch Felsen zum Gipfel",
+     "von_z": 3340,
+     "bis_z": 3440,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/west-ridge-hicks-dampier-traverse"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/west-ridge-hicks-dampier-traverse",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1938, vom Hicks her über zwei Türme.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Hicks-Dampier Traverse)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Hicks-Dampier Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_BARCHAM_WATERHOUSE",
+   "name": "Barcham-Waterhouse",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "P. Barcham, B. Waterhouse",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hang unter dem Green Saddle",
+     "lat": -43.5895,
+     "lon": 170.14,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über den Eisabbrüchen",
+     "lat": -43.587,
+     "lon": 170.138,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des West Ridge am Dampier",
+     "lat": -43.586,
+     "lon": 170.137,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vor dem Green Saddle nach links",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Hinauf auf den Westgrat",
+     "von_z": 3100,
+     "bis_z": 3220,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1955. Bis 1969 nicht wiederholt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Barcham Waterhouse route Mt Hicks Mt Dampier Green Saddle first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Barcham Waterhouse)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_HICKS_DAMPIER_COULOIR",
+   "name": "Hicks-Dampier Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Stella Sweeney, David Waugh",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Sheila Gletscher unter dem Couloir",
+     "lat": -43.5815,
+     "lon": 170.135,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres schräges Couloir",
+     "lat": -43.5832,
+     "lon": 170.1352,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Couloirs am Grat",
+     "lat": -43.5852,
+     "lon": 170.137,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechtes schräges Couloir",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/hicks-dampier-couloir"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 2900,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/hicks-dampier-couloir"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3440,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/hicks-dampier-couloir"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/hicks-dampier-couloir",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1972.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Hicks-Dampier Couloir)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_FANTINI_DIGNAN",
+   "name": "Fantini-Dignan",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "T. Dignan, J. Fantini",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Eisrinnen links der Maori Route",
+     "lat": -43.5812,
+     "lon": 170.1375,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinnen",
+     "lat": -43.583,
+     "lon": 170.1383,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verbindungsgrat oberhalb der Rinnen",
+     "lat": -43.5847,
+     "lon": 170.139,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinnen",
+     "von_z": 2750,
+     "bis_z": 2980,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "von_z": 2980,
+     "bis_z": 3250,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3250,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1987. Weitgehend außerhalb der Fallinie der Eisabbrüche.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Fantini Dignan)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Fantini-Dignan)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_MAORI_ROUTE",
+   "name": "Maori Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "N. Kagan, M. Whetu",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der mittleren Rinne",
+     "lat": -43.581,
+     "lon": 170.14,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnrampe nach links",
+     "lat": -43.5825,
+     "lon": 170.1405,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Rand des Eisbruchs",
+     "lat": -43.5842,
+     "lon": 170.1398,
+     "z": 3220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mittlere Rinne und Rampe",
+     "von_z": 2800,
+     "bis_z": 3000,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Steileis am Eisbruch",
+     "von_z": 3000,
+     "bis_z": 3220,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 68,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Oberer Westgrat zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Februar 1983.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Maori Route)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Maori Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_SOUTH_RIDGE_HOOKER",
+   "name": "South Ridge von der Hooker Seite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unter dem Green Saddle auf der Hooker Seite",
+     "lat": -43.5905,
+     "lon": 170.1385,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Eisrinne vor dem Green Saddle",
+     "lat": -43.5886,
+     "lon": 170.143,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat über der Rinne",
+     "lat": -43.587,
+     "lon": 170.143,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmale Eisrinne",
+     "von_z": 2850,
+     "bis_z": 3100,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Auf den Südgrat",
+     "von_z": 3100,
+     "bis_z": 3280,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Loser Grat zum Gipfel",
+     "von_z": 3280,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 46,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+   ],
+   "offen": "Variante mit Eisrinne. Wer sie zuerst ging, ist nicht bekannt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (South Ridge Hooker variant)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_EAST_FACE",
+   "name": "East Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand am Linda Gletscher",
+     "lat": -43.5875,
+     "lon": 170.148,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostwand, fester Fels",
+     "lat": -43.5865,
+     "lon": 170.145,
+     "z": 3180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Südgrat",
+     "lat": -43.5859,
+     "lon": 170.1433,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 3000,
+     "bis_z": 3180,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 3180,
+     "bis_z": 3320,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3320,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 44,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+   ],
+   "offen": "Verschiedene Linien auf festem Fels. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (East Face)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_NORTH_RIDGE",
+   "name": "North Ridge über Mount Vancouver",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mount Vancouver",
+     "lat": -43.579,
+     "lon": 170.146,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel südlich des Vancouver",
+     "lat": -43.581,
+     "lon": 170.1445,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe am Nordgrat",
+     "lat": -43.583,
+     "lon": 170.1432,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat bergab, kurz runter",
+     "von_z": 3300,
+     "bis_z": 3240,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Felsstufe durch die versteckte Rinne",
+     "von_z": 3240,
+     "bis_z": 3330,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3330,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+   ],
+   "offen": "Beginnt auf dem Vancouver, zuerst kurz runter. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (North Ridge via Mt Vancouver)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_NORTH_WEST_FLANK",
+   "name": "North West Flank",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lawinenrinne rechts vom West Buttress des Vancouver",
+     "lat": -43.5785,
+     "lon": 170.138,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rautenförmiger Pfeiler",
+     "lat": -43.581,
+     "lon": 170.141,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschürze unter dem Gipfelblock",
+     "lat": -43.5835,
+     "lon": 170.1415,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lawinenrinne und Pfeiler",
+     "von_z": 2700,
+     "bis_z": 3000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Firnschürze",
+     "von_z": 3000,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Gipfelblock über den Grat",
+     "von_z": 3250,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (North West Flank)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Linda Gletscher und South Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "erstbegeher": "Freda du Faur, Peter Graham, C. Milne",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Linda Gletscher",
+     "lat": -43.59,
+     "lon": 170.149,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Green Saddle",
+     "lat": -43.5882,
+     "lon": 170.1448,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loser Südgrat",
+     "lat": -43.5868,
+     "lon": 170.1433,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Green Saddle",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    },
+    {
+     "name": "Steiler loser Grat",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3300,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+   ],
+   "offen": "Als leichtester Weg angenommen, weil climbnz ihn als besten Abstieg nennt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Freda du Faur first ascent Mount Dampier March 1912 route Peter Graham Hooker side"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_DAMPIER_ORIGINAL_NORMAL_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_DAMPIER_ABSTIEG",
+   "name": "Abstieg über den South Ridge zum Linda Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Linda Gletscher",
+     "lat": -43.59,
+     "lon": 170.149,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Green Saddle",
+     "lat": -43.5882,
+     "lon": 170.1448,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loser Südgrat",
+     "lat": -43.5868,
+     "lon": 170.1433,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Dampier",
+     "lat": -43.5852,
+     "lon": 170.1416,
+     "z": 3440,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zum Green Saddle",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    },
+    {
+     "name": "Steiler loser Grat",
+     "von_z": 3150,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3300,
+     "bis_z": 3440,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa/south-ridge-0",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+   ],
+   "offen": "Wohl der beste Abstieg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Abstieg South Ridge)"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_DAMPIER_ORIGINAL_NORMAL_RIDGE_ROUTE"
+  }
+ ]
+}
