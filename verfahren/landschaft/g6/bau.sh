@@ -8,6 +8,7 @@ python3 gefahren.py "$1"
 python3 stueck.py "$1" einheiten
 python3 stueck.py "$1" alle neu
 python3 stueck.py "$1" zusammen
+if [ "$1" = 39_tuolumne ]; then python3 nachbar.py "$1"; fi
 P=0
 python3 pruefen.py "$1" || P=1
 python3 widerspruch.py "$1" --selbst

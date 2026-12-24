@@ -142,9 +142,11 @@ def stufen_zahl(nx,ny,KA=KACHEL):
     return int(math.log2(f0))+1
 UEBERGANG=float(os.environ.get("MM_UEBERGANG",100))      # Meter Übergang in der mittleren Stufe um alles Feine
 GROB=2      # die grobe Stufe ist 2 hoch GROB mal gröber als das feinste Gitter (20 m bei 5 m), die mittlere doppelt so grob
-def gelaende(O,z,ids,res,F=None,maske=None,dom=None,punkte=(),linien=(),da=None,bild=None,bild_bis=-1,bild_kb=1):
+def gelaende(O,z,ids,res,F=None,maske=None,dom=None,punkte=(),linien=(),da=None,bild=None,bild_bis=-1,bild_kb=1,immer=None):
     """Gelände in Stufen schreiben (Regeln in stufen_masken, Abweichung in stufen_bedarf). Rückgabe wie stufen_schreiben, dazu Anteile fein, mittel, grob"""
-    ny,nx=z.shape;nst=stufen_zahl(nx,ny);fein,mittel=stufen_masken(z,res,ids,F,maske,dom,punkte,linien);need=stufen_bedarf(z,res,nst,GROB,fein,mittel);del fein,mittel
+    ny,nx=z.shape;nst=stufen_zahl(nx,ny);fein,mittel=stufen_masken(z,res,ids,F,maske,dom,punkte,linien);
+    if immer is not None:fein|=immer      # G6: der Rand zur Nachbarkarte steht immer in voller Höhe
+    need=stufen_bedarf(z,res,nst,GROB,fein,mittel);del fein,mittel
     m=(ids!=LEER) if dom is None else (dom==1);n=max(int(m.sum()),1)
     anteil=dict(fein=round(float(((need==nst-1)&m).sum())/n,3),mittel=round(float(((need==nst-2)&m).sum())/n,3),grob=round(float(((need<=nst-1-GROB)&m).sum())/n,3));del m
     print('Gelände in Stufen: Anteil fein, mittel, grob',anteil,flush=True)

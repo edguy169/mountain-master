@@ -180,5 +180,20 @@
   ]
  },
  "einheit_km2": 70,
- "einheit_prom": 120
+ "einheit_prom": 120,
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_gefahren": [
+  "- **Spalten** sind überall geschätzt. Die Fließmessung der NASA reicht nicht bis in die Sierra Nevada, für die kleinen Gletscher gilt die Schätzung nach der Form.",
+  "- **Wechten** gibt es nach der Rechnung so gut wie keine, weil ohne ganzjährige Schneegrenze nur Gletscher als Schnee zählen (wie im Yosemite-Tal).",
+  "- **Mount Ritter.** Der Fels ist laut Recherche brüchig, deshalb ist dort auch der leichteste Weg an manchen Stellen steinschlaggefährlich. Auf dem festen Granit am Cathedral Peak, Matthes Crest und Mount Conness ist es fast überall ruhig."
+ ],
+ "offen_punkte": [
+  "- **Rand zum Yosemite-Tal.** Die Grenze liegt genau auf dem Rand der Yosemite-Karte, im Norden 7,5 km, im Osten 5,5 km. An allen 3.253 gemeinsamen Punkten stehen in beiden Karten dieselben Höhen. Je Randfeld ist das Feld gegenüber eingetragen, in beiden Karten.",
+  "- **Grenze sonst.** Sie läuft durch die Täler und über Scharten. Westlich davon grenzt am Nordrand des Yosemite-Tals noch Gelände an, das in keiner Karte liegt, dort steht kein Ziel.",
+  "- **Gestein.** Granit, südlich einer geschätzten Linie das dunkle Vulkangestein der Ritter Range. Das umgewandelte Gestein am Mount Dana ist nicht eigens eingetragen.",
+  "- **Kleine Gipfelwände.** Am Cathedral Peak und Matthes Crest sind die Wände nur 60 bis 190 m hoch. Die Routen dort haben deshalb nur 2 bis 26 Felder.",
+  "- **Abseilen.** Kurze Abseilstellen sind kleiner als ein Feld. Die beiden Abseillängen am Matthes Crest liegen auf einem gemeinsamen Feld, eingetragen ist dort eine Stelle."
+ ]
 }

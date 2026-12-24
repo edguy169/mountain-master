@@ -422,7 +422,11 @@ def zusammen(nr,nur=None):
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]
     # Gelaende in Stufen (Schritt 4c): fein an Routen, Wegen, Orten, Waenden und im Steilen, sonst grober, Feldnummern je Punkt wie bisher. Kacheln nur ueber dem Stueck und seinem Streifen
     linien=[r['linie'] for r in routen if r.get('linie')];punkte=[(o['x'],o['y']) for o in orte if o.get('art') in ('huette','lager','gipfel','scharte','markant','ort')]
-    stufen,vorh,z0,zs,mb_,stz,anteil=PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb);mb+=mb_;hat_bild=img is not None;del img
+    immer=None;NR=nachbarrechteck(nr)
+    if NR:      # G6, Rand zur fertigen Nachbarkarte: deren Randpunkte bekommen hier genau die Höhe, die dort gespeichert ist. Beide Karten haben dort dieselben Eckpunkte, also keine Stufe und kein Spalt
+        import nachbar;NB=nachbar.karte(K['grenze']['nachbarkarte']);i0,i1,j0,j1=NR;ZB=NB.fenster(NB.kopf['pyramide']['stufen'][-1]['stufe'],0,0,*NB.kopf['groesse'])[0];ra=np.zeros(z.shape,bool);a_,b_,c_,d_=max(i0,0),min(i1,ny),max(j0,0),min(j1,nx);ra[a_:b_,c_:d_]=True
+        inn=np.zeros(z.shape,bool);inn[max(i0+1,0):max(i1-1,0),max(j0+1,0):max(j1-1,0)]=True;ra&=~inn;del inn;ii,jj=np.nonzero(ra);z[ii,jj]=ZB[ii-i0,jj-j0];immer=np.zeros(z.shape,bool);immer[max(i0-3,0):i1+3,max(j0-3,0):j1+3]=True;immer[max(i0+2,0):max(i1-2,0),max(j0+2,0):max(j1-2,0)]=False;del ra,ZB
+    stufen,vorh,z0,zs,mb_,stz,anteil=PK.gelaende(O,z,ids,res,F=F,maske=MB,dom=dom,punkte=punkte,linien=linien,da=dom>0,bild=img,bild_bis=bis,bild_kb=kb,immer=immer);mb+=mb_;hat_bild=img is not None;del img
     cv2.imwrite(O+'gelaende/maske.png',MB);cv2.imwrite(O+'gelaende/maske_ansicht.png',MB[:ny//2*2,:nx//2*2].reshape(ny//2,2,nx//2,2).max((1,3)));cv2.imwrite(O+'gelaende/gebiet.png',(drin*255).astype('u1'));zmin,zmax=float(z[dom>0].min()),float(z[dom>0].max());del z,ids
     # 6. Felder, Nachbarn, Routen, Orte, Kopf
     sp=[];von=0

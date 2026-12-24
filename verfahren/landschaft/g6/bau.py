@@ -480,15 +480,17 @@ class Massiv:
             m=np.array(m).copy()
             for j_,a in enumerate(ab):
                 if not a.get('abseilen'):continue
-                q=[i_ for i_ in range(len(ket)) if int(sek[i_])==j_ and m[i_]]
-                if not q:continue
-                best=None
+                q=[i_ for i_ in range(len(ket)) if int(sek[i_])==j_ and m[i_]];best=None
                 for v in q:
                     for b in q:
                         if b<v or any(i_ not in q for i_ in range(v,b+1)):continue
                         fs=ket[v:b+1];e0,e1=(fs[0],fs[-1]) if F['z'][fs[0]]<=F['z'][fs[-1]] else (fs[-1],fs[0]);h=float(F['zmax'][e1]-F['zmin'][e0]);w=math.hypot(float(F['x'][e1]-F['x'][e0]),float(F['y'][e1]-F['y'][e0]))
                         if max(int(F['steil'][f]) for f in fs)>=50 and h>0 and w<=max(20.,h)*.95 and (best is None or h>best[0]):best=(h,v,b)
                 for i_ in q:m[i_]=best is not None and best[1]<=i_<=best[2]
+                if best is None:      # kein steiles Feld in diesem Abschnitt (eine kurze Abseilstelle ist kleiner als ein Feld): das steilste Feld der Kette gleich daneben
+                    wo=[i_ for i_ in range(len(ket)) if int(sek[i_])<=j_];wo=wo[-1] if wo else 0
+                    kand=[i_ for i_ in range(max(wo-3,0),min(wo+5,len(ket))) if not m[i_] and int(F['steil'][ket[i_]])>=50 and F['art'][ket[i_]]==2 and float(F['zmax'][ket[i_]]-F['zmin'][ket[i_]])>0]
+                    if kand and len(ket)>2:i_=max(kand,key=lambda i_:int(F['steil'][ket[i_]])-3*abs(i_-wo));m[i_]=True;sek[i_]=j_
             return m
         def bergab(S):
             zk=F['z'][np.array(S['ket'])].astype('f8');return float(np.max(np.maximum.accumulate(zk)-zk))
@@ -702,6 +704,7 @@ class Massiv:
                     if F['gefahr_stein'][f]<lv:F['gefahr_stein'][f]=lv;F['stein'][f]=max(float(F['stein'][f]),STEIN[lv-1]*1.05)
                 if we>0 and wf==0:      # reines Eis
                     if b not in (1,2,3,4,5,6,7,8,9):b=6 if st>=50 else 4
+                    if b==4 and st>=55:b=6      # G6: so steil ist kein Firnhang mehr
                     if b in (1,2,3,4,5,6) and not eisb:F['boden'][f]=4
                     F['baustein'][f]=b;F['griffe'][f]=0;F['haken'][f]=0;F['anteil_eis'][f]=100;return
                 if we>0:      # Fels und Eis im selben Feld
@@ -782,7 +785,7 @@ class Massiv:
             jn=[]
             for j_,a in enumerate(r['abschnitte']):
                 st_=[l for l in lauf if l[0]==j_];jn+=[j_]*max(len(st_),1)
-                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1,**(dict(abseilen=True,hoehe_m=int(a.get('hoehe_m') or 0)) if a.get('abseilen') else {})))
+                if not st_:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=0,felder_bis=-1,**(dict(abseilen=True,hoehe_m=int(a.get('hoehe_m') or 0)) if a.get('abseilen') and not s.einheit else {})))
                 for _,m_,v_,b_ in st_:
                     if m_:
                         fu,fo=(ket[v_],ket[b_]) if F['z'][ket[v_]]<=F['z'][ket[b_]] else (ket[b_],ket[v_]);un=[round(float(F['x'][fu]),1),round(float(F['y'][fu]),1),round(float(F['zmin'][fu]),1)];ob_=[round(float(F['x'][fo]),1),round(float(F['y'][fo]),1),round(float(F['zmax'][fo]),1)]

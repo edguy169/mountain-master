@@ -19,6 +19,13 @@ def paare(nr):
         if a2>=b2 or c2>=d2:continue
         z1,f1=zeile(A,fa,a2,b2,c2,d2);o=(fremd[0]+a2-a,fremd[1]-(b-b2),fremd[2]+c2-c,fremd[3]-(d_-d2));z2,f2=zeile(B,fb,*o);z1,f1,z2,f2=(q.ravel() for q in (z1,f1,z2,f2));ok=(f1<A.n)&(f2<B.n)
         if ok.any():P.append(np.stack([f1[ok],f2[ok]],1).astype(np.int64));dz.append((name,int(ok.sum()),float(np.abs(z1[ok]-z2[ok]).max()),float(np.median(np.abs(z1[ok]-z2[ok])))))
+    a2,b2,c2,d2=max(i0,0),min(i1,ny),max(j0,0),min(j1,nx);za=zeile(A,fa,a2,b2,c2,d2)[0];zb=zeile(B,fb,a2-i0,b2-i0,c2-j0,d2-j0)[0];rd=np.zeros(za.shape,bool)
+    if i0>=0:rd[0]=True
+    if i1<=ny:rd[-1]=True
+    if j0>=0:rd[:,0]=True
+    if j1<=nx:rd[:,-1]=True
+    eig=A.gebiet();nah=np.zeros(za.shape,bool);g=np.pad(eig,1)[a2:b2+2,c2:d2+2];nah=(g[:-2,1:-1]|g[2:,1:-1]|g[1:-1,:-2]|g[1:-1,2:])&rd
+    print('Gemeinsame Randpunkte',int(nah.sum()),'größter Unterschied der gespeicherten Höhen %.3f m'%float(np.abs(za-zb)[nah].max()))
     return A,B,np.concatenate(P),dz
 def eintragen(D,ich,paar,anderes):
     """paar: (eigenes Feld, fremdes Feld) je Gitterpunkt an der Grenze, anderes: Nummer des Nachbarstuecks"""
