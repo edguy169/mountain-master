@@ -1,5 +1,6 @@
 using System.Text.Json.Nodes;
 using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Leiten;
 using MountainMaster.Kern.Notfall;
 using MountainMaster.Kern.Welt;
 
@@ -45,7 +46,19 @@ public sealed partial class Spielkern
     /// <param name="rationen">Was im Lager liegen blieb.</param>
     public int? GehtAlleinHeim(int nummer, string berg, double rationen, DateOnly tag, double lagerhoehe, double dorfhoehe, bool unbewohnt = false)
     {
-        bool winter = Gelaende!.Suedhalbkugel ? tag.Month is >= 6 and <= 8 : tag.Month is 12 or <= 2; return Notfallregeln.Heimweg.Gehe(Koerperregeln, Koerper(nummer), Notfallregeln.Heimweg.DorfGehtage(berg, unbewohnt), rationen, tag, winter, (h, d) => Umgebung.Aus(Welt!.Wetter, Welt.Zone, h, d, 2), a => lagerhoehe + (dorfhoehe - lagerhoehe) * a, Wuerfel);
+        bool winter = Gelaende!.Suedhalbkugel ? tag.Month is >= 6 and <= 8 : tag.Month is 12 or <= 2; var tage = Notfallregeln.Heimweg.Gehe(Koerperregeln, Koerper(nummer), Notfallregeln.Heimweg.DorfGehtage(berg, unbewohnt), rationen, tag, winter, (h, d) => Umgebung.Aus(Welt!.Wetter, Welt.Zone, h, d, 2), a => lagerhoehe + (dorfhoehe - lagerhoehe) * a, Wuerfel);
+        if (tage is { } t && Expedition is { } x && Notfallregeln.Heimweg.DorfGehtage(berg, unbewohnt) is { } dorf) SchicktBoten(x, nummer, tag.AddDays(t), dorf); return tage;
+    }
+
+    /// <summary>
+    /// Er ist im ersten Dorf, und ein Bote läuft der Expedition nach (P192). Holt er sie vor der Straße ein, ist die Trauer vorbei, solange sonst niemand gestorben ist. Sonst erfahren sie es erst zuhause.
+    /// ANNAHME: Sie haben zwei Tage gepackt und gehen eine Etappe am Tag. Auf den Tag genau gerechnet wird es nicht, die Trauer endet beim Abrechnen.
+    /// </summary>
+    private void SchicktBoten(Expedition x, int nummer, DateOnly imDorf, double dorf)
+    {
+        double gegangen = imDorf.DayNumber - x.Heute.DayNumber - Notfallregeln.PackenTage; if (gegangen >= x.Gehtage || Notfallregeln.Heimweg.BoteErreicht(gegangen - dorf, x.Gehtage - gegangen) is not { } t) return;
+        var da = x.Da.Where(l => l.Nummer != nummer).ToArray(); if (da.Length == 0) return; x.Ereignisse.Add(Bergereignis.Neu("berg.todgeglaubter_zurueck", imDorf.AddDays((int)Math.Ceiling(t)), 12, x.Lager[0].Feld, new[] { nummer }, null, da.Select(l => l.Nummer).ToArray()));
+        if (x.Leute.All(l => l.M.Lebt)) foreach (var l in da) l.M.Gemuet.Trauer = 0;
     }
 
     private const string NotfallImStand = "notfall";

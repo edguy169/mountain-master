@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Entscheiden;
 public enum Zielgewicht : byte { Training, Normal, Gross, Traum }
 
 /// <summary>Wetter, so grob wie es beim Entscheiden zählt.</summary>
-public enum Bergwetter : byte { Gut, Wind, Schnee, WindSchnee, Sturm, Nebel, Gewitter }
+public enum Bergwetter : byte { Gut, Wind, Schnee, WindSchnee, Sturm, Nebel, Gewitter, WindNebel }
 
 /// <summary>Die Lage, um die es geht. Danach richtet sich, welches Können bei einer Stimme zählt.</summary>
 public enum Lagenart : byte { NeueStelle, Gescheitert, GefahrVoraus, Wetter, Koerper, Ausruestung, Verirrt, Not, Planen, Gipfel, Umkehrzeit, Abstieg }
@@ -136,7 +136,9 @@ public sealed class Entscheidungsregeln
 
     public double Chance(double c) => Ab(_chance, c);
     public double Rueckweg(double r) => r < RueckwegSicherNicht ? _rueckweg[^1].Punkte : Ab(_rueckweg, r);
-    public double Wetter(Bergwetter w) => _wetter[(int)w];
+    /// <summary>Wind, Schneefall oder Nebel zählt einzeln, Wind mit einem davon zählt als beides.</summary>
+    public double Wetter(Bergwetter w) => _wetter[(int)(w == Bergwetter.WindNebel ? Bergwetter.WindSchnee : w)];
+    private static int Sicht(Bergwetter w) => (int)(w == Bergwetter.WindNebel ? Bergwetter.Nebel : w);          // beim Suchen stört der Nebel, nicht der Wind
     public double Verletzung(int stufe) => _verletzung[stufe];
     public double Kaelte(int stufe) => _kaelte[stufe];
     public double Hoehe(int stufe) => _hoehe[stufe];
@@ -169,10 +171,10 @@ public sealed class Entscheidungsregeln
     /// <summary>Chance, in so vielen Stunden den Weg wiederzufinden.</summary>
     /// <param name="bekannt">So gut kennt er die Gegend, 0 bis 8.</param>
     public double FindetWeg(double orientierung, double bekannt, double stunden, Bergwetter w, bool nacht) =>
-        Math.Clamp(_verirrt[0] + _verirrt[1] * orientierung + _verirrt[2] * Math.Min(8, bekannt) + _verirrt[3] * stunden - _verirrtWetter[(int)w] - (nacht ? _verirrtNacht : 0), .04, .96);
+        Math.Clamp(_verirrt[0] + _verirrt[1] * orientierung + _verirrt[2] * Math.Min(8, bekannt) + _verirrt[3] * stunden - _verirrtWetter[Sicht(w)] - (nacht ? _verirrtNacht : 0), .04, .96);
 
     /// <summary>Chance, in so vielen Stunden jemanden zu finden, wenn man alle Felder schafft, auf denen er sein kann.</summary>
     /// <param name="ort">1, wenn man den Ort kennt, sonst weniger.</param>
     public double FindetVermissten(double orientierung, double ueberleben, double ort, double stunden, Bergwetter w) =>
-        Math.Clamp(_vermisst[0] + _vermisst[1] * orientierung + _vermisst[2] * ueberleben + _vermisst[3] * ort + _vermisst[4] * Math.Min(_vermisst[5], stunden) - _vermisstWetter[(int)w], _vermisst[6], _vermisst[7]);
+        Math.Clamp(_vermisst[0] + _vermisst[1] * orientierung + _vermisst[2] * ueberleben + _vermisst[3] * ort + _vermisst[4] * Math.Min(_vermisst[5], stunden) - _vermisstWetter[Sicht(w)], _vermisst[6], _vermisst[7]);
 }

@@ -72,6 +72,6 @@ public static class GemuetTests
         // Speichern und laden
         var o = JsonNode.Parse(g.Speichern().ToJsonString())!.AsObject(); var n = Gemuet.Laden(o); Ist.Gleich(g.Speichern().ToJsonString(), n.Speichern().ToJsonString(), "Spielstand"); G.InSicherheit(k, g, Jetzt); Ist.Wahr(g.InPanik(Jetzt) == Stufe.Keine && k.Abzug(Faehigkeit.Nerven) == 0, "im Zelt vorbei"); Ist.Wahr(new Gemuet().Leer && new Gemuet().Speichern().Count == 0, "wer nichts erlebt hat, braucht keinen Platz");
         // Gefährliche Stelle: dem Furchtlosen tut sie gut
-        Ist.Wahr(G.Verlust(Erlebnis.GefaehrlicheStelle, Wesen.Furchtlos, 5, 100) < 0, "furchtlos"); Ist.Gleich(2.0, G.Verlust(Erlebnis.GefaehrlicheStelle, Wesen.Aengstlich, 5, 100), "ängstlich doppelt"); Ist.Gleich(1.0, G.Verlust(Erlebnis.GefaehrlicheStelle, 0, 5, 100), "sonst eins"); Ist.Gleich(-1.0, G.Verlust(Erlebnis.VollesLager, Wesen.Gesellig, 5, 100), "Gesellige mögen volle Lager");
+        Ist.Wahr(G.Verlust(Erlebnis.GefaehrlicheStelle, Wesen.Furchtlos, 5, 100) < 0, "furchtlos"); Ist.Gleich(2.0, G.Verlust(Erlebnis.GefaehrlicheStelle, Wesen.Aengstlich, 5, 100), "ängstlich doppelt"); Ist.Gleich(1.0, G.Verlust(Erlebnis.GefaehrlicheStelle, 0, 5, 100), "sonst eins"); Ist.Gleich(-1.5, G.Verlust(Erlebnis.VollesLager, Wesen.Gesellig, 5, 100), "Gesellige mögen volle Lager");
     }
 }

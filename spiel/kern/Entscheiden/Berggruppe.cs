@@ -73,7 +73,9 @@ public sealed class Berggruppe
     /// <summary>Haben sie ein Zelt dabei?</summary>
     public bool Zelt { get; init; }
     /// <summary>Wollen sie die Route frei klettern (P126)? Dann sind Haken zum Hochziehen nur eine Notlösung.</summary>
-    public bool Frei { get; init; }
+    /// <remarks>Wer sich einmal hochzieht, für den ist frei für den Rest der Tour vorbei, eine zweite Frage gibt es nicht (P126).</remarks>
+    public bool Frei { get => _frei && !Hochgezogen; init => _frei = value; }
+    private readonly bool _frei; internal bool Hochgezogen;
     /// <summary>War hier noch nie jemand?</summary>
     public bool Neuland { get; init; }
     /// <summary>Ziehen sie ihre Säcke nach?</summary>
@@ -127,6 +129,9 @@ public sealed class Berggruppe
     public Kern.Notfall.Suche? Suche { get; internal set; }
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
+
+    /// <summary>Sie sind nicht mehr auf dem Weg, den sie angesagt haben. Wer sie sucht, kennt dann nur die Richtung (P179).</summary>
+    internal bool AbVomPlan;
 
     // ---- Fürs Erzählen (S4.4b) ----
     /// <summary>Siehe <see cref="Bergtour.Gedacht"/>.</summary>

@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     /// <summary>
     /// Bereitet eine Tour in der gebauten Welt vor. Danach kommen die Gruppen mit <see cref="Entscheiden.Bergtour.Beginne"/> dazu, und mit <see cref="Entscheiden.Bergtour.Schritt"/> geht es voran.
     /// </summary>
-    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter };
+    public Bergtour NeueTour(Tourverlauf verlauf) => Bergtour = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, verlauf, Wuerfel) { Umweg = Umweg, InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Notdienst(), SteinVon = SteinVon, Speichert = () => NachEntscheidung(), SchautErst = SchautErst, HatGeholfen = HatGeholfen, SchwererTag = SchwererTag, TagZusammen = TagZusammen, Rolle = RolleBei, Gedacht = Gedacht, AndereWegeHinunter = AndereWegeHinunter, RivaleAmBerg = RivaleAmBerg, SchautZu = SchautZu, Rekord = BringtRekord, Seilpartner = Seilpartner.Fest, ZuEnde = TourZuEnde };
 
     /// <summary>So schwer hat er sich jede Stelle hinauf vorgestellt, die Mitte seiner Schätzung mal zehn (P110). 0, wo er etwas nicht kennt.</summary>
     private int[]? Gedacht(Berggruppe g)
@@ -82,13 +82,43 @@ public sealed partial class Spielkern
     /// <summary>Jemand aus der Kartei, der mitgeht, mit seinem Körper, seinem Charakter und seiner eigenen Karte.</summary>
     public Mitglied Mitglied(int nummer, Ausstattung ausstattung, double lastKg = 0) { var m = Entscheiden.Mitglied.Von(Geher(nummer, ausstattung, lastKg), Eigenschaften, Welt); m.Vertraut = zu => Beziehungen.Vertrauen(nummer, zu); m.Mag = zu => Beziehungen.Sympathie(nummer, zu); return m; }
 
-    private void SpeichereTour(System.Text.Json.Nodes.JsonObject stand) { if (Bergtour is not null) stand[BergtourImStand] = Bergtour.Speichern(); }
+    // ---- Wovon abhängt, wie viel jemand in Kauf nimmt (P170) ------------------------------------------------------------------------------------------
+
+    /// <summary>Wer mit wem schon am selben Seil war (P130).</summary>
+    public Seilpartner Seilpartner { get; private set; } = new();
+    private void TourZuEnde(Bergtour t) => Seilpartner.Merke(t.Verlauf);
+    /// <summary>Dasselbe für die Touren der anderen Teams.</summary>
+    private Bergtour MitUmstaenden(Bergtour t) { (t.RivaleAmBerg, t.SchautZu, t.Rekord, t.Seilpartner, t.ZuEnde) = (RivaleAmBerg, SchautZu, BringtRekord, Seilpartner.Fest, TourZuEnde); return t; }
+
+    private AndereTeams.Team? TeamVon(Bergtour t) { if (Gemeinschaft is { } x) foreach (var o in x.Teams) if (ReferenceEquals(o.Tour, t)) return o; return null; }
+
+    /// <summary>Ist ein Rivale am selben Berg? ANNAHME: Rivalen sind Teams, die dasselbe wollen (P285). Die Beziehung Rivale (P130) gibt es noch nicht.</summary>
+    private bool RivaleAmBerg(Bergtour t, Berggruppe g) { if (t.Verlauf.Expedition) return Expedition is { } e && RivalenVon(e).Any(); if (Gemeinschaft is not { } x || TeamVon(t) is not { } ich) return false; foreach (var o in x.Teams) if (o != ich && o.AmBerg && x.SindKonkurrenten(ich, o)) return true; return false; }
+
+    /// <summary>Ist jemand von außerhalb der Gruppe in Sicht oder Rufweite?</summary>
+    private bool SchautZu(Bergtour t, Berggruppe g)
+    {
+        var w = Welt!; var ge = w.Gelaende; double ruf = Teamregeln.RufweiteM; var lage = Vorausschau.Lage(g.Feld, g.Jetzt); bool sieht = !lage.SchlechteSicht && !lage.Dunkel; var augen = w.Sicht.AugenAuf(g.Feld);
+        bool Da(int feld) { double x = (double)ge.X[feld] - ge.X[g.Feld], y = (double)ge.Y[feld] - ge.Y[g.Feld], z = (double)ge.Z[feld] - ge.Z[g.Feld], q = x * x + y * y + z * z; return q <= ruf * ruf || sieht && q <= w.Regeln.SichtHoechstensM * w.Regeln.SichtHoechstensM && w.Sicht.Entfernung(augen, feld) >= 0; }
+        bool Gruppe(Bergtour von) { foreach (var o in von.Gruppen) if (!ReferenceEquals(o, g) && o.Stand == Gruppenstand.Unterwegs && o.Lebende.Any() && Da(o.Feld)) return true; return false; }
+        if (Gruppe(t)) return true; if (Gemeinschaft is { } a) foreach (var o in a.Teams) if (!ReferenceEquals(o.Tour, t) && o is { Fern: false, Tour: { Fertig: false } tour } && Gruppe(tour)) return true; return false;
+    }
+
+    /// <summary>Bringt die Tour einen Rekord? ANNAHME: Gezählt wird, was man vorher weiß: Die Route oder der Gipfel ist noch nie begangen, noch nie im Winter, ein Achttausender noch nie ohne Flasche oder, wenn sie frei klettern wollen, die Route noch nie frei.</summary>
+    private bool BringtRekord(Bergtour t, Berggruppe g)
+    {
+        var v = t.Verlauf; if (v.Expedition) return Expedition?.Rekord == true; if (g.NurHin || g.NurHinunter) return false; var buch = Tourwertung.Buch; int oben = Gelaende!.OrteAmFeld(g.Auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1); var gipfel = oben >= 0 ? buch.AmBerg(oben) : null; var route = v.Ziellinie is { } id ? buch.AnRoute(id) : null;
+        if (gipfel is { Begangen: 0 } || route is { Begangen: 0 } || g.Frei && route is { Frei: 0 }) return true; if (oben >= 0 && buch.Gipfel(oben).Hoehe >= 8000 && gipfel!.OhneFlasche == 0 && g.Leute.All(l => !l.HatLuft)) return true; return oben >= 0 && Wertregeln.IstWinter(v.Beginn, buch.Gipfel(oben).Breite) && (gipfel!.Winter == 0 || route is { Winter: 0 });
+    }
+
+    private const string SeilpartnerImStand = "seilpartner";
+    private void SpeichereTour(System.Text.Json.Nodes.JsonObject stand) { if (!Seilpartner.Leer) stand[SeilpartnerImStand] = Seilpartner.Speichern(); if (Bergtour is not null) stand[BergtourImStand] = Bergtour.Speichern(); }
 
     /// <summary>Zuletzt laden, denn die Tour braucht Berg, Leute und Körper. Ältere Spielstände haben keine.</summary>
     private void LadeTour(System.Text.Json.Nodes.JsonObject stand, Zufall wuerfel)
     {
-        Bergtour = null; if (stand[BergtourImStand] is not System.Text.Json.Nodes.JsonObject o) return;
-        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst, Bergtour.HatGeholfen, Bergtour.SchwererTag, Bergtour.TagZusammen, Bergtour.Rolle, Bergtour.Gedacht, Bergtour.AndereWegeHinunter, Bergtour.SteinVon) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst, HatGeholfen, SchwererTag, TagZusammen, RolleBei, Gedacht, AndereWegeHinunter, SteinVon); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
+        Seilpartner = Seilpartner.Laden(stand[SeilpartnerImStand] as System.Text.Json.Nodes.JsonArray); Bergtour = null; if (stand[BergtourImStand] is not System.Text.Json.Nodes.JsonObject o) return;
+        try { Bergtour = Entscheiden.Bergtour.Laden(o, Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, wuerfel, (nr, a) => Geher(nr, a), Eigenschaften); (Bergtour.Umweg, Bergtour.InDerWand, Bergtour.Eintragen, Bergtour.Nutzt, Bergtour.NutztNachts, Bergtour.Speichert, Bergtour.SchautErst, Bergtour.HatGeholfen, Bergtour.SchwererTag, Bergtour.TagZusammen, Bergtour.Rolle, Bergtour.Gedacht, Bergtour.AndereWegeHinunter, Bergtour.SteinVon) = (Umweg, InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, () => NachEntscheidung(), SchautErst, HatGeholfen, SchwererTag, TagZusammen, RolleBei, Gedacht, AndereWegeHinunter, SteinVon); MitUmstaenden(Bergtour); Beziehungen.Verbinde(Bergtour.Gruppen.SelectMany(g => g.Leute).ToArray()); }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

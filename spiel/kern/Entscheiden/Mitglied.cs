@@ -25,6 +25,10 @@ public sealed class Mitglied
     public bool GeraetKaputt { get; internal set; }
     /// <summary>An diesem Tag nahm er zuletzt eine Schmerztablette, und an diesem blendete ihn zuletzt der Schnee.</summary>
     internal int SchmerzTag, GeblendetAm;
+    /// <summary>Er wäre auf dieser Tour schon einmal fast gestorben, und die anderen haben es erlebt (P54).</summary>
+    internal bool FastTot;
+    /// <summary>Wem er auf dieser Tour schon beim Klettern geholfen hat, etwa mit Zug am Seil.</summary>
+    internal readonly HashSet<int> Zog = new();
     /// <summary>Wer ihm Last abgenommen hat und wie viel (P130).</summary>
     internal (int Wer, double Kg)? Abgegeben;
     /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
@@ -34,7 +38,8 @@ public sealed class Mitglied
     /// <summary>Mit Familie nimmt er weniger in Kauf, 0,7 bis 1 (P269).</summary>
     public double Familie { get; init; } = 1;
     /// <summary>Kommt er gerade von einer gescheiterten Tour (P297)?</summary>
-    public bool NachScheitern { get; init; }
+    public bool NachScheitern { get => _nachScheitern || Koerper.NachScheitern; init => _nachScheitern = value; }
+    private readonly bool _nachScheitern;
     public Func<int, double>? Vertraut { get; set; }
     public Func<int, double>? Mag { get; set; }
     /// <summary>Wie nah er jemandem steht. Ohne Angabe sind alle aus der Gruppe das eigene Team.</summary>
