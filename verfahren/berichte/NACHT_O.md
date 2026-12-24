@@ -5,10 +5,11 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | Karte | Fläche | Felder | Routen, Verweise | MB | `pruefen.py`, `widerspruch.py` | Falsche Lagen, berichtigt |
 |---|---|---|---|---|---|---|
 | 266.1 Lenin Peak | 413 km² (Liste 113) | 126.118 | 29, 2 | 13,8 | ja, ja | 70 von 92, bis 2,3 km |
+| 245.1 Ismoil Somoni | 606 km² (Liste 436) | 236.829 | 61, 6 | 31,4 | ja, ja | 222 von 305, bis 11,4 km (Pik Leningrad) |
 
 ## Höhen der NASA
 
-Der Schlüssel war am Anfang nicht da (Anhang kam nicht an, einmal nachgefragt). An den öffentlichen Vorschaubildern der NASA nachgesehen, wie viel sie je Karte gemessen hat, die Zahlen sind ungefähr.
+Der Schlüssel war am Anfang nicht da (Anhang kam nicht an, einmal nachgefragt), seit 23:06 Uhr ist er da und getestet. Vorher an den öffentlichen Vorschaubildern der NASA nachgesehen, wie viel sie je Karte gemessen hat, die Zahlen sind ungefähr.
 
 | Karte | gemessen |
 |---|---|
@@ -33,6 +34,7 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 
 - Agenten laufen mit Opus 5.6.
 - **266.1.** Größer als in der Liste, weil die belegten Überschreitungen und Südrouten den Platz brauchen. Schneegrenze (4.700 m) und Wiese (4.200 m) geschätzt. Der Normalweg geht vom Lager 3 in den Sattel, nicht über den höchsten Punkt der Rasdelnaja. Der Felsgendarm der Südwestrippe ist im 30-m-Gelände kaum zu sehen und hat nur ein Kletterfeld. Eine Meldung der Lageprüfung (Westrippe des Oktjabrski) ist angesehen und kein Fehler.
+- **245.1.** Größer als in der Liste, weil drei Überschreitungen außerhalb des Kastens beginnen, Kasten in `daten/karten.json` angepasst. Pik Chochlow, Iswestija, Clara Zetkin und Patriot sind im Gelände 108 bis 177 m niedriger als in der Landkarte und so gelassen. Genaue Linien in den Wänden und Gestein geschätzt. Drei Meldungen der Lageprüfung angesehen, sie meinen Nebengipfel und sind kein Fehler.
 
 ## Hängt
 

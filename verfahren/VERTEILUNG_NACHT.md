@@ -360,7 +360,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 239.1 Western Kokshaal-Too, 448 km² (Lage Pik Sabor berichtigt)
 - [ ] 87.1 Ala Archa / Kyrgyz Ala-Too, 154 km²
 - [ ] 88.1 Transili-Alatau, 299 km²
-- [ ] 245.1 Academy of Sciences Range, 436 km²
+- [x] 245.1 Academy of Sciences Range, 436 km²
 - [ ] 259.1 Shakhdara Range, 155 km²
 - [x] 266.1 Trans-Alay Range, 113 km²
 - [ ] 268.1 Yazgulem Range, 113 km²

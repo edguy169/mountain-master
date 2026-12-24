@@ -11,7 +11,7 @@ def _lade():
     import netCDF4
     for k in('uwnd','vwnd'):
         f='%s/%s.ltm.nc'%(O,k)
-        if not os.path.exists(f):subprocess.run(['curl','-sSfL','--retry','3','-o',f,'https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/pressure/%s.mon.ltm.1991-2020.nc'%k],check=True)
+        if not os.path.exists(f):t_='%s.%d.teil'%(f,os.getpid());subprocess.run(['curl','-sSfL','--retry','3','-o',t_,'https://downloads.psl.noaa.gov/Datasets/ncep.reanalysis.derived/pressure/%s.mon.ltm.1991-2020.nc'%k],check=True);os.replace(t_,f)      # erst unter anderem Namen, sonst liest eine zweite Karte die halbe Datei
         d=netCDF4.Dataset(f);_D[k]=np.array(d.variables[k][:12]);_D['p'],_D['la'],_D['lo']=[np.array(d.variables[x][:]) for x in('level','lat','lon')]
     return _D
 def wind(la,lo,hoehe):

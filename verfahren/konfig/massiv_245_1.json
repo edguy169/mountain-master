@@ -1,0 +1,5515 @@
+{
+ "nr": 197,
+ "name": "Academy of Sciences Range",
+ "ordner": "massiv_197_academy_of_sciences_range",
+ "stueck": "245.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  197
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 3300,
+ "schneegrenze": 4800,
+ "hauptwind_grad": 259,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": [],
+  "text": "Geschätzt. Belegt ist nur, dass die Kette aus alten Sediment- und Umwandlungsgesteinen besteht, mit einzelnen Graniten. Die Granitflächen sind aus der Recherche abgeleitet, keine geologische Karte",
+  "gebiete": [
+   {
+    "name": "Granit am Südwestgrat und an der Westwand des Pik Ozodi",
+    "gestein": "Granit",
+    "fest": 1,
+    "umkreis": [
+     39.046,
+     72.0,
+     2600
+    ]
+   },
+   {
+    "name": "Südwestwand des Ismoil Somoni",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umkreis": [
+     38.936,
+     72.008,
+     1900
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Ismoil Somoni Peak",
+   "lat": 38.943068,
+   "lon": 72.015614,
+   "z": 7495,
+   "id": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_ISMOIL_SOMONI_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  },
+  {
+   "name": "Peak Ozodi",
+   "lat": 39.055574,
+   "lon": 72.011573,
+   "z": 7105,
+   "id": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_PEAK_OZODI",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Mount Garmo",
+   "lat": 38.811068,
+   "lon": 72.071799,
+   "z": 6595,
+   "id": "OBJ_PAMIR_ACADEMY_OF_SCIENCES_RANGE_MOUNT_GARMO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Westwand 21": 4,
+  "e02a055": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "gras_bis": 4400,
+ "grob_rand": [
+  0.02,
+  0.17,
+  0.05,
+  0.07
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Muschketow-Gletscher",
+   "lat": 39.112,
+   "lon": 72.034,
+   "art": "tal"
+  },
+  {
+   "name": "Babuschkin-Pass",
+   "lat": 39.0977,
+   "lon": 71.9769,
+   "art": "pass"
+  },
+  {
+   "name": "Nordtal",
+   "lat": 39.103,
+   "lon": 71.963,
+   "art": "tal"
+  },
+  {
+   "name": "Gandschurek",
+   "lat": 39.092,
+   "lon": 71.9524,
+   "art": "pass"
+  },
+  {
+   "name": "Fortambek unten",
+   "lat": 39.088,
+   "lon": 71.918,
+   "art": "tal"
+  },
+  {
+   "name": "Fortambek Mitte",
+   "lat": 39.03,
+   "lon": 71.942,
+   "art": "tal"
+  },
+  {
+   "name": "Fortambek oben",
+   "lat": 38.992,
+   "lon": 71.925,
+   "art": "tal"
+  },
+  {
+   "name": "Suloew-Wiese",
+   "lat": 38.978,
+   "lon": 71.886,
+   "art": "tal"
+  },
+  {
+   "name": "Westarm",
+   "lat": 38.968,
+   "lon": 71.852,
+   "art": "tal"
+  },
+  {
+   "name": "Titkow-Pass",
+   "lat": 38.9615,
+   "lon": 71.8287,
+   "art": "pass"
+  },
+  {
+   "name": "West unter Pik Moskau",
+   "lat": 38.955,
+   "lon": 71.811,
+   "art": "tal"
+  },
+  {
+   "name": "Grat südlich Pik Moskau",
+   "lat": 38.9385,
+   "lon": 71.8175,
+   "art": "pass"
+  },
+  {
+   "name": "Südwestbecken",
+   "lat": 38.922,
+   "lon": 71.85,
+   "art": "tal"
+  },
+  {
+   "name": "Gando-Pass",
+   "lat": 38.9032,
+   "lon": 71.8712,
+   "art": "pass"
+  },
+  {
+   "name": "Beljajew-Mündung",
+   "lat": 38.888,
+   "lon": 71.948,
+   "art": "tal"
+  },
+  {
+   "name": "Garmo-Gletscher unten",
+   "lat": 38.865,
+   "lon": 71.964,
+   "art": "tal"
+  },
+  {
+   "name": "Garmo-Gletscher oben",
+   "lat": 38.813,
+   "lon": 72.002,
+   "art": "tal"
+  },
+  {
+   "name": "Schokalski Nord",
+   "lat": 38.7954,
+   "lon": 72.0139,
+   "art": "pass"
+  },
+  {
+   "name": "Schokalski-Gletscher",
+   "lat": 38.787,
+   "lon": 72.017,
+   "art": "tal"
+  },
+  {
+   "name": "Darwas-Pass",
+   "lat": 38.7815,
+   "lon": 72.0312,
+   "art": "pass"
+  },
+  {
+   "name": "RGO Westast",
+   "lat": 38.7735,
+   "lon": 72.05,
+   "art": "tal"
+  },
+  {
+   "name": "RGO-Gletscher",
+   "lat": 38.77,
+   "lon": 72.1,
+   "art": "tal"
+  },
+  {
+   "name": "RGO unten",
+   "lat": 38.779,
+   "lon": 72.134,
+   "art": "tal"
+  },
+  {
+   "name": "RGO Nordast",
+   "lat": 38.806,
+   "lon": 72.131,
+   "art": "tal"
+  },
+  {
+   "name": "Scharte unter Komakademie",
+   "lat": 38.829,
+   "lon": 72.115,
+   "art": "pass"
+  },
+  {
+   "name": "Nordbecken Komakademie",
+   "lat": 38.838,
+   "lon": 72.095,
+   "art": "tal"
+  },
+  {
+   "name": "Biwatschny oben",
+   "lat": 38.855,
+   "lon": 72.083,
+   "art": "tal"
+  },
+  {
+   "name": "Biwatschny Mitte",
+   "lat": 38.895,
+   "lon": 72.125,
+   "art": "tal"
+  },
+  {
+   "name": "Biwatschny unten",
+   "lat": 38.94,
+   "lon": 72.16,
+   "art": "tal"
+  },
+  {
+   "name": "Ostbecken",
+   "lat": 38.968,
+   "lon": 72.144,
+   "art": "tal"
+  },
+  {
+   "name": "Becken östlich Pik Schukow",
+   "lat": 39.004,
+   "lon": 72.129,
+   "art": "tal"
+  },
+  {
+   "name": "Kalinin-Scharte",
+   "lat": 39.0165,
+   "lon": 72.1155,
+   "art": "pass"
+  },
+  {
+   "name": "Aju-Dschilga oben",
+   "lat": 39.03,
+   "lon": 72.11,
+   "art": "tal"
+  },
+  {
+   "name": "Aju-Dschilga",
+   "lat": 39.075,
+   "lon": 72.097,
+   "art": "tal"
+  },
+  {
+   "name": "Aju-Dschilga unten",
+   "lat": 39.105,
+   "lon": 72.097,
+   "art": "tal"
+  },
+  {
+   "name": "Samok Tamary",
+   "lat": 39.1012,
+   "lon": 72.0619,
+   "art": "pass"
+  }
+ ],
+ "namen_umschrift": {
+  "Маркова": "Pik Markowa",
+  "Щукина": "Pik Schtschukina",
+  "Самарина": "Pik Samarina",
+  "Қуллаи Исмоили Сомонӣ": "Ismoil Somoni Peak",
+  "Куйбышева": "Pik Kuibyschew",
+  "Душанбе": "Pik Duschanbe",
+  "Москва": "Pik Moskau",
+  "Эдельштейна": "Pik Edelschtejna",
+  "Шмидта": "Pik Schmidta",
+  "Шапка": "Pik Schapka",
+  "Полевого": "Pik Polewogo",
+  "Покровского": "Pik Pokrowski",
+  "Направляющий": "Pik Naprawljajuschtschij",
+  "Мирзаташ": "Pik Mirsatasch",
+  "Липского": "Pik Lipskogo",
+  "Ленинград": "Pik Leningrad",
+  "Кутузова": "Pik Kutusow",
+  "Крошка": "Pik Kroschka",
+  "Жонголовича": "Pik Schongolowitscha",
+  "Дорофеева": "Pik Dorofeewa",
+  "Григорьева": "Pik Grigorjew",
+  "Бородино": "Pik Borodino",
+  "Беседина": "Pik Besedina",
+  "Сакко": "Pik Sakko",
+  "Ванцетти": "Pik Wanzetti",
+  "пик Летавета": "Pik Letawet",
+  "пик Абалакова": "Pik Abalakow",
+  "Ошанина Восточная": "Pik Oschanina Wostotschnaja",
+  "25-го Партсъезда": "Pik 25-go Partsesda",
+  "Радиоклуба": "Pik Radioklub",
+  "Биби-Зейнаб": "Pik Bibi-Sejnab",
+  "пик Сулоева": "Pik Suloewa",
+  "Шапак": "Pik Schapak",
+  "Бырс": "Pik Byrs",
+  "пик Крупской": "Pik Krupskoj",
+  "пик Олега Мкртчяна": "Pik Olega Mkrttschjana",
+  "пик Украина": "Pik Ukraina",
+  "Шатаевой": "Pik Schataewoj",
+  "Умарова": "Pik Umarowa",
+  "Турамыс": "Pik Turamys",
+  "Подводная Лодка": "Pik Podwodnaja Lodka",
+  "пик Иргай": "Pik Irgaj",
+  "Ошанина": "Pik Oschanina",
+  "Наблюдений": "Pik Nabljudenij",
+  "Москвина": "Pik Moskwina",
+  "30-летия Советского Государства": "Pik 30 Jahre Sowjetstaat",
+  "пик Гоголя": "Pik Gogolja",
+  "Москва Западная": "Pik Moskau West",
+  "пик Армения": "Pik Armenija",
+  "Гармо": "Mount Garmo",
+  "Зурбаган": "Pik Surbagan",
+  "пик Техарв": "Pik Techarw",
+  "Ольги": "Pik Olga",
+  "Патриот": "Pik Patriot",
+  "Согдиана": "Sogdiana",
+  "трон Петра Первого": "Thron Peters des Ersten",
+  "Хохлова": "Pik Chochlow",
+  "Қуллаи Озодӣ": "Peak Ozodi",
+  "Груди": "Brust",
+  "Ягода": "Pik Jagoda",
+  "Кирова": "Pik Kirow",
+  "пик Бабушкина": "Pik Babuschkin",
+  "Мирошкина": "Pik Miroschkin",
+  "пик Высота": "Pik Wyssota",
+  "пик Правды": "Pik Prawda",
+  "Содружества": "Pik Sodruschestwo",
+  "Россия": "Pik Russland",
+  "Глуховцева": "Pik Gluchowzew",
+  "пик ОГПУ": "Pik OGPU",
+  "Музджилга": "Pik Musdschilga",
+  "пик Клары Цеткин": "Pik Clara Zetkin",
+  "пик Известий": "Pik Iswestija",
+  "пик Калинина": "Pik Kalinin",
+  "Пик Четырех": "Pik Tschetyrech",
+  "Пик Воробьева": "Pik Worobjow",
+  "40-летия Узбекистана": "Pik 40 Jahre Usbekistan",
+  "Пионерской Правды": "Pik Pionerskaja Prawda",
+  "Орджоникидзе": "Pik Ordschonikidse",
+  "Комсомольской Правды": "Pik Komsomolskoj Prawdy",
+  "Днепропетровск": "Pik Dnepropetrowsk",
+  "Тухачевского": "Pik Tuchatschewskogo",
+  "Карпинского Северо-Западный": "Pik Karpinskogo Sewero-Sapadnyj",
+  "Якира": "Pik Jakira",
+  "Блюхера": "Pik Bljuchera",
+  "Аюджилга": "Aju-Dschilga",
+  "пик Ахмади Дониша Северный": "Pik Achmadi Donisch Nord",
+  "Пик Корженевской Южный": "Pik Korschenewskaja Süd",
+  "Мушкетова": "Pik Muschketow",
+  "Борющийся Вьетнам": "Pik Borjuschtschijsja Wetnam",
+  "Комакадемии": "Pik Komakademie",
+  "Тельмана": "Pik Telmana",
+  "Стамеска": "Pik Stameska",
+  "Постышева": "Pik Postyschewa",
+  "Либкнехта": "Pik Libknechta",
+  "Космонавтов": "Pik Kosmonawtow",
+  "Димитрова": "Pik Dimitrowa",
+  "Вооруженных Сил": "Pik der Streitkräfte",
+  "пик Ахмади Дониша": "Pik Achmadi Donisch",
+  "Маршала Василевского": "Pik Marschala Wasilewskogo",
+  "пик Жукова": "Pik Schukow",
+  "пик Реввоенсовета": "Pik Rewwoensoweta",
+  "пик Уборевича": "Pik Uborewitscha",
+  "Карпинского": "Pik Karpinskogo",
+  "Тухачевского Восточный": "Pik Tuchatschewskogo Wostotschnyj"
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Pik Duschanbe",
+   "lat": 38.946388,
+   "lon": 72.001054,
+   "z": 6950,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Russland",
+   "lat": 38.896325,
+   "lon": 72.030254,
+   "z": 6875,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Moskau",
+   "lat": 38.948729,
+   "lon": 71.834021,
+   "z": 6785,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Leningrad",
+   "lat": 38.931741,
+   "lon": 71.90594,
+   "z": 6507,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Kirow",
+   "lat": 38.968209,
+   "lon": 71.963552,
+   "z": 6372,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Kuibyschew",
+   "lat": 38.945454,
+   "lon": 71.975368,
+   "z": 6189,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Kalinin",
+   "lat": 39.010478,
+   "lon": 72.109544,
+   "z": 6509,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Tschetyrech",
+   "lat": 39.022696,
+   "lon": 72.057768,
+   "z": 6230,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Abalakow",
+   "lat": 38.930296,
+   "lon": 71.882128,
+   "z": 6446,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Achmadi Donisch Nord",
+   "lat": 38.999762,
+   "lon": 72.077192,
+   "z": 6567,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik Prawda",
+   "lat": 38.915262,
+   "lon": 72.023929,
+   "z": 6378,
+   "suche_m": 60
+  },
+  {
+   "name": "Pik der Streitkräfte",
+   "lat": 38.82436,
+   "lon": 72.099009,
+   "z": 6098,
+   "suche_m": 60
+  }
+ ],
+ "spitzen_kappe": [
+  [
+   39.055574,
+   72.011573,
+   450,
+   7105
+  ]
+ ],
+ "schnee_ab": 4300,
+ "wege_bis_z": 4500,
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_TRAVERSE_LENINGRAD_EFIMOW_1970",
+   "abschnitt": "Abstieg zum Prawda-Plateau",
+   "setze": {
+    "name": "Abstieg auf das Firnplateau"
+   },
+   "grund": "Der Pik Leningrad steht nach OpenStreetMap westlich des Beljajew-Gletschers, sein Grat führt auf das Pamir-Firnplateau und nicht auf das Prawda-Plateau"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_TRAVERSE_LENINGRAD_EFIMOW_1970",
+   "abschnitt": "Südostgrat",
+   "setze": {
+    "name": "Flanke zum Pik Duschanbe",
+    "baustein": "Firnhang",
+    "fels": 0,
+    "eis": 2
+   },
+   "grund": "Der Pik Leningrad steht nach OpenStreetMap westlich des Beljajew-Gletschers, sein Grat führt auf das Pamir-Firnplateau und nicht auf das Prawda-Plateau"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_TRAVERSE_LENINGRAD_EFIMOW_1970",
+   "abschnitt": "Grattürme",
+   "setze": {
+    "name": "Querung zum Sattel",
+    "baustein": "Firngrat",
+    "fels": 0,
+    "eis": 1
+   },
+   "grund": "Der Pik Leningrad steht nach OpenStreetMap westlich des Beljajew-Gletschers, sein Grat führt auf das Pamir-Firnplateau und nicht auf das Prawda-Plateau"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_TRAVERSE_LENINGRAD_EFIMOW_1970",
+   "abschnitt": "Zum höchsten Punkt",
+   "setze": {
+    "name": "Schlusshang",
+    "baustein": "Firnhang",
+    "fels": 1,
+    "eis": 3
+   },
+   "grund": "Der Pik Leningrad steht nach OpenStreetMap westlich des Beljajew-Gletschers, sein Grat führt auf das Pamir-Firnplateau und nicht auf das Prawda-Plateau"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_NORDSPORN_KIROW_1973",
+   "abschnitt": "Abstieg zur Scharte",
+   "setze": {
+    "name": "Abstieg auf das Firnplateau"
+   },
+   "grund": "Der Pik Kirow steht nach OpenStreetMap am Nordwestrand des Firnplateaus, der Weg geht von dort über das Plateau und nicht über den Pik Chochlow"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_NORDSPORN_KIROW_1973",
+   "abschnitt": "Grat zum Chochlow",
+   "setze": {
+    "name": "Plateau und Flanke zum Pik Duschanbe",
+    "baustein": "Firnhang",
+    "fels": 0,
+    "eis": 2
+   },
+   "grund": "Der Pik Kirow steht nach OpenStreetMap am Nordwestrand des Firnplateaus, der Weg geht von dort über das Plateau und nicht über den Pik Chochlow"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_NORDSPORN_KIROW_1973",
+   "abschnitt": "Grat zum Sattel",
+   "setze": {
+    "name": "Querung zum Sattel",
+    "eis": 1
+   },
+   "grund": "Der Pik Kirow steht nach OpenStreetMap am Nordwestrand des Firnplateaus, der Weg geht von dort über das Plateau und nicht über den Pik Chochlow"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_NORDSPORN_BESSUBKIN_1971",
+   "abschnitt": "Schlusshang",
+   "setze": {
+    "name": "Nordgrat zum höchsten Punkt",
+    "baustein": "Firngrat"
+   },
+   "grund": "Vom Pik Chochlow führt der Nordgrat unmittelbar zum höchsten Punkt"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_NORDWESTSPORN_TSCHORNY_1976",
+   "abschnitt": "Schlusshang",
+   "setze": {
+    "name": "Nordgrat zum höchsten Punkt",
+    "baustein": "Firngrat"
+   },
+   "grund": "Vom Pik Chochlow führt der Nordgrat unmittelbar zum höchsten Punkt"
+  },
+  {
+   "route": "MM_NEU_ISMOIL_SOMONI_TRAVERSE_CHOCHLOW_FEDOROW_1990",
+   "abschnitt": "Schlusshang",
+   "setze": {
+    "name": "Nordgrat zum höchsten Punkt",
+    "baustein": "Firngrat"
+   },
+   "grund": "Vom Pik Chochlow führt der Nordgrat unmittelbar zum höchsten Punkt"
+  }
+ ],
+ "orte_korrektur": {
+  "Ismoil Somoni Peak|Scharte hinter dem Pik Kirow": {
+   "lat": 38.963,
+   "lon": 71.976,
+   "z": 5734
+  },
+  "Ismoil Somoni Peak|Grat zwischen Garmo und Plateau": {
+   "lat": 38.877,
+   "lon": 72.0145,
+   "z": 5765
+  },
+  "Ismoil Somoni Peak|Lager Moskwin-Wiese": {
+   "lat": 39.0162,
+   "lon": 71.9866,
+   "z": 4352
+  },
+  "Ismoil Somoni Peak|Firnplateau Mitte": {
+   "lat": 38.957,
+   "lon": 71.987,
+   "z": 5772
+  },
+  "Ismoil Somoni Peak|Pik Duschanbe": {
+   "lat": 38.946388,
+   "lon": 72.001054,
+   "z": 6950
+  },
+  "Ismoil Somoni Peak|Sattel hinter dem Pik Duschanbe": {
+   "lat": 38.946246,
+   "lon": 72.00256,
+   "z": 6891
+  },
+  "Ismoil Somoni Peak|Pik Chochlow": {
+   "lat": 38.963934,
+   "lon": 72.021315,
+   "z": 6508
+  },
+  "Ismoil Somoni Peak|Prawda-Plateau": {
+   "lat": 38.918,
+   "lon": 72.031,
+   "z": 5980
+  },
+  "Ismoil Somoni Peak|Südostschulter": {
+   "lat": 38.930449,
+   "lon": 72.025947,
+   "z": 6567
+  },
+  "Ismoil Somoni Peak|Ostgratturm 7000": {
+   "lat": 38.937469,
+   "lon": 72.018617,
+   "z": 6993
+  },
+  "Ismoil Somoni Peak|Lager am Beljajew-Gletscher": {
+   "lat": 38.908,
+   "lon": 71.99,
+   "z": 4645
+  },
+  "Ismoil Somoni Peak|Lager am Biwatschny-Gletscher": {
+   "lat": 38.88,
+   "lon": 72.09,
+   "z": 4388
+  },
+  "Ismoil Somoni Peak|Lager am Ordschonikidse-Gletscher": {
+   "lat": 38.953,
+   "lon": 72.065,
+   "z": 4815
+  },
+  "Ismoil Somoni Peak|Fortambek-Gletscher": {
+   "lat": 38.968,
+   "lon": 71.9,
+   "z": 3965
+  },
+  "Ismoil Somoni Peak|Walter-Gletscher unter der Rippe": {
+   "lat": 38.984,
+   "lon": 71.9945,
+   "z": 4704
+  },
+  "Ismoil Somoni Peak|Buckel Kamel auf der Borodkin-Rippe": {
+   "lat": 38.978433,
+   "lon": 71.986082,
+   "z": 5427
+  },
+  "Ismoil Somoni Peak|Plateaurand Nord": {
+   "lat": 38.9685,
+   "lon": 71.986,
+   "z": 5779
+  },
+  "Ismoil Somoni Peak|Fuß der Burewestnik-Rippe": {
+   "lat": 38.956342,
+   "lon": 71.889293,
+   "z": 4443
+  },
+  "Ismoil Somoni Peak|Kamel 5200": {
+   "lat": 38.949068,
+   "lon": 71.893534,
+   "z": 5194
+  },
+  "Ismoil Somoni Peak|Plateaurand West": {
+   "lat": 38.944,
+   "lon": 71.9,
+   "z": 5696
+  },
+  "Ismoil Somoni Peak|Plateau unter dem 6900er": {
+   "lat": 38.9535,
+   "lon": 71.9925,
+   "z": 6100
+  },
+  "Ismoil Somoni Peak|Bergschrund unter dem Eiscouloir": {
+   "lat": 38.926875,
+   "lon": 72.009488,
+   "z": 4992
+  },
+  "Ismoil Somoni Peak|Waliew: Ende der Felsrinne 5300": {
+   "lat": 38.928551,
+   "lon": 72.011609,
+   "z": 5294
+  },
+  "Ismoil Somoni Peak|Waliew: Platten 6000": {
+   "lat": 38.933211,
+   "lon": 72.014182,
+   "z": 5994
+  },
+  "Ismoil Somoni Peak|Waliew: Quarzband": {
+   "lat": 38.936318,
+   "lon": 72.015897,
+   "z": 6693
+  },
+  "Ismoil Somoni Peak|Waliew: Kopf der Bastion": {
+   "lat": 38.939384,
+   "lon": 72.015999,
+   "z": 7097
+  },
+  "Ismoil Somoni Peak|Einstieg zum Ostgrat": {
+   "lat": 38.936428,
+   "lon": 72.073567,
+   "z": 5055
+  },
+  "Ismoil Somoni Peak|Ostgrat: erste Türme": {
+   "lat": 38.937773,
+   "lon": 72.058977,
+   "z": 5595
+  },
+  "Ismoil Somoni Peak|Ostgrat: Gendarmen": {
+   "lat": 38.938812,
+   "lon": 72.053743,
+   "z": 5943
+  },
+  "Ismoil Somoni Peak|Ostgrat: oberes Lager 1933": {
+   "lat": 38.9385,
+   "lon": 72.024,
+   "z": 6708
+  },
+  "Ismoil Somoni Peak|Mulde unter dem Hängegletscher": {
+   "lat": 38.922557,
+   "lon": 72.013245,
+   "z": 5143
+  },
+  "Ismoil Somoni Peak|Breite Rinne": {
+   "lat": 38.92172,
+   "lon": 72.019277,
+   "z": 5692
+  },
+  "Ismoil Somoni Peak|Sporn zum Pik Kuibyschew": {
+   "lat": 38.937841,
+   "lon": 71.977075,
+   "z": 5456
+  },
+  "Ismoil Somoni Peak|Pik Kuibyschew": {
+   "lat": 38.945454,
+   "lon": 71.975368,
+   "z": 6189
+  },
+  "Ismoil Somoni Peak|Plateau Südrand": {
+   "lat": 38.951,
+   "lon": 71.983,
+   "z": 5825
+  },
+  "Ismoil Somoni Peak|Fuß des Kusmin-Sporns": {
+   "lat": 38.923632,
+   "lon": 71.99198,
+   "z": 4855
+  },
+  "Ismoil Somoni Peak|Kusmin-Sporn Mitte": {
+   "lat": 38.935621,
+   "lon": 71.995741,
+   "z": 5692
+  },
+  "Ismoil Somoni Peak|Kusmin-Sporn Kopf": {
+   "lat": 38.943608,
+   "lon": 71.998056,
+   "z": 6592
+  },
+  "Ismoil Somoni Peak|Südlicher Zufluss des Biwatschny": {
+   "lat": 38.896,
+   "lon": 72.06,
+   "z": 5157
+  },
+  "Ismoil Somoni Peak|Fuß zum Prawda-Plateau": {
+   "lat": 38.903336,
+   "lon": 72.050945,
+   "z": 5507
+  },
+  "Ismoil Somoni Peak|Myslowski: Wandfuß": {
+   "lat": 38.930666,
+   "lon": 72.002755,
+   "z": 4993
+  },
+  "Ismoil Somoni Peak|Myslowski: Wandmitte": {
+   "lat": 38.937741,
+   "lon": 72.004648,
+   "z": 5893
+  },
+  "Ismoil Somoni Peak|Myslowski: Ausstieg": {
+   "lat": 38.943138,
+   "lon": 72.004306,
+   "z": 6645
+  },
+  "Ismoil Somoni Peak|Walter-Gletscher am Nordsporn": {
+   "lat": 38.9805,
+   "lon": 72.017,
+   "z": 4662
+  },
+  "Ismoil Somoni Peak|Bessubkin-Sporn unten": {
+   "lat": 38.974689,
+   "lon": 72.019133,
+   "z": 5394
+  },
+  "Ismoil Somoni Peak|Bessubkin-Sporn oben": {
+   "lat": 38.96798,
+   "lon": 72.02103,
+   "z": 6194
+  },
+  "Ismoil Somoni Peak|Borissjonok: Einstieg": {
+   "lat": 38.949623,
+   "lon": 72.053757,
+   "z": 5104
+  },
+  "Ismoil Somoni Peak|Borissjonok: Biwak 5800": {
+   "lat": 38.947331,
+   "lon": 72.045084,
+   "z": 5808
+  },
+  "Ismoil Somoni Peak|Borissjonok: Biwak 6500": {
+   "lat": 38.944638,
+   "lon": 72.034813,
+   "z": 6508
+  },
+  "Ismoil Somoni Peak|Borissjonok: Biwak 6900": {
+   "lat": 38.944,
+   "lon": 72.0258,
+   "z": 6894
+  },
+  "Ismoil Somoni Peak|Borissjonok: Firngrat 7300": {
+   "lat": 38.9437,
+   "lon": 72.019,
+   "z": 7299
+  },
+  "Ismoil Somoni Peak|Kustowski: unter der Wand": {
+   "lat": 38.928828,
+   "lon": 72.008368,
+   "z": 5045
+  },
+  "Ismoil Somoni Peak|Kustowski: Dreieckspitze": {
+   "lat": 38.934294,
+   "lon": 72.014252,
+   "z": 6092
+  },
+  "Ismoil Somoni Peak|Kustowski: Biwak 6650": {
+   "lat": 38.93754,
+   "lon": 72.014346,
+   "z": 6647
+  },
+  "Ismoil Somoni Peak|Kustowski: letztes Zelt": {
+   "lat": 38.940608,
+   "lon": 72.014563,
+   "z": 7193
+  },
+  "Ismoil Somoni Peak|Kustowski: Vorbau 7300": {
+   "lat": 38.941337,
+   "lon": 72.014879,
+   "z": 7293
+  },
+  "Ismoil Somoni Peak|Nepomnjaschtschi: Sturmlager": {
+   "lat": 38.930269,
+   "lon": 72.004847,
+   "z": 4992
+  },
+  "Ismoil Somoni Peak|Schneefeld Flugzeug": {
+   "lat": 38.936495,
+   "lon": 72.008738,
+   "z": 5843
+  },
+  "Ismoil Somoni Peak|Schneefeld Vogel": {
+   "lat": 38.937494,
+   "lon": 72.009042,
+   "z": 5994
+  },
+  "Ismoil Somoni Peak|Nepomnjaschtschi: Dach": {
+   "lat": 38.940813,
+   "lon": 72.012017,
+   "z": 6995
+  },
+  "Ismoil Somoni Peak|Ende der Wand 7150": {
+   "lat": 38.941281,
+   "lon": 72.012689,
+   "z": 7142
+  },
+  "Ismoil Somoni Peak|Fuß der Russland-Rippe": {
+   "lat": 38.901734,
+   "lon": 71.99521,
+   "z": 5005
+  },
+  "Ismoil Somoni Peak|Russland-Rippe": {
+   "lat": 38.896264,
+   "lon": 72.013771,
+   "z": 5895
+  },
+  "Ismoil Somoni Peak|Pik Russland": {
+   "lat": 38.896325,
+   "lon": 72.030254,
+   "z": 6875
+  },
+  "Ismoil Somoni Peak|Armee 1965: unterer Teil": {
+   "lat": 38.9172,
+   "lon": 72.011,
+   "z": 5162
+  },
+  "Ismoil Somoni Peak|SO-Grat unten": {
+   "lat": 38.927017,
+   "lon": 72.061152,
+   "z": 5292
+  },
+  "Ismoil Somoni Peak|SO-Grat Mitte": {
+   "lat": 38.930518,
+   "lon": 72.05351,
+   "z": 5998
+  },
+  "Ismoil Somoni Peak|SO-Grat oben": {
+   "lat": 38.9305,
+   "lon": 72.04,
+   "z": 6498
+  },
+  "Ismoil Somoni Peak|Budanow: Sporn Fuß": {
+   "lat": 38.9315,
+   "lon": 72.072,
+   "z": 4996
+  },
+  "Ismoil Somoni Peak|Budanow: Sporn Kopf": {
+   "lat": 38.933851,
+   "lon": 72.057063,
+   "z": 5592
+  },
+  "Ismoil Somoni Peak|Onischtschenko: Sporn Fuß": {
+   "lat": 38.930673,
+   "lon": 71.999525,
+   "z": 4993
+  },
+  "Ismoil Somoni Peak|Onischtschenko: Sporn Mitte": {
+   "lat": 38.937806,
+   "lon": 72.000147,
+   "z": 5894
+  },
+  "Ismoil Somoni Peak|Onischtschenko: Sporn Kopf": {
+   "lat": 38.943676,
+   "lon": 72.000707,
+   "z": 6596
+  },
+  "Ismoil Somoni Peak|Woronin: Sporn Fuß": {
+   "lat": 38.944929,
+   "lon": 72.060527,
+   "z": 5003
+  },
+  "Ismoil Somoni Peak|Woronin: Sporn Kopf": {
+   "lat": 38.942179,
+   "lon": 72.047951,
+   "z": 6001
+  },
+  "Ismoil Somoni Peak|Lager am Garmo-Gletscher": {
+   "lat": 38.86,
+   "lon": 71.9745,
+   "z": 4037
+  },
+  "Ismoil Somoni Peak|Pik Leningrad": {
+   "lat": 38.931837,
+   "lon": 71.906166,
+   "z": 6472
+  },
+  "Ismoil Somoni Peak|Fuß am Garmo-Gletscher": {
+   "lat": 38.812,
+   "lon": 72.013,
+   "z": 4376
+  },
+  "Ismoil Somoni Peak|Pik Garmo (Gratbeginn)": {
+   "lat": 38.811068,
+   "lon": 72.071799,
+   "z": 6595
+  },
+  "Ismoil Somoni Peak|Fortambek oberer Arm": {
+   "lat": 38.987,
+   "lon": 71.97,
+   "z": 4661
+  },
+  "Ismoil Somoni Peak|Getman: Nordrippe": {
+   "lat": 38.978135,
+   "lon": 71.974553,
+   "z": 5405
+  },
+  "Ismoil Somoni Peak|Kirow-Sporn": {
+   "lat": 38.978822,
+   "lon": 71.96633,
+   "z": 5192
+  },
+  "Ismoil Somoni Peak|Pik Kirow": {
+   "lat": 38.968209,
+   "lon": 71.963552,
+   "z": 6372
+  },
+  "Ismoil Somoni Peak|Pik Kalinin": {
+   "lat": 39.010478,
+   "lon": 72.109544,
+   "z": 6509
+  },
+  "Ismoil Somoni Peak|Fortambek West": {
+   "lat": 38.964,
+   "lon": 71.865,
+   "z": 4144
+  },
+  "Ismoil Somoni Peak|Pik Moskau": {
+   "lat": 38.948729,
+   "lon": 71.834021,
+   "z": 6785
+  },
+  "Ismoil Somoni Peak|Tschorny: Sporn Fuß": {
+   "lat": 38.977784,
+   "lon": 72.002845,
+   "z": 4892
+  },
+  "Ismoil Somoni Peak|Tschorny: Sporn Mitte": {
+   "lat": 38.970221,
+   "lon": 72.006511,
+   "z": 5792
+  },
+  "Ismoil Somoni Peak|Pelechow: Einstieg": {
+   "lat": 38.930434,
+   "lon": 72.004264,
+   "z": 4994
+  },
+  "Ismoil Somoni Peak|Pelechow: Wandmitte": {
+   "lat": 38.935567,
+   "lon": 72.011199,
+   "z": 5896
+  },
+  "Ismoil Somoni Peak|Pelechow: Umkehr 6900": {
+   "lat": 38.939658,
+   "lon": 72.012642,
+   "z": 6898
+  },
+  "Ismoil Somoni Peak|Tschunowkin: Wandfuß": {
+   "lat": 38.953013,
+   "lon": 72.048886,
+   "z": 5106
+  },
+  "Ismoil Somoni Peak|Tschunowkin: Wandmitte": {
+   "lat": 38.94933,
+   "lon": 72.035079,
+   "z": 6106
+  },
+  "Ismoil Somoni Peak|Tschunowkin: Ausstieg": {
+   "lat": 38.9475,
+   "lon": 72.0255,
+   "z": 6904
+  },
+  "Ismoil Somoni Peak|Putinzew: Wandfuß": {
+   "lat": 38.956392,
+   "lon": 72.043554,
+   "z": 5106
+  },
+  "Ismoil Somoni Peak|Putinzew: Wandmitte": {
+   "lat": 38.954078,
+   "lon": 72.030497,
+   "z": 6194
+  },
+  "Ismoil Somoni Peak|Putinzew: Ausstieg": {
+   "lat": 38.950601,
+   "lon": 72.024873,
+   "z": 7005
+  },
+  "Ismoil Somoni Peak|Neworotin: Wandfuß": {
+   "lat": 38.9362,
+   "lon": 71.9886,
+   "z": 5047
+  },
+  "Ismoil Somoni Peak|Neworotin: Wandmitte": {
+   "lat": 38.941762,
+   "lon": 71.992828,
+   "z": 5897
+  },
+  "Ismoil Somoni Peak|Neworotin: Schulter": {
+   "lat": 38.946446,
+   "lon": 71.996322,
+   "z": 6643
+  },
+  "Ismoil Somoni Peak|Solonnikow: Wandfuß": {
+   "lat": 38.929516,
+   "lon": 72.007071,
+   "z": 5046
+  },
+  "Ismoil Somoni Peak|Solonnikow: Dreieck": {
+   "lat": 38.933542,
+   "lon": 72.013014,
+   "z": 5893
+  },
+  "Ismoil Somoni Peak|Solonnikow: Bastion": {
+   "lat": 38.939124,
+   "lon": 72.012895,
+   "z": 6794
+  },
+  "Ismoil Somoni Peak|Solonnikow: Kopf der Bastion": {
+   "lat": 38.940861,
+   "lon": 72.013861,
+   "z": 7197
+  },
+  "Ismoil Somoni Peak|Lunjakow: am Stalin-Gletscher": {
+   "lat": 38.908048,
+   "lon": 72.052019,
+   "z": 5507
+  },
+  "Ismoil Somoni Peak|Lunjakow: Sporn": {
+   "lat": 38.912521,
+   "lon": 72.043646,
+   "z": 5892
+  },
+  "Ismoil Somoni Peak|Tschotschia: Wandfuß": {
+   "lat": 38.978218,
+   "lon": 71.998672,
+   "z": 4905
+  },
+  "Ismoil Somoni Peak|Tschotschia: Wand": {
+   "lat": 38.969225,
+   "lon": 71.999282,
+   "z": 5858
+  },
+  "Ismoil Somoni Peak|Tschotschia: Nordgrat": {
+   "lat": 38.958795,
+   "lon": 72.021184,
+   "z": 6596
+  },
+  "Ismoil Somoni Peak|Plateauaufstieg Nordwest": {
+   "lat": 38.9745,
+   "lon": 71.99075,
+   "z": 5707
+  },
+  "Ismoil Somoni Peak|Plateau unter dem Chochlow": {
+   "lat": 38.9625,
+   "lon": 72.005,
+   "z": 5908
+  },
+  "Ismoil Somoni Peak|Unbekannter Einstieg Nordseite": {
+   "lat": 38.98766,
+   "lon": 71.987538,
+   "z": 4706
+  },
+  "Mount Garmo|Lager III am Wawilow-Gletscher": {
+   "lat": 38.816,
+   "lon": 72.008,
+   "z": 4336
+  },
+  "Mount Garmo|Oberes Gletscherbecken unter Garmo": {
+   "lat": 38.808,
+   "lon": 72.04,
+   "z": 4703
+  },
+  "Mount Garmo|Ausstieg auf den Westgrat": {
+   "lat": 38.804564,
+   "lon": 72.056752,
+   "z": 5954
+  },
+  "Mount Garmo|Gratlager 6200": {
+   "lat": 38.807736,
+   "lon": 72.064681,
+   "z": 6205
+  },
+  "Mount Garmo|Eisbruch des Wawilow-Gletschers": {
+   "lat": 38.811,
+   "lon": 72.023,
+   "z": 4471
+  },
+  "Mount Garmo|Lager im Westast des RGO-Gletschers": {
+   "lat": 38.779,
+   "lon": 72.057,
+   "z": 4703
+  },
+  "Mount Garmo|Südgrat: Aufstieg zum Kamm": {
+   "lat": 38.7925,
+   "lon": 72.048,
+   "z": 5752
+  },
+  "Mount Garmo|Südgrat: Schulter 5800": {
+   "lat": 38.798557,
+   "lon": 72.050782,
+   "z": 5808
+  },
+  "Mount Garmo|Südgrat: Punkt 6150": {
+   "lat": 38.80506,
+   "lon": 72.058574,
+   "z": 6104
+  },
+  "Mount Garmo|Dreieck: Fuß": {
+   "lat": 38.811656,
+   "lon": 72.059339,
+   "z": 5549
+  },
+  "Mount Garmo|Dreieck: Spitze": {
+   "lat": 38.8125,
+   "lon": 72.067,
+   "z": 6249
+  },
+  "Mount Garmo|Sattel 5700 zur Spitze 6045": {
+   "lat": 38.8202,
+   "lon": 72.0959,
+   "z": 5813
+  },
+  "Mount Garmo|Erstes Polster": {
+   "lat": 38.816201,
+   "lon": 72.086098,
+   "z": 6045
+  },
+  "Mount Garmo|Zweites Polster an der Randkluft": {
+   "lat": 38.81347,
+   "lon": 72.081373,
+   "z": 6376
+  },
+  "Peak Ozodi|Lager Moskwin-Wiese": {
+   "lat": 39.0162,
+   "lon": 71.9866,
+   "z": 4352
+  },
+  "Peak Ozodi|Lager 5100 auf der Moräne": {
+   "lat": 39.0385,
+   "lon": 71.9892,
+   "z": 5115
+  },
+  "Peak Ozodi|Lager 5300": {
+   "lat": 39.0405,
+   "lon": 71.9935,
+   "z": 5290
+  },
+  "Peak Ozodi|Lager 5900 bei den Felsen": {
+   "lat": 39.042564,
+   "lon": 72.003111,
+   "z": 5900
+  },
+  "Peak Ozodi|Südgrat-Sattel 6100": {
+   "lat": 39.0412,
+   "lon": 72.0048,
+   "z": 6013
+  },
+  "Peak Ozodi|Lager 6400": {
+   "lat": 39.0462,
+   "lon": 72.0082,
+   "z": 6292
+  },
+  "Peak Ozodi|Fortambek-Gletscher unter dem Nordwestgrat": {
+   "lat": 39.049,
+   "lon": 71.936,
+   "z": 3770
+  },
+  "Peak Ozodi|Lager am Muschketow-Gletscher": {
+   "lat": 39.102,
+   "lon": 72.033,
+   "z": 3823
+  },
+  "Peak Ozodi|Vorgipfel 7000": {
+   "lat": 39.052467,
+   "lon": 72.016903,
+   "z": 6907
+  },
+  "Peak Ozodi|Grathöcker 6550": {
+   "lat": 39.047909,
+   "lon": 72.021832,
+   "z": 6555
+  },
+  "Peak Ozodi|Fuß des Nordwestgrats": {
+   "lat": 39.053923,
+   "lon": 71.947865,
+   "z": 4805
+  },
+  "Peak Ozodi|NW-Grat 5900": {
+   "lat": 39.057545,
+   "lon": 71.969316,
+   "z": 5907
+  },
+  "Peak Ozodi|NW-Grat Schulter 6400": {
+   "lat": 39.065843,
+   "lon": 71.994037,
+   "z": 6398
+  },
+  "Peak Ozodi|NW-Grat Vorgipfel 6800": {
+   "lat": 39.060167,
+   "lon": 72.008028,
+   "z": 6812
+  },
+  "Peak Ozodi|Nordostpfeiler Fuß": {
+   "lat": 39.092395,
+   "lon": 72.031751,
+   "z": 4508
+  },
+  "Peak Ozodi|Nordostpfeiler Mitte": {
+   "lat": 39.07422,
+   "lon": 72.018529,
+   "z": 5507
+  },
+  "Peak Ozodi|Nordostgrat oben": {
+   "lat": 39.063907,
+   "lon": 72.009835,
+   "z": 6508
+  },
+  "Peak Ozodi|Südsporn Fuß": {
+   "lat": 39.028928,
+   "lon": 72.01235,
+   "z": 5003
+  },
+  "Peak Ozodi|Südsporn Mitte": {
+   "lat": 39.038206,
+   "lon": 72.012305,
+   "z": 5895
+  },
+  "Peak Ozodi|Östlicher Vorgipfel": {
+   "lat": 39.047,
+   "lon": 72.0145,
+   "z": 6507
+  },
+  "Peak Ozodi|Lager 5075 an der Moräne": {
+   "lat": 39.0385,
+   "lon": 71.9892,
+   "z": 5115
+  },
+  "Peak Ozodi|Dobrowolski: Sporn Fuß": {
+   "lat": 39.044189,
+   "lon": 71.996226,
+   "z": 5492
+  },
+  "Peak Ozodi|Dobrowolski: Sporn oben": {
+   "lat": 39.046571,
+   "lon": 72.00479,
+   "z": 6196
+  },
+  "Peak Ozodi|Südgrat 6600": {
+   "lat": 39.0493,
+   "lon": 72.0102,
+   "z": 6609
+  },
+  "Peak Ozodi|Ostgrat: Lager 4900": {
+   "lat": 39.023908,
+   "lon": 72.016834,
+   "z": 4902
+  },
+  "Peak Ozodi|Ostgrat: Lager 6100": {
+   "lat": 39.0435,
+   "lon": 72.022,
+   "z": 6047
+  },
+  "Peak Ozodi|Ostgrat: Lager 6350": {
+   "lat": 39.046319,
+   "lon": 72.023054,
+   "z": 6305
+  },
+  "Peak Ozodi|Westkessel über dem Eisbruch": {
+   "lat": 39.0445,
+   "lon": 71.9815,
+   "z": 4623
+  },
+  "Peak Ozodi|Chazkewitsch: Wandfuß": {
+   "lat": 39.060195,
+   "lon": 71.995085,
+   "z": 5645
+  },
+  "Peak Ozodi|Chazkewitsch: Wandmitte": {
+   "lat": 39.060805,
+   "lon": 72.001299,
+   "z": 6197
+  },
+  "Peak Ozodi|Chazkewitsch: Wandende 6700": {
+   "lat": 39.061968,
+   "lon": 72.004485,
+   "z": 6705
+  },
+  "Peak Ozodi|Putinzew: Pfeilerfuß": {
+   "lat": 39.05652,
+   "lon": 71.995819,
+   "z": 5543
+  },
+  "Peak Ozodi|Putinzew: Pfeilermitte": {
+   "lat": 39.056849,
+   "lon": 72.001582,
+   "z": 6092
+  },
+  "Peak Ozodi|Putinzew: Pfeilerkopf": {
+   "lat": 39.056605,
+   "lon": 72.006099,
+   "z": 6694
+  },
+  "Peak Ozodi|Troschtschinenko: Lager 5500 auf der Felsinsel": {
+   "lat": 39.05404,
+   "lon": 71.99396,
+   "z": 5494
+  },
+  "Peak Ozodi|Troschtschinenko: Lager 6100": {
+   "lat": 39.05417,
+   "lon": 72.002504,
+   "z": 6093
+  },
+  "Peak Ozodi|Troschtschinenko: Lager 6650": {
+   "lat": 39.055183,
+   "lon": 72.006852,
+   "z": 6645
+  },
+  "Peak Ozodi|Markelow: Gratfuß": {
+   "lat": 39.023811,
+   "lon": 71.985079,
+   "z": 4507
+  },
+  "Peak Ozodi|Kontrollsteinmann 5100": {
+   "lat": 39.031009,
+   "lon": 71.991703,
+   "z": 5105
+  },
+  "Peak Ozodi|Markelow: Felsturm": {
+   "lat": 39.0345,
+   "lon": 71.9975,
+   "z": 5612
+  },
+  "Peak Ozodi|Petrow: Biwak am Wandfuß 5400": {
+   "lat": 39.050828,
+   "lon": 71.99167,
+   "z": 5457
+  },
+  "Peak Ozodi|Petrow: Grotte 5800": {
+   "lat": 39.0508,
+   "lon": 71.9985,
+   "z": 5814
+  },
+  "Peak Ozodi|Petrow: Wandbiwak 6260": {
+   "lat": 39.051056,
+   "lon": 72.004023,
+   "z": 6261
+  },
+  "Peak Ozodi|Südgrat-Mulde 6400": {
+   "lat": 39.048655,
+   "lon": 72.008745,
+   "z": 6445
+  },
+  "Peak Ozodi|Tschotschia: Biwak 5600": {
+   "lat": 39.0448,
+   "lon": 71.9987,
+   "z": 5591
+  },
+  "Peak Ozodi|Tschotschia: Wandbeginn 6150": {
+   "lat": 39.048278,
+   "lon": 72.004602,
+   "z": 6142
+  },
+  "Peak Ozodi|Dangadse: Wandfuß": {
+   "lat": 39.034027,
+   "lon": 72.021491,
+   "z": 5556
+  },
+  "Peak Ozodi|Dangadse: Wandmitte": {
+   "lat": 39.043443,
+   "lon": 72.019824,
+   "z": 5996
+  },
+  "Peak Ozodi|Dangadse: Dreieck 6435": {
+   "lat": 39.047031,
+   "lon": 72.019211,
+   "z": 6428
+  },
+  "Peak Ozodi|Lager 4500 auf dem oberen Plateau": {
+   "lat": 39.076,
+   "lon": 72.036,
+   "z": 4723
+  },
+  "Peak Ozodi|Lager 5000 im Eisbruch": {
+   "lat": 39.0635,
+   "lon": 72.031,
+   "z": 5002
+  },
+  "Peak Ozodi|Dreieck 5500": {
+   "lat": 39.06053,
+   "lon": 72.025692,
+   "z": 5506
+  },
+  "Peak Ozodi|Ostwand oben 6400": {
+   "lat": 39.058202,
+   "lon": 72.019204,
+   "z": 6404
+  },
+  "Peak Ozodi|Seliwanow: Hangfuß": {
+   "lat": 39.032383,
+   "lon": 72.020636,
+   "z": 5445
+  },
+  "Peak Ozodi|Seliwanow: Biwak 5800": {
+   "lat": 39.040562,
+   "lon": 72.016365,
+   "z": 5795
+  },
+  "Peak Ozodi|Black Ice: Bastion Fuß": {
+   "lat": 39.030438,
+   "lon": 71.983526,
+   "z": 4704
+  },
+  "Peak Ozodi|Black Ice: Kopf der Bastion": {
+   "lat": 39.036213,
+   "lon": 71.99437,
+   "z": 5453
+  },
+  "Peak Ozodi|Olcha: Lager 5030": {
+   "lat": 39.030096,
+   "lon": 72.00872,
+   "z": 5022
+  },
+  "Peak Ozodi|Olcha: Lager 5400": {
+   "lat": 39.034631,
+   "lon": 72.009915,
+   "z": 5447
+  },
+  "Peak Ozodi|Olcha: oberstes Lager 6450": {
+   "lat": 39.048174,
+   "lon": 72.011076,
+   "z": 6446
+  },
+  "Peak Ozodi|Lager im Aju-Dschilga-Tal": {
+   "lat": 39.0206,
+   "lon": 72.088,
+   "z": 4573
+  },
+  "Peak Ozodi|Pik Tschetyrech": {
+   "lat": 39.022696,
+   "lon": 72.057768,
+   "z": 6230
+  },
+  "Peak Ozodi|Scharte vor dem Korschenewskaja-Kamm": {
+   "lat": 39.038,
+   "lon": 72.0441,
+   "z": 5696
+  },
+  "Peak Ozodi|Nordgrat des Pik 6200": {
+   "lat": 39.078499,
+   "lon": 71.988761,
+   "z": 5704
+  },
+  "Peak Ozodi|Pik 6200": {
+   "lat": 39.069943,
+   "lon": 71.995827,
+   "z": 6308
+  },
+  "Peak Ozodi|Pik Babuschkina (Lage unsicher)": {
+   "lat": 39.046872,
+   "lon": 72.037703,
+   "z": 6098
+  },
+  "Peak Ozodi|Ostgrat Ansatz": {
+   "lat": 39.048256,
+   "lon": 72.024821,
+   "z": 6293
+  },
+  "Peak Ozodi|Popenko: Wandfuß": {
+   "lat": 39.037226,
+   "lon": 72.030366,
+   "z": 5606
+  },
+  "Peak Ozodi|Popenko: Wandmitte": {
+   "lat": 39.044438,
+   "lon": 72.023479,
+   "z": 6106
+  },
+  "Peak Ozodi|Popenko: Ausstieg": {
+   "lat": 39.048242,
+   "lon": 72.020778,
+   "z": 6606
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_ISMOIL_SOMONI_PEAK_BORODKIN_RIB_PAMIR_FIRN_PLATEAU_ROUTE": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Walter-Gletscher unter der Rippe",
+     38.984,
+     71.9945,
+     4704
+    ],
+    [
+     "Buckel Kamel auf der Borodkin-Rippe",
+     38.978433,
+     71.986082,
+     5427
+    ],
+    [
+     "Borodkin-Rippe 5800",
+     38.975107,
+     71.982877,
+     5838
+    ],
+    [
+     "Brust der Borodkin-Rippe",
+     38.972456,
+     71.981373,
+     6120
+    ],
+    [
+     "Plateaurand Nord",
+     38.9685,
+     71.986,
+     5779
+    ],
+    [
+     "Firnplateau Mitte",
+     38.957,
+     71.987,
+     5772
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4704,
+    5427,
+    5779,
+    5772,
+    6950,
+    6891
+   ]
+  },
+  "ROUTE_ISMOIL_SOMONI_PEAK_BUREVESTNIK_ROUTE": {
+   "punkte": [
+    [
+     "Fortambek-Gletscher",
+     38.968,
+     71.9,
+     3965
+    ],
+    [
+     "Fuß der Burewestnik-Rippe",
+     38.956342,
+     71.889293,
+     4443
+    ],
+    [
+     "Kamel 5200",
+     38.949068,
+     71.893534,
+     5194
+    ],
+    [
+     "Plateaurand West",
+     38.944,
+     71.9,
+     5696
+    ],
+    [
+     "Firnplateau West",
+     38.948,
+     71.93,
+     5631
+    ],
+    [
+     "Firnplateau unter dem Pik Kuibyschew",
+     38.954,
+     71.97,
+     5655
+    ],
+    [
+     "Plateau unter dem 6900er",
+     38.9535,
+     71.9925,
+     6100
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4443,
+    5194,
+    5696,
+    6100,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDSPORN_BESSUBKIN_1971": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Walter-Gletscher Mitte",
+     38.987,
+     71.999,
+     4549
+    ],
+    [
+     "Walter-Gletscher am Nordsporn",
+     38.9805,
+     72.017,
+     4662
+    ],
+    [
+     "Bessubkin-Sporn unten",
+     38.974689,
+     72.019133,
+     5394
+    ],
+    [
+     "Bessubkin-Sporn oben",
+     38.96798,
+     72.02103,
+     6194
+    ],
+    [
+     "Pik Chochlow",
+     38.963934,
+     72.021315,
+     6508
+    ],
+    [
+     "Sattel hinter dem Pik Chochlow",
+     38.962674,
+     72.021368,
+     6478
+    ],
+    [
+     "Nordgrat 6850",
+     38.954,
+     72.023924,
+     6984
+    ],
+    [
+     "Nordgrat 7000",
+     38.950902,
+     72.022553,
+     7188
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4662,
+    5394,
+    6194,
+    6508,
+    6478
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDWESTSPORN_TSCHORNY_1976": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Tschorny: Sporn Fuß",
+     38.977784,
+     72.002845,
+     4892
+    ],
+    [
+     "Tschorny: Sporn Mitte",
+     38.970221,
+     72.006511,
+     5792
+    ],
+    [
+     "Rücken zum Pik Chochlow",
+     38.9665,
+     72.0145,
+     6140
+    ],
+    [
+     "Pik Chochlow",
+     38.963934,
+     72.021315,
+     6508
+    ],
+    [
+     "Sattel hinter dem Pik Chochlow",
+     38.962674,
+     72.021368,
+     6478
+    ],
+    [
+     "Nordgrat 6850",
+     38.954,
+     72.023924,
+     6984
+    ],
+    [
+     "Nordgrat 7000",
+     38.950902,
+     72.022553,
+     7188
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4892,
+    5792,
+    6508,
+    6478
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDSPORN_KIROW_1973": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Walter-Gletscher, Westbecken",
+     38.988,
+     71.972,
+     4633
+    ],
+    [
+     "Kirow-Sporn",
+     38.978822,
+     71.96633,
+     5192
+    ],
+    [
+     "Pik Kirow",
+     38.968209,
+     71.963552,
+     6372
+    ],
+    [
+     "Firnplateau unter dem Pik Kirow",
+     38.963,
+     71.976,
+     5734
+    ],
+    [
+     "Firnplateau Mitte",
+     38.957,
+     71.987,
+     5772
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5192,
+    6372,
+    5734,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDFLANKE_GETMAN_1971": {
+   "punkte": [
+    [
+     "Fortambek oberer Arm",
+     38.987,
+     71.97,
+     4661
+    ],
+    [
+     "Fuß der Nordrippe",
+     38.9815,
+     71.9745,
+     5139
+    ],
+    [
+     "Getman: Nordrippe",
+     38.978135,
+     71.974553,
+     5405
+    ],
+    [
+     "Schulter westlich der Brust",
+     38.971871,
+     71.979667,
+     6139
+    ],
+    [
+     "Plateaurand unter der Brust",
+     38.9665,
+     71.983,
+     5766
+    ],
+    [
+     "Firnplateau Mitte",
+     38.957,
+     71.987,
+     5772
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5139,
+    5405,
+    5772,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDWESTWAND_TSCHOTSCHIA_1988": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Tschotschia: Wandfuß",
+     38.978218,
+     71.998672,
+     4905
+    ],
+    [
+     "Tschotschia: Wand",
+     38.969225,
+     71.999282,
+     5858
+    ],
+    [
+     "Firnkessel unter der Nordwestwand",
+     38.9605,
+     72.008,
+     5909
+    ],
+    [
+     "Tschotschia: Nordgrat",
+     38.958795,
+     72.021184,
+     6596
+    ],
+    [
+     "Nordgrat 6850",
+     38.954,
+     72.023924,
+     6984
+    ],
+    [
+     "Nordgrat 7000",
+     38.950902,
+     72.022553,
+     7188
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4905,
+    5858,
+    6596,
+    7188
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_TRAVERSE_CHOCHLOW_FEDOROW_1990": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Walter-Gletscher unter der Rippe",
+     38.984,
+     71.9945,
+     4704
+    ],
+    [
+     "Plateauaufstieg Nordwest",
+     38.9745,
+     71.99075,
+     5707
+    ],
+    [
+     "Plateau unter dem Chochlow",
+     38.9625,
+     72.005,
+     5908
+    ],
+    [
+     "Pik Chochlow",
+     38.963934,
+     72.021315,
+     6508
+    ],
+    [
+     "Sattel hinter dem Pik Chochlow",
+     38.962674,
+     72.021368,
+     6478
+    ],
+    [
+     "Nordgrat 6850",
+     38.954,
+     72.023924,
+     6984
+    ],
+    [
+     "Nordgrat 7000",
+     38.950902,
+     72.022553,
+     7188
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5707,
+    5908,
+    6508,
+    6478
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_BELICA_MAREK": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Unbekannter Einstieg Nordseite",
+     38.98766,
+     71.987538,
+     4706
+    ],
+    [
+     "Rippe in der Nordflanke",
+     38.979811,
+     71.980138,
+     5507
+    ],
+    [
+     "Brust der Borodkin-Rippe",
+     38.972456,
+     71.981373,
+     6120
+    ],
+    [
+     "Plateaurand Nord",
+     38.9685,
+     71.986,
+     5779
+    ],
+    [
+     "Firnplateau Mitte",
+     38.957,
+     71.987,
+     5772
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4706,
+    5772,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_TRAVERSE_MOSKAU_WANIN_1975": {
+   "punkte": [
+    [
+     "Fortambek West",
+     38.964,
+     71.865,
+     4144
+    ],
+    [
+     "Fuß des Nordostgrats",
+     38.9535,
+     71.86,
+     4510
+    ],
+    [
+     "Nordostgrat 5500",
+     38.9507,
+     71.8455,
+     5488
+    ],
+    [
+     "Pik Moskau",
+     38.948729,
+     71.834021,
+     6785
+    ],
+    [
+     "Grat südlich des Pik Moskau",
+     38.943517,
+     71.837829,
+     6022
+    ],
+    [
+     "Olimpijski-Pass",
+     38.93548,
+     71.853757,
+     5840
+    ],
+    [
+     "Pik Borodino",
+     38.933026,
+     71.856288,
+     5928
+    ],
+    [
+     "Borodino-Pass",
+     38.9341,
+     71.8633,
+     5694
+    ],
+    [
+     "Pik Abalakow",
+     38.930296,
+     71.882128,
+     6446
+    ],
+    [
+     "Pik Leningrad",
+     38.931837,
+     71.906166,
+     6472
+    ],
+    [
+     "Kamm östlich des Pik Leningrad",
+     38.939,
+     71.92,
+     5989
+    ],
+    [
+     "Pik Kroschka",
+     38.943266,
+     71.943276,
+     5812
+    ],
+    [
+     "Firnplateau Mitte",
+     38.957,
+     71.987,
+     5772
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    6785,
+    5812,
+    5772,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_TRAVERSE_LENINGRAD_EFIMOW_1970": {
+   "punkte": [
+    [
+     "Lager am Garmo-Gletscher",
+     38.86,
+     71.9745,
+     4037
+    ],
+    [
+     "Garmo-Gletscher 3950",
+     38.87,
+     71.957,
+     3949
+    ],
+    [
+     "Beljajew-Gletscher unten",
+     38.885,
+     71.95,
+     3941
+    ],
+    [
+     "Beljajew-Gletscher 4070",
+     38.9,
+     71.9385,
+     4076
+    ],
+    [
+     "Fuß des Pik Leningrad",
+     38.912499,
+     71.927762,
+     4455
+    ],
+    [
+     "Südgrat des Pik Leningrad 5400",
+     38.924096,
+     71.913192,
+     5399
+    ],
+    [
+     "Pik Leningrad",
+     38.931837,
+     71.906166,
+     6472
+    ],
+    [
+     "Kamm östlich des Pik Leningrad",
+     38.939,
+     71.92,
+     5989
+    ],
+    [
+     "Firnplateau Mitte",
+     38.957,
+     71.987,
+     5772
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    6472,
+    5772,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_KUIBYSCHEW_1957": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Becken unter dem Pik Kuibyschew",
+     38.929,
+     71.983,
+     4949
+    ],
+    [
+     "Sporn zum Pik Kuibyschew",
+     38.937841,
+     71.977075,
+     5455
+    ],
+    [
+     "Pik Kuibyschew",
+     38.945454,
+     71.975368,
+     6189
+    ],
+    [
+     "Plateau Südrand",
+     38.951,
+     71.983,
+     5825
+    ],
+    [
+     "Nordrippe des Pik Duschanbe",
+     38.9525,
+     71.9995,
+     6499
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5455,
+    6189,
+    5825,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWESTSPORN_1959": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Fuß des Kusmin-Sporns",
+     38.923632,
+     71.99198,
+     4855
+    ],
+    [
+     "Kusmin-Sporn Mitte",
+     38.935621,
+     71.995741,
+     5692
+    ],
+    [
+     "Kusmin-Sporn Kopf",
+     38.943608,
+     71.998056,
+     6592
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4855,
+    5692,
+    6592,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_WESTSCHULTER_NEWOROTIN_1979": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Becken unter der Westschulter",
+     38.929,
+     71.985,
+     4953
+    ],
+    [
+     "Neworotin: Wandfuß",
+     38.9362,
+     71.9886,
+     5047
+    ],
+    [
+     "Neworotin: Wandmitte",
+     38.941762,
+     71.992828,
+     5897
+    ],
+    [
+     "Neworotin: Schulter",
+     38.946446,
+     71.996322,
+     6643
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5047,
+    5897,
+    6643,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWESTWAND_ONISCHTSCHENKO_1970": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Onischtschenko: Sporn Fuß",
+     38.930673,
+     71.999525,
+     4993
+    ],
+    [
+     "Onischtschenko: Sporn Mitte",
+     38.937806,
+     72.000147,
+     5894
+    ],
+    [
+     "Onischtschenko: Sporn Kopf",
+     38.943676,
+     72.000707,
+     6596
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4993,
+    5894,
+    6596,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWESTWAND_MYSLOWSKI_1968": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Myslowski: Wandfuß",
+     38.930666,
+     72.002755,
+     4993
+    ],
+    [
+     "Myslowski: Wandmitte",
+     38.937741,
+     72.004648,
+     5893
+    ],
+    [
+     "Myslowski: Ausstieg",
+     38.943138,
+     72.004306,
+     6645
+    ],
+    [
+     "Pik Duschanbe",
+     38.946388,
+     72.001054,
+     6950
+    ],
+    [
+     "Sattel hinter dem Pik Duschanbe",
+     38.946246,
+     72.00256,
+     6891
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4993,
+    5893,
+    6645,
+    6950,
+    6891
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWESTWAND_NEPOMNJASCHTSCHI_1977": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Nepomnjaschtschi: Sturmlager",
+     38.930269,
+     72.004847,
+     4992
+    ],
+    [
+     "Schneefeld Flugzeug",
+     38.936495,
+     72.008738,
+     5843
+    ],
+    [
+     "Schneefeld Vogel",
+     38.937494,
+     72.009042,
+     5994
+    ],
+    [
+     "Nepomnjaschtschi: Dach",
+     38.940813,
+     72.012017,
+     6995
+    ],
+    [
+     "Ende der Wand 7150",
+     38.941281,
+     72.012689,
+     7142
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4992,
+    5843,
+    5994,
+    6995,
+    7142
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWESTWAND_DIAGONAL_PELECHOW_1977": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Pelechow: Einstieg",
+     38.930434,
+     72.004264,
+     4994
+    ],
+    [
+     "Pelechow: Wandmitte",
+     38.935567,
+     72.011199,
+     5896
+    ],
+    [
+     "Pelechow: Umkehr 6900",
+     38.939658,
+     72.012642,
+     6898
+    ]
+   ],
+   "enden": [
+    4994,
+    5896
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWESTWAND_SOLONNIKOW_1981": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Solonnikow: Wandfuß",
+     38.929516,
+     72.007071,
+     5046
+    ],
+    [
+     "Solonnikow: Dreieck",
+     38.933542,
+     72.013014,
+     5893
+    ],
+    [
+     "Solonnikow: Bastion",
+     38.939124,
+     72.012895,
+     6794
+    ],
+    [
+     "Solonnikow: Kopf der Bastion",
+     38.940861,
+     72.013861,
+     7197
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5046,
+    5893,
+    6794,
+    7197
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDWAND_KUSTOWSKI_1973": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Kustowski: unter der Wand",
+     38.928828,
+     72.008368,
+     5045
+    ],
+    [
+     "Kustowski: Dreieckspitze",
+     38.934294,
+     72.014252,
+     6092
+    ],
+    [
+     "Kustowski: Biwak 6650",
+     38.93754,
+     72.014346,
+     6647
+    ],
+    [
+     "Kustowski: letztes Zelt",
+     38.940608,
+     72.014563,
+     7194
+    ],
+    [
+     "Kustowski: Vorbau 7300",
+     38.941337,
+     72.014879,
+     7293
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5045,
+    6092,
+    6647,
+    7194,
+    7293
+   ]
+  },
+  "ROUTE_ISMOIL_SOMONI_PEAK_SOUTH_FACE_DIRECT_PROJECT": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Bergschrund unter dem Eiscouloir",
+     38.926875,
+     72.009488,
+     4992
+    ],
+    [
+     "Waliew: Ende der Felsrinne 5300",
+     38.928551,
+     72.011609,
+     5294
+    ],
+    [
+     "Waliew: Platten 6000",
+     38.933211,
+     72.014182,
+     5994
+    ],
+    [
+     "Waliew: Quarzband",
+     38.936318,
+     72.015897,
+     6693
+    ],
+    [
+     "Waliew: Kopf der Bastion",
+     38.939384,
+     72.015999,
+     7097
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4992,
+    5294,
+    5994,
+    6693,
+    7097
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_GRUSINEN_1955": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Mulde unter dem Hängegletscher",
+     38.922557,
+     72.013245,
+     5143
+    ],
+    [
+     "Breite Rinne",
+     38.92172,
+     72.019277,
+     5692
+    ],
+    [
+     "Plateaukante",
+     38.9218,
+     72.0245,
+     6037
+    ],
+    [
+     "Prawda-Plateau",
+     38.918,
+     72.031,
+     5980
+    ],
+    [
+     "Hangfuß über dem Prawda-Plateau",
+     38.9235,
+     72.0262,
+     6126
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5143,
+    5692,
+    5980,
+    6567,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_ARMEE_1965": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Armee 1965: unterer Teil",
+     38.9172,
+     72.011,
+     5162
+    ],
+    [
+     "Rippe unter dem Pik Prawda",
+     38.918,
+     72.017,
+     5564
+    ],
+    [
+     "Plateaukante Mitte",
+     38.9195,
+     72.023,
+     6043
+    ],
+    [
+     "Prawda-Plateau",
+     38.918,
+     72.031,
+     5980
+    ],
+    [
+     "Hangfuß über dem Prawda-Plateau",
+     38.9235,
+     72.0262,
+     6126
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5162,
+    5980,
+    6567,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_RIPPE_PIK_RUSSLAND": {
+   "punkte": [
+    [
+     "Lager am Beljajew-Gletscher",
+     38.908,
+     71.99,
+     4645
+    ],
+    [
+     "Fuß der Russland-Rippe",
+     38.901734,
+     71.99521,
+     5005
+    ],
+    [
+     "Russland-Rippe",
+     38.896264,
+     72.013771,
+     5895
+    ],
+    [
+     "Westgrat des Pik Russland",
+     38.8975,
+     72.018,
+     6287
+    ],
+    [
+     "Pik Russland",
+     38.896325,
+     72.030254,
+     6875
+    ],
+    [
+     "Sattel Rossija",
+     38.9085,
+     72.0211,
+     6117
+    ],
+    [
+     "Prawda-Plateau",
+     38.918,
+     72.031,
+     5980
+    ],
+    [
+     "Hangfuß über dem Prawda-Plateau",
+     38.9235,
+     72.0262,
+     6126
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5005,
+    5895,
+    6875
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDGRAT_TAMM_1961": {
+   "punkte": [
+    [
+     "Lager am Biwatschny-Gletscher",
+     38.88,
+     72.09,
+     4388
+    ],
+    [
+     "Südlicher Zufluss des Biwatschny",
+     38.896,
+     72.06,
+     5157
+    ],
+    [
+     "Fuß zum Prawda-Plateau",
+     38.903336,
+     72.050945,
+     5507
+    ],
+    [
+     "Kante des Prawda-Plateaus",
+     38.9075,
+     72.039,
+     6075
+    ],
+    [
+     "Prawda-Plateau",
+     38.918,
+     72.031,
+     5980
+    ],
+    [
+     "Hangfuß über dem Prawda-Plateau",
+     38.9235,
+     72.0262,
+     6126
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5157,
+    5507,
+    5980,
+    6567,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDOSTSPORN_LUNJAKOW_1987": {
+   "punkte": [
+    [
+     "Lager am Biwatschny-Gletscher",
+     38.88,
+     72.09,
+     4388
+    ],
+    [
+     "Stalin-Gletscher",
+     38.896,
+     72.06,
+     5157
+    ],
+    [
+     "Lunjakow: am Stalin-Gletscher",
+     38.908048,
+     72.052019,
+     5507
+    ],
+    [
+     "Lunjakow: Sporn",
+     38.912521,
+     72.043646,
+     5892
+    ],
+    [
+     "Prawda-Plateau, Ostrand",
+     38.919,
+     72.038,
+     5804
+    ],
+    [
+     "Hangfuß 6100",
+     38.925556,
+     72.031918,
+     6093
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5507,
+    5892,
+    6567,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_SUEDOSTGRAT_KUSTOWSKI_1967": {
+   "punkte": [
+    [
+     "Lager am Biwatschny-Gletscher",
+     38.88,
+     72.09,
+     4388
+    ],
+    [
+     "Biwatschny-Gletscher 4330",
+     38.905,
+     72.11,
+     4329
+    ],
+    [
+     "Biwatschny-Gletscher 4070",
+     38.92,
+     72.13,
+     4073
+    ],
+    [
+     "Biwatschny-Gletscher 3980",
+     38.935,
+     72.147,
+     3982
+    ],
+    [
+     "Mündung des nördlichen Zuflusses",
+     38.951193,
+     72.156952,
+     3896
+    ],
+    [
+     "Nördlicher Zufluss 4050",
+     38.947,
+     72.138,
+     4054
+    ],
+    [
+     "Nördlicher Zufluss 4260",
+     38.9375,
+     72.118,
+     4260
+    ],
+    [
+     "Nördlicher Zufluss 4420",
+     38.93,
+     72.098,
+     4422
+    ],
+    [
+     "SO-Grat unten",
+     38.927017,
+     72.061152,
+     5292
+    ],
+    [
+     "SO-Grat Mitte",
+     38.930518,
+     72.05351,
+     5998
+    ],
+    [
+     "SO-Grat oben",
+     38.9305,
+     72.04,
+     6498
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5292,
+    5998,
+    6498,
+    6567,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_OSTGRAT_1933": {
+   "punkte": [
+    [
+     "Lager am Biwatschny-Gletscher",
+     38.88,
+     72.09,
+     4388
+    ],
+    [
+     "Biwatschny-Gletscher 4330",
+     38.905,
+     72.11,
+     4329
+    ],
+    [
+     "Biwatschny-Gletscher 4070",
+     38.92,
+     72.13,
+     4073
+    ],
+    [
+     "Biwatschny-Gletscher 3980",
+     38.935,
+     72.147,
+     3982
+    ],
+    [
+     "Mündung des nördlichen Zuflusses",
+     38.951193,
+     72.156952,
+     3896
+    ],
+    [
+     "Nördlicher Zufluss 4050",
+     38.947,
+     72.138,
+     4054
+    ],
+    [
+     "Nördlicher Zufluss 4260",
+     38.9375,
+     72.118,
+     4260
+    ],
+    [
+     "Nördlicher Zufluss 4420",
+     38.93,
+     72.098,
+     4422
+    ],
+    [
+     "Einstieg zum Ostgrat",
+     38.936428,
+     72.073567,
+     5055
+    ],
+    [
+     "Ostgrat: erste Türme",
+     38.937773,
+     72.058977,
+     5595
+    ],
+    [
+     "Ostgrat: Gendarmen",
+     38.938812,
+     72.053743,
+     5943
+    ],
+    [
+     "Ostgrat 6500",
+     38.940047,
+     72.038465,
+     6494
+    ],
+    [
+     "Ostgrat: oberes Lager 1933",
+     38.9385,
+     72.024,
+     6708
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5055,
+    5595,
+    5943,
+    6708,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_OSTSPORN_BUDANOW_1968": {
+   "punkte": [
+    [
+     "Lager am Biwatschny-Gletscher",
+     38.88,
+     72.09,
+     4388
+    ],
+    [
+     "Biwatschny-Gletscher 4330",
+     38.905,
+     72.11,
+     4329
+    ],
+    [
+     "Biwatschny-Gletscher 4070",
+     38.92,
+     72.13,
+     4073
+    ],
+    [
+     "Biwatschny-Gletscher 3980",
+     38.935,
+     72.147,
+     3982
+    ],
+    [
+     "Mündung des nördlichen Zuflusses",
+     38.951193,
+     72.156952,
+     3896
+    ],
+    [
+     "Nördlicher Zufluss 4050",
+     38.947,
+     72.138,
+     4054
+    ],
+    [
+     "Nördlicher Zufluss 4260",
+     38.9375,
+     72.118,
+     4260
+    ],
+    [
+     "Nördlicher Zufluss 4420",
+     38.93,
+     72.098,
+     4422
+    ],
+    [
+     "Budanow: Sporn Fuß",
+     38.9315,
+     72.072,
+     4996
+    ],
+    [
+     "Budanow: Sporn Kopf",
+     38.933851,
+     72.057063,
+     5592
+    ],
+    [
+     "Ostgrat: Gendarmen",
+     38.938812,
+     72.053743,
+     5943
+    ],
+    [
+     "Ostgrat 6500",
+     38.940047,
+     72.038465,
+     6494
+    ],
+    [
+     "Ostgrat: oberes Lager 1933",
+     38.9385,
+     72.024,
+     6708
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    4996,
+    5592,
+    5943,
+    6708,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDOSTSPORN_WORONIN_1970": {
+   "punkte": [
+    [
+     "Lager am Biwatschny-Gletscher",
+     38.88,
+     72.09,
+     4388
+    ],
+    [
+     "Biwatschny-Gletscher 4330",
+     38.905,
+     72.11,
+     4329
+    ],
+    [
+     "Biwatschny-Gletscher 4070",
+     38.92,
+     72.13,
+     4073
+    ],
+    [
+     "Biwatschny-Gletscher 3980",
+     38.935,
+     72.147,
+     3982
+    ],
+    [
+     "Mündung des nördlichen Zuflusses",
+     38.951193,
+     72.156952,
+     3896
+    ],
+    [
+     "Nördlicher Zufluss 4050",
+     38.947,
+     72.138,
+     4054
+    ],
+    [
+     "Nördlicher Zufluss 4260",
+     38.9375,
+     72.118,
+     4260
+    ],
+    [
+     "Nördlicher Zufluss 4420",
+     38.93,
+     72.098,
+     4422
+    ],
+    [
+     "Gletscher unter dem Nordostsporn",
+     38.94,
+     72.076,
+     4649
+    ],
+    [
+     "Woronin: Sporn Fuß",
+     38.944929,
+     72.060527,
+     5004
+    ],
+    [
+     "Woronin: Sporn Kopf",
+     38.942179,
+     72.047951,
+     6001
+    ],
+    [
+     "Ostgrat 6500",
+     38.940047,
+     72.038465,
+     6494
+    ],
+    [
+     "Ostgrat: oberes Lager 1933",
+     38.9385,
+     72.024,
+     6708
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5004,
+    6001,
+    6708,
+    6993
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDOSTWAND_LINKE_KANTE_1972": {
+   "punkte": [
+    [
+     "Lager am Ordschonikidse-Gletscher",
+     38.953,
+     72.065,
+     4815
+    ],
+    [
+     "Borissjonok: Einstieg",
+     38.949623,
+     72.053757,
+     5104
+    ],
+    [
+     "Borissjonok: Biwak 5800",
+     38.947331,
+     72.045084,
+     5808
+    ],
+    [
+     "Borissjonok: Biwak 6500",
+     38.944638,
+     72.034813,
+     6508
+    ],
+    [
+     "Borissjonok: Biwak 6900",
+     38.944,
+     72.0258,
+     6894
+    ],
+    [
+     "Borissjonok: Firngrat 7300",
+     38.9437,
+     72.019,
+     7299
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5104,
+    5808,
+    6508,
+    6894,
+    7299
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDOSTWAND_LINKS_TSCHUNOWKIN_1978": {
+   "punkte": [
+    [
+     "Lager am Ordschonikidse-Gletscher",
+     38.953,
+     72.065,
+     4815
+    ],
+    [
+     "Tschunowkin: Wandfuß",
+     38.953013,
+     72.048886,
+     5106
+    ],
+    [
+     "Tschunowkin: Wandmitte",
+     38.94933,
+     72.035079,
+     6106
+    ],
+    [
+     "Tschunowkin: Ausstieg",
+     38.9475,
+     72.0255,
+     6904
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5106,
+    6106,
+    6904
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_NORDOSTWAND_RECHTS_PUTINZEW_1978": {
+   "punkte": [
+    [
+     "Lager am Ordschonikidse-Gletscher",
+     38.953,
+     72.065,
+     4815
+    ],
+    [
+     "Putinzew: Wandfuß",
+     38.956392,
+     72.043554,
+     5106
+    ],
+    [
+     "Putinzew: Wandmitte",
+     38.954078,
+     72.030497,
+     6194
+    ],
+    [
+     "Putinzew: Ausstieg",
+     38.950601,
+     72.024873,
+     7005
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    5106,
+    6194,
+    7005
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_TRAVERSE_KALININ_BOSCHUKOW_1974": {
+   "punkte": [
+    [
+     "Biwatschny-Gletscher unten",
+     38.948,
+     72.152,
+     4308
+    ],
+    [
+     "Ostbecken",
+     38.975,
+     72.129,
+     4534
+    ],
+    [
+     "Becken unter dem Pik Kalinin",
+     38.99,
+     72.119,
+     4664
+    ],
+    [
+     "Südflanke des Pik Kalinin",
+     38.999,
+     72.106,
+     5565
+    ],
+    [
+     "Pik Kalinin",
+     39.010478,
+     72.109544,
+     6509
+    ],
+    [
+     "Nikolai-Kalinin-Pass",
+     39.0052,
+     72.0997,
+     5696
+    ],
+    [
+     "Pik Achmadi Donisch Nord",
+     38.999762,
+     72.077192,
+     6567
+    ],
+    [
+     "Achmadi-Donisch-Sattel",
+     38.9934,
+     72.0632,
+     6005
+    ],
+    [
+     "Pik Clara Zetkin",
+     38.983961,
+     72.057873,
+     6533
+    ],
+    [
+     "Pik Iswestija",
+     38.973428,
+     72.051039,
+     6719
+    ],
+    [
+     "Grat westlich des Pik Iswestija",
+     38.972009,
+     72.037711,
+     6541
+    ],
+    [
+     "Pik Chochlow",
+     38.963934,
+     72.021315,
+     6508
+    ],
+    [
+     "Sattel hinter dem Pik Chochlow",
+     38.962674,
+     72.021368,
+     6478
+    ],
+    [
+     "Nordgrat 6850",
+     38.954,
+     72.023924,
+     6984
+    ],
+    [
+     "Nordgrat 7000",
+     38.950902,
+     72.022553,
+     7188
+    ],
+    [
+     "Nordgrat 7200",
+     38.947003,
+     72.021563,
+     7207
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    6509,
+    5696,
+    6508
+   ]
+  },
+  "MM_NEU_ISMOIL_SOMONI_TRAVERSE_GARMO_KUSMIN_1969": {
+   "punkte": [
+    [
+     "Fuß am Garmo-Gletscher",
+     38.812,
+     72.013,
+     4376
+    ],
+    [
+     "Oberes Gletscherbecken unter Garmo",
+     38.808,
+     72.04,
+     4703
+    ],
+    [
+     "Dreieck: Fuß",
+     38.811929,
+     72.059442,
+     5497
+    ],
+    [
+     "Dreieck: Spitze",
+     38.8125,
+     72.067,
+     6249
+    ],
+    [
+     "Pik Garmo (Gratbeginn)",
+     38.811068,
+     72.071799,
+     6595
+    ],
+    [
+     "Nordwestgrat 5700",
+     38.816513,
+     72.062593,
+     5697
+    ],
+    [
+     "Krylenko-Bleschunow-Pass",
+     38.8218,
+     72.046,
+     5364
+    ],
+    [
+     "Pik Sodruschestwo",
+     38.830741,
+     72.048072,
+     5622
+    ],
+    [
+     "Biwatschny-Pass",
+     38.8347,
+     72.0422,
+     5355
+    ],
+    [
+     "Grat 5550",
+     38.84149,
+     72.038527,
+     5628
+    ],
+    [
+     "Chadschibej-Pass",
+     38.8466,
+     72.0356,
+     5336
+    ],
+    [
+     "Wawilow-Pass",
+     38.8574,
+     72.0277,
+     5485
+    ],
+    [
+     "Grat 5600",
+     38.863517,
+     72.029662,
+     5797
+    ],
+    [
+     "Moskauer Pass",
+     38.8709,
+     72.0255,
+     5434
+    ],
+    [
+     "Grat 5800",
+     38.877291,
+     72.015142,
+     5794
+    ],
+    [
+     "Grat östlich des Pik Patriot",
+     38.890019,
+     72.012649,
+     6060
+    ],
+    [
+     "Westgrat des Pik Russland",
+     38.893999,
+     72.020322,
+     6552
+    ],
+    [
+     "Pik Russland",
+     38.896325,
+     72.030254,
+     6875
+    ],
+    [
+     "Sattel Rossija",
+     38.9085,
+     72.0211,
+     6117
+    ],
+    [
+     "Prawda-Plateau",
+     38.918,
+     72.031,
+     5980
+    ],
+    [
+     "Hangfuß über dem Prawda-Plateau",
+     38.9235,
+     72.0262,
+     6126
+    ],
+    [
+     "Südostschulter",
+     38.930449,
+     72.025947,
+     6567
+    ],
+    [
+     "Ostgratturm 7000",
+     38.937469,
+     72.018617,
+     6993
+    ],
+    [
+     "Gipfel",
+     38.943068,
+     72.015614,
+     7495
+    ]
+   ],
+   "enden": [
+    6595,
+    6875,
+    5980,
+    6567,
+    6993
+   ]
+  },
+  "ROUTE_PEAK_OZODI_NORMAL_ROUTE_PAMIR_FIRN_PLATEAU": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moränenrücken 4400",
+     39.027,
+     71.98,
+     4367
+    ],
+    [
+     "Lager 5100 auf der Moräne",
+     39.0385,
+     71.9892,
+     5115
+    ],
+    [
+     "Lager 5300",
+     39.0405,
+     71.9935,
+     5290
+    ],
+    [
+     "Lager 5900 bei den Felsen",
+     39.042564,
+     72.003111,
+     5899
+    ],
+    [
+     "Südgrat-Sattel 6100",
+     39.0412,
+     72.0048,
+     6013
+    ],
+    [
+     "Lager 6400",
+     39.0462,
+     72.0082,
+     6292
+    ],
+    [
+     "Südgrat 6600",
+     39.0493,
+     72.0102,
+     6609
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5115,
+    5290,
+    5899,
+    6013,
+    6292
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_NORDWESTGRAT_1953": {
+   "punkte": [
+    [
+     "Fortambek-Gletscher unter dem Nordwestgrat",
+     39.049,
+     71.936,
+     3770
+    ],
+    [
+     "Fuß des Nordwestgrats",
+     39.053923,
+     71.947865,
+     4805
+    ],
+    [
+     "NW-Grat 5500",
+     39.0552,
+     71.9567,
+     5496
+    ],
+    [
+     "NW-Grat 5900",
+     39.057545,
+     71.969316,
+     5907
+    ],
+    [
+     "NW-Grat 6150",
+     39.063364,
+     71.978311,
+     6119
+    ],
+    [
+     "NW-Grat Schulter 6400",
+     39.065843,
+     71.994037,
+     6398
+    ],
+    [
+     "Westlicher Vorgipfel 6680",
+     39.065433,
+     72.002605,
+     6696
+    ],
+    [
+     "NW-Grat Vorgipfel 6800",
+     39.060167,
+     72.008028,
+     6812
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4805,
+    5496,
+    5907,
+    6398,
+    6812
+   ]
+  },
+  "ROUTE_PEAK_OZODI_NORTH_FACE": {
+   "punkte": [
+    [
+     "Lager am Muschketow-Gletscher",
+     39.102,
+     72.033,
+     3823
+    ],
+    [
+     "Nordostpfeiler Fuß",
+     39.092395,
+     72.031751,
+     4508
+    ],
+    [
+     "Nordostpfeiler Mitte",
+     39.07422,
+     72.018529,
+     5507
+    ],
+    [
+     "Nordostgrat oben",
+     39.063907,
+     72.009835,
+     6508
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4508,
+    5507,
+    6508
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDSPORN_ROMANOW_1961": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher",
+     39.019,
+     72.0,
+     4535
+    ],
+    [
+     "Südsporn Fuß",
+     39.028928,
+     72.01235,
+     5003
+    ],
+    [
+     "Südsporn Mitte",
+     39.038206,
+     72.012305,
+     5895
+    ],
+    [
+     "Östlicher Vorgipfel",
+     39.047,
+     72.0145,
+     6507
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5003,
+    5895,
+    6507,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDWESTSPORN_DOBROWOLSKI_1966": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Lager 5075 an der Moräne",
+     39.0385,
+     71.9892,
+     5115
+    ],
+    [
+     "Dobrowolski: Sporn Fuß",
+     39.044189,
+     71.996226,
+     5492
+    ],
+    [
+     "Dobrowolski: Sporn Mitte",
+     39.045717,
+     72.003093,
+     5894
+    ],
+    [
+     "Dobrowolski: Sporn oben",
+     39.046571,
+     72.00479,
+     6196
+    ],
+    [
+     "Südgrat 6600",
+     39.0493,
+     72.0102,
+     6609
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5115,
+    5492,
+    5894,
+    6609
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_OSTGRAT_BOSCHUKOW_1966": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher",
+     39.019,
+     72.0,
+     4535
+    ],
+    [
+     "Ostgrat: Lager 4900",
+     39.023908,
+     72.016834,
+     4902
+    ],
+    [
+     "Ostgrat: Lager 6100",
+     39.0435,
+     72.022,
+     6047
+    ],
+    [
+     "Ostgrat: Lager 6350",
+     39.046319,
+     72.023054,
+     6304
+    ],
+    [
+     "Grathöcker 6550",
+     39.047909,
+     72.021832,
+     6555
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4902,
+    6047,
+    6304,
+    6555,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_WESTWAND_NORD_CHAZKEWITSCH_1974": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher West",
+     39.033,
+     71.969,
+     4204
+    ],
+    [
+     "Westkessel über dem Eisbruch",
+     39.0445,
+     71.9815,
+     4623
+    ],
+    [
+     "Chazkewitsch: Wandfuß",
+     39.060195,
+     71.995085,
+     5645
+    ],
+    [
+     "Chazkewitsch: Wandmitte",
+     39.060805,
+     72.001299,
+     6197
+    ],
+    [
+     "Chazkewitsch: Wandende 6700",
+     39.061968,
+     72.004485,
+     6705
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4623,
+    5645,
+    6197,
+    6705
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_WESTPFEILER_PUTINZEW_1980": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher West",
+     39.033,
+     71.969,
+     4204
+    ],
+    [
+     "Westkessel über dem Eisbruch",
+     39.0445,
+     71.9815,
+     4623
+    ],
+    [
+     "Putinzew: Pfeilerfuß",
+     39.05652,
+     71.995819,
+     5543
+    ],
+    [
+     "Putinzew: Pfeilermitte",
+     39.056849,
+     72.001582,
+     6092
+    ],
+    [
+     "Putinzew: Pfeilerkopf",
+     39.056605,
+     72.006099,
+     6694
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4623,
+    5543,
+    6092,
+    6694
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_WESTWAND_MITTE_TROSCHTSCHINENKO_1980": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher West",
+     39.033,
+     71.969,
+     4204
+    ],
+    [
+     "Westkessel über dem Eisbruch",
+     39.0445,
+     71.9815,
+     4623
+    ],
+    [
+     "Troschtschinenko: Lager 5500 auf der Felsinsel",
+     39.05404,
+     71.99396,
+     5494
+    ],
+    [
+     "Troschtschinenko: Lager 6100",
+     39.05417,
+     72.002504,
+     6093
+    ],
+    [
+     "Troschtschinenko: Lager 6650",
+     39.055183,
+     72.006852,
+     6645
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4623,
+    5494,
+    6093,
+    6645
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDWESTGRAT_MARKELOW_1984": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Markelow: Gratfuß",
+     39.023811,
+     71.985079,
+     4507
+    ],
+    [
+     "Kontrollsteinmann 5100",
+     39.031009,
+     71.991703,
+     5105
+    ],
+    [
+     "Markelow: Felsturm",
+     39.0345,
+     71.9975,
+     5612
+    ],
+    [
+     "Turm im Südwestgrat",
+     39.038482,
+     72.002013,
+     5842
+    ],
+    [
+     "Südgrat-Sattel 6100",
+     39.0412,
+     72.0048,
+     6013
+    ],
+    [
+     "Lager 6400",
+     39.0462,
+     72.0082,
+     6292
+    ],
+    [
+     "Südgrat 6600",
+     39.0493,
+     72.0102,
+     6609
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4507,
+    5105,
+    5612,
+    5842,
+    6013
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_WESTWAND_DREIECK_PETROW_1988": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher West",
+     39.033,
+     71.969,
+     4204
+    ],
+    [
+     "Westkessel über dem Eisbruch",
+     39.0445,
+     71.9815,
+     4623
+    ],
+    [
+     "Petrow: Biwak am Wandfuß 5400",
+     39.050828,
+     71.99167,
+     5457
+    ],
+    [
+     "Petrow: Grotte 5800",
+     39.0508,
+     71.9985,
+     5814
+    ],
+    [
+     "Petrow: Wandbiwak 6260",
+     39.051056,
+     72.004023,
+     6261
+    ],
+    [
+     "Südgrat-Mulde 6400",
+     39.048655,
+     72.008745,
+     6445
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5457,
+    5814,
+    6261,
+    6445
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_WESTWAND_SUEDGRAT_TSCHOTSCHIA_1988": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Lager 5100 auf der Moräne",
+     39.0385,
+     71.9892,
+     5115
+    ],
+    [
+     "Lager 5300",
+     39.0405,
+     71.9935,
+     5290
+    ],
+    [
+     "Tschotschia: Biwak 5600",
+     39.0448,
+     71.9987,
+     5591
+    ],
+    [
+     "Tschotschia: Wandbeginn 6150",
+     39.048278,
+     72.004602,
+     6142
+    ],
+    [
+     "Südgrat 6600",
+     39.0493,
+     72.0102,
+     6609
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5290,
+    5591,
+    6142,
+    6609
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDOSTWAND_DANGADSE_1973": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher",
+     39.019,
+     72.0,
+     4535
+    ],
+    [
+     "Dangadse: Wandfuß",
+     39.034027,
+     72.021491,
+     5556
+    ],
+    [
+     "Dangadse: Wandmitte",
+     39.043443,
+     72.019824,
+     5996
+    ],
+    [
+     "Dangadse: Dreieck 6435",
+     39.047031,
+     72.019211,
+     6428
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5556,
+    5996,
+    6428,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_OSTWAND_SWIRIDENKO_1976": {
+   "punkte": [
+    [
+     "Lager am Muschketow-Gletscher",
+     39.102,
+     72.033,
+     3823
+    ],
+    [
+     "Lager 4500 auf dem oberen Plateau",
+     39.076,
+     72.036,
+     4723
+    ],
+    [
+     "Lager 5000 im Eisbruch",
+     39.0635,
+     72.031,
+     5002
+    ],
+    [
+     "Dreieck 5500",
+     39.06053,
+     72.025692,
+     5506
+    ],
+    [
+     "Ostwand oben 6400",
+     39.058202,
+     72.019204,
+     6404
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4723,
+    5002,
+    5506
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDOSTHANG_SELIWANOW_1988": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher",
+     39.019,
+     72.0,
+     4535
+    ],
+    [
+     "Seliwanow: Hangfuß",
+     39.032383,
+     72.020636,
+     5445
+    ],
+    [
+     "Seliwanow: Biwak 5800",
+     39.040562,
+     72.016365,
+     5795
+    ],
+    [
+     "Grathöcker 6550",
+     39.047909,
+     72.021832,
+     6555
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5445,
+    5795,
+    6555,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDWESTBASTION_BLACK_ICE_2022": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Black Ice: Bastion Fuß",
+     39.030438,
+     71.983526,
+     4704
+    ],
+    [
+     "Black Ice: Kopf der Bastion",
+     39.036213,
+     71.99437,
+     5453
+    ],
+    [
+     "Südgrat-Sattel 6100",
+     39.0412,
+     72.0048,
+     6013
+    ],
+    [
+     "Lager 6400",
+     39.0462,
+     72.0082,
+     6292
+    ],
+    [
+     "Südgrat 6600",
+     39.0493,
+     72.0102,
+     6609
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    4704,
+    5453,
+    6013,
+    6292
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_SUEDWAND_OLCHA_2018": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher",
+     39.019,
+     72.0,
+     4535
+    ],
+    [
+     "Olcha: Lager 5030",
+     39.030096,
+     72.00872,
+     5022
+    ],
+    [
+     "Olcha: Lager 5400",
+     39.034631,
+     72.009915,
+     5447
+    ],
+    [
+     "Olcha: oberstes Lager 6450",
+     39.048174,
+     72.011076,
+     6446
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5022,
+    5447,
+    6446
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_VERSUCH_1937": {
+   "punkte": [
+    [
+     "Fortambek-Gletscher unter dem Nordwestgrat",
+     39.049,
+     71.936,
+     3770
+    ],
+    [
+     "Fuß des Nordwestgrats",
+     39.053923,
+     71.947865,
+     4805
+    ],
+    [
+     "NW-Grat 5500",
+     39.0552,
+     71.9567,
+     5496
+    ],
+    [
+     "NW-Grat 5900",
+     39.057545,
+     71.969316,
+     5907
+    ],
+    [
+     "NW-Grat 6150",
+     39.063364,
+     71.978311,
+     6119
+    ],
+    [
+     "NW-Grat Schulter 6400",
+     39.065843,
+     71.994037,
+     6398
+    ],
+    [
+     "Westlicher Vorgipfel 6680",
+     39.065433,
+     72.002605,
+     6696
+    ],
+    [
+     "NW-Grat Vorgipfel 6800",
+     39.060167,
+     72.008028,
+     6812
+    ]
+   ],
+   "enden": [
+    4805,
+    5496,
+    5907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_TRAVERSE_TSCHETYRECH_BUDANOW_1966": {
+   "punkte": [
+    [
+     "Lager im Aju-Dschilga-Tal",
+     39.0206,
+     72.088,
+     4573
+    ],
+    [
+     "Ostflanke des Pik Tschetyrech",
+     39.023532,
+     72.073094,
+     5003
+    ],
+    [
+     "Pik Tschetyrech",
+     39.022696,
+     72.057768,
+     6230
+    ],
+    [
+     "Grat nördlich des Pik Tschetyrech",
+     39.032481,
+     72.049277,
+     5729
+    ],
+    [
+     "Scharte vor dem Korschenewskaja-Kamm",
+     39.038,
+     72.0441,
+     5696
+    ],
+    [
+     "Gipfel 6110",
+     39.046872,
+     72.037703,
+     6098
+    ],
+    [
+     "Muschketow-Sattel",
+     39.0476,
+     72.0307,
+     6029
+    ],
+    [
+     "Ostgrat Ansatz",
+     39.048256,
+     72.024821,
+     6293
+    ],
+    [
+     "Grathöcker 6550",
+     39.047909,
+     72.021832,
+     6555
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    6230,
+    5696,
+    6555,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_OSTGRAT_BABUSCHKINA_1969": {
+   "punkte": [
+    [
+     "Lager am Muschketow-Gletscher",
+     39.102,
+     72.033,
+     3823
+    ],
+    [
+     "Oberes Muschketow-Plateau",
+     39.068,
+     72.042,
+     4716
+    ],
+    [
+     "Pik Babuschkina (Lage unsicher)",
+     39.046872,
+     72.037703,
+     6098
+    ],
+    [
+     "Muschketow-Sattel",
+     39.0476,
+     72.0307,
+     6029
+    ],
+    [
+     "Ostgrat Ansatz",
+     39.048256,
+     72.024821,
+     6293
+    ],
+    [
+     "Grathöcker 6550",
+     39.047909,
+     72.021832,
+     6555
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    6098,
+    6293,
+    6555,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_OSTOSTWAND_POPENKO_1976": {
+   "punkte": [
+    [
+     "Lager Moskwin-Wiese",
+     39.0162,
+     71.9866,
+     4352
+    ],
+    [
+     "Moskwin-Gletscher",
+     39.019,
+     72.0,
+     4535
+    ],
+    [
+     "Popenko: Wandfuß",
+     39.037226,
+     72.030366,
+     5606
+    ],
+    [
+     "Popenko: Wandmitte",
+     39.044438,
+     72.023479,
+     6106
+    ],
+    [
+     "Popenko: Ausstieg",
+     39.048242,
+     72.020778,
+     6606
+    ],
+    [
+     "Vorgipfel 7000",
+     39.052467,
+     72.016903,
+     6907
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5606,
+    6106,
+    6606,
+    6907
+   ]
+  },
+  "MM_NEU_PEAK_OZODI_TRAVERSE_PIK_6200_SAIDLER_1969": {
+   "punkte": [
+    [
+     "Lager am Muschketow-Gletscher",
+     39.102,
+     72.033,
+     3823
+    ],
+    [
+     "Nordflanke des Korschenewskaja-Passes",
+     39.09,
+     71.995,
+     4301
+    ],
+    [
+     "Nordgrat des Pik 6200",
+     39.078499,
+     71.988761,
+     5704
+    ],
+    [
+     "Pik 6200",
+     39.069943,
+     71.995827,
+     6308
+    ],
+    [
+     "Westlicher Vorgipfel 6680",
+     39.065433,
+     72.002605,
+     6696
+    ],
+    [
+     "NW-Grat Vorgipfel 6800",
+     39.060167,
+     72.008028,
+     6812
+    ],
+    [
+     "Gipfel",
+     39.055574,
+     72.011573,
+     7105
+    ]
+   ],
+   "enden": [
+    5704,
+    6308,
+    6696,
+    6812
+   ]
+  },
+  "ROUTE_MOUNT_GARMO_FIRST_ASCENT_NORMAL_GLACIER_RIDGE": {
+   "punkte": [
+    [
+     "Lager III am Wawilow-Gletscher",
+     38.816,
+     72.008,
+     4336
+    ],
+    [
+     "Eisbruch des Wawilow-Gletschers",
+     38.811,
+     72.023,
+     4471
+    ],
+    [
+     "Oberes Gletscherbecken unter Garmo",
+     38.808,
+     72.04,
+     4703
+    ],
+    [
+     "Ausstieg auf den Westgrat",
+     38.804564,
+     72.056752,
+     5954
+    ],
+    [
+     "Gratlager 6200",
+     38.807736,
+     72.064681,
+     6205
+    ],
+    [
+     "Gipfel",
+     38.811068,
+     72.071799,
+     6595
+    ]
+   ],
+   "enden": [
+    4471,
+    4703,
+    5954,
+    6205
+   ]
+  },
+  "MM_NEU_MOUNT_GARMO_SUEDGRAT_GEORGIEN_1957": {
+   "punkte": [
+    [
+     "Lager im Westast des RGO-Gletschers",
+     38.779,
+     72.057,
+     4703
+    ],
+    [
+     "Kessel unter dem Südgrat",
+     38.786,
+     72.048,
+     5349
+    ],
+    [
+     "Südgrat: Aufstieg zum Kamm",
+     38.7925,
+     72.048,
+     5752
+    ],
+    [
+     "Südgrat: Schulter 5800",
+     38.798557,
+     72.050782,
+     5808
+    ],
+    [
+     "Südgrat: Punkt 6150",
+     38.80506,
+     72.058574,
+     6104
+    ],
+    [
+     "Gipfel",
+     38.811068,
+     72.071799,
+     6595
+    ]
+   ],
+   "enden": [
+    5349,
+    5752,
+    6104
+   ]
+  },
+  "MM_NEU_MOUNT_GARMO_DREIECK_KUSMIN_1969": {
+   "punkte": [
+    [
+     "Lager III am Wawilow-Gletscher",
+     38.816,
+     72.008,
+     4336
+    ],
+    [
+     "Eisbruch des Wawilow-Gletschers",
+     38.811,
+     72.023,
+     4471
+    ],
+    [
+     "Oberes Gletscherbecken unter Garmo",
+     38.808,
+     72.04,
+     4703
+    ],
+    [
+     "Dreieck: Fuß",
+     38.811656,
+     72.059339,
+     5549
+    ],
+    [
+     "Dreieck: Spitze",
+     38.8125,
+     72.067,
+     6249
+    ],
+    [
+     "Gipfel",
+     38.811068,
+     72.071799,
+     6595
+    ]
+   ],
+   "enden": [
+    4703,
+    5549,
+    6249
+   ]
+  },
+  "MM_NEU_MOUNT_GARMO_OSTRIPPE_1972": {
+   "punkte": [
+    [
+     "Biwatschny-Gletscher oben",
+     38.84,
+     72.079,
+     4741
+    ],
+    [
+     "Nordbecken unter dem Pik Garmo",
+     38.828,
+     72.079,
+     5140
+    ],
+    [
+     "Sattel 5700 zur Spitze 6045",
+     38.8202,
+     72.0959,
+     5813
+    ],
+    [
+     "Erstes Polster",
+     38.816201,
+     72.086098,
+     6045
+    ],
+    [
+     "Zweites Polster an der Randkluft",
+     38.81347,
+     72.081373,
+     6376
+    ],
+    [
+     "Gipfel",
+     38.811068,
+     72.071799,
+     6595
+    ]
+   ],
+   "enden": [
+    5813,
+    6045,
+    6376
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lagen nach den Höhenlinien im Gelände (Copernicus) und den Namen in OpenStreetMap gesetzt, die Punkte der Recherche waren geschätzt",
+ "leichteste_frei_grund": {
+  "Westwand 21": "Die Route „Zentraler Pfeiler der Westwand (Putinzew 1980)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a055": "Die Route „Südsporn (Romanow 1961)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a036": 4,
+  "e02a055": 4
+ },
+ "hoehen_name": "Copernicus GLO-30 (2011 bis 2015), gerechnet auf 10 m",
+ "lawine_faktor_grund": "Annahme wie im Himalaya: im Juli und August ist es im Pamir meist trocken, der meiste Schnee fällt im Winter und Frühjahr. Gilt nur für die Stufe der Anzeige",
+ "offen_punkte": [
+  "Höhen nur aus Copernicus mit 30 m, die 8-m-Messung der NASA deckt hier nichts. Die großen Wände sind dadurch zu weich, die Schwierigkeit der Routen kommt aus der Recherche.",
+  "Die Kartengröße ist 606 statt 436 km², weil die Überschreitungen vom Pik Moskau, Pik Leningrad und Pik Kalinin nach OpenStreetMap weit außerhalb des Kastens der Liste beginnen.",
+  "Fast alle Lagen der Recherche waren geschätzt. Alle 61 Linien sind nach den Höhenlinien und den Gipfelnamen in OpenStreetMap neu gelegt, die genaue Linie in den Wänden bleibt geschätzt.",
+  "Pik Leningrad, Kirow, Russland, Moskau, Chochlow und Kalinin stehen jetzt dort, wo OpenStreetMap sie nennt. Die Überschreitung vom Pik Leningrad und die Route über den Pik Kirow laufen deshalb über das Pamir-Firnplateau.",
+  "Pik Chochlow hat im Gelände 6.508 m statt 6.685 m (OpenStreetMap) oder 6.708 m (Berichte). Eine zweite Höhenquelle sagt etwa dasselbe, deshalb ist er nicht angehoben. Ähnlich Pik Iswestija, Clara Zetkin und Patriot.",
+  "Der Pik Babuschkina der Route von 1969 liegt laut Bericht östlich des Pik Ozodi, angenommen ist der Gipfel 6.110. Der Pik Babuschkin in OpenStreetMap im Nordwesten ist ein anderer.",
+  "Der Pik Ozodi war im Gelände 26 m zu hoch und ist auf 7.105 m gesetzt. Ismoil Somoni ist um 91 m, Mount Garmo um 36 m angehoben, dazu zwölf Nebengipfel um 16 bis 88 m.",
+  "Zugang der Ostrippe am Mount Garmo von Norden über den oberen Biwatschny-Gletscher angenommen, die Erstbegeher kamen über den Grat von der Kommunistischen Akademie.",
+  "Die Routen von Osten gehen vom Lager am Biwatschny-Gletscher um den Felssporn herum und dann den nördlichen Zufluss hinauf, das sind rund 15 km Gletscher.",
+  "Gestein geschätzt: Schiefer als Grundgestein, fester Fels an der Südwestwand des Ismoil Somoni, Granit am Pik Ozodi. Belegt sind nur alte Sediment- und Umwandlungsgesteine mit einzelnen Graniten.",
+  "Schneegrenze 4.800 m nach der Gleichgewichtslinie des Fedtschenko-Gletschers, Baumgrenze 3.300 m und Wiese bis 4.400 m geschätzt."
+ ]
+}

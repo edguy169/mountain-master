@@ -11,3 +11,6 @@
 - **Landschaft nach der Quelle gewählt, auch wenn sie dort nichts deckt (Liste G, 24.12.2026, nicht geändert).** `neu.py` nimmt für ganz Kanada feine Höhen an, am Mount Robson decken sie 0 %. Vorschlag: nach dem Laden warnen, wenn die erste Quelle unter 20 % deckt. Umgehung: `"landschaft":"grob"`.
 
 - **Seen aus mehreren Uferstücken (Liste G, 24.12.2026, behoben).** `werkzeug/daten.py`: ein Teil solcher Seen wurde Wiese. Wer eine Karte schon geladen hat und einen halben See sieht: `~/mm_daten/osm_<Karte>.json` löschen und `ab laden_eis_osm` neu rechnen.
+
+- **Wind fiel auf 270 Grad zurück (Liste O, 24.12.2026, behoben).** Lud eine Karte die Winddatei, las eine zweite die halbe Datei und nahm 270 Grad an. Steht in einer Konfig von heute Nacht genau 270, einmal nachrechnen.
+- **Kyrillische Gipfelnamen (Liste O, 24.12.2026, nicht geändert).** `stueck.py`, `lateinisch` kennt keine Umschrift, solche Gipfel bleiben namenlos. Umgehung: `namen_umschrift` in der Konfig.
