@@ -11,17 +11,17 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M4 Asien 1 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026: 24 Ziele, 187 Einträge, 46 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg) |
 | M5 Asien 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 29 Ziele, 219 Einträge, 98 neu gefundene Routen |
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026 mit Nacharbeit Verlauf, 13 Ziele mit 96 Einträgen, 48 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
-| M7 Europa 1 | `recherche/LISTE_WELT.md` |  | frei |
-| M8 Europa 2 | `recherche/LISTE_WELT.md` |  | frei |
-| M9 Europa 3 | `recherche/LISTE_WELT.md` |  | frei |
-| M10 Japan | `recherche/LISTE_WELT.md` |  | frei |
-| M11 Kaukasus | `recherche/LISTE_WELT.md` |  | frei |
-| M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | frei |
-| M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | frei |
-| M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | frei |
-| M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | frei |
-| M16 Ozeanien | `recherche/LISTE_WELT.md` |  | frei |
-| M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, macht der Chat Muster | frei |
+| M7 Europa 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M8 Europa 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M9 Europa 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M10 Japan | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M11 Kaukasus | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M16 Ozeanien | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | freigegeben 24.12.2026, eigener Prompt |
 | M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | frei |
 | M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | frei |
 | M20 Antarktis | `recherche/LISTE_WELT.md` |  | frei |

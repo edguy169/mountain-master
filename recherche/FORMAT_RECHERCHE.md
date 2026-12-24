@@ -118,4 +118,8 @@ Beim Prüfen fiel auf, dass manche Chats nur vier oder fünf Sammelsuchen je Ber
 - `gesucht` enthält nur Suchen, die dieser Route gegolten haben. Sammelsuchen zum ganzen Berg höchstens zusätzlich.
 - Steht der Verlauf in einer Quelle, kommen ihre Abschnitte mit Längen und Graden hinein, nicht nur unterer, mittlerer und oberer Wandteil.
 - Endet eine Route nicht am Gipfel, sondern an einem Turm, Grat oder Band, steht das dabei (`endet_unter_gipfel`).
-
+- Zwei Routen am selben Berg haben nie genau dieselbe Linie (P336). Ist nur bekannt, an welcher Wand, Kante oder Rinne eine Route liegt und wie schwer sie ist, bekommt sie dort eine eigene geschätzte Linie, die zu Länge und Grad passt, Stufe C, mit Vermerk in `offen`. Jahr, Grad und Erstbegeher werden nie geschätzt.
+- `ohne_linie` nur, wenn nicht einmal die Wandseite bekannt ist.
+- Liegt ein Berg in `daten/massivliste.json` erkennbar am falschen Ort (mehr als 2 km), die richtige Lage nehmen und im Abschlussbericht nennen.
+- Geprüft wird ab Block M7 mit `python3 recherche/pruefen_recherche.py --streng <datei>`. Dann zählen kopierte Suchlisten, fehlende eigene Suchen und gleiche Linien als Fehler.
+- Die Zahl der Suchen je Antwort ist begrenzt. Ist sie erreicht, den Stand hochladen und kurz melden, was fertig ist und was fehlt. Lieber mehrere Runden als die letzten Berge schnell fertig machen. Ein Ziel wird erst abgehakt, wenn alle Regeln erfüllt sind.

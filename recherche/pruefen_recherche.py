@@ -3,8 +3,8 @@ okay heißt nur, dass die Form stimmt. Ob die Angaben stimmen, muss man selbst g
 import json,sys,os,re
 W=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));R=json.load(open(W+'/daten/routen.json',encoding='utf8'))
 BAU=set('Weg und Geröll|Flacher Gletscher|Gletscherbruch|Randkluft|Firnhang|Firngrat|Eiswand|Rinne|Steiles und dünnes Eis|Raueis und Eispilz|Leichter Fels|Felsgrat|Platte|Riss|Kamin|Verschneidung|Steile Wand|Dach und Überhang|Quergang|Fels mit Schnee und Eis'.split('|'))
-schlecht=0
-for f in sys.argv[1:]:
+schlecht=0;STRENG='--streng' in sys.argv      # --streng: ab Block M7, kopierte Suchlisten und gleiche Linien zaehlen als Fehler
+for f in [x for x in sys.argv[1:] if not x.startswith('--')]:
     F=[];d=json.load(open(f,encoding='utf8'));z=d['ziel'];L=d['routen'];ids=[r['id'] for r in L]
     if re.sub(r'[<>:"\\|?*]','_',z)!=os.path.basename(f)[:-5]:F.append('Dateiname passt nicht zum Ziel')
     F+=[f'fehlt: {e["id"]}' for e in R.get(z,[]) if e['id'] not in ids]+[f'doppelt: {i}' for i in set(ids) if ids.count(i)>1]
@@ -45,5 +45,14 @@ for f in sys.argv[1:]:
         if not r['id'].startswith('MM_NEU') and len({q.split('/')[2] for q in r.get('quellen') or [] if '://' in q})<2 and len(r.get('gesucht') or [])<5:F.append(n+': nur eine Internetseite, dann mindestens 5 Suchanfragen')
     F+=[f'{k}: dieselbe Stelle mit verschiedenen Höhen {sorted(v)}' for k,v in N.items() if max(v)-min(v)>40]
     F+=[f'gleiche Abschnitte bei {len(v)} Routen: {", ".join(v)}' for v in mus.values() if len(v)>=3]
+    H=[];g={};li={};echt=[r for r in L if not any(w in r['name'].lower() for w in('leichtest','abstieg','abseil','ablassen'))]
+    for r in echt:
+        if r.get('gesucht') and r.get('wichtig') in('A','B'):g.setdefault(json.dumps(r['gesucht'],ensure_ascii=False),[]).append(r['name'])
+        if r.get('wegpunkte'):li.setdefault(tuple((q['lat'],q['lon'],q['z']) for q in r['wegpunkte']),[]).append(r['name'])
+        if r.get('wichtig') in('A','B') and not r.get('gesucht'):H.append(r['name']+': keine eigene Suche eingetragen')
+    H+=[f'dieselbe Suchliste bei {len(v)} Routen: {", ".join(v)}' for v in g.values() if len(v)>1]
+    H+=[f'genau dieselbe Linie bei {len(v)} Routen (P336): {", ".join(v)}' for v in li.values() if len(v)>1]
+    if STRENG:F+=H;H=[]
     print(os.path.basename(f),len(L),'Routen,',len(F),'Fehler');[print('  ',x) for x in F];schlecht+=len(F)
+    [print('   Hinweis:',x) for x in H]
 print('ok' if not schlecht else f'{schlecht} Fehler')
