@@ -833,9 +833,9 @@
    "name": "Südpfeiler (Lage nach dem Raster und SummitPost)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
-   "rang_bis_1962": null,
+   "jahr": 1955,
+   "erstbegeher": "Karl Blach und K. Reiss",
+   "rang_bis_1962": 4,
    "frei_bis_1962": null,
    "grad_original": "SS- (SAC-Archiv 1996), TD (SAC 2002), S+ (SAC 2013); SummitPost S, 5 (Stellen 5/5+, Umgehung 4+/5-)",
    "grad_uiaa": "V",
@@ -996,9 +996,12 @@
     "https://summitpost.org/s-buttress/156920",
     "https://summitpost.org/mountain/150811",
     "https://summitpost.org/routes-on-lauteraarhorn-and/6500",
-    "https://globalsummitguide.com/mountains-schreckhorn-switzerland/"
+    "https://globalsummitguide.com/mountains-schreckhorn-switzerland/",
+    "https://de.wikipedia.org/wiki/Karl_Blach",
+    "https://www.thomascrauwels.ch/de/blog/schreckhorn-sommet-alpes-bernoises/",
+    "https://www.aacb.ch/wp-content/uploads/2025/01/059._Jahresbericht_AACB_1963-1964.pdf"
    ],
-   "offen": "Jahr und Erstbegeher des Südpfeilers sind in keiner gelesenen Quelle genannt (zehn Suchen, auch englisch und französisch). Der Platzhalter 1963 in daten/routen.json (Quelle „zugeordnet“) ist nicht belegt, das Jahr bleibt offen. Die SAC-Besteigungsgeschichte von 1949 sagt nur, dass die Südwand damals nicht direkt durchstiegen war. Belegt ist die Linie nach SummitPost (S-buttress): vom Hüttenweg über den Gaag, auf Schnee zum Gletscherbecken am Fuß der Südwand, dort ist der Pfeiler am rechten (westlichen) Rand der Südwand sichtbar; über den Bergschrund zum Fuß des Pfeilers; die Route führt nahe der markanten Eisrinne rechts des Pfeilers zu einer Ecke, dann steiler mit zwei Schlüsselstellen (steiler Riss, manchmal vereist, 5/5+), ein Kamin rechts umgeht sie (4+/5-), dann eine kurze steile Stelle (5-) zu einem Podest und der Kamm zum Gipfelgrat, 4 bis 5 Stunden vom Fuß zum Gipfel, Abstieg über die Normalroute. Hakenfrei, Keile und Friends nötig. Der Pfeiler ist hier als der Kamm im Raster gelegt, der von Süden (Richtung 195 Grad) zur Schulter des Südwestgrats läuft und dort in den Normalweg mündet; ob das der Pfeiler des SAC ist, ist nicht belegt. Eine zweite Linie dort, Freudenschreck (2017), ist getrennt eingetragen. Die Höhe des Pfeilers (rund 680 m über dem Gletscherbecken) folgt dem Raster; Zwischenhöhen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel und Hütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, im Gipfelbereich liest das Raster rund 70 bis 140 m zu niedrig).",
+   "offen": "Die SAC-Besteigungsgeschichte von 1949 sagt nur, dass die Südwand damals nicht direkt durchstiegen war. Belegt ist die Linie nach SummitPost (S-buttress): vom Hüttenweg über den Gaag, auf Schnee zum Gletscherbecken am Fuß der Südwand, dort ist der Pfeiler am rechten (westlichen) Rand der Südwand sichtbar; über den Bergschrund zum Fuß des Pfeilers; die Route führt nahe der markanten Eisrinne rechts des Pfeilers zu einer Ecke, dann steiler mit zwei Schlüsselstellen (steiler Riss, manchmal vereist, 5/5+), ein Kamin rechts umgeht sie (4+/5-), dann eine kurze steile Stelle (5-) zu einem Podest und der Kamm zum Gipfelgrat, 4 bis 5 Stunden vom Fuß zum Gipfel, Abstieg über die Normalroute. Hakenfrei, Keile und Friends nötig. Der Pfeiler ist hier als der Kamm im Raster gelegt, der von Süden (Richtung 195 Grad) zur Schulter des Südwestgrats läuft und dort in den Normalweg mündet; ob das der Pfeiler des SAC ist, ist nicht belegt. Eine zweite Linie dort, Freudenschreck (2017), ist getrennt eingetragen. Die Höhe des Pfeilers (rund 680 m über dem Gletscherbecken) folgt dem Raster; Zwischenhöhen sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel und Hütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, im Gipfelbereich liest das Raster rund 70 bis 140 m zu niedrig). Nachtrag 1963. Erstbegehung des Südpfeilers durch Reiss und Blach: die deutsche Wikipedia (Karl Blach) und Crauwels nennen 1955, der AACB Jahresbericht 1963/64 nennt den 17. Juli 1950. Beides liegt vor 1963. Der direkte Südpfeiler zum Südwestvorgipfel (E. und D. Schmied, W. Munter, wohl 17. Juli 1964) ist eine Variante davon.",
    "gesucht": [
     "Schreckhorn Südwestgrat Normalweg Schreckhornhütte Erstbesteigung 1861 Leslie Stephen Christian Michel Ulrich Kaufmann",
     "Schreckhorn Andersongrat Nordwestgrat Erstbegehung Anderson Jahr Lauteraarsattel",
@@ -1019,9 +1022,11 @@
     "Abruf https://summitpost.org/s-buttress/156920",
     "Abruf https://summitpost.org/mountain/150811",
     "Abruf https://globalsummitguide.com/mountains-schreckhorn-switzerland/",
-    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500"
+    "Treffer https://summitpost.org/routes-on-lauteraarhorn-and/6500",
+    "Schreckhorn Südpfeiler 1964 Schmied Munter Erstbegehung",
+    "Schreckhorn Südpfeiler 1955 Blach Reiss Erstbegehung"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {
@@ -1372,7 +1377,7 @@
     "https://www.ukclimbing.com/forums/expedition+alpine/schreckhorn_north_face_routes-563756",
     "https://summitpost.org/mountain/150811"
    ],
-   "offen": "Das Jahr der Direkten Nordwand ist in keiner gelesenen Quelle genannt. Der SAC-Bericht „Die direkte Nordwand am Schreckhorn“ von Heidi Schelbert (SAC-Jahrbuch 1981, nach dem SAC-Nachruf zu Heidi Schelbert-Syfrig) beschreibt eine Begehung mit ihrem Mann Albin, nennt das Jahr nicht und sagt auch nicht, ob es die Erstbegehung war. Spätestens 1981 ist die Linie also begangen. Der Platzhalter in daten/routen.json (NOT_YET_EXISTING_1963, früher Jahr 1983 aus einer unbelegten Quelle) steht dazu nicht im Widerspruch, ist aber hier nicht bestätigt; vor_1963 bleibt offen. Die Linie nach dem Bericht: rund 600 Hm in der Gipfelfallinie, Hängegletscher, Serakabbruch, drei Eisseillängen (rund 70 Grad, stellenweise 80 Grad), 20 m Quergang, Eiskamin, Neuschneegrat zum Andersongrat knapp unter dem Gipfel; Abstieg über das SW-Couloir mit Bergschrund. Zustieg von der Lauteraarhütte über den Lauteraargletscher, Start um 2 Uhr. Höhen im Bericht fehlen, die Abschnittshöhen sind aus dem Raster und der Wandhöhe geschätzt. Die Wegpunkte beginnen wie bei der klassischen Nordwand am Gletscherbecken vor der Wand; die Linie liegt in Richtung 25 Grad vom Gipfel (Fallinie), die Vorkriegsroute links davon. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel und Hütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, im Gipfelbereich liest das Raster rund 70 bis 140 m zu niedrig).",
+   "offen": "Das Jahr der Direkten Nordwand ist in keiner gelesenen Quelle genannt. Der SAC-Bericht „Die direkte Nordwand am Schreckhorn“ von Heidi Schelbert (SAC-Jahrbuch 1981, nach dem SAC-Nachruf zu Heidi Schelbert-Syfrig) beschreibt eine Begehung mit ihrem Mann Albin, nennt das Jahr nicht und sagt auch nicht, ob es die Erstbegehung war. Spätestens 1981 ist die Linie also begangen. Die Linie nach dem Bericht: rund 600 Hm in der Gipfelfallinie, Hängegletscher, Serakabbruch, drei Eisseillängen (rund 70 Grad, stellenweise 80 Grad), 20 m Quergang, Eiskamin, Neuschneegrat zum Andersongrat knapp unter dem Gipfel; Abstieg über das SW-Couloir mit Bergschrund. Zustieg von der Lauteraarhütte über den Lauteraargletscher, Start um 2 Uhr. Höhen im Bericht fehlen, die Abschnittshöhen sind aus dem Raster und der Wandhöhe geschätzt. Die Wegpunkte beginnen wie bei der klassischen Nordwand am Gletscherbecken vor der Wand; die Linie liegt in Richtung 25 Grad vom Gipfel (Fallinie), die Vorkriegsroute links davon. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer Gipfel und Hütte. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m, im Gipfelbereich liest das Raster rund 70 bis 140 m zu niedrig). Nachtrag 1963. vor_1963 false. Die Besteigungsgeschichte von 1949 kennt keine direkte Nordwand, Schelberts Führer von 1955 offenbar auch nicht, und für die steile Linie am Serak (rund 70 bis 80 Grad Eis) fand sich keine Begehung vor 1963. Das ist ein Schluss, kein Beleg.",
    "gesucht": [
     "Schreckhorn Südwestgrat Normalweg Schreckhornhütte Erstbesteigung 1861 Leslie Stephen Christian Michel Ulrich Kaufmann",
     "Schreckhorn Andersongrat Nordwestgrat Erstbegehung Anderson Jahr Lauteraarsattel",
@@ -1394,9 +1399,11 @@
     "Abruf https://www.sac-cas.ch/de/die-alpen/besteigungs-geschichte-vom-schreckhorn-6310/",
     "Abruf https://www.ukclimbing.com/forums/expedition+alpine/schreckhorn_north_face_routes-563756",
     "Abruf https://summitpost.org/mountain/150811",
-    "Treffer https://www.sac-cas.ch/de/die-alpen/schreckhorn-nordwand-im-winter-11675/"
+    "Treffer https://www.sac-cas.ch/de/die-alpen/schreckhorn-nordwand-im-winter-11675/",
+    "Schreckhorn direkte Nordwand Erstbegehung Jahr Schelbert",
+    "Schreckhorn Nordwand Albin Schelbert Erstbegehung direkte Nordwand Geschichte"
    ],
-   "vor_1963": null,
+   "vor_1963": false,
    "jahr_genau": "wahrscheinlich"
   },
   {

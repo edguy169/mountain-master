@@ -153,7 +153,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Finsteraarhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_FINSTERAARHORN.json`
   - Nordwestgrat vom Agassizjoch (Agassizgrat) (`ROUTE_FINSTERAARHORN_INTEGRAL_NORTHWEST_RIDGE_AGASSIZGRAT`)
   - Südostgrat von der Oberaarjochhütte (Gemschlicke) (`ROUTE_FINSTERAARHORN_SOUTHEAST_RIDGE`)
-- [ ] Schreckhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN.json`
+- [x] Schreckhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_SCHRECKHORN.json`
   - Südpfeiler (Lage nach dem Raster und SummitPost) (`ROUTE_SCHRECKHORN_SOUTH_PILLAR`)
   - Direkte Nordwand (Lage nach dem Raster und dem SAC-Bericht) (`ROUTE_SCHRECKHORN_DIRECT_NORTH_FACE`)
 - [ ] Wetterhorn, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_WETTERHORN.json`
