@@ -1,0 +1,2924 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_KORONA_PEAK",
+ "name": "Korona Peak",
+ "hoehe": 4860,
+ "lat": 42.50667,
+ "lon": 74.56694,
+ "gestein": [
+  {
+   "was": "Türme",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Korona (sechster Turm)",
+   "lat": 42.50667,
+   "lon": 74.56694,
+   "z": 4860,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+   "lat": 42.53111,
+   "lon": 74.52833,
+   "z": 3300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KORONA_PEAK_AK_SAI_GLACIER_NORMAL_ROUTE",
+   "name": "Normalweg über den Korona-Gletscher zum zweiten Turm",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "2A (russisch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter den Türmen (4450 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm (4760 m)",
+     "lat": 42.5088,
+     "lon": 74.5659,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Firn zum Bergschrund",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Eisflanke zum Sattel",
+     "von_z": 4450,
+     "bis_z": 4650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Grat mit 3 m Stufe",
+     "von_z": 4650,
+     "bis_z": 4760,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ls-online.livejournal.com/58726.html",
+    "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf",
+    "https://risk.ru/blog/204649"
+   ],
+   "offen": "Jahr 1955 aus dem alten Bestand, nicht nachgeprüft. Der Turm liegt unter dem höchsten Punkt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KORONA_PEAK_SIXTH_TOWER_ROCK_ROUTES",
+   "name": "Sechster Turm vom Sattel zum Dwurogaja (Andrejew)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "R. Andrejew",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dwurogaja und sechstem Turm (4600 m)",
+     "lat": 42.5058,
+     "lon": 74.5665,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Korona (sechster Turm)",
+     "lat": 42.50667,
+     "lon": 74.56694,
+     "z": 4860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 4000,
+     "bis_z": 4600,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Felsgrat zum Turm",
+     "von_z": 4600,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+   ],
+   "offen": "Name im alten Bestand: Felswege am sechsten Turm. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_GAWRILOW_1956",
+   "name": "Erster Turm (Gawrilow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "B. Gawrilow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "4A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des ersten Turms (4450 m)",
+     "lat": 42.511,
+     "lon": 74.564,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Eis zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Turmfelsen",
+     "von_z": 4450,
+     "bis_z": 4810,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_UEBERSCHREITUNG_1956",
+   "name": "Überschreitung vom ersten zum sechsten Turm",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": "V. Gawrilow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des ersten Turms (4450 m)",
+     "lat": 42.511,
+     "lon": 74.564,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Korona (sechster Turm)",
+     "lat": 42.50667,
+     "lon": 74.56694,
+     "z": 4860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Eis zum Einstieg",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Aufstieg zum ersten Turm",
+     "von_z": 4450,
+     "bis_z": 4810,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Grat über alle Türme",
+     "von_z": 4810,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
+   ],
+   "offen": "Geht zwischen den Türmen immer wieder runter. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_SMIRNOW_1962",
+   "name": "Erster Turm (Smirnow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Ju. Smirnow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4350 m)",
+     "lat": 42.512,
+     "lon": 74.5655,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Anstieg unter die Wand",
+     "von_z": 4000,
+     "bis_z": 4350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Nordwand unten",
+     "von_z": 4350,
+     "bis_z": 4600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Nordwand oben",
+     "von_z": 4600,
+     "bis_z": 4810,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_GLUCHOWZEW_1963",
+   "name": "Sechster Turm, Südwand (Gluchowzew)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "A. Gluchowzew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (4450 m)",
+     "lat": 42.5058,
+     "lon": 74.5668,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Korona (sechster Turm)",
+     "lat": 42.50667,
+     "lon": 74.56694,
+     "z": 4860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 4450,
+     "bis_z": 4700,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Gipfellängen",
+     "von_z": 4700,
+     "bis_z": 4860,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_SADOWSKI_1968",
+   "name": "Fünfter Turm (Sadowski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "W. Sadowski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des fünften Turms (4500 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfter Turm (4830 m)",
+     "lat": 42.5073,
+     "lon": 74.5672,
+     "z": 4830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Kuloir zum Turm",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Turmwand",
+     "von_z": 4500,
+     "bis_z": 4830,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_POPOW_1976",
+   "name": "Erster Turm (Popow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "F. Popow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Nordwand (4400 m)",
+     "lat": 42.5115,
+     "lon": 74.5645,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Linke Wandseite",
+     "von_z": 4400,
+     "bis_z": 4650,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4650,
+     "bis_z": 4810,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_RUSCHEWSKI_1976",
+   "name": "Fünfter Turm (Ruschewski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "W. Ruschewski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des fünften Turms (4500 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfter Turm (4830 m)",
+     "lat": 42.5073,
+     "lon": 74.5672,
+     "z": 4830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Firn zum Einstieg",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Verschneidungen",
+     "von_z": 4500,
+     "bis_z": 4700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4700,
+     "bis_z": 4830,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_BELOBATSCHENKO_1976",
+   "name": "Erster Turm (Belobatschenko)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "E. Belobatschenko",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A (russisch)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westseite des ersten Turms (4550 m)",
+     "lat": 42.5097,
+     "lon": 74.5645,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscher zur Westseite",
+     "von_z": 4000,
+     "bis_z": 4550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Leichtere Felsen",
+     "von_z": 4550,
+     "bis_z": 4810,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_BALESIN_1994",
+   "name": "Fünfter Turm (Balesin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1994,
+   "erstbegeher": "Waleri Balesin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des fünften Turms (4500 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfter Turm (4830 m)",
+     "lat": 42.5073,
+     "lon": 74.5672,
+     "z": 4830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Steilwand",
+     "von_z": 4500,
+     "bis_z": 4750,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Schlussfelsen",
+     "von_z": 4750,
+     "bis_z": 4830,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_RUTSCHKIN_2000",
+   "name": "Erster Turm, rechte Nordwand (Rutschkin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "Alexander Rutschkin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch), Eis bis 70 Grad",
+   "grad_uiaa": "IV+, WI4",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4350 m)",
+     "lat": 42.512,
+     "lon": 74.5665,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/14938"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/14938"
+    },
+    {
+     "name": "Gletscher zum Einstieg",
+     "von_z": 4000,
+     "bis_z": 4350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/14938"
+    },
+    {
+     "name": "Kuloir mit kurzen Felsstellen",
+     "von_z": 4350,
+     "bis_z": 4600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/14938"
+    },
+    {
+     "name": "Flacheres Eis oben",
+     "von_z": 4600,
+     "bis_z": 4810,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.biz/archives/14938"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.biz/archives/14938",
+    "https://risk.ru/blog/204649"
+   ],
+   "offen": "Eine Quelle führt ihn als Alleinweg mit 5B. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_PAWLENKO_2009",
+   "name": "Erster Turm, allein (Pawlenko)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Dmitri Pawlenko, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4350 m)",
+     "lat": 42.512,
+     "lon": 74.566,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Wand mit Eis",
+     "von_z": 4350,
+     "bis_z": 4650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Felsen zum Turm",
+     "von_z": 4650,
+     "bis_z": 4810,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_MARKEWITSCH_2013",
+   "name": "Fünfter Turm (Markewitsch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "K. Markewitsch",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6A (russisch)",
+   "grad_uiaa": "VI, A1",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des fünften Turms (4500 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fünfter Turm (4830 m)",
+     "lat": 42.5073,
+     "lon": 74.5672,
+     "z": 4830,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Überhänge",
+     "von_z": 4500,
+     "bis_z": 4700,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4700,
+     "bis_z": 4830,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_LOGINOW_2013",
+   "name": "Sechster Turm (Loginow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "I. Loginow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (4450 m)",
+     "lat": 42.5058,
+     "lon": 74.5672,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Korona (sechster Turm)",
+     "lat": 42.50667,
+     "lon": 74.56694,
+     "z": 4860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Rissreihe",
+     "von_z": 4450,
+     "bis_z": 4750,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4750,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_TEMEREW_2014",
+   "name": "Vierter Turm (Temerew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "I. Temerew",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des vierten Turms (4500 m)",
+     "lat": 42.5078,
+     "lon": 74.5645,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierter Turm (4850 m)",
+     "lat": 42.508,
+     "lon": 74.5668,
+     "z": 4850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Turmwand",
+     "von_z": 4500,
+     "bis_z": 4850,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_SELIWERSTOW_2014",
+   "name": "Eisrinne der Nordwand (Seliwerstow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2014,
+   "erstbegeher": "Seliwerstow und Akbujukow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A Eis (russisch)",
+   "grad_uiaa": "WI4",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4350 m)",
+     "lat": 42.512,
+     "lon": 74.5658,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm (4810 m)",
+     "lat": 42.5093,
+     "lon": 74.5666,
+     "z": 4810,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Eisgully",
+     "von_z": 4350,
+     "bis_z": 4700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Ausstiegsfelsen",
+     "von_z": 4700,
+     "bis_z": 4810,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://4sport.ua/articles?id=14244",
+    "https://risk.ru/blog/204649"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_SYSCHTSCHIKOW_2015",
+   "name": "Sechster Turm im Winter (Syschtschikow, Tkatsch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "A. Syschtschikow, N. Tkatsch",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B Winter (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (4450 m)",
+     "lat": 42.5056,
+     "lon": 74.567,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Korona (sechster Turm)",
+     "lat": 42.50667,
+     "lon": 74.56694,
+     "z": 4860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Vereiste Wand",
+     "von_z": 4450,
+     "bis_z": 4700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    },
+    {
+     "name": "Gipfellängen",
+     "von_z": 4700,
+     "bis_z": 4860,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/204649"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+   ],
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_GEORGISCHE_DIREKTE",
+   "name": "Georgische Direkte (Südwand sechster Turm)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": "Artschil Badriaschwili, Giorgi Tepnadse",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch), 5c M3+ A2+, 900 m, 17 Seillängen",
+   "grad_uiaa": "VI, A2, M3",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand (4450 m)",
+     "lat": 42.5057,
+     "lon": 74.5675,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Korona (sechster Turm)",
+     "lat": 42.50667,
+     "lon": 74.56694,
+     "z": 4860,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Untere Seillängen",
+     "von_z": 4450,
+     "bis_z": 4650,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Künstliche Stellen",
+     "von_z": 4650,
+     "bis_z": 4750,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    },
+    {
+     "name": "Letzte Längen wie Gluchowzew",
+     "von_z": 4750,
+     "bis_z": 4860,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+   ],
+   "offen": "Endet über die letzten zwei Längen des Gluchowzew Wegs. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: zweiter Turm",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "2A (russisch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter den Türmen (4450 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm (4760 m)",
+     "lat": 42.5088,
+     "lon": 74.5659,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Firn zum Bergschrund",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Eisflanke zum Sattel",
+     "von_z": 4450,
+     "bis_z": 4650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Grat mit 3 m Stufe",
+     "von_z": 4650,
+     "bis_z": 4760,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ls-online.livejournal.com/58726.html",
+    "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf",
+    "https://risk.ru/blog/204649"
+   ],
+   "offen": "Üblicher leichter Weg, endet auf dem zweiten Turm unter dem höchsten Punkt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ],
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_KORONA_PEAK_AK_SAI_GLACIER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KORONA_ABSTIEG",
+   "name": "Abstieg: vom zweiten Turm zum Ratsek",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Linie des Normalwegs",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen und Abklettern",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter den Türmen (4450 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm (4760 m)",
+     "lat": 42.5088,
+     "lon": 74.5659,
+     "z": 4760,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Firn hinunter",
+     "von_z": 4000,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Eisflanke hinab",
+     "von_z": 4450,
+     "bis_z": 4650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
+    },
+    {
+     "name": "Eine Seillänge abseilen",
+     "von_z": 4650,
+     "bis_z": 4760,
+     "baustein": "Felsgrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html",
+     "abseilen": true,
+     "hoehe_m": 50
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ls-online.livejournal.com/58726.html",
+    "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
+   ],
+   "offen": "Höhenangaben geschätzt.",
+   "gesucht": [
+    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
+    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
+    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+   ],
+   "endet_unter_gipfel": true
+  }
+ ]
+}

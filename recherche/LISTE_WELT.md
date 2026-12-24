@@ -238,7 +238,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 87.1 Ala Archa / Kyrgyz Ala-Too (3 Ziele, 7 Einträge)
 
 - [x] Free Korea Peak (4740 m), 3, `recherche/massiv_81/OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_FREE_KOREA_PEAK.json`
-- [ ] Korona Peak (4860 m), 2, `recherche/massiv_81/OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_KORONA_PEAK.json`
+- [x] Korona Peak (4860 m), 2, `recherche/massiv_81/OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_KORONA_PEAK.json`
 - [ ] Semenov-Tianshansky Peak (4895 m), 2, `recherche/massiv_81/OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_SEMENOV_TIANSHANSKY_PEAK.json`
 
 ### Stück 88.1 Transili-Alatau (2 Ziele, 0 Einträge)
