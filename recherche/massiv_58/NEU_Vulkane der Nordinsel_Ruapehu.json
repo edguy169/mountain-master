@@ -1,0 +1,2193 @@
+{
+ "ziel": "NEU|Vulkane der Nordinsel|Ruapehu",
+ "name": "Ruapehu",
+ "hoehe": 2797,
+ "lat": -39.28944,
+ "lon": 175.5629,
+ "gestein": [
+  {
+   "was": "Ringatoto Nordostwand",
+   "gestein": "nicht benannt, brüchig",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/ringatoto-pk"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Tahurangi",
+   "lat": -39.28944,
+   "lon": 175.5629,
+   "z": 2797,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+  },
+  {
+   "art": "gipfel",
+   "name": "Te Heuheu",
+   "lat": -39.2626,
+   "lon": 175.572,
+   "z": 2755,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Ruapehu"
+  },
+  {
+   "art": "gipfel",
+   "name": "Paretetaitonga",
+   "lat": -39.2759,
+   "lon": 175.5578,
+   "z": 2751,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Ruapehu"
+  },
+  {
+   "art": "gipfel",
+   "name": "Girdlestone",
+   "lat": -39.297,
+   "lon": 175.5705,
+   "z": 2658,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_RUAPEHU_SKYLINE_RIDGE",
+   "name": "Skyline Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1+",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Turoa Parkplatz",
+     "lat": -39.306,
+     "lon": 175.53,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Lift Turoa",
+     "lat": -39.2945,
+     "lon": 175.549,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skyline Ridge",
+     "lat": -39.292,
+     "lon": 175.5555,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durch das Skigebiet",
+     "von_z": 1620,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Rücken über dem Skigebiet",
+     "von_z": 2320,
+     "bis_z": 2550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2550,
+     "bis_z": 2797,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi",
+    "https://www.summitpost.org/mount-ruapehu/153697"
+   ],
+   "offen": "Alter Kletterweg, heute gern von Turoa begangen. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description",
+    "Ruapehu Mangaehuehu Headwall Tahurangi ice route I,5 first ascent climbnz"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_SUMMIT_COL",
+   "name": "Summit Col Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Summit Plateau",
+     "lat": -39.27,
+     "lon": 175.564,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hänge westlich der Crater Face",
+     "lat": -39.2865,
+     "lon": 175.5612,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit Col",
+     "lat": -39.2888,
+     "lon": 175.5613,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hänge neben der Crater Face",
+     "von_z": 2560,
+     "bis_z": 2680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Zum Summit Col",
+     "von_z": 2680,
+     "bis_z": 2730,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "West Ridge zum Gipfel",
+     "von_z": 2730,
+     "bis_z": 2797,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi",
+    "https://www.summitpost.org/mount-ruapehu/153697"
+   ],
+   "offen": "Bei Sonne weicher, lawinengefährlicher Schnee. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_WEST_RIDGE",
+   "name": "West Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pare Traverse",
+     "lat": -39.284,
+     "lon": 175.556,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Te Ataahua",
+     "lat": -39.2878,
+     "lon": 175.559,
+     "z": 2757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit Col",
+     "lat": -39.2888,
+     "lon": 175.5613,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat über Te Ataahua",
+     "von_z": 2640,
+     "bis_z": 2757,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Kurz runter zum Col",
+     "von_z": 2757,
+     "bis_z": 2730,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Blockiger Grat zum Gipfel",
+     "von_z": 2730,
+     "bis_z": 2797,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+   ],
+   "offen": "Vom Te Ataahua kurz runter in den Col. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description",
+    "climbnz Ruapehu Tahurangi summit routes Girdlestone Peak Pinnacle Ridge Mitre Peak Te Heuheu"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_RINGATOTO_RIDGE",
+   "name": "Ringatoto Ridge (East Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rangipo Hütte",
+     "lat": -39.2995,
+     "lon": 175.62,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Hänge zum Grat",
+     "lat": -39.292,
+     "lon": 175.596,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ringatoto",
+     "lat": -39.2885,
+     "lon": 175.5775,
+     "z": 2591,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor Tahurangi",
+     "lat": -39.292,
+     "lon": 175.5675,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breite Schutthänge",
+     "von_z": 1600,
+     "bis_z": 2150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/ringatoto-pk"
+    },
+    {
+     "name": "Gratschneide, Türme südlich umgehen",
+     "von_z": 2150,
+     "bis_z": 2591,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/ringatoto-pk"
+    },
+    {
+     "name": "Kurz runter über den Verbindungsgrat",
+     "von_z": 2591,
+     "bis_z": 2600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/ringatoto-pk"
+    },
+    {
+     "name": "Schlussanstieg",
+     "von_z": 2600,
+     "bis_z": 2797,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/ringatoto-pk"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/ringatoto-pk",
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+   ],
+   "offen": "Vom Ringatoto zum Tahurangi geht es zwischendurch runter. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "climbnz Ruapehu Tahurangi summit routes Girdlestone Peak Pinnacle Ridge Mitre Peak Te Heuheu"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_GIRDLESTONE_TRAVERSE",
+   "name": "Girdlestone Tahurangi Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Girdlestone",
+     "lat": -39.297,
+     "lon": 175.5705,
+     "z": 2658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col am Kopf des Mangaehuehu Gletschers",
+     "lat": -39.2935,
+     "lon": 175.5675,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsköpfe im Verbindungsgrat",
+     "lat": -39.2915,
+     "lon": 175.565,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurz runter in den Col",
+     "von_z": 2658,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/girdlestone%E2%80%93tahurangi-traverse"
+    },
+    {
+     "name": "Felsköpfe überklettern oder umgehen",
+     "von_z": 2600,
+     "bis_z": 2690,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/girdlestone%E2%80%93tahurangi-traverse"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2690,
+     "bis_z": 2797,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/girdlestone%E2%80%93tahurangi-traverse"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/girdlestone%E2%80%93tahurangi-traverse",
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
+   ],
+   "offen": "Vom Girdlestone zuerst runter. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Pinnacle Ridge Traverse Girdlestone–Tahurangi Traverse route description climbnz"
+   ]
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_MANGAEHUEHU_HEADWALL",
+   "name": "Mangaehuehu Headwall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Matt Quirke, Mike Peat, Kristen Foley",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Oberer Mangaehuehu Gletscher",
+     "lat": -39.2945,
+     "lon": 175.5595,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwachstelle in der Wandmitte",
+     "lat": -39.2915,
+     "lon": 175.5618,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisseillänge in der Headwall",
+     "lat": -39.2902,
+     "lon": 175.5625,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter die Wand",
+     "von_z": 2450,
+     "bis_z": 2620,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/mangaehuehu-headwall"
+    },
+    {
+     "name": "Steile Eisseillänge mit Felssicherung",
+     "von_z": 2620,
+     "bis_z": 2720,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/mangaehuehu-headwall"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2720,
+     "bis_z": 2797,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/mangaehuehu-headwall"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi/mangaehuehu-headwall"
+   ],
+   "offen": "Mai 1996.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Mangaehuehu Headwall Tahurangi ice route I,5 first ascent climbnz"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_CRATER_FACE",
+   "name": "Crater Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rand des Kratersees",
+     "lat": -39.284,
+     "lon": 175.563,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crater Face, Wandmitte",
+     "lat": -39.287,
+     "lon": 175.563,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn unter der Wand",
+     "von_z": 2580,
+     "bis_z": 2690,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Eis und Fels zum Gipfel",
+     "von_z": 2690,
+     "bis_z": 2797,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc",
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+   ],
+   "offen": "Auf fallendes Eis achten. Vulkangefahr am Kratersee.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_WAHIANOA_GLACIER",
+   "name": "Wahianoa Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Whangaehu Hütte",
+     "lat": -39.29,
+     "lon": 175.6,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wahianoa Gletscher",
+     "lat": -39.2925,
+     "lon": 175.575,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor Tahurangi",
+     "lat": -39.292,
+     "lon": 175.5675,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kar zwischen Girdlestone und Ringatoto",
+     "von_z": 2080,
+     "bis_z": 2450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Zum Verbindungsgrat",
+     "von_z": 2450,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2600,
+     "bis_z": 2797,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc",
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
+   ],
+   "offen": "Name und Grad belegt, Verlauf angenommen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_GLACIER_KNOB",
+   "name": "Von Whakapapa über den Glacier Knob",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Whakapapa Skigebiet",
+     "lat": -39.245,
+     "lon": 175.556,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Delta Ridge",
+     "lat": -39.256,
+     "lon": 175.556,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier Knob",
+     "lat": -39.2628,
+     "lon": 175.5618,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit Plateau",
+     "lat": -39.27,
+     "lon": 175.564,
+     "z": 2560,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stangenweg auf den Rücken",
+     "von_z": 1750,
+     "bis_z": 2040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu"
+    },
+    {
+     "name": "Rinne The Gut",
+     "von_z": 2040,
+     "bis_z": 2450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu"
+    },
+    {
+     "name": "Auf das Summit Plateau",
+     "von_z": 2450,
+     "bis_z": 2560,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu",
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+   ],
+   "offen": "Üblicher Zugang zum Plateau und Kratersee, endet unter dem Gipfel.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Whakapapa Summit Plateau route Glacier Knob Turoa Tukino Te Heuheu Paretetaitonga Girdlestone ridge climbnz"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_WHAKAPAPA_GLACIER",
+   "name": "Von Whakapapa über den Whakapapa Gletscher zum Paretetaitonga",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Whakapapa Skigebiet",
+     "lat": -39.245,
+     "lon": 175.556,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whakapapa Gletscher",
+     "lat": -39.265,
+     "lon": 175.553,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dome und Paretetaitonga",
+     "lat": -39.273,
+     "lon": 175.5565,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paretetaitonga",
+     "lat": -39.2759,
+     "lon": 175.5578,
+     "z": 2751,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherhang",
+     "von_z": 1750,
+     "bis_z": 2300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.wildernessmag.co.nz/trip/paretetaitonga-tongariro-national-park/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 2300,
+     "bis_z": 2620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wildernessmag.co.nz/trip/paretetaitonga-tongariro-national-park/"
+    },
+    {
+     "name": "Gratrücken",
+     "von_z": 2620,
+     "bis_z": 2751,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wildernessmag.co.nz/trip/paretetaitonga-tongariro-national-park/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.wildernessmag.co.nz/trip/paretetaitonga-tongariro-national-park/",
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+   ],
+   "offen": "Endet am Paretetaitonga.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TUROA_PARE_COL",
+   "name": "Von Turoa über den Pare Col",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Turoa Parkplatz",
+     "lat": -39.306,
+     "lon": 175.53,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hänge über Turoa",
+     "lat": -39.289,
+     "lon": 175.548,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pare Col",
+     "lat": -39.279,
+     "lon": 175.556,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Summit Plateau",
+     "lat": -39.27,
+     "lon": 175.564,
+     "z": 2560,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Skihänge",
+     "von_z": 1620,
+     "bis_z": 2450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Zum Col",
+     "von_z": 2450,
+     "bis_z": 2660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Kurz runter auf das Plateau",
+     "von_z": 2660,
+     "bis_z": 2560,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+   ],
+   "offen": "Endet auf dem Plateau, zuletzt kurz runter.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TUKINO_WHANGAEHU",
+   "name": "Von Tukino über den Whangaehu Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Tukino Skigebiet",
+     "lat": -39.28,
+     "lon": 175.605,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whangaehu Gletscher",
+     "lat": -39.28,
+     "lon": 175.579,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand über dem Kratersee",
+     "lat": -39.2765,
+     "lon": 175.568,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzunge",
+     "von_z": 1800,
+     "bis_z": 2350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 2350,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+   ],
+   "offen": "Nur Name belegt. Endet am Kraterrand. Vulkangefahr.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TUKINO_MANGATOETOENUI",
+   "name": "Von Tukino über den Mangatoetoenui Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Tukino Skigebiet",
+     "lat": -39.28,
+     "lon": 175.605,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mangatoetoenui Gletscher",
+     "lat": -39.27,
+     "lon": 175.588,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zugang zum Summit Plateau",
+     "lat": -39.268,
+     "lon": 175.573,
+     "z": 2620,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 1800,
+     "bis_z": 2250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    },
+    {
+     "name": "Steilhang aufs Plateau",
+     "von_z": 2250,
+     "bis_z": 2620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+   ],
+   "offen": "Nur Name belegt. Endet am Plateaurand.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_PINNACLE_RIDGE",
+   "name": "Pinnacle Ridge Überschreitung",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1925,
+   "erstbegeher": "Horace Holl, Frederick Worley",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 2",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unteres Ende des Pinnacle Ridge",
+     "lat": -39.245,
+     "lon": 175.566,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "First Pinnacle",
+     "lat": -39.25,
+     "lon": 175.567,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Great Pinnacle",
+     "lat": -39.2545,
+     "lon": 175.5665,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Pinnacle Ridge",
+     "lat": -39.259,
+     "lon": 175.567,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand des untersten Turms, Schlüsselstelle",
+     "von_z": 1850,
+     "bis_z": 2150,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/nga-tohu-pinnacle-ridge/pinnacle-ridge-traverse"
+    },
+    {
+     "name": "Ausgesetzte Schneide",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/nga-tohu-pinnacle-ridge/pinnacle-ridge-traverse"
+    },
+    {
+     "name": "Grat auf und ab",
+     "von_z": 2300,
+     "bis_z": 2350,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/nga-tohu-pinnacle-ridge/pinnacle-ridge-traverse"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/nga-tohu-pinnacle-ridge/pinnacle-ridge-traverse",
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+   ],
+   "offen": "Erste Winterbegehung Juli 1949 durch Margaret Fyfe und Graham McCallum. Zwischen den Türmen immer wieder runter. Endet unter dem Gipfelkamm.",
+   "vor_1963": true,
+   "gesucht": [
+    "Ruapehu Pinnacle Ridge Traverse Girdlestone–Tahurangi Traverse route description climbnz",
+    "climbnz Ruapehu Tahurangi summit routes Girdlestone Peak Pinnacle Ridge Mitre Peak Te Heuheu"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TE_HEUHEU_NORTH_EAST_RIDGE",
+   "name": "Te Heuheu North East Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1877,
+   "erstbegeher": "J. Allison, T. Allison",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des North East Ridge",
+     "lat": -39.235,
+     "lon": 175.6,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer North East Ridge",
+     "lat": -39.25,
+     "lon": 175.585,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer North East Ridge",
+     "lat": -39.259,
+     "lon": 175.576,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Te Heuheu",
+     "lat": -39.2626,
+     "lon": 175.572,
+     "z": 2755,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer Rücken",
+     "von_z": 1500,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2100,
+     "bis_z": 2500,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2500,
+     "bis_z": 2755,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu",
+    "https://nzetc.victoria.ac.nz/tm/scholarly/tei-Gov13_12Rail-t1-body-d6.html"
+   ],
+   "offen": "Dezember 1877, erste belegte Besteigung eines Ruapehu Gipfels. Endet am Te Heuheu.",
+   "vor_1963": true,
+   "gesucht": [
+    "Ruapehu Whakapapa Summit Plateau route Glacier Knob Turoa Tukino Te Heuheu Paretetaitonga Girdlestone ridge climbnz",
+    "climbnz Ruapehu Tahurangi summit routes Girdlestone Peak Pinnacle Ridge Mitre Peak Te Heuheu"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TE_HEUHEU_WHAKAPAPA",
+   "name": "Te Heuheu, Whakapapa Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Whakapapa Skigebiet",
+     "lat": -39.245,
+     "lon": 175.556,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Pinnacle Ridge",
+     "lat": -39.259,
+     "lon": 175.567,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Te Heuheu und Tukino",
+     "lat": -39.2645,
+     "lon": 175.575,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Te Heuheu",
+     "lat": -39.2626,
+     "lon": 175.572,
+     "z": 2755,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Te Heuheu Tal auf den Grat",
+     "von_z": 1750,
+     "bis_z": 2350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu/whakapapa-route"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 2350,
+     "bis_z": 2640,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu/whakapapa-route"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 2640,
+     "bis_z": 2755,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu/whakapapa-route"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu/whakapapa-route"
+   ],
+   "offen": "550 m. Endet am Te Heuheu.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TE_HEUHEU_SOUTH_FACE",
+   "name": "Te Heuheu South Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 2",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Col am Nordostende des Plateaus",
+     "lat": -39.2655,
+     "lon": 175.571,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Face Platte aus Schnee",
+     "lat": -39.264,
+     "lon": 175.5715,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Te Heuheu",
+     "lat": -39.2626,
+     "lon": 175.572,
+     "z": 2755,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Schneewand",
+     "von_z": 2600,
+     "bis_z": 2680,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2680,
+     "bis_z": 2755,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+   ],
+   "offen": "150 m. Endet am Te Heuheu.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_TE_HEUHEU_EAST_RIDGE",
+   "name": "Te Heuheu East Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 2",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des East Ridge über Tukino",
+     "lat": -39.267,
+     "lon": 175.595,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsriegel im East Ridge",
+     "lat": -39.2635,
+     "lon": 175.582,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Te Heuheu",
+     "lat": -39.2626,
+     "lon": 175.572,
+     "z": 2755,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rücken mit Felsstufen",
+     "von_z": 1900,
+     "bis_z": 2400,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2400,
+     "bis_z": 2755,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/te-heuheu"
+   ],
+   "offen": "1000 m. Endet am Te Heuheu.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_GIRDLESTONE_COL",
+   "name": "Girdlestone vom Mangaehuehu Col",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberster Lift Turoa",
+     "lat": -39.2945,
+     "lon": 175.549,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col am Kopf des Mangaehuehu Gletschers",
+     "lat": -39.2935,
+     "lon": 175.5675,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Girdlestone",
+     "lat": -39.297,
+     "lon": 175.5705,
+     "z": 2658,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Gletscher",
+     "von_z": 2320,
+     "bis_z": 2600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
+    },
+    {
+     "name": "Grat, Schwierigkeiten westlich umgehen",
+     "von_z": 2600,
+     "bis_z": 2658,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
+   ],
+   "offen": "250 m. Endet am Girdlestone.",
+   "vor_1963": false,
+   "gesucht": [],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_ERSTBESTEIGUNG_1879",
+   "name": "Weg der Erstbesteigung 1879",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1879,
+   "erstbegeher": "George Beetham, J. P. Maxwell",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Ruapehu",
+    "https://www.nzherald.co.nz/hawkes-bay-today/news/historic-hb-the-battle-to-climb-mount-ruapehu/7UFGJXCZJF5MEPBN5M7W5KNWCA/"
+   ],
+   "offen": "Sie erreichten Tahurangi, der Weg hinauf ist nicht genannt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Ruapehu first ascent 1879 Beetham Maxwell Tahurangi 1906 route Whakapapa Turoa summit climb description"
+   ],
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Skyline Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Turoa Parkplatz",
+     "lat": -39.306,
+     "lon": 175.53,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Lift Turoa",
+     "lat": -39.2945,
+     "lon": 175.549,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skyline Ridge",
+     "lat": -39.292,
+     "lon": 175.5555,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durch das Skigebiet",
+     "von_z": 1620,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-ruapehu/153697"
+    },
+    {
+     "name": "Rücken über dem Skigebiet",
+     "von_z": 2320,
+     "bis_z": 2550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-ruapehu/153697"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2550,
+     "bis_z": 2797,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-ruapehu/153697"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-ruapehu/153697"
+   ],
+   "offen": "Gilt als verlässlichster Weg zum höchsten Punkt, trotzdem echte Kletterei mit Schnee.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description"
+   ],
+   "gleich_wie": "MM_NEU_RUAPEHU_SKYLINE_RIDGE"
+  },
+  {
+   "id": "MM_NEU_RUAPEHU_ABSTIEG",
+   "name": "Abstieg über den Skyline Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Turoa Parkplatz",
+     "lat": -39.306,
+     "lon": 175.53,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Lift Turoa",
+     "lat": -39.2945,
+     "lon": 175.549,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skyline Ridge",
+     "lat": -39.292,
+     "lon": 175.5555,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tahurangi",
+     "lat": -39.28944,
+     "lon": 175.5629,
+     "z": 2797,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durch das Skigebiet",
+     "von_z": 1620,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Rücken über dem Skigebiet",
+     "von_z": 2320,
+     "bis_z": 2550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 2550,
+     "bis_z": 2797,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
+   ],
+   "offen": "Abstieg angenommen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Ruapehu Tahurangi Skyline Ridge Summit Col Route Ringatoto Ridge West Ridge Mangaehuehu Headwall Wahianoa Glacier description"
+   ],
+   "gleich_wie": "MM_NEU_RUAPEHU_SKYLINE_RIDGE"
+  }
+ ]
+}

@@ -787,7 +787,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 54.1 Vulkane der Nordinsel, Ruapehu (1 Ziele, 0 Einträge)
 
-- [ ] Ruapehu (2797 m), 0, `recherche/massiv_58/NEU_Vulkane der Nordinsel_Ruapehu.json`
+- [x] Ruapehu (2797 m), 0, `recherche/massiv_58/NEU_Vulkane der Nordinsel_Ruapehu.json`
 
 ## Block M17 Südamerika 1 (Phase 2: 13 Stücke, 30 Ziele, 91 Einträge)
 
