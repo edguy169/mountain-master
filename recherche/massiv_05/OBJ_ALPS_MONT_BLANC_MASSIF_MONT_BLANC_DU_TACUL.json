@@ -1,0 +1,2363 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DU_TACUL",
+ "name": "Mont Blanc du Tacul",
+ "hoehe": 4248,
+ "lat": 45.85639,
+ "lon": 6.88778,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mont Blanc du Tacul",
+   "lat": 45.85639,
+   "lon": 6.88778,
+   "z": 4248,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Col du Midi",
+   "lat": 45.86653,
+   "lon": 6.89181,
+   "z": 3532,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=137082"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge des Cosmiques",
+   "lat": 45.86458,
+   "lon": 6.89153,
+   "z": 3613,
+   "genau": "geschätzt",
+   "baujahr": 1946,
+   "lager": "CAMP_ALPS_COSMIQUES",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand, Gletscherbecken",
+   "lat": 45.85819,
+   "lon": 6.89569,
+   "z": 3450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gulliver.it/?p=140840"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 4.248 m und Koordinate aus daten/massivliste.json (im Höhengitter 4.192 m, der Gipfel ist geglättet). Die Cosmiques-Hütte (3.613 m, 1946) kommt aus der Hüttenliste, der Col du Midi (3.532 m) aus UKC, der Fuß der Ostwand (rund 3.450 m) aus Gulliver, die Zwischenpunkte der Ostwand liegen auf Gitterpunkten der gewollten Höhe, ihre Lage ist je nach Route nur grob. Für den Normalweg gilt eine Linie vom Col du Midi nach Südwesten zur Nordwestschulter.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf, Länge und Erstbegeher von Vol de Nuit, Little Whipper, Hidden Couloir, D-Day, Coco Fesse und Totem (nur die Namen aus den Daten), Grade von sechs Routen, die Längen von Gervasutti-Couloir, Pilier de la Quille und Macho, Jahr der Modica-Noury (SummitPost 1960, Daten 1979), die thecrag-Seite war nicht lesbar. Erstbegeher aus daten/routen.json (Rousseau, Gervasoni, Chabloz) stimmen mit den gelesenen Quellen nicht überein. Nicht aufgenommen, weil kein oder zu knapper Verlauf gelesen: Drei-Zinnen-Pfeiler 1958, Cecchinel-Pfeiler 1973, Martinetti-Pfeiler 1960, Pilier du Séracs 1990, Jäger-Couloir 1964, Goulotte Lafaille, Kairos, die Arête du Diable (eigener Eintrag bei den Aiguilles du Diable). Die Boccalatte- und Gervasutti-Pfeiler sind neu aufgenommen.",
+ "routen": [
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_NORMAL_ROUTE_FROM_COL_DU_MIDI",
+   "name": "Normalweg über die Nordwand vom Col du Midi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1855,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward Shirley Kennedy und Charles Hudson (Gipfel 1855)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III (Rockfax)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi (Höhe nach UKC, Lage aus dem Gitter)",
+     "lat": 45.86653,
+     "lon": 6.89181,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter der Nordwand (Höhe und Lage geschätzt)",
+     "lat": 45.86314,
+     "lon": 6.88286,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter (Höhe und Lage geschätzt)",
+     "lat": 45.85955,
+     "lon": 6.88576,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang von etwa 35 Grad, große Spalte, ihre Größe wechselt im Jahr (Teilhöhen geschätzt)",
+     "von_z": 3532,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Mittelteil, je nach Seracgefahr geradeaus und links am Ende der Chéré-Rinne vorbei oder nach rechts über die Wand zur Nordwestschulter (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Schulter über flache Schneehänge (Teilhöhen geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Leichte Felsen am Gipfel",
+     "von_z": 4200,
+     "bis_z": 4248,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=96260",
+    "https://www.ukclimbing.com/articles/page.php?id=14651",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=96260",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "Rockfax (UKC) nennt III, 800 m, 5 bis 6 Stunden: Schneehang mit 35 Grad, große Spalte, je nach Seracgefahr geradeaus und links oder rechts über die Wand zur Nordwestschulter, dann Schneehänge und leichte Gipfelfelsen, Abstieg über dieselbe Linie, Spaltengefahr immer, Seracgefahr und Lawinen bei Windverfrachtung. Das Alpine-Journal-Auszug in UKC (Mont Blanc Lines von Alex Buisse) nennt den Gipfel erstmals 1855 durch Edward Shirley Kennedy und Charles Hudson erreicht, bei der Suche nach einem Weg auf den Mont Blanc, und warnt vor Spalten, Lawinen und Seracs (acht Tote 2008, zwei 2013, einer 2016). Der Name Daniel Rousseau in daten/routen.json stimmt mit keiner gelesenen Quelle überein und steht nicht als Erstbegeher. Länge, Teilhöhen und die Lage der Spalte sind geschätzt, die Linie ist nicht ganz festgelegt (zwei Möglichkeiten)."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_GERVASUTTI_COULOIR",
+   "name": "Couloir Gervasutti, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Piero Filippi, Piero Ghiglione und Francesco Ravelli, 1929",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "D- (UKC)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Gervasutti, Mitte, 3800 m (Höhe und Lage geschätzt)",
+     "lat": 45.85736,
+     "lon": 6.89264,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Gervasutti, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft am Fuß der Rinne (Höhe geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/mont_blanc_du_tacul-8577/gervasutti_couloir-175762"
+    },
+    {
+     "name": "Couloir mit 45 bis 55 Grad (Skiabfahrt 1968), Teilhöhen geschätzt",
+     "von_z": 3500,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=14651"
+    },
+    {
+     "name": "Felsiger Ausstieg am linken Ufer und Weg zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=14651"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/mont_blanc_du_tacul-8577/gervasutti_couloir-175762",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.ukclimbing.com/articles/page.php?id=14651",
+    "https://www.summitpost.org/view_object.php?object_id=540605"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577"
+   ],
+   "offen": "Nur der Name ist belegt. UKC nennt das Gervasutti-Couloir mit D- (2), Ausstieg knapp östlich des Tacul-Gipfels, Abstieg über die Nordwand. Das Alpine-Journal-Auszug in UKC (Mont Blanc Lines) nennt als erste Besteigung 1929 Piero Filippi, Piero Ghiglione und Francesco Ravelli mit felsigem Ausstieg am linken Ufer, 1934 die zweite durch Gervasutti selbst, die erste direkte Begehung, und eine Skiabfahrt (45 bis 55 Grad) 1968 durch Sylvain Saudan. Gervasoni und Chabloz in daten/routen.json (1934) stimmen mit der gelesenen Quelle nicht überein. Länge und Verlauf im Einzelnen stehen in keiner gelesenen Quelle, alle Abschnitte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_SUPERCOULOIR",
+   "name": "Supercouloir, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Marc Boivin und Patrick Gabarrou, Mai 1975",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1 (UKC), 6 (UKC), M6 am direkten Einstieg",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Supercouloir, Eisrinne, 3650 m (Höhe und Lage geschätzt)",
+     "lat": 45.85757,
+     "lon": 6.89368,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Supercouloir, Eisrinne, 3950 m (Höhe und Lage geschätzt)",
+     "lat": 45.85715,
+     "lon": 6.8916,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gervasutti-Pfeiler oder direkter Einstieg, Sockel von rund 100 m, M6 (Scottish 7) bei direktem Einstieg, oft über den Pfeiler umgangen (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3426"
+    },
+    {
+     "name": "Eisrinne mit reinem Eis um Scottish 5, rund zwölf Längen (Teilhöhen geschätzt)",
+     "von_z": 3650,
+     "bis_z": 4200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3426"
+    },
+    {
+     "name": "Schneehang zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 4200,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=3426"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=3426",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.ukclimbing.com/articles/page.php?id=14651",
+    "https://mountainproject.com/route/200634169/supercouloir",
+    "https://www.summitpost.org/view_object.php?object_id=540605",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=3426",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577"
+   ],
+   "offen": "Die BMG-Routenkarte (UKC, Ric Potter, 2011) nennt ED1, 800 m bis zum Gipfel, etwa zwölf Eislängen (Scottish 5, reines Eis), den Sockel von rund 100 m (M6) oft über den Gervasutti-Pfeiler umgangen, Übernachtung im Refuge du Requin, Abstieg abseilen oder über den Gipfel (Ski). Mountain Project nennt 497 m, acht Längen, IV, die unteren zwei Längen wechseln von Jahr zu Jahr, die oberen sechs liegen von September bis zum frühen Frühjahr im Eis. UKC nennt ED1 6 mit drei Sternen. Erstbegehung im Frühjahr beziehungsweise im Mai 1975 durch Jean-Marc Boivin und Patrick Gabarrou (SummitPost, UKC, Alpine-Journal-Auszug). Die Längenangaben unterscheiden sich (800 m gegen 497 m), die Abschnittsgrenzen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_GOULOTTE_ALBINONIGABARROU",
+   "name": "Goulotte Albinoni-Gabarrou, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Jean-Pierre Albinoni und Patrick Gabarrou, 4. oder 5. Juli 1974",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD- bis TD (UKC, Mountain Project), TD 4+ (UKC)",
+   "grad_uiaa": "V",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Albinoni-Gabarrou, Gabelung, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.8575,
+     "lon": 6.89334,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Albinoni-Gabarrou, Gabelung, 3950 m (Höhe und Lage geschätzt)",
+     "lat": 45.85715,
+     "lon": 6.8916,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft, einfach, spät im Jahr breit",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=33496"
+    },
+    {
+     "name": "Unterer Teil der Rinne bis zur Gabelung nach rund 245 m, gemischt (Teilhöhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122111057/gabarrou-albinoni"
+    },
+    {
+     "name": "Linker Ast der Gabelung, Eisrinne bis AI4+ M4, rund 500 m bis zum Ende der Hauptschwierigkeiten, dort Abseilstände (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122111057/gabarrou-albinoni"
+    },
+    {
+     "name": "Mäßig schwieriges Mixed-Gelände zum Gipfel (rund 700 m ab Wandfuß, Teilhöhen geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4248,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=33496"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=33496",
+    "https://www.mountainproject.com/route/122111057/gabarrou-albinoni",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.ukclimbing.com/articles/page.php?id=14651",
+    "https://summitpost.org/mont-blanc-du-tacul/417600/c-150271",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=33496",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577"
+   ],
+   "offen": "Rockfax (UKC) nennt III, 185 m Hauptschwierigkeiten, einen der berühmtesten Mixed-Wege der Tacul-Ostwand, wer nicht auf Ski ist, seilt meist ab, Bergschrund einfach, spät im Jahr breit. UKC: rund 500 m bis zum Ende der Hauptschwierigkeiten (feste Stände, Abseilen), rund 700 m bis zum Gipfel, TD 4+ mit drei Sternen. Mountain Project nennt 500 m, fünf Längen, III, nach rund 800 Fuß (245 m) eine Gabelung (rechts Modica-Noury AI5+ M5 TD, links Gabarrou-Albinoni AI4+ M4 TD-), das Seilgelände beginnt etwa 200 Fuß nach der Gabelung. Erstbegehung am 4. oder 5. Juli 1974 durch Jean-Pierre Albinoni und Patrick Gabarrou (UKC nennt den 4. Juli, SummitPost den 5. Juli, der Auszug aus Mont Blanc Lines den 5. Juli), von der Cosmiques-Hütte. Der Abschnitt zum Gipfel ist nicht beschrieben (moderates Mixed), seine Werte sind geschätzt, der Eintrag endet am Gipfel."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_GOULOTTE_MODICANOURY",
+   "name": "Goulotte Modica-Noury, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Gilles Modica und A. Noury (Jahr nicht gesichert)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ AI5+ M5 (Mountain Project, UKC)",
+   "grad_uiaa": "VI",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Modica-Noury, Gabelung, 3700 m (Höhe und Lage geschätzt)",
+     "lat": 45.8575,
+     "lon": 6.89334,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Modica-Noury, Gabelung, 3950 m (Höhe und Lage geschätzt)",
+     "lat": 45.85715,
+     "lon": 6.8916,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft, einfach, spät im Jahr breit",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=33496"
+    },
+    {
+     "name": "Unterer Teil der Rinne bis zur Gabelung nach rund 245 m, gemischt (Teilhöhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122111057/gabarrou-albinoni"
+    },
+    {
+     "name": "Rechter Ast der Gabelung, dünner und steiler, AI5+ M5, rund 500 m bis zum Ende der Hauptschwierigkeiten (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122158960/modica-noury"
+    },
+    {
+     "name": "Mixed-Gelände zum Gipfel, Werte geschätzt",
+     "von_z": 3950,
+     "bis_z": 4248,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/122158960/modica-noury"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/122158960/modica-noury",
+    "https://www.mountainproject.com/route/122111057/gabarrou-albinoni",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://summitpost.org/mont-blanc-du-tacul/417600/c-150271",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=33496",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577"
+   ],
+   "offen": "Mountain Project beschreibt die Route als rechten, dünneren und steileren Ast des Couloirs rechts vom Gervasutti- und Jäger-Couloir, 497 m, vier Längen, III, AI5+ M5 TD, mit Gabelung in der oberen Hälfte (links Gabarrou-Albinoni). UKC nennt TD+ 5+ mit drei Sternen. SummitPost führt die Goulotte mit Gilles Modica und A. Noury (500 bis 550 m), nennt aber das Datum 23. und 24. Juni 1960, das zu den Jahren der Daten und anderer Listen (1979) nicht passt, das Jahr der Erstbegehung bleibt deshalb ungesichert. Das Jahr 1979 der Daten nennt auch thecrag (nur als Suchergebnis gelesen). Der obere Teil und die Abschnittsgrenzen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_SCOTCH_ON_THE_ROCKS",
+   "name": "Scotch on the Rocks, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1995,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1995)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1 4 (UKC)",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scotch on the Rocks, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scotch on the Rocks, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    },
+    {
+     "name": "Mixed-Wand der Ostwand, ED1 4 (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. UKC führt Scotch on the Rocks mit ED1 4, Gulliver nennt eine Länge von 350 m (ED, Ost, Eintrag vom 25.01.2020). Erstbegeher und Jahr stehen in keiner gelesenen Quelle, das Jahr 1995 steht nur in den Daten. Der Verlauf im Einzelnen steht nirgends."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_SLAVE_TO_THE_RHYTHM",
+   "name": "Slave to the Rhythm, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Andy Parkin und Taylor, 1997 (nach Alpinist, vollständige Begehung)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV/6+ (Alpinist)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Slave to the Rhythm, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Slave to the Rhythm, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/nick-bullock-slave-to-the-rhythm/"
+    },
+    {
+     "name": "Mixed-Wand ganz rechts in der Ostwand, IV/6+, dünne Eislängen (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/nick-bullock-slave-to-the-rhythm/"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/nick-bullock-slave-to-the-rhythm/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/newswire/nick-bullock-slave-to-the-rhythm/",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Alpinist nennt Slave to the Rhythm (IV/6+, Parkin-Taylor, 1997) ganz rechts in der Ostwand, Nick Bullock verglich eine der dünnen Eislängen mit Omega an der Westwand der Petites Jorasses. Alpinist nennt die vollständige Begehung von 1997, ob es einen früheren Versuch gab, steht nirgends. Der Verlauf steht in keiner gelesenen Quelle."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_VOL_DE_NUIT",
+   "name": "Vol de Nuit, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1997)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vol de Nuit, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vol de Nuit, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Mixed-Wand der Ostwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route, weder Grad noch Erstbegeher noch Verlauf. Das Jahr 1997 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_PINOCCHIO",
+   "name": "Pinocchio, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1994)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2 6+ (UKC), ED- (Gulliver)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pinocchio, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pinocchio, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    },
+    {
+     "name": "Mixed-Wand der Ostwand, ED2 6+ (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. UKC führt Pinocchio mit ED2 6+ und drei Sternen, Gulliver nennt ED- und 450 m (Ost, Eintrag vom 06.04.2025). Die Grade der beiden Quellen unterscheiden sich. Erstbegeher und Jahr stehen in keiner gelesenen Quelle, das Jahr 1994 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_LITTLE_WHIPPER",
+   "name": "Little Whipper, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1998,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1998)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Little Whipper, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Little Whipper, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Mixed-Wand der Ostwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route. Das Jahr 1998 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_HIDDEN_COULOIR",
+   "name": "Hidden Couloir, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1974)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hidden Couloir, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hidden Couloir, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Mixed-Rinne der Ostwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Quelle (mon-sejour-en-montagne.com, nur als Suchergebnis gelesen) erwähnt das Hidden Couloir als Landmarke unter einem Vorgipfel der Kairos-Route, mehr nicht. Weder Grad noch Erstbegeher noch Verlauf stehen in einer gelesenen Quelle, das Jahr 1974 steht nur in den Daten und ist ungesichert (Albinoni-Gabarrou stammt auch von 1974)."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_PILIER_DE_LA_QUILLE",
+   "name": "Pilier de la Quille, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Mollaret und Seigneur, 1965",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED- 6b oder 5+ A2 (SummitPost)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilier de la Quille, Mitte, 3800 m (Höhe und Lage geschätzt)",
+     "lat": 45.85736,
+     "lon": 6.89264,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pilier de la Quille, Mitte, 4100 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.88996,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeilerfuß und unterer Pfeiler, Fels und Schnee (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Schlüssellängen des Pfeilers, 6b oder 5+ und A2 (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4100,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Oberer Pfeiler zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 4100,
+     "bis_z": 4248,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://summitpost.org/mont-blanc-du-tacul/417600/c-150271"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "SummitPost führt den Pilier de la Quille mit Mollaret und Seigneur 1965, 800 m, ED-, 6b oder 5+ und A2, als eine der weniger bekannten Linien zwischen Gervasutti-Couloir und Supercouloir. Weder Verlauf noch Längen noch Zustieg stehen in einer gelesenen Quelle, alle Werte sind geschätzt, die Gesteinsart (Granit nach UKC-Seite) belegt."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_COULOIR_MACHO_DIRECT",
+   "name": "Couloir Macho, direkter Weg, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Macho, 1973 (Name und Jahr nach SummitPost, für das Couloir)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ (SummitPost, UKC)",
+   "grad_uiaa": "V",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Macho, Mitte, 3800 m (Höhe und Lage geschätzt)",
+     "lat": 45.85736,
+     "lon": 6.89264,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Couloir Macho, Mitte, 4050 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.8906,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft (Höhe geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3500,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Couloir mit 70 Grad bis zum Gipfel, rund 800 m (Teilhöhen geschätzt)",
+     "von_z": 3500,
+     "bis_z": 4200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Ausstieg zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 4200,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "SummitPost führt das Couloir Macho (Macho, 1973, 800 m, TD+, 70 Grad, IV 4) auf, UKC führt Macho Couloir Direct mit TD+ und drei Sternen. Ob die Variante von 1973 stammt, steht nicht in den Quellen, das Jahr gilt für das Couloir. Der Abstieg des Couloirs per Ski gelang 1994 (Alpine-Journal-Auszug in UKC). Die Abschnittswerte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_D_DAY",
+   "name": "D-Day, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 2004)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D-Day, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D-Day, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Mixed-Wand der Ostwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route. Das Jahr 2004 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_COCO_FESSE",
+   "name": "Coco Fesse, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1986)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Coco Fesse, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Coco Fesse, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und unterer Teil (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Mixed-Wand der Ostwand (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route. Das Jahr 1986 steht nur in den Daten."
+  },
+  {
+   "id": "ROUTE_MONT_BLANC_DU_TACUL_EAST_FACE_TOTEM",
+   "name": "Totem, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt (Daten: 1988)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Totem, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Totem, Mitte, 4000 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.89125,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Randkluft und Wandfuß (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    },
+    {
+     "name": "Felswand mit Rissen (Teilhöhen und Werte geschätzt)",
+     "von_z": 3550,
+     "bis_z": 4150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    },
+    {
+     "name": "Gipfelhang (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=8577"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "https://www.gulliver.it/?p=140840"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Mont Blanc du Tacul east face \"Slave to the Rhythm\" \"Vol de Nuit\" \"Little Whipper\" first ascent grade",
+    "Mont Blanc du Tacul face est \"Coco Fesse\" \"Totem\" \"D-Day\" \"Hidden Couloir\" \"Pinocchio\" voie ouverture"
+   ],
+   "offen": "Nur der Name ist belegt. Außer dem Namen in daten/routen.json fand sich in keiner gelesenen Quelle etwas zu dieser Route, weder Grad noch Erstbegeher noch Verlauf, das Jahr 1988 steht nur in den Daten. Die Routenart (Felswand) nach den Daten."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DU_TACUL_GERVASUTTI_PILLAR",
+   "name": "Gervasutti-Pfeiler, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Fornelli und G. Mauro, 1951",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ 6a oder 5+ A1 (SummitPost)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gervasutti-Pfeiler, Mitte, 3750 m (Höhe und Lage geschätzt)",
+     "lat": 45.85743,
+     "lon": 6.89299,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gervasutti-Pfeiler, Mitte, 4050 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.8906,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeilerfuß, Fels und Schnee (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/253955/gervasutti-pillar.html"
+    },
+    {
+     "name": "Hauptpfeiler, 6a oder 5+ mit A1 (Teilhöhen geschätzt)",
+     "von_z": 3750,
+     "bis_z": 4100,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Gemischtes Gelände und kleiner Schneegrat zum Gipfel",
+     "von_z": 4100,
+     "bis_z": 4248,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/253955/gervasutti-pillar.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/route/253955/gervasutti-pillar.html",
+    "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.ukclimbing.com/articles/page.php?id=3426"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=3426",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "SummitPost führt den Gervasutti-Pfeiler mit P. Fornelli und G. Mauro, 800 m, TD+, 6a oder 5+ und A1, zwischen Drei-Zinnen-Pfeiler (links) und Boccalatte-Pfeiler (rechts): Pfeiler hinauf, gemischtes Gelände und kleiner Schneegrat zum Gipfel, Abstieg über die Nordostwand (Normalweg), Start von Cosmiques- oder Torino-Hütte. Der Name Gervasutti-Pfeiler entstand 1951 (Alpine-Journal-Auszug in UKC), der Pfeiler ist auch Startvariante des Supercouloirs. Die Abschnittswerte sind geschätzt. Die Route steht nicht in daten/routen.json und kommt nach der Alpenregel dazu (Wand von 800 m, bekannte Linie)."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DU_TACUL_BOCCALATTE_PILLAR",
+   "name": "Boccalatte-Pfeiler, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Boccalatte und Pietrasanta, 1936",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "TD 5+ (SummitPost), D+ (UKC)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand, Gletscherbecken (Höhe nach Gulliver, Lage aus dem Gitter)",
+     "lat": 45.85819,
+     "lon": 6.89569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boccalatte-Pfeiler, Mitte, 3800 m (Höhe und Lage geschätzt)",
+     "lat": 45.85736,
+     "lon": 6.89264,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Boccalatte-Pfeiler, Mitte, 4100 m (Höhe und Lage geschätzt)",
+     "lat": 45.85708,
+     "lon": 6.88996,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeilerfuß und unterer Pfeiler, Fels und Schnee (Teilhöhen geschätzt)",
+     "von_z": 3450,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Hauptpfeiler, 5+ (Teilhöhen geschätzt)",
+     "von_z": 3800,
+     "bis_z": 4150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    },
+    {
+     "name": "Oberer Pfeiler zum Gipfel (Teilhöhen geschätzt)",
+     "von_z": 4150,
+     "bis_z": 4248,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mb-de-tacul-the-ne-face/273849/c-966291",
+    "https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "https://www.summitpost.org/route/253955/gervasutti-pillar.html"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/crag.php?id=8577",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "SummitPost führt den Boccalatte-Pfeiler (Boccalatte und Pietrasanta, 1936, 850 m, TD, 5+) als erste Route der Wand, UKC nennt ihn Central Spur, D+. Verlauf und Längen stehen in keiner gelesenen Quelle, die Abschnittswerte sind geschätzt. Die Route steht nicht in daten/routen.json und kommt nach der Alpenregel dazu (Wand von 850 m)."
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DU_TACUL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1855,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Edward Shirley Kennedy und Charles Hudson (Gipfel 1855)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III (Rockfax)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi (Höhe nach UKC, Lage aus dem Gitter)",
+     "lat": 45.86653,
+     "lon": 6.89181,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter der Nordwand (Höhe und Lage geschätzt)",
+     "lat": 45.86314,
+     "lon": 6.88286,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter (Höhe und Lage geschätzt)",
+     "lat": 45.85955,
+     "lon": 6.88576,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang von etwa 35 Grad, große Spalte, ihre Größe wechselt im Jahr (Teilhöhen geschätzt)",
+     "von_z": 3532,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Mittelteil, je nach Seracgefahr geradeaus und links am Ende der Chéré-Rinne vorbei oder nach rechts über die Wand zur Nordwestschulter (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Schulter über flache Schneehänge (Teilhöhen geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Leichte Felsen am Gipfel",
+     "von_z": 4200,
+     "bis_z": 4248,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=96260",
+    "https://www.ukclimbing.com/articles/page.php?id=14651",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=96260",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "Rockfax (UKC) nennt III, 800 m, 5 bis 6 Stunden: Schneehang mit 35 Grad, große Spalte, je nach Seracgefahr geradeaus und links oder rechts über die Wand zur Nordwestschulter, dann Schneehänge und leichte Gipfelfelsen, Abstieg über dieselbe Linie, Spaltengefahr immer, Seracgefahr und Lawinen bei Windverfrachtung. Das Alpine-Journal-Auszug in UKC (Mont Blanc Lines von Alex Buisse) nennt den Gipfel erstmals 1855 durch Edward Shirley Kennedy und Charles Hudson erreicht, bei der Suche nach einem Weg auf den Mont Blanc, und warnt vor Spalten, Lawinen und Seracs (acht Tote 2008, zwei 2013, einer 2016). Der Name Daniel Rousseau in daten/routen.json stimmt mit keiner gelesenen Quelle überein und steht nicht als Erstbegeher. Länge, Teilhöhen und die Lage der Spalte sind geschätzt, die Linie ist nicht ganz festgelegt (zwei Möglichkeiten).",
+   "gleich_wie": "ROUTE_MONT_BLANC_DU_TACUL_NORMAL_ROUTE_FROM_COL_DU_MIDI"
+  },
+  {
+   "id": "MM_NEU_MONT_BLANC_DU_TACUL_ABSTIEG",
+   "name": "Üblicher Abstieg, über die Nordwand zum Col du Midi",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III (Rockfax)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Col du Midi (Höhe nach UKC, Lage aus dem Gitter)",
+     "lat": 45.86653,
+     "lon": 6.89181,
+     "z": 3532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenzone unter der Nordwand (Höhe und Lage geschätzt)",
+     "lat": 45.86314,
+     "lon": 6.88286,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestschulter (Höhe und Lage geschätzt)",
+     "lat": 45.85955,
+     "lon": 6.88576,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mont Blanc du Tacul (Höhe und Lage nach Massivliste)",
+     "lat": 45.85639,
+     "lon": 6.88778,
+     "z": 4248,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang von etwa 35 Grad, große Spalte, ihre Größe wechselt im Jahr (Teilhöhen geschätzt)",
+     "von_z": 3532,
+     "bis_z": 3700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Mittelteil, je nach Seracgefahr geradeaus und links am Ende der Chéré-Rinne vorbei oder nach rechts über die Wand zur Nordwestschulter (Teilhöhen geschätzt)",
+     "von_z": 3700,
+     "bis_z": 3950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Schulter über flache Schneehänge (Teilhöhen geschätzt)",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    },
+    {
+     "name": "Leichte Felsen am Gipfel",
+     "von_z": 4200,
+     "bis_z": 4248,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=96260"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=96260",
+    "https://www.ukclimbing.com/articles/page.php?id=14651",
+    "https://www.mountainproject.com/area/122711099/tacul-east-and-pointe-lachenal-south-faces?print=1",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Mont Blanc du Tacul east face triangle du Tacul routes Gervasutti couloir Supercouloir Goulotte Albinoni Gabarrou Modica Noury Pilier de la Quille ukclimbing",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=96260",
+    "Abruf https://www.ukclimbing.com/articles/page.php?id=14651"
+   ],
+   "offen": "Der Abstieg geht nach UKC über die Linie des Normalwegs zurück zum Col du Midi (Seracgefahr), die Linie wiederholt den Aufstieg. Rockfax (UKC) nennt III, 800 m, 5 bis 6 Stunden: Schneehang mit 35 Grad, große Spalte, je nach Seracgefahr geradeaus und links oder rechts über die Wand zur Nordwestschulter, dann Schneehänge und leichte Gipfelfelsen, Abstieg über dieselbe Linie, Spaltengefahr immer, Seracgefahr und Lawinen bei Windverfrachtung. Das Alpine-Journal-Auszug in UKC (Mont Blanc Lines von Alex Buisse) nennt den Gipfel erstmals 1855 durch Edward Shirley Kennedy und Charles Hudson erreicht, bei der Suche nach einem Weg auf den Mont Blanc, und warnt vor Spalten, Lawinen und Seracs (acht Tote 2008, zwei 2013, einer 2016). Der Name Daniel Rousseau in daten/routen.json stimmt mit keiner gelesenen Quelle überein und steht nicht als Erstbegeher. Länge, Teilhöhen und die Lage der Spalte sind geschätzt, die Linie ist nicht ganz festgelegt (zwei Möglichkeiten).",
+   "gleich_wie": "ROUTE_MONT_BLANC_DU_TACUL_NORMAL_ROUTE_FROM_COL_DU_MIDI"
+  }
+ ]
+}
