@@ -23,7 +23,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 38 | Mediterraneo | 5.10 A5 | Gallegos, 1982 | |
 | 40 | Turning Point | 5.11 A4+ | Grossman, 1984 | climbing-history.org/climb/8627 |
 | 44 | Central Scrutinizer | 5.11c A4+ | Grossman, Ladin, 08/1988 | |
-| 46 | Ephemeron | 5.10 A4 | Adams, Wickstrom, 04/2018 | MP 114404271/ephemeron, am 24.12. wegen Zugriffsgrenze nicht gelesen |
 | 47 | Competitive Edge (The Real Nose) | 5.10+ A4 | Cole, Grossman, 1984 | |
 | 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
@@ -37,7 +36,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 73 | Heartland | 5.10 A4+ | Barbella, Brand, 08/1987 | |
 | 75 | New Jersey Turnpike | 5.10 A4 | Hawkins, Kauk, Bard, Burton, 04/1977 | |
 | 76 | Gulf Stream | 5.9 A5 | Gerberding, Smith, Harpole, 06/1999 (SummitPost 1993, A4) | |
-| 78 | Iron Hawk | 5.9 A4 | Bard, Kauk, 09/1978 | Einstieg über El Cap Tree |
 | 79 | Hamas Fights for Freedom | 5.9 A5+ | J. Beyer, 10/2014 | |
 | 80 | Highway to Hell | 5.9 A5 | Barecz, Tivador, 10/1998 | |
 | 83 | Sticky Rice | 5.6 A4 | K. Lee, K. Kim, 05/2003 | |
@@ -57,7 +55,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | | Snake | offen | Franek, Walace, 1983 | |
 | | Allied Forces | offen | O.R. Wiik, 1999 | climbing-history.org/climb/7667 |
 | | Iron-Son | offen | Variante | |
-| | Bellagio | 5.9+ R A4 | S. Schneider, 2019 | AAJ 13201215371: zwischen Mirage und Lurking Fear, kleine Kupferköpfe, Haken, Nieten |
 
 ## Als Nächstes öffnen (beim Seitenabruf am 24.12. ans Stundenlimit gestoßen)
 
@@ -75,3 +72,4 @@ Atlantis: Suchtreffer sagt, Einstieg in der Nische links der Block Party, erste 
 Cowboys in Space (Jahrbuch 1985) ist dieselbe Route wie Lost in America (gleiche Erstbegeher, Jahr und Lage) und schon eingetragen.
 Every Man for Himself: AAJ 12200016902 (Suchtreffer) sagt, Beginn rechts von Gollum, dann durch Pacific Ocean Wall und North America Wall. Dort steht auch Dark Star, 10 Längen zwischen Chinese Water Torture und East Buttress.
 Atlantic Ocean Wall (Jahrbuch 1985): Beginn neben der Felsnarbe beim Footstool, Einmündung in den New Jersey Turnpike 8 Längen unter dem Ausstieg. Beim Nachtragen mit dem Eintrag vergleichen.
+AAJ 13201214977 (Ephemeron) noch ganz lesen: Schluss über Camp V prüfen.

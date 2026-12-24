@@ -105,7 +105,6 @@ R('MIRAGE','Mirage',1976,'Jim Bridwell, Kim Schmitz, Jim Pettigrew','VI 5.9 A4',
   ['Mirage El Capitan 1976 Bridwell Schmitz Pettigrew route starts'])
 
 F('Realm of the Flying Monkeys','VI 5.10 A3, Bosque und McDevitt 1985','bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt')
-F('Ready to Go','VI A6, Jim Beyer 2018, 17 Seillängen','Verlauf steht nur auf einem Topo, das nicht lesbar ist')
 F('Controlled Burn','A4, Jim Beyer 2021','nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben')
 
 # --- Südwestseite
@@ -361,3 +360,26 @@ R('HEAVY_METAL','Heavy Metal and Tinker Toys',1998,'Boulos Ayad, Jim Bridwell, T
   ['Gerberding El Capitan new route Gulf Stream Kaos Heavy Metal and Tinker Toys Every Man for Himself AAJ','Gulf Stream El Capitan Gerberding 1999 New Jersey Turnpike Boston Tea Party route'])
 F('Slacker’s Toil','VI 5.9 A5, Jim Beyer 2001, gut vier Seillängen Variante','laut Jahrbuch eine Variante zu Surgeon General und Lunar Eclipse, Verlauf nicht beschrieben')
 F('Welcome to Afghanistan','A4 bis A5, Jim Bridwell, rund 10 Seillängen','im Jahrbuch nur ganz rechts an der Wand genannt, Verlauf nicht beschrieben')
+
+R('READY_TO_GO','Ready to Go',2018,'Jim Beyer (allein)','VI A6, 16 Seillängen',"A3+",
+  [('Einstieg rechts der Lurking Fear',-605,'F'),('Hinüber nach links zur Mirage',-645,1700)]+von('MIRAGE',ab='Dehnender',bis='Dach und')+[('Zurück nach rechts zum West Buttress',-625,2020)]+von('WEST_BUTTRESS',ab='Thanksgiving'),
+  [S('Eigene Längen bis zur Mirage',1780,'Platte',8,80,5,3),S('Gemeinsame Längen mit der Mirage',1940,'Verschneidung',8,88,4,2),S('Querung zum West Buttress',2085,'Quergang',8,85,5,3),S('Ausstieg mit dem West Buttress','T','Riss',7,75,3,2)],
+  [AAJ+'13201215024'],
+  'Belegt: beginnt rechts der Lurking Fear (5.7 C2), teilt in der Wandmitte mehrere Längen mit der Mirage, endet auf dem West Buttress. Lage der Querungen geschätzt.',
+  ['Bellagio El Capitan Schneider 2019 Mirage Lurking Fear new route pitches'],stufe='C')
+
+R('EPHEMERON','Ephemeron',2018,'Brandon Adams, Kristoffer Wickstrom','VI 5.10 A4, 22 Seillängen',"VI+ und A4",
+  [('Eigener Einstieg rechts der Nose',75,'F'),('Zwei Längen mit Central Scrutinizer',35,1455),('Wand des Dolt Tower',14,1615),('Jardine Traverse an der Nose',-14,1765),('Länge vor der Eagle Ledge',-30,1815)]+von('THE_NOSE',ab='Camp IV',bis='Camp IV')+[('Um das Great Roof herum',8,1955)]+von('THE_NOSE',ab='Camp V',bis='Camp V')+[('Beak’n and Eggs rechts der Pancake Flake',14,2035),('Ausstieg',18,'T')],
+  [S('Eigene Längen am Einstieg',1455,'Steile Wand',8,85,5,3),S('Längen mit Central Scrutinizer und Dolt Tower',1615,'Steile Wand',8,88,5,2),S('Dünne Ritzen bis Camp IV',1895,'Riss',8,90,5,2),S('Rechts um das Great Roof',2005,'Dach und Überhang',8,95,4,2,markant=True),S('Obere Längen zum Ausstieg','T','Steile Wand',8,90,4,2)],
+  [AAJ+'13201214977','https://gripped.com/?p=25203'],
+  'Belegt: eigener Einstieg einige hundert Fuß rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V. Der Schluss über Camp V ist im Suchtreffer abgeschnitten und geschätzt.',
+  ['Ephemeron El Capitan Adams Wickstrom pitches Dolt Tower Camp V finish'],stufe='C')
+
+R('IRON_HAWK','Iron Hawk',1978,'Dale Bard, Ron Kauk','VI 5.10 A4, rund 600 m',"VI+ und A4",
+  von('ATLANTIC_OCEAN_WALL',bis='El Cap Tree')+[('Erste fünf Längen nach Westen',476,1690),('Mittlere Wand, vier Längen nach Westen',458,1845),('Wieder nach Osten',484,1915)]+von('ATLANTIC_OCEAN_WALL',ab='Obere'),
+  [S('Ansteigende Querung nach Westen',1690,'Quergang',8,90,4,2),S('Steile mittlere Wand',1845,'Steile Wand',8,92,5,2),S('Längen zurück nach Osten',1960,'Riss',8,90,4,2),S('Platten zum Ausstieg','T','Platte',7,65,4,0)],
+  ['https://gripped.com/?p=40751',SP],
+  'Belegt: die ersten fünf Längen queren nach Westen, in der Wandmitte nochmals vier Längen nach Westen, dann nach Osten. Zustieg über den El Cap Tree, oberer Teil gemeinsam mit der Atlantic Ocean Wall. Maße geschätzt.',
+  ['Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk'],stufe='C')
+
+F('Bellagio','VI 5.9+ R A4, Steve Schneider 2019','nur die Lage zwischen Mirage und Lurking Fear ist genannt')

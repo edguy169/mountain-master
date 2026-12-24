@@ -11085,7 +11085,544 @@
    ],
    "offen": "Belegt: beginnt rund 10 m rechts von Wyoming Sheep Ranch und Continental Drift, 11 eigene Längen meist nach rechts, dann 2 Längen Atlantic Ocean Wall und der New Jersey Turnpike bis oben. Seitliche Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
    "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_READY_TO_GO",
+   "name": "Ready to Go",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Jim Beyer (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI A6, 16 Seillängen",
+   "grad_uiaa": "A3+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -605,
+   "verzweigt_von": [
+    "MIRAGE",
+    "WEST_BUTTRESS"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts der Lurking Fear",
+     "lat": 37.73241,
+     "lon": -119.64186,
+     "z": 1554,
+     "genau": "geschätzt",
+     "saeule_m": -605
+    },
+    {
+     "name": "Hinüber nach links zur Mirage",
+     "lat": 37.73278,
+     "lon": -119.64154,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": -645
+    },
+    {
+     "name": "Dehnender Bogen",
+     "lat": 37.73301,
+     "lon": -119.64133,
+     "z": 1780,
+     "genau": "geschätzt",
+     "saeule_m": -675
+    },
+    {
+     "name": "Dach und Verschneidungssystem",
+     "lat": 37.73308,
+     "lon": -119.64096,
+     "z": 1940,
+     "genau": "geschätzt",
+     "saeule_m": -685
+    },
+    {
+     "name": "Zurück nach rechts zum West Buttress",
+     "lat": 37.73286,
+     "lon": -119.64071,
+     "z": 2020,
+     "genau": "geschätzt",
+     "saeule_m": -625
+    },
+    {
+     "name": "Thanksgiving Ledge",
+     "lat": 37.73287,
+     "lon": -119.64042,
+     "z": 2085,
+     "genau": "geschätzt",
+     "saeule_m": -570
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73302,
+     "lon": -119.64017,
+     "z": 2158,
+     "genau": "geschätzt",
+     "saeule_m": -570
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eigene Längen bis zur Mirage",
+     "bis_z": 1780,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215024",
+     "haken": 3,
+     "von_z": 1554
+    },
+    {
+     "name": "Gemeinsame Längen mit der Mirage",
+     "bis_z": 1940,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215024",
+     "haken": 2,
+     "von_z": 1780
+    },
+    {
+     "name": "Querung zum West Buttress",
+     "bis_z": 2085,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215024",
+     "haken": 3,
+     "von_z": 1940
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2085,
+     "bis_z": 2158,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/crag/8023/el-capitan",
+     "haken": 1
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215024"
+   ],
+   "gesucht": [
+    "Bellagio El Capitan Schneider 2019 Mirage Lurking Fear new route pitches"
+   ],
+   "offen": "Belegt: beginnt rechts der Lurking Fear (5.7 C2), teilt in der Wandmitte mehrere Längen mit der Mirage, endet auf dem West Buttress. Lage der Querungen geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_EPHEMERON",
+   "name": "Ephemeron",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "erstbegeher": "Brandon Adams, Kristoffer Wickstrom",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4, 22 Seillängen",
+   "grad_uiaa": "VI+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 75,
+   "verzweigt_von": [
+    "THE_NOSE"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Eigener Einstieg rechts der Nose",
+     "lat": 37.72874,
+     "lon": -119.63626,
+     "z": 1288,
+     "genau": "geschätzt",
+     "saeule_m": 75
+    },
+    {
+     "name": "Zwei Längen mit Central Scrutinizer",
+     "lat": 37.72933,
+     "lon": -119.63695,
+     "z": 1455,
+     "genau": "geschätzt",
+     "saeule_m": 35
+    },
+    {
+     "name": "Wand des Dolt Tower",
+     "lat": 37.73001,
+     "lon": -119.63706,
+     "z": 1615,
+     "genau": "geschätzt",
+     "saeule_m": 14
+    },
+    {
+     "name": "Jardine Traverse an der Nose",
+     "lat": 37.72997,
+     "lon": -119.63628,
+     "z": 1765,
+     "genau": "geschätzt",
+     "saeule_m": -14
+    },
+    {
+     "name": "Länge vor der Eagle Ledge",
+     "lat": 37.72996,
+     "lon": -119.63595,
+     "z": 1815,
+     "genau": "geschätzt",
+     "saeule_m": -30
+    },
+    {
+     "name": "Camp IV",
+     "lat": 37.73,
+     "lon": -119.63597,
+     "z": 1895,
+     "genau": "geschätzt",
+     "saeule_m": -25
+    },
+    {
+     "name": "Um das Great Roof herum",
+     "lat": 37.73016,
+     "lon": -119.6368,
+     "z": 1955,
+     "genau": "geschätzt",
+     "saeule_m": 8
+    },
+    {
+     "name": "Camp V",
+     "lat": 37.73013,
+     "lon": -119.63666,
+     "z": 2005,
+     "genau": "geschätzt",
+     "saeule_m": 0
+    },
+    {
+     "name": "Beak’n and Eggs rechts der Pancake Flake",
+     "lat": 37.73037,
+     "lon": -119.6371,
+     "z": 2035,
+     "genau": "geschätzt",
+     "saeule_m": 14
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73048,
+     "lon": -119.63711,
+     "z": 2133,
+     "genau": "geschätzt",
+     "saeule_m": 18
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eigene Längen am Einstieg",
+     "bis_z": 1455,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214977",
+     "haken": 3,
+     "von_z": 1288
+    },
+    {
+     "name": "Längen mit Central Scrutinizer und Dolt Tower",
+     "bis_z": 1615,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214977",
+     "haken": 2,
+     "von_z": 1455
+    },
+    {
+     "name": "Dünne Ritzen bis Camp IV",
+     "bis_z": 1895,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214977",
+     "haken": 2,
+     "von_z": 1615
+    },
+    {
+     "name": "Rechts um das Great Roof",
+     "bis_z": 2005,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214977",
+     "haken": 2,
+     "von_z": 1895
+    },
+    {
+     "name": "Obere Längen zum Ausstieg",
+     "bis_z": 2133,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214977",
+     "haken": 2,
+     "von_z": 2005
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214977",
+    "https://gripped.com/?p=25203"
+   ],
+   "gesucht": [
+    "Ephemeron El Capitan Adams Wickstrom pitches Dolt Tower Camp V finish"
+   ],
+   "offen": "Belegt: eigener Einstieg einige hundert Fuß rechts der Nose, nach rund 500 Fuß zwei Längen mit Central Scrutinizer, Dolt Tower, Jardine Traverse, Camp IV, um das Great Roof zum Camp V. Der Schluss über Camp V ist im Suchtreffer abgeschnitten und geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_IRON_HAWK",
+   "name": "Iron Hawk",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Dale Bard, Ron Kauk",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4, rund 600 m",
+   "grad_uiaa": "VI+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 540,
+   "verzweigt_von": [
+    "ATLANTIC_OCEAN_WALL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg im überhängenden Ostteil",
+     "lat": 37.73094,
+     "lon": -119.63242,
+     "z": 1430,
+     "genau": "geschätzt",
+     "saeule_m": 540
+    },
+    {
+     "name": "El Cap Tree",
+     "lat": 37.73105,
+     "lon": -119.63273,
+     "z": 1565,
+     "genau": "geschätzt",
+     "saeule_m": 518
+    },
+    {
+     "name": "Erste fünf Längen nach Westen",
+     "lat": 37.73102,
+     "lon": -119.63319,
+     "z": 1690,
+     "genau": "geschätzt",
+     "saeule_m": 476
+    },
+    {
+     "name": "Mittlere Wand, vier Längen nach Westen",
+     "lat": 37.73098,
+     "lon": -119.63341,
+     "z": 1845,
+     "genau": "geschätzt",
+     "saeule_m": 458
+    },
+    {
+     "name": "Wieder nach Osten",
+     "lat": 37.73111,
+     "lon": -119.63309,
+     "z": 1915,
+     "genau": "geschätzt",
+     "saeule_m": 484
+    },
+    {
+     "name": "Obere Längen mit Iron Hawk",
+     "lat": 37.73113,
+     "lon": -119.63304,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 492
+    },
+    {
+     "name": "Ausstieg über Platten",
+     "lat": 37.7313,
+     "lon": -119.63303,
+     "z": 2076,
+     "genau": "geschätzt",
+     "saeule_m": 495
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anderthalb Längen des Tangerine Trip und Weg zum Baum",
+     "bis_z": 1565,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 1,
+     "von_z": 1430
+    },
+    {
+     "name": "Ansteigende Querung nach Westen",
+     "bis_z": 1690,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=40751",
+     "haken": 2,
+     "von_z": 1565
+    },
+    {
+     "name": "Steile mittlere Wand",
+     "bis_z": 1845,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=40751",
+     "haken": 2,
+     "von_z": 1690
+    },
+    {
+     "name": "Längen zurück nach Osten",
+     "bis_z": 1960,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=40751",
+     "haken": 2,
+     "von_z": 1845
+    },
+    {
+     "name": "New Jersey Turnpike und Iron Hawk",
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 2,
+     "von_z": 1960
+    },
+    {
+     "name": "Kühne Platten zum Ausstieg",
+     "bis_z": 2076,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 0,
+     "von_z": 2000
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gripped.com/?p=40751",
+    "https://www.summitpost.org/el-capitan/150993"
+   ],
+   "gesucht": [
+    "Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk"
+   ],
+   "offen": "Belegt: die ersten fünf Längen queren nach Westen, in der Wandmitte nochmals vier Längen nach Westen, dann nach Osten. Zustieg über den El Cap Tree, oberer Teil gemeinsam mit der Atlantic Ocean Wall. Maße geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
   }
  ],
- "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben. Zenyatta Mondatta (VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen): Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben. Eagle's Way (VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen): Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben. Native Son (VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen): nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen. Virginia (VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen): nur eine kurze Einstiegsvariante zum Tangerine Trip. Scorched Earth (VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen): kein Verlauf beschrieben. Born Under a Bad Sign (VI 5.10 A5, Price und Washick 1979, 14 Seillängen): nur die Lage rechts der Lunar Eclipse ist genannt. Lunar Eclipse (VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen): Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben. Slacker’s Toil (VI 5.9 A5, Jim Beyer 2001, gut vier Seillängen Variante): laut Jahrbuch eine Variante zu Surgeon General und Lunar Eclipse, Verlauf nicht beschrieben. Welcome to Afghanistan (A4 bis A5, Jim Bridwell, rund 10 Seillängen): im Jahrbuch nur ganz rechts an der Wand genannt, Verlauf nicht beschrieben."
+ "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben. Zenyatta Mondatta (VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen): Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben. Eagle's Way (VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen): Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben. Native Son (VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen): nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen. Virginia (VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen): nur eine kurze Einstiegsvariante zum Tangerine Trip. Scorched Earth (VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen): kein Verlauf beschrieben. Born Under a Bad Sign (VI 5.10 A5, Price und Washick 1979, 14 Seillängen): nur die Lage rechts der Lunar Eclipse ist genannt. Lunar Eclipse (VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen): Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben. Slacker’s Toil (VI 5.9 A5, Jim Beyer 2001, gut vier Seillängen Variante): laut Jahrbuch eine Variante zu Surgeon General und Lunar Eclipse, Verlauf nicht beschrieben. Welcome to Afghanistan (A4 bis A5, Jim Bridwell, rund 10 Seillängen): im Jahrbuch nur ganz rechts an der Wand genannt, Verlauf nicht beschrieben. Bellagio (VI 5.9+ R A4, Steve Schneider 2019): nur die Lage zwischen Mirage und Lurking Fear ist genannt."
 }
