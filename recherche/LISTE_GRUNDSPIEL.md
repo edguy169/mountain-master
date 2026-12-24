@@ -106,7 +106,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 21.1 Gesäuse und Hochschwab, Planspitze (2 Ziele, 7 Einträge)
 
-- [ ] Hochtor (2369 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Hochtor.json`
+- [x] Hochtor (2369 m), 0, `recherche/massiv_26/NEU_Gesäuse und Hochschwab_Hochtor.json`
 - [ ] Planspitze (2117 m), 7, `recherche/massiv_26/OBJ_ALPS_ENNSTAL_ALPS_PLANSPITZE.json`
 
 ## Stück 23.1 Gesäuse und Hochschwab, Heukuppe (Rax) (1 Ziele, 0 Einträge)
