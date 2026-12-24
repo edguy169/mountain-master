@@ -148,6 +148,7 @@ public sealed class Vorausschau
     /// <returns>null, wenn es so nicht geht.</returns>
     public Stellenblick? Stelle(IReadOnlyList<Mitglied> seil, Stelle st, Technik technik, DateTime wann, bool abwaerts = false, Stellenlauf? lauf = null, bool nachziehen = false, bool neuland = false)
     {
+        if (Schnell is { } fern) return fern.Stelle(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         // Solange sich an Leuten und Tageszeit nichts ändert, sieht dieselbe Stelle gleich aus. An der, an der sie schon scheiterten, wird immer neu gerechnet
         if (lauf is { Versuche: > 0 } or { Verfehlt: not null } or { Fortschritt: > 0 }) return Rechne(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
         var h = new HashCode(); foreach (var l in seil) h.Add(Stempel(l)); h.Add(abwaerts); h.Add(nachziehen); h.Add(neuland);
@@ -159,7 +160,11 @@ public sealed class Vorausschau
     }
     private readonly Dictionary<(Stelle, Technik, int, int), Stellenblick?> _gemerkt = new();
     /// <summary>Jemand weiß mehr über den Berg oder hat andere Sachen dabei, alles muss neu geschätzt werden.</summary>
-    public void Vergiss() => _gemerkt.Clear();
+    public void Vergiss() { _gemerkt.Clear(); Schnell?.Vergiss(); }
+    /// <summary>Für ferne Touren (WM-E): dieselbe Rechnung für eine Stelle, nur schneller. Beim Spieler immer null.</summary>
+    internal Karriere.Fern.Fernblick? Schnell { get; set; }
+    /// <summary>Die Rechnung selbst, ohne etwas zu merken.</summary>
+    internal Stellenblick? RechneGenau(IReadOnlyList<Mitglied> seil, Stelle st, Technik technik, DateTime wann, bool abwaerts, Stellenlauf? lauf, bool nachziehen, bool neuland) => Rechne(seil, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
 
     /// <summary>Alles, wovon abhängt, wie gut er gerade klettert und geht, so grob, dass es sich nicht jede Stunde ändert.</summary>
     internal static int Stempel(Mitglied l)

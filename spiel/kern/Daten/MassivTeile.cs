@@ -49,6 +49,14 @@ public sealed class Route
         WertFels = q.WertFels, WertEis = q.WertEis, Wand = q.Wand, LaengeM = q.LaengeM, Hoehenmeter = q.Hoehenmeter, OhneLinie = q.OhneLinie, Felder = q.Felder, Abschnitte = q.Abschnitte, Linie = q.Linie,
     };
 
+    /// <summary>Derselbe Eintrag im Etappenblatt (WM-E): mit den Feldnummern des Blatts und ohne die genaue Linie, die nur die Ansicht braucht.</summary>
+    internal Route ImBlatt(int[] felder) => new()
+    {
+        Nr = Nr, Id = Id, Ziel = Ziel, Name = Name, Jahr = Jahr, Vor1963 = Vor1963, Erstbegeher = Erstbegeher, Versuch = Versuch, LeichtesterWeg = LeichtesterWeg, Grad = Grad, Stufe = Stufe,
+        GleichWie = GleichWie, Folgt = Folgt, Wichtig = Wichtig, RangBis1962 = RangBis1962, FreiBis1962 = FreiBis1962,
+        WertFels = WertFels, WertEis = WertEis, Wand = Wand, LaengeM = LaengeM, Hoehenmeter = Hoehenmeter, OhneLinie = OhneLinie, Felder = felder, Abschnitte = Abschnitte, Linie = Array.Empty<(double, double, double)>(),
+    };
+
     /// <summary>
     /// Woran man den leichtesten Weg und den üblichen Abstieg erkennt (P335): am Namen, oder, wo er einen eigenen Namen hat ("East Ledges"), an dem Satz,
     /// mit dem die Recherche ihn so nennt. "Leichteste Route der Südwand" ist nicht gemeint.

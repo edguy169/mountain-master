@@ -152,6 +152,7 @@ public sealed class Lagerregeln
     public Windschutz Schutz(Gelaende g, int feld)
     {
         if (g.Grat[feld] != 0 || Sattel(g, feld)) return Windschutz.Ausgesetzt;
+        if (g.Schutz is { } fertig) return (Windschutz)fertig[feld];
         return g.Hoehen is { } h ? Schutz(h, g.HauptwindGrad, g.X[feld], g.Y[feld]) : Windschutz.Normal;
     }
 

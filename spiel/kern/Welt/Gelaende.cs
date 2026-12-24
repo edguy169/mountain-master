@@ -26,6 +26,8 @@ public sealed class Gelaende
     public IReadOnlyList<Bergort> Orte { get; }
     public IReadOnlyList<Wandnetz> Wandnetze { get; }
     public Hoehengitter? Hoehen { get; }
+    /// <summary>Wie geschützt jedes Feld liegt, wenn das Gelände aus einem Etappenblatt kommt und keine Höhen hat (WM-E), sonst null.</summary>
+    internal byte[]? Schutz { get; init; }
 
     // ---- Angaben je Feld, Bedeutung in FORMAT.md ------------------------------------------------------------------------------
 
@@ -89,6 +91,9 @@ public sealed class Gelaende
     private readonly Umkreis _felderNah, _orteNah;
     private readonly int[] _gipfel;
 
+    /// <summary>Beim Montblanc steht in ein paar Feldern die Zahl der Haken statt der Güte der Risse (FORMAT.md kennt nur 0 bis 4). Das zählt wie nicht bekannt, sonst stürzt jede Tour dort ab (gefunden mit WM-E).</summary>
+    private static byte[] Hoechstens4(byte[] h) => Array.Exists(h, x => x > 4) ? Array.ConvertAll(h, x => x > 4 ? (byte)0 : x) : h;
+
     /// <summary>Schlägt alles einmal nach. Die Nachbarpaare des Massivs werden danach freigegeben.</summary>
     public Gelaende(Massiv m)
     {
@@ -98,7 +103,7 @@ public sealed class Gelaende
         X = m.F4("x"); Y = m.F4("y"); Z = m.F4("z"); ZMin = m.F4("zmin"); ZMax = m.F4("zmax"); Flaeche = m.F4("flaeche");
         Steil = m.U1("steil"); SteilLeicht = m.U1("steil_leicht"); SteilSchwer = m.U1("steil_schwer"); Richtung = m.U1("richtung");
         Art = m.U1("art"); Baustein = m.U1("baustein"); Boden = m.U1("boden"); Gletscher = m.U1("gletscher"); Gestein = m.U1("gestein");
-        Griffe = m.U1("griffe"); Fest = m.U1("fest"); Fels = m.U1("fels"); Eis = m.U1("eis"); Haken = m.U1("haken"); AnteilEis = m.U1("anteil_eis");
+        Griffe = m.U1("griffe"); Fest = m.U1("fest"); Fels = m.U1("fels"); Eis = m.U1("eis"); Haken = Hoechstens4(m.U1("haken")); AnteilEis = m.U1("anteil_eis");
         Lager = m.U1("lager"); Grat = m.U1("grat");
         LawinenHang = m.U4("law_hang"); Lawinen = new[] { m.U2("law_1"), m.U2("law_2"), m.U2("law_3"), m.U2("law_4") };
         LawinenRichtung = m.U1("law_richtung"); LawinenWand = m.U1("law_wand"); Serac = m.F4("serac"); Stein = m.F4("stein");

@@ -69,7 +69,7 @@ public sealed partial class Spielkern
             }
         return null;
     }
-    private bool InDerWand(int feld) => Linien.Wandende.Von(Gelaende!, feld, Linienplaner.Regeln) == Linien.Linienende.InDerWand;
+    private bool InDerWand(int feld) => Blatt is { } b ? b.EndetInDerWand(feld) : Linien.Wandende.Von(Gelaende!, feld, Linienplaner.Regeln) == Linien.Linienende.InDerWand;
     /// <summary>Eine eigene Linie kommt ins Linienbuch, damit der Wert der Tour sie später findet (P340).</summary>
     private string? TrageLinieEin(Weg weg)
     {

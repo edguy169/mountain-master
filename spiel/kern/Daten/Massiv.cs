@@ -24,7 +24,7 @@ public sealed record SpaltenInfo(string Name, string Typ, int Von);
 /// Bilder und feines Gelände für die 3D-Ansicht liest die Oberfläche selbst aus den Dateien des Massivs (P325).
 /// Nachgeschlagen wird in <see cref="Welt.Gelaende"/>.
 /// </summary>
-public sealed class Massiv : IDisposable
+public sealed partial class Massiv : IDisposable
 {
     /// <summary>So fein müssen die Höhen mindestens sein, mit denen gerechnet wird, was man von wo sieht, in Metern je Punkt. Siehe <see cref="HoehenStufe"/>.</summary>
     public const double HoehenRes = 20;
