@@ -1,0 +1,1393 @@
+{
+ "ziel": "NEU|Karwendel|Grubenkarspitze",
+ "name": "Grubenkarspitze",
+ "hoehe": 2663,
+ "lat": 47.38062,
+ "lon": 11.52217,
+ "gestein": [
+  {
+   "was": "Nordostwand und Gipfel",
+   "gestein": "Wettersteinkalk (nach der Lage in der Hinterautal-Vomper-Kette)",
+   "fest": "normal",
+   "quelle": "https://austria-forum.org/af/AustriaWiki/Birkkarspitze"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Grubenkarspitze",
+   "lat": 47.38062,
+   "lon": 11.52217,
+   "z": 2663,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte P. 2507 zwischen Grubenkarspitze und Roßlochspitze",
+   "lat": 47.3783,
+   "lon": 11.5215,
+   "z": 2507,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+  },
+  {
+   "art": "ort",
+   "name": "Kastenalm im Hinterautal",
+   "lat": 47.3722,
+   "lon": 11.4325,
+   "z": 1220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+  },
+  {
+   "art": "huette",
+   "name": "Falkenhütte",
+   "lat": 47.3997,
+   "lon": 11.4989,
+   "z": 1848,
+   "genau": "geschätzt",
+   "baujahr": 1923,
+   "lager": 3,
+   "quelle": "https://austria-forum.org/af/AustriaWiki/Falkenh%C3%BCtte",
+   "bemerkung": "Erbaut 1921 bis 1923, eingeweiht 1924"
+  }
+ ],
+ "bemerkung_orte": "Lage der Orte aus dem Höhenraster geschätzt. Die Nordostwand fällt im Raster von rund 2620 auf 1650 m ab.",
+ "bemerkung_fehlend": "Die Führer des Alpenvereins als PDF waren nicht abrufbar, deshalb fehlen die Verläufe fast aller Wandrouten. Nicht aufgenommen: Nordostwand und Ostwandführe (1981), Triathlon (1986), Diagonale zum Paradies (2013, Einstiegsvariante), Westwand (1945, Rebitsch und Dressel), Neue Westwand (1973), Olympiaweg (1972) und Jugendtraum (1985). Das Gestein ist aus der Angabe zur Birkkarspitze derselben Kette übernommen.",
+ "routen": [
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Süden, Roßloch, Roßkar und Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1870,
+   "erstbegeher": "Als erster auf dem Gipfel gilt Hermann von Barth 1870 im Alleingang (Biografie). Sein genauer Weg ist nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "I bis II am Grat (tourentipp)",
+   "grad_uiaa": "I bis II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kastenalm",
+     "lat": 47.3722,
+     "lon": 11.4325,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roßloch",
+     "lat": 47.3715,
+     "lon": 11.476,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe über dem Hinteren Boden",
+     "lat": 47.37314,
+     "lon": 11.50144,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roßkar",
+     "lat": 47.37344,
+     "lon": 11.52272,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte P. 2507 zur Roßlochspitze",
+     "lat": 47.3783,
+     "lon": 11.5215,
+     "z": 2507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Karrenweg ins Roßloch",
+     "von_z": 1220,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Latschen und Hinterer Boden",
+     "von_z": 1400,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Steilstufe mit kleiner Rinne",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Weites Roßkar",
+     "von_z": 1900,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Hang zur Scharte P. 2507",
+     "von_z": 2450,
+     "bis_z": 2507,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Südgrat, stellenweise brüchig, zum Gipfelkreuz",
+     "von_z": 2507,
+     "bis_z": 2663,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1431/pdf/get",
+    "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Hermann_von_Barth.html"
+   ],
+   "offen": "Jahr der Erstbesteigung, die Linie dabei ist nur wahrscheinlich dieselbe. Lage der Punkte geschätzt",
+   "gesucht": [
+    "Grubenkarspitze Erstbesteigung Normalweg Barth Anstieg Grubenkar",
+    "Grubenkarspitze Westwand Rebitsch 1945 Roßloch Normalanstieg Südseite Schwierigkeit I",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg nach Süden über Roßkar und Roßloch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1870,
+   "erstbegeher": "Wie der leichteste Weg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "I bis II",
+   "grad_uiaa": "I bis II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kastenalm",
+     "lat": 47.3722,
+     "lon": 11.4325,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roßloch",
+     "lat": 47.3715,
+     "lon": 11.476,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe über dem Hinteren Boden",
+     "lat": 47.37314,
+     "lon": 11.50144,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roßkar",
+     "lat": 47.37344,
+     "lon": 11.52272,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte P. 2507 zur Roßlochspitze",
+     "lat": 47.3783,
+     "lon": 11.5215,
+     "z": 2507,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Karrenweg ins Roßloch",
+     "von_z": 1220,
+     "bis_z": 1400,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Latschen und Hinterer Boden",
+     "von_z": 1400,
+     "bis_z": 1800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Steilstufe mit kleiner Rinne",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Weites Roßkar",
+     "von_z": 1900,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Hang zur Scharte P. 2507",
+     "von_z": 2450,
+     "bis_z": 2507,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    },
+    {
+     "name": "Südgrat, stellenweise brüchig, zum Gipfelkreuz",
+     "von_z": 2507,
+     "bis_z": 2663,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.tourentipp.com/portal/touren/1431/pdf/get"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tourentipp.com/portal/touren/1431/pdf/get",
+    "https://ipfs.aleph.im/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Hermann_von_Barth.html"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg. Nach den Kletterrouten der Nordostwand gehen viele stattdessen über Dreizinkenspitze und Lalidererspitze zur Spindlerschlucht ab (ukclimbing)",
+   "gesucht": [
+    "Grubenkarspitze Erstbesteigung Normalweg Barth Anstieg Grubenkar",
+    "Grubenkarspitze Westwand Rebitsch 1945 Roßloch Normalanstieg Südseite Schwierigkeit I",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_GRUBENKARSPITZE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_NORDPFEILER",
+   "name": "Grubenkarpfeiler, Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "K. Berger, O. Melzer und E. Spötl (thecrag)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4- (thecrag)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordpfeilers im Grubenkar",
+     "lat": 47.3858,
+     "lon": 11.52356,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 47.384,
+     "lon": 11.5224,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 47.3825,
+     "lon": 11.5222,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1850,
+     "bis_z": 2150,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Steilere Mitte, schwerste Stelle 4 minus",
+     "von_z": 2150,
+     "bis_z": 2450,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Ausstiegsgrat zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2663,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Jahr, Erstbegeher und Grad aus thecrag. Verlauf und Punkte aus dem Höhenraster geschätzt",
+   "gesucht": [
+    "Grubenkarspitze Nordostpfeiler Erstbegehung 19 Klettertour Grubenkarpfeiler",
+    "Grubenkarpfeiler Nordpfeiler Grubenkarspitze 1901 Berger Melzer Spötl Erstbegehung Schwierigkeit Höhe",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_ALTE_NORDOSTWAND",
+   "name": "Alte Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "erstbegeher": "H. Haff und E. Euringer (thecrag)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "4+ (thecrag)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Nordostwand, linker Wandteil",
+     "lat": 47.384,
+     "lon": 11.52903,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllbänder im unteren Wandteil",
+     "lat": 47.38352,
+     "lon": 11.52756,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandzone",
+     "lat": 47.38216,
+     "lon": 11.5243,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau und Rinnen über dem Kar",
+     "von_z": 1700,
+     "bis_z": 1950,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Lange Wandflucht mit Bändern, Stellen 4 plus",
+     "von_z": 1950,
+     "bis_z": 2350,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Ausstiegsgelände zum Gipfel",
+     "von_z": 2350,
+     "bis_z": 2663,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Jahr, Erstbegeher und Grad. Linie geschätzt",
+   "gesucht": [
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf",
+    "\"Grubenkarspitze\" Nordostwand Erstbegehung 1931 Schmid Brüder Karwendel Route 1000 m Wand Geschichte"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_SCHMID",
+   "name": "Nordostwand, Weg der Brüder Schmid",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Franz und Toni Schmid (thecrag nennt T. Schmid und F. Schmid)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5+ (thecrag)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Wandmitte im Grubenkar",
+     "lat": 47.38438,
+     "lon": 11.5276,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandabsatz",
+     "lat": 47.38354,
+     "lon": 11.52493,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand unter dem höchsten Punkt",
+     "lat": 47.38224,
+     "lon": 11.5235,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil über dem Kar",
+     "von_z": 1700,
+     "bis_z": 2000,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Mittlere Wand, Risse und Kamine, Stelle 5 plus",
+     "von_z": 2000,
+     "bis_z": 2350,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Wandteil unter dem Gipfelkreuz",
+     "von_z": 2350,
+     "bis_z": 2663,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Jahr, Erstbegeher und Grad. Die Abschnitte sind geschätzt. Die Brüder Schmid durchstiegen im selben Jahr die Matterhorn Nordwand",
+   "gesucht": [
+    "\"Grubenkarspitze\" Nordostwand Erstbegehung 1931 Schmid Brüder Karwendel Route 1000 m Wand Geschichte",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_DIREKTE_NO",
+   "name": "Direkte Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "F. Baumann, B. Wimmer, H. Zembsch und K. Minnermayer (thecrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+ A3 (thecrag)",
+   "grad_uiaa": "VI+ A3",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Falllinie des Gipfels",
+     "lat": 47.38434,
+     "lon": 11.52753,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Steilgürtel",
+     "lat": 47.38324,
+     "lon": 11.525,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Verschneidungen",
+     "lat": 47.38196,
+     "lon": 11.5235,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 1700,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Steilgürtel mit Hakenkletterei",
+     "von_z": 2050,
+     "bis_z": 2400,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2400,
+     "bis_z": 2663,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Jahr, Erstbegeher und Grad. Wert 7 als freier Grad nicht bekannt, A3 zählt hier als 7 oder 8, eingetragen ist 7 als vorsichtige Schätzung",
+   "gesucht": [
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf",
+    "Grubenkarspitze Nordostpfeiler Erstbegehung 19 Klettertour Grubenkarpfeiler"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_ZENTRALE_NO",
+   "name": "Zentrale Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "Bernhard Reinmiedl und Gerald Sussmann (thecrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8-, 1600 m (thecrag)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der zentralen Wand",
+     "lat": 47.38464,
+     "lon": 11.527,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 47.38296,
+     "lon": 11.5245,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Hauptschwierigkeiten",
+     "lat": 47.38196,
+     "lon": 11.52293,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterwand",
+     "von_z": 1700,
+     "bis_z": 2150,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Zentrale Steilzone bis 8 minus",
+     "von_z": 2150,
+     "bis_z": 2450,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2450,
+     "bis_z": 2663,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Verlauf nicht beschrieben, Linie geschätzt",
+   "gesucht": [
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "Grubenkarspitze Nordostpfeiler Erstbegehung 19 Klettertour Grubenkarpfeiler"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_SKYFIRE",
+   "name": "Skyfire, Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Matthias Robl, Florian Brenner und Sam Grenzberger (thecrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8 A0, 1400 m, 28 Seillängen, Schwierigkeiten bis Seillänge 22 (thecrag)",
+   "grad_uiaa": "VIII A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Skyfire",
+     "lat": 47.38444,
+     "lon": 11.52743,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.38278,
+     "lon": 11.52623,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Schwierigkeiten nach 750 m",
+     "lat": 47.3819,
+     "lon": 11.524,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen",
+     "von_z": 1700,
+     "bis_z": 2100,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Steile Zone bis 8 mit einer Stelle A0",
+     "von_z": 2100,
+     "bis_z": 2400,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Leichteres Gelände zum Gipfel",
+     "von_z": 2400,
+     "bis_z": 2663,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Verlauf nicht beschrieben, Linie geschätzt",
+   "gesucht": [
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "\"Grubenkarspitze\" Nordostwand Erstbegehung 1931 Schmid Brüder Karwendel Route 1000 m Wand Geschichte"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_INFERNO",
+   "name": "Inferno und Ekstase",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Bernhard Reinmiedl und Ralf Sussmann (thecrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8+, 1100 m (thecrag)",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Band am Einstieg, rechts zwischen Rippe und Schneefeld erreichbar",
+     "lat": 47.38528,
+     "lon": 11.52553,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf mit Biwakmöglichkeit",
+     "lat": 47.38278,
+     "lon": 11.5237,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsband",
+     "lat": 47.3814,
+     "lon": 11.5228,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattenwand zum Pfeiler, Schlüsselstelle auf kleinen Tritten",
+     "von_z": 1750,
+     "bis_z": 2250,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Abfallende Querung und weitere Längen",
+     "von_z": 2250,
+     "bis_z": 2550,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Seilfreies Gelände und Riss zum Ausstiegsband",
+     "von_z": 2550,
+     "bis_z": 2663,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.nordalpenklettern.lima-city.de/Julius_Inferno.pdf",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Die Lage der Stellen ist nur grob beschrieben (Begehungsbericht 2023), Höhen geschätzt. 11 Stunden vom Einstieg bis Ausstieg",
+   "gesucht": [
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf",
+    "Grubenkarspitze Nordostpfeiler Erstbegehung 19 Klettertour Grubenkarpfeiler"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_HOELLE",
+   "name": "Die Hölle ist im Paradies",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2007,
+   "erstbegeher": "Christoph Martin und Hans Stegmeir (thecrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8+ A0, 1300 m (thecrag)",
+   "grad_uiaa": "VIII+ A0",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": 47.38466,
+     "lon": 11.52693,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung der Einstiegsvariante Diagonale zum Paradies",
+     "lat": 47.383,
+     "lon": 11.5248,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 47.38188,
+     "lon": 11.5232,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1700,
+     "bis_z": 2100,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Schwerste Längen mit A0",
+     "von_z": 2100,
+     "bis_z": 2400,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2400,
+     "bis_z": 2663,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/zh_hans/climbing/austria/area/5631938223",
+    "https://www.ukclimbing.com/logbook/crag.php?id=12054"
+   ],
+   "offen": "Nur der Name ist belegt. Dazu Jahr, Erstbegeher, Grad und Länge. Linie geschätzt",
+   "gesucht": [
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf",
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "\"Grubenkarspitze\" Nordostwand Erstbegehung 1931 Schmid Brüder Karwendel Route 1000 m Wand Geschichte"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_GRUBENKARSPITZE_STALINGRAD",
+   "name": "Stalingrad, Winterlinie in Eis und Fels",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2020,
+   "erstbegeher": "Martin Feistl und David Bruder am 20. Dezember 2020 (bergsteigen.com)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M8, WI7, 1000 m (bergsteigen.com)",
+   "grad_uiaa": "M8, WI7",
+   "wert_fels": 7,
+   "wert_eis": 8,
+   "mixed": true,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Schluchtgrund",
+     "lat": 47.38442,
+     "lon": 11.5278,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flachere Schneerinnen in der Mitte",
+     "lat": 47.3828,
+     "lon": 11.5255,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Kaminsystem",
+     "lat": 47.38186,
+     "lon": 11.52297,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Grubenkarspitze",
+     "lat": 47.38062,
+     "lon": 11.52217,
+     "z": 2663,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau mit überhängender fünfter Seillänge",
+     "von_z": 1640,
+     "bis_z": 2100,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/stalingrad-grubenkarspitze/"
+    },
+    {
+     "name": "Flachere Schneerinnen",
+     "von_z": 2100,
+     "bis_z": 2450,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/stalingrad-grubenkarspitze/"
+    },
+    {
+     "name": "Kamine und Verschneidungen zum Gipfel",
+     "von_z": 2450,
+     "bis_z": 2663,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/stalingrad-grubenkarspitze/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/stalingrad-grubenkarspitze/",
+    "https://www.bergsteigen.com/news/neuigkeiten/stalingrad-2-pickelschlaege-ueber-die-grenze-und-zurueck/"
+   ],
+   "offen": "Das Topo ist nur als Bild vorhanden, Höhen der Zwischenpunkte geschätzt. Abstieg durch Abseilen über die Route",
+   "gesucht": [
+    "Grubenkarspitze Nordwand Kletterroute Erstbegeher Karwendel",
+    "Grubenkarspitze Nordostpfeiler Erstbegehung 19 Klettertour Grubenkarpfeiler",
+    "Grubenkarspitze Nordostwand Skyfire Robl Brenner 2001 Zentrale Nordostwand Reinmiedl Sussmann 1990 Verlauf"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
