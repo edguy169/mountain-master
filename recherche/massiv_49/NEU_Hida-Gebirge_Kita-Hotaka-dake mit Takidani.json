@@ -1,0 +1,1598 @@
+{
+ "ziel": "NEU_Hida-Gebirge_Kita-Hotaka-dake mit Takidani",
+ "name": "Kita-Hotaka-dake mit Takidani",
+ "hoehe": 3106,
+ "lat": 36.30325,
+ "lon": 137.6525,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kita Hotaka",
+   "lat": 36.30325,
+   "lon": 137.6525,
+   "z": 3106,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://tabi-mag.jp/nn698/"
+  },
+  {
+   "art": "huette",
+   "name": "Kitahotaka Berghütte",
+   "lat": 36.3033,
+   "lon": 137.6529,
+   "z": 3090,
+   "genau": "geschätzt",
+   "baujahr": 1948,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  },
+  {
+   "art": "huette",
+   "name": "Karasawa Hütte",
+   "lat": 36.2993,
+   "lon": 137.6628,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": 1939,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KITAHOTAKA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den Südgrat (南稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Talkessel Karasawa",
+     "lat": 36.2975,
+     "lon": 137.664,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Einstieg Südgrat",
+     "lat": 36.3,
+     "lon": 137.658,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Terrasse am Südgrat",
+     "lat": 36.3008,
+     "lon": 137.6548,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang zum Südgrat",
+     "von_z": 2335,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/nn698/"
+    },
+    {
+     "name": "Südgrat mit Ketten",
+     "von_z": 2650,
+     "bis_z": 2880,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/nn698/"
+    },
+    {
+     "name": "Oberer Rücken",
+     "von_z": 2880,
+     "bis_z": 3106,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/nn698/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://tabi-mag.jp/nn698/",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "Der kürzeste Weg von Karasawa, zwei Stellen mit Ketten. Hütte knapp unter dem Gipfel. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://tabi-mag.jp/nn698/ (南稜ルート)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (北穂高 南稜)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_ABSTIEG",
+   "name": "Abstieg über den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Talkessel Karasawa",
+     "lat": 36.2975,
+     "lon": 137.664,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Einstieg Südgrat",
+     "lat": 36.3,
+     "lon": 137.658,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Terrasse am Südgrat",
+     "lat": 36.3008,
+     "lon": 137.6548,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang zum Südgrat",
+     "von_z": 2335,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/nn698/"
+    },
+    {
+     "name": "Südgrat mit Ketten",
+     "von_z": 2650,
+     "bis_z": 2880,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/nn698/"
+    },
+    {
+     "name": "Oberer Rücken",
+     "von_z": 2880,
+     "bis_z": 3106,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/nn698/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://tabi-mag.jp/nn698/"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung. Am Einstieg der Felsstufe vorsichtig.",
+   "gesucht": [
+    "Seite geöffnet https://tabi-mag.jp/nn698/ (南稜 下り)"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_KITAHOTAKA_LEICHTESTER_WEG",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DAIKIRETTO",
+   "name": "Gratweg durch die große Scharte (大キレット)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg, sehr ausgesetzt",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kiretto Tiefster Punkt der großen Scharte",
+     "lat": 36.312,
+     "lon": 137.6505,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Fuß der Steilstufe Hidanaki",
+     "lat": 36.3075,
+     "lon": 137.6518,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zackengrat in der Scharte",
+     "von_z": 2750,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=2006"
+    },
+    {
+     "name": "Steilstufe mit Ketten",
+     "von_z": 2850,
+     "bis_z": 3106,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=2006"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=2006",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "Vom Minamidake her. Gilt als eine der schwersten Stellen der Gratwege, fast senkrechte Kettenstellen an der 飛騨泣き. Zwischendurch geht es runter. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yama-ya/detail.php?id=2006 (大キレット)",
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (大キレット)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_KARASAWADAKE_GRAT",
+   "name": "Grat vom Karasawadake (涸沢岳から北穂高岳)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg, ausgesetzt",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Karasawadake Sattel unter dem Karasawadake",
+     "lat": 36.2982,
+     "lon": 137.649,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karasawadake Grat vor dem Gipfel",
+     "lat": 36.3012,
+     "lon": 137.6515,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmaler Felsgrat mit Leitern",
+     "von_z": 2900,
+     "bis_z": 3000,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=2006"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3000,
+     "bis_z": 3106,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=2006"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=2006"
+   ],
+   "offen": "Schmaler Gratweg mit Leitern und Ketten, ähnlich schwer wie die große Scharte. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yama-ya/detail.php?id=2006 (涸沢岳 北穂高 稜線)",
+    "北穂高 滝谷 クラック尾根 第一尾根 第二尾根 ドーム西壁 ルート 解説"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_TORYO",
+   "name": "Ostgrat Godzillarücken (東稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "leichte Kletterroute",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostgrat Schlucht Kitahosawa",
+     "lat": 36.3012,
+     "lon": 137.6605,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Fuß des Ostgrats",
+     "lat": 36.304,
+     "lon": 137.658,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Gratkamm Gojira",
+     "lat": 36.3048,
+     "lon": 137.6555,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang aus der Schlucht",
+     "von_z": 2610,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=105382"
+    },
+    {
+     "name": "Zackiger Grat",
+     "von_z": 2850,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=105382"
+    },
+    {
+     "name": "Abstieg in die Scharte und Schlusshang",
+     "von_z": 2950,
+     "bis_z": 3106,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/cl_record/detail.php?id=105382"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamakei-online.com/cl_record/detail.php?id=105382"
+   ],
+   "offen": "Kletterroute ohne Weg, Seil an einigen Stellen nötig. Endet an der Hütte unter dem Gipfel. Jahr nicht gefunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/cl_record/detail.php?id=105382 (北穂高岳東稜)",
+    "北穂高 滝谷 クラック尾根 第一尾根 第二尾根 ドーム西壁 ルート 解説"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_TAKIDANI_ASAWA",
+   "name": "Durch die Takidani Schlucht über die Rinne A (滝谷A沢)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1925,
+   "erstbegeher": [
+    "藤木九三",
+    "松井憲三"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Schluchtkletterei",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schlucht Mündung der Takidani Schlucht",
+     "lat": 36.3045,
+     "lon": 137.6295,
+     "z": 2125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht Wasserfallstufen",
+     "lat": 36.3045,
+     "lon": 137.638,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht Obere Rinne A",
+     "lat": 36.306,
+     "lon": 137.6462,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht Scharte der Rinne A",
+     "lat": 36.3072,
+     "lon": 137.6515,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wasserfälle im unteren Tal",
+     "von_z": 2125,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climb.juqcho.jp/2017/20170811.html"
+    },
+    {
+     "name": "Geröll und Schnee",
+     "von_z": 2400,
+     "bis_z": 2640,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climb.juqcho.jp/2017/20170811.html"
+    },
+    {
+     "name": "Rinne A",
+     "von_z": 2640,
+     "bis_z": 2850,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://climb.juqcho.jp/2017/20170811.html"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2850,
+     "bis_z": 3106,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climb.juqcho.jp/2017/20170811.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/穂高岳",
+    "https://climb.juqcho.jp/2017/20170811.html",
+    "https://hidanoyama.jugem.jp/?eid=831"
+   ],
+   "offen": "1925 am 11. August erste Durchsteigung der Schlucht durch 藤木九三 und 松井憲三. Studenten von Waseda waren wenige Stunden später oben. Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/穂高岳 (滝谷 初登)",
+    "Seite geöffnet https://hidanoyama.jugem.jp/?eid=831 (滝谷初登攀)",
+    "Seite geöffnet https://climb.juqcho.jp/2017/20170811.html (滝谷A沢)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DAI1ONE",
+   "name": "Erste Rippe (滝谷第一尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "Grad nicht angegeben",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Erste Rippe Einstieg erste Rippe",
+     "lat": 36.3044,
+     "lon": 137.648,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Rippe Flanke C",
+     "lat": 36.304,
+     "lon": 137.6498,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Rippe Zacken",
+     "lat": 36.3036,
+     "lon": 137.6512,
+     "z": 2960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.30325,
+     "lon": 137.6525,
+     "z": 3106,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Aufschwung",
+     "von_z": 2750,
+     "bis_z": 2860,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://nagoyaalpine.com/training-camp/%E5%8C%97%E7%A9%82%E9%AB%98%E5%B2%B3%E3%80%80%E6%BB%9D%E8%B0%B7%EF%BC%88%E7%AC%AC%E4%B8%80%E5%B0%BE%E6%A0%B9%EF%BC%89%E3%80%802016-8-13/"
+    },
+    {
+     "name": "Riss und Zacken",
+     "von_z": 2860,
+     "bis_z": 2960,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://nagoyaalpine.com/training-camp/%E5%8C%97%E7%A9%82%E9%AB%98%E5%B2%B3%E3%80%80%E6%BB%9D%E8%B0%B7%EF%BC%88%E7%AC%AC%E4%B8%80%E5%B0%BE%E6%A0%B9%EF%BC%89%E3%80%802016-8-13/"
+    },
+    {
+     "name": "Stufen zum Gipfel",
+     "von_z": 2960,
+     "bis_z": 3106,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://nagoyaalpine.com/training-camp/%E5%8C%97%E7%A9%82%E9%AB%98%E5%B2%B3%E3%80%80%E6%BB%9D%E8%B0%B7%EF%BC%88%E7%AC%AC%E4%B8%80%E5%B0%BE%E6%A0%B9%EF%BC%89%E3%80%802016-8-13/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.kojitusanso.jp/tozan-report/detail/?fm=5532",
+    "http://nagoyaalpine.com/training-camp/%E5%8C%97%E7%A9%82%E9%AB%98%E5%B2%B3%E3%80%80%E6%BB%9D%E8%B0%B7%EF%BC%88%E7%AC%AC%E4%B8%80%E5%B0%BE%E6%A0%B9%EF%BC%89%E3%80%802016-8-13/"
+   ],
+   "offen": "Endet direkt am Gipfel. Abseits der üblichen Linie ist der Fels brüchig. Jahr der ersten Begehung nicht gefunden. Punkte und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.kojitusanso.jp/tozan-report/detail/?fm=5532 (滝谷第一尾根)",
+    "Seite geöffnet http://nagoyaalpine.com/training-camp/%E5%8C%97%E7%A9%82%E9%AB%98%E5%B2%B3%E3%80%80%E6%BB%9D%E8%B0%B7%EF%BC%88%E7%AC%AC%E4%B8%80%E5%B0%BE%E6%A0%B9%EF%BC%89%E3%80%802016-8-13/ (滝谷第一尾根)",
+    "滝谷 第二尾根 第三尾根 第一尾根 ドーム北壁 登攀記録 ピッチ 初登"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_CRACKONE",
+   "name": "Risskante (滝谷クラック尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "erstbegeher": [
+    "早稲田大学"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht angegeben",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Crackrippe Einstieg Risskante",
+     "lat": 36.3034,
+     "lon": 137.6478,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crackrippe Risskante Mitte",
+     "lat": 36.3031,
+     "lon": 137.6498,
+     "z": 2870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crackrippe Ausstieg Risskante",
+     "lat": 36.303,
+     "lon": 137.6515,
+     "z": 3000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2700,
+     "bis_z": 2870,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Risse im oberen Teil",
+     "von_z": 2870,
+     "bis_z": 3000,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://www.kojitusanso.jp/tozan-report/detail/?fm=5532"
+   ],
+   "offen": "1932 erstmals durch Studenten von Waseda. Verlauf, Grad und Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (滝谷クラック尾根)",
+    "滝谷クラック尾根 旧メガネのコル ジャンケンクラック 登攀記録",
+    "北穂高 滝谷 クラック尾根 第一尾根 第二尾根 ドーム西壁 ルート 解説"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DAI2ONE",
+   "name": "Zweite Rippe (滝谷第二尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "田口二郎",
+    "甲南高校"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht angegeben",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Zweite Rippe Einstieg zweite Rippe",
+     "lat": 36.3022,
+     "lon": 137.647,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Rippe Schlüsselwand",
+     "lat": 36.3021,
+     "lon": 137.6492,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Rippe Spitze der zweiten Rippe",
+     "lat": 36.302,
+     "lon": 137.6508,
+     "z": 2990,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rippenteil",
+     "von_z": 2680,
+     "bis_z": 2860,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+    },
+    {
+     "name": "Glatte Schlüsselwand",
+     "von_z": 2860,
+     "bis_z": 2990,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm",
+    "https://hidanoyama.jugem.jp/?eid=831"
+   ],
+   "offen": "1931 erstmals durch die Koyo Oberschule mit 田口二郎. Laut einer Seite durch Erdbeben stark eingestürzt. Punkte und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm (滝谷第二尾根)",
+    "Seite geöffnet https://hidanoyama.jugem.jp/?eid=831 (滝谷第2尾根)",
+    "滝谷 第二尾根 第三尾根 第一尾根 ドーム北壁 登攀記録 ピッチ 初登"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DAI3ONE",
+   "name": "Dritte Rippe (滝谷第三尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "田口二郎",
+    "甲南高校"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "II bis III, Schlüsselstelle mit Trittleiter",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Dritte Rippe Einstieg dritte Rippe",
+     "lat": 36.301,
+     "lon": 137.6462,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Rippe Zacken Schlüsselstelle",
+     "lat": 36.3009,
+     "lon": 137.6485,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Rippe Ausstieg am Grat",
+     "lat": 36.3007,
+     "lon": 137.6505,
+     "z": 2980,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zacken mit Trittleiter",
+     "von_z": 2700,
+     "bis_z": 2850,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://cmc-jp.net/chronicle/chr20020420takidani/"
+    },
+    {
+     "name": "Leichtes Gelände zum Grat",
+     "von_z": 2850,
+     "bis_z": 2980,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://cmc-jp.net/chronicle/chr20020420takidani/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://cmc-jp.net/chronicle/chr20020420takidani/"
+   ],
+   "offen": "1931 erstmals durch die Koyo Oberschule mit 田口二郎, erste Winterbegehung 1951 durch Waseda. Oben lange leichte Kletterei. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://cmc-jp.net/chronicle/chr20020420takidani/ (滝谷第三尾根)",
+    "滝谷 第二尾根 第三尾根 第一尾根 ドーム北壁 登攀記録 ピッチ 初登"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DAI4ONE",
+   "name": "Vierte Rippe (滝谷第四尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "早稲田大学"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "3 bis 4 (japanisch), eine Stelle 5.10a",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Vierte Rippe Schneesattel",
+     "lat": 36.302,
+     "lon": 137.644,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Rippe Kanten A bis C",
+     "lat": 36.301,
+     "lon": 137.6455,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Rippe Sattel Tsurumu",
+     "lat": 36.3001,
+     "lon": 137.6468,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Rippe Kante D Ausstieg",
+     "lat": 36.2996,
+     "lon": 137.6485,
+     "z": 2940,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Längen eins bis sieben",
+     "von_z": 2650,
+     "bis_z": 2760,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/12990042"
+    },
+    {
+     "name": "Abseilen in den Sattel",
+     "von_z": 2760,
+     "bis_z": 2860,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/12990042"
+    },
+    {
+     "name": "Loser Kamin und Kante D",
+     "von_z": 2860,
+     "bis_z": 2940,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/12990042"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://yamap.com/activities/12990042",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1932 erstmals durch Studenten von Waseda. Die klassische Route der Takidani Wände, brüchig und oft nass. Ein Bericht nennt zehn Längen, meist III, am Ende IV und eine Stelle 5.10a. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamap.com/activities/12990042 (滝谷第四尾根)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (滝谷第4尾根)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DOME_CHUORYO",
+   "name": "Mittelrippe am Dom (滝谷ドーム中央稜)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": [
+    "早稲田大学"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "IV bis V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Dom Mittelrippe Einstieg unter dem Dom",
+     "lat": 36.3008,
+     "lon": 137.6495,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Mittelrippe Kamin mit Klemmblock",
+     "lat": 36.301,
+     "lon": 137.6503,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Mittelrippe Kopf des Doms",
+     "lat": 36.3014,
+     "lon": 137.6513,
+     "z": 3060,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamin und Kante",
+     "von_z": 2950,
+     "bis_z": 2990,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5104"
+    },
+    {
+     "name": "Wand und kleiner Überhang",
+     "von_z": 2990,
+     "bis_z": 3060,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=5104"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=5104",
+    "https://kcc2013.xsrv.jp/houkoku/2017000909-11.html",
+    "https://climb.juqcho.jp/2017/20170811.html",
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1932 erstmals durch Studenten von Waseda, erste Winterbegehung 1951 durch Waseda. Fünf Längen mit Kamin und Klemmblock, vom Südgrat her abgeseilt. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.yamakei-online.com/yama-ya/detail.php?id=5104 (滝谷ドーム中央稜)",
+    "Seite geöffnet https://kcc2013.xsrv.jp/houkoku/2017000909-11.html (滝谷ドーム中央稜)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DOME_HOKUHEKI",
+   "name": "Dom Nordwand rechte Route (ドーム北壁右ルート)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "etwa 5.10b/c",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dom Nordwand Terrasse unter der Nordwand",
+     "lat": 36.3021,
+     "lon": 137.6507,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Nordwand Stand in der Nordwand",
+     "lat": 36.3018,
+     "lon": 137.6512,
+     "z": 3025,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Nordwand Ausstieg Nordwand",
+     "lat": 36.3015,
+     "lon": 137.6515,
+     "z": 3055,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2990,
+     "bis_z": 3025,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://keisetsu.sakura.ne.jp/wp2/2021/08/27/p=807/"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 3025,
+     "bis_z": 3055,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://keisetsu.sakura.ne.jp/wp2/2021/08/27/p=807/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://keisetsu.sakura.ne.jp/wp2/2021/08/27/p=807/",
+    "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+   ],
+   "offen": "Kurze steile Wand, etwa 70 m, alte Haken. Zustieg durch Abseilen vom Grat. Jahr nicht gefunden, ob vor 1963 begangen ist nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://keisetsu.sakura.ne.jp/wp2/2021/08/27/p=807/ (ドーム北壁右ルート)",
+    "滝谷 第二尾根 第三尾根 第一尾根 ドーム北壁 登攀記録 ピッチ 初登"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DOME_NW_KANTE",
+   "name": "Dom Nordwestkante (ドーム北壁北西カンテ)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "A1 oder etwa 5.10a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Dom Nordwestkante Fuß der Nordwestkante",
+     "lat": 36.3019,
+     "lon": 137.6502,
+     "z": 2975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Nordwestkante Stand an der Kante",
+     "lat": 36.3017,
+     "lon": 137.6508,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Nordwestkante Ausstieg Nordwestkante",
+     "lat": 36.3015,
+     "lon": 137.6512,
+     "z": 3058,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2975,
+     "bis_z": 3020,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://main-oac.ssl-lolipop.jp/archives/12042"
+    },
+    {
+     "name": "Obere Kante",
+     "von_z": 3020,
+     "bis_z": 3058,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://main-oac.ssl-lolipop.jp/archives/12042"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://main-oac.ssl-lolipop.jp/archives/12042"
+   ],
+   "offen": "Alte Haken, die erste Länge wohl 5.10a oder technisch. Jahr nicht gefunden.",
+   "gesucht": [
+    "Seite geöffnet https://main-oac.ssl-lolipop.jp/archives/12042 (ドーム北壁北西カンテ)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_DOME_SEIHEKI",
+   "name": "Dom Westwand (ドーム西壁)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dom Westwand Fuß der Westwand",
+     "lat": 36.301,
+     "lon": 137.65,
+     "z": 2965,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Westwand Westwand Mitte",
+     "lat": 36.3012,
+     "lon": 137.6507,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dom Westwand Ausstieg Westwand",
+     "lat": 36.3013,
+     "lon": 137.6513,
+     "z": 3055,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Westwand",
+     "von_z": 2965,
+     "bis_z": 3010,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+    },
+    {
+     "name": "Obere Westwand",
+     "von_z": 3010,
+     "bis_z": 3055,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm",
+    "https://keisetsu.sakura.ne.jp/wp2/2021/08/27/p=807/"
+   ],
+   "offen": "Nur der Name ist belegt. Linie und Grad geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "Seite geöffnet http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm (ドーム西壁)",
+    "Seite geöffnet https://keisetsu.sakura.ne.jp/wp2/2021/08/27/p=807/ (ドーム西壁)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KITAHOTAKA_P2_FLANKE",
+   "name": "Flanke P2 (P2フランケ)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "P2 Flanke Fuß der Flanke P2",
+     "lat": 36.3025,
+     "lon": 137.6478,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P2 Flanke Flanke P2 Mitte",
+     "lat": 36.3023,
+     "lon": 137.6488,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P2 Flanke Oberkante P2",
+     "lat": 36.3022,
+     "lon": 137.6495,
+     "z": 2900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Flanke",
+     "von_z": 2730,
+     "bis_z": 2830,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+    },
+    {
+     "name": "Obere Flanke",
+     "von_z": 2830,
+     "bis_z": 2900,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm"
+   ],
+   "offen": "Nur der Name ist belegt. Lage, Linie und Grad geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "Seite geöffnet http://www1.megaegg.ne.jp/~yama1349/21-hotaka-takidani/hotaka-takidani.htm (P2フランケ)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Weitere Linien im Takidani (etwa Grepon, Diamantflanke, fünfte Rippe) nennt Wikipedia nur als Gebiet, einzelne Routen dort sind nicht belegt. Gestein nicht belegt."
+}
