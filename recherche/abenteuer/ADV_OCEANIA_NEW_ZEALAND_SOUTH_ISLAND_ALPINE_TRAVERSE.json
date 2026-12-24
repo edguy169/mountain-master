@@ -1,0 +1,202 @@
+{
+ "ziel": "ADV_OCEANIA_NEW_ZEALAND_SOUTH_ISLAND_ALPINE_TRAVERSE",
+ "name": "South Island Alpine Traverse",
+ "start": {
+  "name": "Milford Sound",
+  "lat": -44.67,
+  "lon": 167.93
+ },
+ "ende": {
+  "name": "St Arnaud",
+  "lat": -41.8,
+  "lon": 172.85
+ },
+ "laenge_km": 800.0,
+ "wegpunkte": [
+  {
+   "name": "Milford Sound",
+   "lat": -44.67,
+   "lon": 167.93,
+   "z": 0,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Gertrude Saddle",
+   "lat": -44.75,
+   "lon": 168.0,
+   "z": 1400,
+   "km": 20.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Haast Pass",
+   "lat": -44.1,
+   "lon": 169.35,
+   "z": 560,
+   "km": 220.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Godley-Tal bei Aoraki Mount Cook",
+   "lat": -43.45,
+   "lon": 170.45,
+   "z": 1200,
+   "km": 390.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Oberes Rakaia-Gebiet",
+   "lat": -43.2,
+   "lon": 170.9,
+   "z": 1200,
+   "km": 480.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Arthur's Pass",
+   "lat": -42.91,
+   "lon": 171.56,
+   "z": 920,
+   "km": 570.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Lewis Pass",
+   "lat": -42.38,
+   "lon": 172.4,
+   "z": 860,
+   "km": 680.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "St Arnaud",
+   "lat": -41.8,
+   "lon": 172.85,
+   "z": 650,
+   "km": 800.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Darran Mountains",
+   "von_km": 0.0,
+   "bis_km": 120.0,
+   "boden": "Fels",
+   "hoehe_von": 0,
+   "hoehe_bis": 1400,
+   "gefahren": [
+    "Lawinen",
+    "Steilfels",
+    "Dauerregen"
+   ]
+  },
+  {
+   "name": "Südliche Alpen bis Haast",
+   "von_km": 120.0,
+   "bis_km": 220.0,
+   "boden": "Schnee",
+   "hoehe_von": 1400,
+   "hoehe_bis": 560,
+   "gefahren": [
+    "Lawinen",
+    "Flüsse",
+    "dichter Busch"
+   ]
+  },
+  {
+   "name": "Haast bis Godley-Tal",
+   "von_km": 220.0,
+   "bis_km": 390.0,
+   "boden": "Gletscher",
+   "hoehe_von": 560,
+   "hoehe_bis": 1200,
+   "gefahren": [
+    "Spalten",
+    "Lawinen",
+    "Sturm"
+   ]
+  },
+  {
+   "name": "Godley bis Rakaia",
+   "von_km": 390.0,
+   "bis_km": 480.0,
+   "boden": "Gletscher",
+   "hoehe_von": 1200,
+   "hoehe_bis": 1200,
+   "gefahren": [
+    "Flussquerungen",
+    "Lawinen",
+    "Spalten"
+   ]
+  },
+  {
+   "name": "Rakaia bis Arthur's Pass",
+   "von_km": 480.0,
+   "bis_km": 570.0,
+   "boden": "Geröll",
+   "hoehe_von": 1200,
+   "hoehe_bis": 920,
+   "gefahren": [
+    "Flüsse",
+    "Nordweststurm"
+   ]
+  },
+  {
+   "name": "Arthur's Pass bis Nelson Lakes",
+   "von_km": 570.0,
+   "bis_km": 800.0,
+   "boden": "Geröll",
+   "hoehe_von": 920,
+   "hoehe_bis": 650,
+   "gefahren": [
+    "Flüsse",
+    "Schnee",
+    "Kälte"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Winter (1971), sonst Dezember bis März",
+  "temperatur": "geschätzt, im Winter minus 20 bis 5 Grad in der Höhe",
+  "wind": "Nordweststürme mit sehr viel Regen oder Schnee, Böen über 150 km/h am Grat (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1971,
+   "wer": "Graeme Dingle und Jill Tremain, ganze Länge im Winter, rund 100 Tage",
+   "quelle": "https://dinglefoundation.org.nz/the-first-winter-traverse-of-the-southern-alps/"
+  },
+  {
+   "art": "winter",
+   "jahr": 1971,
+   "wer": "Graeme Dingle und Jill Tremain",
+   "quelle": "https://dinglefoundation.org.nz/the-first-winter-traverse-of-the-southern-alps/"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 2011,
+   "wer": "Erik Bradshaw, erste Skiquerung, 8.8. bis 26.10., St Arnaud bis Fiordland, rund 800 km",
+   "quelle": "https://www.stuff.co.nz/travel/5904104/Traverse-of-the-Alps"
+  }
+ ],
+ "stand_1963": "Nie am Stück gemacht. Einzelne Pässe und Abschnitte waren begangen.",
+ "anreise": {
+  "wie": "Schiff oder Flug nach Neuseeland, mit Bus oder Auto nach Milford (Straßentunnel seit 1954, geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Damals ohne Erlaubnis, heute Nationalparks mit Hüttengebühren (nicht nachgeprüft)"
+ },
+ "stationen": [],
+ "varianten": "Umgekehrte Richtung von Nord nach Süd. Skiquerung (Bradshaw).",
+ "quellen": [
+  "https://dinglefoundation.org.nz/the-first-winter-traverse-of-the-southern-alps/",
+  "https://www.stuff.co.nz/travel/5904104/Traverse-of-the-Alps",
+  "https://www.wildernessmag.co.nz/above-and-beyond/",
+  "https://wilderlife.nz/2017/04/central-southern-alps-traverse/",
+  "http://bobmckerrow.blogspot.com/2011/11/first-winter-ski-traverse-of-new.html",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Zwischenpunkte teils angenommen, Koordinaten, Höhen, Abschnitte, Klima geschätzt. Jahr 2011 bei Bradshaw aus dem Datum des Berichts geschlossen. Bradshaw ist als schnellster eingetragen, weil kürzeste belegte Zeit, nicht als Rekordlauf gemeldet. Keine Hütten mit belegtem Baujahr."
+}
