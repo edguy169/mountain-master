@@ -781,3 +781,30 @@ SUCHEN_8 = {
 for _r in NEU:
     for _q in SUCHEN_8.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_9 = {
+ "Ephemeron": [
+  "Ephemeron El Capitan route pitches first ascent line near Zodiac"
+ ],
+ "Iron Hawk": [
+  "Iron Hawk El Capitan A4 pitch by pitch trip report"
+ ],
+ "Tempest": [
+  "Tempest El Capitan aid route first ascent 1990s line southeast face"
+ ],
+ "New Jersey Turnpike": [
+  "New Jersey Turnpike El Capitan route North America Wall area pitches"
+ ],
+ "Bad Seed": [
+  "Bad Seed El Capitan new route Ribbon Falls side first ascent"
+ ],
+ "Gulf Stream": [
+  "Gulf Stream El Capitan route Bermuda Dunes Pacific Ocean Wall area first ascent"
+ ],
+ "Sticky Rice": [
+  "Sticky Rice El Capitan route first ascent",
+  "Sticky Rice El Cap aid line pitches Horse Chute topo"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_9.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
