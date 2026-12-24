@@ -25,3 +25,10 @@ Kopie des gemeinsamen Programms aus `verfahren/` (Stand 24.12.2026). Die beiden 
 | bau.py | `lawine_faktor` in der Konfig für die Stufe der Anzeige | trockene Klettersaison im Khumbu, Annahme 0,5 | allgemein |
 | hoehen_putzen.py | `luecke_glatt` in der Konfig | in der Nordostseite des Lhotse Shar messen beide Quellen nicht oder falsch | Himalaya |
 | weggelassen | nachtrag, gelaende_neu, stufenbild, wandvergleich, kontrollbild, linien_suchen, blindprobe_vergleich | werden für den Bau eines Stücks nicht gebraucht | nur hier |
+| packung.py | Höhenschritt 0,125 m statt 0,1 m, wenn ein Stück mehr als 6.500 m Höhenunterschied hat | 16 Bit reichen bei 0,1 m nur für 6.553 m, der Khumbu hat über 7.000 m. Das Format sieht den Schritt im Kopf vor, alte Karten bleiben gleich | allgemein |
+| bau.py | Läge auf der geraden Linie zwischen zwei Wegpunkten ein Kamm oder ein Tal (über 100 m), sucht sich dieses Stück den leichtesten Weg | der Normalweg am Makalu lief sonst quer über einen Felsgrat | allgemein |
+| bau.py | Flacher Zustieg vor einer Wand ist ein eigener leichter Abschnitt „Zustieg zum Wandfuß“ | sonst wurde Moräne zu Fels 5 | allgemein |
+| bau.py | Wege aus OpenStreetMap nur bis `wege_bis_z` und nicht über Spaltenfelder | im Eisbruch und an der Lhotse-Flanke stehen dort die Kletterrouten als Weg | allgemein für Himalaya |
+| bau.py | Hat die schwerste Stelle nur in einer von mehreren Einheiten keinen Platz, bleibt die Route | die Česen-Route am Lhotse fiel wegen drei Feldern im Talboden ganz heraus | allgemein |
+| bau.py | Seen und Flüsse werden in schweren Abschnitten umgangen wie Wanderwege, ein Dach hat Fels als Boden, zwei Lager auf einem Feld behalten den besseren Platz | die Prüfungen fanden sechs solche Felder | allgemein |
+| stueck.py | Gipfelnamen in lateinischer Schrift (`lateinisch`), Umschrift in der Konfig (`namen_umschrift`), Befehl `massivliste` für die Nebengipfel | in OpenStreetMap stehen dort chinesische und nepalesische Namen, und die Trekkingberge in `daten/genehmigungen.json` schreiben sich anders | allgemein für Asien |

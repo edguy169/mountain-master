@@ -350,7 +350,23 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Mount Everest, Südwestwand 4": 3,
+  "e01a163": 3,
+  "e01a222": 3,
+  "e01a388": 3,
+  "e01a642": 5,
+  "e02a174": 4,
+  "e02a270": 4,
+  "Ama Dablam, Ostwand 2": 4,
+  "e03a145": 3,
+  "e06a040": 4,
+  "e06a066": 3,
+  "Taboche, Nordwand": 6,
+  "Lobuche East, Westwand": 5,
+  "Taboche, Ostwand": 5,
+  "e08a097": 5
+ },
  "grob_rand": [
   0.2,
   0.15,
@@ -986,6 +1002,16 @@
    27.98357,
    86.92307,
    8200
+  ],
+  "Raphu La": [
+   28.01898,
+   86.96343,
+   6510
+  ],
+  "Lhakpa La": [
+   28.02531,
+   86.96973,
+   6858
   ]
  },
  "orte_zusatz": [
@@ -1198,6 +1224,78 @@
      8668
     ]
    ]
+  },
+  {
+   "von": "Lager 2 im Westlichen Cwm",
+   "nach": "Lager 3 an der Lhotse-Flanke",
+   "punkte": [
+    [
+     "Westliches Cwm, Mitte",
+     27.9762,
+     86.9045,
+     6520
+    ],
+    [
+     "Fuß der Lhotse-Flanke",
+     27.9718,
+     86.909,
+     6637
+    ]
+   ]
+  },
+  {
+   "von": "Raphu La",
+   "nach": "Lager 5 der Japaner 1995 auf dem Nordostgrat (7850)",
+   "punkte": [
+    [
+     "Nordostgrat 1",
+     28.01589,
+     86.95351,
+     7012
+    ],
+    [
+     "Nordostgrat 2",
+     28.01185,
+     86.94971,
+     7286
+    ],
+    [
+     "Nordostgrat 3",
+     28.00786,
+     86.9472,
+     7623
+    ]
+   ]
+  },
+  {
+   "von": "Raphu La",
+   "nach": "Erster Felszacken am Nordostgrat",
+   "punkte": [
+    [
+     "Nordostgrat 1",
+     28.01589,
+     86.95351,
+     7012
+    ],
+    [
+     "Nordostgrat 2",
+     28.01185,
+     86.94971,
+     7286
+    ],
+    [
+     "Nordostgrat 3",
+     28.00786,
+     86.9472,
+     7623
+    ],
+    [
+     "Nordostgrat 4",
+     28.00035,
+     86.94107,
+     7841
+    ]
+   ]
   }
  ],
  "lawine_faktor": 0.5,
@@ -1208,5 +1306,47 @@
    86.957,
    1900
   ]
- ]
+ ],
+ "wege_bis_z": 5600,
+ "leichteste_frei_grund": {
+  "Mount Everest, Südwestwand 4": "Die Routen „Westgrat und Hornbein-Couloir“, „Westgrat direkt vom Lho La (Jugoslawische Route)“, „Kanadische Variante: Nordsporn, Westgrat und Hornbein-Couloir“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a163": "Die Routen „Überschreitung vom Lhotse Shar nach Westen (Versuch 1998, nur der Shar-Gipfel erreicht)“, „Südwand direkt (Versuch Herbst 2000, abgebrochen bei 7000 m)“, „Südgrat und Südostgrat (Erstbesteigung 1970)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a222": "Die Routen „Westgrat und Hornbein-Couloir“, „Westgrat direkt vom Lho La (Jugoslawische Route)“, „Kanadische Variante: Nordsporn, Westgrat und Hornbein-Couloir“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a388": "Die Route „Südwand, Mittelgrat (Erstbesteigung 1961, Bonington-Route)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a642": "Die Route „Kangshung-Wand: Amerikanischer Pfeiler“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a174": "Die Route „Nordwestgrat über den Makalu La und das Französische Couloir (Normalweg)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a270": "Die Route „Westpfeiler (Franzosen 1971)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Ama Dablam, Ostwand 2": "Die Route „Nordwestwand, Stane-Belak-Šrauf-Gedenkroute (Slowenen 1996)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a145": "Die Routen „Südwestgrat (Normalweg, Erstbesteigung 1961)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 3. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a040": "Die Route „Südostwand und Nordostgrat (Erstbesteigung 1962, Lenser)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e06a066": "Die Route „Westwand (Japaner 1974, Alpine Club Unpo)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Taboche, Nordwand": "Die Routen „Ostwand (Lowe und Roskelley, Winter 1989): reine Felswand unten, gemischt darüber, oben Eiskamin“, „Nordostpfeiler (Fowler und Littlejohn, April 1995): Rampe, Nordostschulter, Pfeiler mit Eisschlauch zum Gipfel“, „Ostgrat bzw. Südostgrat (Etherington und Schneider, Dezember 1989; zweite Begehung 2007 nach Alpinist): Grat zum Oberrand der Südostwand und zum Gipfel“, „Direkte Nordwand (Ichimura und Narumi, November 2009): Felsband, steiles Eis, Gipfelgrat“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 6. (aus den echten Routen, stueck.py wandwerte)",
+  "Lobuche East, Westwand": "Die Route „Westpfeiler 1991 bis zum Nordwestgipfel (Brand und Norbu, Fixseile)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Taboche, Ostwand": "Die Routen „Ostwand (Lowe und Roskelley, Winter 1989): reine Felswand unten, gemischt darüber, oben Eiskamin“, „Ostgrat bzw. Südostgrat (Etherington und Schneider, Dezember 1989; zweite Begehung 2007 nach Alpinist): Grat zum Oberrand der Südostwand und zum Gipfel“, „Versuch 1963 (Hillary und Gruppe) in der Nordostwand des Südostgrats, bis kurz unter den Gipfel“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "e08a097": "Die Route „Ostwand Two Arrows Flight, Eisrinne, zwei Wandstufen, Ostgrat (Ukrainer 2014)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a047": 3,
+  "e01a163": 3,
+  "e01a222": 3,
+  "e01a388": 3,
+  "e01a642": 5,
+  "e02a174": 4,
+  "e02a270": 4,
+  "e03a038": 4,
+  "e03a145": 3,
+  "e06a040": 4,
+  "e06a066": 3,
+  "e08a000": 6,
+  "e08a012": 5,
+  "e08a017": 5,
+  "e08a097": 5
+ },
+ "namen_umschrift": {
+  "尖兵峰": "Jianbing Feng",
+  "Pokalde": "Pokhalde",
+  "Kongma Tse": "Khongma Tse",
+  "Chukhung Ri": "Chhukung Ri",
+  "Malāṅphulāṅ": "Malanphulan"
+ }
 }

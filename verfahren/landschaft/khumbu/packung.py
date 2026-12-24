@@ -204,7 +204,7 @@ def stufen_schreiben(O,z,ids,need,res,KA=KACHEL,da=None,bild=None,bild_bis=-1,bi
     damit hat jede Kachel auch ihre Elternkachel. bild: Satellitenbild (BGR), bild_kb Gitterpunkte je Bildpunkt, Bilder bis Stufe bild_bis wie bisher.
     Rückgabe stufen, vorhanden, z0, zschritt, Bytes, Zahlen je Stufe"""
     import cv2
-    ny,nx=z.shape;z0=float(math.floor(float(np.nanmin(z))/10)*10-10);zs=.1;f0=1
+    ny,nx=z.shape;z0=float(math.floor(float(np.nanmin(z))/10)*10-10);zs=.1 if float(np.nanmax(z))-z0<6500 else .125;f0=1
     while math.ceil((nx-1)/f0/KA)>2 or math.ceil((ny-1)/f0/KA)>2:f0*=2
     nst=int(math.log2(f0))+1;stufen=[];vorh={};mb=0;zahl=[];eltern={}
     for s_ in range(nst):

@@ -120,6 +120,7 @@ class Massiv:
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3 if s.fein else 2)
             wm=(w>0)&(s.steil<20);lw,_=ndi.label(wm,np.ones((3,3)));wm&=np.bincount(lw.ravel())[lw]*res*res>=400;bo[wm]=7;s.hat_wasser=True;w[:]=0      # Wasserflecken unter rund 400 m2 gehoeren zum Feld drumherum
             for f in o.get('wege',[]):cv2.polylines(w,[pl(f['linie'])],False,1,*((2,) if s.fein else (1,4)))      # auf 10 m ein Punkt breit, über Kanten verbunden
+            if K.get('wege_bis_z'):w[(z>K['wege_bis_z'])|(s.eis&(s.gf['spalten']>=2) if 'spalten' in s.gf else False)]=0      # was in OpenStreetMap oben als Weg steht (Eisbruch, Lhotse-Flanke), ist eine Kletterroute und kein Wanderweg
             bo[(w>0)&(bo!=7)&(s.steil<50)]=8;s.orte_osm=o.get('punkte',[])
         s.boden=bo
         c=ndi.gaussian_filter(z,8/res)-ndi.gaussian_filter(z,32/res);g=(c>4.5)&(c>=(.75 if s.fein else .85)*ndi.maximum_filter(c,5 if s.fein else 3))&(bo<7)&(s.steil<K.get('grat_steil',50))      # ein Grat faellt nach beiden Seiten ab und man geht oben entlang. Eine steile Pfeilerkante ist kein Grat
@@ -465,6 +466,9 @@ class Massiv:
                 j0,j1=int(np.searchsorted(ende,i0+1e-6)),int(np.searchsorted(ende,i1-1e-6));q_=ab[min(j0,len(ab)-1):min(j1,len(ab)-1)+1]
                 leicht=gel or (suchen and max(max(int(a.get('fels') or 0),int(a.get('eis') or 0)) for a in q_)<=2)
                 m=max(2,int(math.sqrt((x1-x0)**2+(y1-y0)**2+(z1-z0)**2)/6));lauf=[]
+                if suchen and not leicht:      # liegt auf der geraden Linie ein Kamm oder ein Tal dazwischen (über 100 m höher oder tiefer als beide Enden), sucht sich dieses Stück den leichtesten Weg
+                    li_=np.linspace(0,1,40);xl,yl=x0+(x1-x0)*li_,y0+(y1-y0)*li_;ok_=(xl>=0)&(yl>=0)&(xl<=(s.nx-1)*res)&(yl<=(s.ny-1)*res)
+                    if ok_.any():zl=s.zbei(xl[ok_],yl[ok_]);leicht=bool(zl.max()>max(z0,z1)+100 or zl.min()<min(z0,z1)-100)
                 for q in range(m+1):
                     x,y,z=x0+(x1-x0)*q/m,y0+(y1-y0)*q/m,z0+(z1-z0)*q/m
                     if not suchen or eigen(x,y):
@@ -553,21 +557,26 @@ class Massiv:
                         while len(k2)>2 and F['wand'][k2[0]]>0 and F['steil'][k2[0]]>60:k2.pop(0);tk.pop(0)
                     ket=k2;ab=r['abschnitte'];ob=np.array([a['bis_z'] for a in ab]);sek=np.clip(np.searchsorted(ende,np.array(tk)-1e-6),0,len(ab)-1) if suchen else np.maximum.accumulate(np.clip(np.searchsorted(ob,F['z'][ket],side='left'),0,len(ab)-1))
                     if suchen:      # kurze markante Stellen (Hillary Step, Dritte Stufe) sind niedriger als ein Feld: sie bekommen das Feld der Kette, das ihrer Höhe am nächsten liegt
-                        sek=np.array(sek).copy();anz_=np.bincount(sek,minlength=len(ab))
+                        sek=np.array(sek).copy();anz_=np.bincount(sek,minlength=len(ab));r['_kurz']={}
                         for j_,a_ in enumerate(ab):
                             if anz_[j_] or not a_.get('markant') or a_.get('abseilen'):continue
                             if j_>0 and float(tk[-1])<ende[j_-1]-1 or float(tk[0])>ende[j_]+1:continue      # liegt in einer anderen Einheit
                             hm=(a_['von_z']+a_['bis_z'])/2;kd=[q_ for q_ in range(len(ket)) if anz_[sek[q_]]>1 and abs(sek[q_]-j_)<=2 and (q_==0 or sek[q_-1]<=j_) and (q_==len(ket)-1 or sek[q_+1]>=j_)]
                             if kd:
                                 q_=min(kd,key=lambda q_:max(F['zmin'][ket[q_]]-hm,hm-F['zmax'][ket[q_]],0)+.01*abs(float(F['z'][ket[q_]])-hm)-.05*float(F['steil'][ket[q_]])*.01)
-                                if max(F['zmin'][ket[q_]]-hm,hm-F['zmax'][ket[q_]],0)<=60:anz_[sek[q_]]-=1;sek[q_]=j_;anz_[j_]=1
+                                if max(F['zmin'][ket[q_]]-hm,hm-F['zmax'][ket[q_]],0)<=60:anz_[sek[q_]]-=1;sek[q_]=j_;anz_[j_]=1;r['_kurz'][ket[q_]]=float(a_.get('steil_grad') or 0)
+                        schw_=lambda j_:max(int(ab[j_].get('fels') or 0),int(ab[j_].get('eis') or 0))>=3
+                        vo_=0      # flacher Zustieg vor der ersten steilen Stelle eines schweren Abschnitts: eigener leichter Abschnitt, sonst würde aus Moräne und Wiese ein Kletterfeld
+                        while vo_<len(ket)-(2 if eigen(wp[-1][0],wp[-1][1]) else 0) and sek[vo_]==sek[0] and F['steil'][ket[vo_]]<22 and F['art'][ket[vo_]] in (0,1,3):vo_+=1
+                        if vo_ and schw_(sek[0]) and tk[0]<.5 and not ab[sek[0]].get('markant'):
+                            ab=list(ab)+[dict(name='Zustieg zum Wandfuß',von_z=int(F['z'][ket[0]]),bis_z=int(F['z'][ket[vo_-1]]),baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False)];r['abschnitte']=ab;sek[:vo_]=len(ab)-1
                     # ein Wanderweg aus OpenStreetMap ist begehbar: liegt er am Rand eines schweren Abschnitts (ab Fels 3), gehoert er zum leichten Abschnitt daneben.
                     # Die Grenzen der Abschnitte sind nach der Hoehe geschaetzt, sonst wuerde aus dem schmalen Weg ein Kletterfeld, das keine Form hat (Schritt 4c)
                     hart=lambda j_:max(int(ab[j_].get('fels') or 0),int(ab[j_].get('eis') or 0))>=3
                     for _ in range(len(ket)):
                         ge=False
                         for q_ in range(len(ket)):
-                            if F['art'][ket[q_]]!=0 or not hart(sek[q_]):continue
+                            if F['art'][ket[q_]] not in (0,3) or not hart(sek[q_]):continue
                             for o_ in (q_-1,q_+1):
                                 if 0<=o_<len(ket) and sek[o_]!=sek[q_] and not hart(sek[o_]) and (o_<q_ or all(sek[t_]==sek[q_] for t_ in range(q_,o_))):sek[q_]=sek[o_];ge=True;break
                         if not ge:break
@@ -575,9 +584,9 @@ class Massiv:
                     # sonst wuerde der schmale Weg zum Kletterfeld ohne Form (Schritt 4c). Gibt es keinen Umweg, bleibt es wie bisher
                     q_=1
                     while q_<len(ket)-1:
-                        if F['art'][ket[q_]]!=0 or not hart(sek[q_]):q_+=1;continue
+                        if F['art'][ket[q_]] not in (0,3) or not hart(sek[q_]):q_+=1;continue
                         b_=q_
-                        while b_+1<len(ket)-1 and F['art'][ket[b_+1]]==0 and hart(sek[b_+1]):b_+=1
+                        while b_+1<len(ket)-1 and F['art'][ket[b_+1]] in (0,3) and hart(sek[b_+1]):b_+=1
                         a0,b0=ket[q_-1],ket[b_+1];sperr=set(ket)-{b0};vor={a0:None};fr=[a0];gef=False
                         for _t in range(12):
                             nf_=[]
@@ -599,7 +608,7 @@ class Massiv:
                         if not le and len(ket)>3 and F['art'][ket[-1]]==0:      # die ganze Route ist schwer, nur das letzte Feld am Gipfel ist ein Weg: eigener kurzer Abschnitt
                             z_g=round(float(F['z'][ket[-1]]));ab=ab+[dict(ab[-1],name='Letzte Meter am Gipfel',von_z=min(z_g,ab[-1]['bis_z']),bis_z=ab[-1]['bis_z'],baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False)];r['abschnitte']=ab;le=[len(ab)-1];sek=sek.copy();sek[-1]=le[0]
                         for q_ in range(len(ket)):
-                            if le and F['art'][ket[q_]]==0 and hart(sek[q_]):sek[q_]=min(le,key=lambda j_:abs(j_-int(sek[q_])))
+                            if le and F['art'][ket[q_]] in (0,3) and hart(sek[q_]):sek[q_]=min(le,key=lambda j_:abs(j_-int(sek[q_])))
                     # Abseilen hat nichts mit der Kletterschwierigkeit zu tun (Nachtrag 2): Abseilstelle ist jeder Abschnitt mit abseilen aus der Recherche und auf Wegen ueber das Gelaende jedes Feld ueber 60 Grad ohne belegten Klettergrad
                     r['_abm']=np.array([bool(ab[j_].get('abseilen')) or (gel and F['steil'][f]>60 and max(ab[j_].get('fels') or 0,ab[j_].get('eis') or 0)<4) for f,j_ in zip(ket,sek)])
                     r['_ganz']=not suchen or not(len(T)>1 or not eigen(wp[0][0],wp[0][1]) or not eigen(wp[-1][0],wp[-1][1]))
@@ -662,6 +671,8 @@ class Massiv:
         def ausweichen(q,grund):
             """legt eine Route auf eine eigene Linie in der Naehe oder nimmt sie aus der Karte"""
             nonlocal alle
+            if not q[1]['_ganz'] and grund.startswith('liegt zu'):      # nur ein Stück der Route liegt in dieser Einheit und die schwerste Stelle passt hier nicht hin: das Stück zählt so schwer, wie es ist, die Route bleibt (stueck.py verbindet die Stücke)
+                q[1]['wert_fels']=q[1]['_wert'];q[1]['wert_eis']=q[1]['_werteis'];return
             i_=next(n_ for n_,o in enumerate(alle) if o is q);meiden=set().union(*[set(o[2]) for o in alle if o is not q]) if len(alle)>1 else set();n_=q[1].get('_versuch',0)
             for breit in (60.,120.,250.)[n_:]:
                 n_+=1;q2=neben(q,meiden,breit)
@@ -694,6 +705,10 @@ class Massiv:
                     a=ab[int(j_)];af=int(a.get('fels') or 0);ae=int(a.get('eis') or 0)
                     if alt[f] or not (af or ae) or r['_abm'][q_]:continue      # an einer Abseilstelle behaelt das Feld seine eigene Schwierigkeit (Nachtrag 2)
                     if r.get('verlauf')=='gelaende' and max(af,ae)<4 and F['steil'][f]>60:continue      # ein Weg ueber das Gelaende macht keine steile Wand leicht: ohne belegten Grad zaehlt die Schaetzung aus der Steilheit
+                    kz_=(r.get('_kurz') or {}).get(f)
+                    if kz_ is not None and kz_>=50 and F['art'][f]!=3:      # kurze steile Stufe, die im Höhenmodell verschwindet (Hillary Step): das Feld wird Kletterfeld, seine steilste Stelle ist die aus der Recherche
+                        if F['art'][f]!=2:F['art'][f]=2;s.geh_zu_klettern+=1
+                        F['steil'][f]=max(int(F['steil'][f]),45);F['steil_schwer'][f]=max(int(F['steil_schwer'][f]),min(int(kz_),90));F['law_hang'][f]=0
                     if F['art'][f]!=2:      # Gehfeld in einem Abschnitt ab 3: der Wert des Abschnitts muss im Feld stehen (Nachtrag 17.12.2026)
                         if max(af,ae)<3 or F['art'][f]==3 or f in ortf or F['h_lager'][f]==1:continue
                         if af<3 and F['steil'][f]<18 and not (a.get('markant') and F['spalten'][f]>=3):continue      # flacher Gletscher am Fuß oder auf einem Absatz: dort geht man, auch wenn der Abschnitt im Ganzen Eis 3 oder 4 heißt. Der Eisbruch selbst bleibt schwer
@@ -729,7 +744,7 @@ class Massiv:
                     if b in (1,2,3,4,5,6,7,8,9,19):b=10
                     if eisb:F['boden'][f]=0
                 if b==0:b=10
-                if b==17 and st<75:F['steil'][f]=95;F['steil_schwer'][f]=max(F['steil_schwer'][f],95);F['law_hang'][f]=0      # das Hoehenmodell zeigt keine Daecher
+                if b==17 and st<75:F['steil'][f]=95;F['steil_schwer'][f]=max(F['steil_schwer'][f],95);F['law_hang'][f]=0;F['boden'][f]=0      # das Hoehenmodell zeigt keine Daecher, und auf einem Dach liegt weder Geroell noch Moraene
                 if b==16 and st<60:b=12
                 if b==10 and (wf>5 or st>75):b=16 if st>=60 else 12
                 F['baustein'][f]=b;F['griffe'][f]=int(a['griffe']) if a.get('griffe') else 1+int(np.argmin([abs(int(wert_fels(np.array([float(st)]),np.array([q]))[0])-wf)+.01*abs(q-3) for q in range(1,6)]));F['h_griffe'][f]=1 if a.get('griffe') else 3
@@ -805,6 +820,8 @@ class Massiv:
                         fu,fo=ket[v_],ket[b_];un=[round(float(F['x'][fu]),1),round(float(F['y'][fu]),1),round(float(F['zmin'][fu]),1)];ob_=[round(float(F['x'][fo]),1),round(float(F['y'][fo]),1),round(float(F['zmax'][fo]),1)]
                         ab.append(dict(name=a['name'] if a.get('abseilen') else 'Abseilstelle',von=int(un[2]),bis=int(ob_[2]),baustein='Steile Wand',fels=0,eis=0,haken=0,markant=False,felder_von=v_,felder_bis=b_,abseilen=True,hoehe_m=int(round(ob_[2]-un[2])),unten=un,oben=ob_))
                     else:ab.append(dict(name=a['name'],von=a['von_z'],bis=a['bis_z'],baustein=a['baustein'],fels=a['fels'],eis=a.get('eis',0),haken=a.get('haken',0),markant=a.get('markant',False),felder_von=v_,felder_bis=b_))
+            if any(a_['name']=='Zustieg zum Wandfuß' for a_ in ab):
+                o_=sorted(range(len(ab)),key=lambda n__:(ab[n__]['felder_von'] if ab[n__]['felder_bis']>=ab[n__]['felder_von'] else 10**6+n__));ab=[ab[n__] for n__ in o_];jn=[jn[n__] for n__ in o_]
             pk=[punkt(x_,y_,z_,r.get('verlauf')=='gelaende')[1] for x_,y_,z_,_ in r['_wp']];nullf=not int(r.get('wert_fels') or 0) and r['_wert']>0;nulle=not int(r.get('wert_eis') or 0) and r['_werteis']>0;extra={k_:r[k_] for k_ in ('vor_1963','jahr_genau','endet_unter_gipfel','mixed','rang_bis_1962','frei_bis_1962','linie_art') if k_ in r}
             s.routen_out.append(dict(id=r['id'],ziel=D['ziel'],name=r['name'],jahr=r.get('jahr'),erstbegeher=r.get('erstbegeher'),art=r.get('art','ROUTE'),wichtig=r.get('wichtig'),grad_original=r.get('grad_original'),grad_uiaa=r.get('grad_uiaa'),wert_fels=r['_wert'] if ((r.get('verlauf')=='gelaende' and (r.get('wert_fels') or 0)<=2) or nullf) else r.get('wert_fels'),wert_eis=r['_werteis'] if ((r.get('verlauf')=='gelaende' and (r.get('wert_eis') or 0)<=2) or nulle) else r.get('wert_eis',0),stufe=r.get('stufe'),wand=w['kurz'] if w is not None else None,
                 laenge_m=int(sum(math.sqrt((b[0]-a[0])**2+(b[1]-a[1])**2+(b[2]-a[2])**2) for a,b in zip(L_,L_[1:]))),hoehenmeter=int(L_[-1][2]-L_[0][2]),felder=[int(f) for f in ket],wegpunkte=[dict(name=p.get('name'),x=round(o[0],1),y=round(o[1],1),z=round(w3[2]),lat=round(s.welt(w3[0],w3[1])[0],6),lon=round(s.welt(w3[0],w3[1])[1],6),genau=p.get('genau')) for p,o,w3 in zip(r['_wpn'],pk,r['_wp'])],
@@ -824,7 +841,7 @@ class Massiv:
                 if not(0<=int(round(y/res))<s.ny and 0<=int(round(x/res))<s.nx) or s.aus[int(round(y/res)),int(round(x/res))]:continue
                 if any(q['name']==o['name'] for q in s.orte):continue      # derselbe Ort steht in mehreren Dateien
                 f,p_,_=punkt(x,y,float(o['z']),o['art'] not in ('scharte','lager','markant'))
-                if isinstance(o.get('lager'),(int,float)):F['lager'][f]=int(o['lager']);F['h_lager'][f]=1      # steht dort ein Name, ist es der Schluessel der Unterkunft, kein Wert fuer das Feld
+                if isinstance(o.get('lager'),(int,float)):F['lager'][f]=max(int(o['lager']),int(F['lager'][f]) if F['h_lager'][f]==1 else 0);F['h_lager'][f]=1      # steht dort ein Name, ist es der Schluessel der Unterkunft, kein Wert fuer das Feld
                 e=dict(art=o['art'],name=o['name'],x=round(p_[0],1),y=round(p_[1],1),z=o['z'],feld=f,hoehe_echt=o['z'],hoehe_modell=round(float(F['z'][f])),baujahr=o.get('baujahr'),lager=o.get('lager') if isinstance(o.get('lager'),(int,float)) else None,unterkunft=o.get('_unterkunft') or (o.get('lager') if isinstance(o.get('lager'),str) else None),quelle=o.get('quelle'),herkunft='belegt' if o.get('genau')=='belegt' else 'geschätzt')
                 if o.get('dienst'):e['dienst']=o['dienst']
                 s.orte.append(e)

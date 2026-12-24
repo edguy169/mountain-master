@@ -127,6 +127,12 @@ def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
     neu=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1');print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
     if (neu!=dom).any():np.save(A+'dom_neu.npy',neu);os.replace(A+'dom_neu.npy',A+'dom.npy')
     return E
+def lateinisch(p,K):
+    """Gipfelname in lateinischer Schrift: der Name selbst, sonst der deutsche oder englische aus OpenStreetMap, sonst die Umschrift der Konfig. Ohne zählt der Gipfel als namenlos"""
+    ok=lambda s:s and all(ord(c)<0x370 or 0x1E00<=ord(c)<0x2100 for c in s)
+    if p['name'] in K.get('namen_umschrift',{}):return K['namen_umschrift'][p['name']]      # auch andere Schreibweisen, damit Trekkingberge in daten/genehmigungen.json gefunden werden
+    n=next((p[k] for k in ('name','name:de','name:en','int_name') if ok(p.get(k))),None)
+    return n
 AUTO=' (aus den echten Routen, stueck.py wandwerte)'
 def wandwerte(nr):
     """Seit Schritt 4c beginnen viele Routen an der Hütte, dann liegt weniger als die Hälfte ihrer Felder in der Wand, und die Prüfung zählt sie dort nicht als Route. Führt eine echte Route
@@ -369,7 +375,7 @@ def zusammen(nr,nur=None):
     gr=json.load(open(A+'grenze.json'));json.dump(dict(stueck=st,regel=gr.get('regel'),flaeche_km2=round(float(drin.sum())*res*res/1e6,1),flaeche_liste_km2=SK[st].get('km2'),streifen_km=2,linie=gr['linie'],nachbarn=[dict(stueck=sn,name=SK[sn]['name'],gebaut=False,felder=int((wer==k+1).sum())) for k,sn in enumerate(nb)],felder_ohne_nachbarstueck=int((wer==0).sum()),felder=len(rf),satz=12,hinweis='Solange ein Nachbarstück nicht gebaut ist, steht als Nachbarfeld 4294967295.'),open(O+'rand.json','w'),ensure_ascii=False)
     print('Randfelder',len(rf),'je Nachbarstueck',np.bincount(wer,minlength=len(nb)+1).tolist(),flush=True)
     # 4. Nebengipfel (P215)
-    z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),p['name'],p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name')];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
+    z=np.load(A+'z.npy');osm=json.load(open(A+'osm.json'));nam=[(*lok(p['la'],p['lo']),lateinisch(p,K),p.get('ele')) for p in osm['punkte'] if p.get('natural')=='peak' and p.get('name') and lateinisch(p,K)];hp=[(*lok(q['lat'],q['lon']),q['id'],q['name']) for q in K['gipfel']]
     NGL=NG.finden(z,res,drin&(G>=0),nam,hp);ng_out=[]
     for r in NGL:
         f=int(G[r['i'],r['j']]);la_,lo_=welt(r['x'],r['y']);orte.append(dict(art='gipfel',name=r['name'],x=round(r['x'],1),y=round(r['y'],1),z=round(r['z']),feld=f,hoehe_echt=round(r['z']),hoehe_modell=round(float(F['zmax'][f])),baujahr=None,lager=None,quelle='Höhengitter, Name OpenStreetMap' if r['benannt'] else 'Höhengitter',herkunft='belegt',nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],hoehe_karte=r['hoehe_karte']))
@@ -437,6 +443,12 @@ if __name__=='__main__':
         import bau as B
         for e in range(1,len(json.load(open(arbeit(nr)+'einheiten.json')))+1):
             rf=arbeit(nr)+'roh_%02d.pkl'%e;M,sek_=pickle.load(open(rf,'rb'));N=B.Massiv(nr,einheit=e);N.gelaende();N.W=M.W;N.steinlast();M.R=N.R;M.stein_felder();M.R=None;pickle.dump((M,sek_),open(rf,'wb'),protocol=4);print('Einheit',e,'Steinschlag neu, Anteil Stufe 0 bis 3',np.round(np.bincount(M.F['gefahr_stein'],minlength=4)/M.nf,3).tolist(),flush=True);del M,N
+    if was=='massivliste':      # Nebengipfel als Ziele in daten/massivliste.json (P215), frühere Einträge dieses Stücks werden ersetzt (wie nachtrag.py)
+        import re,unicodedata
+        p=os.path.join(H,'..','..','..','daten','massivliste.json');M=json.load(open(p,encoding='utf8'));m=next(x for x in M if x['nr']==nr);st=konfig(nr)['stueck'];m['ziele']=[z for z in m['ziele'] if not (z.get('nebengipfel_von') and z.get('stueck')==st)]
+        for g in json.load(open(arbeit(nr)+'nebengipfel.json')):
+            slug=re.sub(r'[^A-Z0-9]+','_',unicodedata.normalize('NFKD',g['name']).encode('ascii','ignore').decode().upper()).strip('_');m['ziele'].append(dict(id='NEBEN_%s_%s_%d'%(st.replace('.','_'),slug,g['hoehe']),name=g['name'],hoehe=float(g['hoehe']),wichtig='C',routen=0,lat=g['lat'],lon=g['lon'],koord='gut',neu=True,nebengipfel_von=g['nebengipfel_von'],schartenhoehe=g['schartenhoehe'],benannt=g['benannt'],stueck=st))
+        open(p,'w',encoding='utf8').write(json.dumps(M,ensure_ascii=False,indent=0)+'\n');print('Ziele jetzt',len(m['ziele']))
     if was=='zusammen':zusammen(nr,[int(x) for x in sys.argv[3].split(',')] if len(sys.argv)>3 else None)
     if was=='alle':      # jede Einheit in einem eigenen Lauf, damit der Speicher reicht; fertige werden uebersprungen (ausser mit 'neu')
         import subprocess
