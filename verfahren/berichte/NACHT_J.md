@@ -14,6 +14,8 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 56.1 Ben Nevis und Glencoe | 118 km² | 26.872 | 22, 3 | 10,4 | ja, ja | 1 Hütte | Nordseite des Ben Nevis nur aus 30-m-Höhen und zu rund, dort fehlt der Laserscan. Linien vom Programm, geschätzt |
 | 90.1 Romsdal | 119 km² | 60.621 | 15, 4 | 20,2 | ja, ja | 0 | Linien der Trollwand vom Programm, eng beieinander und geschätzt. Baltica läuft ein Stück quer (später nachsehen) |
 | 248.1 Jebel Toubkal | 155 km² | 62.135 | 12, 4 | 13,1 | ja, ja | Gipfel Toubkal 149 m gerückt | Nur 30-m-Höhen. Alle Linien vom Programm, geschätzt |
+| 60.1 Snowdonia | 155 km² | 38.897 | 19, 3 | 13,0 | ja, ja | Gipfel Snowdon (1,9 km), 1 Route verlegt | Laserscan. Zwei Meldungen der Prüfung angesehen, beide richtig (West Indian Face ist ein Name, Ostgrat meint den Crib Goch) |
+| 150.1 Corno Grande | 69 km² | 20.226 | 6, 2 | 6,9 | ja, ja | 0 | Grenze stellenweise über Rücken. Alle Linien vom Programm, geschätzt |
 
 ## Hängt
 

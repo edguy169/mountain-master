@@ -1,0 +1,63 @@
+{
+ "nr": 116,
+ "name": "Apennin",
+ "ordner": "massiv_116_apennin",
+ "stueck": "150.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  116
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "italien5",
+  "italien",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1800,
+ "schneegrenze": 3400,
+ "hauptwind_grad": 279,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Dolomit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Corno Grande",
+   "lat": 42.469313,
+   "lon": 13.565482,
+   "z": 2912,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_APENNINES_CORNO_GRANDE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Annahme. Die Grenze rechnet das Programm als Ring um den Corno Grande, 69 km² statt 113 km² in der Liste. Corno Piccolo, Campo Imperatore und Prati di Tivo liegen darin. Im Süden und Osten läuft die Grenze stellenweise über Rücken statt durch ein Tal (höchster Punkt 2261 m).",
+  "Annahme. Alle Linien hat das Programm selbst gelegt (im Mittel 139 m verschoben), die Lagen bleiben geschätzt. Der Gipfel ist 15 m auf die höchste Stelle gerückt.",
+  "Annahme. Das Rifugio Franchetti liegt 203 m neben der Landkarte, das bleibt so (kein Fehler laut Prüfung).",
+  "Annahme. Gestein Dolomit, brüchig (Stufe 2) nach der Recherche. Baumgrenze 1800 m und Schneegrenze 3400 m sind geschätzt."
+ ]
+}

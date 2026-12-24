@@ -243,7 +243,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 69.1 Picos de Europa | 2 | 147 | Copernicus 30 m |
 | [x] | 153.1 Sierra Nevada | 1 | 113 | Copernicus 30 m |
 | [ ] | 154.1 Korsika | 1 | 113 | IGN Frankreich 1 bis 5 m |
-| [ ] | 150.1 Apennin | 1 | 113 | Copernicus 30 m |
+| [x] | 150.1 Apennin | 1 | 113 | Copernicus 30 m |
 | [ ] | 169.1 Verdon Gorge | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [ ] | 179.1 Calanques | 2 | Felsen | IGN Frankreich 1 bis 5 m |
 | [ ] | 189.1 La Pedriza | 1 | Felsen | Copernicus 30 m |
