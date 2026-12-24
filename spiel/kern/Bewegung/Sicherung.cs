@@ -31,14 +31,14 @@ public sealed class Sicherung
     private Sicherungsregeln S => _r.Sichern;
     public Sicherung(Stellenrechnung s) { _s = s; _r = s.R; }
 
-    /// <summary>Geht Sichern hier überhaupt? Im Fels braucht es Seil und Felssicherung (oder steckende Haken), im Eis Seil und Eisgeräte.</summary>
+    /// <summary>Geht Sichern hier überhaupt? Im Fels braucht es Seil und Felssicherung (oder steckende Haken), im Eis Seil und Eisgeräte. Wer allein ist, sichert sich selbst und braucht im Fels immer eigene Felssicherung (P140).</summary>
     public bool SichernMoeglich(IReadOnlyList<Geher> leute, Stelle st)
     {
-        if (leute.Count < 2 || Ausstattung.Beste(leute, Teil.Seil) is null) return false;
+        if (leute.Count == 0 || Ausstattung.Beste(leute, Teil.Seil) is null) return false;
         foreach (var g in st.Glieder)
         {
             if (_s.Schwerster(g.Feld) < 3) continue;
-            bool fels = _s.G.Fels[g.Feld] > 0 && (Ausstattung.Beste(leute, Teil.Felssicherung) is not null || JeSeillaenge(g.Feld, false) >= S.StandTeile), eis = _s.G.Eis[g.Feld] > 0 && (Ausstattung.Beste(leute, Teil.Eisgeraete) is not null || _s.IstFirn(g.Feld));
+            bool fels = _s.G.Fels[g.Feld] > 0 && (Ausstattung.Beste(leute, Teil.Felssicherung) is not null || leute.Count > 1 && JeSeillaenge(g.Feld, false) >= S.StandTeile), eis = _s.G.Eis[g.Feld] > 0 && (Ausstattung.Beste(leute, Teil.Eisgeraete) is not null || _s.IstFirn(g.Feld));
             if (!fels && !eis) return false;
         }
         return true;

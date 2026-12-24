@@ -129,4 +129,7 @@ public readonly record struct Bedrohung(double Sturz, double Stein, double Lawin
 /// <param name="Klappt">Chance beim nächsten Versuch.</param>
 /// <param name="AmEnde">Chance nach so vielen Versuchen, wie man höchstens macht.</param>
 /// <param name="JeKletterer">Was jedem droht, in der Reihenfolge der Seilschaft.</param>
-public sealed record Aussicht(Hindernis Hindernis, double Stunden, double Klappt, double AmEnde, double Fehlversuche, IReadOnlyList<Bedrohung> JeKletterer);
+public sealed record Aussicht(Hindernis Hindernis, double Stunden, double Klappt, double AmEnde, double Fehlversuche, IReadOnlyList<Bedrohung> JeKletterer)
+{
+    internal static Aussicht Nein(Hindernis h) => new(h, 0, 0, 0, 0, Array.Empty<Bedrohung>());
+}

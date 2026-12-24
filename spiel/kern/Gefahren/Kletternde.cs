@@ -19,7 +19,8 @@ public sealed class Kletternde
     private readonly object _schloss = new();
 
     public Kletternde(Gelaende g, Gefahrenregeln r) { _g = g; _r = r; }
-    private static double Zeit(DateOnly tag, double uhr) => Wetter.TagNr(tag) * 24.0 + uhr;
+    /// <summary>Fortlaufende Stunden, über Mitternacht hinweg.</summary>
+    public static double Zeit(DateOnly tag, double uhr) => Wetter.TagNr(tag) * 24.0 + uhr;
     private (int, int) Zelle(int f) => ((int)Math.Floor(_g.X[f] / _r.ObenM), (int)Math.Floor(_g.Y[f] / _r.ObenM));
 
     /// <summary>Diese Seilschaft klettert jetzt so lange an diesen Feldern, wo es brüchig ist.</summary>
@@ -41,7 +42,8 @@ public sealed class Kletternde
 
     /// <summary>Klettert gerade jemand über diesem Feld? Darüber heißt höher und in der Falllinie.</summary>
     /// <param name="ausser">Die eigenen Leute zählen nicht.</param>
-    public bool Ueber(int feld, DateOnly tag, double uhr, IReadOnlyList<int>? ausser)
+    /// <param name="beginn">Seit wann man selbst an dieser Stelle ist. Dann zählt nur, wer schon vorher oben war. Sonst käme es darauf an, welche von zwei gleichzeitigen Seilschaften zuerst gerechnet wird.</param>
+    public bool Ueber(int feld, DateOnly tag, double uhr, IReadOnlyList<int>? ausser, double? beginn = null)
     {
         lock (_schloss)
         {
@@ -53,7 +55,7 @@ public sealed class Kletternde
                     if (_zellen.TryGetValue((zx + i, zy + j), out var l))
                         foreach (var (f, e) in l)
                         {
-                            if (t < e.Von || t >= e.Bis || ausser is not null && Eigen(e, ausser)) continue;
+                            if (t < e.Von || t >= e.Bis || beginn is double b && e.Von >= b - 1e-9 || ausser is not null && Eigen(e, ausser)) continue;
                             double hoch = _g.Z[f] - _g.Z[feld];
                             if (hoch <= 0 || hoch > _r.ObenM) continue;
                             double dx = _g.X[f] - _g.X[feld], dy = _g.Y[f] - _g.Y[feld], seit = r == 255 ? Math.Sqrt(dx * dx + dy * dy) : Math.Abs(dx * bergabY - dy * bergabX);

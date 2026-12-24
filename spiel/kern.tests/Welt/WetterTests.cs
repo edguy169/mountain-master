@@ -119,7 +119,9 @@ public static class WetterTests
         }
     }
 
-    [Pruefung("klick")]
+    private const double Klick = .2;               // Sekunden, P324
+
+    [Pruefung]
     public static void Alte_Woche_so_schnell_wie_junge_und_ohne_Dateien()
     {
         var w = Neu(3);
@@ -135,10 +137,12 @@ public static class WetterTests
             }
         }
         GelaendeTests.OhneDateien("Wetter einer Woche", () => { Woche(1963); Woche(2019); });
-        double Zeit(int jahr) { double best = 9; for (int i = 0; i < 5; i++) { var u = Stopwatch.StartNew(); Woche(jahr); best = Math.Min(best, u.Elapsed.TotalSeconds); } return best; }
-        double jung = Zeit(1963), alt = Zeit(2019);
+        // Rechnet nebenher ein anderes Programm, wird eine einzelne Messung langsam. Deshalb abwechselnd und mehrmals messen, es zählt die schnellste
+        double Zeit(int jahr) { var u = Stopwatch.StartNew(); Woche(jahr); return u.Elapsed.TotalSeconds; }
+        double jung = 9, alt = 9;
+        for (int i = 0; i < 60 && (i < 5 || alt >= jung * 1.6 + .002 || alt >= Klick); i++) { jung = Math.Min(jung, Zeit(1963)); alt = Math.Min(alt, Zeit(2019)); }
         Console.WriteLine($"       eine Woche mit 21 Höhen: 1963 {jung * 1000:0.0} ms, 2019 {alt * 1000:0.0} ms");
-        Ist.Wahr(alt < jung * 1.6 + .002, "die alte Woche ist nicht langsamer");
+        Ist.Wahr(alt < jung * 1.6 + .002, "die alte Woche ist nicht langsamer"); Ist.Wahr(jung < Klick && alt < Klick, "eine Woche geht in einem Klick");
     }
 
     [Pruefung]

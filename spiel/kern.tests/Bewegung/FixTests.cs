@@ -1,0 +1,167 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern;
+using MountainMaster.Kern.Bewegung;
+using MountainMaster.Kern.Gefahren;
+using MountainMaster.Kern.Welt;
+using MountainMaster.Tests;
+using MountainMaster.Tests.Welt;
+using static MountainMaster.Tests.Bewegung.BewegungHilfe;
+
+namespace MountainMaster.Tests.Bewegung;
+
+/// <summary>FIX-1: Zu jedem Fund aus RED-C und RED-K eine Prüfung, die ihn bemerkt. Am Anfang jeder Prüfung steht, welcher es ist.</summary>
+public static class FixTests
+{
+    private static Geher[] Zwei(int koennen, Weltjahr j) => new[] { Mensch(koennen, j), Mensch(koennen, j) };
+    private static bool Heil(Wetterlage w) => !w.Dunkel && !w.Schlimm && !w.SchlechteSicht && w.Grad > 2;
+
+    [Pruefung("gegend")]
+    public static void A1_Ein_Stein_trifft_nur_einmal()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 5); var g = u.Rechnung.G; var w = new Zufall("einmal"); int treffer = 0, doppelt = 0;
+        var felder = Enumerable.Range(0, g.N).OrderByDescending(i => g.Stein[i]).Take(10).Concat(Enumerable.Range(0, g.N).OrderByDescending(i => g.Serac[i]).Take(6)).ToArray();
+        foreach (int f in felder)
+            for (var tag = new DateOnly(1966, 6, 1); tag < new DateOnly(1966, 8, 20); tag = tag.AddDays(1))
+            {
+                var leute = Zwei(5, u.Welt.Jahr); var e = u.Warte(leute, f, tag, 6, 12, w);
+                if (e.Ausgang != Ausgang.Unfall) continue;
+                var was = e.Stuecke.SelectMany(s => s.Unfaelle).Where(x => x.Folge >= Unfallfolge.Schwer).Select(x => x.Ursache).First(); if (was is not (Unfallursache.Steinschlag or Unfallursache.Eisschlag)) continue;
+                treffer++;
+                // Sie bleiben, wo sie sind, und es geht genau dann weiter, als es passierte. Auch bei verschobener Uhr (nach Mitternacht gerechnet)
+                if (u.Warte(leute, f, tag, 6 + e.Stunden, 1e-6, w).Ausgang == Ausgang.Unfall || u.Warte(leute, f, tag.AddDays(-1), 30 + e.Stunden, 1e-6, w).Ausgang == Ausgang.Unfall) doppelt++;
+            }
+        Console.WriteLine($"       {treffer} schwere Treffer, {doppelt} davon gleich noch einmal"); Ist.Wahr(treffer > 50, "genug Treffer"); Ist.Gleich(0, doppelt, "derselbe Stein trifft nicht zweimal");
+    }
+
+    [Pruefung("gegend")]
+    public static void A1_Derselbe_Wurf_auch_wenn_die_Gefahr_sich_aendert()
+    {
+        // Geht eine Lawine ab, sinkt die Gefahr mitten in der Stunde. Dieselbe Lawine darf dann nicht später in der Stunde noch einmal kommen
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 5); var g = u.Rechnung.G; var tag = new DateOnly(1966, 7, 10); int f = Enumerable.Range(0, g.N).OrderByDescending(i => g.Stein[i]).First(); var wer = new[] { 501, 502, 503, 504, 505, 506, 507, 508 };
+        List<(double, Einschlag, int)> A(double uhr, double h) { var l = new List<(double, Einschlag, int)>(); u.Gefahren.Einschlaege(f, tag, uhr, h, wer, l); return l; }
+        for (int d = 0; d < 60; d++, tag = tag.AddDays(1))
+        {
+            var vorher = A(0, 24); var oben = Zwei(5, u.Welt.Jahr); var hoch = Feld(g, x => g.Z[x] > g.Z[f] + 20 && g.Z[x] < g.Z[f] + 150 && Math.Abs(g.X[x] - g.X[f]) + Math.Abs(g.Y[x] - g.Y[f]) < 60);
+            u.Gefahren.Kletternde.Klettert(oben, new[] { hoch }, tag, 0, 24); var mit = A(0, 24); u.Gefahren.Kletternde.Klettert(oben, Array.Empty<int>(), tag, 0, 0);
+            foreach (var x in vorher) Ist.Wahr(mit.Any(y => y.Item2 == x.Item2 && y.Item3 == x.Item3 && Math.Abs(y.Item1 - x.Item1) < 1e-9), "derselbe Stein kommt zur selben Minute, auch wenn sonst mehr kommt");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void K2_Allein_mit_Seil()
+    {
+        var u = OhneHaken(Ort.Eiger, 1966); var g = u.Rechnung.G; int f = Feld(g, i => g.Fels[i] == 6 && g.Eis[i] == 0 && g.Haken[i] == 2 && g.Fest[i] == 1 && g.Grat[i] == 0); var st = An(g, f); var j = u.Welt.Jahr; var er = new[] { Mensch(6, j) }; var zwei = Zwei(6, j);
+        var (tag, uhr) = Zeit(u.Rechnung.V, f, Heil, 1966, 9, 10, new[] { 11.0 });
+        var mit = u.Plane(er, st, new Vorgehen { Seil = Seilart.Gesichert }, tag, uhr); var ohne = u.Plane(er, st, new Vorgehen { Seil = Seilart.OhneSeil }, tag, uhr); var paar = u.Plane(zwei, st, new Vorgehen { Seil = Seilart.Gesichert }, tag, uhr);
+        Ist.Wahr(mit.Geht && ohne.Geht, "beides geht"); Ist.Wahr(mit.Leute[0].Ausgang.Schlimm < ohne.Leute[0].Ausgang.Schlimm * .5, "das Seil hält auch einen allein"); Ist.Wahr(ohne.Leute[0].Ausgang.Schlimm > .99, "ohne Seil bleibt es ohne Sicherung");
+        Nahe(paar.Leute[0].Klappt, mit.Leute[0].Klappt, 1e-9, "dieselbe Chance wie der Vorsteiger zu zweit"); Nahe(paar.Stunden, mit.Stunden, 1e-9, "dieselbe Zeit wie zu zweit"); Ist.Wahr(mit.Leute[0].Ausgang.Absturz >= paar.Leute[0].Ausgang.Absturz - 1e-12, "kein Partner, der am Ende noch hält");
+        // Er braucht dafür Seil und Felssicherung
+        var arm = Mensch(6, j); arm.Ausstattung[Teil.Felssicherung] = null; Ist.Gleich(Hindernis.KeineSicherung, u.Plane(new[] { arm }, st, new Vorgehen(), tag, uhr).Hindernis, "ohne Felssicherung nicht"); arm.Ausstattung[Teil.Seil] = null; Ist.Gleich(Hindernis.KeinSeil, u.Plane(new[] { arm }, st, new Vorgehen(), tag, uhr).Hindernis, "ohne Seil nicht"); Ist.Wahr(u.Plane(new[] { arm }, st, new Vorgehen { Seil = Seilart.OhneSeil }, tag, uhr).Geht, "ohne Seil geht nur ohne Sicherung");
+        // Mit Haken klettern darf er auch
+        int schwer = Feld(g, i => g.Fels[i] >= 7 && g.Eis[i] == 0 && g.Haken[i] is 1 or 2); var haken = u.Plane(er, An(g, schwer), new Vorgehen { MitHaken = true }, tag, uhr); Ist.Gleich(Hindernis.Keins, haken.Hindernis, "allein mit Haken"); Ist.Wahr(haken.Leute[0].Klappt > u.Plane(er, An(g, schwer), new Vorgehen(), tag, uhr).Leute[0].Klappt, "mit Haken klappt es öfter");
+        // Gewürfelt kommt dasselbe heraus, und das Stück sagt, dass er gesichert war und nie bloß dastand
+        var wurf = new Zufall("allein"); int schlimm = 0; const int n = 30000; er[0].Zuletzt = null; var a = u.Frage(er, st, new Vorgehen(), tag, uhr, null, null, 200); Stueck? stueck = null;
+        for (int i = 0; i < n; i++)
+        {
+            var lauf = new Stellenlauf(); Ergebnis e;
+            do { foreach (var teil in Alles) if (er[0].Ausstattung[teil] is { } ding) ding.Zustand = Geraetezustand.Gut; e = u.Versuche(er, st, new Vorgehen(), tag, uhr, wurf, lauf); stueck = e.Stuecke[0]; if (stueck.Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer)) { schlimm++; break; } } while (e.Ausgang != Ausgang.Geschafft);
+        }
+        Nahe(a.JeKletterer[0].Sturz, schlimm / (double)n, 4 * Math.Sqrt(a.JeKletterer[0].Sturz / n) + a.JeKletterer[0].Sturz * .06, "schwer verletzt oder tot"); Ist.Wahr(stueck!.Gesichert && stueck.StehtStunden == 0, "gesichert und immer in Bewegung");
+    }
+
+    [Pruefung("gegend")]
+    public static void B6_C9_C10_Frage_und_Versuch_sagen_dasselbe()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; int f = Feld(g, i => Math.Max(g.Fels[i], g.Eis[i]) == 1 && g.Spalten[i] == 0), k = Feld(g, i => g.Fels[i] == 4 && g.Eis[i] == 0); var st = An(g, f); var tag = new DateOnly(1966, 8, 1); var w = new Zufall(1); var j = u.Welt.Jahr;
+        void Gleich(IReadOnlyList<Geher> leute, Hindernis soll, string text) { var a = u.Frage(leute, st, new Vorgehen(), tag, 10); Ist.Gleich(soll, a.Hindernis, text + ", Frage"); Ist.Gleich(soll, u.Versuche(leute, st, new Vorgehen(), tag, 10, w).Hindernis, text + ", Versuch"); Ist.Wahr(double.IsFinite(a.Stunden), "nie unendlich"); }
+        var schwer = Zwei(5, j); schwer[0].LastKg = 200; Gleich(schwer, Hindernis.ZuVielLast, "zu viel Last");
+        var tot = Zwei(5, j); tot[1] = new Geher(tot[1].Wer, KoerperHilfe.Neu(tot[1].Wer, ("tot", 1)), tot[1].Ausstattung); Gleich(tot, Hindernis.KannNichtMehr, "einer ist tot");
+        // Eine leere Gruppe geht nirgends hin, weder zu Fuß noch kletternd
+        var leer = Array.Empty<Geher>(); Gleich(leer, Hindernis.KannNichtMehr, "niemand da"); Ist.Gleich(Hindernis.KannNichtMehr, u.Frage(leer, An(g, k), new Vorgehen(), tag, 10).Hindernis, "niemand da, Klettern"); Ist.Gleich(Hindernis.KannNichtMehr, u.Versuche(leer, An(g, k), new Vorgehen(), tag, 10, w).Hindernis, "niemand da, Klettern");
+        Ist.Gleich(Hindernis.KannNichtMehr, u.SeileAb(leer, An(g, k), tag, 10, w).Hindernis, "niemand da, Abseilen");
+        Ist.Wirft<ArgumentOutOfRangeException>(() => u.Warte(Zwei(5, j), f, tag, 10, -1, w), "die Uhr läuft nicht rückwärts"); Ist.Wirft<ArgumentOutOfRangeException>(() => u.Warte(Zwei(5, j), f, tag, 10, double.NaN, w), "und keine Zahl ist keine Zeit"); Nahe(0, u.Warte(Zwei(5, j), f, tag, 10, 0, w).Stunden, 0, "null Stunden sind erlaubt");
+    }
+
+    [Pruefung("gegend")]
+    public static void B7_Wer_vorn_geht_und_wen_er_mitreisst()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 1); var g = u.Rechnung.G; var j = u.Welt.Jahr; int f = Feld(g, i => g.Spalten[i] == 3 && g.Randkluft[i] == 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2 && g.Lawinen[0][i] == 0 && g.LawinenHang[i] == 0 && g.Stein[i] == 0 && g.Serac[i] == 0 && g.Wechte[i] == 0 && g.WechteMittel[i] == 0 && g.WechteGross[i] == 0);
+        var gut = Mensch(5, j, (Faehigkeit.Risiko, 9)); var schwach = Mensch(5, j, (Faehigkeit.Risiko, 1));
+        var leute = new[] { gut, schwach }; var st = An(g, f, 2000, 0); var (tag, uhr) = Zeit(u.Rechnung.V, f, Heil, 1966, 7, 9, new[] { 10.0 }); var wurf = new Zufall("vorn"); const int n = 60000;
+        foreach (int vorn in new[] { 0, 1 })
+        {
+            var a = u.Frage(leute, st, new Vorgehen(), tag, uhr, vorderster: vorn); var schlimm = new int[2];
+            for (int i = 0; i < n; i++) { u.Welt.Spuren.Loesche(new[] { f }); var e = u.Versuche(leute, st, new Vorgehen(), tag, uhr, wurf, null, vorn); for (int k = 0; k < 2; k++) if (e.Stuecke[k].Unfaelle.Any(x => x.Ursache == Unfallursache.Spalte && x.Folge >= Unfallfolge.Schwer)) schlimm[k]++; }
+            for (int k = 0; k < 2; k++) { double p = a.JeKletterer[k].Spalte; Console.WriteLine($"       vorn {vorn}, Platz {k}: gefragt {p:0.0000%}, gewürfelt {schlimm[k] / (double)n:0.0000%}"); Ist.Wahr(p > 0, "beide sind in Gefahr"); Nahe(p, schlimm[k] / (double)n, 4 * Math.Sqrt(p / n), $"Spalte, vorn {vorn}, Platz {k}"); }
+        }
+        Ist.Wahr(u.Frage(leute, st, new Vorgehen(), tag, uhr, vorderster: 1).JeKletterer[1].Spalte > 1.5 * u.Frage(leute, st, new Vorgehen(), tag, uhr).JeKletterer[0].Spalte, "mit dem Schwachen vorn ist es gefährlicher");
+    }
+
+    [Pruefung("gegend")]
+    public static void B12_Egal_wer_zuerst_gerechnet_wird()
+    {
+        double Unten(bool obenZuerst)
+        {
+            var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 5); var g = u.Rechnung.G; var tag = new DateOnly(1966, 8, 1); int f = 0, hoch = 0;
+            // Zwei Felder übereinander, unten mit Steinschlag
+            for (f = 0; f < g.N; f++) if (g.Stein[f] > 0 && (hoch = Array.FindIndex(g.Nachbarn(f).ToArray(), x => g.Z[x] > g.Z[f] + 20)) >= 0 && g.Richtung[f] != 255) { hoch = g.Nachbarn(f).ToArray()[hoch]; u.Gefahren.Kletternde.Klettert(Zwei(5, u.Welt.Jahr), new[] { hoch }, tag, 9, 1); bool ja = u.Gefahren.Kletternde.Ueber(f, tag, 9.5, null); u.Gefahren.Kletternde.Laden(new JsonArray()); if (ja) break; }
+            var unten = Zwei(5, u.Welt.Jahr); var st = An(g, f); if (obenZuerst) u.Gefahren.Kletternde.Klettert(Zwei(5, u.Welt.Jahr), new[] { hoch }, tag, 10, 1);
+            double p = u.Frage(unten, st, new Vorgehen(), tag, 10).JeKletterer.Count > 0 ? u.Gefahren.Echt(f, tag, 10, unten.Select(x => x.Wer.Nummer).ToArray(), Kletternde.Zeit(tag, 10)).Stein : -1;
+            // Wer schon vorher oben war, zählt aber
+            if (obenZuerst) { u.Gefahren.Kletternde.Klettert(Zwei(5, u.Welt.Jahr), new[] { hoch }, tag, 9.5, 1); Nahe(2 * p, u.Gefahren.Echt(f, tag, 10, null, Kletternde.Zeit(tag, 10)).Stein, 1e-12, "wer vorher oben war, tritt Steine los"); }
+            return p;
+        }
+        double a = Unten(true), b = Unten(false); Ist.Wahr(a > 0, "es kommen Steine"); Nahe(a, b, 0, "dieselbe Gefahr");
+    }
+
+    [Pruefung("gegend")]
+    public static void C1_Lawine_ueber_eine_Wand()
+    {
+        var t = new Treffer(BewegungHilfe.Gefahren); var w = new Zufall("wand"); const int n = 400000;
+        foreach (bool wand in new[] { true, false })
+        {
+            int tot = 0; for (int i = 0; i < n; i++) { var l = t.WirfLawine(wand, w); if (l.Folge == Unfallfolge.Tot || w.Random() >= t.Ueberlebt(l.Lage, 0, null)) tot++; }
+            Nahe(tot / (double)n, t.LawineTot(wand, 0, null), .003, wand ? "über eine Wand" : "ohne Wand");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void C3_Dauer_im_Mittel()
+    {
+        var welt = BewegungHilfe.Welt(Ort.Eiger, 1966, 1); var rechne = new Stellenrechnung(Regeln, new Verhaeltnisse(welt, Regeln, JahrTests.Daten["wetter"])); var u = new Unterwegs(new Gefahrenlage(rechne, Probetouren.OhneGefahren), rechne, JahrTests.Daten["entscheiden_am_berg"]);
+        var g = u.Rechnung.G; var j = u.Welt.Jahr; var wurf = new Zufall("dauer"); int f = Feld(g, i => g.Fels[i] == 6 && g.Eis[i] == 0 && g.Haken[i] == 2 && g.Fest[i] == 1 && g.Grat[i] == 0); var st = An(g, f);
+        var (tag, uhr) = Zeit(u.Rechnung.V, f, Heil, 1966, 9, 10, new[] { 11.0 });
+        foreach (var (wie, wer) in new[] { (new Vorgehen(), Zwei(4, j)), (new Vorgehen { Seil = Seilart.OhneSeil }, Zwei(4, j)), (new Vorgehen { Seil = Seilart.OhneSeil }, new[] { Mensch(5, j) }), (new Vorgehen { Seil = Seilart.Gleichzeitig }, Zwei(5, j)) })
+        {
+            foreach (var l in wer) l.Zuletzt = wie.Seil; var a = u.Frage(wer, st, wie, tag, uhr); double summe = 0; const int n = 20000;
+            for (int i = 0; i < n; i++)
+            {
+                var lauf = new Stellenlauf();
+                for (int v = 0; v < 5; v++) { foreach (var l in wer) foreach (var teil in Alles) if (l.Ausstattung[teil] is { } ding) ding.Zustand = Geraetezustand.Gut; var e = u.Versuche(wer, st, wie, tag, uhr, wurf, lauf); summe += e.Stunden; if (e.Ausgang == Ausgang.Geschafft || e.Stuecke.Any(s => s.Unfaelle.Any(x => x.Folge >= Unfallfolge.Schwer))) break; }
+            }
+            Console.WriteLine($"       {wie.Seil}, {wer.Length} Leute, klappt {a.Klappt:0%}: gefragt {a.Stunden:0.00} h, gewürfelt {summe / n:0.00} h"); Nahe(summe / n, a.Stunden, a.Stunden * .05, "Dauer im Mittel");
+        }
+    }
+
+    [Pruefung("gegend")]
+    public static void C4_Stunde_fuer_Stunde()
+    {
+        // 37 Stunden mit Haken ab 11 Uhr. Die Steine kommen am Nachmittag öfter und in der Nacht seltener
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 3); var g = u.Rechnung.G; int f = Feld(g, i => g.Stein[i] > 0 && Math.Max(g.Fels[i], g.Eis[i]) <= 2 && g.Lawinen[0][i] == 0 && g.LawinenHang[i] == 0 && g.Spalten[i] == 0); var leute = Zwei(5, u.Welt.Jahr); var tag = new DateOnly(1966, 7, 20); var st = An(g, f, 60000, 0);
+        var a = u.Frage(leute, st, new Vorgehen(), tag, 11); double nichts = 1; var s = u.Treffer.Stein();
+        for (double t = 11; t < 11 + a.Stunden - 1e-9;) { double e = Math.Min(11 + a.Stunden, Math.Floor(t + 1e-9) + 1); nichts *= 1 - u.Gefahren.Echt(f, tag, t).Stein * (e - t) * (s.Tot + s.Schwer); t = e; }
+        Ist.Wahr(a.Stunden > 12, "es dauert über die Nacht"); Nahe(1 - nichts, a.JeKletterer[0].Stein, 1e-9, "jede Stunde zählt für sich"); Ist.Wahr(Math.Abs(a.JeKletterer[0].Stein / (u.Gefahren.Echt(f, tag, 11).Stein * a.Stunden * (s.Tot + s.Schwer)) - 1) > .1, "das ist nicht die erste Stunde mal alle");
+    }
+
+    [Pruefung("gegend")]
+    public static void C11_Hoehe_des_Felds()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 1); var g = u.Rechnung.G; var weg = Weg.Auf(g, g.Route("ROUTE_EIGER_WEST_FLANK")!, u.Regeln); var leute = Zwei(8, u.Welt.Jahr); var w = new Zufall("hoehe"); var tag = new DateOnly(1966, 8, 5); int da = 0;
+        foreach (var st in weg.Stellen)
+        {
+            if (st.Klettern) continue; var e = u.Versuche(leute, st, new Vorgehen(), tag, 8, w); if (e.Ausgang == Ausgang.NichtMoeglich) continue; da++;
+            foreach (var s in e.Stuecke) { Nahe(g.Z[s.FeldBis], s.HoeheBis, 0, "Höhe am Ende"); Nahe(g.Z[s.FeldVon], s.HoeheVon, 0, "Höhe am Anfang"); }
+        }
+        Ist.Wahr(da > 10, "genug Stellen");
+    }
+}

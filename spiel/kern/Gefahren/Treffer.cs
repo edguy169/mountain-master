@@ -35,9 +35,9 @@ public sealed class Treffer
     /// <summary>Tot durch eine Schneelawine, wenn man mitgerissen wird, samt Verschüttung.</summary>
     public double LawineTot(bool ueberWand, int helfer, string? suchgeraet)
     {
-        if (ueberWand) return R.UeberWandTot;
         double begraben = R.Verschuettet[2] * (1 - Ueberlebt(Verschuettung.Flach, helfer, suchgeraet)) + R.Verschuettet[3] * (1 - Ueberlebt(Verschuettung.Tief, helfer, suchgeraet));
-        return R.Mitgerissen.Tot + (1 - R.Mitgerissen.Tot) * begraben;
+        double tot = R.Mitgerissen.Tot + (1 - R.Mitgerissen.Tot) * begraben;
+        return ueberWand ? R.UeberWandTot + (1 - R.UeberWandTot) * tot : tot;        // wer die Wand überlebt, wurde trotzdem mitgerissen
     }
 
     /// <summary>Überlebt er die Verschüttung? Ist niemand da, kommt er nur aus flachem Schnee manchmal allein heraus.</summary>
@@ -83,6 +83,15 @@ public sealed class Treffer
     {
         double h = R.SeilHaelt(leuteAmSeil); var s = R.Spaltensturz(R.SeilTiefe); double tot = h * s.Tot, schwer = h * s.Schwer;
         foreach (var (m, a) in R.Tiefen) { var t = R.Spaltensturz(m); tot += (1 - h) * a * t.Tot; schwer += (1 - h) * a * t.Schwer; }
+        return (tot, schwer);
+    }
+
+    /// <summary>Tot oder schwer verletzt, weil einen der Vordere mit in die Spalte reißt. Das gibt es nur zu zweit.</summary>
+    public (double Tot, double Schwer) SpaltePartner(int leuteAmSeil)
+    {
+        if (leuteAmSeil != 2) return (0, 0);
+        double p = (1 - R.SeilHaelt(2)) * R.PartnerMit, tot = 0, schwer = 0;
+        foreach (var (m, a) in R.Tiefen) { var t = R.Spaltensturz(m); tot += p * a * t.Tot; schwer += p * a * t.Schwer; }
         return (tot, schwer);
     }
 }

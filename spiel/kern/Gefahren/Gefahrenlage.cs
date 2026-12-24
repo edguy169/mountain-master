@@ -31,13 +31,13 @@ public sealed class Gefahrenlage
     private readonly Verhaeltnisse _v;
     private readonly Gelaende _g;
     private readonly WeltAmBerg _welt;
-    private readonly FesterWurf _wurf;
+    private readonly FesterWurf _wurf, _wann;
     private readonly bool[] _gipfel;
 
     public Gefahrenlage(Stellenrechnung s, Gefahrenregeln r)
     {
         _s = s; _v = s.V; _g = s.G; _welt = _v.Welt; R = r; Wechten = new Wechten(_v, r); Kletternde = new Kletternde(_g, r);
-        _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr");
+        _wurf = new FesterWurf($"{_welt.Wetter.Saat}|gefahr"); _wann = new FesterWurf($"{_welt.Wetter.Saat}|gefahr wann");
         _gipfel = new bool[_g.N];
         foreach (int o in _g.Gipfel) if (_g.Orte[o].Feld >= 0) _gipfel[_g.Orte[o].Feld] = true;
     }
@@ -45,13 +45,15 @@ public sealed class Gefahrenlage
     // ---- Was wirklich da ist ---------------------------------------------------------------------------------------------------------------
 
     /// <param name="wer">Wer dort ist. Steine von oben kommen nur von anderen.</param>
-    public Gefahrenwerte Echt(int f, DateOnly tag, double uhr, IReadOnlyList<int>? wer = null)
+    /// <param name="beginn">Seit wann sie dort sind (<see cref="Kletternde.Zeit"/>). Dann zählen nur Seilschaften, die schon vorher oben waren.</param>
+    public Gefahrenwerte Echt(int f, DateOnly tag, double uhr, IReadOnlyList<int>? wer = null, double? beginn = null) => Echt(f, tag, uhr, wer, beginn, true);
+    private Gefahrenwerte Echt(int f, DateOnly tag, double uhr, IReadOnlyList<int>? wer, double? beginn, bool vonOben)
     {
         var w = _v.Um(f, tag, uhr); (tag, uhr) = Verhaeltnisse.Zeit(tag, uhr);
         var (mittel, gross) = _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0 ? Wechten.BrichtJeTag(f, tag, uhr) : default;
         int haengt = _g.Wechte[f] > 0 ? Wechten.Haengt(f, tag) : 0;
         return new Gefahrenwerte(
-            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] / 24, Stein(f, w, tag, uhr, wer), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
+            LawinenJeTag(f, tag, uhr) / 24, _g.Serac[f] / 24, Math.Min(1, Stein(f, w, uhr) * (vonOben && _g.Stein[f] > 0 && Kletternde.Ueber(f, tag, uhr, wer, beginn) ? R.ObenMal : 1)), mittel * _g.WechteMittel[f] / 24, gross * _g.WechteGross[f] / 24,
             w.Gewitter && (_g.Grat[f] != 0 || _gipfel[f]) ? _s.R.BlitzJeStunde : 0,
             LoestAus(f, tag, uhr, 100, false), SpalteJe100(f, w, tag, uhr, 0, false), haengt == 0 ? 0 : R.Wechte(haengt, Wechten.Zustand(f, tag, uhr), false));
     }
@@ -81,8 +83,7 @@ public sealed class Gefahrenlage
         return Schnee(f, neu, tag) ? R.LoestAus(_welt.Schnee.LawinenstufeBei(neu), _g.Steil[f], meter, schnell) : 0;
     }
 
-    private double Stein(int f, Wetterlage w, DateOnly tag, double uhr, IReadOnlyList<int>? wer) => _g.Stein[f] <= 0 ? 0 :
-        Math.Min(1, _g.Stein[f] * R.SteinKarte * (w.Gefroren ? R.SteinGefroren : uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.SteinNachmittag : 1) * (Kletternde.Ueber(f, tag, uhr, wer) ? R.ObenMal : 1));
+    private double Stein(int f, Wetterlage w, double uhr) => _g.Stein[f] <= 0 ? 0 : _g.Stein[f] * R.SteinKarte * (w.Gefroren ? R.SteinGefroren : uhr >= R.NachmittagVon && uhr < R.NachmittagBis ? R.SteinNachmittag : 1);
 
     /// <summary>Spalten im Feld, 0 keine bis 3 sehr viele. Die Randkluft zählt wie wenige.</summary>
     public int Spalten(int f) => Math.Max((int)_g.Spalten[f], _g.Randkluft[f] != 0 ? 1 : 0);
@@ -108,32 +109,38 @@ public sealed class Gefahrenlage
     /// <summary>
     /// Was in dieser Zeit hier herunterkommt, der Reihe nach. Jedes Feld hat für jede Stunde seinen festen Wurf. Wer zur selben Zeit dort ist, erlebt also dasselbe, und Neuladen ändert nichts (P115).
     /// Ein Stein trifft einen und nicht alle, deshalb hat dort jeder seinen eigenen Wurf, bei allem anderen steht -1 bei Wen.
+    /// Die Minute steht in einem zweiten festen Wurf und ändert sich nie, auch wenn die Gefahr in der Stunde steigt oder sinkt. Der Augenblick, in dem es losgeht, gehört noch zur Zeit davor.
+    /// Wer nach einem Treffer genau dann weitermacht, wird deshalb nicht vom selben Stein noch einmal getroffen.
     /// </summary>
     /// <param name="kletterer">Nummern aller, die dort sind.</param>
     public void Einschlaege(int f, DateOnly tag, double uhr, double stunden, IReadOnlyList<int> kletterer, List<(double Nach, Einschlag Was, int Wen)> ziel)
     {
-        double bis = uhr + stunden;
-        for (double von = uhr; von < bis - 1e-12;)
+        double bis = uhr + stunden, beginn = Kletternde.Zeit(tag, uhr);
+        for (double voll = Math.Floor(uhr); voll < bis; voll++)
         {
-            double voll = Math.Floor(von), ende = Math.Min(bis, voll + 1);
-            var e = Echt(f, tag, von, kletterer);
-            if (e.JeStunde > 0)
+            var e = Echt(f, tag, Math.Max(uhr, voll), Array.Empty<int>(), beginn, false);
+            if (e.JeStunde <= 0) continue;
+            var (d, h) = Verhaeltnisse.Zeit(tag, voll);
+            for (var was = Einschlag.Lawine; was <= Einschlag.Blitz; was++)
             {
-                var (d, h) = Verhaeltnisse.Zeit(tag, voll);
-                for (var was = Einschlag.Lawine; was <= Einschlag.Blitz; was++)
+                double p = e.Von(was);
+                if (p <= 0) continue;
+                long stelle = (((long)f * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
+                if (was != Einschlag.Stein) { if (_wurf[stelle] < p) Dann(_wann[stelle], false, -1); continue; }
+                // Nur wenn der Wurf dazwischen liegt, kommt es darauf an, ob gerade jemand darüber klettert
+                foreach (int k in kletterer) { double u = new FesterWurfZu(_wurf, k)[stelle]; if (u < Math.Min(1, p * R.ObenMal)) Dann(new FesterWurfZu(_wann, k)[stelle], u >= p, k); }
+                void Dann(double w, bool nurVonOben, int wen)
                 {
-                    double p = e.Von(was);
-                    if (p <= 0) continue;
-                    long stelle = (((long)f * 8 + (int)was) << 20) + Wetter.TagNr(d) * 24L + (int)h;
-                    if (was == Einschlag.Stein) foreach (int k in kletterer) Pruefe(new FesterWurfZu(_wurf, k)[stelle], k);
-                    else Pruefe(_wurf[stelle], -1);
-                    void Pruefe(double u, int wen) { if (u < p && voll + u / p is var t && t >= von && t < ende) ziel.Add((t - uhr, was, wen)); }
+                    double t = voll + Rand + (1 - 2 * Rand) * w;
+                    if (t > uhr + Knapp && t <= bis + Knapp && (!nurVonOben || Kletternde.Ueber(f, tag, t, kletterer, beginn))) ziel.Add((t - uhr, was, wen));
                 }
             }
-            von = ende;
         }
         ziel.Sort((a, b) => a.Nach != b.Nach ? a.Nach.CompareTo(b.Nach) : a.Was.CompareTo(b.Was));
     }
+
+    /// <summary>So viele Stunden dürfen beim Rechnen mit Uhrzeiten verrutschen.</summary>
+    private const double Knapp = 1e-9, Rand = 1e-6;
 
     /// <summary>Ein zweiter Wurf für dieselbe Stelle, je Kletterer ein anderer.</summary>
     private readonly struct FesterWurfZu(FesterWurf w, int wer)
@@ -147,9 +154,9 @@ public sealed class Gefahrenlage
     /// Dieselben Zahlen, aber nur für das, was derjenige bemerkt hat (P104). Lawinenhänge, Steinrinnen und Seracs stehen auf seiner eigenen Karte. Spalten kennt er vom Hinschauen,
     /// eine Wechte, wenn er sie heute gesehen hat. Eine nicht erkannte Gefahr zählt für ihn gar nicht.
     /// </summary>
-    public Gefahrenwerte Gesehen(int f, DateOnly tag, double uhr, Geher wer, EigeneKarte karte)
+    public Gefahrenwerte Gesehen(int f, DateOnly tag, double uhr, Geher wer, EigeneKarte karte, double? beginn = null)
     {
-        var e = Echt(f, tag, uhr, new[] { wer.Wer.Nummer });
+        var e = Echt(f, tag, uhr, new[] { wer.Wer.Nummer }, beginn);
         var u = karte.Gefahr(f) == Wissensstufe.Grau ? Gefahrenart.Alle : karte.Uebersehen(f);
         var w = _v.Um(f, tag, uhr);
         bool lawine = (u & Gefahrenart.Lawine) == 0, wechte = SiehtWechte(wer, f, tag, w.SchlechteSicht);
