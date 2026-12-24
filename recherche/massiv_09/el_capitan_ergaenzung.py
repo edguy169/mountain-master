@@ -762,3 +762,22 @@ SUCHEN_7 = {
 for _r in NEU:
     for _q in SUCHEN_7.get(_r['name'],[]):
         if _q not in _r['gesucht']: _r['gesucht'].append(_q)
+SUCHEN_8 = {
+ "The Direct Line (Platinum Wall)": [
+  "Direct Line El Capitan free topo slab pitches start Pine Line Triple Direct Ledge"
+ ],
+ "Lost in Translation": [
+  "Lost in Translation El Capitan Favresse Ninov free route roof line",
+  "Lost in Translation El Cap 2006 ground-up single push Ninov pitches"
+ ],
+ "Adrift": [
+  "Adrift El Capitan aid route first ascent pitches line",
+  "Adrift El Cap southeast face route trip report topo"
+ ],
+ "Heavy Metal and Tinker Toys": [
+  "Heavy Metal and Tinker Toys El Capitan 11 pitch route Continental Drift start"
+ ]
+}
+for _r in NEU:
+    for _q in SUCHEN_8.get(_r['name'],[]):
+        if _q not in _r['gesucht']: _r['gesucht'].append(_q)
