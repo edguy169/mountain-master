@@ -1,0 +1,1662 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_ANETO",
+ "name": "Aneto",
+ "hoehe": 3404,
+ "lat": 42.63115,
+ "lon": 0.65665,
+ "gestein": [
+  {
+   "was": "Gipfel und Grate",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.ukclimbing.com/logbook/crag.php?id=19983"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aneto",
+   "lat": 42.63115,
+   "lon": 0.65665,
+   "z": 3404,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Paso de Mahoma",
+   "lat": 42.63148,
+   "lon": 0.657,
+   "z": 3385,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado de Coronas",
+   "lat": 42.63408,
+   "lon": 0.65305,
+   "z": 3201,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Portillón Superior",
+   "lat": 42.65444,
+   "lon": 0.64666,
+   "z": 2889,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Brecha de Tempestades",
+   "lat": 42.62771,
+   "lon": 0.66121,
+   "z": 3218,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pico de Tempestades",
+   "lat": 42.62611,
+   "lon": 0.66277,
+   "z": 3289,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio de la Renclusa",
+   "lat": 42.6693,
+   "lon": 0.6507,
+   "z": 2140,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ANETO_NORTH_PORTILL_N_NORMAL_ROUTE",
+   "name": "Nordseite über Portillón Superior und Aneto-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1842,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Platon de Tchihatcheff, Auguste Laurent, Pierre Sanio, Bernard Arrazau, Pierre Redonnet",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, II+",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.6693,
+     "lon": 0.6507,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Portillón Superior",
+     "lat": 42.65444,
+     "lon": 0.64666,
+     "z": 2889,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Portillón",
+     "lat": 42.6525,
+     "lon": 0.6469,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher westlich der Mitte",
+     "lat": 42.64414,
+     "lon": 0.64515,
+     "z": 3058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de Coronas",
+     "lat": 42.63408,
+     "lon": 0.65305,
+     "z": 3201,
+     "genau": "belegt"
+    },
+    {
+     "name": "Collado de Aneto (Punta Oliveras)",
+     "lat": 42.6327,
+     "lon": 0.6555,
+     "z": 3298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de Mahoma",
+     "lat": 42.63148,
+     "lon": 0.657,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blocktal zum Portillón Superior",
+     "von_z": 2140,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Scharte hinab auf den Gletscher",
+     "von_z": 2889,
+     "bis_z": 2820,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Querung des Aneto-Gletschers",
+     "von_z": 2820,
+     "bis_z": 3201,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Steiler Schneehang über dem Sattel",
+     "von_z": 3201,
+     "bis_z": 3298,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Hang zum Paso de Mahoma",
+     "von_z": 3298,
+     "bis_z": 3385,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Paso de Mahoma, schmaler luftiger Grat",
+     "von_z": 3385,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/portill-n-superior-normal/157418",
+    "https://www.summitpost.org/aneto/150964",
+    "https://www.fam.es/documentos/boletin-de-noticias/boletines-2023/2193-7-julio-2023/file"
+   ],
+   "gesucht": [
+    "Aneto ruta normal glaciar Portillón Superior La Renclusa Paso de Mahoma 1842 Tchihatcheff primera ascensión itinerario",
+    "Aneto primera ascensión 20 julio 1842 Tchihatcheff Franqueville itinerario original Portillón collado de Coronas glaciar",
+    "Aneto voie normale La Rencluse Portillon supérieur glacier col de Coronas pente pont de Mahomet description"
+   ],
+   "offen": "Belegt ist die erste Besteigung über den Aneto-Gletscher am 24.7.1842. Ob sie genau über den Portillón Superior ging, ist nicht belegt. Hinter dem Portillón geht es etwa 70 m runter. Seit 2023 wird wegen des schwindenden Gletschers oft vom Weg abgeraten. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_ANETO_NORTH_SALTERILLO_ROUTE",
+   "name": "Nordseite über den Ibón de Salterillo",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "alpine Wanderung mit leichter Kletterei",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.6693,
+     "lon": 0.6507,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Collado de la Renclusa",
+     "lat": 42.6645,
+     "lon": 0.6545,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ibón de Salterillo",
+     "lat": 42.6544,
+     "lon": 0.6575,
+     "z": 2465,
+     "genau": "belegt"
+    },
+    {
+     "name": "Glatte Plattenzone",
+     "lat": 42.6465,
+     "lon": 0.657,
+     "z": 2743,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Punta Oliveras",
+     "lat": 42.6345,
+     "lon": 0.6575,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de Mahoma",
+     "lat": 42.63148,
+     "lon": 0.657,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steil über den Sattel oberhalb der Hütte",
+     "von_z": 2140,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40415"
+    },
+    {
+     "name": "Hinüber und hinauf zum See",
+     "von_z": 2350,
+     "bis_z": 2465,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40415"
+    },
+    {
+     "name": "Glattgeschliffene Platten",
+     "von_z": 2465,
+     "bis_z": 2743,
+     "baustein": "Platte",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40415"
+    },
+    {
+     "name": "Platten, Blöcke und Firnfelder",
+     "von_z": 2743,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40415"
+    },
+    {
+     "name": "Schneequerung und Sporn zum Gipfelgrat",
+     "von_z": 3200,
+     "bis_z": 3385,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40415"
+    },
+    {
+     "name": "Paso de Mahoma",
+     "von_z": 3385,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40415"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing7.com/?p=40415",
+    "https://www.fam.es/documentos/boletin-de-noticias/boletines-2023/2193-7-julio-2023/file",
+    "https://planomato.com/es/huesca/n/aneto-cambia-ruta-subida-verano"
+   ],
+   "gesucht": [
+    "Aneto ruta Salterillo valle de Barrancs glaciar de Barrancs Tempestades itinerario primera ascensión",
+    "subir al Aneto por el ibón de Salterillo Renclusa Aigualluts lajas Paso de Mahoma descripción ruta alternativa sin glaciar",
+    "Ibón del Salterillo Aneto canchales lajas pendiente collado de Coronas cara noreste primera vez ruta Salterillo historia"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Seit 2023 wird dieser Weg statt des Portillón empfohlen. Linie über die Platten geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_ANETO_SOUTH_CORONAS_ROUTE",
+   "name": "Südwestseite durch das Coronas-Tal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1842,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Platon de Tchihatcheff, Albert de Franqueville, Bernard Arrazau, Pierre Redonnet, Pierre Sanio, Jean Sors",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Bergtour mit leichter Kletterei",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Puente de Coronas",
+     "lat": 42.608,
+     "lon": 0.618,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ibonet de Coronas",
+     "lat": 42.61914,
+     "lon": 0.62995,
+     "z": 2238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ibón Medio de Coronas",
+     "lat": 42.63,
+     "lon": 0.644,
+     "z": 2811,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de Coronas",
+     "lat": 42.63408,
+     "lon": 0.65305,
+     "z": 3201,
+     "genau": "belegt"
+    },
+    {
+     "name": "Collado de Aneto (Punta Oliveras)",
+     "lat": 42.6327,
+     "lon": 0.6555,
+     "z": 3298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de Mahoma",
+     "lat": 42.63148,
+     "lon": 0.657,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldpfad am Coronas-Bach",
+     "von_z": 1970,
+     "bis_z": 2238,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf"
+    },
+    {
+     "name": "Langer steiler Steig zu den Seen",
+     "von_z": 2238,
+     "bis_z": 2811,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf"
+    },
+    {
+     "name": "Geröll oder Firn zum Sattel",
+     "von_z": 2811,
+     "bis_z": 3201,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf"
+    },
+    {
+     "name": "Steiler Schneehang über dem Sattel",
+     "von_z": 3201,
+     "bis_z": 3298,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf"
+    },
+    {
+     "name": "Hang zum Paso de Mahoma",
+     "von_z": 3298,
+     "bis_z": 3385,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf"
+    },
+    {
+     "name": "Paso de Mahoma, schmaler luftiger Grat",
+     "von_z": 3385,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/aneto/150964",
+    "https://media.xiruca.com/sites/default/files/track/Aneto%20por%20Coronas.pdf",
+    "https://climbing7.com/?p=40415"
+   ],
+   "gesucht": [
+    "Aneto cara sur ruta de Coronas por Vallhiverna canal ibones de Coronas itinerario primera ascensión",
+    "Aneto por Vallibierna ibones de Coronas collado de Coronas desnivel pendiente ruta sur descripción",
+    "Aneto primera ascensión 20 julio 1842 Tchihatcheff Franqueville itinerario original Portillón collado de Coronas glaciar"
+   ],
+   "offen": "Das ist der Weg der ersten Besteigung vom 20.7.1842. Linie und Zwischenhöhen geschätzt."
+  },
+  {
+   "id": "ROUTE_ANETO_SALENQUES_TEMPESTADES_RIDGE",
+   "name": "Salenques- und Tempestades-Grat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Ollivier, H. Wild",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "D+, IV+/V-",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Coll de Salenques",
+     "lat": 42.6275,
+     "lon": 0.674,
+     "z": 2810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torre de Salenques",
+     "lat": 42.62561,
+     "lon": 0.67051,
+     "z": 3111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Margalida",
+     "lat": 42.62449,
+     "lon": 0.66591,
+     "z": 3241,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico de Tempestades",
+     "lat": 42.62611,
+     "lon": 0.66277,
+     "z": 3289,
+     "genau": "belegt"
+    },
+    {
+     "name": "Punta der Brecha de Tempestades",
+     "lat": 42.62725,
+     "lon": 0.66158,
+     "z": 3272,
+     "genau": "belegt"
+    },
+    {
+     "name": "Brecha de Tempestades",
+     "lat": 42.62771,
+     "lon": 0.66121,
+     "z": 3218,
+     "genau": "belegt"
+    },
+    {
+     "name": "Espalda del Aneto",
+     "lat": 42.62931,
+     "lon": 0.6597,
+     "z": 3345,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Türme des Salenques-Grats",
+     "von_z": 2810,
+     "bis_z": 3111,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414"
+    },
+    {
+     "name": "Schwere Längen zur Margalida (IV+/V-)",
+     "von_z": 3111,
+     "bis_z": 3241,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414"
+    },
+    {
+     "name": "Grat zum Tempestades-Gipfel",
+     "von_z": 3241,
+     "bis_z": 3289,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414"
+    },
+    {
+     "name": "Schmaler Grat abwärts",
+     "von_z": 3289,
+     "bis_z": 3272,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414"
+    },
+    {
+     "name": "Abseilen in die Brecha",
+     "von_z": 3272,
+     "bis_z": 3218,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414",
+     "abseilen": true,
+     "hoehe_m": 50
+    },
+    {
+     "name": "Aufschwung zur Espalda (IV)",
+     "von_z": 3218,
+     "bis_z": 3345,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414"
+    },
+    {
+     "name": "Gratausstieg zum Gipfel",
+     "von_z": 3345,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/salenques-tempestades-ridge/177414"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/salenques-tempestades-ridge/177414",
+    "https://www.spain.info/es/actividades/escalada-arista-salenques-tempestades-aneto/",
+    "https://www.ukclimbing.com/logbook/crag.php?id=19983"
+   ],
+   "gesucht": [
+    "Cresta Salenques Tempestades Aneto primera ascensión 1934 Arlaud Charles Vivent Abadie itinerario grado",
+    "arista Salenques-Tempestades reseña collado de Salenques Margalida brecha de Tempestades rápel Espalda Aneto",
+    "Ollivier Wild 1934 crête des Salenques Tempêtes Aneto intégrale récit Arlaud 1922"
+   ],
+   "offen": "Erste Gesamtbegehung 1934. Die Teilgrate wurden 1912 und 1922 begangen. Zwischendurch geht es runter in die Brecha. Lage des Coll de Salenques und Abschnitte geschätzt."
+  },
+  {
+   "id": "ROUTE_ANETO_LLOSAS_RIDGE",
+   "name": "Llosás-Grat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, III mit einer Stelle IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Brecha Inferior de Llosás",
+     "lat": 42.6215,
+     "lon": 0.6428,
+     "z": 2833,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Agulla de Tchihatcheff",
+     "lat": 42.62465,
+     "lon": 0.64486,
+     "z": 3052,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kleine Scharte nach dem Abseilen",
+     "lat": 42.6254,
+     "lon": 0.6456,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punta Sur der oberen Brecha",
+     "lat": 42.62805,
+     "lon": 0.64998,
+     "z": 3087,
+     "genau": "belegt"
+    },
+    {
+     "name": "Brecha Superior de Llosás",
+     "lat": 42.6284,
+     "lon": 0.6515,
+     "z": 3055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aguja Daviu",
+     "lat": 42.63041,
+     "lon": 0.65562,
+     "z": 3350,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinnen und erste Nadeln (III)",
+     "von_z": 2833,
+     "bis_z": 3052,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html"
+    },
+    {
+     "name": "40 m abseilen von der Tchihatcheff-Nadel",
+     "von_z": 3052,
+     "bis_z": 3010,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html",
+     "abseilen": true,
+     "hoehe_m": 40
+    },
+    {
+     "name": "Über die Franqueville-Nadel",
+     "von_z": 3010,
+     "bis_z": 3087,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html"
+    },
+    {
+     "name": "20 m abseilen in die obere Brecha",
+     "von_z": 3087,
+     "bis_z": 3055,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html",
+     "abseilen": true,
+     "hoehe_m": 20
+    },
+    {
+     "name": "Blockgrat mit der schweren Stelle (IV)",
+     "von_z": 3055,
+     "bis_z": 3350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html"
+    },
+    {
+     "name": "Letzter Grat zum Gipfel",
+     "von_z": 3350,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://pirineodeluis.blogspot.com/2016/08/aneto-3404-m-por-la-cresta-de-llosas-ad.html",
+    "https://www.acclivis.org/acclivis/cresta-de-llosas-aneto-3404m/",
+    "https://www.wikiloc.com/mountaineering-trails/aneto-cresta-llosas-integral-14196998"
+   ],
+   "gesucht": [
+    "Cresta de Llosás Aneto primera ascensión grado IV itinerario pico Aragüells Tuca de Llosás",
+    "arista de Llosás al Aneto Agujas Escudier Daviu cresta primera ascensión Arlaud reseña IV+",
+    "\"cresta de Llosás\" Aneto escalada III grado Brecha de Llosás agujas de Juncadella Aneto cresta sur reseña"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Es geht an den Nadeln mehrmals runter. Lage der unteren Brecha und Höhen dazwischen geschätzt."
+  },
+  {
+   "id": "ROUTE_ANETO_ESTASEN_COULOIR",
+   "name": "Estasen-Rinne",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Lluís Estasen, Josep Rovira",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Oberer Coronas-See",
+     "lat": 42.6295,
+     "lon": 0.6455,
+     "z": 2845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne",
+     "lat": 42.6295,
+     "lon": 0.6525,
+     "z": 3134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsscharte bei der Aguja Daviu",
+     "lat": 42.6305,
+     "lon": 0.655,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll oder Firn zum Wandfuß",
+     "von_z": 2845,
+     "bis_z": 3134,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/corredor-estasen/156490"
+    },
+    {
+     "name": "Schneerinne, unten eng",
+     "von_z": 3134,
+     "bis_z": 3330,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 47,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Aneto-3404m-couloir-Estasen-Aiguilles-Escudier-3315m-Daviu-3350m-Pico-de"
+    },
+    {
+     "name": "Scharfer Grat zum Gipfel (I)",
+     "von_z": 3330,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/corredor-estasen/156490"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/corredor-estasen/156490",
+    "https://www.altituderando.com/Aneto-3404m-couloir-Estasen-Aiguilles-Escudier-3315m-Daviu-3350m-Pico-de"
+   ],
+   "gesucht": [
+    "Corredor Estasen Aneto cara norte primera ascensión Lluís Estasen pendiente glaciar de Aneto",
+    "canal Estasen Aneto 1930 Estasen Rovira corredor sur salida collado entre Aguja Daviu inclinación 45º reseña invernal",
+    "couloir Estasen Aneto ski alpinisme versant sud Coronas pente 45° sortie col Daviu topo",
+    "Aneto cara sur ruta de Coronas por Vallhiverna canal ibones de Coronas itinerario primera ascensión",
+    "Aneto por Vallibierna ibones de Coronas collado de Coronas desnivel pendiente ruta sur descripción"
+   ],
+   "offen": "Erstbegangen am 16.7.1930 laut Berichtigung auf summitpost. Linie und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_ANETO_CADIER",
+   "name": "Cadier-Weg über den Barrancs-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1901,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Georges, Henri, Albert, Édouard und Charles Cadier",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Plan de Aigualluts",
+     "lat": 42.6645,
+     "lon": 0.663,
+     "z": 2075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Valle de Barrancs",
+     "lat": 42.647,
+     "lon": 0.666,
+     "z": 2379,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Barrancs-Gletscher",
+     "lat": 42.6345,
+     "lon": 0.66,
+     "z": 3071,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar unter der Espalda",
+     "lat": 42.632,
+     "lon": 0.6592,
+     "z": 3153,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter der Gipfelwand",
+     "lat": 42.6305,
+     "lon": 0.6577,
+     "z": 3315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal hinauf zum Gletscher",
+     "von_z": 2075,
+     "bis_z": 2379,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cadier/165668"
+    },
+    {
+     "name": "Barrancs-Gletscher",
+     "von_z": 2379,
+     "bis_z": 3071,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cadier/165668"
+    },
+    {
+     "name": "Ins obere Kar",
+     "von_z": 3071,
+     "bis_z": 3153,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cadier/165668"
+    },
+    {
+     "name": "50 Grad steile Schneehänge",
+     "von_z": 3153,
+     "bis_z": 3315,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cadier/165668"
+    },
+    {
+     "name": "Felswand unter dem Gipfel",
+     "von_z": 3315,
+     "bis_z": 3404,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cadier/165668"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/cadier/165668"
+   ],
+   "gesucht": [
+    "frères Cadier Aneto 1901 glacier de Barrancs première Espalda ascension récit",
+    "Aneto ruta Salterillo valle de Barrancs glaciar de Barrancs Tempestades itinerario primera ascensión"
+   ],
+   "offen": "Erstbegangen am 7.8.1901. Nur im Winter oder Frühjahr sinnvoll, im Sommer klafft ein Bruch. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_ANETO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordseite über den Portillón Superior)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.6693,
+     "lon": 0.6507,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Portillón Superior",
+     "lat": 42.65444,
+     "lon": 0.64666,
+     "z": 2889,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Portillón",
+     "lat": 42.6525,
+     "lon": 0.6469,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher westlich der Mitte",
+     "lat": 42.64414,
+     "lon": 0.64515,
+     "z": 3058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de Coronas",
+     "lat": 42.63408,
+     "lon": 0.65305,
+     "z": 3201,
+     "genau": "belegt"
+    },
+    {
+     "name": "Collado de Aneto (Punta Oliveras)",
+     "lat": 42.6327,
+     "lon": 0.6555,
+     "z": 3298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de Mahoma",
+     "lat": 42.63148,
+     "lon": 0.657,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blocktal zum Portillón Superior",
+     "von_z": 2140,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Scharte hinab auf den Gletscher",
+     "von_z": 2889,
+     "bis_z": 2820,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Querung des Aneto-Gletschers",
+     "von_z": 2820,
+     "bis_z": 3201,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Steiler Schneehang über dem Sattel",
+     "von_z": 3201,
+     "bis_z": 3298,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Hang zum Paso de Mahoma",
+     "von_z": 3298,
+     "bis_z": 3385,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Paso de Mahoma, schmaler luftiger Grat",
+     "von_z": 3385,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/portill-n-superior-normal/157418",
+    "https://www.summitpost.org/aneto/150964"
+   ],
+   "gesucht": [
+    "Aneto ruta normal glaciar Portillón Superior La Renclusa Paso de Mahoma 1842 Tchihatcheff primera ascensión itinerario",
+    "Aneto voie normale La Rencluse Portillon supérieur glacier col de Coronas pente pont de Mahomet description"
+   ],
+   "offen": "Gleiche Linie wie die Nordroute. Hinter dem Portillón geht es runter.",
+   "gleich_wie": "ROUTE_ANETO_NORTH_PORTILL_N_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ANETO_ABSTIEG",
+   "name": "Üblicher Abstieg (zurück über den Portillón Superior)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.6693,
+     "lon": 0.6507,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Portillón Superior",
+     "lat": 42.65444,
+     "lon": 0.64666,
+     "z": 2889,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Portillón",
+     "lat": 42.6525,
+     "lon": 0.6469,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher westlich der Mitte",
+     "lat": 42.64414,
+     "lon": 0.64515,
+     "z": 3058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de Coronas",
+     "lat": 42.63408,
+     "lon": 0.65305,
+     "z": 3201,
+     "genau": "belegt"
+    },
+    {
+     "name": "Collado de Aneto (Punta Oliveras)",
+     "lat": 42.6327,
+     "lon": 0.6555,
+     "z": 3298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Paso de Mahoma",
+     "lat": 42.63148,
+     "lon": 0.657,
+     "z": 3385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aneto",
+     "lat": 42.63115,
+     "lon": 0.65665,
+     "z": 3404,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blocktal zum Portillón Superior",
+     "von_z": 2140,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Scharte hinab auf den Gletscher",
+     "von_z": 2889,
+     "bis_z": 2820,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Querung des Aneto-Gletschers",
+     "von_z": 2820,
+     "bis_z": 3201,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Steiler Schneehang über dem Sattel",
+     "von_z": 3201,
+     "bis_z": 3298,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Hang zum Paso de Mahoma",
+     "von_z": 3298,
+     "bis_z": 3385,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    },
+    {
+     "name": "Paso de Mahoma, schmaler luftiger Grat",
+     "von_z": 3385,
+     "bis_z": 3404,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/portill-n-superior-normal/157418"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/portill-n-superior-normal/157418",
+    "https://www.summitpost.org/aneto/150964"
+   ],
+   "gesucht": [
+    "Aneto ruta normal glaciar Portillón Superior La Renclusa Paso de Mahoma 1842 Tchihatcheff primera ascensión itinerario",
+    "Aneto voie normale La Rencluse Portillon supérieur glacier col de Coronas pente pont de Mahomet description"
+   ],
+   "offen": "Abstieg auf dem Aufstiegsweg, rückwärts eingetragen. Unterwegs geht es kurz runter.",
+   "gleich_wie": "ROUTE_ANETO_NORTH_PORTILL_N_NORMAL_ROUTE"
+  }
+ ]
+}
