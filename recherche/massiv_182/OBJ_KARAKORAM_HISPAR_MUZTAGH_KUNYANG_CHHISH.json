@@ -1,0 +1,1854 @@
+{
+ "ziel": "OBJ_KARAKORAM_HISPAR_MUZTAGH_KUNYANG_CHHISH",
+ "name": "Kunyang Chhish",
+ "hoehe": 7852,
+ "lat": 36.20528,
+ "lon": 75.20778,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Granit und gelblicher Fels",
+   "fest": "normal",
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+  },
+  {
+   "was": "Nordwestsporn",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Pumari-Gletscher 1971",
+   "lat": 36.14381,
+   "lon": 75.20967,
+   "z": 4280,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Fuß des Südgrats 1962/1965",
+   "lat": 36.13919,
+   "lon": 75.16632,
+   "z": 4050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager Bularung am Kunyang-Gletscher",
+   "lat": 36.21184,
+   "lon": 75.14198,
+   "z": 4250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+  },
+  {
+   "art": "gipfel",
+   "name": "Kunyang Chhish Ost (7400 m)",
+   "lat": 36.19728,
+   "lon": 75.22628,
+   "z": 7400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kunyang_Chhish_East"
+  },
+  {
+   "art": "markant",
+   "name": "Snow Dome",
+   "lat": 36.175,
+   "lon": 75.1922,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KUNYANG_CHHISH_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Südwand und Südgrat (Polen 1971, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "Andrzej Heinrich, Jan Stryczyński, Ryszard Szafirski, Andrzej Zawada (26. August 1971)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Gradsystem genannt; Wand im Mittel 50 Grad, Eis oft über 60 Grad, Kletterstellen III",
+   "grad_uiaa": "III Fels, Eis bis 65 Grad",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Pumari-Gletscher 1971 (4280 m)",
+     "lat": 36.14381,
+     "lon": 75.20967,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel im Hanggletscher (4800 m)",
+     "lat": 36.15897,
+     "lon": 75.20399,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager I unter der Felswand (5900 m)",
+     "lat": 36.16883,
+     "lon": 75.19705,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome, Lager II (6450 m)",
+     "lat": 36.175,
+     "lon": 75.1922,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III am Fuß des Ice Cake (6450 m)",
+     "lat": 36.17996,
+     "lon": 75.19116,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ice Cake (6900 m)",
+     "lat": 36.19132,
+     "lon": 75.19611,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager IV (7200 m)",
+     "lat": 36.19709,
+     "lon": 75.20111,
+     "z": 7200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak (7780 m laut Quelle, Höhe fraglich)",
+     "lat": 36.20471,
+     "lon": 75.20689,
+     "z": 7700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kunyang Chhish",
+     "lat": 36.2059,
+     "lon": 75.20744,
+     "z": 7852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthang und Felsinsel",
+     "von_z": 4280,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/"
+    },
+    {
+     "name": "Steiler Hanggletscher, lawinengefährlich",
+     "von_z": 4800,
+     "bis_z": 5900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Wand zum Snow Dome",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/"
+    },
+    {
+     "name": "Waagrechter Grat mit Wechten, 400 m Fixseil, Eis über 60 Grad",
+     "von_z": 6450,
+     "bis_z": 6520,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/"
+    },
+    {
+     "name": "Aufschwung zum Ice Cake",
+     "von_z": 6520,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Rampe unter dem Dreiecksgipfel",
+     "von_z": 6900,
+     "bis_z": 7200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/"
+    },
+    {
+     "name": "Westseite: drei Schneefelder, Pendelquerung, Felsbänder, Felsriegel 45 m",
+     "von_z": 7200,
+     "bis_z": 7700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/"
+    },
+    {
+     "name": "Gipfelgrat über die Scharte",
+     "von_z": 7700,
+     "bis_z": 7852,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/",
+    "https://publications.americanalpineclub.org/articles/12200435800"
+   ],
+   "offen": "Die alte Liste führt 1974, richtig ist 1971. Jan Franczuk starb am 28. Juli in einer Spalte. Quellen nennen die Linie mal Südostwand, mal Südwand, mal Südgrat. Die Quelle gibt für das Biwak 7780 m an und zugleich rund 150 m unter dem Gipfel. Lagen auf der Karte geschätzt.",
+   "gesucht": [
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013",
+    "Kunyang Chhish 1971 Zawada expedition Heinrich Stryczynski route south ridge camps altitudes Himalayan Journal",
+    "Seite geöffnet https://www.himalayanclub.org/hj/31/35/khinyang-chhish-climbed/ (Lager und Abschnitte 1971)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 1971)",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-kunyang-chhish/ (Geschichte)"
+   ]
+  },
+  {
+   "id": "ROUTE_KUNYANG_CHHISH_SOUTHWEST_RIDGE_POLISH_ROUTE",
+   "name": "Nordwestsporn zum Nordgrat (Briten 1988)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Mark Lowe und Keith Milne, Expedition Andrew Wingfield (11. Juli 1988)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Gradsystem; Eis bis 70 Grad, eine Granitstelle, Gesamtschwierigkeit mäßig",
+   "grad_uiaa": "IV (geschätzt), Eis bis 70 Grad",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kunyang-Gletscher, Basislager 1988 (4100 m)",
+     "lat": 36.21184,
+     "lon": 75.14198,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestsporns, vorgeschobenes Basislager (4760 m)",
+     "lat": 36.22209,
+     "lon": 75.17711,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel des Sporns über dem Garadh-Couloir",
+     "lat": 36.23259,
+     "lon": 75.18378,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme am Sporn",
+     "lat": 36.23367,
+     "lon": 75.19433,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (6700 m)",
+     "lat": 36.22631,
+     "lon": 75.21289,
+     "z": 6740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat erreicht (rund 6900 m)",
+     "lat": 36.2215,
+     "lon": 75.2143,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V, breiter Sattel (7150 m)",
+     "lat": 36.21332,
+     "lon": 75.21161,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felssims (7530 m)",
+     "lat": 36.20889,
+     "lon": 75.20891,
+     "z": 7530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kunyang Chhish",
+     "lat": 36.2059,
+     "lon": 75.20744,
+     "z": 7852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kunyang-Gletscher zum Sporn",
+     "von_z": 4250,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Garadh-Couloir (400 m) zum Sporngrat",
+     "von_z": 4900,
+     "bis_z": 5320,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporngrat, Türme links umgangen",
+     "von_z": 5320,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporn zwischen Eisbrüchen und unter Wechten",
+     "von_z": 6000,
+     "bis_z": 6870,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Nordgrat mit scharfen Türmen und Neuschnee",
+     "von_z": 6870,
+     "bis_z": 7150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "55-Grad-Schneehang, Granitstelle, ausgesetzter Schneegrat",
+     "von_z": 7150,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Bergschrund und 70-Grad-Hang zum Gipfel",
+     "von_z": 7600,
+     "bis_z": 7852,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198926101"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/46/18/kunyang-kish-1988",
+    "https://publications.americanalpineclub.org/articles/12198926101",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+   ],
+   "offen": "Die alte Kennung spricht von Südwestgrat und Polen, gemeint ist laut Name und Quellen diese britische Linie von 1988. Höhenangaben der Lager weichen je nach Quelle leicht ab (C4 6980 oder 7000, C6 7350). Lagen geschätzt.",
+   "gesucht": [
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013",
+    "Kunyang Chhish northwest ridge attempt 1980 1981 1987 British north ridge Japanese east ridge 1982 AAJ",
+    "Seite geöffnet https://himalayanclub.org/hj/46/18/kunyang-kish-1988 (Bericht 1988)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198926101 (Lager und Höhen 1988)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 1980 und 1988)"
+   ]
+  },
+  {
+   "id": "ATTEMPT_KUNYANG_CHHISH_NORTHWEST_SPUR_TO_NORTH_RIDGE_198087_ATTEMPT_PROJECT",
+   "name": "Nordwestsporn, Versuche 1980 bis 1987 (Sammeleintrag)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Versuche: Briten 1980 und 1981, Franzosen 1982 (Nordgrat), Japaner 1987",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad",
+   "grad_uiaa": "keine Angabe",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://publications.americanalpineclub.org/articles/12198130101/Asia-Pakistan-Kunyang-Chhish-Attempt",
+    "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/"
+   ],
+   "offen": "Doppelter Listeneintrag: dieselbe Linie wie die britischen Versuche 1980/81 und die Begehung 1988, deshalb ohne eigene Linie. 1987 starb ein Japaner in einer Lawine unter Lager III.",
+   "gesucht": [
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013",
+    "Kunyang Chhish northwest ridge attempt 1980 1981 1987 British north ridge Japanese east ridge 1982 AAJ",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 1980 bis 1987)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/ (Liste 1982)"
+   ],
+   "ohne_linie": true
+  },
+  {
+   "id": "ROUTE_KUNYANG_CHHISH_NORTHWEST_SPUR_TO_NORTH_RIDGE_BRITISH_1980_81_ATTEMPTS",
+   "name": "Nordwestsporn bis in den Nordgrat (Briten 1980 und 1981), Versuche",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Versuche: Phil Bartlett, Stephen Venables, Dave Wilkinson (1980), Wilkinson erneut 1981",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; 2000 m Schnee und Eis",
+   "grad_uiaa": "IV (geschätzt), Eis um 55 Grad",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kunyang-Gletscher, Basislager 1988 (4100 m)",
+     "lat": 36.21184,
+     "lon": 75.14198,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestsporns, vorgeschobenes Basislager (4760 m)",
+     "lat": 36.22209,
+     "lon": 75.17711,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel des Sporns über dem Garadh-Couloir",
+     "lat": 36.23259,
+     "lon": 75.18378,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme am Sporn",
+     "lat": 36.23367,
+     "lon": 75.19433,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (6700 m)",
+     "lat": 36.22631,
+     "lon": 75.21289,
+     "z": 6740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat erreicht (rund 6900 m)",
+     "lat": 36.2215,
+     "lon": 75.2143,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehr auf dem Gratgipfel (rund 7000 m)",
+     "lat": 36.21832,
+     "lon": 75.21411,
+     "z": 6960,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kunyang-Gletscher zum Sporn",
+     "von_z": 4250,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Garadh-Couloir (400 m) zum Sporngrat",
+     "von_z": 4900,
+     "bis_z": 5320,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporngrat, Türme links umgangen",
+     "von_z": 5320,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporn zwischen Eisbrüchen und unter Wechten",
+     "von_z": 6000,
+     "bis_z": 6870,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Nordgrat bis zum Gratgipfel, im Sturm umgekehrt",
+     "von_z": 6870,
+     "bis_z": 6960,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198130101/Asia-Pakistan-Kunyang-Chhish-Attempt"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198130101/Asia-Pakistan-Kunyang-Chhish-Attempt",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://publications.americanalpineclub.org/articles/12200435800"
+   ],
+   "offen": "Drei Mann ohne Fixseil mit Schneehöhlen, oberste Höhle 6850 m. Höchster Punkt rund 7000 m. Lagen geschätzt.",
+   "gesucht": [
+    "Kunyang Chhish northwest ridge attempt 1980 1981 1987 British north ridge Japanese east ridge 1982 AAJ",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198130101/Asia-Pakistan-Kunyang-Chhish-Attempt (Versuch 1980)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 1980 und 1981)",
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013"
+   ],
+   "endet_unter_gipfel": true,
+   "gleich_wie": "ROUTE_KUNYANG_CHHISH_SOUTHWEST_RIDGE_POLISH_ROUTE"
+  },
+  {
+   "id": "ROUTE_KUNYANG_CHHISH_EAST_RIDGE_JAPANESE_ATTEMPT_1982",
+   "name": "Ostgrat (Japaner 1982), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "Versuch: japanische Expedition unter I. Nakamura",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad bekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberes Yazghil-Becken (rund 6250 m)",
+     "lat": 36.225,
+     "lon": 75.232,
+     "z": 6260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": 36.213,
+     "lon": 75.226,
+     "z": 6390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat (rund 6980 m)",
+     "lat": 36.199,
+     "lon": 75.217,
+     "z": 6980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angenommener höchster Punkt am Ostgrat (rund 7400 m)",
+     "lat": 36.201,
+     "lon": 75.213,
+     "z": 7400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Becken zum Grat",
+     "von_z": 6260,
+     "bis_z": 6390,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/"
+    },
+    {
+     "name": "Nordflanke zum Ostgrat",
+     "von_z": 6390,
+     "bis_z": 6980,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/"
+    },
+    {
+     "name": "Ostgrat",
+     "von_z": 6980,
+     "bis_z": 7400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://en.wikipedia.org/wiki/Kunyang_Chhish"
+   ],
+   "offen": "Belegt ist nur: japanische Expedition 1982 am Ostgrat, ohne Erfolg. Geschätzt sind Anmarschseite (Yazghil), ganzer Verlauf, höchster Punkt, Grade und Lagen. AAJ-Seite zum Versuch war gesperrt.",
+   "gesucht": [
+    "Kunyang Chhish east ridge 1982 Japanese attempt Yazghil OR Pumari Chhish glacier",
+    "Kunyang Kish 1982 expedition east ridge Japan Himalayan Journal Karakoram expeditions 1982",
+    "Seite geöffnet https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/ (Expeditionsliste 1982)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 1982)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KUNYANG_CHHISH_WEST_RIDGE_TOBITA_PROJECT_ATTEMPTS_19942003",
+   "name": "Westgrat (Kazuo Tobita, Versuche bis 2003)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Versuche: Kazuo Tobita mit Gefährten, sechs Anläufe zwischen 1995 und 2003",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; Mixed, Eis und technische Felsstelle, sehr gefährlich",
+   "grad_uiaa": "A1 (geschätzt), Mixed",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 2003 (4200 m)",
+     "lat": 36.199,
+     "lon": 75.141,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westgrats",
+     "lat": 36.198,
+     "lon": 75.146,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Schneeschulter",
+     "lat": 36.199,
+     "lon": 75.155,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Schneegrats",
+     "lat": 36.20123,
+     "lon": 75.166,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel des Punkts 6100",
+     "lat": 36.20278,
+     "lon": 75.17019,
+     "z": 6280,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Gratfuß",
+     "von_z": 4300,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200435800"
+    },
+    {
+     "name": "23 Seillängen Mixed, Fels und Eis",
+     "von_z": 4650,
+     "bis_z": 5450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200435800"
+    },
+    {
+     "name": "21 Seillängen bis zum Ende des Schneegrats",
+     "von_z": 5450,
+     "bis_z": 5950,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200435800"
+    },
+    {
+     "name": "Punkt 6100",
+     "von_z": 5950,
+     "bis_z": 6280,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200435800"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200435800",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+   ],
+   "offen": "Höchster Punkt 2003 der unbestiegene Vorgipfel Punkt 6100 (im Höhenraster rund 6280 m), 3. und 4. Juli. Die alte Liste nennt 1994 bis 2003, explorersweb 1995 bis 2003. Lagen geschätzt.",
+   "gesucht": [
+    "Kunyang Chhish West ridge Tobita attempt 2003 Japanese south face 2008 solo Kunyang Chhish main summit attempt",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200435800 (Westgrat bis Punkt 6100)",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-kunyang-chhish/ (sechs Versuche)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 2003)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_KUNYANG_CHHISH_SOUTH_FACE_TOBITA_ATTEMPT_2008",
+   "name": "Südwand (Japaner 2008), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2008,
+   "erstbegeher": "Versuch: japanische Expedition (Liste nennt Tobita)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad bekannt",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 36.165,
+     "lon": 75.21,
+     "z": 4630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 36.18,
+     "lon": 75.212,
+     "z": 4810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angenommener höchster Punkt (rund 5750 m)",
+     "lat": 36.188,
+     "lon": 75.21,
+     "z": 5750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4630,
+     "bis_z": 4810,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kunyang_Chhish"
+    },
+    {
+     "name": "Unterer Teil der Südwand",
+     "von_z": 4810,
+     "bis_z": 5750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Kunyang_Chhish"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kunyang_Chhish",
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+   ],
+   "offen": "Nur aus der alten Liste bekannt: Versuch 2008 an der Südwand. Die dort genannte AAJ-Seite war gesperrt, andere Quellen dazu fand die Suche nicht. Geschätzt sind Verlauf, höchster Punkt, Grade und Lagen.",
+   "gesucht": [
+    "Kunyang Chhish West ridge Tobita attempt 2003 Japanese south face 2008 solo Kunyang Chhish main summit attempt",
+    "Khunyang Chhish 2006 2008 Japanese Tobita south ridge south face attempt main summit AAJ",
+    "平出和也 クンヤンチッシュ 2008 南壁 飛田和夫 敗退",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-kunyang-chhish/ (Geschichte)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KUNYANG_SUEDGRAT_BRITEN_1962",
+   "name": "Südgrat vom Hispar-Gletscher (Briten und Pakistaner 1962), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Versuch: Expedition E. J. E. Mills und Jawed Akhter; Mills und M. R. F. Jones starben in einer Lawine",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1962/1965 am Fuß des Südgrats (3950 m)",
+     "lat": 36.13919,
+     "lon": 75.16632,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, Flanke (5250 m)",
+     "lat": 36.15491,
+     "lon": 75.18289,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (5700 m)",
+     "lat": 36.16309,
+     "lon": 75.18811,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unfallstelle (rund 6100 m)",
+     "lat": 36.1685,
+     "lon": 75.1915,
+     "z": 6100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang zum Südgrat",
+     "von_z": 4050,
+     "bis_z": 5250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+    },
+    {
+     "name": "Grat bis Lager III",
+     "von_z": 5250,
+     "bis_z": 5650,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Schneegrat bis zur Lawinenstelle",
+     "von_z": 5650,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://publications.americanalpineclub.org/articles/12200435800"
+   ],
+   "offen": "Erster Versuch am Berg, Abbruch nach dem Unfall am 18. Juli 1962. Lagen geschätzt.",
+   "gesucht": [
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-kunyang-chhish/ (1962)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (1962)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KUNYANG_SUEDGRAT_JAPANER_1965",
+   "name": "Ganzer Südgrat (Japaner 1965), Versuch bis rund 7200 m",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Versuch: Universität Tokio unter Hirotsugu Shiraki; Takeo Nakamura starb am 19. August",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad; messerscharfer Wechtengrat, Eisaufschwung",
+   "grad_uiaa": "IV (geschätzt), Eis um 65 Grad",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1962/1965 am Fuß des Südgrats (3950 m)",
+     "lat": 36.13919,
+     "lon": 75.16632,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, Flanke (5250 m)",
+     "lat": 36.15491,
+     "lon": 75.18289,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (5700 m)",
+     "lat": 36.16309,
+     "lon": 75.18811,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Snow Dome, Lager IV (5900 m)",
+     "lat": 36.16878,
+     "lon": 75.19295,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Snow Dome (6450 m)",
+     "lat": 36.175,
+     "lon": 75.1922,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstufe",
+     "lat": 36.18435,
+     "lon": 75.19417,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VII am Ende des Ice Cake (6900 m)",
+     "lat": 36.19132,
+     "lon": 75.19611,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt (rund 7200 m)",
+     "lat": 36.19709,
+     "lon": 75.20111,
+     "z": 7200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang zum Südgrat",
+     "von_z": 4050,
+     "bis_z": 5250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Grat mit Felsturm bis zum Snow Dome",
+     "von_z": 5250,
+     "bis_z": 6450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+    },
+    {
+     "name": "800 m messerscharfer Schneegrat mit Wechten",
+     "von_z": 6450,
+     "bis_z": 6550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Steile Eisstufe",
+     "von_z": 6550,
+     "bis_z": 6700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Ice Cake und Schneehang",
+     "von_z": 6700,
+     "bis_z": 7200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/",
+    "https://en.wikipedia.org/wiki/Kunyang_Chhish"
+   ],
+   "offen": "Die Polen kamen 1971 auf kürzerem Weg von Osten auf denselben Grat; oberhalb des Snow Dome fallen die Linien zusammen. 2006 scheiterte ein japanischer Versuch am Südgrat weit unten (AJ 2007). Lagen geschätzt.",
+   "gesucht": [
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (1965)",
+    "Seite geöffnet https://explorersweb.com/forgotten-7000ers-kunyang-chhish/ (Lager 1965)",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_2007_files/AJ 2007 308-314 Pakistan.pdf (Versuch 2006)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KUNYANG_NORDGRAT_FRANZOSEN_1982",
+   "name": "Nordgrat (Franzosen 1982), Versuch",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1982,
+   "erstbegeher": "Versuch: französische Expedition unter P. Pujot",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad",
+   "grad_uiaa": "unbekannt",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kunyang-Gletscher unter dem Nordbecken",
+     "lat": 36.24609,
+     "lon": 75.17611,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nördliches Becken",
+     "lat": 36.2429,
+     "lon": 75.20312,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordgrat",
+     "lat": 36.242,
+     "lon": 75.21567,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angenommener höchster Punkt am Nordgrat",
+     "lat": 36.23,
+     "lon": 75.2147,
+     "z": 6700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Becken unter dem Nordgrat",
+     "von_z": 4650,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/"
+    },
+    {
+     "name": "Steilflanke zum Nordgrat",
+     "von_z": 5200,
+     "bis_z": 6550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 6550,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+   ],
+   "offen": "Belegt ist nur: Franzosen 1982 am Nordgrat gescheitert. Geschätzt sind Zustieg, höchster Punkt, Grade und Lagen; möglich ist auch, dass sie über den Nordwestsporn kamen.",
+   "gesucht": [
+    "Kunyang Kish 1982 expedition east ridge Japan Himalayan Journal Karakoram expeditions 1982",
+    "Seite geöffnet https://www.himalayanclub.org/hj/40/25/expeditions-1981-1983/ (Liste 1982)",
+    "Seite geöffnet https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf (Chronik 1982)"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KUNYANG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestsporn zum Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Mark Lowe und Keith Milne, Expedition Andrew Wingfield (11. Juli 1988)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Gradsystem; Eis bis 70 Grad, eine Granitstelle, Gesamtschwierigkeit mäßig",
+   "grad_uiaa": "IV (geschätzt), Eis bis 70 Grad",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kunyang-Gletscher, Basislager 1988 (4100 m)",
+     "lat": 36.21184,
+     "lon": 75.14198,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestsporns, vorgeschobenes Basislager (4760 m)",
+     "lat": 36.22209,
+     "lon": 75.17711,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel des Sporns über dem Garadh-Couloir",
+     "lat": 36.23259,
+     "lon": 75.18378,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme am Sporn",
+     "lat": 36.23367,
+     "lon": 75.19433,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (6700 m)",
+     "lat": 36.22631,
+     "lon": 75.21289,
+     "z": 6740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat erreicht (rund 6900 m)",
+     "lat": 36.2215,
+     "lon": 75.2143,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V, breiter Sattel (7150 m)",
+     "lat": 36.21332,
+     "lon": 75.21161,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felssims (7530 m)",
+     "lat": 36.20889,
+     "lon": 75.20891,
+     "z": 7530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kunyang Chhish",
+     "lat": 36.2059,
+     "lon": 75.20744,
+     "z": 7852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kunyang-Gletscher zum Sporn",
+     "von_z": 4250,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Garadh-Couloir (400 m) zum Sporngrat",
+     "von_z": 4900,
+     "bis_z": 5320,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporngrat, Türme links umgangen",
+     "von_z": 5320,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporn zwischen Eisbrüchen und unter Wechten",
+     "von_z": 6000,
+     "bis_z": 6870,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Nordgrat mit scharfen Türmen und Neuschnee",
+     "von_z": 6870,
+     "bis_z": 7150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "55-Grad-Schneehang, Granitstelle, ausgesetzter Schneegrat",
+     "von_z": 7150,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Bergschrund und 70-Grad-Hang zum Gipfel",
+     "von_z": 7600,
+     "bis_z": 7852,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198926101"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/46/18/kunyang-kish-1988",
+    "https://publications.americanalpineclub.org/articles/12198926101",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+    "https://explorersweb.com/forgotten-7000ers-kunyang-chhish/"
+   ],
+   "offen": "Nur zwei Wege führten je zum Gipfel; der britische von 1988 gilt als der mäßig schwere und wird in Wikipedia als vermutlich leichtester genannt. Lagen geschätzt.",
+   "gleich_wie": "ROUTE_KUNYANG_CHHISH_SOUTHWEST_RIDGE_POLISH_ROUTE",
+   "gesucht": [
+    "Kunyang Chhish climbing history 1971 Polish first ascent south ridge 1988 British East 2013",
+    "Kunyang Chhish northwest ridge attempt 1980 1981 1987 British north ridge Japanese east ridge 1982 AAJ",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Kunyang_Chhish (leichtester Weg vermutlich Nordwestsporn)"
+   ]
+  },
+  {
+   "id": "MM_NEU_KUNYANG_ABSTIEG",
+   "name": "Abstieg über Nordgrat und Nordwestsporn",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "erstbegeher": "Mark Lowe und Keith Milne, Expedition Andrew Wingfield (11. Juli 1988)",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Gradsystem; Eis bis 70 Grad, eine Granitstelle, Gesamtschwierigkeit mäßig",
+   "grad_uiaa": "IV (geschätzt), Eis um 55 Grad, oben abseilen",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kunyang-Gletscher, Basislager 1988 (4100 m)",
+     "lat": 36.21184,
+     "lon": 75.14198,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestsporns, vorgeschobenes Basislager (4760 m)",
+     "lat": 36.22209,
+     "lon": 75.17711,
+     "z": 4780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel des Sporns über dem Garadh-Couloir",
+     "lat": 36.23259,
+     "lon": 75.18378,
+     "z": 5320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme am Sporn",
+     "lat": 36.23367,
+     "lon": 75.19433,
+     "z": 5590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager III (6700 m)",
+     "lat": 36.22631,
+     "lon": 75.21289,
+     "z": 6740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat erreicht (rund 6900 m)",
+     "lat": 36.2215,
+     "lon": 75.2143,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V, breiter Sattel (7150 m)",
+     "lat": 36.21332,
+     "lon": 75.21161,
+     "z": 7150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felssims (7530 m)",
+     "lat": 36.20889,
+     "lon": 75.20891,
+     "z": 7530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kunyang Chhish",
+     "lat": 36.2059,
+     "lon": 75.20744,
+     "z": 7852,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kunyang-Gletscher zum Sporn",
+     "von_z": 4250,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Garadh-Couloir (400 m) zum Sporngrat",
+     "von_z": 4900,
+     "bis_z": 5320,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporngrat, Türme links umgangen",
+     "von_z": 5320,
+     "bis_z": 6000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Sporn zwischen Eisbrüchen und unter Wechten",
+     "von_z": 6000,
+     "bis_z": 6870,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/46/18/kunyang-kish-1988"
+    },
+    {
+     "name": "Nordgrat mit scharfen Türmen und Neuschnee",
+     "von_z": 6870,
+     "bis_z": 7150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Abklettern und Abseilen an der Granitstelle",
+     "von_z": 7150,
+     "bis_z": 7600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+    },
+    {
+     "name": "Abseilen über den Gipfelhang und den Bergschrund",
+     "von_z": 7600,
+     "bis_z": 7852,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf",
+     "abseilen": true,
+     "hoehe_m": 252
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayanclub.org/hj/46/18/kunyang-kish-1988",
+    "https://www.himalaya-info.org/PDF-Dateien/Kunyang%20Chhish.pdf"
+   ],
+   "offen": "Die Quellen beschreiben den Abstieg nicht näher, nur dass der Berg danach in zwei Tagen geräumt wurde. Angenommen ist der Aufstiegsweg, oben mit Abseilen. Lagen geschätzt.",
+   "gleich_wie": "ROUTE_KUNYANG_CHHISH_SOUTHWEST_RIDGE_POLISH_ROUTE"
+  }
+ ]
+}

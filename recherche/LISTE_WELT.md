@@ -1113,7 +1113,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 134.2 Hispar Muztagh, Kunyang Chhish (6 Ziele, 17 Einträge)
 
-- [ ] Kunyang Chhish (7852 m), 7, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_KUNYANG_CHHISH.json`
+- [x] Kunyang Chhish (7852 m), 7, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_KUNYANG_CHHISH.json`
 - [ ] Distaghil Sar (7885 m), 3, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_DISTAGHIL_SAR.json`
 - [ ] Kanjut Sar (7760 m), 2, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_KANJUT_SAR.json`
 - [ ] Trivor (7577 m), 2, `recherche/massiv_182/OBJ_KARAKORAM_HISPAR_MUZTAGH_TRIVOR.json`
