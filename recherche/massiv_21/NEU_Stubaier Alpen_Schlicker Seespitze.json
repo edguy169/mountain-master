@@ -61,7 +61,7 @@
    "frei_bis_1962": true,
    "grad_original": "I",
    "grad_uiaa": "I",
-   "wert_fels": 2,
+   "wert_fels": 1,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
@@ -81,15 +81,15 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westflanke",
-     "lat": 47.1452,
+     "name": "Fels der Nordwestflanke",
+     "lat": 47.1462,
      "lon": 11.2695,
-     "z": 2620,
+     "z": 2600,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgrat unter dem höchsten Punkt",
-     "lat": 47.1463,
+     "name": "Nordgrat",
+     "lat": 47.147,
      "lon": 11.2727,
      "z": 2740,
      "genau": "geschätzt"
@@ -99,84 +99,85 @@
      "lat": 47.1457,
      "lon": 11.2731,
      "z": 2804,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Franz-Senn-Weg zum Joch",
+     "name": "Weg 116 über Wiesen und Schutt zum Joch",
      "von_z": 1977,
      "bis_z": 2518,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     },
     {
-     "name": "Steiles Geröll",
+     "name": "Schmaler loser Pfad nach Nordosten",
      "von_z": 2518,
-     "bis_z": 2620,
+     "bis_z": 2600,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     },
     {
-     "name": "Schutt und Felsstufen",
-     "von_z": 2620,
+     "name": "Brüchiger Schutt und Blöcke zum Nordgrat",
+     "von_z": 2600,
      "bis_z": 2740,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": "sehr brüchig",
+     "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     },
     {
-     "name": "Nordgrat",
+     "name": "Unter dem Grat nach Süden und leichte Felsen",
      "von_z": 2740,
      "bis_z": 2804,
-     "baustein": "Felsgrat",
+     "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": "brüchig",
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.tourentipp.com/portal/touren/1795/pdf/get",
     "https://de.wikipedia.org/wiki/Schlicker_Seespitze",
     "http://www.spitzentreffen.at/tag/carl-gsaller/",
     "https://www.outdooractive.com/de/route/bergtour/stubaier-alpen/schlicker-seespitze-2805m-aus-dem-seejoechl/808692405/"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Lage der Punkte und Höhen am Grat geschätzt",
    "gesucht": [
-    "Schlicker Seespitze Nordwand Kletterroute Erstbegeher Normalweg Kalkkögel Erstbesteigung Südostgrat"
+    "Schlicker Seespitze Normalweg Seejöchl Nordgrat Aufstieg Beschreibung Höhen"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -192,7 +193,7 @@
    "frei_bis_1962": null,
    "grad_original": "I",
    "grad_uiaa": "I",
-   "wert_fels": 2,
+   "wert_fels": 1,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
@@ -212,15 +213,15 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westflanke",
-     "lat": 47.1452,
+     "name": "Fels der Nordwestflanke",
+     "lat": 47.1462,
      "lon": 11.2695,
-     "z": 2620,
+     "z": 2600,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgrat unter dem höchsten Punkt",
-     "lat": 47.1463,
+     "name": "Nordgrat",
+     "lat": 47.147,
      "lon": 11.2727,
      "z": 2740,
      "genau": "geschätzt"
@@ -230,83 +231,85 @@
      "lat": 47.1457,
      "lon": 11.2731,
      "z": 2804,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Franz-Senn-Weg zum Joch",
+     "name": "Weg 116 über Wiesen und Schutt zum Joch",
      "von_z": 1977,
      "bis_z": 2518,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     },
     {
-     "name": "Steiles Geröll",
+     "name": "Schmaler loser Pfad nach Nordosten",
      "von_z": 2518,
-     "bis_z": 2620,
+     "bis_z": 2600,
      "baustein": "Weg und Geröll",
-     "fels": 2,
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     },
     {
-     "name": "Schutt und Felsstufen",
-     "von_z": 2620,
+     "name": "Brüchiger Schutt und Blöcke zum Nordgrat",
+     "von_z": 2600,
      "bis_z": 2740,
      "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": "sehr brüchig",
+     "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     },
     {
-     "name": "Nordgrat",
+     "name": "Unter dem Grat nach Süden und leichte Felsen",
      "von_z": 2740,
      "bis_z": 2804,
-     "baustein": "Felsgrat",
+     "baustein": "Leichter Fels",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
+     "fest": "brüchig",
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Schlicker_Seespitze"
+     "quelle": "https://www.tourentipp.com/portal/touren/1795/pdf/get"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Schlicker_Seespitze",
-    "https://www.outdooractive.com/de/route/bergtour/stubaier-alpen/schlicker-seespitze-2805m-aus-dem-seejoechl/808692405/"
+    "https://www.outdooractive.com/de/route/bergtour/stubaier-alpen/schlicker-seespitze-2805m-aus-dem-seejoechl/808692405/",
+    "https://www.tourentipp.com/portal/touren/1795/pdf/get",
+    "http://www.spitzentreffen.at/tag/carl-gsaller/"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Schlicker Seespitze Nordwand Kletterroute Erstbegeher Normalweg Kalkkögel Erstbesteigung Südostgrat"
+    "Schlicker Seespitze Normalweg Seejöchl Nordgrat Aufstieg Beschreibung Höhen"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_SCHLICKER_SEESPITZE_LEICHTESTER_WEG"
@@ -427,68 +430,68 @@
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "IV, Stelle V+, 300 m",
-   "grad_uiaa": "V+",
-   "wert_fels": 7,
+   "grad_uiaa": 5,
+   "wert_fels": 5,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
      "name": "Einstieg Südost",
-     "lat": 47.1435,
-     "lon": 11.2747,
-     "z": 2500,
+     "lat": 47.1432,
+     "lon": 11.2775,
+     "z": 2300,
      "genau": "geschätzt"
     },
     {
      "name": "Verschneidungen",
-     "lat": 47.1442,
-     "lon": 11.2742,
-     "z": 2600,
+     "lat": 47.1437,
+     "lon": 11.2768,
+     "z": 2400,
      "genau": "geschätzt"
     },
     {
      "name": "Schwarze Platte",
-     "lat": 47.145,
-     "lon": 11.2737,
-     "z": 2720,
+     "lat": 47.1442,
+     "lon": 11.2761,
+     "z": 2500,
      "genau": "geschätzt"
     },
     {
-     "name": "Gipfel Schlicker Seespitze",
-     "lat": 47.1457,
-     "lon": 11.2731,
-     "z": 2804,
-     "genau": "belegt"
+     "name": "Ausstiegsband",
+     "lat": 47.1446,
+     "lon": 11.2755,
+     "z": 2600,
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Verschneidungen",
-     "von_z": 2500,
-     "bis_z": 2600,
+     "von_z": 2300,
+     "bis_z": 2400,
      "baustein": "Verschneidung",
-     "fels": 6,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/klettern/ethikpause-schlicker-seepspitz/"
     },
     {
-     "name": "Schwarze Platte",
-     "von_z": 2600,
-     "bis_z": 2720,
+     "name": "Kompakte schwarze Platte",
+     "von_z": 2400,
+     "bis_z": 2500,
      "baustein": "Platte",
-     "fels": 7,
+     "fels": 5,
      "eis": 0,
-     "steil_grad": 80,
-     "griffe": 3,
-     "haken": 2,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
@@ -496,16 +499,16 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/ethikpause-schlicker-seepspitz/"
     },
     {
-     "name": "Ausstiegswand",
-     "von_z": 2720,
-     "bis_z": 2804,
+     "name": "Wand und Ecken zum Ausstiegsband",
+     "von_z": 2500,
+     "bis_z": 2600,
      "baustein": "Steile Wand",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
@@ -516,11 +519,12 @@
    "quellen": [
     "https://www.bergsteigen.com/touren/klettern/ethikpause-schlicker-seepspitz/"
    ],
-   "offen": "Jahr nicht gefunden, nur eine Quelle. Punkte geschätzt",
+   "offen": "Endet auf einem Band unter dem Gipfel. Die Seite nennt 1650 m als Einstiegshöhe, das passt nicht zum Zustieg, Höhen daher geschätzt. Jahr nicht gefunden",
    "gesucht": [
-    "Schlicker Seespitze Nordwand Kletterroute Erstbegeher Normalweg Kalkkögel Erstbesteigung Südostgrat"
+    "Schlicker Seespitze Ethikpause Klettertour Seillängen Topo"
    ],
-   "vor_1963": false
+   "vor_1963": false,
+   "endet_unter_gipfel": true
   }
  ]
 }
