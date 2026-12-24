@@ -42,7 +42,7 @@ public sealed partial class Spielkern
     }
 
     /// <summary>
-    /// Trägt das Ergebnis einer Bewegung in die Körper ein: Energie, Kälte, Flasche und Verletzungen. Temperatur und Wind kommen aus dem Wetter der Welt, für die Mitte des Stücks.
+    /// Trägt das Ergebnis einer Bewegung in die Körper ein: Energie, Kälte, Flasche und Verletzungen. Die Ausrüstung im Einsatz nutzt sich dabei ab (P139). Temperatur und Wind kommen aus dem Wetter der Welt, für die Mitte des Stücks.
     /// </summary>
     /// <param name="leute">Dieselben wie bei der Bewegung, für den Helm.</param>
     public List<Koerpermeldung> TrageEin(Bewegung.Ergebnis ergebnis, IReadOnlyList<Bewegung.Geher> leute)
@@ -56,6 +56,7 @@ public sealed partial class Spielkern
             var (tag, uhr) = MountainMaster.Kern.Bewegung.Verhaeltnisse.Zeit(s.Tag, s.Uhr + s.Stunden / 2);
             var helm = g?.Ausstattung[Bewegung.Teil.Helm];
             Koerperregeln.Bewege(g?.Koerper ?? Koerper(s.Kletterer), s, Umgebung.Aus(welt.Wetter, welt.Zone, (s.HoeheVon + s.HoeheBis) / 2, tag, uhr), Wuerfel, m, helm is not null, helm?.Angeschlagen ?? false);
+            if (g is not null) NutzeAb(g, leute, s);
         }
         return m;
     }

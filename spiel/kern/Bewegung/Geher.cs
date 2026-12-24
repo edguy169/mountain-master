@@ -10,6 +10,10 @@ public sealed class Geraet
 {
     public Modell Modell { get; }
     public Geraetezustand Zustand { get; set; }
+    /// <summary>In welchem Jahr es gekauft wurde, null wenn das niemand weiß. Nach der Lebensdauer ist es angeschlagen (P139).</summary>
+    public int? Gekauft { get; set; }
+    /// <summary>Tag des letzten Einsatzes seit Weltbeginn. Schlechter wird es höchstens einmal am Tag, siehe <see cref="Abnutzung"/>.</summary>
+    internal int BenutztAm { get; set; } = -1;
     /// <summary>Zahlen des Modells, einmal ausgelesen.</summary>
     public Geraetewerte Werte { get; }
     public Geraet(Modell modell, Geraetezustand zustand = Geraetezustand.Gut) { Modell = modell; Zustand = zustand; Werte = new Geraetewerte(modell); }
@@ -62,7 +66,7 @@ public sealed class Ausstattung
     public static Ausstattung Neueste(Weltjahr jahr, params string[] teile)
     {
         var a = new Ausstattung();
-        foreach (string t in teile) if (jahr.Neuestes(t) is { } m) a[t] = new Geraet(m);
+        foreach (string t in teile) if (jahr.Neuestes(t) is { } m) a[t] = new Geraet(m) { Gekauft = jahr.Jahr };
         return a;
     }
 

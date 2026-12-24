@@ -34,6 +34,8 @@ public sealed class Packliste
     public const string Fixseil = "fixseil", Abseilhaken = "abseilhaken", Schlafsack = "schlafsack", Biwaksack = "biwaksack", Schlafplatz = "schlafplatz";
 
     private readonly Ausruestung _markt;
+    /// <summary>Alle Teile und Modelle, aus denen die Liste wählt.</summary>
+    public Ausruestung Markt => _markt;
     private readonly Dictionary<int, double> _aid;
     private readonly double _gesichert, _ohneSichern, _gehen, _steckt, _tag, _draussen, _abFels, _abGrad, _abMeter, _hakenPreis, _hakenKg, _fixFels, _fixEis, _fixWert, _fixM, _fixKg, _eisenGrad, _pickelGrad, _wandGrad, _sackAb;
     private readonly int _eisgeraete, _helm, _suchgeraet;
