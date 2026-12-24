@@ -11618,7 +11618,8 @@
     "https://www.summitpost.org/el-capitan/150993"
    ],
    "gesucht": [
-    "Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk"
+    "Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk",
+    "Seite geöffnet: https://gripped.com/?p=40751 (Iron Hawk)"
    ],
    "offen": "Belegt: die ersten fünf Längen queren nach Westen, in der Wandmitte nochmals vier Längen nach Westen, dann nach Osten. Zustieg über den El Cap Tree, oberer Teil gemeinsam mit der Atlantic Ocean Wall. Maße geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
    "nachtrag": true
@@ -12444,6 +12445,164 @@
     "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (Dark Star)"
    ],
    "offen": "Belegt: zehn Längen zwischen Chinese Water Torture und East Buttress, die erste Länge ist die schwerste. Wo genau dazwischen die Linie liegt, ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_NEW_JERSEY_TURNPIKE",
+   "name": "New Jersey Turnpike",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Hawkins, Ron Kauk, Dale Bard, Burton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4",
+   "grad_uiaa": "VI+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 362,
+   "verzweigt_von": [
+    "ATLANTIC_OCEAN_WALL",
+    "HEAVY_METAL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim Footstool, rechts von Heavy Metal",
+     "lat": 37.73049,
+     "lon": -119.63439,
+     "z": 1408,
+     "genau": "geschätzt",
+     "saeule_m": 362
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.73072,
+     "lon": -119.63381,
+     "z": 1610,
+     "genau": "geschätzt",
+     "saeule_m": 415
+    },
+    {
+     "name": "Zurück zum Gulf Stream",
+     "lat": 37.73099,
+     "lon": -119.63324,
+     "z": 1730,
+     "genau": "geschätzt",
+     "saeule_m": 470
+    },
+    {
+     "name": "Boston Tea Party Ledge",
+     "lat": 37.73112,
+     "lon": -119.63298,
+     "z": 1780,
+     "genau": "geschätzt",
+     "saeule_m": 498
+    },
+    {
+     "name": "Einmündung in den New Jersey Turnpike",
+     "lat": 37.73111,
+     "lon": -119.63304,
+     "z": 1860,
+     "genau": "geschätzt",
+     "saeule_m": 490
+    },
+    {
+     "name": "Obere Längen mit Iron Hawk",
+     "lat": 37.73113,
+     "lon": -119.63304,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 492
+    },
+    {
+     "name": "Ausstieg über Platten",
+     "lat": 37.7313,
+     "lon": -119.63303,
+     "z": 2076,
+     "genau": "geschätzt",
+     "saeule_m": 495
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Längen ab dem Footstool",
+     "bis_z": 1610,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199922300",
+     "haken": 2,
+     "von_z": 1408
+    },
+    {
+     "name": "Nach rechts zum Treffpunkt mit Heavy Metal",
+     "bis_z": 1780,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199922300",
+     "haken": 2,
+     "von_z": 1610
+    },
+    {
+     "name": "New Jersey Turnpike und Iron Hawk",
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 2,
+     "von_z": 1780
+    },
+    {
+     "name": "Kühne Platten zum Ausstieg",
+     "bis_z": 2076,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 0,
+     "von_z": 2000
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199922300",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/",
+    "https://publications.americanalpineclub.org/articles/12199901800"
+   ],
+   "gesucht": [
+    "New Jersey Turnpike El Capitan 1977 Kauk Bard Hawkins Burton route starts pitches",
+    "Gulf Stream El Capitan Gerberding 1999 New Jersey Turnpike Boston Tea Party route"
+   ],
+   "offen": "Belegt: Die oberen acht Längen nutzt auch die Atlantic Ocean Wall, Heavy Metal kommt von links dazu, Einstiegsbereich am Footstool. Der untere Verlauf ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
    "nachtrag": true
   }
  ],

@@ -380,7 +380,7 @@ R('IRON_HAWK','Iron Hawk',1978,'Dale Bard, Ron Kauk','VI 5.10 A4, rund 600 m',"V
   [S('Ansteigende Querung nach Westen',1690,'Quergang',8,90,4,2),S('Steile mittlere Wand',1845,'Steile Wand',8,92,5,2),S('Längen zurück nach Osten',1960,'Riss',8,90,4,2),S('Platten zum Ausstieg','T','Platte',7,65,4,0)],
   ['https://gripped.com/?p=40751',SP],
   'Belegt: die ersten fünf Längen queren nach Westen, in der Wandmitte nochmals vier Längen nach Westen, dann nach Osten. Zustieg über den El Cap Tree, oberer Teil gemeinsam mit der Atlantic Ocean Wall. Maße geschätzt.',
-  ['Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk'],stufe='C')
+  ['Iron Hawk El Capitan route description pitches El Cap Tree traverse Bard Kauk','Seite geöffnet: https://gripped.com/?p=40751 (Iron Hawk)'],stufe='C')
 
 F('Bellagio','VI 5.9+ R A4, Steve Schneider 2019','nur die Lage zwischen Mirage und Lurking Fear ist genannt')
 
@@ -438,3 +438,10 @@ R('DARK_STAR','Dark Star',1999,'Jim Bridwell, Giovanni Groaz','VI 5.10 A5, 10 Se
   ['https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/'],
   'Belegt: zehn Längen zwischen Chinese Water Torture und East Buttress, die erste Länge ist die schwerste. Wo genau dazwischen die Linie liegt, ist geschätzt.',
   ['Allied Forces El Capitan Wiik 1999 new route','Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (Dark Star)'],stufe='C')
+
+R('NEW_JERSEY_TURNPIKE','New Jersey Turnpike',1977,'Hawkins, Ron Kauk, Dale Bard, Burton','VI 5.10 A4',"VI+ und A4",
+  [('Einstieg beim Footstool, rechts von Heavy Metal',362,'F'),('Untere Wand',415,1610)]+von('HEAVY_METAL',ab='Zurück zum',bis='Zurück zum')+von('ATLANTIC_OCEAN_WALL',ab='Boston'),
+  [S('Untere Längen ab dem Footstool',1610,'Steile Wand',8,90,4,2),S('Nach rechts zum Treffpunkt mit Heavy Metal',1780,'Riss',8,90,4,2),S('Obere acht Längen, später auch Atlantic Ocean Wall','T','Steile Wand',8,88,4,2)],
+  [AAJH,AAJ85,AAJ+'12199901800'],
+  'Belegt: Die oberen acht Längen nutzt auch die Atlantic Ocean Wall, Heavy Metal kommt von links dazu, Einstiegsbereich am Footstool. Der untere Verlauf ist geschätzt.',
+  ['New Jersey Turnpike El Capitan 1977 Kauk Bard Hawkins Burton route starts pitches','Gulf Stream El Capitan Gerberding 1999 New Jersey Turnpike Boston Tea Party route'],stufe='C')

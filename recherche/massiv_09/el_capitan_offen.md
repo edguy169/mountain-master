@@ -22,7 +22,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 69 | Nightmare on California Street | 5.10 A5 | Gardner, Hollinger, 07/1998 | climbing-history.org/climb/6700 |
 | 70 | Wyoming Sheep Ranch | 5.8 A4 | Barbella, Slater, 08/1984 | MP 201938266/wyoming-sheep-ranch, am 24.12. wegen Zugriffsgrenze nicht gelesen |
 | 73 | Heartland | 5.10 A4+ | Barbella, Brand, 08/1987 | |
-| 75 | New Jersey Turnpike | 5.10 A4 | Hawkins, Kauk, Bard, Burton, 04/1977 | |
 | 76 | Gulf Stream | 5.9 A5 | Gerberding, Smith, Harpole, 06/1999 (SummitPost 1993, A4) | |
 | 79 | Hamas Fights for Freedom | 5.9 A5+ | J. Beyer, 10/2014 | |
 | 80 | Highway to Hell | 5.9 A5 | Barecz, Tivador, 10/1998 | |
