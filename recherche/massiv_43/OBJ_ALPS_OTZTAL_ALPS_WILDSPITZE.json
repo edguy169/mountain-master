@@ -83,30 +83,44 @@
    "wegpunkte": [
     {
      "name": "Breslauer Hütte",
-     "lat": 46.8745,
-     "lon": 10.885,
+     "lat": 46.86803,
+     "lon": 10.87934,
      "z": 2844,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Mitterkarferner",
-     "lat": 46.881,
-     "lon": 10.874,
-     "z": 3200,
+     "lat": 46.877,
+     "lon": 10.864,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne unter dem Mitterkarjoch",
+     "lat": 46.884,
+     "lon": 10.858,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
      "name": "Mitterkarjoch",
-     "lat": 46.8825,
-     "lon": 10.866,
+     "lat": 46.8851,
+     "lon": 10.8565,
      "z": 3470,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Taschachferner",
+     "lat": 46.8862,
+     "lon": 10.861,
+     "z": 3550,
      "genau": "geschätzt"
     },
     {
-     "name": "Südwestgrat",
-     "lat": 46.885,
-     "lon": 10.866,
-     "z": 3620,
+     "name": "Fuß des Südwestgrats",
+     "lat": 46.8862,
+     "lon": 10.865,
+     "z": 3650,
      "genau": "geschätzt"
     },
     {
@@ -114,29 +128,45 @@
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig durch das Geröll",
+     "name": "Blockiges Gehgelände ins Mitterkar",
      "von_z": 2844,
-     "bis_z": 3200,
+     "bis_z": 3150,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.hoehenrausch.de/berge/wildspitze/"
     },
     {
-     "name": "Gletscher und Steiganlage zum Joch",
-     "von_z": 3200,
+     "name": "Mitterkarferner nach Norden hinauf",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
+    },
+    {
+     "name": "Rinne rund 45 Grad oder Klettersteig daneben",
+     "von_z": 3350,
      "bis_z": 3470,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
@@ -148,52 +178,69 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Oberer Taschachferner",
+     "name": "Oberer Taschachferner nach Osten",
      "von_z": 3470,
-     "bis_z": 3620,
+     "bis_z": 3550,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Südwestgrat",
-     "von_z": 3620,
+     "name": "Steilstufe zum Grat",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/wildspitze/"
+    },
+    {
+     "name": "Blockiger Südwestgrat",
+     "von_z": 3650,
      "bis_z": 3768,
      "baustein": "Leichter Fels",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Wildspitze",
     "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168",
+    "https://www.hoehenrausch.de/berge/wildspitze/",
+    "https://de.wikipedia.org/wiki/Wildspitze",
     "https://www.bergzeit.de/magazin/wildspitze-hochtour-normalweg/"
    ],
-   "offen": "Ob die Erstbesteiger diese Linie gingen, ist nicht belegt. Punkte geschätzt",
+   "offen": "Ob die Erstbesteiger diese Linie gingen, ist nicht belegt. Höhen und Lage der Zwischenpunkte teils geschätzt",
    "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
+    "Wildspitze Normalweg Breslauer Hütte Mitterkarjoch Klettersteig Südwestgrat Höhen Beschreibung",
+    "Wildspitze normal route Mitterkarjoch couloir southwest ridge south summit description",
+    "Wildspitze via normale da Vent rifugio Breslauer Mitterkarjoch cresta sud-ovest"
    ],
    "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
@@ -216,30 +263,44 @@
    "wegpunkte": [
     {
      "name": "Breslauer Hütte",
-     "lat": 46.8745,
-     "lon": 10.885,
+     "lat": 46.86803,
+     "lon": 10.87934,
      "z": 2844,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Mitterkarferner",
-     "lat": 46.881,
-     "lon": 10.874,
-     "z": 3200,
+     "lat": 46.877,
+     "lon": 10.864,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne unter dem Mitterkarjoch",
+     "lat": 46.884,
+     "lon": 10.858,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
      "name": "Mitterkarjoch",
-     "lat": 46.8825,
-     "lon": 10.866,
+     "lat": 46.8851,
+     "lon": 10.8565,
      "z": 3470,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Taschachferner",
+     "lat": 46.8862,
+     "lon": 10.861,
+     "z": 3550,
      "genau": "geschätzt"
     },
     {
-     "name": "Südwestgrat",
-     "lat": 46.885,
-     "lon": 10.866,
-     "z": 3620,
+     "name": "Fuß des Südwestgrats",
+     "lat": 46.8862,
+     "lon": 10.865,
+     "z": 3650,
      "genau": "geschätzt"
     },
     {
@@ -247,29 +308,45 @@
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig durch das Geröll",
+     "name": "Blockiges Gehgelände ins Mitterkar",
      "von_z": 2844,
-     "bis_z": 3200,
+     "bis_z": 3150,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.hoehenrausch.de/berge/wildspitze/"
     },
     {
-     "name": "Gletscher und Steiganlage zum Joch",
-     "von_z": 3200,
+     "name": "Mitterkarferner nach Norden hinauf",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
+    },
+    {
+     "name": "Rinne rund 45 Grad oder Klettersteig daneben",
+     "von_z": 3350,
      "bis_z": 3470,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
@@ -281,54 +358,73 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Oberer Taschachferner",
+     "name": "Oberer Taschachferner nach Osten",
      "von_z": 3470,
-     "bis_z": 3620,
+     "bis_z": 3550,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Südwestgrat",
-     "von_z": 3620,
+     "name": "Steilstufe zum Grat",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/wildspitze/"
+    },
+    {
+     "name": "Blockiger Südwestgrat",
+     "von_z": 3650,
      "bis_z": 3768,
      "baustein": "Leichter Fels",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wildspitze"
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Wildspitze",
-    "https://www.bergzeit.de/magazin/wildspitze-hochtour-normalweg/"
+    "https://www.bergzeit.de/magazin/wildspitze-hochtour-normalweg/",
+    "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168",
+    "https://www.hoehenrausch.de/berge/wildspitze/"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
    "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
+    "Wildspitze Normalweg Breslauer Hütte Mitterkarjoch Klettersteig Südwestgrat Höhen Beschreibung",
+    "Wildspitze normal route Mitterkarjoch couloir southwest ridge south summit description",
+    "Wildspitze via normale da Vent rifugio Breslauer Mitterkarjoch cresta sud-ovest"
    ],
    "vor_1963": true,
-   "jahr_genau": "wahrscheinlich"
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_WILDSPITZE_SOUTHWEST_RIDGE_VIA_MITTERKARJOCH_NORMAL_ROUTE"
   },
   {
    "id": "MM_NEU_WILDSPITZE_ABSTIEG",
@@ -348,30 +444,44 @@
    "wegpunkte": [
     {
      "name": "Breslauer Hütte",
-     "lat": 46.8745,
-     "lon": 10.885,
+     "lat": 46.86803,
+     "lon": 10.87934,
      "z": 2844,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Mitterkarferner",
-     "lat": 46.881,
-     "lon": 10.874,
-     "z": 3200,
+     "lat": 46.877,
+     "lon": 10.864,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne unter dem Mitterkarjoch",
+     "lat": 46.884,
+     "lon": 10.858,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
      "name": "Mitterkarjoch",
-     "lat": 46.8825,
-     "lon": 10.866,
+     "lat": 46.8851,
+     "lon": 10.8565,
      "z": 3470,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberer Taschachferner",
+     "lat": 46.8862,
+     "lon": 10.861,
+     "z": 3550,
      "genau": "geschätzt"
     },
     {
-     "name": "Südwestgrat",
-     "lat": 46.885,
-     "lon": 10.866,
-     "z": 3620,
+     "name": "Fuß des Südwestgrats",
+     "lat": 46.8862,
+     "lon": 10.865,
+     "z": 3650,
      "genau": "geschätzt"
     },
     {
@@ -379,29 +489,45 @@
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig durch das Geröll",
+     "name": "Blockiges Gehgelände ins Mitterkar",
      "von_z": 2844,
-     "bis_z": 3200,
+     "bis_z": 3150,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/wildspitze/"
+    },
+    {
+     "name": "Mitterkarferner nach Norden hinauf",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
      "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Gletscher und Steiganlage zum Joch",
-     "von_z": 3200,
+     "name": "Rinne rund 45 Grad oder Klettersteig daneben",
+     "von_z": 3350,
      "bis_z": 3470,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
@@ -416,29 +542,45 @@
      "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Oberer Taschachferner",
+     "name": "Oberer Taschachferner nach Osten",
      "von_z": 3470,
-     "bis_z": 3620,
+     "bis_z": 3550,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     },
     {
-     "name": "Südwestgrat",
-     "von_z": 3620,
+     "name": "Steilstufe zum Grat",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hoehenrausch.de/berge/wildspitze/"
+    },
+    {
+     "name": "Blockiger Südwestgrat",
+     "von_z": 3650,
      "bis_z": 3768,
      "baustein": "Leichter Fels",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -451,13 +593,15 @@
    "stufe": "A",
    "quellen": [
     "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168",
-    "https://www.bergzeit.de/magazin/wildspitze-hochtour-normalweg/"
+    "https://www.bergzeit.de/magazin/wildspitze-hochtour-normalweg/",
+    "https://de.wikipedia.org/wiki/Wildspitze",
+    "https://www.hoehenrausch.de/berge/wildspitze/"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
+    "Wildspitze Normalweg Breslauer Hütte Mitterkarjoch Klettersteig Südwestgrat Höhen Beschreibung",
+    "Wildspitze normal route Mitterkarjoch couloir southwest ridge south summit description",
+    "Wildspitze via normale da Vent rifugio Breslauer Mitterkarjoch cresta sud-ovest"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_WILDSPITZE_LEICHTESTER_WEG"
@@ -473,23 +617,30 @@
    "frei_bis_1962": true,
    "grad_original": "UIAA II bis III",
    "grad_uiaa": "III",
-   "wert_fels": 4,
-   "wert_eis": 2,
+   "wert_fels": 3,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
     {
      "name": "Breslauer Hütte",
-     "lat": 46.8745,
-     "lon": 10.885,
+     "lat": 46.86803,
+     "lon": 10.87934,
      "z": 2844,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Urkundholm",
-     "lat": 46.878,
-     "lon": 10.88,
+     "lat": 46.875,
+     "lon": 10.878,
      "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": 46.878,
+     "lon": 10.877,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
@@ -501,9 +652,16 @@
     },
     {
      "name": "Urkundsattel",
-     "lat": 46.8845,
+     "lat": 46.884,
      "lon": 10.872,
      "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelfelsen",
+     "lat": 46.886,
+     "lon": 10.869,
+     "z": 3660,
      "genau": "geschätzt"
     },
     {
@@ -511,18 +669,18 @@
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig zum Urkundholm",
+     "name": "Kehren zum Urkundholm",
      "von_z": 2844,
      "bis_z": 3140,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -532,15 +690,31 @@
      "quelle": "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
     },
     {
-     "name": "Südostgrat zum Urkund",
+     "name": "Steigspuren zum Südostgrat",
      "von_z": 3140,
+     "bis_z": 3250,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
+    },
+    {
+     "name": "Ausgesetzter Grat, eine Stelle III",
+     "von_z": 3250,
      "bis_z": 3556,
      "baustein": "Felsgrat",
-     "fels": 4,
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -548,33 +722,49 @@
      "quelle": "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
     },
     {
-     "name": "Kurzer Abstieg in den Sattel",
+     "name": "Kurz hinab über ein Schneefeld",
      "von_z": 3556,
      "bis_z": 3500,
-     "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 25,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
     },
     {
-     "name": "Ostwand und Rinne",
+     "name": "Über Schnee und Eis zu den Felsen",
      "von_z": 3500,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
+    },
+    {
+     "name": "Steile, nicht zu schwere Gipfelfelsen",
+     "von_z": 3660,
      "bis_z": 3768,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 2,
-     "steil_grad": 55,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
@@ -586,11 +776,11 @@
     "https://www.outdooractive.com/en/route/alpine-route/oetztal/wildspitze-suedostgrat-und-jubilaeumsgrat/804492197/",
     "https://www.bergzeit.de/magazin/wildspitze-hochtour-normalweg/"
    ],
-   "offen": "Vom Urkund geht es kurz runter. Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Heute soll der Weg über das Urkund als sehr gefährlich gelten und kaum noch begangen werden. Vom Urkund geht es kurz runter",
    "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
+    "Wildspitze Südostgrat Ötztaler Urkund Rofenkarferner Kletterei Beschreibung",
+    "Wildspitze southeast ridge Ötztaler Urkund climb Urkundsattel east face description",
+    "Wildspitze Südostgrat Urkundholm Tourenbericht III Schlüsselstelle Urkundsattel Südgipfel"
    ],
    "vor_1963": true
   },
@@ -605,8 +795,8 @@
    "frei_bis_1962": true,
    "grad_original": "Eis bis 50 Grad, 250 m",
    "grad_uiaa": "II",
-   "wert_fels": 2,
-   "wert_eis": 3,
+   "wert_fels": 1,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -615,6 +805,13 @@
      "lat": 46.901,
      "lon": 10.836,
      "z": 2432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Taschachferners",
+     "lat": 46.897,
+     "lon": 10.84,
+     "z": 2600,
      "genau": "geschätzt"
     },
     {
@@ -639,89 +836,130 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 46.8877,
+     "lon": 10.8672,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Wildspitze",
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Markierter Weg zum Gletscher",
      "von_z": 2432,
-     "bis_z": 3150,
+     "bis_z": 2600,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwand/"
+     "quelle": "https://www.bergwelten.com/t/b/7270"
     },
     {
-     "name": "Gletscher",
+     "name": "Spaltiger Gletscher hinauf",
+     "von_z": 2600,
+     "bis_z": 3150,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/7270"
+    },
+    {
+     "name": "Gletscherbecken zum Wandfuß",
      "von_z": 3150,
      "bis_z": 3500,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwand/"
     },
     {
-     "name": "Eiswand",
+     "name": "Bergschrund und Eiswand rechts der Felsen",
      "von_z": 3500,
      "bis_z": 3757,
      "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 3,
+     "fels": 0,
+     "eis": 2,
      "steil_grad": 50,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "lawine",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwand/"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwand/",
+     "laenge_m": 250
     },
     {
-     "name": "Grat zum höchsten Punkt",
+     "name": "Grat hinab in den Sattel",
      "von_z": 3757,
-     "bis_z": 3768,
+     "bis_z": 3720,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwand/"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/pitztaler-eisexpress/"
+    },
+    {
+     "name": "Ausgesetzt hinauf zum Südgipfel",
+     "von_z": 3720,
+     "bis_z": 3768,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwand/",
+    "https://www.bergwelten.com/t/b/7270",
     "https://dav-berlin.de/Tourentipps/Wildspitze-Nordwand6-2012.pdf"
    ],
-   "offen": "Vom Nordgipfel zum Hauptgipfel leicht runter und wieder hinauf. Punkte geschätzt",
+   "offen": "Vom Nordgipfel zum Hauptgipfel leicht runter und wieder hinauf. Lage der Punkte geschätzt",
    "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
+    "Wildspitze Nordwand Taschachhaus Zustieg Einstieg 250 m 50 Grad Ausstieg Nordgipfel",
+    "Wildspitze north face ice climb Taschachhaus bergschrund description",
+    "Wildspitze parete nord Taschachhaus salita ghiaccio descrizione"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -735,39 +973,53 @@
    "erstbegeher": "Erstbegeher nicht gefunden",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "Eistour, Grad nicht gefunden",
+   "grad_original": "Eis bis 40 Grad",
    "grad_uiaa": "II",
-   "wert_fels": 2,
-   "wert_eis": 3,
+   "wert_fels": 1,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
     {
-     "name": "Taschachhaus",
-     "lat": 46.901,
-     "lon": 10.836,
-     "z": 2432,
+     "name": "Taschachferner",
+     "lat": 46.892,
+     "lon": 10.856,
+     "z": 3150,
      "genau": "geschätzt"
     },
     {
-     "name": "Taschachferner Bruch",
-     "lat": 46.893,
-     "lon": 10.852,
-     "z": 3050,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Unterer Nordwestgrat",
-     "lat": 46.89,
+     "name": "Ebene über dem Gletscherbruch",
+     "lat": 46.891,
      "lon": 10.86,
-     "z": 3400,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Nordwestgrat",
-     "lat": 46.8885,
+     "name": "Erste Wand",
+     "lat": 46.8905,
+     "lon": 10.8625,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Nordwand",
+     "lat": 46.8898,
      "lon": 10.8645,
-     "z": 3650,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 46.8885,
+     "lon": 10.8665,
+     "z": 3757,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 46.8877,
+     "lon": 10.8672,
+     "z": 3720,
      "genau": "geschätzt"
     },
     {
@@ -775,85 +1027,113 @@
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
-     "von_z": 2432,
-     "bis_z": 3050,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 30,
+     "name": "Über den Gletscherbruch",
+     "von_z": 3150,
+     "bis_z": 3350,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
-    },
-    {
-     "name": "Gletscherbruch",
-     "von_z": 3050,
-     "bis_z": 3400,
-     "baustein": "Gletscherbruch",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 35,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
     },
     {
-     "name": "Grat unten",
-     "von_z": 3400,
-     "bis_z": 3650,
-     "baustein": "Firngrat",
-     "fels": 1,
+     "name": "Spalten bis zur ersten Wand",
+     "von_z": 3350,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
+    },
+    {
+     "name": "Erste Wand bis 40 Grad",
+     "von_z": 3500,
+     "bis_z": 3620,
+     "baustein": "Eiswand",
+     "fels": 0,
      "eis": 2,
      "steil_grad": 40,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
     },
     {
-     "name": "Grat oben",
-     "von_z": 3650,
-     "bis_z": 3768,
-     "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "name": "Blankeisgrat rechts der Nordwand",
+     "von_z": 3620,
+     "bis_z": 3757,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
+    },
+    {
+     "name": "Grat hinab in den Sattel",
+     "von_z": 3757,
+     "bis_z": 3720,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
+    },
+    {
+     "name": "Ausgesetzt hinauf zum Südgipfel",
+     "von_z": 3720,
+     "bis_z": 3768,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wildspitze-normal-route-from-breslauer-hut/156168"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://www.bergsteigen.com/touren/eisklettern/wildspitze-nordwestgrat/"
    ],
-   "offen": "Grad geschätzt, nur eine Quelle. Punkte geschätzt",
-   "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
-   ],
+   "offen": "Jahr nicht gefunden. Lage der Punkte geschätzt. Vom Nordgipfel geht es kurz runter",
+   "gesucht": [],
    "vor_1963": true
   },
   {
@@ -868,36 +1148,64 @@
    "grad_original": "Hochtour, leicht",
    "grad_uiaa": "I",
    "wert_fels": 1,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
     {
      "name": "Breslauer Hütte",
-     "lat": 46.8745,
-     "lon": 10.885,
+     "lat": 46.86803,
+     "lon": 10.87934,
      "z": 2844,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletschersee am Rofenkarferner",
+     "lat": 46.877,
+     "lon": 10.884,
+     "z": 3000,
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Rofenkarferner",
-     "lat": 46.883,
-     "lon": 10.878,
-     "z": 3100,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Oberer Rofenkarferner",
-     "lat": 46.8875,
-     "lon": 10.876,
+     "name": "Fuß der Felsrippe",
+     "lat": 46.884,
+     "lon": 10.879,
      "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Punkt 3552",
+     "lat": 46.8875,
+     "lon": 10.877,
+     "z": 3552,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Taschachferner unter der Nordwand",
+     "lat": 46.8902,
+     "lon": 10.868,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat",
+     "lat": 46.8897,
+     "lon": 10.8655,
+     "z": 3690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 46.8885,
+     "lon": 10.8665,
+     "z": 3757,
      "genau": "geschätzt"
     },
     {
      "name": "Sattel zwischen den Gipfeln",
      "lat": 46.8877,
-     "lon": 10.8683,
-     "z": 3680,
+     "lon": 10.8672,
+     "z": 3720,
      "genau": "geschätzt"
     },
     {
@@ -905,85 +1213,148 @@
      "lat": 46.88674,
      "lon": 10.86746,
      "z": 3768,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Weg Richtung Wildes Mannle zum See",
      "von_z": 2844,
-     "bis_z": 3100,
+     "bis_z": 3000,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://Summitpost.org/rofenkarferner-route-wildspitze/881746"
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
     },
     {
-     "name": "Gletscher unten",
-     "von_z": 3100,
+     "name": "Rofenkarferner, nach oben steiler",
+     "von_z": 3000,
      "bis_z": 3400,
      "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
+    },
+    {
+     "name": "Felsrippe zum Punkt 3552",
+     "von_z": 3400,
+     "bis_z": 3552,
+     "baustein": "Leichter Fels",
      "fels": 1,
-     "eis": 2,
+     "eis": 0,
      "steil_grad": 30,
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://Summitpost.org/rofenkarferner-route-wildspitze/881746"
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
     },
     {
-     "name": "Gletscher oben",
-     "von_z": 3400,
-     "bis_z": 3680,
+     "name": "Quer nach Westen über den Taschachferner",
+     "von_z": 3552,
+     "bis_z": 3620,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
+    },
+    {
+     "name": "Hang bis 35 Grad zum Grat",
+     "von_z": 3620,
+     "bis_z": 3690,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://Summitpost.org/rofenkarferner-route-wildspitze/881746"
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
     },
     {
-     "name": "Grat zum höchsten Punkt",
-     "von_z": 3680,
-     "bis_z": 3768,
+     "name": "Nordwestgrat zum Nordgipfel",
+     "von_z": 3690,
+     "bis_z": 3757,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 33,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
+    },
+    {
+     "name": "Grat hinab in den Sattel",
+     "von_z": 3757,
+     "bis_z": 3720,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://Summitpost.org/rofenkarferner-route-wildspitze/881746"
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
+    },
+    {
+     "name": "Hinauf zum Südgipfel",
+     "von_z": 3720,
+     "bis_z": 3768,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/rofenkarferner-route-wildspitze/881746"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/rofenkarferner-route-wildspitze/881746",
     "https://Summitpost.org/rofenkarferner-route-wildspitze/881746",
     "https://oetztal.com/en/activities/all-routes-tours/breslauer-hut-wildspitze.r-19507030"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Lage der Punkte geschätzt. Vom Nordgipfel geht es kurz runter",
    "gesucht": [
-    "Wildspitze Nordwand Erstbegehung Jahr Südwestgrat Mitterkarjoch Ötztaler Urkund Südostgrat Erstbesteigung 1861 1848",
-    "Wildspitze Nordwand Erstdurchsteigung Eiswand Taschachhaus Erstbegeher Jahr Ötztaler Urkund Südostgrat",
-    "Wildspitze Normalweg Mitterkarjoch Breslauer Hütte Route Beschreibung Ötztaler Urkund Wildspitze Besteigung von Süden Rofenkarferner"
+    "Wildspitze Rofenkarferner Aufstieg Breslauer Hütte Route Südflanke"
    ],
    "vor_1963": true
   }
