@@ -86,7 +86,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Waldweg",
+     "name": "Weg 7 und Wald zum Crocifisso delle Bedulette",
      "von_z": 1329,
      "bis_z": 1450,
      "baustein": "Weg und Geröll",
@@ -97,12 +97,12 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+     "quelle": "https://www.gulliver.it/?p=362374"
     },
     {
-     "name": "Steiler Weg",
+     "name": "Über Schotter und die linke Flanke zum Rifugio Azzoni",
      "von_z": 1450,
      "bis_z": 1860,
      "baustein": "Weg und Geröll",
@@ -115,34 +115,33 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+     "quelle": "https://www.gulliver.it/?p=362374"
     },
     {
-     "name": "Gipfelweg",
+     "name": "Gestufter Weg zum Kreuz",
      "von_z": 1860,
      "bis_z": 1875,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 25,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+     "quelle": "https://www.gulliver.it/?p=362374"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=362374",
     "https://www.mountlive.com/signori-il-resegone/",
     "https://f.hikr.org/files/521096.pdf"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Resegone sentiero 1 dai Piani d'Erna al rifugio Azzoni percorso descrizione"
    ],
    "offen": "Normalweg."
   },
@@ -195,7 +194,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Waldweg",
+     "name": "Weg 7 und Wald zum Crocifisso delle Bedulette",
      "von_z": 1329,
      "bis_z": 1450,
      "baustein": "Weg und Geröll",
@@ -206,12 +205,12 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+     "quelle": "https://www.gulliver.it/?p=362374"
     },
     {
-     "name": "Steiler Weg",
+     "name": "Über Schotter und die linke Flanke zum Rifugio Azzoni",
      "von_z": 1450,
      "bis_z": 1860,
      "baustein": "Weg und Geröll",
@@ -224,23 +223,23 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+     "quelle": "https://www.gulliver.it/?p=362374"
     },
     {
-     "name": "Gipfelweg",
+     "name": "Gestufter Weg zum Kreuz",
      "von_z": 1860,
      "bis_z": 1875,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 25,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountlive.com/signori-il-resegone/"
+     "quelle": "https://www.gulliver.it/?p=362374"
     }
    ],
    "stufe": "A",
@@ -268,7 +267,7 @@
    "frei_bis_1962": null,
    "grad_original": "PD (Klettersteig)",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
@@ -282,17 +281,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Passo del Fò",
+     "name": "Einstieg Centenario",
      "lat": 45.853,
-     "lon": 9.455,
-     "z": 1284,
+     "lon": 9.456,
+     "z": 1300,
      "genau": "geschätzt"
     },
     {
-     "name": "Pian Serrada",
-     "lat": 45.855,
-     "lon": 9.465,
-     "z": 1700,
+     "name": "Ausstieg Pian Serrada",
+     "lat": 45.8545,
+     "lon": 9.461,
+     "z": 1450,
      "genau": "geschätzt"
     },
     {
@@ -305,15 +304,31 @@
    ],
    "abschnitte": [
     {
-     "name": "Weg zum Passo",
+     "name": "Hinunter zum Einstieg am Fuss der Bastion",
      "von_z": 1329,
-     "bis_z": 1284,
+     "bis_z": 1300,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
      "steil_grad": 10,
      "griffe": 0,
-     "haken": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
+    },
+    {
+     "name": "Senkrechte Rinne mit Klammern und Ketten",
+     "von_z": 1300,
+     "bis_z": 1320,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -321,15 +336,31 @@
      "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
     },
     {
-     "name": "Leitern und Ketten",
-     "von_z": 1284,
-     "bis_z": 1700,
+     "name": "Quergang nach rechts und Pfeiler",
+     "von_z": 1320,
+     "bis_z": 1355,
      "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=247456"
+    },
+    {
+     "name": "Schuttrinne, verengt, Quergang links",
+     "von_z": 1355,
+     "bis_z": 1400,
+     "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 48,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -337,34 +368,49 @@
      "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
     },
     {
-     "name": "Gipfelweg",
-     "von_z": 1700,
+     "name": "Kurze Felsstufen und letzte Klammern auf den Pian Serrada",
+     "von_z": 1400,
+     "bis_z": 1450,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
+    },
+    {
+     "name": "Weg 1 zum Gipfel",
+     "von_z": 1450,
      "bis_z": 1875,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/"
+     "quelle": "https://www.gulliver.it/?p=247456"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://comolaketrekking.it/ferrata-del-centenario-al-monte-resegone/",
+    "https://www.gulliver.it/?p=247456",
     "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/",
     "https://www.mountlive.com/signori-il-resegone/"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Ferrata del Centenario Resegone descrizione catene canalino Pian Serrada"
    ],
-   "offen": "Ältester Klettersteig der Lombardei. Zuerst geht es runter zum Passo del Fò."
+   "offen": "Ältester Klettersteig der Lombardei. Zuerst geht es runter zum Einstieg. 40 bis 60 Minuten im Fels."
   },
   {
    "id": "MM_NEU_RESEGONE_FERRATA_DE_FRANCO",
@@ -378,7 +424,7 @@
    "frei_bis_1962": null,
    "grad_original": "AD (Klettersteig)",
    "grad_uiaa": 3,
-   "wert_fels": 3,
+   "wert_fels": 4,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
@@ -415,7 +461,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Anstieg",
+     "name": "Anstieg über den Pian Serrada",
      "von_z": 1329,
      "bis_z": 1710,
      "baustein": "Weg und Geröll",
@@ -423,7 +469,7 @@
      "eis": 0,
      "steil_grad": 30,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -431,15 +477,15 @@
      "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
     },
     {
-     "name": "Versicherte Wand",
+     "name": "Pfeiler",
      "von_z": 1710,
-     "bis_z": 1840,
+     "bis_z": 1735,
      "baustein": "Verschneidung",
      "fels": 3,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -447,15 +493,63 @@
      "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
     },
     {
-     "name": "Gratstück",
+     "name": "Gratturm mit zwei senkrechten Wänden",
+     "von_z": 1735,
+     "bis_z": 1765,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Senkrechter Pfeiler",
+     "von_z": 1765,
+     "bis_z": 1795,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Stufen, Scharte und Felsrille",
+     "von_z": 1795,
+     "bis_z": 1840,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+    },
+    {
+     "name": "Band zur Punta Cermenati",
      "von_z": 1840,
      "bis_z": 1875,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -466,14 +560,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/",
+    "https://www.gulliver.it/?p=148487",
     "https://www.mountlive.com/signori-il-resegone/"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Ferrata Silvano De Franco Resegone pilastro torrione pareti verticali descrizione"
    ],
-   "offen": "Endet nahe der Punta Cermenati."
+   "offen": "Endet auf der Punta Cermenati. Zwischendurch 3 m abklettern. Höhen geschätzt."
   },
   {
    "id": "MM_NEU_RESEGONE_FERRATA_GAMMA_2",
@@ -487,7 +580,7 @@
    "frei_bis_1962": null,
    "grad_original": "D (Klettersteig, geschätzt)",
    "grad_uiaa": 4,
-   "wert_fels": 4,
+   "wert_fels": 5,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
@@ -501,10 +594,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuss der Gamma 2",
-     "lat": 45.8555,
-     "lon": 9.462,
-     "z": 1600,
+     "name": "Einstieg Gamma 2",
+     "lat": 45.858,
+     "lon": 9.458,
+     "z": 1300,
      "genau": "geschätzt"
     },
     {
@@ -524,15 +617,31 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg Gamma 2",
+     "name": "Hinunter zum Einstieg bei der Beduletta",
      "von_z": 1329,
-     "bis_z": 1600,
+     "bis_z": 1300,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
-     "steil_grad": 32,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Kamine und Grasbänder",
+     "von_z": 1300,
+     "bis_z": 1338,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -540,15 +649,15 @@
      "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
     },
     {
-     "name": "Ketten und Leitern",
-     "von_z": 1600,
-     "bis_z": 1810,
-     "baustein": "Steile Wand",
+     "name": "Schwerer Kamin",
+     "von_z": 1338,
+     "bis_z": 1376,
+     "baustein": "Kamin",
      "fels": 4,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -556,33 +665,194 @@
      "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
     },
     {
-     "name": "Kamm zur Cermenati",
-     "von_z": 1810,
-     "bis_z": 1875,
+     "name": "Langer Grat",
+     "von_z": 1376,
+     "bis_z": 1441,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm",
+     "laenge_m": 60
+    },
+    {
+     "name": "Steile Wand",
+     "von_z": 1441,
+     "bis_z": 1479,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Grasband",
+     "von_z": 1479,
+     "bis_z": 1517,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Ausgesetzter Turm, Dach rechts",
+     "von_z": 1517,
+     "bis_z": 1555,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Kante in der Mitte",
+     "von_z": 1555,
+     "bis_z": 1593,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Grasgrat und Felsgrat",
+     "von_z": 1593,
+     "bis_z": 1658,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm",
+     "laenge_m": 60
+    },
+    {
+     "name": "Gegliederte Kante",
+     "von_z": 1658,
+     "bis_z": 1696,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Anspruchsvoller Kamin",
+     "von_z": 1696,
+     "bis_z": 1734,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Unter grossen Dächern auf brüchigen Bändern",
+     "von_z": 1734,
+     "bis_z": 1772,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Schlusskamin auf den Dente",
+     "von_z": 1772,
+     "bis_z": 1810,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm"
+    },
+    {
+     "name": "Vom Dente kurz hinab und auf Weg zum Gipfel",
+     "von_z": 1810,
+     "bis_z": 1875,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=177745"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.sassbaloss.com/pagine/uscite/resegone12/resegone12.htm",
+    "https://www.gulliver.it/?p=177745",
     "https://www.mountlive.com/signori-il-resegone/"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Ferrata Gamma 2 Resegone Dente relazione camini Beduletta"
    ],
-   "offen": "Einer der schwersten Klettersteige der Gegend. Geht über den Dente."
+   "offen": "Einer der schwersten Klettersteige der Gegend. Zuerst kurz runter. Ketten und Klammern, Grade ohne Seilhilfe geschätzt."
   },
   {
    "id": "MM_NEU_RESEGONE_CANALONE_CERMENATI",
@@ -597,7 +867,7 @@
    "grad_original": "D-",
    "grad_uiaa": 4,
    "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "rinne",
    "vor_1963": true,
@@ -633,13 +903,13 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
+     "name": "Weg 1 bis unter die Gamma 2",
      "von_z": 1329,
      "bis_z": 1500,
      "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 0,
+     "steil_grad": 28,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -649,11 +919,59 @@
      "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
     },
     {
-     "name": "Unteres Couloir",
+     "name": "Erste senkrechte Stufe mit Kette",
      "von_z": 1500,
-     "bis_z": 1700,
+     "bis_z": 1530,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
+    },
+    {
+     "name": "Leichtes Stück in der Rinne",
+     "von_z": 1530,
+     "bis_z": 1640,
      "baustein": "Rinne",
-     "fels": 3,
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
+    },
+    {
+     "name": "Zweite, schwerere Stufe mit einer Klammer",
+     "von_z": 1640,
+     "bis_z": 1670,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
+    },
+    {
+     "name": "Steiler werdende Rinne",
+     "von_z": 1670,
+     "bis_z": 1780,
+     "baustein": "Rinne",
+     "fels": 2,
      "eis": 3,
      "steil_grad": 50,
      "griffe": 2,
@@ -665,13 +983,29 @@
      "quelle": "https://www.lucalorenzetti.com/resegone-canale-cermenati/"
     },
     {
-     "name": "Oberes Couloir",
-     "von_z": 1700,
+     "name": "Enge Schlussrinne, Eis bis 75 Grad",
+     "von_z": 1780,
+     "bis_z": 1840,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=284816"
+    },
+    {
+     "name": "Nordgrate und Sattel zum Rifugio Azzoni und Gipfel",
+     "von_z": 1840,
      "bis_z": 1875,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 3,
-     "steil_grad": 60,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -684,14 +1018,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.lucalorenzetti.com/resegone-canale-cermenati/",
+    "https://www.gulliver.it/?p=284816",
     "https://www.mountlive.com/signori-il-resegone/"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Canalone Cermenati Resegone invernale relazione catene saltino goulotte"
    ],
-   "offen": "Winterroute mit Ketten."
+   "offen": "Winterroute mit Ketten, Schwierigkeit D minus. Höhen der Stufen geschätzt."
   },
   {
    "id": "MM_NEU_RESEGONE_CANALONE_BOBBIO",
@@ -722,14 +1055,14 @@
      "name": "Fuss des Bobbio",
      "lat": 45.857,
      "lon": 9.46,
-     "z": 1550,
+     "z": 1440,
      "genau": "geschätzt"
     },
     {
-     "name": "Sattel zwischen Dente und Cima Pozzi",
+     "name": "Sella del Bobbio",
      "lat": 45.8555,
      "lon": 9.467,
-     "z": 1760,
+     "z": 1739,
      "genau": "geschätzt"
     },
     {
@@ -742,13 +1075,45 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg Bobbio",
+     "name": "Über die Bocca d Erna und Weg 10, zwei Gräben queren",
      "von_z": 1329,
-     "bis_z": 1550,
+     "bis_z": 1440,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 28,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=444586"
+    },
+    {
+     "name": "Unterer breiter Teil der Rinne",
+     "von_z": 1440,
+     "bis_z": 1550,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=444586"
+    },
+    {
+     "name": "Felsstufen mit Ketten",
+     "von_z": 1550,
+     "bis_z": 1650,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -758,10 +1123,10 @@
      "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
     },
     {
-     "name": "Bobbio Rinne",
-     "von_z": 1550,
-     "bis_z": 1760,
-     "baustein": "Leichter Fels",
+     "name": "Schlucht bis zur Sella del Bobbio",
+     "von_z": 1650,
+     "bis_z": 1739,
+     "baustein": "Rinne",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
@@ -774,33 +1139,33 @@
      "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
     },
     {
-     "name": "Kamm zur Cermenati",
-     "von_z": 1760,
+     "name": "Grat über die Punta Stoppani zum Gipfel",
+     "von_z": 1739,
      "bis_z": 1875,
-     "baustein": "Felsgrat",
-     "fels": 2,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 28,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/"
+     "quelle": "https://www.gulliver.it/?p=444586"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=444586",
     "https://www.outdooractive.com/en/route/via-ferrata/bergamasker-alpen/resegone-ferrata-centenario-ferrata-silvano-de-franco-canalone-bobbio/14838304/",
     "https://www.mountlive.com/signori-il-resegone/"
    ],
    "gesucht": [
-    "Grigna Settentrionale vie alpinistiche parete nord, via Cermenati, cresta Piancaformia, parete Fasana Sasso dei Carbonari, Sasso Cavallo vie prima salita",
-    "Grignetta vie classiche Cresta Segantini, Torrione Magnaghi, Sigaro, Fungo, Cassin, Boga, Cresta Cermenati via normale, difficoltà prima salita",
-    "Resegone Punta Cermenati vie alpinismo, Dente del Resegone, via ferrata Centenario, sentiero Val Negra, arrampicata Torre Cermenati prima salita"
+    "Canalone Bobbio Resegone relazione salita gradini catene Cima Pozzi"
    ],
-   "offen": "Teilweise versichert."
+   "offen": "Rund 300 m, etwa 40 Grad, teilweise versichert.",
+   "laenge_m": 300
   },
   {
    "id": "MM_NEU_RESEGONE_CANALE_VAL_NEGRA",
