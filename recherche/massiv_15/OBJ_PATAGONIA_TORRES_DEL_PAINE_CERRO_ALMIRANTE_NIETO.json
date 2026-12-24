@@ -1,0 +1,613 @@
+{
+ "ziel": "OBJ_PATAGONIA_TORRES_DEL_PAINE_CERRO_ALMIRANTE_NIETO",
+ "name": "Cerro Almirante Nieto",
+ "hoehe": 2670,
+ "lat": -50.97297,
+ "lon": -72.96292,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Miozän), die Kappen mancher Gipfel dunkles metamorphes Gestein",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cordillera_Paine"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cerro Almirante Nieto (Ostgipfel)",
+   "lat": -50.97297,
+   "lon": -72.96292,
+   "z": 2670,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+  },
+  {
+   "art": "lager",
+   "name": "Camp Torres",
+   "lat": -50.96,
+   "lon": -72.956,
+   "z": 900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+  },
+  {
+   "art": "markant",
+   "name": "Beginn der Südrinne",
+   "lat": -50.984,
+   "lon": -72.968,
+   "z": 1300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+  },
+  {
+   "art": "markant",
+   "name": "Oberkante der Südwand",
+   "lat": -50.977,
+   "lon": -72.965,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+  },
+  {
+   "art": "markant",
+   "name": "Einmündung in die Normalroute",
+   "lat": -50.974,
+   "lon": -72.964,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+  }
+ ],
+ "bemerkung_orte": "Die Lage des Gipfels (50°58'22,7\" S, 72°57'46,5\" W) und die Höhe von 2697 m stehen bei Andeshandbook, die Massivliste nennt 2670 m. Die Datei folgt der Massivliste, der Unterschied beträgt 27 m. Die Höhen 1300, 2000, 2300 und 2400 m der Südwand stammen aus dem AAJ Bericht, der Fuß der Normalroute bei Camp Torres mit 900 m ist angesetzt. Alle Lagen außer dem Gipfel sind nur geschätzt.",
+ "bemerkung_fehlend": "Andeshandbook nennt nur die Normalroute. Zur Normalroute fanden sich keine Angaben zu Weg, Grad der Teilstrecken und Zustieg außer der Einstufung AD und der Erstbesteigung 1937. Die Ostwand Genesis steht nur als Name in der Liste der Saison 2018/19 bei Pataclimb. Der Versuch an der Ostwand von Chad Peele und Jeff Brandner im Jahr 2000 (AAJ 2000) wurde nicht gelesen, die Seite war gesperrt und die Suche begrenzt, er steht nicht als Eintrag. Die Routen Eol (Westgrat, 2004, AAJ) und Taste the Paine (Westwand, 2008, AAJ) gehören nach den Titeln der Berichte zu Nachbargipfeln (Paine Chico und Cerro Escudo) und sind nicht aufgenommen. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_ALMIRANTE_NIETO_NORTHEAST_SLOPE_RIDGE_NORMAL_ROUTE",
+   "name": "Normalroute (Nordostgrat zum Ostgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Hans Teufel und Stefan Zuck (Bayerischer Alpenverein), 1937, Ostgipfel über die Nordostseite",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Andeshandbook)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Camp Torres",
+     "lat": -50.96,
+     "lon": -72.956,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat unten",
+     "lat": -50.96747,
+     "lon": -72.96027,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Normalroute",
+     "lat": -50.974,
+     "lon": -72.964,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": -50.97343,
+     "lon": -72.9634,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Almirante Nieto (Ostgipfel)",
+     "lat": -50.97297,
+     "lon": -72.96292,
+     "z": 2670,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg ab Camp Torres über Geröll und Moräne",
+     "von_z": 900,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+    },
+    {
+     "name": "Nordostgrat und Hänge zum Ostgipfel, Fels und Firn (Gesamtgrad AD)",
+     "von_z": 1700,
+     "bis_z": 2670,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+   ],
+   "gesucht": [
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "Almirante Nieto Paine normal route northeast ridge 1937 Teufel Zuck",
+    "Almirante Nieto south face Linea de Libertad 2018 Bishara Barra",
+    "Almirante Nieto east face Genesis 2018 2019",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+   ],
+   "offen": "Andeshandbook nennt nur die Einstufung AD und, dass es der meistbestiegene Gipfel der Gruppe ist, wegen der geringen Schwierigkeit. Der Aufstieg geht nach dem AAJ Bericht von 2018 über die Nordostroute, die Südroute mündet bei rund 2400 m ein. Der Fuß bei Camp Torres und die Teilung der Abschnitte sind angesetzt. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CERRO_ALMIRANTE_NIETO_SOUTH_FACE_LINEA_DE_LIBERTAD",
+   "name": "Línea de Libertad (Südwand im Winter)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Felipe Bishara und Christian Barra Muñoz (Chile), Beginn am 12. August 2018, rund 25 Stunden bis zur Normalroute, 31 Stunden im ganzen Tag",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Rund 700 m Kletterei, Schwierigkeiten bis 90 Grad, Anfangsrinne 75 bis 90 Grad (AAJ)",
+   "grad_uiaa": "V, Eis 90 Grad",
+   "wert_fels": 3,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Beginn der Südrinne",
+     "lat": -50.984,
+     "lon": -72.968,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": -50.98,
+     "lon": -72.96629,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Südwand",
+     "lat": -50.977,
+     "lon": -72.965,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher",
+     "lat": -50.9755,
+     "lon": -72.9645,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Normalroute",
+     "lat": -50.974,
+     "lon": -72.964,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Almirante Nieto (Ostgipfel)",
+     "lat": -50.97297,
+     "lon": -72.96292,
+     "z": 2670,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anfangsrinne aus Eis und Schnee, rund zehn Längen bis zur halben Höhe, 75 bis 90 Grad",
+     "von_z": 1300,
+     "bis_z": 1700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+    },
+    {
+     "name": "Obere Wand mit tiefem losem Schnee, fünf Längen, teils gleichzeitig",
+     "von_z": 1700,
+     "bis_z": 2000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+    },
+    {
+     "name": "Quergang über den Hängegletscher Richtung Ostgipfel, bei Dunkelheit und Wind",
+     "von_z": 2000,
+     "bis_z": 2400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+    },
+    {
+     "name": "Normalroute zum Ostgipfel",
+     "von_z": 2400,
+     "bis_z": 2670,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+   ],
+   "gesucht": [
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "Almirante Nieto Paine normal route northeast ridge 1937 Teufel Zuck",
+    "Almirante Nieto south face Linea de Libertad 2018 Bishara Barra",
+    "Almirante Nieto east face Genesis 2018 2019",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+   ],
+   "offen": "Die Zahlen stammen aus dem AAJ Bericht, der Einstieg liegt bei rund 1300 m, die Oberkante der Wand bei 2000 m und der Hängegletscher bei 2300 m. Die Quelle nennt rund 700 m Kletterei, andere Quellen (Planetmountain, Gripped) 1300 m, die Zahlen in der Datei folgen dem AAJ. Der Grad ist aus den Neigungen abgeleitet, die Einteilung nach Höhen ist aus Zeitangaben (zehn Längen bis halbe Höhe, fünf Längen obere Wand) angesetzt. Nach der Quelle waren sie bei Sturm 80 bis 110 km/h unterwegs. Der Fels ist nicht beschrieben. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CERRO_ALMIRANTE_NIETO_GENESIS",
+   "name": "Genesis (Ostwand)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2019,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Genesis (Ostwand)",
+     "lat": -50.984,
+     "lon": -72.968,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Genesis (Ostwand)",
+     "lat": -50.98118,
+     "lon": -72.9667,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Genesis (Ostwand)",
+     "lat": -50.97836,
+     "lon": -72.9654,
+     "z": 2000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1300,
+     "bis_z": 2000,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/18-19_season.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/knowledge/18-19_season.html"
+   ],
+   "gesucht": [
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "Almirante Nieto Paine normal route northeast ridge 1937 Teufel Zuck",
+    "Almirante Nieto south face Linea de Libertad 2018 Bishara Barra",
+    "Almirante Nieto east face Genesis 2018 2019",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "Abruf https://pataclimb.com/knowledge/18-19_season.html"
+   ],
+   "offen": "Nur der Name ist belegt. Pataclimb nennt den Namen Genesis für die Ostwand in der Liste der Saison 2018/19. Der Eintrag zeigt nur angesetzte Höhen.",
+   "vor_1963": false,
+   "jahr_genau": "geschätzt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CERRO_ALMIRANTE_NIETO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Normalroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Hans Teufel und Stefan Zuck (Bayerischer Alpenverein), 1937, Ostgipfel über die Nordostseite",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD (Andeshandbook)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Camp Torres",
+     "lat": -50.96,
+     "lon": -72.956,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat unten",
+     "lat": -50.96747,
+     "lon": -72.96027,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Normalroute",
+     "lat": -50.974,
+     "lon": -72.964,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": -50.97343,
+     "lon": -72.9634,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Almirante Nieto (Ostgipfel)",
+     "lat": -50.97297,
+     "lon": -72.96292,
+     "z": 2670,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg ab Camp Torres über Geröll und Moräne",
+     "von_z": 900,
+     "bis_z": 1700,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+    },
+    {
+     "name": "Nordostgrat und Hänge zum Ostgipfel, Fels und Firn (Gesamtgrad AD)",
+     "von_z": 1700,
+     "bis_z": 2670,
+     "baustein": "Firngrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+   ],
+   "gesucht": [
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "Almirante Nieto Paine normal route northeast ridge 1937 Teufel Zuck",
+    "Almirante Nieto south face Linea de Libertad 2018 Bishara Barra",
+    "Almirante Nieto east face Genesis 2018 2019",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto"
+   ],
+   "offen": "Die Normalroute hat die Einstufung AD und gilt nach Andeshandbook als leicht, die Südwand verlangt Eis bis 90 Grad. Dass sie die leichteste ist, ist ein Vergleich und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Normalroute.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CERRO_ALMIRANTE_NIETO_NORTHEAST_SLOPE_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CERRO_ALMIRANTE_NIETO_ABSTIEG",
+   "name": "Üblicher Abstieg über die Normalroute",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2018,
+   "erstbegeher": "Bishara und Barra Muñoz nach der Südwand 2018, Abstieg auf der Normalroute zu Camp Torres",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen und fünf Abseilstellen",
+   "grad_uiaa": "Eis",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Camp Torres",
+     "lat": -50.96,
+     "lon": -72.956,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne der Normalroute",
+     "lat": -50.9712,
+     "lon": -72.9624,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Normalroute",
+     "lat": -50.974,
+     "lon": -72.964,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Almirante Nieto (Ostgipfel)",
+     "lat": -50.97297,
+     "lon": -72.96292,
+     "z": 2670,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg über Geröll zurück nach Camp Torres",
+     "von_z": 900,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+    },
+    {
+     "name": "Fünf Abseilstellen von je 60 m in einer Rinne von 300 m",
+     "von_z": 2100,
+     "bis_z": 2400,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+     "abseilen": true,
+     "hoehe_m": 300
+    },
+    {
+     "name": "Abstieg vom Gipfel über den Grat bis zur Rinne",
+     "von_z": 2400,
+     "bis_z": 2670,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+   ],
+   "gesucht": [
+    "Abruf https://sandbox.andeshandbook.org/en/montanismo/cerro/131/Almirante_Nieto",
+    "Almirante Nieto Paine normal route northeast ridge 1937 Teufel Zuck",
+    "Almirante Nieto south face Linea de Libertad 2018 Bishara Barra",
+    "Almirante Nieto east face Genesis 2018 2019",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/",
+    "Abruf https://americanalpineclub.org/publications/aaj/cerro-almirante-nieto-south-face-linea-de-libertad/"
+   ],
+   "offen": "Die Quelle nennt fünf Abseilstellen von 60 m in einer Rinne von 300 m an der Normalroute und dann den Weg zu Camp Torres. Die Höhenlage der Rinne zwischen 2100 und 2400 m ist angesetzt, die Reihenfolge der Abschnitte geht von unten nach oben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
