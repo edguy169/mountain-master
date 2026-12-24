@@ -1,0 +1,728 @@
+{
+ "ziel": "NEU|Nideggen in der Eifel|Nideggener Felsen",
+ "name": "Nideggener Felsen",
+ "hoehe": 310,
+ "lat": 50.6842,
+ "lon": 6.4773,
+ "bemerkung": "Felsen 10 bis 45 m hoch, alle Höhen geschätzt. Klettern nur mit Kletterticket der Stadt Nideggen.",
+ "gestein": [
+  {
+   "was": "Effels, Hirtzley, Hinkelsteine",
+   "gestein": "Mittlerer Buntsandstein, Konglomerat mit Sandsteinbänken",
+   "fest": "normal",
+   "quelle": "https://www.gd.nrw.de/wms_html/geotope/GK-5304-021.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Effelsley",
+   "lat": 50.6842,
+   "lon": 6.4773,
+   "z": 310,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.gd.nrw.de/wms_html/geotope/GK-5304-021.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Hirtzley",
+   "lat": 50.69376,
+   "lon": 6.47697,
+   "z": 285,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/hirzley"
+  },
+  {
+   "art": "markant",
+   "name": "Erster Hinkelstein",
+   "lat": 50.702,
+   "lon": 6.472,
+   "z": 297,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz Haus der Familie",
+   "lat": 50.686,
+   "lon": 6.479,
+   "z": 320,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_NIDEGGEN_BANANENWEG",
+   "name": "Bananenweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 3-",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Vogelwand Einstieg Bananenweg",
+     "lat": 50.68525,
+     "lon": 6.4769,
+     "z": 288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vogelwand Bananenweg Wandmitte",
+     "lat": 50.68529,
+     "lon": 6.4769,
+     "z": 296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vogelwand Bananenweg Umlenker",
+     "lat": 50.68533,
+     "lon": 6.4769,
+     "z": 303,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 288,
+     "bis_z": 296,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 296,
+     "bis_z": 303,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Fels Vogelwand, Grad 3-. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Effels \"Bananenweg\" OR \"Reibekuchen\" Klettern Affenfelsen"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_WEG_DER_JUGEND",
+   "name": "Weg der Jugend",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hirtzley Einstieg Weg der Jugend",
+     "lat": 50.6937,
+     "lon": 6.47697,
+     "z": 254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hirtzley Weg der Jugend Wandmitte",
+     "lat": 50.69374,
+     "lon": 6.47697,
+     "z": 268,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hirtzley Weg der Jugend Umlenker",
+     "lat": 50.69378,
+     "lon": 6.47697,
+     "z": 282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 254,
+     "bis_z": 268,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 268,
+     "bis_z": 282,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Fels Hirtzley, Grad 5-. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Hirtzley \"Weg der Jugend\" Kletterroute"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_FREI_AB_18",
+   "name": "Frei ab 18",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7-",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kamuckenwand Einstieg Frei ab 18",
+     "lat": 50.6847,
+     "lon": 6.47763,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamuckenwand Frei ab 18 Wandmitte",
+     "lat": 50.68474,
+     "lon": 6.47763,
+     "z": 304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamuckenwand Frei ab 18 Umlenker",
+     "lat": 50.68478,
+     "lon": 6.47763,
+     "z": 312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 295,
+     "bis_z": 304,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Schlüsselteil",
+     "von_z": 304,
+     "bis_z": 312,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 93,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Fels Kamuckenwand, Grad 7-. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Kamuckenwand \"Frei ab 18\" Kletterroute"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_MAX_MACHT_MOBIL",
+   "name": "Max macht mobil",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 7+",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hirtzley Einstieg Max macht mobil",
+     "lat": 50.69365,
+     "lon": 6.47685,
+     "z": 254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hirtzley Max macht mobil Wandmitte",
+     "lat": 50.69369,
+     "lon": 6.47685,
+     "z": 269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hirtzley Max macht mobil Umlenker",
+     "lat": 50.69373,
+     "lon": 6.47685,
+     "z": 284,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 254,
+     "bis_z": 269,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Überhängender Teil",
+     "von_z": 269,
+     "bis_z": 284,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Fels Hirtzley, Grad 7+. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Hirtzley \"Max macht mobil\" Kletterroute"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_NOSVERATU",
+   "name": "Nosveratu",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 8-",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Effelsley Einstieg Nosveratu",
+     "lat": 50.6842,
+     "lon": 6.4773,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Effelsley Nosveratu Wandmitte",
+     "lat": 50.68424,
+     "lon": 6.4773,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Effelsley Nosveratu Umlenker",
+     "lat": 50.68428,
+     "lon": 6.4773,
+     "z": 310,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 290,
+     "bis_z": 300,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Überhängendes Gipfeldach",
+     "von_z": 300,
+     "bis_z": 310,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 110,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Fels Effelsley, Grad 8-, Gestein der Wand aus Konglomerat mit Sandsteinbänken, oben überhängend. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Effelsley \"Sprossenwand\" \"Nosveratu\" Klettern"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_FLOHTANZ",
+   "name": "Flohtanz",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 10 (8b)",
+   "grad_uiaa": "IX",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Erster Hinkelstein Einstieg Flohtanz",
+     "lat": 50.702,
+     "lon": 6.472,
+     "z": 280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Hinkelstein Flohtanz Wandmitte",
+     "lat": 50.70204,
+     "lon": 6.472,
+     "z": 288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Hinkelstein Flohtanz Umlenker",
+     "lat": 50.70208,
+     "lon": 6.472,
+     "z": 297,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsteil",
+     "von_z": 280,
+     "bis_z": 288,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Schlüsselteil",
+     "von_z": 288,
+     "bis_z": 297,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 115,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Erster Hinkelstein, Grad 10 (französisch 8b), 2005 schwerste Route der Nordeifel. Lage des Felsens nur grob aus der Zustiegsbeschreibung geschätzt. Höchster Grad im Spiel ist IX. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Hinkelstein \"Flohtanz\" schwierigste Route Nordeifel Erstbegehung"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_LEICHTESTER_WEG",
+   "name": "Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA 2",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Affenfelsen Einstieg Normalweg",
+     "lat": 50.6846,
+     "lon": 6.4772,
+     "z": 292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Affenfelsen Normalweg Wandmitte",
+     "lat": 50.68464,
+     "lon": 6.4772,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Affenfelsen Normalweg Umlenker",
+     "lat": 50.68468,
+     "lon": 6.4772,
+     "z": 308,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 292,
+     "bis_z": 300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 300,
+     "bis_z": 308,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf",
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf"
+   ],
+   "offen": "Belegt: Affenfelsen, Grad 2, leichteste Kletterroute im Effels mit drei Sternen. Jahr und Erstbegeher unbekannt. Höhen, Lage, Verlauf und Art der Kletterei geschätzt. Routen enden am Umlenker, Aussteigen ist verboten.",
+   "gesucht": [
+    "Nideggen Affenfelsen \"Normalweg\" Orangetang Klettern leichteste Route"
+   ],
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_NIDEGGEN_ABSTIEG",
+   "name": "Ablassen oder Abseilen am Umlenker",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Affenfelsen Einstieg Normalweg",
+     "lat": 50.6846,
+     "lon": 6.4772,
+     "z": 292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Affenfelsen Normalweg Wandmitte",
+     "lat": 50.68464,
+     "lon": 6.4772,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Affenfelsen Normalweg Umlenker",
+     "lat": 50.68468,
+     "lon": 6.4772,
+     "z": 308,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Umlenker zum Wandfuß",
+     "von_z": 292,
+     "bis_z": 308,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf",
+     "abseilen": true,
+     "hoehe_m": 16
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://dam.destination.one/1244757/e1ad71532c9d191bed9425b46c602a0688fd4c253fad197a5c124d384d4595ce/.pdf",
+    "https://www.rureifel-tourismus.de/fileadmin/Rureifel/Downloads/TOPOs_Nideggen.pdf"
+   ],
+   "offen": "Belegt: Alle Routen haben Umlenker, man wird abgelassen oder seilt ab. Am Beispiel des Affenfelsens, Höhe geschätzt.",
+   "gesucht": [],
+   "endet_unter_gipfel": false
+  }
+ ]
+}

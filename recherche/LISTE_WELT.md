@@ -553,7 +553,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 190.1 Nideggen in der Eifel (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Nideggener Felsen, 0, `recherche/massiv_155/NEU_Nideggen in der Eifel_Nideggener Felsen.json`
+- [x] Nideggener Felsen, 0, `recherche/massiv_155/NEU_Nideggen in der Eifel_Nideggener Felsen.json`
 
 ### Stück 168.1 Meteora (1 Ziele, 8 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
