@@ -1,0 +1,332 @@
+{
+ "nr": 96,
+ "name": "Cotopaxi",
+ "ordner": "massiv_96_cotopaxi",
+ "stueck": "110.1",
+ "art": "Massiv",
+ "welle": 3,
+ "grenzen": [
+  -0.742,
+  -78.482,
+  -0.636,
+  -78.376
+ ],
+ "epsg": 32717,
+ "res": 5,
+ "hoehen_name": "Copernicus DEM GLO-30 (30 m, gerechnet auf 5 m), Yanasacha und Kraterwände nachgeformt",
+ "rgi": 16,
+ "bild_res": 10,
+ "bild_aufnahmen": [
+  "S2B_17MQV_20251206_0_L2A",
+  "S2B_17MQV_20260316_0_L2A",
+  "S2B_17MQV_20251226_0_L2A",
+  "S2B_17MQV_20220913_0_L2A",
+  "S2A_17MQV_20200322_0_L2A"
+ ],
+ "halbkugel": "S",
+ "baumgrenze": 3800,
+ "schneegrenze": 5000,
+ "gipfel": [
+  {
+   "name": "Cotopaxi",
+   "lat": -0.68056,
+   "lon": -78.43806,
+   "z": 5897,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_COTOPAXI"
+  }
+ ],
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ],
+  "griffe_grenzen": [
+   0.3,
+   0.75,
+   1.01
+  ],
+  "griffe_grund": "Junge Lava ist rau und blockig, spiegelglatte Stellen gibt es nicht (geschätzt)"
+ },
+ "waende": [],
+ "markant": [],
+ "formen": [
+  {
+   "name": "Yanasacha",
+   "linie": [
+    [
+     -0.6793,
+     -78.43975
+    ],
+    [
+     -0.67911,
+     -78.43921
+    ],
+    [
+     -0.67906,
+     -78.43881
+    ],
+    [
+     -0.67884,
+     -78.4384
+    ],
+    [
+     -0.67879,
+     -78.43804
+    ],
+    [
+     -0.67879,
+     -78.43764
+    ],
+    [
+     -0.67885,
+     -78.43723
+    ],
+    [
+     -0.67924,
+     -78.43683
+    ],
+    [
+     -0.6796,
+     -78.43643
+    ],
+    [
+     -0.67983,
+     -78.43602
+    ],
+    [
+     -0.67992,
+     -78.43562
+    ],
+    [
+     -0.6801,
+     -78.4352
+    ]
+   ],
+   "halb": 33,
+   "grad": 80,
+   "weit": 70,
+   "quelle": "Lage aus Copernicus und Sentinel-2 (6.12.2025, 12.4.2018), Höhe rund 105 m nach American Alpine Journal, Steilheit 80 Grad aus der Recherche (geschätzt)"
+  },
+  {
+   "name": "Kraterwand außen",
+   "krater": [
+    -0.68363,
+    -78.43688
+   ],
+   "radius": [
+    215,
+    310
+   ],
+   "halb": 40,
+   "grad": 72,
+   "weit": 75,
+   "quelle": "Lage aus Copernicus, dunkler Felsring in Sentinel-2, Steilheit geschätzt"
+  },
+  {
+   "name": "Kraterwand innen",
+   "krater": [
+    -0.68414,
+    -78.4366
+   ],
+   "radius": [
+    60,
+    150
+   ],
+   "halb": 25,
+   "grad": 70,
+   "weit": 40,
+   "quelle": "Lage aus Copernicus, Steilheit geschätzt"
+  }
+ ],
+ "vulkan": {
+  "asche_bis": 38,
+  "lava_ab": 28,
+  "lava_hoch": 3.0,
+  "eis_heute": true,
+  "gras_bis": 4700
+ },
+ "schnee_ab": 4900,
+ "schattenseite": "keine",
+ "spalten_geschaetzt": {
+  "anteil": [
+   0.2,
+   0.45,
+   0.27
+  ]
+ },
+ "wandnamen": [
+  {
+   "name": "Yanasacha",
+   "lat": -0.679,
+   "lon": -78.4377,
+   "umkreis": 300,
+   "allein": true
+  },
+  {
+   "name": "Krater",
+   "lat": -0.6838,
+   "lon": -78.4368,
+   "umkreis": 340
+  }
+ ],
+ "berichtigt": {
+  "grund": "Die Yanasacha liegt in Höhendaten und Satellitenbild rund 200 m weiter südlich als in der Recherche geschätzt. Die alte Normalroute liegt auf der Zunge östlich des heute eisfreien roten Keils, die Route von 1872 auf dem eisfreien Lavarücken im Südwesten.",
+  "orte": {
+   "Yanasacha (schwarze Wand)": [
+    -0.6788,
+    -78.4379
+   ]
+  },
+  "routen": {
+   "ROUTE_COTOPAXI_NORMAL_ROUTE_VIA_YANASACHA": {
+    "Gletscherrand über der Hütte": [
+     -0.67,
+     -78.435
+    ],
+    "Leiter über die tiefe Spalte": [
+     -0.6718,
+     -78.4356
+    ],
+    "Spalte bei 5400 m": [
+     -0.6738,
+     -78.4364
+    ],
+    "Spalte bei 5500 m": [
+     -0.675,
+     -78.4385
+    ],
+    "Fläche rechts der Yanasacha": [
+     -0.6775,
+     -78.4405
+    ],
+    "Oberes Ende der Rinnen": [
+     -0.6807,
+     -78.4396
+    ],
+    "dazu": [
+     {
+      "nach": "Fläche rechts der Yanasacha",
+      "name": "Rinnen westlich der Yanasacha",
+      "lat": -0.679,
+      "lon": -78.4406
+     }
+    ]
+   },
+   "ROUTE_COTOPAXI_ROMPE_CORAZONES_ROUTE": {
+    "Fuß der Rompecorazones-Rampe": [
+     -0.6694,
+     -78.4408
+    ],
+    "Yanasacha-Grat": [
+     -0.6765,
+     -78.44
+    ],
+    "Rampe über der Yanasacha": [
+     -0.6799,
+     -78.439
+    ],
+    "dazu": [
+     {
+      "nach": "Yanasacha-Grat",
+      "name": "Westende der Yanasacha",
+      "lat": -0.6788,
+      "lon": -78.4401
+     }
+    ]
+   },
+   "MM_NEU_COTOPAXI_SUEDWESTROUTE": {
+    "Oberes Ende der Lava": [
+     -0.6842,
+     -78.4421
+    ],
+    "Felsen unter dem Kraterrand": [
+     -0.684,
+     -78.4405
+    ],
+    "dazu": [
+     {
+      "nach": "Lager der Erstbesteiger",
+      "name": "Kahler Lavarücken im Südwesten",
+      "lat": -0.6836,
+      "lon": -78.447
+     }
+    ]
+   },
+   "MM_NEU_COTOPAXI_PEREZ_DE_TUDELA": {
+    "Biwak an der Yanasacha": [
+     -0.6784,
+     -78.4356
+    ],
+    "Links an der Yanasacha vorbei": [
+     -0.6798,
+     -78.4346
+    ]
+   },
+   "MM_NEU_COTOPAXI_YANASACHA_WAND": {
+    "Fuß der Rompecorazones-Rampe": [
+     -0.6694,
+     -78.4408
+    ],
+    "Fuß der Yanasacha-Wand": [
+     -0.6786,
+     -78.4379
+    ],
+    "Oberkante der Yanasacha-Wand": [
+     -0.6791,
+     -78.4379
+    ]
+   },
+   "MM_NEU_COTOPAXI_YANASACHA_QUINTERO": {
+    "Fuß der Rompecorazones-Rampe": [
+     -0.6694,
+     -78.4408
+    ],
+    "Fuß der Yanasacha-Wand West": [
+     -0.6789,
+     -78.4388
+    ],
+    "Oberkante der Yanasacha West": [
+     -0.6793,
+     -78.4388
+    ]
+   }
+  },
+  "gelaende": [
+   "ROUTE_COTOPAXI_NORMAL_ROUTE_VIA_YANASACHA",
+   "ROUTE_COTOPAXI_ROMPE_CORAZONES_ROUTE",
+   "MM_NEU_COTOPAXI_SUEDWESTROUTE",
+   "MM_NEU_COTOPAXI_PEREZ_DE_TUDELA",
+   "MM_NEU_COTOPAXI_CARA_SUR"
+  ]
+ },
+ "hinweise": [
+  "Höhen: Copernicus DEM GLO-30 © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt unter COPERNICUS durch die Europäische Union und ESA",
+  "Bild: enthält veränderte Copernicus-Sentinel-Daten",
+  "Gletscher: Randolph Glacier Inventory 6.0 (CC BY 4.0), beschnitten nach dem Satellitenbild",
+  "Wege, Wasser, Namen: © OpenStreetMap-Mitwirkende",
+  "Wind: NOAA PSL, NCEP-Reanalyse"
+ ],
+ "quellen_dazu": [
+  {
+   "was": "Gletscher",
+   "name": "Randolph Glacier Inventory 6.0, beschnitten nach Sentinel-2 (2020 bis 2026)"
+  }
+ ],
+ "hauptwind_grad": 91,
+ "serac_kante": true,
+ "leichteste_frei": {
+  "Yanasacha": 4
+ },
+ "leichteste_frei_grund": {
+  "Yanasacha": "Die leichteste echte Route durch diese Wand (Santiago Quintero, 2000) ist mit Fels 4 geschätzt. Sie beginnt an der Hütte und hat deshalb weniger als die Hälfte ihrer Felder in der Wand, die Prüfung zählt sie dort nicht von selbst."
+ }
+}

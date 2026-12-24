@@ -11947,6 +11947,21 @@
 "lon": -78.56671,
 "koord": "gut",
 "neu": false
+},
+{
+"id": "NEBEN_110_1_MORURCO_4822",
+"name": "Morurco",
+"hoehe": 4822.0,
+"wichtig": "C",
+"routen": 0,
+"lat": -0.713591,
+"lon": -78.441436,
+"koord": "gut",
+"neu": true,
+"nebengipfel_von": "OBJ_ANDES_ECUADORIAN_ANDES_COTOPAXI",
+"schartenhoehe": 131,
+"benannt": true,
+"stueck": "110.1"
 }
 ]
 },
