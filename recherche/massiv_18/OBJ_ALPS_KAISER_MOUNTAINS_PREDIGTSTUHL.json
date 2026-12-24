@@ -1,0 +1,2226 @@
+{
+ "ziel": "OBJ_ALPS_KAISER_MOUNTAINS_PREDIGTSTUHL",
+ "name": "Predigtstuhl",
+ "hoehe": 2116,
+ "lat": 47.57057,
+ "lon": 12.32318,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Wettersteinkalk",
+   "fest": "normal",
+   "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Predigtstuhl",
+   "lat": 47.56885,
+   "lon": 12.3231,
+   "z": 2116,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Predigtstuhl_(Kaiser)"
+  },
+  {
+   "art": "markant",
+   "name": "Oppelband",
+   "lat": 47.5701,
+   "lon": 12.3232,
+   "z": 1990,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+  },
+  {
+   "art": "markant",
+   "name": "Einstieg der Nordkante",
+   "lat": 47.57298,
+   "lon": 12.3217,
+   "z": 1620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+  }
+ ],
+ "bemerkung_orte": "Die Lage aus der Massivliste liegt im Höhenraster unterhalb auf der Nordseite. Der Gipfelpunkt ist auf die höchste Stelle des Rasters gesetzt. Alle Wandpunkte geschätzt.",
+ "bemerkung_fehlend": "Weitere Routen fehlen (Lackner-Langer, Westschlucht, Haferschleim, Monolith, Koasaschmarrndrama, Nordkantenwächter).",
+ "routen": [
+  {
+   "id": "ROUTE_PREDIGTSTUHL_ANGERMANN_GULLY_WEST_SIDE_NORMAL_ROUTE",
+   "name": "Angermannrinne (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "Karl Botzong (Erstbesteigung des Berges)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III-, 90 m",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Steinerne Rinne unter der Scharte",
+     "lat": 47.567,
+     "lon": 12.3218,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Predigtstuhlscharte",
+     "lat": 47.5677,
+     "lon": 12.323,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen zur Scharte",
+     "von_z": 1990,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Angermannrinne III",
+     "von_z": 2030,
+     "bis_z": 2116,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216",
+    "https://en.wikipedia.org/wiki/Predigtstuhl_(Kaiser)"
+   ],
+   "offen": "Wikipedia nennt 1895 Botzong für die Erstbesteigung, ob über diese Rinne, ist nicht gesagt. Punkte geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_NORTH_EDGE",
+   "name": "Nordkante",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1908,
+   "erstbegeher": "Matejak (unterer Teil 1908), J. Ostler (oberer Teil 1904), Oppel und Gürtler (Oppelband 1906)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV+, 16 bis 18 Seillängen, 700 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Nordkante über dem Eggersteig",
+     "lat": 47.5728,
+     "lon": 12.3217,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Matejak-Quergang",
+     "lat": 47.5719,
+     "lon": 12.3227,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Rinne über dem Beichtstuhl",
+     "lat": 47.571,
+     "lon": 12.3231,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oppelband",
+     "lat": 47.5701,
+     "lon": 12.3232,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 47.5694,
+     "lon": 12.3232,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsschrofen II bis III",
+     "von_z": 1620,
+     "bis_z": 1780,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+    },
+    {
+     "name": "Matejak-Quergang und Riss IV+",
+     "von_z": 1780,
+     "bis_z": 1880,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+    },
+    {
+     "name": "Geröll und breite Rinne II bis III",
+     "von_z": 1880,
+     "bis_z": 1990,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+    },
+    {
+     "name": "Oppelband mit Kriechstelle",
+     "von_z": 1990,
+     "bis_z": 2030,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+    },
+    {
+     "name": "Letzte Längen IV zum Nordgipfel",
+     "von_z": 2030,
+     "bis_z": 2090,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+    },
+    {
+     "name": "Übergang zum Hauptgipfel",
+     "von_z": 2090,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/nordkante-iv/780224"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/nordkante-iv/780224",
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Teile wurden einzeln und allein erstbegangen. Punkte geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_OSTLER_ROUTE",
+   "name": "Ostler-Führe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "vermutlich J. Ostler, nicht belegt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Ostler-Führe am diagonalen Riss",
+     "lat": 47.5718,
+     "lon": 12.3214,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Beichtstuhl",
+     "lat": 47.5712,
+     "lon": 12.3224,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordschulter",
+     "lat": 47.5701,
+     "lon": 12.3229,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Diagonaler Riss",
+     "von_z": 1760,
+     "bis_z": 1880,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    },
+    {
+     "name": "Rinnen zur Nordschulter",
+     "von_z": 1880,
+     "bis_z": 2000,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2000,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+   ],
+   "offen": "Nur die Lage des Einstiegs ist belegt. Jahr nicht gefunden, Grad geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_NORTHWEST_CORNER",
+   "name": "Nordwestverschneidung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Nordwestverschneidung",
+     "lat": 47.5715,
+     "lon": 12.3213,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame Rinne in Wandmitte",
+     "lat": 47.5709,
+     "lon": 12.3222,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf die Nordschulter",
+     "lat": 47.5701,
+     "lon": 12.3229,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustiegsverschneidung",
+     "von_z": 1760,
+     "bis_z": 1890,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    },
+    {
+     "name": "Verschneidung mit Überhang",
+     "von_z": 1890,
+     "bis_z": 2000,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2000,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+   ],
+   "offen": "Name und Lage belegt. Jahr, Erstbegeher und Grad nicht gefunden",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_FIECHTL_WEINBERGER",
+   "name": "Fiechtl-Weinberger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "erstbegeher": "Hans Fiechtl und F. Weinberger",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": false,
+   "grad_original": "7-, 240 m, 6 Seillängen",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Fiechtl-Weinberger",
+     "lat": 47.5693,
+     "lon": 12.321,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fiechtl-Weinberger, Ende Erste Risse",
+     "lat": 47.5693,
+     "lon": 12.32171,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fiechtl-Weinberger, Ende Schlüssellänge 7-",
+     "lat": 47.5693,
+     "lon": 12.3225,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Risse",
+     "von_z": 1880,
+     "bis_z": 1960,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Schlüssellänge 7-",
+     "von_z": 1960,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2050,
+     "bis_z": 2116,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Grad ist die heutige freie Bewertung",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_NORTHEAST_PILLAR",
+   "name": "Nordostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordostpfeiler",
+     "lat": 47.5712,
+     "lon": 12.3246,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Nordostpfeiler",
+     "lat": 47.57055,
+     "lon": 12.32375,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über Nordostpfeiler",
+     "lat": 47.5699,
+     "lon": 12.3229,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeilerfuß",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Pfeilerschneide",
+     "von_z": 1900,
+     "bis_z": 2000,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Gipfelgrat von Norden",
+     "von_z": 2000,
+     "bis_z": 2116,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216"
+   ],
+   "offen": "Route in den gelesenen Quellen nicht gefunden. Verlauf nach dem Namen, Grad geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_NORTHWEST_FACE_DIREKTE_NORDWESTRISSE",
+   "name": "Direkte Nordwestrisse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direkte Nordwestrisse",
+     "lat": 47.5713,
+     "lon": 12.3212,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Direkte Nordwestrisse",
+     "lat": 47.5706,
+     "lon": 12.32205,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter über Direkte Nordwestrisse",
+     "lat": 47.5699,
+     "lon": 12.3229,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 1770,
+     "bis_z": 1890,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    },
+    {
+     "name": "Direkte Risse",
+     "von_z": 1890,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    },
+    {
+     "name": "Nordschulter und Gipfel",
+     "von_z": 2000,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/monolith-predigtstuhl/"
+   ],
+   "offen": "Name und Lage belegt. Jahr, Erstbegeher und Grad nicht gefunden",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_BELLISSIMA",
+   "name": "Bellissima",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1985,
+   "erstbegeher": "Georg Kronthaler und Thomas Schäfer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8- (Längen bis 9-), 11 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bellissima",
+     "lat": 47.5688,
+     "lon": 12.321,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellissima, Ende Sockel",
+     "lat": 47.5688,
+     "lon": 12.32162,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellissima, Ende Schöne Wand 9-",
+     "lat": 47.5688,
+     "lon": 12.3224,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 1850,
+     "bis_z": 1930,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Schöne Wand 9-",
+     "von_z": 1930,
+     "bis_z": 2030,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Oberteil",
+     "von_z": 2030,
+     "bis_z": 2116,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_VINZPETER",
+   "name": "Vinzpeter",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Vinzpeter",
+     "lat": 47.5686,
+     "lon": 12.321,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vinzpeter, Ende Unterer Teil",
+     "lat": 47.5686,
+     "lon": 12.32165,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vinzpeter, Ende Mittelteil",
+     "lat": 47.5686,
+     "lon": 12.32248,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1890,
+     "bis_z": 1960,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Mittelteil",
+     "von_z": 1960,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2050,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216"
+   ],
+   "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_SPIEL_DER_NARREN",
+   "name": "Spiel der Narren",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Spiel der Narren",
+     "lat": 47.5684,
+     "lon": 12.321,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spiel der Narren, Ende Einleitung",
+     "lat": 47.5684,
+     "lon": 12.32178,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spiel der Narren, Ende Narrenlängen",
+     "lat": 47.5684,
+     "lon": 12.32256,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einleitung",
+     "von_z": 1900,
+     "bis_z": 1980,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Narrenlängen",
+     "von_z": 1980,
+     "bis_z": 2060,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Schluss",
+     "von_z": 2060,
+     "bis_z": 2116,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216"
+   ],
+   "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_MIDDLE_SUMMIT_WEST_FACE_WO_DER_HASE_LAUFT",
+   "name": "Wo der Hase läuft (Mittelgipfel)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Grad nicht gefunden",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Mittelgipfel",
+     "lat": 47.569,
+     "lon": 12.3211,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte unter dem Mittelgipfel",
+     "lat": 47.5691,
+     "lon": 12.3222,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelgipfel",
+     "lat": 47.5691,
+     "lon": 12.3231,
+     "z": 2095,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattensockel",
+     "von_z": 1890,
+     "bis_z": 2000,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 2000,
+     "bis_z": 2095,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216"
+   ],
+   "offen": "Route in den gelesenen Quellen nicht gefunden. Lage und Grad geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_PREDIGTSTUHL_WEST_FACE_PHANTOM",
+   "name": "Phantom",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": "J. Meyer und B. Schwarz",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8, 310 m, 9 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Phantom",
+     "lat": 47.5695,
+     "lon": 12.321,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Phantom, Ende Erste Längen",
+     "lat": 47.5695,
+     "lon": 12.32168,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Phantom, Ende Phantomlängen 8",
+     "lat": 47.5695,
+     "lon": 12.32252,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Längen",
+     "von_z": 1870,
+     "bis_z": 1950,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Phantomlängen 8",
+     "von_z": 1950,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2050,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_DUELFER_WESTWANDL",
+   "name": "Dülfer-Westwandl",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "erstbegeher": "Hans Dülfer, H. Fiechtl und H. Franz",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4+, 150 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Dülfer-Westwandl",
+     "lat": 47.5682,
+     "lon": 12.321,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dülfer-Westwandl, Ende Risse im Wandl",
+     "lat": 47.5682,
+     "lon": 12.32213,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse im Wandl",
+     "von_z": 1960,
+     "bis_z": 2040,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Kamin zum Grat",
+     "von_z": 2040,
+     "bis_z": 2116,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081",
+    "https://summitpost.org/predigtstuhl/780216"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_WESTVERSCHNEIDUNG",
+   "name": "Westverschneidung",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1919,
+   "erstbegeher": "Emil Gretschmann und Otto Leixl",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "6, 240 m, 5 Seillängen",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westverschneidung",
+     "lat": 47.5697,
+     "lon": 12.321,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westverschneidung, Ende Vorbau",
+     "lat": 47.5697,
+     "lon": 12.32165,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westverschneidung, Ende Große Verschneidung 6",
+     "lat": 47.5697,
+     "lon": 12.32258,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau",
+     "von_z": 1890,
+     "bis_z": 1960,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Große Verschneidung 6",
+     "von_z": 1960,
+     "bis_z": 2060,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Ausstiegsschrofen",
+     "von_z": 2060,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Grad ist die heutige freie Bewertung",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_SCHUELE_DIEM",
+   "name": "Schüle-Diem mit Haslacher-Behringer",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1921,
+   "erstbegeher": "K. Schüle und P. Diem (1921), H. Haslacher und T. Behringer (1925)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": false,
+   "grad_original": "6+, 260 m, 8 Seillängen",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Schüle-Diem mit Haslacher-Behringer",
+     "lat": 47.5691,
+     "lon": 12.321,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schüle-Diem mit Haslacher-Behringer, Ende Schüle-Diem unten",
+     "lat": 47.5691,
+     "lon": 12.32176,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schüle-Diem mit Haslacher-Behringer, Ende Haslacher-Behringer-Risse",
+     "lat": 47.5691,
+     "lon": 12.32252,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schüle-Diem unten",
+     "von_z": 1870,
+     "bis_z": 1960,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Haslacher-Behringer-Risse",
+     "von_z": 1960,
+     "bis_z": 2050,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Kamine oben",
+     "von_z": 2050,
+     "bis_z": 2116,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Grad ist die heutige freie Bewertung",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_WESTKANTE",
+   "name": "Westkante",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1939,
+   "erstbegeher": "H. Zauner und H. Jaquet",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5-, 280 m, 6 Seillängen",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westkante",
+     "lat": 47.57,
+     "lon": 12.321,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkante, Ende Kantenfuß",
+     "lat": 47.57,
+     "lon": 12.32173,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westkante, Ende Ausgesetzte Kante 5-",
+     "lat": 47.57,
+     "lon": 12.32254,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kantenfuß",
+     "von_z": 1860,
+     "bis_z": 1950,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Ausgesetzte Kante 5-",
+     "von_z": 1950,
+     "bis_z": 2050,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 2050,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_DIRETTISSIMA",
+   "name": "Westwand-Direttissima",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": "Hans Wörndl und Peter Hofer",
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "8, 230 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand-Direttissima",
+     "lat": 47.5689,
+     "lon": 12.321,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand-Direttissima, Ende Freikletterzone",
+     "lat": 47.5689,
+     "lon": 12.32174,
+     "z": 1970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand-Direttissima, Ende Überhänge der Direttissima",
+     "lat": 47.5689,
+     "lon": 12.32258,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Freikletterzone",
+     "von_z": 1890,
+     "bis_z": 1970,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Überhänge der Direttissima",
+     "von_z": 1970,
+     "bis_z": 2060,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 5,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2060,
+     "bis_z": 2116,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/12499081"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/12499081",
+    "https://www.lehmanns.ch/media/87369161"
+   ],
+   "offen": "Damals mit Haken geklettert, der Grad ist die freie Bewertung",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_GRAL",
+   "name": "Gral",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2025,
+   "erstbegeher": "Jörg Meyer und Peter Heiß",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9- (Vorschlag), 430 m, 11 Seillängen",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gral",
+     "lat": 47.5694,
+     "lon": 12.321,
+     "z": 1870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gral, Ende Zustieg zur Kelchmulde",
+     "lat": 47.5694,
+     "lon": 12.32168,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gral, Ende Schlüssellänge 9-",
+     "lat": 47.5694,
+     "lon": 12.32244,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Kelchmulde",
+     "von_z": 1870,
+     "bis_z": 1950,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/gral-predigtstuhl-nordgipfel-westwand/"
+    },
+    {
+     "name": "Schlüssellänge 9-",
+     "von_z": 1950,
+     "bis_z": 2040,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/gral-predigtstuhl-nordgipfel-westwand/"
+    },
+    {
+     "name": "Finale bis zum Oppelband",
+     "von_z": 2040,
+     "bis_z": 2116,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/gral-predigtstuhl-nordgipfel-westwand/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/gral-predigtstuhl-nordgipfel-westwand/",
+    "https://www.thecrag.com/de/klettern/austria/area/12499081"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg durch die Angermannrinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1895,
+   "erstbegeher": "wie der Normalweg",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III-",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Steinerne Rinne unter der Scharte",
+     "lat": 47.567,
+     "lon": 12.3218,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Predigtstuhlscharte",
+     "lat": 47.5677,
+     "lon": 12.323,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen zur Scharte",
+     "von_z": 1990,
+     "bis_z": 2030,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Angermannrinne III",
+     "von_z": 2030,
+     "bis_z": 2116,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216",
+    "https://en.wikipedia.org/wiki/Predigtstuhl_(Kaiser)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "ROUTE_PREDIGTSTUHL_ANGERMANN_GULLY_WEST_SIDE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_PREDIGTSTUHL_ABSTIEG",
+   "name": "Üblicher Abstieg durch den Botzongkamin",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, Abseilen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Steinerne Rinne",
+     "lat": 47.57,
+     "lon": 12.321,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Botzongkessel unter dem Kamin",
+     "lat": 47.5699,
+     "lon": 12.3222,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberster Abseilstand am Botzongkamin",
+     "lat": 47.5693,
+     "lon": 12.3229,
+     "z": 2070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Predigtstuhl",
+     "lat": 47.56885,
+     "lon": 12.3231,
+     "z": 2116,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung aus der Rinne in den Kessel",
+     "von_z": 1880,
+     "bis_z": 1960,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    },
+    {
+     "name": "Botzongkamin, sechs mal 20 m Abseilen",
+     "von_z": 1960,
+     "bis_z": 2070,
+     "baustein": "Kamin",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216",
+     "abseilen": true,
+     "hoehe_m": 120
+    },
+    {
+     "name": "Scharte und kurze Kletterei zum Gipfel",
+     "von_z": 2070,
+     "bis_z": 2116,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/predigtstuhl/780216"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/predigtstuhl/780216",
+    "https://www.summitpost.org/nordkante-iv/780224"
+   ],
+   "offen": "Von unten nach oben beschrieben, beim Abstieg wird abgeseilt",
+   "gesucht": [
+    "thecrag Predigtstuhl Wilder Kaiser Westwand Nordkante Routen Erstbegehung",
+    "Predigtstuhl Wilder Kaiser Erstbesteigung Angermannrinne Nordgipfel Hauptgipfel 1895 Geschichte",
+    "Predigtstuhl Nordwestverschneidung Nordostpfeiler Nordwestrisse Vinzpeter \"Spiel der Narren\" Erstbegehung",
+    "stadler-markus Predigtstuhl Kletterrouten Erstbegeher Westwand Lackner Nordostpfeiler Nordwestrisse",
+    "Predigtstuhl Westwand \"Wo der Hase läuft\" OR \"Spiel der Narren\" OR \"Vinzpeter\" Klettern Wilder Kaiser"
+   ],
+   "vor_1963": null
+  }
+ ]
+}
