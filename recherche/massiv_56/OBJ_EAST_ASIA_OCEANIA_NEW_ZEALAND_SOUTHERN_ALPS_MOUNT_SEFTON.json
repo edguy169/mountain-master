@@ -469,8 +469,8 @@
    "name": "For Whom the Bell Tolls",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1990,
+   "erstbegeher": "Peter Dickson",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Neuseeländisch VII, 14, 4",
@@ -607,14 +607,16 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face/whom-bell-tolls"
    ],
-   "offen": "2000 m, VII,14,4. Verlauf nach climbnz, endet wie The Sun Also Rises am Punkt 3048. Jahr und Begeher fehlen, Höhen und Punkte geschätzt.",
+   "offen": "Januar 1990, 2000 m, VII,14,4. Verlauf nach climbnz, endet wie The Sun Also Rises am Punkt 3048. Höhen und Punkte geschätzt.",
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (For Whom the Bell Tolls)"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_SEFTON_TRIPLE_DIRECT",
@@ -876,8 +878,8 @@
    "name": "The Sun Also Rises",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": null,
+   "jahr": 1990,
+   "erstbegeher": "Peter Dickson",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Neuseeländisch V, 4+",
@@ -968,14 +970,17 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face"
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face/sun-also-rises"
    ],
-   "offen": "Belegt: vom Shelf Gletscher eine Folge von Eisrinnen, getrennt durch steile Firnfelder, direkt zum Punkt 3048. Geschätzt: Zustieg, Teilung in Abschnitte, Höhen und Punkte. Jahr und Begeher fehlen.",
+   "offen": "Januar 1990. Belegt: vom Shelf Gletscher eine Folge von Eisrinnen, getrennt durch steile Firnfelder, direkt zum Punkt 3048. Geschätzt: Zustieg, Teilung in Abschnitte, Höhen und Punkte.",
    "vor_1963": false,
    "gesucht": [
-    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (The Sun Also Rises)"
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-sefton/east-face (The Sun Also Rises)",
+    "Mount Sefton east face \"The Sun Also Rises\" climb ice gullies Shelf Glacier Pt 3048 first ascent"
    ],
-   "endet_unter_gipfel": true
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_MOUNT_SEFTON_HARROW_RAMP",

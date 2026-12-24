@@ -1107,23 +1107,23 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Logan's Run, Wandfuß",
+     "name": "Logan's Run, am Rand der Central Gullies",
      "lat": -43.5918,
      "lon": 170.1305,
      "z": 2540,
      "genau": "geschätzt"
     },
     {
-     "name": "Logan's Run, Wandmitte",
-     "lat": -43.5908,
-     "lon": 170.12993,
-     "z": 2765,
+     "name": "Logan's Run, oben in der Rinne",
+     "lat": -43.5903,
+     "lon": 170.1299,
+     "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Logan's Run, oberer Teil",
+     "name": "Right Buttress, Ende der Kante",
      "lat": -43.5898,
-     "lon": 170.12937,
+     "lon": 170.1296,
      "z": 2990,
      "genau": "geschätzt"
     },
@@ -1137,9 +1137,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Teil",
+     "name": "Obere der zwei senkrechten Rinnen, anhaltend bis WI4 und M5",
      "von_z": 2540,
-     "bis_z": 2765,
+     "bis_z": 2900,
      "baustein": "Rinne",
      "fels": 5,
      "eis": 5,
@@ -1147,56 +1147,58 @@
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
-    },
-    {
-     "name": "Mittlerer Teil",
-     "von_z": 2765,
-     "bis_z": 2990,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 3,
-     "eis": 5,
-     "steil_grad": 76,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face/logans-run"
     },
     {
-     "name": "Oberer Teil",
-     "von_z": 2990,
-     "bis_z": 3216,
-     "baustein": "Felsgrat",
-     "fels": 4,
+     "name": "Kurz vor dem Ende auf die Pfeilerkante queren",
+     "von_z": 2900,
+     "bis_z": 2990,
+     "baustein": "Quergang",
+     "fels": 3,
      "eis": 3,
-     "steil_grad": 70,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face/logans-run"
+    },
+    {
+     "name": "Schluss wie beim Right Buttress",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face/logans-run"
     }
    ],
-   "stufe": "C",
+   "stufe": "A",
    "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face/logans-run",
     "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
     "https://www.montblanclines.com/products/mount-hicks-south-face"
    ],
-   "offen": "Dezember 1983. Belegt: obere der zwei senkrechten Rinnen links vom Right Buttress, steiles Eis bis WI4 und M5. Geschätzt: die Teilung in Abschnitte, Höhen und der Ausstieg.",
+   "offen": "Dezember 1983, V,6+,6+. Verlauf nach climbnz. 1985 wurde die künstliche Hilfe entfernt. Höhen und Punkte geschätzt.",
    "vor_1963": false,
    "gesucht": [
     "Mt Hicks South Face Dingle-Button Right Buttress Logan's Run first ascent climbnz",
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Logan's Run)",
     "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Logan's Run)",
-    "Mount Hicks south face Logan's Run and Curver Original Direct climb report pitches couloir"
+    "Mount Hicks south face Logan's Run and Curver Original Direct climb report pitches couloir",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face/logans-run (Logan's Run)"
    ],
    "jahr_genau": "belegt"
   },
@@ -2057,30 +2059,30 @@
    "frei_bis_1962": null,
    "grad_original": "Neuseeländisch V, 5+, 6-",
    "grad_uiaa": null,
-   "wert_fels": 3,
+   "wert_fels": 4,
    "wert_eis": 5,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "The Curver, Original Direct, Wandfuß",
+     "name": "Curver Direct, links der Steinschlagrinne",
      "lat": -43.5918,
-     "lon": 170.1274,
+     "lon": 170.1272,
      "z": 2540,
      "genau": "geschätzt"
     },
     {
-     "name": "The Curver, Original Direct, Wandmitte",
-     "lat": -43.5908,
-     "lon": 170.12787,
-     "z": 2765,
+     "name": "Curver, Band am Treffpunkt",
+     "lat": -43.5906,
+     "lon": 170.1279,
+     "z": 2760,
      "genau": "geschätzt"
     },
     {
-     "name": "The Curver, Original Direct, oberer Teil",
-     "lat": -43.5898,
-     "lon": 170.12833,
-     "z": 2990,
+     "name": "Curver, Ende der Eisrinnen",
+     "lat": -43.5896,
+     "lon": 170.1284,
+     "z": 2930,
      "genau": "geschätzt"
     },
     {
@@ -2093,65 +2095,67 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Teil",
+     "name": "Rund fünf steile Seillängen bis zum kleinen Band",
      "von_z": 2540,
-     "bis_z": 2765,
-     "baustein": "Rinne",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 72,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
-    },
-    {
-     "name": "Mittlerer Teil",
-     "von_z": 2765,
-     "bis_z": 2990,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 2,
+     "bis_z": 2760,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
      "eis": 5,
-     "steil_grad": 74,
+     "steil_grad": 76,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face"
     },
     {
-     "name": "Oberer Teil",
-     "von_z": 2990,
+     "name": "Ab dem Band wie Neo Classic in Eisrinnen",
+     "von_z": 2760,
+     "bis_z": 2930,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face"
+    },
+    {
+     "name": "Gipfeleisfelder",
+     "von_z": 2930,
      "bis_z": 3216,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 62,
+     "steil_grad": 52,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face"
     }
    ],
-   "stufe": "C",
+   "stufe": "B",
    "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face",
     "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
     "https://www.montblanclines.com/products/mount-hicks-south-face"
    ],
-   "offen": "August 1986. Belegt: rund fünf steile Seillängen bis zu einem kleinen Band, dort in die Nachbarroute. Geschätzt: der ganze Verlauf darüber, Höhen und Punkte.",
+   "offen": "August 1986. Verlauf nach climbnz: links der Steinschlagrinne bis zum Band, dort in die Neo Classic. Höhen und Punkte geschätzt.",
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (The Curver, Original Direct)",
     "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (The Curver, Original Direct)",
-    "Mount Hicks south face Logan's Run and Curver Original Direct climb report pitches couloir"
+    "Mount Hicks south face Logan's Run and Curver Original Direct climb report pitches couloir",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face (The Curver, Original Direct)"
    ],
    "jahr_genau": "belegt"
   },
@@ -2179,10 +2183,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Curver Neo Classic, Ende der Eisrinnen",
-     "lat": -43.59,
+     "name": "Curver, Band am Treffpunkt",
+     "lat": -43.5906,
+     "lon": 170.1279,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Curver, Ende der Eisrinnen",
+     "lat": -43.5896,
      "lon": 170.1284,
-     "z": 2850,
+     "z": 2930,
      "genau": "geschätzt"
     },
     {
@@ -2195,9 +2206,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Rund sechs Seillängen Eisrinnen, vielleicht kombiniert",
+     "name": "Dünner steiler Eisfluss bis zum Band",
      "von_z": 2540,
-     "bis_z": 2850,
+     "bis_z": 2760,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face"
+    },
+    {
+     "name": "Rund sechs Seillängen Eisrinnen, vielleicht kombiniert",
+     "von_z": 2760,
+     "bis_z": 2930,
      "baustein": "Rinne",
      "fels": 3,
      "eis": 5,
@@ -2208,11 +2235,11 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face"
     },
     {
      "name": "Gipfeleisfelder über den Rinnen",
-     "von_z": 2850,
+     "von_z": 2930,
      "bis_z": 3216,
      "baustein": "Firnhang",
      "fels": 0,
@@ -2224,11 +2251,12 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face",
     "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
     "https://www.montblanclines.com/products/mount-hicks-south-face"
    ],
@@ -2236,7 +2264,8 @@
    "vor_1963": false,
    "gesucht": [
     "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (The Curver, Neo Classic)",
-    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (The Curver, Neo Classic)"
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (The Curver, Neo Classic)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-hicks/south-face (The Curver, Neo Classic)"
    ],
    "jahr_genau": "belegt"
   },

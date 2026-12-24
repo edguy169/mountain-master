@@ -20,7 +20,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 17 Ziele, 158 Routen, 139 neu |
 | M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 25 Ziele, 173 Routen, 50 neu |
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 242 Einträge, 138 neue Routen, 197 ohne genauen Verlauf |
-| M16 Ozeanien | `recherche/LISTE_WELT.md` |  | Nacharbeit Neuseeland 24.12.2026: 27 von 34 Routen mit beschriebenem Verlauf, 7 Stufe C, zweite Suche für diese 7 läuft |
+| M16 Ozeanien | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026, Nacharbeit Neuseeland: 30 von 34 Routen mit beschriebenem Verlauf, 4 Stufe C |
 | M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | fertig und geprüft 24.12.2026: 30 Ziele, 277 Routen, 186 neu. Kolumbien dünn, dort gibt es wenig Quellen |
 | M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | frei |
 | M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | frei |
