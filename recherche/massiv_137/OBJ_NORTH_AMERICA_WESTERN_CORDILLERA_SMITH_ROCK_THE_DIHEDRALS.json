@@ -502,7 +502,9 @@
    ],
    "offen": "Erste freie Begehung 1981 durch Alan Watts und Alan Lester. Wer die Route vorher zum ersten Mal kletterte, ist nicht gefunden. Ein anderer Führer nennt 5.11d. Länge und Lage der schwersten Stelle geschätzt.",
    "gesucht": [
-    "Sunshine Dihedral Smith Rock 5.12 two pitches first ascent free description"
+    "Sunshine Dihedral Smith Rock 5.12 two pitches first ascent free description",
+    "Sunshine Dihedral Smith Rock first ascent aid 1960s history before Watts free 1981",
+    "Alan Watts Alan Lester 1981 free Sunshine Dihedral original aid route first climbed by"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -604,11 +606,14 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.mountainproject.com/route/105790283/moonshine-dihedral"
+    "https://www.mountainproject.com/route/105790283/moonshine-dihedral",
+    "https://cascadeclimbers.com/forum/topic/72231-dean-fry"
    ],
    "offen": "Erste freie Begehung November 1972 durch Dean Fry und Jeff Thomas. Erste Begehung davor nicht gefunden. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Moonshine Dihedral Smith Rock 5.9 two pitches first ascent Dean Fry Jeff Thomas 1972 description rappel"
+    "Moonshine Dihedral Smith Rock 5.9 two pitches first ascent Dean Fry Jeff Thomas 1972 description rappel",
+    "Moonshine Dihedral Smith Rock first aid ascent year who climbed it before 1972",
+    "Jeff Thomas Dean Fry 1972 Smith Rock free climbing history Moonshine Dihedral Oregon Rock"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -878,8 +883,11 @@
    "name": "Karate Crack",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "erstbegeher": [],
+   "jahr": 1966,
+   "erstbegeher": [
+    "D. Caldwell",
+    "B. Babcock"
+   ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "5.10a (YDS), 12 m",
@@ -963,14 +971,18 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902"
+    "https://summitpost.org/karate-crack-peapod-cave-cinnamon-toast/372902",
+    "https://cascadeclimbers.com/forum/topic/72231-dean-fry"
    ],
-   "offen": "Jahr und Erstbegeher nicht gefunden. Am Ende klettert man im Kamin ein Stück ab. Höhen und Lage geschätzt.",
+   "offen": "Erste Begehung 1966 durch D. Caldwell und B. Babcock, erste freie 1973 durch Dean Fry und Steve Lyford. Am Ende klettert man im Kamin ein Stück ab. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Karate Crack Smith Rock Dihedrals 5.10a first ascent length description"
+    "Karate Crack Smith Rock Dihedrals 5.10a first ascent length description",
+    "Karate Crack Smith Rock first free ascent who 1970s",
+    "Karate Crack Smith Rock history Oregon Rock Jeff Thomas cover first ascent"
    ],
-   "vor_1963": null,
-   "endet_unter_gipfel": true
+   "vor_1963": false,
+   "endet_unter_gipfel": true,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_THE_DIHEDRALS_CINNAMON_SLAB",
@@ -1068,7 +1080,9 @@
    ],
    "offen": "Laut Mountain Project von Bob Bauman in den 1960er Jahren, das genaue Jahr fehlt. theCrag nennt 37 m statt 24 m. Höhen und Lage geschätzt.",
    "gesucht": [
-    "Cinnamon Slab Smith Rock 5.6 trad two pitches Bauman description"
+    "Cinnamon Slab Smith Rock 5.6 trad two pitches Bauman description",
+    "Bob Bauman first ascent Cinnamon Slab Smith Rock year 1960s",
+    "Smith Rock history 1960s Bauman brothers first ascents Dihedrals Cinnamon Slab Karate Crack"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
@@ -1135,7 +1149,9 @@
    ],
    "offen": "Name und Grad sind belegt. Länge, Verlauf und Lage geschätzt. Jahr und Erstbegeher nicht bekannt.",
    "gesucht": [
-    "Left Slab Crack 5.4 Smith Rock Dihedrals easy trad description descent"
+    "Left Slab Crack 5.4 Smith Rock Dihedrals easy trad description descent",
+    "Left Slab Crack Smith Rock 5.4 length first ascent",
+    "Smith Rock beginner trad Left Slab Crack Night Flight Ginger Snap wall feet anchor"
    ],
    "vor_1963": null,
    "endet_unter_gipfel": true
