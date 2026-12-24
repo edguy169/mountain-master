@@ -173,7 +173,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 32.1 Grigna und Resegone (3 Ziele, 0 Einträge)
 
 - [x] Grigna Settentrionale (2409 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Grigna Settentrionale.json`
-- [ ] Grignetta (2177 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Grignetta.json`
+- [x] Grignetta (2177 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Grignetta.json`
 - [ ] Resegone (1875 m), 0, `recherche/massiv_37/NEU_Grigna und Resegone_Resegone.json`
 
 # Block Klettergärten und USA
