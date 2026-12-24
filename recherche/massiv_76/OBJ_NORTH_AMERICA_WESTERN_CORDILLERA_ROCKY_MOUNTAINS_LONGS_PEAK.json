@@ -1,0 +1,2206 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_LONGS_PEAK",
+ "name": "Longs Peak",
+ "hoehe": 4346,
+ "lat": 40.25495,
+ "lon": -105.61514,
+ "gestein": [
+  {
+   "was": "Ostwand und Diamond",
+   "gestein": "Granit, im Diamond meist fest",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/The_Diamond_(Longs_Peak)"
+  },
+  {
+   "was": "Nord und Westseite",
+   "gestein": "Granit, Blöcke und Platten",
+   "fest": "normal",
+   "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Longs Peak",
+   "lat": 40.25495,
+   "lon": -105.61514,
+   "z": 4346,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/The_Diamond_(Longs_Peak)",
+   "bemerkung": "Höhenraster 4344 m."
+  },
+  {
+   "art": "markant",
+   "name": "Chasm Lake",
+   "lat": 40.2575,
+   "lon": -105.607,
+   "z": 3610,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org:443/kiener-s-route/155570",
+   "bemerkung": "See unter der Ostwand. Lage geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Broadway",
+   "lat": 40.2555,
+   "lon": -105.6133,
+   "z": 4015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak",
+   "bemerkung": "Breites Band unter dem Diamond. Lage geschätzt."
+  },
+  {
+   "art": "lager",
+   "name": "Boulder Field",
+   "lat": 40.2635,
+   "lon": -105.617,
+   "z": 3893,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf",
+   "bemerkung": "Lagerplatz unter dem Keyhole. Lage geschätzt."
+  },
+  {
+   "art": "scharte",
+   "name": "Keyhole",
+   "lat": 40.259,
+   "lon": -105.6183,
+   "z": 4008,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf",
+   "bemerkung": "Lage geschätzt."
+  },
+  {
+   "art": "scharte",
+   "name": "The Loft",
+   "lat": 40.2505,
+   "lon": -105.6115,
+   "z": 4086,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountainproject.com/route/123687501/the-loft-route-aka-clarks-arrow",
+   "bemerkung": "Sattel zum Mount Meeker. Lage geschätzt."
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_LONGS_PEAK_KEYHOLE_ROUTE",
+   "name": "Keyhole Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Boulder Field",
+     "lat": 40.2635,
+     "lon": -105.617,
+     "z": 3893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Keyhole",
+     "lat": 40.259,
+     "lon": -105.6183,
+     "z": 4008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Bänder auf der Westseite",
+     "lat": 40.256,
+     "lon": -105.62,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Trough",
+     "lat": 40.2535,
+     "lon": -105.618,
+     "z": 4174,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Narrows",
+     "lat": 40.2535,
+     "lon": -105.616,
+     "z": 4212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Homestretch",
+     "lat": 40.254,
+     "lon": -105.615,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blöcke zum Keyhole",
+     "von_z": 3893,
+     "bis_z": 4008,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Bänder auf der Westseite",
+     "von_z": 4008,
+     "bis_z": 4085,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Trough",
+     "von_z": 4085,
+     "bis_z": 4174,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Narrows",
+     "von_z": 4174,
+     "bis_z": 4212,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Homestretch, glatte Platten",
+     "von_z": 4212,
+     "bis_z": 4346,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf",
+    "https://www.alpineinstitute.com/programs/longs-peak-hiking-climbing/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Leichtester Weg im Sommer. Wer ihn zuerst ging, ist nicht belegt.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE",
+   "name": "North Face / Cables Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, etwa 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Boulder Field",
+     "lat": 40.2635,
+     "lon": -105.617,
+     "z": 3893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 40.258,
+     "lon": -105.616,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stelle mit den alten Seilen",
+     "lat": 40.2565,
+     "lon": -105.616,
+     "z": 4215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blöcke zur Nordwand",
+     "von_z": 3893,
+     "bis_z": 4082,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cables-route-north-face/156530"
+    },
+    {
+     "name": "Kurze Felsstufe",
+     "von_z": 4082,
+     "bis_z": 4215,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cables-route-north-face/156530"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4215,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cables-route-north-face/156530"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/cables-route-north-face/156530"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Das Drahtseil hing seit 1925 und ist heute entfernt. Jahr der ersten Begehung unsicher.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LONGS_PEAK_KIENER_S_ROUTE",
+   "name": "Kiener's Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1925,
+   "erstbegeher": [
+    "Walter Kiener",
+    "Agnes Vaille"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "II 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": 2,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mills Glacier",
+     "lat": 40.2558,
+     "lon": -105.6116,
+     "z": 3784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lamb's Slide, Ausstieg nach Broadway",
+     "lat": 40.2545,
+     "lon": -105.612,
+     "z": 4099,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broadway unter der Notch Couloir",
+     "lat": 40.2547,
+     "lon": -105.613,
+     "z": 4134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil links neben dem Diamond",
+     "lat": 40.2547,
+     "lon": -105.6142,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lamb's Slide, Eisrinne",
+     "von_z": 3784,
+     "bis_z": 4099,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org:443/kiener-s-route/155570"
+    },
+    {
+     "name": "Band Broadway",
+     "von_z": 4099,
+     "bis_z": 4134,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org:443/kiener-s-route/155570"
+    },
+    {
+     "name": "Kamine und Risse",
+     "von_z": 4134,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org:443/kiener-s-route/155570"
+    },
+    {
+     "name": "Ausstieg und Gipfelgrat",
+     "von_z": 4250,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org:443/kiener-s-route/155570"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org:443/kiener-s-route/155570",
+    "https://www.mountainproject.com/route/105756793"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste Begehung im Januar 1925 im Winter.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LONGS_PEAK_LOFT_ROUTE",
+   "name": "Loft Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3 bis 4",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Chasm Lake",
+     "lat": 40.2575,
+     "lon": -105.607,
+     "z": 3610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Loft",
+     "lat": 40.2505,
+     "lon": -105.6115,
+     "z": 4086,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Homestretch",
+     "lat": 40.254,
+     "lon": -105.615,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zur Rampe",
+     "von_z": 3610,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/123687501/the-loft-route-aka-clarks-arrow"
+    },
+    {
+     "name": "Rampe in den Loft",
+     "von_z": 3850,
+     "bis_z": 4086,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/123687501/the-loft-route-aka-clarks-arrow"
+    },
+    {
+     "name": "Quergang durch die Keplinger Couloir",
+     "von_z": 4086,
+     "bis_z": 4285,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/123687501/the-loft-route-aka-clarks-arrow"
+    },
+    {
+     "name": "Homestretch",
+     "von_z": 4285,
+     "bis_z": 4346,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/123687501/the-loft-route-aka-clarks-arrow"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/123687501/the-loft-route-aka-clarks-arrow",
+    "https://www.alpineinstitute.com/programs/longs-peak-hiking-climbing/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Vom Loft geht es zuerst ein Stück hinunter in die Keplinger Couloir und dann wieder hinauf.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_LONGS_PEAK_DIAMOND_CASUAL_ROUTE",
+   "name": "Diamond – Casual Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": [
+    "Duncan Ferguson",
+    "Chris Reveley"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.10a",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Broadway am Fuß des Diamond",
+     "lat": 40.2555,
+     "lon": -105.6133,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "D1 Pfeiler",
+     "lat": 40.2553,
+     "lon": -105.61332,
+     "z": 4090,
+     "genau": "belegt"
+    },
+    {
+     "name": "Wandmitte am Band der Yellow Wall",
+     "lat": 40.2552,
+     "lon": -105.61335,
+     "z": 4140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Table Ledge",
+     "lat": 40.255,
+     "lon": -105.6139,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler",
+     "von_z": 4015,
+     "bis_z": 4090,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Casual_Route"
+    },
+    {
+     "name": "Schräger Quergang und Risse",
+     "von_z": 4090,
+     "bis_z": 4160,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Casual_Route"
+    },
+    {
+     "name": "Enge Verschneidung zum Table Ledge",
+     "von_z": 4160,
+     "bis_z": 4220,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Casual_Route"
+    },
+    {
+     "name": "Ausstieg über den oberen Grat",
+     "von_z": 4220,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Casual_Route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Casual_Route",
+    "https://publications.americanalpineclub.org/articles/13201217399.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Sieben Seillängen. 1978 von Charlie Fowler allein ohne Seil begangen.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LONGS_PEAK_D1_DIAMOND_FIRST_ASCENT_ROUTE",
+   "name": "D1 – Diamond First-Ascent Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Dave Rearick",
+    "Bob Kamps"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "V, mit Hilfsmitteln, frei 5.12a",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Broadway am Fuß des Diamond",
+     "lat": 40.2555,
+     "lon": -105.6133,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Dach und Grasplatte",
+     "lat": 40.2554,
+     "lon": -105.61345,
+     "z": 4075,
+     "genau": "belegt"
+    },
+    {
+     "name": "Die Rampe über der Wasserwand",
+     "lat": 40.25525,
+     "lon": -105.61365,
+     "z": 4150,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kamin unter dem Ausstieg",
+     "lat": 40.25505,
+     "lon": -105.6139,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler und erstes Dach",
+     "von_z": 4015,
+     "bis_z": 4075,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak"
+    },
+    {
+     "name": "Wasserwand",
+     "von_z": 4075,
+     "bis_z": 4150,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak"
+    },
+    {
+     "name": "Rampe und Höhle",
+     "von_z": 4150,
+     "bis_z": 4220,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak"
+    },
+    {
+     "name": "Gipfelgelände",
+     "von_z": 4220,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak",
+    "https://en.wikipedia.org/wiki/The_Diamond_(Longs_Peak)"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Drei Tage mit Hilfsmitteln und zum Teil fixierten Seilen. Frei erst viel später, heute 5.12a.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LONGS_PEAK_THE_DIAMOND_YELLOW_WALL",
+   "name": "The Diamond – Yellow Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": [
+    "Layton Kor",
+    "Charles Roskosz"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V 5.8 A4",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Broadway am Fuß des Diamond",
+     "lat": 40.2555,
+     "lon": -105.6133,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissreihe in der gelben Wand",
+     "lat": 40.2551,
+     "lon": -105.61308,
+     "z": 4095,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter der Black Dagger",
+     "lat": 40.255,
+     "lon": -105.61365,
+     "z": 4165,
+     "genau": "belegt"
+    },
+    {
+     "name": "Table Ledge",
+     "lat": 40.2549,
+     "lon": -105.6139,
+     "z": 4235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 4015,
+     "bis_z": 4095,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/111956527"
+    },
+    {
+     "name": "Ausgesetzter Quergang",
+     "von_z": 4095,
+     "bis_z": 4165,
+     "baustein": "Quergang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/111956527"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 4165,
+     "bis_z": 4235,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/111956527"
+    },
+    {
+     "name": "Gipfelgelände",
+     "von_z": 4235,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/111956527"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/111956527",
+    "https://publications.americanalpineclub.org/articles/13201217399.pdf",
+    "https://www.mountainproject.com/route/105748493"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Zweite Route durch den Diamond. 1978 erstmals frei.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LONGS_KEPLINGER_COULOIR",
+   "name": "Keplinger's Couloir",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1868,
+   "erstbegeher": [
+    "John Wesley Powell",
+    "L. W. Keplinger"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Rinne im Süden",
+     "lat": 40.2485,
+     "lon": -105.617,
+     "z": 3739,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 40.2515,
+     "lon": -105.615,
+     "z": 4031,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rinne bei den Narrows",
+     "lat": 40.2535,
+     "lon": -105.616,
+     "z": 4212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Homestretch",
+     "lat": 40.254,
+     "lon": -105.615,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lange Rinne",
+     "von_z": 3739,
+     "bis_z": 4212,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/keplinger-s-couloir/164202"
+    },
+    {
+     "name": "Querung zum Homestretch",
+     "von_z": 4212,
+     "bis_z": 4285,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/keplinger-s-couloir/164202"
+    },
+    {
+     "name": "Homestretch",
+     "von_z": 4285,
+     "bis_z": 4346,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/keplinger-s-couloir/164202"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/keplinger-s-couloir/164202",
+    "https://www.alpineinstitute.com/programs/longs-peak-hiking-climbing/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Weg der Erstbesteiger am 23. August 1868.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LONGS_D7",
+   "name": "D7",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": [
+    "Larry Dalke",
+    "Wayne Goss",
+    "George Hurley"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.11c",
+   "grad_uiaa": "VIII",
+   "wert_fels": 9,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Broadway am Fuß des Diamond",
+     "lat": 40.2555,
+     "lon": -105.6133,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite große Verschneidung",
+     "lat": 40.25555,
+     "lon": -105.6135,
+     "z": 4085,
+     "genau": "belegt"
+    },
+    {
+     "name": "Crossover Ledge",
+     "lat": 40.2553,
+     "lon": -105.6137,
+     "z": 4160,
+     "genau": "belegt"
+    },
+    {
+     "name": "Table Ledge",
+     "lat": 40.2551,
+     "lon": -105.6139,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungen",
+     "von_z": 4015,
+     "bis_z": 4085,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105749662"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "von_z": 4085,
+     "bis_z": 4160,
+     "baustein": "Riss",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105749662"
+    },
+    {
+     "name": "Obere Risse",
+     "von_z": 4160,
+     "bis_z": 4230,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105749662"
+    },
+    {
+     "name": "Gipfelgelände",
+     "von_z": 4230,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105749662"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105749662",
+    "https://publications.americanalpineclub.org/articles/13201217399.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Erste Begehung mit Hilfsmitteln (5.6 A2), 1977 frei von John Bachar.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LONGS_PERVERTICAL_SANCTUARY",
+   "name": "Pervertical Sanctuary",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": [
+    "Ron Olevsky",
+    "Bob Dodds"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.11a",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Broadway am Fuß des Diamond",
+     "lat": 40.2555,
+     "lon": -105.6133,
+     "z": 4015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitten Flake",
+     "lat": 40.255,
+     "lon": -105.61298,
+     "z": 4075,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rechte Seite des Obelisk",
+     "lat": 40.2548,
+     "lon": -105.61345,
+     "z": 4150,
+     "genau": "belegt"
+    },
+    {
+     "name": "Table Ledge",
+     "lat": 40.2546,
+     "lon": -105.61385,
+     "z": 4225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lose Länge am Mitten und Riss darüber",
+     "von_z": 4015,
+     "bis_z": 4075,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748939"
+    },
+    {
+     "name": "Verschneidung und Handriss",
+     "von_z": 4075,
+     "bis_z": 4150,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748939"
+    },
+    {
+     "name": "Breiter Riss und Ausstieg",
+     "von_z": 4150,
+     "bis_z": 4225,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748939"
+    },
+    {
+     "name": "Gipfelgelände",
+     "von_z": 4225,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105748939"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105748939"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. 1975 erstmals frei.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LONGS_STETTNERS_LEDGES",
+   "name": "Stettner's Ledges",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "erstbegeher": [
+    "Joe Stettner",
+    "Paul Stettner"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III 5.8",
+   "grad_uiaa": "VI",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mills Glacier unter der unteren Ostwand",
+     "lat": 40.2556,
+     "lon": -105.6118,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lunch Ledge",
+     "lat": 40.25545,
+     "lon": -105.6125,
+     "z": 3910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broadway",
+     "lat": 40.25545,
+     "lon": -105.613,
+     "z": 4008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil links neben dem Diamond",
+     "lat": 40.2547,
+     "lon": -105.6142,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lose Risse und Schuppen",
+     "von_z": 3800,
+     "bis_z": 3870,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105762720/stettners-ledges"
+    },
+    {
+     "name": "Hakenreihe zum Lunch Ledge",
+     "von_z": 3870,
+     "bis_z": 3910,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105762720/stettners-ledges"
+    },
+    {
+     "name": "Steile Verschneidungen nach Broadway",
+     "von_z": 3910,
+     "bis_z": 4008,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105762720/stettners-ledges"
+    },
+    {
+     "name": "Band und oberer Teil der Kiener's Route",
+     "von_z": 4008,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105762720/stettners-ledges"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4250,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105762720/stettners-ledges"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105762720/stettners-ledges",
+    "https://thepeakmind.com/2010/02/03/stettners/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Über Broadway hinaus weiter auf dem oberen Teil der Kiener's Route, wie die Erstbegeher.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LONGS_ALEXANDERS_CHIMNEY",
+   "name": "Alexander's Chimney",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1922,
+   "erstbegeher": [
+    "J. W. Alexander"
+   ],
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "III 5.5",
+   "grad_uiaa": "IV+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß von Lamb's Slide",
+     "lat": 40.2555,
+     "lon": -105.6115,
+     "z": 3784,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Klemmblock",
+     "lat": 40.2552,
+     "lon": -105.6122,
+     "z": 3920,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gelbe Schüssel",
+     "lat": 40.255,
+     "lon": -105.6127,
+     "z": 4050,
+     "genau": "belegt"
+    },
+    {
+     "name": "Broadway bei der Notch Couloir",
+     "lat": 40.2547,
+     "lon": -105.613,
+     "z": 4134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil links neben dem Diamond",
+     "lat": 40.2547,
+     "lon": -105.6142,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nasse Kamine",
+     "von_z": 3784,
+     "bis_z": 3920,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105757282/alexanders-chimney"
+    },
+    {
+     "name": "Bandquerung",
+     "von_z": 3920,
+     "bis_z": 3970,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105757282/alexanders-chimney"
+    },
+    {
+     "name": "Verschneidungen und gelbe Schüssel",
+     "von_z": 3970,
+     "bis_z": 4134,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105757282/alexanders-chimney"
+    },
+    {
+     "name": "Oberer Teil der Kiener's Route",
+     "von_z": 4134,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105757282/alexanders-chimney"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4250,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105757282/alexanders-chimney"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/105757282/alexanders-chimney",
+    "https://americanalpineclub.org/publications/aaj/seventy-years-of-climbing-on-longs-peak/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr 1922 nach den Angaben beider Seiten geschlossen, nicht sicher.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_LONGS_DIAGONAL",
+   "name": "The Diagonal",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1959,
+   "erstbegeher": [
+    "Ray Northcutt",
+    "Layton Kor"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V 5.9 A3",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mills Glacier unter der unteren Ostwand",
+     "lat": 40.2556,
+     "lon": -105.6118,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Diagonale",
+     "lat": 40.25548,
+     "lon": -105.61202,
+     "z": 3840,
+     "genau": "belegt"
+    },
+    {
+     "name": "Überhänge in der Wandmitte",
+     "lat": 40.25555,
+     "lon": -105.61262,
+     "z": 3930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Broadway",
+     "lat": 40.2555,
+     "lon": -105.6131,
+     "z": 4008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil links neben dem Diamond",
+     "lat": 40.2547,
+     "lon": -105.6142,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg am Wandfuß",
+     "von_z": 3800,
+     "bis_z": 3840,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/"
+    },
+    {
+     "name": "Schräge Linie durch die Wand",
+     "von_z": 3840,
+     "bis_z": 3930,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/"
+    },
+    {
+     "name": "Waagrechte Überhänge",
+     "von_z": 3930,
+     "bis_z": 3970,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/"
+    },
+    {
+     "name": "Ausstieg nach Broadway",
+     "von_z": 3970,
+     "bis_z": 4008,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/"
+    },
+    {
+     "name": "Band und oberer Teil der Kiener's Route",
+     "von_z": 4008,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4250,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-colorado-the-diagonal-east-face-of-longs-peak/",
+    "https://publications.americanalpineclub.org/articles/12196129700/The-First-Ascent-of-the-Diamond-East-Face-of-Longs-Peak",
+    "https://Www.wikipedia.org/wiki/Layton_Kor"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Weg über Broadway zum Gipfel ist ergänzt.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LONGS_PEAK_LEICHTESTER_WEG",
+   "name": "Keyhole Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Boulder Field",
+     "lat": 40.2635,
+     "lon": -105.617,
+     "z": 3893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Keyhole",
+     "lat": 40.259,
+     "lon": -105.6183,
+     "z": 4008,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmale Bänder auf der Westseite",
+     "lat": 40.256,
+     "lon": -105.62,
+     "z": 4085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Trough",
+     "lat": 40.2535,
+     "lon": -105.618,
+     "z": 4174,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Narrows",
+     "lat": 40.2535,
+     "lon": -105.616,
+     "z": 4212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Homestretch",
+     "lat": 40.254,
+     "lon": -105.615,
+     "z": 4285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blöcke zum Keyhole",
+     "von_z": 3893,
+     "bis_z": 4008,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Bänder auf der Westseite",
+     "von_z": 4008,
+     "bis_z": 4085,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Trough",
+     "von_z": 4085,
+     "bis_z": 4174,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Narrows",
+     "von_z": 4174,
+     "bis_z": 4212,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    },
+    {
+     "name": "Homestretch, glatte Platten",
+     "von_z": 4212,
+     "bis_z": 4346,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://nps.gov:443/romo/planyourvisit/upload/Longs-Peak-Keyhole-Route-Guide-2017-digital.pdf",
+    "https://www.alpineinstitute.com/programs/longs-peak-hiking-climbing/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie die Keyhole Route.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_LONGS_PEAK_KEYHOLE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LONGS_PEAK_ABSTIEG",
+   "name": "Abstieg über die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, etwa 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Boulder Field",
+     "lat": 40.2635,
+     "lon": -105.617,
+     "z": 3893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 40.258,
+     "lon": -105.616,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stelle mit den alten Seilen",
+     "lat": 40.2565,
+     "lon": -105.616,
+     "z": 4215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Longs Peak",
+     "lat": 40.25495,
+     "lon": -105.61514,
+     "z": 4346,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blöcke zur Nordwand",
+     "von_z": 3893,
+     "bis_z": 4082,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cables-route-north-face/156530"
+    },
+    {
+     "name": "Kurze Felsstufe",
+     "von_z": 4082,
+     "bis_z": 4215,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cables-route-north-face/156530"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4215,
+     "bis_z": 4346,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cables-route-north-face/156530"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/cables-route-north-face/156530",
+    "https://publications.americanalpineclub.org/articles/13201217399.pdf"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Nach den Wandrouten wird meist abgeseilt oder über die Nordwand abgestiegen. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Longs Peak Diamond routes first ascents list Casual Route D1 D7 Yellow Wall Keyhole history",
+    "Longs Peak Stettner's Ledges 1927 Alexander's Chimney Kiener's Route Cables Route first ascent history",
+    "Diamond Longs Peak Yellow Wall first ascent 1962 Kor Goss; D7 1966; Black Dagger; Pervertical Sanctuary first ascent",
+    "Longs Peak Keyhole Route Loft Route Keplinger Couloir description Trough Narrows Homestretch elevation",
+    "Kiener's Route Longs Peak description Lamb's Slide Broadway Notch Couloir Vaille Kiener 1925"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_LONGS_PEAK_NORTH_FACE_CABLES_ROUTE"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nicht eingetragen: die übrigen Diamond Routen (Forrest Finish, Black Dagger, Obelisk, Curving Vine, Ariana und schwerere), weil Verlauf oder Erstbegehung nicht zu lesen war. Auch die Notch Couloir und die Keyhole Ridge fehlen."
+}
