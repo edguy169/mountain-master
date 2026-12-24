@@ -235,7 +235,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 
 | | Karte | Ziele | km² | Höhen |
 |---|---|---|---|---|
-| [ ] | 64.1 Pyrenäen, Pic du Midi d'Ossau | 6 | 643 | IGN Frankreich 1 bis 5 m |
+| [x] | 64.1 Pyrenäen, Pic du Midi d'Ossau | 6 | 643 | IGN Frankreich 1 bis 5 m |
 | [ ] | 65.1 Pyrenäen, Aneto | 3 | 317 | IGN Frankreich 1 bis 5 m |
 | [x] | 66.1 Pyrenäen, Mallos de Riglos | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [ ] | 67.1 Katalonische Berge, Pedraforca | 1 | 113 | Copernicus 30 m |
