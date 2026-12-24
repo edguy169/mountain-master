@@ -1,0 +1,960 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_OLYMPUS_MASSIF_MOUNT_OLYMPUS_MYTIKAS",
+ "name": "Olymp (Mytikas)",
+ "hoehe": 2918,
+ "lat": 40.0855,
+ "lon": 22.3586,
+ "gestein": [
+  {
+   "was": "Gipfelbereich",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://index.anevenontas.gr/en/routes/climbing/taxidi-sto-chrono-stefani-west-face/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Spilios Agapitos",
+   "lat": 40.0827,
+   "lon": 22.376,
+   "z": 2060,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+  },
+  {
+   "art": "huette",
+   "name": "Christakis-Hütte",
+   "lat": 40.076,
+   "lon": 22.345,
+   "z": 2450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://moneyandlife.gr/sto-skolio-kai-sti-skala-koryfes-tou-olympou"
+  },
+  {
+   "art": "markant",
+   "name": "Skala",
+   "lat": 40.0815,
+   "lon": 22.3575,
+   "z": 2866,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mytikas",
+   "lat": 40.0855,
+   "lon": 22.3586,
+   "z": 2918,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Christos_Kakkalos"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_PRIONIA_SPILIOS_AGAPITOS_SKALA_KAKOSKALA",
+   "name": "Prionia, Agapitos-Hütte, Skala und Kakoskala",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Prionia",
+     "lat": 40.0815,
+     "lon": 22.4042,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutzhütte Spilios Agapitos (2060 m)",
+     "lat": 40.0827,
+     "lon": 22.376,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skala",
+     "lat": 40.0815,
+     "lon": 22.3575,
+     "z": 2866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kakoskala-Scharte (tiefster Punkt)",
+     "lat": 40.0836,
+     "lon": 22.3582,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zur Hütte",
+     "von_z": 1100,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Pfad zur Skala",
+     "von_z": 2060,
+     "bis_z": 2866,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Von der Skala hinab",
+     "von_z": 2866,
+     "bis_z": 2820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://mountainsofgreece.wp.st-andrews.ac.uk/2025/10/04/olympus-mytikas/"
+    },
+    {
+     "name": "Kakoskala: Platten, Bänder und Zacken",
+     "von_z": 2820,
+     "bis_z": 2918,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://virtualmountains.co.uk/esc/Greece/GR_Info.html",
+    "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php",
+    "https://mountainsofgreece.wp.st-andrews.ac.uk/2025/10/04/olympus-mytikas/"
+   ],
+   "offen": "Von der Skala geht es zuerst runter. Die Erstbesteigung 1913 lief nicht über diesen Weg, das Jahr aus der alten Liste ist für ihn nicht belegt.",
+   "gesucht": [
+    "Seite geöffnet https://virtualmountains.co.uk/esc/Greece/GR_Info.html (Wege)",
+    "Seite geöffnet https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php (Kakoskala)",
+    "Mount Olympus Mytikas routes Louki couloir Kakoskala first ascent 1913 Kakalos; climbing routes Mytikas west face Stefani first ascent",
+    "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική",
+    "Mytikas west face rock climbing route first ascent Michailidis OR Comici 1934 Mytika; Στεφάνι Μύτικας τραβέρσα"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_LOUKI_COULOIR",
+   "name": "Louki-Rinne (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Christos Kakalos mit Frédéric Boissonnas und Daniel Baud-Bovy, 2. August",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2 bis 3 alpin",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schutzhütte Spilios Agapitos (2060 m)",
+     "lat": 40.0827,
+     "lon": 22.376,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zonaria-Weg",
+     "lat": 40.0852,
+     "lon": 22.3625,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Louki",
+     "lat": 40.0856,
+     "lon": 22.3605,
+     "z": 2768,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad nach Zonaria",
+     "von_z": 2060,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    },
+    {
+     "name": "Geröll zum Rinnenfuß",
+     "von_z": 2650,
+     "bis_z": 2768,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    },
+    {
+     "name": "Louki-Rinne, etwa 150 m mit vier Stufen",
+     "von_z": 2768,
+     "bis_z": 2918,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php",
+    "https://greekreporter.com/2023/08/02/day-olympus-mountain-conquered/",
+    "https://en.wikipedia.com/wiki/Christos_Kakkalos"
+   ],
+   "offen": "1913 kam die Gruppe von Zonaria über einen schmalen Grat und eine senkrechte Rinne. Dass es das heutige Louki ist, folgt aus dem Bericht. Lage geschätzt. Das Jahr 1930 der alten Liste ist falsch.",
+   "gesucht": [
+    "Seite geöffnet https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php (Louki)",
+    "Seite geöffnet https://greekreporter.com/2023/08/02/day-olympus-mountain-conquered/ (1913)",
+    "Mount Olympus Mytikas routes Louki couloir Kakoskala first ascent 1913 Kakalos; climbing routes Mytikas west face Stefani first ascent",
+    "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_SKALAMYTIKAS_RIDGE_TRAVERSE",
+   "name": "Gratüberschreitung von Westen: Skala und Mytikas",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Christakis-Hütte (Megali Gourna, 2450 m)",
+     "lat": 40.076,
+     "lon": 22.345,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skolio-Sattel",
+     "lat": 40.0815,
+     "lon": 22.352,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skala",
+     "lat": 40.0815,
+     "lon": 22.3575,
+     "z": 2866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kakoskala-Scharte (tiefster Punkt)",
+     "lat": 40.0836,
+     "lon": 22.3582,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weideland und Pfad",
+     "von_z": 2450,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://moneyandlife.gr/sto-skolio-kai-sti-skala-koryfes-tou-olympou"
+    },
+    {
+     "name": "Kamm zur Skala",
+     "von_z": 2780,
+     "bis_z": 2866,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://moneyandlife.gr/sto-skolio-kai-sti-skala-koryfes-tou-olympou"
+    },
+    {
+     "name": "Hinab in die Scharte",
+     "von_z": 2866,
+     "bis_z": 2820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainsofgreece.wp.st-andrews.ac.uk/2025/10/04/olympus-mytikas/"
+    },
+    {
+     "name": "Ausgesetzter Grat zum Mytikas",
+     "von_z": 2820,
+     "bis_z": 2918,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://mountainsofgreece.wp.st-andrews.ac.uk/2025/10/04/olympus-mytikas/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://moneyandlife.gr/sto-skolio-kai-sti-skala-koryfes-tou-olympou",
+    "https://mountainsofgreece.wp.st-andrews.ac.uk/2025/10/04/olympus-mytikas/"
+   ],
+   "offen": "Kürzester Weg von Westen. Aus der Scharte geht es zuvor runter. Jahr 1913 nicht belegt. Lage geschätzt.",
+   "gesucht": [
+    "Mount Olympus Mytikas routes Louki couloir Kakoskala first ascent 1913 Kakalos; climbing routes Mytikas west face Stefani first ascent",
+    "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική",
+    "Mytikas west face rock climbing route first ascent Michailidis OR Comici 1934 Mytika; Στεφάνι Μύτικας τραβέρσα"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_MYTIKASSTEFANI_TRAVERSE",
+   "name": "Überschreitung Stefani und Mytikas",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, teils IV",
+   "grad_uiaa": "IV (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kakalos-Hütte auf dem Musenplateau",
+     "lat": 40.0915,
+     "lon": 22.3625,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hoher Kamm Stefani (2909 m)",
+     "lat": 40.0878,
+     "lon": 22.358,
+     "z": 2909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Stefani und Mytikas",
+     "lat": 40.0866,
+     "lon": 22.3585,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgesetzter Fels auf den Stefani",
+     "von_z": 2650,
+     "bis_z": 2909,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 2909,
+     "bis_z": 2760,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Aus der Scharte auf den Mytikas",
+     "von_z": 2760,
+     "bis_z": 2918,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://virtualmountains.co.uk/esc/Greece/GR_Info.html",
+    "https://www.ukhillwalking.com/logbook/hill.php?id=18282"
+   ],
+   "offen": "Als Überschreitung nirgends beschrieben, nur die Scharte zwischen beiden. Vom Stefani geht es runter. Linie ganz geschätzt.",
+   "gesucht": [
+    "Mount Olympus Mytikas routes Louki couloir Kakoskala first ascent 1913 Kakalos; climbing routes Mytikas west face Stefani first ascent",
+    "Όλυμπος Μύτικας αναρριχητικές διαδρομές Λούκι Κακόσκαλα Στεφάνι πρώτη ανάβαση ορθοπλαγιά 1930s Comici Μύτικα δυτική",
+    "Mytikas west face rock climbing route first ascent Michailidis OR Comici 1934 Mytika; Στεφάνι Μύτικας τραβέρσα"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MYTIKAS_PETROSTROUGA_MUSES_LOUKI",
+   "name": "Von Gortsia über Petrostrouga und das Musenplateau",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1913,
+   "erstbegeher": "Zustieg der Gruppe Kakalos am ersten Anlauf, heute üblich",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "2 bis 3 alpin",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Gortsia",
+     "lat": 40.099,
+     "lon": 22.408,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Petrostrouga",
+     "lat": 40.1025,
+     "lon": 22.39,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Musenplateau",
+     "lat": 40.0915,
+     "lon": 22.3625,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zonaria unter dem Stefani",
+     "lat": 40.0872,
+     "lon": 22.362,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Louki",
+     "lat": 40.0856,
+     "lon": 22.3605,
+     "z": 2768,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alter Weg durch den Wald",
+     "von_z": 1100,
+     "bis_z": 1900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greekreporter.com/2023/08/02/day-olympus-mountain-conquered/"
+    },
+    {
+     "name": "Über den Skourta-Kamm",
+     "von_z": 1900,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://greekreporter.com/2023/08/02/day-olympus-mountain-conquered/"
+    },
+    {
+     "name": "Zonaria-Querung",
+     "von_z": 2650,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Zum Rinnenfuß",
+     "von_z": 2700,
+     "bis_z": 2768,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    },
+    {
+     "name": "Louki-Rinne",
+     "von_z": 2768,
+     "bis_z": 2918,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://greekreporter.com/2023/08/02/day-olympus-mountain-conquered/",
+    "https://virtualmountains.co.uk/esc/Greece/GR_Info.html",
+    "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+   ],
+   "offen": "1913 wurde erst beim zweiten Anlauf von anderer Seite der Gipfel erreicht. Lage geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://greekreporter.com/2023/08/02/day-olympus-mountain-conquered/ (Anmarsch 1913)",
+    "Seite geöffnet https://virtualmountains.co.uk/esc/Greece/GR_Info.html (Gortsia)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MYTIKAS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: über Skala und Kakoskala",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Üblicher Weg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Prionia",
+     "lat": 40.0815,
+     "lon": 22.4042,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutzhütte Spilios Agapitos (2060 m)",
+     "lat": 40.0827,
+     "lon": 22.376,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skala",
+     "lat": 40.0815,
+     "lon": 22.3575,
+     "z": 2866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kakoskala-Scharte (tiefster Punkt)",
+     "lat": 40.0836,
+     "lon": 22.3582,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg zur Hütte",
+     "von_z": 1100,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Pfad zur Skala",
+     "von_z": 2060,
+     "bis_z": 2866,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Von der Skala hinab",
+     "von_z": 2866,
+     "bis_z": 2820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://mountainsofgreece.wp.st-andrews.ac.uk/2025/10/04/olympus-mytikas/"
+    },
+    {
+     "name": "Kakoskala: Platten, Bänder und Zacken",
+     "von_z": 2820,
+     "bis_z": 2918,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://virtualmountains.co.uk/esc/Greece/GR_Info.html",
+    "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+   ],
+   "offen": "Von der Skala geht es kurz runter.",
+   "gesucht": [
+    "Seite geöffnet https://virtualmountains.co.uk/esc/Greece/GR_Info.html (üblicher Weg)"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_MOUNT_OLYMPUS_MYTIKAS_PRIONIA_SPILIOS_AGAPITOS_SKALA_KAKOSKALA"
+  },
+  {
+   "id": "MM_NEU_MYTIKAS_ABSTIEG",
+   "name": "Abstieg über Kakoskala, Skala und Agapitos-Hütte",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Üblicher Rückweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kein Grad veröffentlicht",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Prionia",
+     "lat": 40.0815,
+     "lon": 22.4042,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutzhütte Spilios Agapitos (2060 m)",
+     "lat": 40.0827,
+     "lon": 22.376,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Skala",
+     "lat": 40.0815,
+     "lon": 22.3575,
+     "z": 2866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kakoskala-Scharte (tiefster Punkt)",
+     "lat": 40.0836,
+     "lon": 22.3582,
+     "z": 2820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mytikas",
+     "lat": 40.0855,
+     "lon": 22.3586,
+     "z": 2918,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte nach Prionia",
+     "von_z": 1100,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://virtualmountains.co.uk/esc/Greece/GR_Info.html"
+    },
+    {
+     "name": "Von der Skala zur Hütte",
+     "von_z": 2060,
+     "bis_z": 2866,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    },
+    {
+     "name": "Gegenanstieg zur Skala",
+     "von_z": 2866,
+     "bis_z": 2820,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    },
+    {
+     "name": "Kakoskala abklettern",
+     "von_z": 2820,
+     "bis_z": 2918,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php"
+   ],
+   "offen": "Abschnitte in Aufstiegsrichtung, auf dem Hinweg geht es von der Skala runter.",
+   "gesucht": [
+    "Seite geöffnet https://www.topoguide.gr/mountains/macedonia/advs_olymbos/routes/olymbos_Agapitos_Zonaria_Louki_Kakoskala_en.php (Abstieg)"
+   ],
+   "vor_1963": null
+  }
+ ]
+}

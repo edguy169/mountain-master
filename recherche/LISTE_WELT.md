@@ -1237,7 +1237,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 264.1 Olympus Massif (1 Ziele, 4 Einträge)
 
-- [ ] Mount Olympus (Mytikas) (2918 m), 4, `recherche/massiv_212/OBJ_EUROPE_OUTSIDE_ALPS_OLYMPUS_MASSIF_MOUNT_OLYMPUS_MYTIKAS.json`
+- [x] Mount Olympus (Mytikas) (2918 m), 4, `recherche/massiv_212/OBJ_EUROPE_OUTSIDE_ALPS_OLYMPUS_MASSIF_MOUNT_OLYMPUS_MYTIKAS.json`
 
 ### Stück 258.1 Pirin (2 Ziele, 5 Einträge)
 
