@@ -78,6 +78,8 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Blüemlisalp (3.3) und Gran Paradiso (30.1) angenommen (24.12.2026).** `FERTIG` beim Betreuer bei beiden ja. Bilder und Bericht kommen mit den Écrins.
 
+**G3 fertig (24.12.2026).** Blüemlisalp (3.3, 25 Routen), Gran Paradiso (30.1, 14 Routen) und Écrins (27.1, 79 Routen), bei allen drei Karten beide Prüfungen ja, alle im Kartenprojekt. Der Rand der Blüemlisalp passt genau an die Eiger-Karte, dort sind nur `rand.bin` und `rand.json` nachgetragen. Blüemlisalp und Gran Paradiso liegen seit der Annahme in Version 2 oben (Namen der Nebengipfel, am Gran Paradiso auch Steinschlag und Eisschlag). Fünf Fragen mit Vorschlag in `verfahren/berichte/G3.md`, Bauprogramm `verfahren/landschaft/g3/`, Bilder `beispielbilder/g3/`.
+
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 
 **Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v2.jpg`. Offen bleibt, dass Spiel und Ansicht Abenteuerkarten noch nicht laden können.
