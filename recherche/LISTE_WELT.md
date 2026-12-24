@@ -941,7 +941,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 295.1 Tibesti, Emi Koussi (1 Ziele, 1 Einträge)
 
-- [ ] Emi Koussi (3415 m), 1, `recherche/massiv_241/OBJ_AFRICA_SAHARA_EMI_KOUSSI.json`
+- [x] Emi Koussi (3415 m), 1, `recherche/massiv_241/OBJ_AFRICA_SAHARA_EMI_KOUSSI.json`
 
 ### Stück 296.1 Tibesti, Toussidé (1 Ziele, 1 Einträge)
 
