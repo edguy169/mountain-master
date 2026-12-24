@@ -1,0 +1,620 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_SAN_FENG",
+ "name": "Siguniang Shan San Feng (四姑娘山三峰)",
+ "hoehe": 5355,
+ "lat": 31.093,
+ "lon": 102.9136,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "stark verwitterter Fels in dünnen Platten",
+   "fest": "brüchig",
+   "quelle": "https://www.8264.com/youji/312513.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel San Feng",
+   "lat": 31.093,
+   "lon": 102.9136,
+   "z": 5355,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.8264.com/shanfeng-717846"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager San Feng",
+   "lat": 31.091,
+   "lon": 102.887,
+   "z": 4345,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.8264.com/shanfeng-717846"
+  },
+  {
+   "art": "scharte",
+   "name": "San Feng Sattel",
+   "lat": 31.0885,
+   "lon": 102.9096,
+   "z": 5005,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.8264.com/shanfeng-717846"
+  }
+ ],
+ "bemerkung_orte": "Lager und Sattel aus den Berichten, Lagen aus dem Höhengitter geschätzt.",
+ "bemerkung_fehlend": "Keine weiteren Routen mit Namen gefunden. Erstbesteigung nicht überliefert.",
+ "routen": [
+  {
+   "id": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
+   "name": "Normalweg aus dem Changping Tal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.4 bis 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager San Feng",
+     "lat": 31.091,
+     "lon": 102.887,
+     "z": 4345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform bei 4600 m",
+     "lat": 31.09,
+     "lon": 102.899,
+     "z": 4653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "San Feng Sattel",
+     "lat": 31.0885,
+     "lon": 102.9096,
+     "z": 5005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelfelsen",
+     "lat": 31.091,
+     "lon": 102.9136,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel San Feng",
+     "lat": 31.093,
+     "lon": 102.9136,
+     "z": 5355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querungen und Hänge aus dem Lager",
+     "von_z": 4345,
+     "bis_z": 4653,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-717846"
+    },
+    {
+     "name": "Schutthang zum Sattel, erste Felsstufe ohne Seil",
+     "von_z": 4653,
+     "bis_z": 5005,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    },
+    {
+     "name": "Steiler Schutt aus dünnen Platten",
+     "von_z": 5005,
+     "bis_z": 5243,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/youji/312513.html"
+    },
+    {
+     "name": "Rund 100 m Fels am Fixseil und Querung zum Gipfel",
+     "von_z": 5243,
+     "bis_z": 5355,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.8264.com/shanfeng-717846",
+    "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461",
+    "https://www.8264.com/youji/312513.html",
+    "https://www.gviewchina.com/showtxt.asp?id1=2&id=78",
+    "https://www.youxiake.com/gonglue/view?id=5000"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Die alte Bezeichnung nennt das Haizi Tal, begangen wird aber von der Seite des Changping Tals. Belegt: Lager 4300 bis 4400 m, Sattel 5000 m, rund 100 m Fixseil. Jahr der ersten Begehung nicht überliefert"
+  },
+  {
+   "id": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_PEAK_TRAVERSE_LINKING_RIDGE",
+   "name": "Verbindungsgrat zwischen Er Feng und San Feng",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Er Feng",
+     "lat": 31.07,
+     "lon": 102.891,
+     "z": 4288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Er Feng Sattel",
+     "lat": 31.0755,
+     "lon": 102.9086,
+     "z": 5042,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Er Feng, höchster Punkt",
+     "lat": 31.081,
+     "lon": 102.9072,
+     "z": 5276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "San Feng Sattel",
+     "lat": 31.0885,
+     "lon": 102.9096,
+     "z": 5005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelfelsen",
+     "lat": 31.091,
+     "lon": 102.9136,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel San Feng",
+     "lat": 31.093,
+     "lon": 102.9136,
+     "z": 5355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg wie zum Er Feng",
+     "von_z": 4288,
+     "bis_z": 5042,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/28973623"
+    },
+    {
+     "name": "Hang auf den Er Feng",
+     "von_z": 5042,
+     "bis_z": 5276,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/28973623"
+    },
+    {
+     "name": "Technischer Verbindungsgrat runter zum Sattel",
+     "von_z": 5276,
+     "bis_z": 5005,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://zhuanlan.zhihu.com/p/28973623"
+    },
+    {
+     "name": "Steiler Schutt aus dünnen Platten",
+     "von_z": 5005,
+     "bis_z": 5243,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/youji/312513.html"
+    },
+    {
+     "name": "Gipfelfelsen und Querung",
+     "von_z": 5243,
+     "bis_z": 5355,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://zhuanlan.zhihu.com/p/28973623",
+    "https://www.163.com/news/article/INTTFIJ60001899O.html"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Belegt ist die Verbindung als Überschreitung aller drei Gipfel, dabei in umgekehrter Richtung beschrieben. Es geht vom Er Feng runter zum Sattel. Winterüberschreitung in 13 Stunden durch Li Zongli. Grade geschätzt"
+  },
+  {
+   "id": "MM_NEU_SIGUNIANG_SHAN_SAN_FENG_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg aus dem Changping Tal",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager San Feng",
+     "lat": 31.091,
+     "lon": 102.887,
+     "z": 4345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform bei 4600 m",
+     "lat": 31.09,
+     "lon": 102.899,
+     "z": 4653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "San Feng Sattel",
+     "lat": 31.0885,
+     "lon": 102.9096,
+     "z": 5005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelfelsen",
+     "lat": 31.091,
+     "lon": 102.9136,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel San Feng",
+     "lat": 31.093,
+     "lon": 102.9136,
+     "z": 5355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querungen und Hänge aus dem Lager",
+     "von_z": 4345,
+     "bis_z": 4653,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-717846"
+    },
+    {
+     "name": "Schutthang zum Sattel, erste Felsstufe ohne Seil",
+     "von_z": 4653,
+     "bis_z": 5005,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    },
+    {
+     "name": "Steiler Schutt aus dünnen Platten",
+     "von_z": 5005,
+     "bis_z": 5243,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/youji/312513.html"
+    },
+    {
+     "name": "Rund 100 m Fels am Fixseil und Querung zum Gipfel",
+     "von_z": 5243,
+     "bis_z": 5355,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.8264.com/shanfeng-717846",
+    "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Gleich dem Normalweg",
+   "gleich_wie": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_SIGUNIANG_SHAN_SAN_FENG_ABSTIEG",
+   "name": "Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht überliefert",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager San Feng",
+     "lat": 31.091,
+     "lon": 102.887,
+     "z": 4345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform bei 4600 m",
+     "lat": 31.09,
+     "lon": 102.899,
+     "z": 4653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "San Feng Sattel",
+     "lat": 31.0885,
+     "lon": 102.9096,
+     "z": 5005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelfelsen",
+     "lat": 31.091,
+     "lon": 102.9136,
+     "z": 5243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel San Feng",
+     "lat": 31.093,
+     "lon": 102.9136,
+     "z": 5355,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querungen und Hänge aus dem Lager",
+     "von_z": 4345,
+     "bis_z": 4653,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/shanfeng-717846"
+    },
+    {
+     "name": "Schutthang zum Sattel, erste Felsstufe ohne Seil",
+     "von_z": 4653,
+     "bis_z": 5005,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    },
+    {
+     "name": "Steiler Schutt aus dünnen Platten",
+     "von_z": 5005,
+     "bis_z": 5243,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.8264.com/youji/312513.html"
+    },
+    {
+     "name": "Rund 100 m Fels am Fixseil und Querung zum Gipfel",
+     "von_z": 5243,
+     "bis_z": 5355,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.8264.com/shanfeng-717846",
+    "https://hiking.biji.co/index.php?act=info&q=review&review_id=2461"
+   ],
+   "gesucht": [
+    "四姑娘山大峰 首登 年份 传统路线 铁链 垭口 海子沟",
+    "四姑娘山二峰 传统路线 大本营 垭口 铁链 冲顶",
+    "四姑娘山三峰 首登 攀登路线 岩壁 新路线",
+    "四姑娘山三峰 北壁 西壁 新路线 首攀 阿式攀登",
+    "四姑娘山大峰 二峰 岩壁 新路线 阿式攀登 首攀",
+    "Siguniang San Feng 5355 first ascent north face route AAJ"
+   ],
+   "offen": "Üblich ist der Abstieg auf dem Anstieg. Punkte und Abschnitte in Aufstiegsrichtung",
+   "gleich_wie": "ROUTE_SIGUNIANG_SHAN_SAN_FENG_STANDARD_HAIZI_VALLEY_SUMMIT_ROUTE",
+   "verlauf": "gelaende"
+  }
+ ]
+}
