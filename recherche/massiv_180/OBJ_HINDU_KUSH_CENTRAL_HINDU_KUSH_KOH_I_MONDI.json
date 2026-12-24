@@ -1,0 +1,712 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MONDI",
+ "name": "Koh-i-Mondi",
+ "hoehe": 6234,
+ "lat": 35.79028,
+ "lon": 70.91806,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager I im Darrah-i-Chauir",
+   "lat": 35.815,
+   "lon": 70.91,
+   "z": 4150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+  },
+  {
+   "art": "lager",
+   "name": "Lager II am Chauirgletscher",
+   "lat": 35.79749,
+   "lon": 70.92274,
+   "z": 5050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte Mondi Jumi",
+   "lat": 35.78925,
+   "lon": 70.92095,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_KOH_I_MONDI_HISTORIC_FIRST_ASCENT_LINE",
+   "name": "Eisrinne aus dem Chauirtal und Grat (Bamberger 1962)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Otto Reus, Hanno Vogel, Sepp Ziegler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis etwa 55 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager II auf dem Chauirgletscher unter der Eisrinne",
+     "lat": 35.79749,
+     "lon": 70.92274,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rinnenschlund",
+     "lat": 35.79483,
+     "lon": 70.92216,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 35.7935,
+     "lon": 70.92187,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "lat": 35.79138,
+     "lon": 70.92141,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Mondi und Jumi",
+     "lat": 35.78925,
+     "lon": 70.92095,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechtengrat über der Scharte",
+     "lat": 35.78982,
+     "lon": 70.91936,
+     "z": 6080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Mondi",
+     "lat": 35.79028,
+     "lon": 70.91806,
+     "z": 6234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Rinne mit Büßerschnee",
+     "von_z": 5050,
+     "bis_z": 5350,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Rinne wird steiler",
+     "von_z": 5350,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Steilster Teil, Frontzacken",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Überwächteter Grat",
+     "von_z": 5950,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 6150,
+     "bis_z": 6234,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf",
+    "https://publications.americanalpineclub.org/articles/12196620803",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf Koh-i-Mondi Erstbegehung 1962 Eisrinne Scharte Grat",
+    "Bamberg Hindukusch 1962 Koh-i-Mondi Nordwestgrat Vogel Ziegler Reus Erstbesteigung Jumi Chawj",
+    "Koh-i-Mondi 6248 first ascent 1962 route ridge climbed expedition Munjan Mondi later ascents"
+   ],
+   "offen": "Ablauf belegt (Jahrbuch 1963: Lager II 5050 m, Rinne rund 900 m, Scharte 5950 m, stark überwächteter Grat). Lage von Rinne und Scharte aus dem Höhenraster geschätzt. Eine Bildunterschrift nennt den Grat am Mondi Nordwestgrat.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MONDI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Eisrinne aus dem Chauirtal und Grat (Bamberger 1962))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Otto Reus, Hanno Vogel, Sepp Ziegler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis etwa 55 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager II auf dem Chauirgletscher unter der Eisrinne",
+     "lat": 35.79749,
+     "lon": 70.92274,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rinnenschlund",
+     "lat": 35.79483,
+     "lon": 70.92216,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 35.7935,
+     "lon": 70.92187,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "lat": 35.79138,
+     "lon": 70.92141,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Mondi und Jumi",
+     "lat": 35.78925,
+     "lon": 70.92095,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechtengrat über der Scharte",
+     "lat": 35.78982,
+     "lon": 70.91936,
+     "z": 6080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Mondi",
+     "lat": 35.79028,
+     "lon": 70.91806,
+     "z": 6234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Rinne mit Büßerschnee",
+     "von_z": 5050,
+     "bis_z": 5350,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Rinne wird steiler",
+     "von_z": 5350,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Steilster Teil, Frontzacken",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Überwächteter Grat",
+     "von_z": 5950,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 6150,
+     "bis_z": 6234,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf",
+    "https://publications.americanalpineclub.org/articles/12196620803",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [],
+   "offen": "Einziger beschriebener Weg, auch die Japaner 1965 kamen über diese Berge; ihr Verlauf ist nicht beschrieben.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_MONDI_HISTORIC_FIRST_ASCENT_LINE"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MONDI_ABSTIEG",
+   "name": "Üblicher Abstieg (Eisrinne aus dem Chauirtal und Grat (Bamberger 1962))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Otto Reus, Hanno Vogel, Sepp Ziegler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis etwa 55 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager II auf dem Chauirgletscher unter der Eisrinne",
+     "lat": 35.79749,
+     "lon": 70.92274,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rinnenschlund",
+     "lat": 35.79483,
+     "lon": 70.92216,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Eisrinne",
+     "lat": 35.7935,
+     "lon": 70.92187,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "lat": 35.79138,
+     "lon": 70.92141,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Mondi und Jumi",
+     "lat": 35.78925,
+     "lon": 70.92095,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wechtengrat über der Scharte",
+     "lat": 35.78982,
+     "lon": 70.91936,
+     "z": 6080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Mondi",
+     "lat": 35.79028,
+     "lon": 70.91806,
+     "z": 6234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterste Rinne mit Büßerschnee",
+     "von_z": 5050,
+     "bis_z": 5350,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Rinne wird steiler",
+     "von_z": 5350,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Steilster Teil, Frontzacken",
+     "von_z": 5550,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Überwächteter Grat",
+     "von_z": 5950,
+     "bis_z": 6150,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 6150,
+     "bis_z": 6234,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://bibliothek.alpenverein.de/webOPAC/01_Alpenvereins-Publikationen/01_AV-Jahrbuch/AV_Jahrbuch_088.1963-web.pdf",
+    "https://publications.americanalpineclub.org/articles/12196620803",
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg durch die Rinne ist belegt, nachmittags weicher lawinöser Schnee.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_KOH_I_MONDI_HISTORIC_FIRST_ASCENT_LINE"
+  },
+  {
+   "id": "MM_NEU_KOH_I_MONDI_NORDWAND",
+   "name": "Nordwand (Universität Nottingham 1972)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Nottingham University Hindu Kush Expedition",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordwand des Mondi",
+     "lat": 35.82552,
+     "lon": 70.90225,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Mondi Nord",
+     "lat": 35.80904,
+     "lon": 70.90964,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": 35.79966,
+     "lon": 70.91385,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granitzone der Nordwand",
+     "lat": 35.79712,
+     "lon": 70.91499,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand des Mondi",
+     "lat": 35.7956,
+     "lon": 70.91567,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsfirn Nord",
+     "lat": 35.79408,
+     "lon": 70.91635,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Koh-i-Mondi",
+     "lat": 35.79028,
+     "lon": 70.91806,
+     "z": 6234,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 4800,
+     "bis_z": 5050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/nottingham-univ-hindu-kush-1972"
+    },
+    {
+     "name": "Firnsockel der Wand",
+     "von_z": 5050,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/nottingham-univ-hindu-kush-1972"
+    },
+    {
+     "name": "Eisfeld unter dem Granit",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/nottingham-univ-hindu-kush-1972"
+    },
+    {
+     "name": "Steile Granitpfeiler",
+     "von_z": 5550,
+     "bis_z": 5800,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf"
+    },
+    {
+     "name": "Gemischte obere Wand",
+     "von_z": 5800,
+     "bis_z": 6050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf"
+    },
+    {
+     "name": "Schlusshang",
+     "von_z": 6050,
+     "bis_z": 6234,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mef.org.uk/expeditions/nottingham-univ-hindu-kush-1972"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mef.org.uk/expeditions/nottingham-univ-hindu-kush-1972",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20210-233%20Asia.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mef.org.uk/expeditions/nottingham-univ-hindu-kush-1972 Koh-i-Mondi north face (Treffer der Suche)",
+    "Koh-i-Mondi 6248 first ascent 1962 route ridge climbed expedition Munjan Mondi later ascents"
+   ],
+   "offen": "Belegt sind Nordwand, 1972 und Erstbegehung der Wand, dazu sehr steiler guter Granit am Berg (Alpine Journal 1971). Verlauf und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
