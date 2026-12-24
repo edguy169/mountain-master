@@ -84,7 +84,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Wildspitze (3768 m), 3, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WILDSPITZE.json`
 - [x] Weißkugel (3738 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_WEISSKUGEL.json`
 - [x] Similaun (3606 m), 2, `recherche/massiv_43/OBJ_ALPS_OTZTAL_ALPS_SIMILAUN.json`
-- [ ] Zuckerhütl (3507 m), 2, `recherche/massiv_21/OBJ_ALPS_STUBAI_ALPS_ZUCKERHUTL.json`
+- [x] Zuckerhütl (3507 m), 2, `recherche/massiv_21/OBJ_ALPS_STUBAI_ALPS_ZUCKERHUTL.json`
 
 ## Stück 18.2 Zillertaler Alpen, Großglockner (8 Ziele, 22 Einträge)
 
