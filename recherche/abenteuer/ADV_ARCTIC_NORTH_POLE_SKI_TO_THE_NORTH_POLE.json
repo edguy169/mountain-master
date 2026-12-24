@@ -1,0 +1,184 @@
+{
+ "ziel": "ADV_ARCTIC_NORTH_POLE_SKI_TO_THE_NORTH_POLE",
+ "name": "Ski to the North Pole",
+ "start": {
+  "name": "Ward Hunt Island",
+  "lat": 83.1,
+  "lon": -74.2
+ },
+ "ende": {
+  "name": "Geografischer Nordpol",
+  "lat": 90.0,
+  "lon": 0.0
+ },
+ "laenge_km": 767.0,
+ "wegpunkte": [
+  {
+   "name": "Ward Hunt Island",
+   "lat": 83.1,
+   "lon": -74.2,
+   "z": 10,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Ende des Schelfeises",
+   "lat": 83.2,
+   "lon": -74.2,
+   "z": 10,
+   "km": 11.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Zone der Presseisrücken",
+   "lat": 84.5,
+   "lon": -74.2,
+   "z": 0,
+   "km": 155.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Mittleres Packeis",
+   "lat": 86.5,
+   "lon": -74.2,
+   "z": 0,
+   "km": 378.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nördliches Packeis",
+   "lat": 88.5,
+   "lon": -74.2,
+   "z": 0,
+   "km": 600.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Geografischer Nordpol",
+   "lat": 90.0,
+   "lon": 0.0,
+   "z": 0,
+   "km": 767.0,
+   "genau": "belegt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Schelfeis bis zur Küstenrinne",
+   "von_km": 0.0,
+   "bis_km": 11.0,
+   "boden": "Schnee",
+   "hoehe_von": 10,
+   "hoehe_bis": 10,
+   "gefahren": [
+    "Gezeitenspalte",
+    "Kälte"
+   ]
+  },
+  {
+   "name": "Presseisrücken vor der Küste",
+   "von_km": 11.0,
+   "bis_km": 155.0,
+   "boden": "Packeis",
+   "hoehe_von": 0,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Presseisrücken",
+    "offene Rinnen",
+    "extreme Kälte",
+    "Eisbären"
+   ]
+  },
+  {
+   "name": "Mittleres Packeis",
+   "von_km": 155.0,
+   "bis_km": 500.0,
+   "boden": "Packeis",
+   "hoehe_von": 0,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "offene Rinnen",
+    "Eisdrift nach Süden",
+    "dünnes Eis",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Nördliches Packeis",
+   "von_km": 500.0,
+   "bis_km": 767.0,
+   "boden": "Packeis",
+   "hoehe_von": 0,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "offene Rinnen",
+    "Drift",
+    "Nebel",
+    "Einbrechen ins Wasser"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Ende Februar bis Mai",
+  "temperatur": "geschätzt, minus 45 bis minus 10 Grad",
+  "wind": "oft mäßig, Stürme bis 80 km/h, der Wind treibt das Eis (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1979,
+   "wer": "sieben Sowjets unter Dmitri Schparo, am 31.5.1979 am Pol nach 77 Tagen und 1.500 km von der russischen Seite, mit Abwürfen",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/67789-first-people-to-ski-to-the-north-pole"
+  },
+  {
+   "art": "erster",
+   "jahr": 1990,
+   "wer": "Børge Ousland und Erling Kagge, erste ohne Nachschub, 58 Tage von Ellesmere, Ankunft 4.5.1990",
+   "quelle": "https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland"
+  },
+  {
+   "art": "allein",
+   "jahr": 1994,
+   "wer": "Børge Ousland, ohne Nachschub vom Kap Arktitschesk, 52 Tage",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/116469-first-solo-journey-to-the-north-pole-from-land-unsupported-unassisted"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 1994,
+   "wer": "Børge Ousland, 52 Tage, schnellste belegte Alleingehung, russische Seite",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-trek-to-the-north-pole"
+  },
+  {
+   "art": "winter",
+   "jahr": 2006,
+   "wer": "Mike Horn und Børge Ousland in der Polarnacht vom Kap Arktitschesk",
+   "quelle": "https://www.heraldnet.com/news/two-skiers-complete-trek-to-north-pole/"
+  }
+ ],
+ "stand_1963": "Zu Fuß oder auf Ski noch nie sicher erreicht. Die Ansprüche von Cook 1908 und Peary 1909 sind umstritten. Die erste gesicherte Ankunft über das Eis war erst 1968 mit Motorschlitten (Plaisted, von Ward Hunt).",
+ "anreise": {
+  "wie": "Flug nach Resolute oder Alert, weiter mit Kufenflugzeug nach Ward Hunt, Abholung am Pol mit Flugzeug (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Genehmigungen aus Kanada für Start und Flüge (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "Wetterstation Alert",
+   "baujahr": 1950,
+   "lat": 82.5,
+   "lon": -62.35
+  }
+ ],
+ "varianten": "Von der russischen Seite ab Kap Arktitschesk (rund 1.000 km, Ousland 1994). Stile allein oder ohne Nachschub. Hin und zurück (Weber und Malakhov 1995, 108 Tage).",
+ "quellen": [
+  "https://www.guinnessworldrecords.com/world-records/67789-first-people-to-ski-to-the-north-pole",
+  "https://www.guinnessworldrecords.com/world-records/116469-first-solo-journey-to-the-north-pole-from-land-unsupported-unassisted",
+  "https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-trek-to-the-north-pole",
+  "https://en.wikipedia.org/wiki/List_of_firsts_at_the_Geographic_North_Pole",
+  "https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland",
+  "https://en.wikipedia.org/wiki/Richard_Weber_(explorer)",
+  "https://www.antarcticacruises.com/guide/north-pole-history",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Linie gerade entlang eines Längengrads angenommen, in echt treibt das Eis. Koordinaten, Abschnitte, Klima geschätzt. Schnellste Zeit ab Ward Hunt nicht gesucht, spätere schnellere Zeiten sind möglich. Baujahr Alert aus Allgemeinwissen."
+}
