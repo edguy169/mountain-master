@@ -1,0 +1,1485 @@
+{
+ "ziel": "OBJ_HIMALAYA_GURANS_HIMAL_API",
+ "name": "Api",
+ "hoehe": 7132,
+ "lat": 30.00583,
+ "lon": 80.93,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Api-Nampa-Sattel",
+   "lat": 30.00552,
+   "lon": 80.94038,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_API_NORTHWEST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwestflanke und Nordwestgrat (Japaner 1960)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Katsutoshi Hirabayashi, Gyaltsen Norbu (10.5.), M. Terasaka, Y. Tsuda (11.5.)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": 30.07988,
+     "lon": 80.89321,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4650 m)",
+     "lat": 30.07988,
+     "lon": 80.89321,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 30.06274,
+     "lon": 80.90505,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.02452,
+     "lon": 80.92321,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6600 m)",
+     "lat": 30.0176,
+     "lon": 80.92571,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Api",
+     "lat": 30.00583,
+     "lon": 80.93,
+     "z": 7132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Api Khola",
+     "von_z": 4000,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Nordwestflanke unten",
+     "von_z": 4650,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Zum Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Gipfelhang Nordwest",
+     "von_z": 6600,
+     "bis_z": 7132,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960",
+    "https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/",
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-api-winter-ascent-and-tragedy/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/APIM60101/1960 NW Face Ridge camps 1960",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-nepal-api-winter-ascent-and-tragedy/ winter ascent 1983 first-ascent route",
+    "Seite geöffnet https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/ 1954 Italian route 1960",
+    "Api 7132 Nepal climbing history 1960 Doshisha northwest face route 1980 British south face ridge 1983 Polish winter 2015 west face Slovenian",
+    "Api 1960 Japanese Doshisha Himalayan Journal northwest face camps col ridge ascent Hirabayashi Gyaltsen Norbu route description"
+   ],
+   "offen": "Lagerhöhen belegt. 1954 kamen Italiener auf dieser Linie bis etwa 7100 m. 1983 erste Winterbegehung (Polen, oben mit Biwaks bei 5800 und 6000 m). Lage der Punkte geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_API_SOUTH_FACE_RIDGE_ROUTE",
+   "name": "Südwand über den Südsporn (Briten 1980, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Army Mountaineering Association (Agnew, Bridges, Simkins)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Süd",
+     "lat": 29.97157,
+     "lon": 80.93,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Südsporn",
+     "lat": 29.98452,
+     "lon": 80.93,
+     "z": 5090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 29.99234,
+     "lon": 80.93,
+     "z": 5640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 an der Pyramide",
+     "lat": 29.99828,
+     "lon": 80.93,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 unter dem Serac",
+     "lat": 30.00232,
+     "lon": 80.93,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1980",
+     "lat": 30.00448,
+     "lon": 80.93,
+     "z": 7000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südsporn unten",
+     "von_z": 4000,
+     "bis_z": 5090,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM80101/1980"
+    },
+    {
+     "name": "Felsiger Sporn",
+     "von_z": 5090,
+     "bis_z": 5640,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM80101/1980"
+    },
+    {
+     "name": "Zur Pyramide",
+     "von_z": 5640,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM80101/1980"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "von_z": 6200,
+     "bis_z": 6650,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM80101/1980"
+    },
+    {
+     "name": "Unter den Hängegletschern",
+     "von_z": 6650,
+     "bis_z": 7000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM80101/1980"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM80101/1980",
+    "https://en.wikipedia.org/wiki/Api_(mountain)"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/APIM80101/1980 South Face camps 5090 5640 6200 6650",
+    "1980 south face within a few hundred metres (Suchtreffer https://en.wikipedia.org/wiki/Api_(mountain))",
+    "Api 7132 Nepal climbing history 1960 Doshisha northwest face route 1980 British south face ridge 1983 Polish winter 2015 west face Slovenian",
+    "Himalayan Database Api 1971 SW face W ridge Japan 1978 Italy E ridge 1980 British S face 2001 Japan glacier west of north ridge camps route notes"
+   ],
+   "offen": "Lager belegt. Umkehr bei etwa 7000 m, kein Gipfel. Grade und Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_API_OSTGRAT_1978",
+   "name": "Südwand und Ostgrat (Italiener 1978)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": "C. Cesa Bianchi, M. Maggi, A. Rocca, V. Tamagni",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Südfuß",
+     "lat": 29.96536,
+     "lon": 81.01094,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Felspfeiler",
+     "lat": 29.99706,
+     "lon": 80.94754,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 nach dem Couloir",
+     "lat": 30.0007,
+     "lon": 80.94025,
+     "z": 5620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im Api-Nampa-Sattel",
+     "lat": 30.00552,
+     "lon": 80.94038,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Mitte",
+     "lat": 30.00566,
+     "lon": 80.93571,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Api",
+     "lat": 30.00583,
+     "lon": 80.93,
+     "z": 7132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felspfeiler",
+     "von_z": 3700,
+     "bis_z": 5050,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/"
+    },
+    {
+     "name": "Langes Couloir an zwei Seracs",
+     "von_z": 5050,
+     "bis_z": 5620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 5620,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/"
+    },
+    {
+     "name": "Ostgrat mit Fixseil",
+     "von_z": 6300,
+     "bis_z": 6650,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/"
+    },
+    {
+     "name": "Oberer Ostgrat",
+     "von_z": 6650,
+     "bis_z": 7132,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/",
+    "https://himalayan-database.climbing-history.org/peak/APIM"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.himalayanclub.org/hj/36/33/expeditions-and-notes-36/ Italian expedition South Face Api-Nampa col east ridge",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/APIM E Ridge 1978",
+    "Himalayan Database Api 1971 SW face W ridge Japan 1978 Italy E ridge 1980 British S face 2001 Japan glacier west of north ridge camps route notes"
+   ],
+   "offen": "Lager, Couloir, Sattel und Ostgrat belegt, Gipfel 16.10.1978. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_API_NORDSEITE_2001",
+   "name": "Gletscher westlich des Nordgrats (Japaner 2001)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Ayumi Nozawa, Hirotaka Imamura und Gefährten",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordwest",
+     "lat": 30.07112,
+     "lon": 80.93,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 auf dem Plateau",
+     "lat": 30.05763,
+     "lon": 80.93,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Eisbruch",
+     "lat": 30.03173,
+     "lon": 80.93,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Eisgrat",
+     "lat": 30.02552,
+     "lon": 80.93,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplateau",
+     "lat": 30.01554,
+     "lon": 80.93,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Api",
+     "lat": 30.00583,
+     "lon": 80.93,
+     "z": 7132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum ersten Plateau",
+     "von_z": 4000,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM01301/2001"
+    },
+    {
+     "name": "Breiter Eisbruch",
+     "von_z": 5000,
+     "bis_z": 5800,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM01301/2001"
+    },
+    {
+     "name": "Runder Eisgrat",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM01301/2001"
+    },
+    {
+     "name": "Lange Eisflanke",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM01301/2001"
+    },
+    {
+     "name": "Schneekuppel zum Gipfel",
+     "von_z": 6550,
+     "bis_z": 7132,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM01301/2001"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM01301/2001",
+    "https://himalayan-database.climbing-history.org/peak/APIM"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/APIM01301/2001 Glacier west side of north ridge camps",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/APIM 2001 Japan",
+    "Himalayan Database Api 1971 SW face W ridge Japan 1978 Italy E ridge 1980 British S face 2001 Japan glacier west of north ridge camps route notes"
+   ],
+   "offen": "Lager, Eisbruch, 250 m Eisflanke und Schneekuppel belegt, Gipfel 6. und 8.10.2001. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_API_SUEDOSTWAND_1996",
+   "name": "Südostwand (Slowenen 1996, Solza za Jasno)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1996,
+   "erstbegeher": "Dušan Debelak mit Janko Meglič (ein Bericht nennt Roman Robas)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+ V+ 95 Grad",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südost",
+     "lat": 29.93953,
+     "lon": 80.98361,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 4600 m",
+     "lat": 29.98881,
+     "lon": 80.94376,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Säulenzone",
+     "lat": 29.99655,
+     "lon": 80.93751,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeplateau 6000 m",
+     "lat": 29.99942,
+     "lon": 80.93518,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsrinnen",
+     "lat": 30.00274,
+     "lon": 80.9325,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Api",
+     "lat": 30.00583,
+     "lon": 80.93,
+     "z": 7132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel Südost",
+     "von_z": 3900,
+     "bis_z": 4600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/"
+    },
+    {
+     "name": "Senkrechtes Eis und Fels",
+     "von_z": 4600,
+     "bis_z": 5300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/"
+    },
+    {
+     "name": "Zum Plateau",
+     "von_z": 5300,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/"
+    },
+    {
+     "name": "Firn über dem Plateau",
+     "von_z": 6000,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/"
+    },
+    {
+     "name": "Gipfelaufbau Südost",
+     "von_z": 6600,
+     "bis_z": 7132,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/",
+    "https://himalayan-database.climbing-history.org/expedition/APIM96301/1996"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/api-bobaye-nampa-the-1996-slovenian-three-peaks-expedition/ southeast face 2600 m TD+ V+ 95",
+    "S(E) Face 1996 Robas (Suchtreffer https://himalayan-database.climbing-history.org/expedition/APIM96301/1996)",
+    "Api 2015 Hiraide Nakajima west face new route 7132 alpine style; 1996 Slovenia southeast face Debelak Meglič; 2024 Czech south side Api"
+   ],
+   "offen": "2600 m, TD+, V+, bis 95 Grad, 31.10. bis 2.11.1996, Biwaks bei 4600 und 6000 m. Der Bericht widerspricht sich bei den Namen. Eisgrade nicht als durchgehend steil belegt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_API_SUEDWEST_1971",
+   "name": "Südwestwand zum Westgrat (Japaner 1971, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Expedition Katsuyuki Fukuzawa (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 29.95941,
+     "lon": 80.85344,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": 29.99345,
+     "lon": 80.90958,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne Mitte",
+     "lat": 29.995,
+     "lon": 80.91214,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Westgrat",
+     "lat": 29.99639,
+     "lon": 80.91443,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1971",
+     "lat": 30.00389,
+     "lon": 80.91406,
+     "z": 6000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Lager",
+     "von_z": 4100,
+     "bis_z": 5000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/31/14/the-japanese-mt-api-expedition-1971"
+    },
+    {
+     "name": "Untere Eisrinne",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/31/14/the-japanese-mt-api-expedition-1971"
+    },
+    {
+     "name": "Obere Eisrinne",
+     "von_z": 5400,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/31/14/the-japanese-mt-api-expedition-1971"
+    },
+    {
+     "name": "Scharfer Westgrat",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/31/14/the-japanese-mt-api-expedition-1971"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/31/14/the-japanese-mt-api-expedition-1971",
+    "https://himalayan-database.climbing-history.org/peak/APIM"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayanclub.org/hj/31/14/the-japanese-mt-api-expedition-1971 ice gully west ridge 1971",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/APIM SW Face W Ridge 1971",
+    "Himalayan Database Api 1971 SW face W ridge Japan 1978 Italy E ridge 1980 British S face 2001 Japan glacier west of north ridge camps route notes"
+   ],
+   "offen": "Eisrinne von der Südwestwand zum äußerst scharfen Westgrat, rund 1200 m Fixseil, nicht über 6000 m. Die Database nennt fälschlich ein Gipfeldatum.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_API_WESTGRAT_1973",
+   "name": "Westgrat (Japaner 1973, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Japanische Expedition (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 1973",
+     "lat": 29.99438,
+     "lon": 80.836,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4800 m)",
+     "lat": 29.99536,
+     "lon": 80.85464,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unten",
+     "lat": 30.00344,
+     "lon": 80.88328,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6000 m)",
+     "lat": 30.00526,
+     "lon": 80.90629,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1973",
+     "lat": 30.00627,
+     "lon": 80.91547,
+     "z": 6150,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4000,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM73101/1973"
+    },
+    {
+     "name": "Steile Stufen",
+     "von_z": 4800,
+     "bis_z": 5400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM73101/1973"
+    },
+    {
+     "name": "Eisbrüche am Grat",
+     "von_z": 5400,
+     "bis_z": 6000,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM73101/1973"
+    },
+    {
+     "name": "Gratstück bis 6150 m",
+     "von_z": 6000,
+     "bis_z": 6150,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM73101/1973"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM73101/1973",
+    "https://himalayan-database.climbing-history.org/peak/APIM"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/APIM73101/1973 West Ridge high point 6150",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/APIM W Ridge 1973",
+    "Himalayan Database Api 1971 SW face W ridge Japan 1978 Italy E ridge 1980 British S face 2001 Japan glacier west of north ridge camps route notes"
+   ],
+   "offen": "Höchster Punkt 6150 m am 1.5.1973, kein Gipfel. Verlauf nicht beschrieben, Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_API_SUEDWAND_2012",
+   "name": "Südwand direkt (Japaner 2012, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2012,
+   "erstbegeher": "Japanische Zweier- oder Kleingruppe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Joge Tal",
+     "lat": 29.9495,
+     "lon": 80.94147,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Biwak Südwand",
+     "lat": 29.97395,
+     "lon": 80.93649,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Biwak Südwand",
+     "lat": 29.9867,
+     "lon": 80.9339,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Überhang",
+     "lat": 29.99158,
+     "lon": 80.93231,
+     "z": 5500,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen und Schneeflecken",
+     "von_z": 3800,
+     "bis_z": 4400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM12101/2012"
+    },
+    {
+     "name": "Blanke Felsflucht",
+     "von_z": 4400,
+     "bis_z": 5000,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM12101/2012"
+    },
+    {
+     "name": "Unter dem Dach",
+     "von_z": 5000,
+     "bis_z": 5500,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM12101/2012"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM12101/2012",
+    "https://himalayan-database.climbing-history.org/peak/APIM"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/APIM12101/2012 South Face bivouacs 5500 m overhang",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/APIM S Face 2012",
+    "Api 2015 Hiraide Nakajima west face new route 7132 alpine style; 1996 Slovenia southeast face Debelak Meglič; 2024 Czech south side Api"
+   ],
+   "offen": "Steiler, meist blanker Fels mit Schneeflecken, bei 5500 m von Überhängen gestoppt. Linie und Grade geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_API_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestflanke und Nordwestgrat (Japaner 1960))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "Katsutoshi Hirabayashi, Gyaltsen Norbu (10.5.), M. Terasaka, Y. Tsuda (11.5.)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": 30.07988,
+     "lon": 80.89321,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4650 m)",
+     "lat": 30.07988,
+     "lon": 80.89321,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 30.06274,
+     "lon": 80.90505,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.02452,
+     "lon": 80.92321,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6600 m)",
+     "lat": 30.0176,
+     "lon": 80.92571,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Api",
+     "lat": 30.00583,
+     "lon": 80.93,
+     "z": 7132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Api Khola",
+     "von_z": 4000,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Nordwestflanke unten",
+     "von_z": 4650,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Zum Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Gipfelhang Nordwest",
+     "von_z": 6600,
+     "bis_z": 7132,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960",
+    "https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/",
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-api-winter-ascent-and-tragedy/"
+   ],
+   "gesucht": [],
+   "offen": "Die Route der Erstbesteiger ist bis heute der übliche Weg.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_API_NORTHWEST_FACE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_API_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordwestflanke und Nordwestgrat (Japaner 1960))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "Katsutoshi Hirabayashi, Gyaltsen Norbu (10.5.), M. Terasaka, Y. Tsuda (11.5.)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager West",
+     "lat": 30.07988,
+     "lon": 80.89321,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4650 m)",
+     "lat": 30.07988,
+     "lon": 80.89321,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2",
+     "lat": 30.06274,
+     "lon": 80.90505,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3",
+     "lat": 30.02452,
+     "lon": 80.92321,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 (6600 m)",
+     "lat": 30.0176,
+     "lon": 80.92571,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Api",
+     "lat": 30.00583,
+     "lon": 80.93,
+     "z": 7132,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg Api Khola",
+     "von_z": 4000,
+     "bis_z": 4650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Nordwestflanke unten",
+     "von_z": 4650,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Zum Nordwestgrat",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    },
+    {
+     "name": "Gipfelhang Nordwest",
+     "von_z": 6600,
+     "bis_z": 7132,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/APIM60101/1960",
+    "https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/",
+    "https://americanalpineclub.org/publications/aaj/asia-nepal-api-winter-ascent-and-tragedy/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_API_NORTHWEST_FACE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

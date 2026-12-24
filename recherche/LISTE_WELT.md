@@ -1073,7 +1073,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 261.1 Gurans Himal, Api (1 Ziele, 2 Einträge)
 
-- [ ] Api (7132 m), 2, `recherche/massiv_209/OBJ_HIMALAYA_GURANS_HIMAL_API.json`
+- [x] Api (7132 m), 2, `recherche/massiv_209/OBJ_HIMALAYA_GURANS_HIMAL_API.json`
 
 ### Stück 291.1 Nalakankar Himal (1 Ziele, 2 Einträge)
 
