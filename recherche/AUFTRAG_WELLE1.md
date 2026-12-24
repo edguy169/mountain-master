@@ -13,7 +13,11 @@ Nur Recherche, kein Bau. **Stand 21.12.2026:** Stück 1.1 Khumbu ist neu gemacht
 | E Wallis und Berner Oberland | 3.3, 3.4, 3.5 | freigegeben 21.12.2026 |
 | F Patagonien | 6.1, 13.1 | freigegeben 21.12.2026 |
 | G Alaska | 10.1, 11.1, 12.1 | freigegeben 21.12.2026 |
-| H bis K | Rest des Grundspiels aus `recherche/LISTE_GRUNDSPIEL.md` | wartet |
+| H Achttausender | 108.1, 127.1, 137.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
+| I Ostalpen | 14.1, 15.1, 16.1, 18.1, 18.2, 20.1, 21.1, 23.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
+| J West- und Südalpen | 24.1, 25.1, 26.1, 27.1, 28.1, 29.1, 30.1, 32.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
+| K USA | 5.2, 33.1, 34.1, 77.1, 166.1, 183.1, 187.1 aus `recherche/LISTE_GRUNDSPIEL.md` | freigegeben 24.12.2026 |
+| Muster | 39.1 Fränkische Schweiz, 110.1 Cotopaxi, 162.1 Wadi Rum und das Abenteuer Südpol | freigegeben 24.12.2026 |
 | L | die 21 Abenteuer (P331), Liste `recherche/LISTE_ABENTEUER.md` | wartet |
 | M1 bis M27 | Rest der Welt in drei Phasen aus `recherche/LISTE_WELT.md` | wartet |
 
