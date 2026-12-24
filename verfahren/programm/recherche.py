@@ -2,7 +2,7 @@
 recherche(K) gibt die Dateien der eigenen Ziele zurück. In einem Ordner können Ziele mehrerer Karten liegen, und eine Karte kann mehrere Ordner haben (Schalter recherche: Nummer, Name oder Liste, recherche_auch, recherche_dazu).
 
 Werte und Verweise       routen_korrektur, route_korrektur, route_wert, eisgefahr_recherche (false), abschnitt_korrektur, folgt_route, stein_regel
-Lagen von Hand           wegpunkte_berichtigt (Name oder Kennung|Name: [Breite, Länge, Höhe]), wegpunkte_korrektur, wegpunkte_route, wegpunkte_neu, zwischenpunkte, wegpunkte_einfuegen, orte_korrektur, berichtigt,
+Lagen von Hand           wegpunkte_berichtigt (Name, Berg|Name oder Kennung|Name: [Breite, Länge, Höhe]), wegpunkte_korrektur, wegpunkte_route, wegpunkte_neu, zwischenpunkte, wegpunkte_einfuegen, orte_korrektur, berichtigt,
                          konfig/massiv_SCHLUESSEL_wege.json (je Route alle Punkte)
 Lagen gerechnet          konfig/wegpunkte_SCHLUESSEL.json (wegpunkte.py), konfig/lage_SCHLUESSEL.json (lage.py, Wände von vorn)
 Orte und Lager           orte_zusatz (je Ziel), orte_dazu (ohne Berg), orte_ohne, lager_wert, lager_ohne_wert
@@ -173,6 +173,7 @@ def lagen(K,R):
                     if len(q)>3:p['name']=q[3]
             if n:r['_berichtigt']=n
             for x in K.get('zwischenpunkte',[]):      # Punkte zwischen zwei Wegpunkten, wo die gerade Linie durch falsches Gelände liefe
+                if x.get('route',r['id'])!=r['id'] or x.get('berg',D['name'])!=D['name']:continue      # gleiche Lagernamen an zwei Bergen
                 na=[p['name'] for p in r['wegpunkte']];i=next((i for i in range(len(na)-1) if na[i]==x['von'] and na[i+1]==x['nach']),None)
                 if i is None:continue
                 r['wegpunkte'][i+1:i+1]=[dict(name=p[0],lat=p[1],lon=p[2],z=p[3],genau='geschätzt',_neu=True) if isinstance(p,list) else dict(p,genau='geschätzt',_neu=True) for p in x['punkte']]
@@ -198,7 +199,8 @@ def lagen(K,R):
                 setze(o,q['lat'],q['lon'],q['z'])
                 if q.get('lager') is not None:o['lager']=q['lager']
             elif q:setze(o,*q[:3])
-            if o['name'] in K.get('orte_korrektur',{}):o.update(K['orte_korrektur'][o['name']])
+            q=K.get('orte_korrektur',{});q=q.get(D['name']+'|'+o['name']) or q.get(o['name'])      # Berg|Name geht vor
+            if q:o.update(q)
             q=(K.get('berichtigt') or {}).get('orte',{}).get(o['name'])
             if q:hoch=hoch or Boden(K);h=hoch(*q[:2]);setze(o,q[0],q[1],None if h is None else int(round(h)))
     f=wegpunktdatei(K)

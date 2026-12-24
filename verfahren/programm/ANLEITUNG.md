@@ -62,6 +62,7 @@ Bilder        bilder.py KARTE wand w.jpg "NAME" GRAD ENTFERNUNG BREITE      NAME
 
 - Die Lagen der Recherche sind geschätzt und lagen bis 1,6 km daneben, auch auf der falschen Bergseite. Alle drei Karten wurden mit `setzen` oder `wege` von Hand gelegt, das dauerte 8 bis 12 Minuten je Karte. Wege und Steige: `wege`. Wände: `setzen` mit `routen` und `enden`.
 - `rechnen` schreibt `konfig/wegpunkte_…json`, und die geht vor `setzen` mit `routen`. Wer von Hand setzt, lässt `rechnen` weg oder löscht diese Datei.
+- Lager heißen an mehreren Bergen oft gleich („Lager 1 1983“). `setzen` nimmt dann nur den Berg, der dem Punkt am nächsten liegt, und sagt das. Sicher ist `"Berg|Name"` oder `"KENNUNG|Name"`, auch bei `orte`. Bei `zwischenpunkte` geht `"route":"KENNUNG"` oder `"berg":"Name"`.
 - `lagen.py gipfel` prüft nur die Ziele der Karte. Nebengipfel, Lager und Pässe aus der Recherche selbst mit der Landkarte vergleichen (`karte … bild`).
 - Zacken an einer Gratroute: Der Abschnitt mit dem Baustein Felsgrat springt auf ein Gratfeld daneben. Mit `abschnitt_korrektur` den Baustein auf „Leichter Fels“ stellen.
 - Ein Grat, der als markant und mit Steinschlag beschrieben ist, bekommt überall Stufe 3. Abhilfe `gefahr_stufe`.
@@ -119,3 +120,5 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 - `wandform` nur an wirklich senkrechten Wänden (Türme, Tafelberge). In gewöhnlichem Hochgebirge macht es die groben Höhen schlechter, das ist an vier Bergen nachgemessen.
 - Bei `rechnen` werden Berge, an denen viele Routen eng nebeneinander liegen, besser von Hand gesetzt. Danach immer das Bild ansehen.
 - Fertige Nachbarn legen Grenze, Netz und Höhen am Rand fest. Das neue Stück passt sich an, der Nachbar bleibt unverändert.
+- Wald endet 100 m über der Baumgrenze, Wiese bei `gras_bis` (sonst 400 m darüber). Im Himalaya und Karakorum reicht die Wiese höher, dort `gras_bis` rund 800 m über der Baumgrenze setzen.
+- Flacher Gletscher (unter 18 Grad) mitten in einem Felsabschnitt ab Fels 3 bleibt Gehgelände, als eigener Abschnitt „Flacher Gletscher dazwischen“.
