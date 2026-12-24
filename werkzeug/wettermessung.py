@@ -16,13 +16,14 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/';K=os.environ.get('MM_DATEN',os.path.expanduser('~/mm_daten'))+'/klima/';os.makedirs(K,exist_ok=True)
 START='33fd1476';PSL='https://downloads.psl.noaa.gov/Datasets/';GSOD='https://www.ncei.noaa.gov/data/global-summary-of-the-day/access/';JAHRE=(2008,2012,2016,2019)
-W=json.loads(subprocess.run(['git','-C',R,'show',START+':daten/wetter.json'],check=True,capture_output=True).stdout);Z=W['zonen']
+damals=lambda f:json.loads(subprocess.run(['git','-C',R,'show',START+':daten/'+f],check=True,capture_output=True).stdout)       # auch die Liste der Berge, sonst wandern die Zonen mit jeder neuen Karte
+W=damals('wetter.json');Z=W['zonen']
 def lade(url,ziel):
     if not os.path.exists(ziel):subprocess.run(['curl','-sSfL','--retry','3','-m','1500','-o',ziel+'.teil',url],check=True);os.replace(ziel+'.teil',ziel)
     return ziel
 
 # ---- Wo die Zonen liegen, wie in wetterwerte.py ----
-O={z['id']:z for m in json.load(open(R+'daten/massivliste.json')) for z in m['ziele']};P={}
+O={z['id']:z for m in damals('massivliste.json') for z in m['ziele']};P={}
 for b,z in W['berge'].items():
     o=O.get(b)
     if o and o.get('lat') not in (None,''):P.setdefault(z,[]).append((float(o['lat']),float(o['lon']),float(o.get('hoehe') or 0)))
