@@ -129,7 +129,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 ## Liste D, Patagonien, Feuerland, Antarktis
 
-- [ ] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
+- [x] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
 - [x] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
 - [x] 234.1 Southern Patagonian Icefield, Cerro Mayo, 113 km²
 - [x] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
