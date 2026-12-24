@@ -1,0 +1,220 @@
+{
+ "nr": 126,
+ "name": "Tasmanien, Cradle Mountain",
+ "ordner": "massiv_126_tasmanien_cradle_mountain",
+ "stueck": "159.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  126
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32755,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1150,
+ "schneegrenze": 2000,
+ "hauptwind_grad": 277,
+ "gestein": {
+  "standard": "Dolerit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Cradle Mountain",
+   "lat": -41.684941,
+   "lon": 145.951612,
+   "z": 1545,
+   "id": "NEU|Tasmanien|Cradle Mountain",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 46 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wandform": {
+  "nur": "routen"
+ },
+ "routen_korrektur": [
+  {
+   "route": "MM_NEU_CRADLE_MOUNTAIN_MIDNIGHT_COWBOY",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Eintrag ohne Linie"
+  }
+ ],
+ "offen_punkte": [
+  "Geschätzt: Baumgrenze 1150 m, Gestein Dolerit.",
+  "Höhen nur 30 m genau, die Doleritwände an den Routen sind nachgeformt.",
+  "Midnight Cowboy hat in der Recherche keine Linie."
+ ],
+ "grenze_ring": {
+  "kern_m": 2700,
+  "schliessen_m": 3000,
+  "weit_m": 3500
+ },
+ "orte_korrektur": {
+  "Kitchen Hut (Schutzhütte)": {
+   "lat": -41.6763,
+   "lon": 145.9462,
+   "z": 1238
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_CRADLE_MOUNTAIN_SKYLINE_TRAVERSE": {
+   "punkte": [
+    [
+     "Ostende von Little Horn",
+     -41.6757,
+     145.9631,
+     1247
+    ],
+    [
+     "Little Horn",
+     -41.67571,
+     145.96173,
+     1320
+    ],
+    [
+     "Scharte",
+     -41.676,
+     145.95897,
+     1255
+    ],
+    [
+     "Smithies Pinnacle",
+     -41.6772,
+     145.95696,
+     1375
+    ],
+    [
+     "Weindorfers Tower",
+     -41.6784,
+     145.9558,
+     1415
+    ],
+    [
+     "Grat",
+     -41.6801,
+     145.95361,
+     1453
+    ],
+    [
+     "Smithies Peak",
+     -41.68229,
+     145.95196,
+     1508
+    ],
+    [
+     "Grat zum Gipfel",
+     -41.68368,
+     145.95145,
+     1499
+    ],
+    [
+     "Gipfel Cradle Mountain",
+     -41.68494,
+     145.95161,
+     1545
+    ]
+   ],
+   "enden": [
+    1320,
+    1375,
+    1415
+   ]
+  },
+  "MM_NEU_CRADLE_MOUNTAIN_INSHA_ALLAH": {
+   "punkte": [
+    [
+     "Wandfuß am Pfeiler mit Dächern",
+     -41.6864,
+     145.9499,
+     1278
+    ],
+    [
+     "Stand nach dem Dach",
+     -41.6863,
+     145.9503,
+     1292
+    ],
+    [
+     "Ende der Seillänge 3",
+     -41.6862,
+     145.9507,
+     1482
+    ],
+    [
+     "Gipfel Cradle Mountain",
+     -41.68494,
+     145.95161,
+     1545
+    ]
+   ],
+   "enden": [
+    1292,
+    1482
+   ]
+  },
+  "MM_NEU_CRADLE_MOUNTAIN_EDGE_OF_CHAOS": {
+   "punkte": [
+    [
+     "Einstieg links von Insha Allah",
+     -41.686,
+     145.9499,
+     1269
+    ],
+    [
+     "Schräge Verschneidung",
+     -41.686,
+     145.9502,
+     1298
+    ],
+    [
+     "Stand unter der Pfeilerspitze",
+     -41.6859,
+     145.9504,
+     1488
+    ],
+    [
+     "Kleines Dach und lose Schuppe",
+     -41.6858,
+     145.9507,
+     1491
+    ],
+    [
+     "Gipfel Cradle Mountain",
+     -41.68494,
+     145.95161,
+     1545
+    ]
+   ],
+   "enden": [
+    1298,
+    1488,
+    1502,
+    1516
+   ]
+  }
+ },
+ "wegpunkte_grund": "Gipfel nach OpenStreetMap, Grat und Wand nach dem Gelände, geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}

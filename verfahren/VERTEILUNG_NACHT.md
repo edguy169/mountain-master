@@ -160,7 +160,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 104.1 Snowy Mountains, 113 km²
 - [x] 149.1 Victorian Alps, 113 km²
 - [x] 156.1 Eastern Arthur Range, 113 km²
-- [ ] 159.1 Tasmanien, Cradle Mountain, 113 km²
+- [x] 159.1 Tasmanien, Cradle Mountain, 113 km²
 - [x] 160.1 Tasmanien, Frenchmans Cap, 113 km²
 - [x] 217.1 Lord Howe Island, 113 km²
 - [x] 216.1 Sudirman Range, 148 km², Gipfel weit weg: Puncak Jaya 2,7 km
