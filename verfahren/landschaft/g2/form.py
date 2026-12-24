@@ -166,6 +166,17 @@ def retten(lab,X,Y,Z,zlo,zhi,area,n,frei,freih):
                         u2=tuple(np.concatenate(x) for x in zip(u,punkte(q2)));fertig=versuch(u2)
                         if fertig:weg=[q,q2];break
                     if fertig:break
+        if not fertig:      # letzte Versuche: mit drei Nachbarn, und das Feld auf seine Nachbarn verteilt (jeder Punkt an das Stück, das danach noch passt)
+            for q in nachbarn(p,{f})[:4]:
+                u=tuple(np.concatenate(x) for x in zip(p,punkte(q)));n2=nachbarn(u,{f,q})[:7]
+                for a_ in range(len(n2)):
+                    for b_ in range(a_+1,len(n2)):
+                        u3=tuple(np.concatenate(x) for x in zip(u,punkte(n2[a_]),punkte(n2[b_])))
+                        if not ganz(u3):continue
+                        fertig=versuch(u3)
+                        if fertig:weg=[q,n2[a_],n2[b_]];break
+                    if fertig:break
+                if fertig:break
         if not fertig:off.append(p);continue
         nr=[f]+weg
         for k,t in enumerate(fertig):

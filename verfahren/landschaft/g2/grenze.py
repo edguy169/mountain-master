@@ -92,5 +92,5 @@ def stueck_punkte(nr):
     json.dump(dict(stueck=K['stueck'],km2=round(km2,1),regel='Tallinie, über die Kämme nur an Pässen: '+', '.join(q['name'] for q in K['grenze_punkte']),quelle='Copernicus DEM 30 m',linie=[[round(float(a),5),round(float(b),5),int(h)] for a,b,h in zip(la,lo,hz)]),open(A+'grenze.json','w'),ensure_ascii=False)
     aus=[q['name'] for q in K['gipfel'] if not st[(lambda p:(int((y1-p[1])/res),int((p[0]-x0)/res)))(T.transform(q['lon'],q['lat']))]]
     print('Stück',K['stueck'],'km²',round(km2,1),'Rand höchster Punkt',int(hz.max()),'tiefster',int(hz.min()),'Ziele außerhalb',aus)
-KARTE={6:'3.2',7:'3.4',9:'5.1',705:'3.5'}
+KARTE={6:'3.2',7:'3.4',9:'5.1',305:'3.5'}
 if __name__=='__main__':stueck_punkte(int(sys.argv[1]))

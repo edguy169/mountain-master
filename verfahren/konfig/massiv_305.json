@@ -1,5 +1,5 @@
 {
- "nr": 705,
+ "nr": 305,
  "name": "Weissmies",
  "ordner": "massiv_07_weissmies",
  "stueck": "3.5",
@@ -150,6 +150,15 @@
    "lat": 46.297,
    "lon": 7.88,
    "art": "tal"
+  }
+ ],
+ "wegpunkte_korrektur": [
+  {
+   "name": "Rossboden (Rossbodenstafel)",
+   "z": 1900,
+   "lat": 46.1966,
+   "lon": 8.0275,
+   "grund": "Lage nach OpenStreetMap (Rossbodustaful), die Recherche hatte den Punkt oben am Gletscher"
   }
  ]
 }

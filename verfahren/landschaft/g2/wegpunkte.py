@@ -13,7 +13,7 @@ from laden import konfig,arbeit,recherche
 from pyproj import Transformer
 LEICHT=('Leichtester Weg','Üblicher Abstieg','Leichteste Route')
 GRAT=('Felsgrat','Firngrat');RINNE=('Rinne','Kamin');FLACH=('Weg und Geröll','Flacher Gletscher','Gletscherbruch','Firnhang','Randkluft')
-FUELL=set('von vom zur zum der die das des den dem am im an auf bei und mit unter über gipfel beginn ende fuß einstieg ausstieg hütte cabane rifugio refuge bivouac biwak bivacco capanna de la le du di del della l d ca'.split())
+FUELL=set('von vom zur zum der die das des den dem am im an auf bei und mit unter über gipfel beginn ende fuß einstieg ausstieg hütte cabane rifugio refuge sac cas cai bivouac biwak bivacco capanna de la le du di del della l d ca'.split())
 def norm(s):
     s=re.sub(r'\(.*?\)','',s);s=unicodedata.normalize('NFKD',s.replace('ß','ss')).encode('ascii','ignore').decode().lower();return re.findall(r'[a-z0-9]+',s)
 def schluessel(s):return [w for w in norm(s) if w not in FUELL]
@@ -48,7 +48,7 @@ def finde(G,L,name,la,lo,z):
         i,j=G.ij(a,o)
         if not(5<i<G.z.shape[0]-5 and 5<j<G.z.shape[1]-5):continue
         i0,j0=G.ij(la,lo);d=math.hypot(i-i0,j-j0)*G.r;dz=abs(float(G.z[i-2:i+3,j-2:j+3].max() if art=='gipfel' else G.z[i,j])-z)
-        if d>(6000 if typ==('huette',) and q==w else 2500) or dz>60:continue      # eine Hütte mit genau diesem Namen gilt auch, wenn die Lage in der Recherche weit daneben liegt
+        if d>(9000 if typ==('huette',) and q==w else 2500) or dz>60:continue      # eine Hütte mit genau diesem Namen gilt auch, wenn die Lage in der Recherche weit daneben liegt
         k=d+dz*8-len(q)*200
         if best is None or k<best[0]:best=(k,a,o,n,d,dz)
     return best
@@ -104,7 +104,7 @@ def rechnen(nr):
             m_=MCP_Geometric(k.astype('f8'));m_.find_costs([(cells[a][0]-i0,cells[a][1]-j0)],[(cells[b][0]-i0,cells[b][1]-j0)]);w=[(p[0]+i0,p[1]+j0) for p in m_.traceback((cells[b][0]-i0,cells[b][1]-j0))]
             zw=np.array([float(G.z[p]) for p in w]);q0=0;idx=[]
             for q in range(a+1,b):      # Wegpunkte dazwischen an die Stelle ihrer Höhe
-                s=zw[q0:]-zs[q];x=np.flatnonzero(s[:-1]*s[1:]<=0);u=q0+int(x[0]) if len(x) else q0+int(np.argmin(np.abs(s)));idx.append(u);q0=u;cells[q]=w[u];nm=(wp[q]['name'],wp[q]['z']);gesetzt.setdefault(nm,w[u]);i_,j_=G.ij(wp[q]['lat'],wp[q]['lon']);bericht.append((D['name'],wp[q]['name'],wp[q]['z'],r['name'][:40],round(math.hypot(i_-w[u][0],j_-w[u][1])*G.r),round(abs(zw[u]-zs[q]))))
+                s=zw[q0:]-zs[q];x=np.flatnonzero(s[:-1]*s[1:]<=0);u=q0+int(x[0]) if len(x) else q0+int(np.argmin(np.abs(s)));u+=1 if len(x) and u+1<len(w)-1 and abs(zw[u+1]-zs[q])<abs(zw[u]-zs[q]) else 0;idx.append(u);q0=u;cells[q]=w[u];nm=(wp[q]['name'],wp[q]['z']);gesetzt.setdefault(nm,w[u]);i_,j_=G.ij(wp[q]['lat'],wp[q]['lon']);bericht.append((D['name'],wp[q]['name'],wp[q]['z'],r['name'][:40],round(math.hypot(i_-w[u][0],j_-w[u][1])*G.r),round(abs(zw[u]-zs[q]))))
             ecken=[0]+idx+[len(w)-1]
             for e,(u,v) in enumerate(zip(ecken,ecken[1:])):
                 q=a+e;weg_ges.append((q,None));l=np.array(w[u:v+1])

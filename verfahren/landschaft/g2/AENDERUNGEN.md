@@ -1,6 +1,6 @@
 # Was gegenüber dem gemeinsamen Bauprogramm geändert ist (G2, Matterhorn und Weissmies)
 
-Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgemein“ heißt, die Änderung wäre in der gemeinsamen Fassung sinnvoll. Die beiden Prüfungen sind nicht kopiert, benutzt werden die in `verfahren/`. Die Konfigs liegen in `verfahren/konfig/massiv_07.json` und `massiv_705.json`.
+Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgemein“ heißt, die Änderung wäre in der gemeinsamen Fassung sinnvoll. Die beiden Prüfungen sind nicht kopiert, benutzt werden die in `verfahren/`. Die Konfigs liegen in `verfahren/konfig/massiv_07.json` und `massiv_305.json`.
 
 | Datei | Änderung | Grund | Allgemein? |
 |---|---|---|---|
