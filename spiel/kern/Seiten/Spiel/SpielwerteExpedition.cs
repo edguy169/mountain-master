@@ -46,9 +46,12 @@ public sealed partial class Spielwerte
     private IReadOnlyList<Haltegrund> EinTag() { Rechne(Auftraege()); return _t.Gruende; }
     private void Rechne(IReadOnlyList<Tagesauftrag> auftraege)
     {
-        var x = Ex!; _t.Gruende = x.TagMitGruenden(() => _kern.RechneTagMitNotfall(auftraege)).Where(g => g is not (Haltegrund.Auftrag or Haltegrund.Ende or Haltegrund.Frage)).Distinct().ToList(); _kern.Lagerszenen?.Tag();
+        var x = Ex!; int vorher = Mich.Wo; _t.Gruende = x.TagMitGruenden(() => _kern.RechneTagMitNotfall(auftraege)).Where(g => g is not (Haltegrund.Auftrag or Haltegrund.Ende or Haltegrund.Frage)).Distinct().ToList(); int feld = x.Lager[Math.Min(vorher, x.Lager.Count - 1)].Feld, jetzt = x.Lager[Math.Min(Mich.Wo, x.Lager.Count - 1)].Feld;
+        x.Ereignisse.RemoveAll(e => !Bekommtmit(e, feld, jetzt)); _kern.Lagerszenen?.Tag();
         _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); BisHeute(x.Heute);
     }
+    /// <summary>Erzählt wird mit „du“, darum zählt nur, wobei die eigene Figur dabei war oder was in ihrem Lager geschah, und nicht der Weg der anderen (P39).</summary>
+    private bool Bekommtmit(Entscheiden.Bergereignis e, int feld, int jetzt) => e.Beteiligte.Contains(_t.Ich) || (e.Dazu is { Count: > 0 } d ? d.Contains(_t.Ich) : e.Feld == feld || e.Feld == jetzt);
     /// <summary>Auch für die anderen Teams vergeht die Zeit.</summary>
     private void BisHeute(DateOnly tag) => _kern.UntenBis(tag, !_spult);
     private bool _spult;
@@ -157,12 +160,14 @@ public sealed partial class Spielwerte
         if (x is null) Lager(Startort, 0, true, "", _t.Unterwegs ? Array.Empty<int>() : _t.Leute); else for (int i = 0; i < x.Lager.Count; i++) { var b = lage!.Lager[i]; bool da = i == 0 || b.Steht; Lager(Lagername(i), Glied(x.Lager[i].Feld), da, da && i > 0 ? T("seite.spiel_essen_fuer", ("tage", Tage((int)b.EssenTage))) : "", x.Da.Where(l => l.Wo == i && !l.Hochtraeger && !(_t.Unterwegs && Gruppe?.Leute.Any(m => m.Nummer == l.Nummer) == true)).Select(l => l.Nummer)); }
         var (gx, gy) = P(f.Count - 1); int gipfel = g.OrteAmFeld(f[^1]).FirstOrDefault(o => g.Orte[o].Art == "gipfel", -1);
         // Die Schilder stehen links über ihrem Punkt und rücken auseinander, bis sich keins mehr überdeckt. Ganz oben ist die Überschrift
-        const int Hoch = 72, Abstand = 30; var ys = lager.Select(l => l!["schild"]!.GetValue<int>()).Append(gy - 34).ToArray(); for (int i = 1; i < ys.Length; i++) ys[i] = Math.Min(ys[i], ys[i - 1] - Abstand); int mindestens = Hoch; for (int i = ys.Length - 1; i > 0 && ys[i] < mindestens; i--) { ys[i] = mindestens; mindestens += Abstand; } for (int i = 0; i < lager.Count; i++) lager[i]!["schild"] = ys[i];
+        int Hoch = 72, Abstand = lager.Count > 6 ? 26 : 30; var ys = lager.Select(l => l!["schild"]!.GetValue<int>()).Append(gy - 34).ToArray(); for (int i = 1; i < ys.Length; i++) ys[i] = Math.Min(ys[i], ys[i - 1] - Abstand); int mindestens = Hoch; for (int i = ys.Length - 1; i > 0 && ys[i] < mindestens; i--) { ys[i] = mindestens; mindestens += Abstand; } for (int i = 0; i < lager.Count; i++) lager[i]!["schild"] = ys[i];
+        // Und so weit links, dass keins die Linie verdeckt, die neben ihm hochgeht
+        int Rand(int px, int y) => Math.Min(px - 16, punkte.Select(P).Where(p => p.Y > y - 24 && p.Y < y + 12).Select(p => p.X - 9).DefaultIfEmpty(px).Min()); for (int i = 0; i < lager.Count; i++) lager[i]!["rand"] = Rand(lager[i]!["x"]!.GetValue<int>(), ys[i]);
         return new JsonObject
         {
             ["titel"] = Titel, ["begangen"] = Liste(punkte.Where(i => i <= weit).Append(weit).Distinct().Select(N)), ["offen"] = Liste(punkte.Where(i => i >= weit).Prepend(weit).Distinct().Select(N)), ["lager"] = Liste(lager), ["karte"] = true,
             ["hier"] = hier < 0 ? new JsonObject() : new JsonObject { ["hoehe"] = Fmt.Meter(g.Z[f[hier]]), ["x"] = P(hier).X, ["y"] = P(hier).Y, ["leute"] = Liste(Gruppe!.Leute.Take(5).Select(l => (JsonNode?)Gesicht(l.Nummer))) },
-            ["gipfel"] = new JsonObject { ["name"] = gipfel >= 0 ? _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[gipfel].Name, Englisch) : T("seite.spiel_routenende"), ["hoehe"] = Fmt.Meter(g.Z[f[^1]]), ["x"] = gx, ["y"] = gy, ["schild"] = ys[^1] },
+            ["gipfel"] = new JsonObject { ["name"] = gipfel >= 0 ? _kern.Bergnamen.Ort(_z.Gebiet, g.Orte[gipfel].Name, Englisch) : T("seite.spiel_routenende"), ["hoehe"] = Fmt.Meter(g.Z[f[^1]]), ["x"] = gx, ["y"] = gy, ["schild"] = ys[^1], ["rand"] = Rand(gx, ys[^1]) },
         };
     }
 

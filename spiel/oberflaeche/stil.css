@@ -225,6 +225,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .mensch { display: flex; align-items: center; gap: 12px; min-height: 44px; min-width: 0; }
 .mensch .name { flex: 1; font-weight: 600; }
 .menschen { display: grid; grid-template-columns: 1fr 1fr; column-gap: 34px; }
+.seil .menschen { column-gap: 22px; } .seil .mensch { gap: 8px; }
 .paar .wert { font-weight: 500; text-align: right; }
 .koepfe { display: flex; gap: 6px; }
 
@@ -251,12 +252,14 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .ding { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 12px; }
 .ding + .ding { border-left: 1px solid #B9AE97; padding-left: 28px; }
 .ding h3 { font-size: 24px; line-height: 1.14; font-weight: 600; }
+.streifen .hand { flex: 1 1 0; min-width: 0; max-height: 162px; overflow-y: auto; }
+.ding + .hand { padding-left: 28px; }
 .expedition .mitte { flex: 1; min-height: 0; display: flex; gap: 18px; }
 .bergkarte { width: 760px; flex: none; }
 .bergkarte .blatt { position: relative; padding: 18px 22px; overflow: hidden; }
-.bergkarte .oben { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; }
+.bergkarte .oben { display: flex; align-items: center; }
 .bergkarte h2 { font-size: 25px; line-height: 1; font-weight: 700; }
-.bergkarte .spaeter { color: #45423A; }
+.bergkarte .spaeter { position: absolute; z-index: 2; right: 40px; bottom: 18px; color: #45423A; }
 .zeichnungsflaeche { position: absolute; left: 22px; bottom: 0; width: 716px; height: 372px; }
 .linien { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bergbild.ohne .linien { position: static; }
@@ -264,7 +267,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .lagerschild strong { font-size: 16px; font-weight: 600; color: var(--tinte); }
 .lagerschild .koepfe { gap: 0; }
 .lagerschild .koepfe .gesicht + .gesicht { margin-left: -9px; }
-.lagerschild .vorrat { margin-left: 8px; }
+.lagerschild .vorrat { display: inline; padding: 0; margin-left: 8px; line-height: inherit; }
 .koepfe .gesicht { flex: none; }
 .lagerschild.hier { background: #E0D7C3; padding: 2px 7px; border-radius: 3px; }
 .kasten.team .andere { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--rand); }
@@ -299,10 +302,12 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .dialog .blatt { padding: 28px 38px; gap: 18px; }
 .dialog h2 { font-size: 31px; line-height: 1.1; font-weight: 700; }
 .dialog h3 { font-size: 21px; font-weight: 600; }
-.dialog .wer { max-height: 384px; overflow-y: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+.dialog .wer { max-height: 184px; flex: none; overflow-y: auto; display: flex; flex-wrap: wrap; gap: 10px; }
 .person { display: flex; align-items: center; gap: 11px; height: 54px; padding: 0 16px 0 9px; border-radius: 4px; font-size: 17px; font-weight: 600; background: rgba(255, 255, 255, 0.28); border: 1px solid #5B564A; color: var(--tinte); }
 .person > span:last-child:not(.gesicht) { font-size: 15px; font-weight: 400; }
 .zwei { display: flex; gap: 30px; }
+.dialog .zwei { max-height: 470px; overflow-y: auto; }
+.dialog .aufgabe { flex: none; }
 .zwei > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 9px; }
 .dialog .ende { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #B9AE97; padding-top: 16px; }
 .haken { display: flex; align-items: center; gap: 10px; padding: 0; border: 0; background: none; color: var(--tinte); font-size: 16px; }

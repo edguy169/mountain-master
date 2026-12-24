@@ -72,6 +72,9 @@ class Seite:
         """Steht auf der Seite die 3D-Ansicht, wartet er, bis sie fertig gezeichnet ist."""
         if not await s.g.evaluate('!!document.querySelector("#seite .berg3d")'):return
         await s.g.wait_for_function('document.body.getAttribute("data-berg")!==null&&!!window.Berg3D',timeout=sekunden*1000);await s.g.evaluate('window.Berg3D.ansicht.fertig(400)')
+    async def malen(s,an):
+        """Ohne Grafikkarte dauert jedes Bild vom Berg Sekunden. Zwischen den Fotos wird deshalb nicht gemalt."""
+        await s.g.wait_for_function('!!window.Berg3D',timeout=60000);await s.g.evaluate('an=>{const R=Berg3D.ansicht.R;if(!R.__malt)R.__malt=R.render;R.render=an?R.__malt:()=>{}}',an)
     async def miss(s,css,nach):
         """Zeit vom Klick, bis die nächste Seite steht, in der Seite selbst gemessen (P324, 0,2 s)."""
         await s.berg();await s.g.evaluate(RUHE)      # das Betreten einer Gegend hat seine eigene Grenze

@@ -52,7 +52,7 @@
     if (hier) teile.push(svg('circle', { cx: hier.x, cy: hier.y, r: 7, class: 'hier' }));
     // Schilder stehen links über der Linie, dort ist Himmel
     function schild(o) {
-      return h('div', '.lagerschild', { stil: { right: (716 - o.x + 16) + 'px', top: (o.schild - 18) + 'px' } }, [
+      return h('div', '.lagerschild', { stil: { right: (716 - o.rand) + 'px', top: (o.schild - 6) + 'px', transform: 'translateY(-50%)' } }, [
         o.leute && o.leute.length ? h('span', '.koepfe', null, o.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); })) : null,
         h('span', '', null, [h('strong', '', null, o.name), ' ' + o.hoehe, o.vorrat ? h('span', '.vorrat', null, o.vorrat) : null])
       ]);
@@ -126,10 +126,10 @@
     }
     return h('section', '.papier.dialog.breit', { role: 'dialog' }, h('div', '.blatt', null, [
       h('h2', '', null, t('seite.morgen_titel')),
-      h('div', '.wer', null, d.leute.map(function (p) {
+      h('div', '.wer', { id: 'morgenwer' }, d.leute.map(function (p) {
         return h('button', '.person', { bei: s(m, 'person', { id: p.id }), an: p.an, merk: p.id }, [B.gesicht(p.gesicht, '.rundbild.g38'), p.name, p.zustand ? h('span', '', null, p.zustand) : null]);
       })),
-      h('div', '.zwei', null, [
+      h('div', '.zwei', { id: 'morgenwas' }, [
         h('div', '', null, [h('h3', '', null, t('seite.morgen_am_berg')), aufgaben(d.am_berg)]),
         h('div', '', null, [h('h3', '', null, d.lager), aufgaben(d.im_lager)])
       ]),
@@ -184,7 +184,7 @@
       return h('button', '', { bei: s(b, 'spielweise', { nr: i }), an: i === d.spielweise, merk: 'spiel' + i }, t(k));
     })), h('main', '.amberg', null, [
       h('section', '.ansicht', { id: 'ansicht' }, B.platz3d('berg', d.umplanen ? h('button', '.klein', { bei: s('berg', 'umplanen'), merk: 'umplanen' }, t('seite.alle_umplanen')) : h('span'))),
-      h('div', '.szenenspalte', { id: 'szenenspalte' }, [
+      h('div', '.szenenspalte', { id: 'szene ' + d.leiste.datum + d.leiste.uhr + d.titel }, [
         h('section', '.papier.szene', null, h('div', '.blatt', null, [
           d.notfall ? h('div', '.notfall', null, [B.zeichen('warn', 19, 2), t('seite.berg_notfall')]) : null,
           h('div', '.inhalt', null, [

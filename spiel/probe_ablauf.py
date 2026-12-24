@@ -236,8 +236,8 @@ async def auf_tour(s,ok,wie,foto):
     """Eine kleine Tour am El Capitan und eine Belagerung am Everest, jede Seite prüfen."""
     async def seite(n):
         await s.pruefe(f'{wie} {n}')
-        if foto:await s.foto(foto(n))
-    await losgehen(s,frei=True);await seite('expedition_start');await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await s.pruefe(f'{wie} vorraete am Ausgangspunkt');await s.klick(css='.kreuz',nach='expedition')
+        if foto:await s.malen(True);await s.foto(foto(n));await s.malen(False)
+    await s.malen(False);await losgehen(s,frei=True);await seite('expedition_start');await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await s.pruefe(f'{wie} vorraete am Ausgangspunkt');await s.klick(css='.kreuz',nach='expedition')
     await s.klick(merk='jetzt0_1',nach='expedition');await s.pruefe(f'{wie} einen Tag gewartet');await s.klick(merk='jetzt0_0',nach='berg');await s.pruefe(f'{wie} berg am Anfang')
     # Weiter, bis sie in der Wand sind, dann alle Seiten ansehen
     not_da=False;bilder=False

@@ -166,7 +166,7 @@ public sealed partial class Spielwerte
     // ---- Zum Nachlesen ------------------------------------------------------------------------------------------------------------------------------------
 
     public void BlattWaehlen(string was) => _t.Blatt = was;
-    private IEnumerable<Tagebucheintrag> Szenentagebuch() { if (_kern.Szenen is not { } f) yield break; for (int i = 0; i < f.Tagebuch.Count; i++) { if (ReferenceEquals(f.Tagebuch[i], f.Offen) && _t.Laeuft) continue; var z = f.Zeile(i); yield return new(z.Tag, (int)Math.Round(f.Tagebuch[i].Uhr), z.Wahl is null ? z.Satz : T("seite.spiel_tagebuch_wahl", ("satz", z.Satz), ("wahl", z.Wahl))); } }
+    private IEnumerable<Tagebucheintrag> Szenentagebuch() { if (_kern.Szenen is not { } f) yield break; for (int i = 0; i < f.Tagebuch.Count; i++) { if (ReferenceEquals(f.Tagebuch[i], f.Offen) && _t.Laeuft) continue; var z = f.Zeile(i); yield return new(z.Tag, (int)Math.Round(f.Tagebuch[i].Uhr), z.Wahl is null || f.Tagebuch[i].Wahlen.Count(w => w.Geht) < 2 ? z.Satz : T("seite.spiel_tagebuch_wahl", ("satz", z.Satz), ("wahl", z.Wahl))); } }
 
     private IEnumerable<Tagebucheintrag> Lagertagebuch() => _kern.Lagerszenen is not { } l ? Array.Empty<Tagebucheintrag>() : l.Tagebuch.Select(s => new Tagebucheintrag(s.Tag, (int)Math.Round(s.Uhr), string.Join(' ', s.Jetzt.Select(l.Erzaehler.Text))));
 
