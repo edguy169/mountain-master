@@ -77,6 +77,48 @@ public static class Bezeichnungen
         [Vorlagenstufe.Elite] = "kletterer.vorlage_elite",
     };
 
+    /// <summary>Nach dem Namen in daten/gesichter.json.</summary>
+    public static readonly IReadOnlyDictionary<string, string> Frisuren = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["Side parting"] = "kletterer.frisur_side_parting", ["Parting left"] = "kletterer.frisur_parting_left", ["Swept back"] = "kletterer.frisur_swept_back",
+        ["Crew cut"] = "kletterer.frisur_crew_cut", ["Tousled"] = "kletterer.frisur_tousled", ["Long"] = "kletterer.frisur_long",
+        ["Middle parting"] = "kletterer.frisur_middle_parting", ["Buzz cut"] = "kletterer.frisur_buzz_cut", ["Shaved"] = "kletterer.frisur_shaved",
+        ["Undercut"] = "kletterer.frisur_undercut", ["Man bun"] = "kletterer.frisur_man_bun", ["Receding"] = "kletterer.frisur_receding",
+        ["Shoulder length"] = "kletterer.frisur_shoulder_length", ["Tied back"] = "kletterer.frisur_tied_back", ["Braid"] = "kletterer.frisur_braid",
+        ["Short"] = "kletterer.frisur_short", ["Very short"] = "kletterer.frisur_very_short", ["Bob"] = "kletterer.frisur_bob",
+        ["Curly perm"] = "kletterer.frisur_curly_perm", ["Bun"] = "kletterer.frisur_bun",
+    };
+
+    /// <summary>Nach Kennung der Haarfarbe.</summary>
+    public static readonly IReadOnlyDictionary<string, string> Haarfarben = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["BLACK"] = "kletterer.haar_black", ["DARK_BROWN"] = "kletterer.haar_dark_brown", ["BROWN"] = "kletterer.haar_brown",
+        ["LIGHT_BROWN"] = "kletterer.haar_light_brown", ["BLOND"] = "kletterer.haar_blond", ["RED"] = "kletterer.haar_red",
+    };
+
+    /// <summary>Nach Kennung des Barts, "" ist glatt.</summary>
+    public static readonly IReadOnlyDictionary<string, string> Baerte = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        [""] = "kletterer.bart_glatt", ["stoppeln"] = "kletterer.bart_stoppeln", ["schnauz_schmal"] = "kletterer.bart_schnauz_schmal",
+        ["schnauz_normal"] = "kletterer.bart_schnauz_normal", ["schnauz_fett"] = "kletterer.bart_schnauz_fett", ["vollbart"] = "kletterer.bart_vollbart",
+    };
+
+    /// <summary>Was man auf dem Kopf trägt.</summary>
+    public static readonly IReadOnlyDictionary<string, string> Koepfe = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["nichts"] = "kletterer.kopf_nichts", ["muetze"] = "kletterer.kopf_muetze", ["hut"] = "kletterer.kopf_hut",
+        ["stirnband"] = "kletterer.kopf_stirnband", ["stirn"] = "kletterer.kopf_stirn", ["helm"] = "kletterer.kopf_helm",
+        ["kapuze"] = "kletterer.kopf_kapuze", ["kapuze_fell"] = "kletterer.kopf_kapuze_fell",
+    };
+
+    /// <summary>Die sieben Aussehen (Herkunft des Gesichts).</summary>
+    public static readonly IReadOnlyDictionary<string, string> Typen = new Dictionary<string, string>(StringComparer.Ordinal)
+    {
+        ["europa"] = "kletterer.typ_europa", ["afrika"] = "kletterer.typ_afrika", ["ostasien"] = "kletterer.typ_ostasien",
+        ["suedasien"] = "kletterer.typ_suedasien", ["zentralasien"] = "kletterer.typ_zentralasien", ["anden"] = "kletterer.typ_anden",
+        ["gemischt"] = "kletterer.typ_gemischt",
+    };
+
     public static string Schluessel(Faehigkeit f) => Nach[f.Code()];
     public static string Schluessel(Vorlagenstufe s) => Stufen[s];
     public static string Schluessel(Talentstufe t) => Nach[t.Code()];

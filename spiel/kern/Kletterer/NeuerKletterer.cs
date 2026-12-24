@@ -321,7 +321,9 @@ public sealed class NeuerKletterer
             Eigenschaften = Eigenschaften.Select(c => _a.Eigenschaften.Finde(c)!.Nr).ToList(),
             Zahl = _a.Gesicht(Aussehen.Typ, Frau, Aussehen.Gesicht).Zahl,
             Wahl = Aussehen,
+            Entstanden = Jahr,
         };
+        k.Miene = _a.Gesichter.Miene(k.Zahl, Eigenschaften, Gesichter.Jahrzehnt(Jahr));
         return kartei.Nimm(k);
     }
 }

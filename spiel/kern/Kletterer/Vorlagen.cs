@@ -51,12 +51,25 @@ public static class Teams
                 if (!n.WuerfleName(r)) n.Frau = false;
                 n.WuerfleAussehen(r);
             }
-            team.Add(n.Fertig(kartei, r));
+            team.Add(MitEigenemGesicht(anlage, n.Fertig(kartei, r), r));
         }
         return team;
     }
 
     /// <summary>Legt einen Kletterer nach der Vorlage an.</summary>
     public static Kletterer AusVorlage(Anlage anlage, Kartei kartei, Zufall r, Vorlage vorlage, int jahr = Startregeln.ErstesJahr) =>
-        NeuerKletterer.AusVorlage(anlage, kartei, r, vorlage, jahr, r.Random() < Frauenanteil(jahr)).Fertig(kartei, r);
+        MitEigenemGesicht(anlage, NeuerKletterer.AusVorlage(anlage, kartei, r, vorlage, jahr, r.Random() < Frauenanteil(jahr)).Fertig(kartei, r), r);
+
+    /// <summary>
+    /// Gewürfelte Leute bekommen ihr eigenes Gesicht aus ihrer Zahl (P313), nicht eines der 30 fertigen. Die 30 sind die
+    /// Auswahl für den, der selbst baut.
+    /// </summary>
+    private static Kletterer MitEigenemGesicht(Anlage anlage, Kletterer k, Zufall r)
+    {
+        k.Wahl = null;
+        k.Zahl = r.RandRange(1L << 31);
+        var codes = k.Eigenschaften.Select(nr => anlage.Eigenschaften[nr].Code).ToList();
+        k.Miene = anlage.Gesichter.Miene(k.Zahl, codes, Gesichter.Jahrzehnt(k.Entstanden));
+        return k;
+    }
 }

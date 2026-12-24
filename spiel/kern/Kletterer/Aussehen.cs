@@ -30,6 +30,10 @@ public sealed partial class Kletterer
     public long Zahl { get; set; }
     /// <summary>Nur beim Spieler: was er selbst gewählt hat.</summary>
     public AussehenWahl? Wahl { get; set; }
+    /// <summary>Die Miene aus dem Charakter, einmal beim Entstehen festgelegt (P325).</summary>
+    public string Miene { get; set; } = "ruhig";
+    /// <summary>Das Jahr, in dem er im Spiel entstanden ist. Von da an gibt es Bilder.</summary>
+    public int Entstanden { get; set; } = Startregeln.ErstesJahr;
 }
 
 public sealed partial class Kartei
@@ -37,6 +41,8 @@ public sealed partial class Kartei
     static partial void SchreibeMehr(Kletterer k, System.Text.Json.Nodes.JsonObject o)
     {
         o["zahl"] = k.Zahl;
+        o["miene"] = k.Miene;
+        o["seit"] = k.Entstanden;
         if (k.Wahl is { } w)
             o["wahl"] = new System.Text.Json.Nodes.JsonObject
             {
@@ -48,6 +54,8 @@ public sealed partial class Kartei
     static partial void LiesMehr(System.Text.Json.Nodes.JsonObject o, Kletterer k)
     {
         k.Zahl = o["zahl"]!.GetValue<long>();
+        k.Miene = o["miene"]!.GetValue<string>();
+        k.Entstanden = o["seit"]!.GetValue<int>();
         if (o["wahl"] is System.Text.Json.Nodes.JsonObject w)
             k.Wahl = new AussehenWahl
             {

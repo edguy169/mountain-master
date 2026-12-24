@@ -9,6 +9,8 @@ public sealed class Anlage
 
     public Eigenschaften Eigenschaften { get; }
     public Namen Namen { get; }
+
+    public Gesichter Gesichter { get; }
     public Profile Profile { get; }
 
     /// <summary>Die 35 Länder.</summary>
@@ -37,6 +39,7 @@ public sealed class Anlage
         var herkunft = daten("herkunft");
         var gesichter = daten("gesichter");
         Namen = new Namen(namen);
+        Gesichter = new Gesichter(gesichter, namen, Namen);
         Profile = new Profile(herkunft);
         Laender = Namen.Laender.ToArray();
 
@@ -79,12 +82,11 @@ public sealed class Anlage
             .ToHashSet(StringComparer.Ordinal);
     }
 
-    public static int Jahrzehnt(int jahr) => Math.Min(2010, Math.Max(1960, jahr / 10 * 10));
 
     /// <summary>So heißt der Ort. Städte heißen wie ihre Kennung, Bergregionen haben ihren Namen in daten/herkunft.json.</summary>
     public string OrtsName(string ort) => _ortsName.GetValueOrDefault(ort, ort);
 
-    public IReadOnlyList<string> Frisuren(bool frau, int jahr) => _frisuren[(frau, Jahrzehnt(jahr))];
+    public IReadOnlyList<string> Frisuren(bool frau, int jahr) => _frisuren[(frau, Gesichter.Jahrzehnt(jahr))];
 
     public IReadOnlyCollection<string> GesichtsTypen => _gesichter.Keys.Select(k => k[..^1]).Distinct().ToList();
 
@@ -127,7 +129,7 @@ public sealed class Anlage
     /// <summary>Das ganze Aussehen auf einmal (P311, "Random look").</summary>
     public AussehenWahl WuerfleAussehen(Zufall r, string liste, bool frau, int jahr)
     {
-        int jz = Jahrzehnt(jahr);
+        int jz = Gesichter.Jahrzehnt(jahr);
         string typ = Namen.Typ(liste);
         // Außerhalb Europas sind die Haare schwarz (daten/namen.json führt nicht für jede Liste Farben).
         var (farben, gewichte) = typ == "europa" && _haarJeListe.TryGetValue(liste, out var haar) ? haar : (new[] { "BLACK" }, new[] { 1.0 });

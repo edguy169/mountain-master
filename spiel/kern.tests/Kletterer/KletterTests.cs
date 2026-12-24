@@ -80,6 +80,10 @@ public static class KletterTests
             Talent = (Talentstufe)r.RandRange(5), Schwerpunkt = s, Eigenschaften = e.Wuerfle(r, regionen[(int)r.RandRange(regionen.Count)], s),
         };
         foreach (var f in Enum.GetValues<Faehigkeit>()) k[f] = (int)r.RandInt(1, 10);
+        k.Zahl = r.RandRange(1L << 31);
+        k.Miene = r.Choice(new[] { "laechelt", "grimmig", "skeptisch", "ruhig" });
+        k.Entstanden = (int)r.RandInt(1963, 2020);
+        if (r.Random() < .5) k.Wahl = new AussehenWahl { Typ = "anden", Gesicht = (int)r.RandRange(30), Frisur = "Long", Haarfarbe = "RED", Bart = "vollbart", Brille = true, Kopf = "helm" };
         return k;
     }
 

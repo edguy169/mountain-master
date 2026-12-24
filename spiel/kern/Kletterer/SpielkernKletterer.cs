@@ -35,6 +35,11 @@ public sealed partial class Spielkern
     public NeuerKletterer NeuerKletterer(Vorlage vorlage, int jahr = Startregeln.ErstesJahr) =>
         MountainMaster.Kern.NeuerKletterer.AusVorlage(Anlage, Kartei, Wuerfel, vorlage, jahr);
 
+    /// <summary>Alle Angaben für den Zeichner. <paramref name="heute"/> ist bei Toten der Todestag.</summary>
+    public System.Text.Json.Nodes.JsonObject Bild(Kletterer k, DateOnly heute, Befinden? befinden = null) =>
+        Anlage.Gesichter.Bild(k, heute.Year, k.Eigenschaften.Select(nr => Eigenschaften[nr].Code).ToList(), befinden,
+            k.Wahl is { } w ? Anlage.Gesicht(w.Typ, k.Frau, w.Gesicht).Mager : null);
+
     public List<Kletterer> Zufallsteam(int anzahl, int jahr = Startregeln.ErstesJahr) => Teams.Gewuerfelt(Anlage, Kartei, Wuerfel, anzahl, jahr);
 
     private void SpeichereKletterer(JsonObject stand)
