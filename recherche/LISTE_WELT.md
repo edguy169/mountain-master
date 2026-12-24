@@ -167,7 +167,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Trisul I (7120 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_TRISUL_I.json`
 - [x] Dunagiri (7066 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_DUNAGIRI.json`
 - [ ] Maiktoli (6803 m), 3, `recherche/massiv_121/OBJ_HIMALAYA_KUMAON_HIMALAYA_MAIKTOLI.json`
-- [ ] Nanda Kot (6861 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_KOT.json`
+- [x] Nanda Kot (6861 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_NANDA_KOT.json`
 - [ ] Devistan I (6678 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_DEVISTAN_I.json`
 
 ### Stück 105.1 Garhwal Himalaya, Meru Peak (12 Ziele, 57 Einträge)
