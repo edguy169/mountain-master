@@ -159,12 +159,13 @@
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214310.pdf",
-    "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak"
+    "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak",
+    "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
    ],
-   "offen": "Linke Randlinie der Nordwestwand. Der alte Bestand nennt 1955 den Grat als Normalweg. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Linke Randlinie der Nordwestwand. Der alte Bestand nennt 1955 den Grat als Normalweg. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt. Das American Alpine Journal bestätigt: Grat über den Skrjabina (4753 m), 1955 Schubin, 4B. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "Семенова Тянь-Шанского через пик Скрябина по гребню 4Б описание маршрута Шубина",
+    "Semenov-Tian-Shansky peak ridge over Pik Skryabin Shubin 1955 first ascent route description",
     "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
    ]
   },
@@ -294,8 +295,8 @@
    ],
    "offen": "Nur der Name ist belegt, aus dem alten Bestand. Abschnitte frei geschätzt.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
     "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова Тянь-Шанского по северной стене первовосхождение 1960 маршрут описание",
     "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
    ]
   },
@@ -421,13 +422,13 @@
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214310.pdf",
-    "https://alpfederation.ru/mountainroute/3907/"
+    "https://alpfederation.ru/mountainroute/3907/",
+    "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
    ],
-   "offen": "Wird auch als Abstieg benutzt. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Wird auch als Abstieg benutzt. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt. Nach dem American Alpine Journal liegt er auf flacherem Gelände links in der Nordwestwand Richtung Skrjabina, links eines großen Eisbruchs. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "Семенова Тянь-Шанского по северо-западной стене 3А Евсюкова описание участки веревки",
+    "Семенова Тянь-Шанского 3А Евсюкова маршрут бергшрунд веревки гребень вершина отчет восхождение СЗ склон"
    ]
   },
   {
@@ -443,7 +444,7 @@
    "grad_original": "3A, im eigenen Bericht 4A (russisch)",
    "grad_uiaa": "III+",
    "wert_fels": 4,
-   "wert_eis": 4,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
@@ -462,18 +463,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestwand rechts, Einstieg (4200 m)",
+     "name": "Plakuschtschew: Einstieg von Westen (4200 m)",
      "lat": 42.5188,
      "lon": 74.5638,
      "z": 4200,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Rippe auf 4600 m",
-     "lat": 42.5195,
-     "lon": 74.5672,
-     "z": 4600,
-     "genau": "geschätzt"
+     "name": "Nordgrat (4450 m)",
+     "lat": 42.5188,
+     "lon": 74.5638,
+     "z": 4450,
+     "genau": false
     },
     {
      "name": "Gipfel Semjonow-Tienschanski",
@@ -501,7 +502,7 @@
      "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
     },
     {
-     "name": "Zum rechten Einstieg",
+     "name": "Gletscher zum Einstieg (4200 m)",
      "von_z": 3900,
      "bis_z": 4200,
      "baustein": "Flacher Gletscher",
@@ -514,51 +515,51 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+     "quelle": "https://summitx.info/en/articles/64777981"
     },
     {
-     "name": "Rinne",
+     "name": "Von Westen auf den Nordgrat, rund 300 m im 3. Grad",
      "von_z": 4200,
-     "bis_z": 4600,
-     "baustein": "Rinne",
-     "fels": 0,
-     "eis": 4,
+     "bis_z": 4450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
      "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+     "quelle": "https://summitx.info/en/articles/64777981"
     },
     {
-     "name": "Rippe zum Gipfel",
-     "von_z": 4600,
+     "name": "Nordgrat zum Gipfel, rund 520 m im 4. Grad",
+     "von_z": 4450,
      "bis_z": 4895,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 2,
-     "steil_grad": 40,
-     "griffe": 4,
+     "steil_grad": 50,
+     "griffe": 3,
      "haken": 1,
      "fest": null,
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://alpfederation.ru/mountainroute/3907/"
+     "quelle": "https://summitx.info/en/articles/64777981"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214310.pdf",
-    "https://alpfederation.ru/mountainroute/3907/"
+    "https://alpfederation.ru/mountainroute/3907/",
+    "https://summitx.info/en/articles/64777981",
+    "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
    ],
-   "offen": "Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach der Zusammenfassung des Berichts vom 9. Juli 1987: von Westen über den Nordgrat, 820 m, davon 300 m 3. Grad und 520 m 4. Grad, 10 Stunden. Reihenfolge der Grade und Höhen angenommen.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "пик Семенова Тянь-Шанского 3А Плакущева 1987 северо-западная стена маршрут описание"
    ]
   },
   {
@@ -573,8 +574,8 @@
    "frei_bis_1962": null,
    "grad_original": "5B, auch 5A Winter (russisch)",
    "grad_uiaa": "V, WI4",
-   "wert_fels": 5,
-   "wert_eis": 5,
+   "wert_fels": 3,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
@@ -593,18 +594,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des Westkuloirs (4200 m)",
+     "name": "Fedorow: Fuß des Westkuloirs (4180 m)",
      "lat": 42.5175,
      "lon": 74.5645,
-     "z": 4200,
-     "genau": "geschätzt"
+     "z": 4180,
+     "genau": false
     },
     {
-     "name": "Kuloir auf 4650 m",
-     "lat": 42.519,
-     "lon": 74.5682,
-     "z": 4650,
-     "genau": "geschätzt"
+     "name": "Ausstieg aus dem Kuloir (4750 m)",
+     "lat": 42.5175,
+     "lon": 74.5645,
+     "z": 4750,
+     "genau": false
     },
     {
      "name": "Gipfel Semjonow-Tienschanski",
@@ -629,67 +630,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
     },
     {
-     "name": "Zum Kuloir",
+     "name": "Gletscher zum Kuloir (4180 m)",
      "von_z": 3900,
-     "bis_z": 4200,
-     "baustein": "Randkluft",
+     "bis_z": 4180,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/routes/71314107"
     },
     {
-     "name": "Großes Kuloir",
-     "von_z": 4200,
-     "bis_z": 4650,
+     "name": "Eiskuloir, 600 m in rund 20 Seillängen, mittelsteiles Eis, Steinschlag",
+     "von_z": 4180,
+     "bis_z": 4750,
      "baustein": "Rinne",
-     "fels": 3,
-     "eis": 5,
-     "steil_grad": 65,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 4650,
-     "bis_z": 4895,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
+     "fels": 0,
      "eis": 4,
      "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/71314107"
+    },
+    {
+     "name": "Felsband unter dem Gipfel, rund 170 m im 3. Grad",
+     "von_z": 4750,
+     "bis_z": 4895,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/routes/71314107"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://4sport.ua/articles?id=14244",
-    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://summitx.info/en/routes/71314107"
    ],
-   "offen": "Winterbegehung. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Winter 2012/13. Kuloir 600 m, Felsband 169 m, zusammen 726 Höhenmeter. Abstieg über den 3A-Weg. Grad je nach Quelle 5A oder 5B.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "пик Семенова Тянь-Шанского большой кулуар западной стены Федорова 5Б отчет участки зима 2013"
    ]
   },
   {
@@ -702,10 +702,10 @@
    "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "5A Winter (russisch)",
+   "grad_original": "5A Winter (russisch), Eis AI5, M4",
    "grad_uiaa": "V, WI4, M3",
    "wert_fels": 5,
-   "wert_eis": 6,
+   "wert_eis": 7,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
@@ -724,18 +724,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Westwand (4200 m)",
+     "name": "Daschkewitsch: Fuß der Westwand (4120 m)",
      "lat": 42.516,
      "lon": 74.565,
-     "z": 4200,
-     "genau": "geschätzt"
+     "z": 4120,
+     "genau": false
     },
     {
-     "name": "Zwischen den Pfeilern (4600 m)",
-     "lat": 42.518,
-     "lon": 74.568,
-     "z": 4600,
-     "genau": "geschätzt"
+     "name": "Ende der Eisrinne (4540 m)",
+     "lat": 42.516,
+     "lon": 74.565,
+     "z": 4540,
+     "genau": false
     },
     {
      "name": "Gipfel Semjonow-Tienschanski",
@@ -760,67 +760,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
     },
     {
-     "name": "Zum Einstieg",
+     "name": "Gletscher zum Einstieg (4120 m)",
      "von_z": 3900,
-     "bis_z": 4200,
+     "bis_z": 4120,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/routes/71314385"
     },
     {
-     "name": "Schmaler vereister Kamin",
-     "von_z": 4200,
-     "bis_z": 4600,
+     "name": "Schmale eisgefüllte Rinne zwischen zwei Pfeilern, rund 600 m, viel senkrechtes Eis bis AI5 und M4",
+     "von_z": 4120,
+     "bis_z": 4540,
      "baustein": "Steiles und dünnes Eis",
-     "fels": 4,
-     "eis": 6,
-     "steil_grad": 75,
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "steinschlag",
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/routes/71314385"
     },
     {
-     "name": "Obere Wand",
-     "von_z": 4600,
+     "name": "Oberer Teil zum Gipfel",
+     "von_z": 4540,
      "bis_z": 4895,
-     "baustein": "Verschneidung",
-     "fels": 5,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
      "eis": 3,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/routes/71314385"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://4sport.ua/articles?id=14244",
-    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://summitx.info/en/routes/71314385"
    ],
-   "offen": "Kamin zwischen den Pfeilern Sacharow und Nikiforenko. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Winter 2012/13, 4116 bis 4906 m, im Mittel 45 Grad, Abstieg über den 3A-Weg. Eine Übersicht von 2015 nennt A. Daschkewitsch und 2011. Den Teil über der Rinne beschreibt keine Quelle.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "Дашкевич Семенов Чищик зима 2013 пик Семенова Тянь-Шанского западная стена камин 5А описание"
    ]
   },
   {
@@ -836,7 +835,7 @@
    "grad_original": "4A (russisch), Alpine D",
    "grad_uiaa": "IV",
    "wert_fels": 4,
-   "wert_eis": 4,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -855,18 +854,11 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestwand, Einstieg (4200 m)",
+     "name": "Schneeschulter, zwei Drittel der Wand (4560 m)",
      "lat": 42.5197,
      "lon": 74.5636,
-     "z": 4200,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Schneeschulter (4650 m)",
-     "lat": 42.5202,
-     "lon": 74.5674,
-     "z": 4650,
-     "genau": "geschätzt"
+     "z": 4560,
+     "genau": false
     },
     {
      "name": "Gipfel Semjonow-Tienschanski",
@@ -896,61 +888,93 @@
     {
      "name": "120 m Anlauf um 30 Grad",
      "von_z": 3900,
-     "bis_z": 4200,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 3960,
+     "baustein": "Firnhang",
      "fels": 0,
-     "eis": 2,
+     "eis": 1,
      "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "spalten",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
     },
     {
-     "name": "Steiler Firn und Eis bis 70 Grad",
-     "von_z": 4200,
-     "bis_z": 4650,
+     "name": "Gleichmäßig 50 bis 55 Grad Firn und Eis",
+     "von_z": 3960,
+     "bis_z": 4420,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 65,
+     "steil_grad": 53,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
     },
     {
-     "name": "Drei Felslängen, Rinne und Grat",
-     "von_z": 4650,
-     "bis_z": 4895,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 3,
-     "haken": 2,
+     "name": "Steilstück um 65 bis 70 Grad zur Schneeschulter",
+     "von_z": 4420,
+     "bis_z": 4560,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 68,
+     "griffe": 0,
+     "haken": 0,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
+    },
+    {
+     "name": "Eis um 50 Grad über der Schulter",
+     "von_z": 4560,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
+    },
+    {
+     "name": "Drei Seillängen loser Fels, erst Rinne, dann steiler Grat",
+     "von_z": 4750,
+     "bis_z": 4895,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/",
+    "https://summitx.info/en/routes/65123803"
    ],
-   "offen": "Abstieg im Schneetreiben mit rund 12 Abseilstellen durch Eisbrüche. Verlauf geschätzt.",
+   "offen": "Nach dem Bericht im American Alpine Journal: Nordwestwand rund 1000 m, Lager am Wandfuß auf 3900 m, 4A. Abstieg im Sturm durch die Eisbrüche auf rund 4700 m mit etwa 12 Abseilstellen. Zwischenhöhen geschätzt.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "Aitken Pototsky 2015 Semenov Tian Shansky northwest face new route pitches AAJ"
    ]
   },
   {
@@ -965,7 +989,7 @@
    "frei_bis_1962": null,
    "grad_original": "1. Sportklasse, keine genaue Kategorie gelesen",
    "grad_uiaa": "geschätzt IV",
-   "wert_fels": 5,
+   "wert_fels": 4,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -985,18 +1009,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Sattel südlich des Gipfels (4550 m)",
+     "name": "Sattel südöstlich des Gipfels (4620 m)",
      "lat": 42.5165,
      "lon": 74.569,
-     "z": 4550,
-     "genau": "geschätzt"
+     "z": 4620,
+     "genau": false
     },
     {
-     "name": "Südostgrat auf 4700 m",
-     "lat": 42.5185,
-     "lon": 74.57,
-     "z": 4700,
-     "genau": "geschätzt"
+     "name": "Südostgrat (4840 m)",
+     "lat": 42.5165,
+     "lon": 74.569,
+     "z": 4840,
+     "genau": false
     },
     {
      "name": "Gipfel Semjonow-Tienschanski",
@@ -1021,67 +1045,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/routes/58846159/materials"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
     },
     {
-     "name": "Anstieg in den Sattel",
+     "name": "Gletscher und Rinne in den Sattel",
      "von_z": 3900,
-     "bis_z": 4550,
+     "bis_z": 4620,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/routes/58846159/materials"
+     "quelle": "https://summitx.info/en/articles/64777990"
     },
     {
-     "name": "Felsgrat 840 m im vierten Grad",
-     "von_z": 4550,
-     "bis_z": 4700,
+     "name": "Grat, 840 m im 4. Grad mit Eisstellen",
+     "von_z": 4620,
+     "bis_z": 4840,
      "baustein": "Felsgrat",
-     "fels": 5,
-     "eis": 1,
-     "steil_grad": 40,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/routes/58846159/materials"
-    },
-    {
-     "name": "Gipfelstück",
-     "von_z": 4700,
-     "bis_z": 4895,
-     "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 2,
-     "steil_grad": 40,
-     "griffe": 4,
+     "steil_grad": 30,
+     "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/routes/58846159/materials"
+     "quelle": "https://summitx.info/en/articles/64777990"
+    },
+    {
+     "name": "Gipfelstück im 2. Grad",
+     "von_z": 4840,
+     "bis_z": 4895,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777990"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://summitx.info/en/routes/58846159/materials",
-    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://summitx.info/en/articles/64777990"
    ],
-   "offen": "Als erste Begehung des Grats gemeldet. Verlauf geschätzt.",
+   "offen": "Erste Begehung des Grats am 10. August 1987 gemeldet: 925 m, 275 Höhenmeter, 2,5 Kletterstunden. Die Längenangaben des Berichts gehen nicht ganz auf. Höhen des Sattels aus dem Höhenunterschied gerechnet.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "пик Семенова Тянь-Шанского юго-восточный гребень первопрохождение отчет седловина гребень 4 категории"
    ]
   },
   {
@@ -1109,25 +1132,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "name": "Fuß der Westwand (3700 m)",
      "lat": 42.51694,
      "lon": 74.55472,
-     "z": 3900,
-     "genau": "geschätzt"
+     "z": 3700,
+     "genau": false
     },
     {
-     "name": "Fuß der dritten Wand (4250 m)",
+     "name": "Wandausstieg (4300 m)",
      "lat": 42.5182,
      "lon": 74.5645,
-     "z": 4250,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Wandausstieg (4700 m)",
-     "lat": 42.5195,
-     "lon": 74.5685,
-     "z": 4700,
-     "genau": "geschätzt"
+     "z": 4300,
+     "genau": false
     },
     {
      "name": "Gipfel Semjonow-Tienschanski",
@@ -1139,80 +1155,65 @@
    ],
    "abschnitte": [
     {
-     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "name": "Vom Ratsek unter die Westwand",
      "von_z": 3300,
-     "bis_z": 3900,
+     "bis_z": 3700,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64778000"
+     "quelle": "https://summitx.info/en/articles/64778032"
     },
     {
-     "name": "Zur Wand",
-     "von_z": 3900,
-     "bis_z": 4250,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64778000"
-    },
-    {
-     "name": "Wandteil, 650 m",
-     "von_z": 4250,
-     "bis_z": 4700,
+     "name": "Westwand, rund 600 m um 65 Grad, viele Längen 5. und 6. Grad",
+     "von_z": 3700,
+     "bis_z": 4300,
      "baustein": "Steile Wand",
      "fels": 6,
      "eis": 4,
      "steil_grad": 65,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64778000"
+     "quelle": "https://summitx.info/en/articles/64778032"
     },
     {
-     "name": "Grat zum Gipfel",
-     "von_z": 4700,
+     "name": "Oberer Teil über der Wand zum Gipfel",
+     "von_z": 4300,
      "bis_z": 4895,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitx.info/en/articles/64778000"
+     "quelle": "https://summitx.info/en/articles/64778032"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://summitx.info/en/articles/64778000",
-    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://summitx.info/en/articles/64778032",
+    "https://summitx.info/en/articles/64778030",
+    "https://summitx.info/en/articles/64778007"
    ],
-   "offen": "Jahr und Mannschaft fehlen. 1000 Höhenmeter, davon 650 in der Wand. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Winterberichte 1994 und 1996: Wandteil 3700 bis 4300 und 3650 bis 4250 m, im Mittel 63 bis 65 Grad, 1600 m Kletterlänge. Sommerbericht Juli 1990: 970 m, 68 bis 70 Grad. Erstbegehung nicht belegt. Keine Quelle nennt lesbare Abschnitte.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "пик Семенова Тянь-Шанского правая часть третьей западной стены 5Б зимой отчет маршрут участки"
    ]
   },
   {
@@ -1337,13 +1338,13 @@
    "stufe": "B",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214310.pdf",
-    "https://alpfederation.ru/mountainroute/3907/"
+    "https://alpfederation.ru/mountainroute/3907/",
+    "https://americanalpineclub.org/publications/aaj/pik-semenova-tian-shanski-northwest-face/"
    ],
    "offen": "Niedrigster Grad am Berg. Russische Gesamtnote, UIAA geschätzt.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "Семенова Тянь-Шанского по северо-западной стене 3А Евсюкова описание участки веревки",
+    "Семенова Тянь-Шанского 3А Евсюкова маршрут бергшрунд веревки гребень вершина отчет восхождение СЗ склон"
    ],
    "gleich_wie": "MM_NEU_SEMJONOW_JEWSJUKOW_1972"
   },
@@ -1475,9 +1476,8 @@
    ],
    "offen": "Abseilhöhe geschätzt.",
    "gesucht": [
-    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
-    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
-    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+    "Семенова Тянь-Шанского по северо-западной стене 3А Евсюкова описание участки веревки",
+    "Семенова Тянь-Шанского 3А Евсюкова маршрут бергшрунд веревки гребень вершина отчет восхождение СЗ склон"
    ]
   }
  ]
