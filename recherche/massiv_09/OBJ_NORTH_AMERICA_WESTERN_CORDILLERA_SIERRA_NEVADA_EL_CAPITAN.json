@@ -13403,7 +13403,684 @@
    ],
    "offen": "Belegt durch die Wiederholer: acht eigene Längen, dabei ein Stück auf der Route El Cap Tree, dann Einmündung in den Tangerine Trip bis zum Ausstieg. Lage und Höhen geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
    "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_QUO_VADIS",
+   "name": "Quo Vadis",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2002,
+   "erstbegeher": "Jacek Czyż (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9+ A4+, 22 Seillängen, rund 900 m",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": -62,
+   "verzweigt_von": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Muir Wall und Dorn Direct",
+     "lat": 37.72904,
+     "lon": -119.63746,
+     "z": 1308,
+     "genau": "geschätzt",
+     "saeule_m": -62
+    },
+    {
+     "name": "Schlüssellänge 6 an Cliffs",
+     "lat": 37.72962,
+     "lon": -119.63698,
+     "z": 1520,
+     "genau": "geschätzt",
+     "saeule_m": -75
+    },
+    {
+     "name": "Rechts an den Mammoth Terraces vorbei",
+     "lat": 37.73001,
+     "lon": -119.63678,
+     "z": 1660,
+     "genau": "geschätzt",
+     "saeule_m": -88
+    },
+    {
+     "name": "Erste Kreuzung der Muir Wall",
+     "lat": 37.73024,
+     "lon": -119.63702,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": -122
+    },
+    {
+     "name": "Zweite Kreuzung der Muir Wall",
+     "lat": 37.73021,
+     "lon": -119.63693,
+     "z": 1950,
+     "genau": "geschätzt",
+     "saeule_m": -112
+    },
+    {
+     "name": "Hohe Wand",
+     "lat": 37.73032,
+     "lon": -119.637,
+     "z": 2080,
+     "genau": "geschätzt",
+     "saeule_m": -128
+    },
+    {
+     "name": "Ausstieg über das letzte Dach",
+     "lat": 37.73046,
+     "lon": -119.63705,
+     "z": 2135,
+     "genau": "geschätzt",
+     "saeule_m": -142
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pendel und Cliffs der Schlüssellänge",
+     "bis_z": 1550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106683500/quo-vadis",
+     "haken": 3,
+     "von_z": 1308
+    },
+    {
+     "name": "Weit gesicherte Längen bis zu den Mammoth Terraces",
+     "bis_z": 1700,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106683500/quo-vadis",
+     "haken": 3,
+     "von_z": 1550
+    },
+    {
+     "name": "Mittlere Wand mit Kreuzungen der Muir Wall",
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106683500/quo-vadis",
+     "haken": 2,
+     "von_z": 1700
+    },
+    {
+     "name": "Obere Wand",
+     "bis_z": 2090,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106683500/quo-vadis",
+     "haken": 2,
+     "von_z": 1950
+    },
+    {
+     "name": "Direktausstieg und letztes Dach",
+     "bis_z": 2135,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106683500/quo-vadis",
+     "haken": 2,
+     "von_z": 2090
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/106683500/quo-vadis"
+   ],
+   "gesucht": [
+    "Quo Vadis El Capitan Czyz route pitches start",
+    "Seite geöffnet: https://www.mountainproject.com/route/106683500/quo-vadis (Quo Vadis)"
+   ],
+   "offen": "Belegt: Einstieg zwischen Muir Wall und Dorn Direct, an den Mammoth Terraces vorbei, noch mehrmals über die Muir Wall, Ausstieg im Dach. Die Lage dazwischen und die Höhen sind geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_DISORDERLY_CONDUCT",
+   "name": "Disorderly Conduct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Warren Hollinger, Miles Smart, Bart Groendycke",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A4+, 22 Seillängen",
+   "grad_uiaa": "VI und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 60,
+   "verzweigt_von": [
+    "NEW_DAWN",
+    "WALL_OF_EARLY_MORNING_LIGHT"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg zwischen Nose und Mescalito",
+     "lat": 37.72868,
+     "lon": -119.63642,
+     "z": 1283,
+     "genau": "geschätzt",
+     "saeule_m": 60
+    },
+    {
+     "name": "Untere Risse",
+     "lat": 37.72923,
+     "lon": -119.63667,
+     "z": 1450,
+     "genau": "geschätzt",
+     "saeule_m": 55
+    },
+    {
+     "name": "Länge 10, Quergang zur Nose möglich",
+     "lat": 37.73007,
+     "lon": -119.63709,
+     "z": 1620,
+     "genau": "geschätzt",
+     "saeule_m": 45
+    },
+    {
+     "name": "Biwak, Länge 11",
+     "lat": 37.7301,
+     "lon": -119.63693,
+     "z": 1660,
+     "genau": "geschätzt",
+     "saeule_m": 60
+    },
+    {
+     "name": "Über dem Boot Flake, links von Genesis hinaus",
+     "lat": 37.73056,
+     "lon": -119.63739,
+     "z": 1810,
+     "genau": "geschätzt",
+     "saeule_m": 35
+    },
+    {
+     "name": "Eigene steile Längen",
+     "lat": 37.73047,
+     "lon": -119.63724,
+     "z": 1930,
+     "genau": "geschätzt",
+     "saeule_m": 45
+    },
+    {
+     "name": "Obere Dihedrals",
+     "lat": 37.72999,
+     "lon": -119.63612,
+     "z": 1820,
+     "genau": "geschätzt",
+     "saeule_m": 125
+    },
+    {
+     "name": "Wino Tower",
+     "lat": 37.73009,
+     "lon": -119.63627,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 115
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73019,
+     "lon": -119.63637,
+     "z": 2136,
+     "genau": "geschätzt",
+     "saeule_m": 110
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängende Längen mit alten Hakenspuren",
+     "bis_z": 1600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108170851/new-dawn",
+     "haken": 1,
+     "von_z": 1283
+    },
+    {
+     "name": "Länge 8 bis 11",
+     "bis_z": 1660,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108170851/new-dawn",
+     "haken": 1,
+     "von_z": 1600
+    },
+    {
+     "name": "Eigene Längen über dem Boot Flake",
+     "bis_z": 1820,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-various-activity/",
+     "haken": 3,
+     "von_z": 1660
+    },
+    {
+     "name": "The Dihedrals",
+     "von_z": 1820,
+     "bis_z": 1960,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/4994/wall-of-early-morning-light",
+     "haken": 1
+    },
+    {
+     "name": "Vom Wino Tower zum Ausstieg",
+     "von_z": 1960,
+     "bis_z": 2136,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/4994/wall-of-early-morning-light",
+     "haken": 1
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-various-activity/",
+    "https://www.ukhillwalking.com/logbook/hills/el_capitan_ca_yosemite_and_tuolumne-8023/disorderly_conduct-709948"
+   ],
+   "gesucht": [
+    "American Alpine Journal 1998 Yosemite new El Capitan routes Hollinger Disorderly Conduct Highway to Hell",
+    "Ned’s Excellent Adventure Disorderly Conduct El Capitan Hollinger 1998 routes",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-various-activity/ (Disorderly Conduct)"
+   ],
+   "offen": "Belegt: teilt Längen mit New Dawn und zweigt über dem Boot Flake links von Genesis ab. Der obere Teil ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt). Zwischendurch geht es kurz runter (Pendel oder Quergang).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_HIGHWAY_TO_HELL",
+   "name": "Highway to Hell",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Gabor Berecz, Thomas Tivadar",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.9 A5",
+   "grad_uiaa": "VI und A5",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 496,
+   "verzweigt_von": [
+    "ATLANTIC_OCEAN_WALL"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg nahe Iron Hawk",
+     "lat": 37.73095,
+     "lon": -119.63294,
+     "z": 1436,
+     "genau": "geschätzt",
+     "saeule_m": 496
+    },
+    {
+     "name": "The Guillotine, erste Länge",
+     "lat": 37.73098,
+     "lon": -119.63295,
+     "z": 1520,
+     "genau": "geschätzt",
+     "saeule_m": 494
+    },
+    {
+     "name": "Sieben eigene Längen",
+     "lat": 37.73109,
+     "lon": -119.63309,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": 488
+    },
+    {
+     "name": "Boston Tea Party Ledge",
+     "lat": 37.73112,
+     "lon": -119.63298,
+     "z": 1780,
+     "genau": "geschätzt",
+     "saeule_m": 498
+    },
+    {
+     "name": "Einmündung in den New Jersey Turnpike",
+     "lat": 37.73111,
+     "lon": -119.63304,
+     "z": 1860,
+     "genau": "geschätzt",
+     "saeule_m": 490
+    },
+    {
+     "name": "Obere Längen mit Iron Hawk",
+     "lat": 37.73113,
+     "lon": -119.63304,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 492
+    },
+    {
+     "name": "Ausstieg über Platten",
+     "lat": 37.7313,
+     "lon": -119.63303,
+     "z": 2076,
+     "genau": "geschätzt",
+     "saeule_m": 495
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "The Guillotine",
+     "bis_z": 1520,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-highway-to-hell/",
+     "haken": 3,
+     "von_z": 1436
+    },
+    {
+     "name": "Eigene Längen in natürlichen Strukturen neben Iron Hawk",
+     "bis_z": 1780,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-highway-to-hell/",
+     "haken": 2,
+     "von_z": 1520
+    },
+    {
+     "name": "New Jersey Turnpike und Iron Hawk",
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 2,
+     "von_z": 1780
+    },
+    {
+     "name": "Kühne Platten zum Ausstieg",
+     "bis_z": 2076,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/123613063/atlantic-ocean-wall",
+     "haken": 0,
+     "von_z": 2000
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-highway-to-hell/"
+   ],
+   "gesucht": [
+    "American Alpine Journal 1998 Yosemite new El Capitan routes Hollinger Disorderly Conduct Highway to Hell",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-valley-el-capitan-highway-to-hell/ (Highway to Hell)"
+   ],
+   "offen": "Belegt: nahe Iron Hawk, sieben neue Längen, mündet nahe der 11. Sicherung in die Atlantic Ocean Wall. Seitliche Lage und Höhen geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_EAGLES_WAY",
+   "name": "Eagle's Way",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Mark Chapman, Mike Graham, Orey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.8 A3, 14 Seillängen, rund 515 m",
+   "grad_uiaa": "VI- und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 688,
+   "verzweigt_von": [
+    "SECRET_PASSAGE",
+    "THE_PROPHET"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg mit Eagle's Way rechts des Zodiac",
+     "lat": 37.73127,
+     "lon": -119.63078,
+     "z": 1441,
+     "genau": "geschätzt",
+     "saeule_m": 688
+    },
+    {
+     "name": "Untere Längen mit Eagle's Way",
+     "lat": 37.7313,
+     "lon": -119.6306,
+     "z": 1620,
+     "genau": "geschätzt",
+     "saeule_m": 700
+    },
+    {
+     "name": "Ende der Längen mit Eagle's Way",
+     "lat": 37.7313,
+     "lon": -119.63055,
+     "z": 1720,
+     "genau": "geschätzt",
+     "saeule_m": 706
+    },
+    {
+     "name": "A1 Beauty",
+     "lat": 37.73136,
+     "lon": -119.63003,
+     "z": 1830,
+     "genau": "geschätzt",
+     "saeule_m": 750
+    },
+    {
+     "name": "Obere Längen mit Eagle's Way",
+     "lat": 37.73136,
+     "lon": -119.63003,
+     "z": 1890,
+     "genau": "geschätzt",
+     "saeule_m": 750
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73145,
+     "lon": -119.63003,
+     "z": 1955,
+     "genau": "geschätzt",
+     "saeule_m": 750
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Längen mit Eagle's Way",
+     "bis_z": 1720,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://planetmountain.com/en/news/climbing/favresse-and-villanueva-discover-the-secret-passage-new-route-on-el-capitan-yosemite.html",
+     "haken": 2,
+     "von_z": 1441
+    },
+    {
+     "name": "Steile Headwall mit dünnen Rissen",
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/117712929/eagles-way",
+     "haken": 2,
+     "von_z": 1720
+    },
+    {
+     "name": "C1 Beauty und Ausstieg",
+     "bis_z": 1830,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/117712929/eagles-way",
+     "haken": 1,
+     "von_z": 1800
+    },
+    {
+     "name": "Feiner Riss A1 Beauty",
+     "bis_z": 1880,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2309",
+     "haken": 2,
+     "von_z": 1830
+    },
+    {
+     "name": "Letzte Längen mit Eagle's Way",
+     "bis_z": 1955,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/2309",
+     "haken": 1,
+     "von_z": 1880
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainproject.com/route/117712929/eagles-way"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/route/117712929/eagles-way (Eagle's Way)"
+   ],
+   "offen": "Belegt: rechts vom Zodiac, große Strukturen rechts außen an der Wand, steile Headwall, Splitterriss C1 Beauty. Gleiche Punkte wie bei The Secret Passage und The Prophet, seitliche Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
   }
  ],
- "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben. Zenyatta Mondatta (VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen): Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben. Eagle's Way (VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen): Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben. Native Son (VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen): nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen. Virginia (VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen): nur eine kurze Einstiegsvariante zum Tangerine Trip. Scorched Earth (VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen): kein Verlauf beschrieben. Born Under a Bad Sign (VI 5.10 A5, Price und Washick 1979, 14 Seillängen): nur die Lage rechts der Lunar Eclipse ist genannt. Lunar Eclipse (VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen): Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben. Slacker’s Toil (VI 5.9 A5, Jim Beyer 2001, gut vier Seillängen Variante): laut Jahrbuch eine Variante zu Surgeon General und Lunar Eclipse, Verlauf nicht beschrieben. Welcome to Afghanistan (A4 bis A5, Jim Bridwell, rund 10 Seillängen): im Jahrbuch nur ganz rechts an der Wand genannt, Verlauf nicht beschrieben. Bellagio (VI 5.9+ R A4, Steve Schneider 2019): nur die Lage zwischen Mirage und Lurking Fear ist genannt. Verano Magico (VI 5.10 A4, Gallego 1985): nicht beschrieben, laut climbing-history undokumentiert und nie wiederholt. Cardiac Arrest (VI 5.8 A3, Tippett 2025): bekannt ist nur, dass sie teilweise wie Verano Magico verläuft. Dorn Direct (VI 5.9 A4, Yaniro und Olevsky 1977): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. False Shield (VI 5.9 A4, Charles Cole 1984): laut SuperTopo-Liste eine Variante, ein Verlauf wurde nicht gefunden. Turning Point (VI 5.11 A4+, Steve Grossman 1984): im SuperTopo-Forum nur Entstehung und einzelne Stellen der unteren Längen, keine Lage an der Wand. Competitive Edge (The Real Nose) (VI 5.10+ A4, Cole und Grossman 1984): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. The Central Scrutinizer (VI 5.11c A4+, Grossman und Ladin 1988): nur bekannt, dass Ephemeron rechts der Nose zwei Längen mit ihr teilt. Kaos (VI 5.7 A4+, Gerberding und Bengston 1993): rockclimbing.com nennt nur Südostwand, 16 Längen und dünnes Nageln. Block Party (VI 5.9 A4, David Turner 2005): bekannt ist nur, dass sie in der Nische rechts neben Atlantis liegt. Plastic Surgery Disaster (VI 5.8 A5, Eric Kohl 1991, 13 Seillängen): belegt ist nur, dass sie am Dach Devil’s Brow vorbeiführt, Einstieg und Verlauf sind nicht beschrieben. Surgeon General (VI 5.9 A5, Kohl und Shipley 1990): Verlauf nicht beschrieben, nur einzelne Beobachtungen von unten. Waterfall Route (Teske und Polk 1975): liegt laut Forumsbericht unter dem Wasserfall Horsetail, Verlauf nicht beschrieben."
+ "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben. Zenyatta Mondatta (VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen): Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben. Native Son (VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen): nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen. Virginia (VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen): nur eine kurze Einstiegsvariante zum Tangerine Trip. Scorched Earth (VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen): kein Verlauf beschrieben. Born Under a Bad Sign (VI 5.10 A5, Price und Washick 1979, 14 Seillängen): nur die Lage rechts der Lunar Eclipse ist genannt. Lunar Eclipse (VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen): Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben. Slacker’s Toil (VI 5.9 A5, Jim Beyer 2001, gut vier Seillängen Variante): laut Jahrbuch eine Variante zu Surgeon General und Lunar Eclipse, Verlauf nicht beschrieben. Welcome to Afghanistan (A4 bis A5, Jim Bridwell, rund 10 Seillängen): im Jahrbuch nur ganz rechts an der Wand genannt, Verlauf nicht beschrieben. Bellagio (VI 5.9+ R A4, Steve Schneider 2019): nur die Lage zwischen Mirage und Lurking Fear ist genannt. Verano Magico (VI 5.10 A4, Gallego 1985): nicht beschrieben, laut climbing-history undokumentiert und nie wiederholt. Cardiac Arrest (VI 5.8 A3, Tippett 2025): bekannt ist nur, dass sie teilweise wie Verano Magico verläuft. Dorn Direct (VI 5.9 A4, Yaniro und Olevsky 1977): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. False Shield (VI 5.9 A4, Charles Cole 1984): laut SuperTopo-Liste eine Variante, ein Verlauf wurde nicht gefunden. Turning Point (VI 5.11 A4+, Steve Grossman 1984): im SuperTopo-Forum nur Entstehung und einzelne Stellen der unteren Längen, keine Lage an der Wand. Competitive Edge (The Real Nose) (VI 5.10+ A4, Cole und Grossman 1984): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. The Central Scrutinizer (VI 5.11c A4+, Grossman und Ladin 1988): nur bekannt, dass Ephemeron rechts der Nose zwei Längen mit ihr teilt. Kaos (VI 5.7 A4+, Gerberding und Bengston 1993): rockclimbing.com nennt nur Südostwand, 16 Längen und dünnes Nageln. Block Party (VI 5.9 A4, David Turner 2005): bekannt ist nur, dass sie in der Nische rechts neben Atlantis liegt. Plastic Surgery Disaster (VI 5.8 A5, Eric Kohl 1991, 13 Seillängen): belegt ist nur, dass sie am Dach Devil’s Brow vorbeiführt, Einstieg und Verlauf sind nicht beschrieben. Surgeon General (VI 5.9 A5, Kohl und Shipley 1990): Verlauf nicht beschrieben, nur einzelne Beobachtungen von unten. Waterfall Route (Teske und Polk 1975): liegt laut Forumsbericht unter dem Wasserfall Horsetail, Verlauf nicht beschrieben. Nightmare on California Street (VI 5.10 A5, Gardner und Hollinger 1998): laut Jahrbuch zwischen Sea of Dreams und Wyoming Sheep Ranch, die Längen sind nicht beschrieben. Ned’s Excellent Adventure (VI 5.10 A4+, Law und Hollinger 1998): ein Begeher stieg von dort in Lost in America um, der Verlauf ist nicht beschrieben. Martyr’s Brigade (VI 5.11 A5, Jim Beyer 2002): nur Berichte über abgeschlagene Haken an der Wall of Early Morning Light, Verlauf nicht beschrieben. Bermuda Dunes (VI 5.11c A4+, Schneider und Barbella 1984): nur bekannt, dass Freerider das Stück Monster Offwidth von ihr nutzt. Heartland (VI 5.10 A4+, Barbella und Brand 1987): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. Ring of Fire (VI 5.10 A5, Smith und Jensen 1996): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. Pacemaker (VI 5.9 A4, Bosque, Corbett, Barnett und Siler 1982): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. On the Waterfront (VI 5.9 A4, Bosque, Corbett und Schneider 1986): nur Namen einzelner Längen gefunden, keine Lage. High Plains Dripper (VI 5.11 A5, Kohl und Humphrey 1989): nur Namen einzelner Längen und ein Verweis auf eine Handskizze an der Südostwand. Pressure Cooker (VI 5.10 A4, Eric Kohl 1990): nur Namen einzelner Längen gefunden, keine Lage. Get Whacked (VI 5.10 A5, Eric Kohl 1992): nur Name und Grad in den Routenlisten. Hamas Fights for Freedom (VI 5.9 A5+, Jim Beyer 2014): in den Routenlisten genannt, ein Verlauf wurde nicht gefunden. Chinese Water Torture (VI 5.11 A4, McConachie und J. Smith 1981): nur als Nachbar von Dark Star ganz rechts genannt, Verlauf nicht beschrieben. Snake (Franek und Walace 1983): nur der Name in einer Routenliste. Iron-Son (Variante): nur als Verbindung von Iron Hawk und Native Son genannt."
 }

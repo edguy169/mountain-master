@@ -255,7 +255,6 @@ R('SHORTEST_STRAW','The Shortest Straw',1990,'Rick Lovelace (allein)','VI 5.8 A4
   'Länge für Länge belegt, mündet bei der Peanut Ledge in den Zodiac.',[],stufe='B')
 
 F('Zenyatta Mondatta','VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen','Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben')
-F("Eagle's Way",'VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen','Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben')
 F('Native Son','VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen','nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen')
 F('Virginia','VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen','nur eine kurze Einstiegsvariante zum Tangerine Trip')
 F('Scorched Earth','VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen','kein Verlauf beschrieben')
@@ -488,3 +487,50 @@ R('STICKY_RICE','Sticky Rice',2003,'K. Lee, K. Kim','VI 5.6 A4',"V und A4",
 F('Plastic Surgery Disaster','VI 5.8 A5, Eric Kohl 1991, 13 Seillängen','belegt ist nur, dass sie am Dach Devil’s Brow vorbeiführt, Einstieg und Verlauf sind nicht beschrieben')
 F('Surgeon General','VI 5.9 A5, Kohl und Shipley 1990','Verlauf nicht beschrieben, nur einzelne Beobachtungen von unten')
 F('Waterfall Route','Teske und Polk 1975','liegt laut Forumsbericht unter dem Wasserfall Horsetail, Verlauf nicht beschrieben')
+
+AAJP='https://americanalpineclub.org/publications/aaj/'
+NQ='American Alpine Journal 1998 Yosemite new El Capitan routes Hollinger Disorderly Conduct Highway to Hell'
+
+R('QUO_VADIS','Quo Vadis',2002,'Jacek Czyż (allein)','VI 5.9+ A4+, 22 Seillängen, rund 900 m',"VI und A4",
+  [('Einstieg zwischen Muir Wall und Dorn Direct',-62,'F'),('Schlüssellänge 6 an Cliffs',-75,1520),('Rechts an den Mammoth Terraces vorbei',-88,1660),('Erste Kreuzung der Muir Wall',-122,1800),('Zweite Kreuzung der Muir Wall',-112,1950),('Hohe Wand',-128,2080),('Ausstieg über das letzte Dach',-142,'T')],
+  [S('Pendel und Cliffs der Schlüssellänge',1550,'Steile Wand',8,88,5,3,markant=True),S('Weit gesicherte Längen bis zu den Mammoth Terraces',1700,'Steile Wand',8,88,5,3),S('Mittlere Wand mit Kreuzungen der Muir Wall',1950,'Riss',8,90,4,2),S('Obere Wand',2090,'Steile Wand',8,92,4,2),S('Direktausstieg und letztes Dach','T','Dach und Überhang',8,95,4,2)],
+  ['https://www.mountainproject.com/route/106683500/quo-vadis'],
+  'Belegt: Einstieg zwischen Muir Wall und Dorn Direct, an den Mammoth Terraces vorbei, noch mehrmals über die Muir Wall, Ausstieg im Dach. Die Lage dazwischen und die Höhen sind geschätzt.',
+  ['Quo Vadis El Capitan Czyz route pitches start','Seite geöffnet: https://www.mountainproject.com/route/106683500/quo-vadis (Quo Vadis)'],stufe='C')
+
+R('DISORDERLY_CONDUCT','Disorderly Conduct',1998,'Warren Hollinger, Miles Smart, Bart Groendycke','VI 5.9 A4+, 22 Seillängen',"VI und A4",
+  von('NEW_DAWN',bis='Biwak')+[('Über dem Boot Flake, links von Genesis hinaus',35,1810),('Eigene steile Längen',45,1930)]+von('WALL_OF_EARLY_MORNING_LIGHT',ab='Obere Dihedrals'),
+  [S('Gemeinsame Längen mit New Dawn',1660,'Riss',7,90,3,2),S('Eigene Längen über dem Boot Flake',1950,'Steile Wand',8,92,5,3,markant=True),S('Obere Längen zum Ausstieg','T','Verschneidung',8,90,4,2)],
+  [AAJP+'north-america-united-states-california-yosemite-valley-various-activity/','https://www.ukhillwalking.com/logbook/hills/el_capitan_ca_yosemite_and_tuolumne-8023/disorderly_conduct-709948'],
+  'Belegt: teilt Längen mit New Dawn und zweigt über dem Boot Flake links von Genesis ab. Der obere Teil ist geschätzt.',
+  [NQ,'Ned’s Excellent Adventure Disorderly Conduct El Capitan Hollinger 1998 routes','Seite geöffnet: '+AAJP+'north-america-united-states-california-yosemite-valley-various-activity/ (Disorderly Conduct)'],stufe='C')
+
+R('HIGHWAY_TO_HELL','Highway to Hell',1998,'Gabor Berecz, Thomas Tivadar','VI 5.9 A5',"VI und A5",
+  [('Einstieg nahe Iron Hawk',496,'F'),('The Guillotine, erste Länge',494,1520),('Sieben eigene Längen',488,1700)]+von('ATLANTIC_OCEAN_WALL',ab='Boston'),
+  [S('The Guillotine',1520,'Steile Wand',8,92,5,3,markant=True),S('Eigene Längen in natürlichen Strukturen neben Iron Hawk',1780,'Riss',8,92,5,2),S('Mit Atlantic Ocean Wall zum Ausstieg','T','Steile Wand',8,90,4,2)],
+  [AAJP+'north-america-united-states-california-yosemite-valley-el-capitan-highway-to-hell/'],
+  'Belegt: nahe Iron Hawk, sieben neue Längen, mündet nahe der 11. Sicherung in die Atlantic Ocean Wall. Seitliche Lage und Höhen geschätzt.',
+  [NQ,'Seite geöffnet: '+AAJP+'north-america-united-states-california-yosemite-valley-el-capitan-highway-to-hell/ (Highway to Hell)'],stufe='C')
+
+R('EAGLES_WAY',"Eagle's Way",1976,'Mark Chapman, Mike Graham, Orey','VI 5.8 A3, 14 Seillängen, rund 515 m',"VI- und A3",
+  von('SECRET_PASSAGE',bis='Ende')+von('THE_PROPHET',ab='A1 Beauty'),
+  [S('Freie und technische Quergänge unten',1620,'Quergang',7,80,3,1),S('Steile Headwall mit dünnen Rissen',1800,'Riss',8,95,4,2,markant=True),S('C1 Beauty und Ausstieg','T','Riss',8,88,3,1)],
+  ['https://mountainproject.com/route/117712929/eagles-way'],
+  "Belegt: rechts vom Zodiac, große Strukturen rechts außen an der Wand, steile Headwall, Splitterriss C1 Beauty. Gleiche Punkte wie bei The Secret Passage und The Prophet, seitliche Lage geschätzt.",
+  ['Seite geöffnet: https://mountainproject.com/route/117712929/eagles-way (Eagle\'s Way)'],stufe='C')
+
+F('Nightmare on California Street','VI 5.10 A5, Gardner und Hollinger 1998','laut Jahrbuch zwischen Sea of Dreams und Wyoming Sheep Ranch, die Längen sind nicht beschrieben')
+F('Ned’s Excellent Adventure','VI 5.10 A4+, Law und Hollinger 1998','ein Begeher stieg von dort in Lost in America um, der Verlauf ist nicht beschrieben')
+F('Martyr’s Brigade','VI 5.11 A5, Jim Beyer 2002','nur Berichte über abgeschlagene Haken an der Wall of Early Morning Light, Verlauf nicht beschrieben')
+F('Bermuda Dunes','VI 5.11c A4+, Schneider und Barbella 1984','nur bekannt, dass Freerider das Stück Monster Offwidth von ihr nutzt')
+F('Heartland','VI 5.10 A4+, Barbella und Brand 1987','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
+F('Ring of Fire','VI 5.10 A5, Smith und Jensen 1996','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
+F('Pacemaker','VI 5.9 A4, Bosque, Corbett, Barnett und Siler 1982','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
+F('On the Waterfront','VI 5.9 A4, Bosque, Corbett und Schneider 1986','nur Namen einzelner Längen gefunden, keine Lage')
+F('High Plains Dripper','VI 5.11 A5, Kohl und Humphrey 1989','nur Namen einzelner Längen und ein Verweis auf eine Handskizze an der Südostwand')
+F('Pressure Cooker','VI 5.10 A4, Eric Kohl 1990','nur Namen einzelner Längen gefunden, keine Lage')
+F('Get Whacked','VI 5.10 A5, Eric Kohl 1992','nur Name und Grad in den Routenlisten')
+F('Hamas Fights for Freedom','VI 5.9 A5+, Jim Beyer 2014','in den Routenlisten genannt, ein Verlauf wurde nicht gefunden')
+F('Chinese Water Torture','VI 5.11 A4, McConachie und J. Smith 1981','nur als Nachbar von Dark Star ganz rechts genannt, Verlauf nicht beschrieben')
+F('Snake','Franek und Walace 1983','nur der Name in einer Routenliste')
+F('Iron-Son','Variante','nur als Verbindung von Iron Hawk und Native Son genannt')

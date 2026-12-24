@@ -13,25 +13,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 
 | Nr | Route | Grad | Erstbegeher, Datum | Hinweis |
 |---|---|---|---|---|
-| 14 | Bermuda Dunes | 5.11c A4+ | Schneider, Barbella, 1984 | climbing-history.org/climb/6548/bermuda-dunes, nur Name und Grad gelesen |
-| 17 | Pacemaker | 5.9 A4 | Bosque, Corbett, Barnett, Siler, 06/1982 | eine Suche ohne Fund |
-| 30 | Quo Vadis | 5.9 A4+ | J. Czyż, 11/2002 | MP 106683500/quo-vadis |
-| 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
-| 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
-| 67 | Ring of Fire | 5.10 A5 | M. Smith, R. Jensen, 08/1996 | |
-| 69 | Nightmare on California Street | 5.10 A5 | Gardner, Hollinger, 07/1998 | climbing-history.org/climb/6700 |
-| 73 | Heartland | 5.10 A4+ | Barbella, Brand, 08/1987 | |
-| 79 | Hamas Fights for Freedom | 5.9 A5+ | J. Beyer, 10/2014 | |
-| 80 | Highway to Hell | 5.9 A5 | Barecz, Tivador, 10/1998 | |
-| 88 | Ned's Excellent Adventure | 5.10 A4+ | Law, Hollinger, 08/1998 | |
-| 104 | On the Waterfront | 5.9 A4 | Bosque, Corbett, Schneider, 08/1986 | |
-| 105 | High Plains Dripper | 5.11 A5 | Kohl, Humphrey, 07/1989 | |
-| 106 | Pressure Cooker | 5.10 A4 | E. Kohl, 07/1992 (SummitPost 1990) | |
-| 107 | Get Whacked | 5.10 A5 | E. Kohl, 06/1992 | |
-| 108 | Chinese Water Torture | 5.11 A4 | McConachie, J. Smith, 07/1981 | |
-| | Waterfall Route | offen | Teske, Polk, 1975 | |
-| | Snake | offen | Franek, Walace, 1983 | |
-| | Iron-Son | offen | Variante | |
 
 ## Als Nächstes öffnen (beim Seitenabruf am 24.12. ans Stundenlimit gestoßen)
 
@@ -76,3 +57,7 @@ Stand 24.12. nach der Fortsetzung um 13 Uhr:
 Mountain Project Forum 124751908, 124752343, 124745639, 123797196 gelesen. Damit Bad Seed eingetragen. Born Under a Bad Sign wird dort nur genannt.
 Wyoming Sheep Ranch (substack Tippett), Gulf Stream (AAJ, Jahr 1993 statt 1999, A4), Sticky Rice (substack Tippett), Bad to the Bone eingetragen.
 Atlantic Ocean Wall laut MP 123797196: Start heute über den El Cap Tree, der alte Start rechts vom Gulf Stream ist abgebrochen.
+
+Stand 24.12. nach 13:10: Die Liste ist abgearbeitet, keine Route mehr offen.
+Noch zu tun: eigene Suchen in `gesucht` nachtragen (pruefen_recherche.py --streng), nur echte Suchen.
+Zum Prüfen: supertopo Yo_Wall_Routes.pdf nennt weitere Namen (Via sin Liquor, Electric Ocean, Reckless Abandon, Hurricane Jingus, Dante's Inferno), Zugehörigkeit zum El Capitan unklar. Dort steht für die Waterfall Route Sylvester und Parker statt Teske und Polk.
