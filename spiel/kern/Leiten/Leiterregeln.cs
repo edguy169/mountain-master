@@ -102,6 +102,8 @@ public sealed class Leiterregeln
     public double TrainierenBis => _trainM;
     /// <summary>Mögen sich zwei so wenig, dann haben sie Streit.</summary>
     public double StreitUnter => _streitUnter;
+    /// <summary>Ab hier hat einer Kopfweh von der Höhe und geht nicht höher.</summary>
+    public double NichtHoeherAb => _nichtHoeher;
     public bool DarfTrainieren(Person p, double hoehe, double krank = 0, bool aufgabe = false) => hoehe <= _trainM && p.Energie >= _trainE && krank < _nichtHoeher && p.Verletzt == 0 && !aufgabe;
 
     /// <summary>Was der Leiter mit einem Höhenkranken macht, soweit er davon weiß.</summary>

@@ -65,11 +65,13 @@ public sealed partial class Spielkern
     /// <summary>Sie sind im Basislager und fangen an.</summary>
     public Expedition BeginneExpedition(Expeditionsvorhaben vorhaben, IReadOnlyList<Mitglied> leute, IReadOnlySet<int> hochtraeger, int leiter, DateOnly beginn, int tage, double gehtage = 1, bool nurDieExpedition = false)
     {
-        var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null;
-        return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, NurDieExpedition = nurDieExpedition });
+        var (plan, karte, linie) = vorhaben; (_expeditionskarte, _expeditionslinie) = (karte, linie); _etappe = null; foreach (var l in leute) Altere(l.Geher, beginn);
+        return Expedition = Verbinde(new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, beginn, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende!.Z[linie.Ziel], Gehtage = gehtage, NurDieExpedition = nurDieExpedition, Beziehungen = Beziehungen, Abnutzung = Abnutzung, FunkKommtDurch = Welt!.Jahr.FunkspruchKommtDurch });
     }
     private static int FeldVon(Expeditionskarte k, Geplant l) => l.Platz == 0 ? k.Feld(0) : k.Hinauf.Stellen[k.Stellen[l.Platz]].FeldVon;
-    public void BeendeExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
+    /// <summary>Sie sind fertig. Die Hochträger gehen heim und werden nicht behalten (P164).</summary>
+    public void BeendeExpedition() { if (Expedition is { } alt) Entlasse(alt); VergissExpedition(); }
+    private void VergissExpedition() { Expedition = null; _expeditionskarte = null; _expeditionslinie = null; _etappe = null; _etappenauftrag = null; }
 
     private Expedition Verbinde(Expedition x) { x.AndereRoute = SucheAndereRoute; x.Genau = NimmEtappe; return x; }
 
@@ -112,6 +114,7 @@ public sealed partial class Spielkern
     {
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); if (_etappe is { Fertig: false }) throw new InvalidOperationException("Die Etappe des Spielers ist noch nicht zu Ende"); var ende = _etappe is { } t ? DateOnly.FromDateTime(t.Gruppen.Max(g => g.Jetzt).AddHours(-4)) : x.Heute;
         var mit = _etappe?.Gruppen.SelectMany(g => g.Leute).Select(m => m.Nummer).ToHashSet() ?? new(); x.Tag(auftraege); _etappe = null; _etappenauftrag = null; if (Bergtour is { Fertig: true }) BeendeTour(); while (x.Heute <= ende && x.Stand == Expeditionsstand.Laeuft) x.Tag(x.Vorschlag().Select(q => mit.Contains(q.Wer) ? q with { Was = Tagwerk.Ruhen, Nach = q.Von, Gruppe = 0 } : q).ToArray());          // wer mit ihm unterwegs war, kommt erst an
+        NachEntscheidung();
     }
     private IReadOnlyList<int>? NimmEtappe(Expedition x, IReadOnlyList<Expeditionsteilnehmer> leute, Tagesauftrag a)
     {
@@ -129,13 +132,13 @@ public sealed partial class Spielkern
     /// <summary>Nach der Tour laden, denn die laufende Etappe des Spielers steht dort.</summary>
     private void LadeExpedition(JsonObject stand, Zufall wuerfel)
     {
-        BeendeExpedition(); if (stand[ExpeditionImStand] is not JsonObject o) return;
+        VergissExpedition(); if (stand[ExpeditionImStand] is not JsonObject o) return;
         try
         {
             _expeditionslinie = Linie.Laden(o["linie"]!.AsObject(), Gelaende!); _expeditionskarte = Karte(_expeditionslinie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht), o["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray());
             // Wer gerade auf einer Etappe ist, den gibt es nur einmal: Er kommt aus der Tour
             var unterwegs = Bergtour?.Gruppen.SelectMany(g => g.Leute).GroupBy(m => m.Nummer).ToDictionary(m => m.Key, m => m.First()) ?? new();
-            Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)));
+            Expedition = Verbinde(Leiten.Expedition.Laden(o, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, _expeditionskarte, wuerfel, m => unterwegs.TryGetValue(m["nr"]!.GetValue<int>(), out var da) ? da : Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt), Beziehungen, Abnutzung, Welt!.Jahr.FunkspruchKommtDurch));
             if (o["etappe"] is JsonArray e && Bergtour is not null) { var z = e.Select(n => n!.GetValue<int>()).ToArray(); _etappenauftrag = new Tagesauftrag(z[0], (Tagwerk)z[1], z[2], z[3], z[4], z[5] == 1); _etappe = Bergtour; }
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)

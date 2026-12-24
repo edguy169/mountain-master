@@ -96,6 +96,9 @@ public sealed partial class Expedition
     }
     private void RatWarRichtig(Expeditionsteilnehmer x) { if (!x.RatUebergangen) return; x.RatUebergangen = false; SchlechtGefuehrt(x, !x.M.Lebt ? Folgeart.SchlechtGefuehrtTot : Folgeart.SchlechtGefuehrtFastTot); }
 
+    /// <summary>Lasten, die auf dem Anmarsch verloren gingen, fehlen im Basislager, Essen und Material im Verhältnis (P171: eine zufällige Last).</summary>
+    internal void Verliere(double kg) { var l = Lager[0]; double ges = l.MaterialKg + l.Rationen * P.Lager.Regeln.RationKg; if (kg <= 0 || ges <= 0) return; double bleibt = Math.Max(0, 1 - kg / ges); l.MaterialKg *= bleibt; l.Rationen *= bleibt; }
+
     // ---- Ausrüstung (P139) ----------------------------------------------------------------------------------------------------------------------
 
     /// <summary>Wie Ausrüstung schlechter wird und was Flicken bringt. Ohne bleibt alles, wie es ist.</summary>

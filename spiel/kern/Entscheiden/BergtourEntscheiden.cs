@@ -211,7 +211,7 @@ public sealed partial class Bergtour
     {
         if (Frage is null || _offen is not { } b) throw new InvalidOperationException("Es ist nichts zu entscheiden");
         if (nr < 0 || nr >= b.Wahlen.Count) throw new ArgumentOutOfRangeException(nameof(nr));
-        Frage = null; _offen = null; Beschliesse(b, nr);
+        Frage = null; _offen = null; Beschliesse(b, nr); Speichert?.Invoke();
     }
 
     /// <summary>Die Umkehrzeit ist da (P177): Zuerst rechnet der Gruppenführer, ohne Führer jeder für sich. Wer sich daran hält, will jetzt umkehren.</summary>

@@ -5,7 +5,7 @@ public static class Leitentexte
 {
     private static readonly string[] Tagwerks =
     {
-        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust",
+        "leiten.auftrag_frei", "leiten.auftrag_ruhen", "leiten.auftrag_weg_vorbereiten", "leiten.auftrag_lasten", "leiten.auftrag_runde", "leiten.auftrag_zum_lager", "leiten.auftrag_gipfelgang", "leiten.auftrag_hinunter", "leiten.auftrag_kranke", "leiten.auftrag_flicken", "leiten.auftrag_fernglas", "leiten.auftrag_seile", "leiten.auftrag_trainieren", "leiten.auftrag_abbauen", "leiten.auftrag_eigene_faust", "expedition.tag_kleine_tour", "expedition.tag_reden", "expedition.tag_mut_machen", "expedition.tag_streit_klaeren", "expedition.tag_besuchen", "expedition.tag_schreiben",
     };
     private static readonly string[] Bergaufgabes =
     {
@@ -56,6 +56,27 @@ public static class Leitentexte
         "leiten.erzaehlt_nichts", "leiten.erzaehlt_nur_toedliches", "leiten.erzaehlt_im_tausch", "leiten.erzaehlt_alles",
     };
 
+    private static readonly string[] Lagergrunds =
+    {
+        "expedition.grund_geht", "expedition.grund_nicht_unten", "expedition.grund_zu_hoch", "expedition.grund_keine_kraft", "expedition.grund_krank", "expedition.grund_nichts_angeschlagen", "expedition.grund_niemand_krank", "expedition.grund_schlechte_sicht", "expedition.grund_schon_geredet", "expedition.grund_kein_streit", "expedition.grund_niemand_da", "expedition.grund_sturm", "expedition.grund_unterwegs",
+    };
+    private static readonly string[] Haltegrunds =
+    {
+        "expedition.halt_gutes_wetter", "expedition.halt_gruppe_zurueck", "expedition.halt_auftrag", "expedition.halt_jemand_krank", "expedition.halt_notruf", "expedition.halt_essen_knapp", "expedition.halt_frage", "expedition.halt_todesfall", "expedition.halt_lager_weg", "expedition.halt_ende",
+    };
+    private static readonly string[] Marschtags =
+    {
+        "expedition.marsch_gehen", "expedition.marsch_ruhen", "expedition.marsch_zwei_etappen",
+    };
+    private static readonly string[] Marschereignisse =
+    {
+        "expedition.marsch_streik", "expedition.marsch_weg_kaputt", "expedition.marsch_sturm_am_pass", "expedition.marsch_krank", "expedition.marsch_kopfweh", "expedition.marsch_last_weg", "expedition.marsch_bleibt_zurueck", "expedition.marsch_wieder_da", "expedition.marsch_zum_arzt", "expedition.marsch_verunglueckt", "expedition.marsch_gestorben", "expedition.marsch_essen_aus", "expedition.marsch_angekommen",
+    };
+    private static readonly string[] Marschwahlen =
+    {
+        "expedition.wahl_mehr_zahlen", "expedition.wahl_verhandeln", "expedition.wahl_warten", "expedition.wahl_umweg", "expedition.wahl_hinueber", "expedition.wahl_weitergehen", "expedition.wahl_ohne_last", "expedition.wahl_alle_pause", "expedition.wahl_zurueckbleiben", "expedition.wahl_zum_arzt",
+    };
+
     public static string Schluessel(Tagwerk x) => Tagwerks[(int)x];
     public static string Schluessel(Bergaufgabe x) => Bergaufgabes[(int)x];
     public static string Schluessel(Expeditionsstand x) => Expeditionsstands[(int)x];
@@ -69,4 +90,9 @@ public static class Leitentexte
     public static string Schluessel(Zielabsage x) => Zielabsages[(int)x];
     public static string Schluessel(Planaenderung x) => Planaenderungs[(int)x];
     public static string Schluessel(Erzaehlt x) => Erzaehlts[(int)x];
+    public static string Schluessel(Lagergrund x) => Lagergrunds[(int)x];
+    public static string Schluessel(Haltegrund x) => Haltegrunds[(int)x];
+    public static string Schluessel(Marschtag x) => Marschtags[(int)x];
+    public static string Schluessel(Marschereignis x) => Marschereignisse[(int)x];
+    public static string Schluessel(Marschwahl x) => Marschwahlen[(int)x];
 }
