@@ -1,0 +1,967 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_URGENT",
+ "name": "Urgent",
+ "hoehe": 7038,
+ "lat": 36.65944,
+ "lon": 72.16167,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Urgent",
+   "lat": 36.65944,
+   "lon": 72.16167,
+   "z": 7038,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.65944,
+   "lon": 72.16167,
+   "z": 7038,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Urgend-i-Payan-Tal",
+   "lat": 36.68972,
+   "lon": 72.10972,
+   "z": 4750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher unter der Westflanke",
+   "lat": 36.67194,
+   "lon": 72.12194,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Erstes Hochlager",
+   "lat": 36.66778,
+   "lon": 72.12806,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "lager",
+   "name": "Zweites Hochlager",
+   "lat": 36.66306,
+   "lon": 72.14139,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Westlicher Aufschwung unter dem Gipfel",
+   "lat": 36.66111,
+   "lon": 72.15194,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Urgend-i-Bala-Tal",
+   "lat": 36.72111,
+   "lon": 72.15333,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+  },
+  {
+   "art": "markant",
+   "name": "Zunge des Ostgletschers",
+   "lat": 36.69111,
+   "lon": 72.17556,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Ostgletscher oben",
+   "lat": 36.67,
+   "lon": 72.17806,
+   "z": 5550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Sattel am Nordgrat",
+   "lat": 36.66806,
+   "lon": 72.16,
+   "z": 6150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat unter dem Gipfel",
+   "lat": 36.66389,
+   "lon": 72.16111,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher unter dem Shoghordok An",
+   "lat": 36.67222,
+   "lon": 72.185,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Shoghordok An",
+   "lat": 36.66056,
+   "lon": 72.1975,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+  },
+  {
+   "art": "markant",
+   "name": "P6920 am Grenzkamm",
+   "lat": 36.65528,
+   "lon": 72.18,
+   "z": 6840,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Scharte vor dem Gipfel",
+   "lat": 36.65694,
+   "lon": 72.17,
+   "z": 6724,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_URGENT_FIRST_ASCENT_NORMAL_RIDGE_ROUTE",
+   "name": "Erstbesteigung 1963 aus dem Urgend-i-Payan-Tal (Schweizer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Strickler, Max Eiselin, Burkhardt, Ryf",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-i-Payan-Tal",
+     "lat": 36.68972,
+     "lon": 72.10972,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Westflanke",
+     "lat": 36.67194,
+     "lon": 72.12194,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Hochlager",
+     "lat": 36.66778,
+     "lon": 72.12806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Hochlager",
+     "lat": 36.66306,
+     "lon": 72.14139,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Aufschwung unter dem Gipfel",
+     "lat": 36.66111,
+     "lon": 72.15194,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65944,
+     "lon": 72.16167,
+     "z": 7038,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und unterer Gletscher",
+     "von_z": 4750,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Firnrücken zum zweiten Lager",
+     "von_z": 5450,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Steiler Hang in der Westflanke",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelanstieg",
+     "von_z": 6450,
+     "bis_z": 7038,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20124-134%20Expeditions.pdf"
+   ],
+   "offen": "Belegt: Aufstieg aus dem Urgend-i-Payan-Tal (von Urgend-i-Bala aus nicht möglich), zwei Hochlager, 4.9.1963 Strickler allein, zwei Stunden später Eiselin, Burkhardt und Ryf, 7.9. Strickler und Wyss. Geschätzt: Gletscher, Grat und alle Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Koh-e Urgunt 1963 first ascent Strickler Eiselin Urgend route glacier ridge Hindu Kush Swiss expedition",
+    "Urgend 7038 Erstbesteigung 1963 Strickler Eiselin Route Grat Schweizer Hindukusch Expedition SAC Die Alpen Urgent-e-Payan",
+    "Chwascinski Hindu Kush Alpine Journal 1966 Urgunt first ascent Swiss Eiselin Nadir Shah Shakhaur routes",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Urgent 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_URGENT_OSTGLETSCHER_NORDGRAT",
+   "name": "Ostgletscher und Nordgrat 1974 (Bergführerklub Krakau)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Ryszard Koziol, Alicja Bednarz, W. Kapturkiewicz, A. Trzaska",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-i-Bala-Tal",
+     "lat": 36.72111,
+     "lon": 72.15333,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zunge des Ostgletschers",
+     "lat": 36.69111,
+     "lon": 72.17556,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgletscher oben",
+     "lat": 36.67,
+     "lon": 72.17806,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Nordgrat",
+     "lat": 36.66806,
+     "lon": 72.16,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat unter dem Gipfel",
+     "lat": 36.66389,
+     "lon": 72.16111,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65944,
+     "lon": 72.16167,
+     "z": 7038,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher",
+     "von_z": 4700,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197522101/Asia-Afghanistan-Kohe-Urgunt"
+    },
+    {
+     "name": "Ostgletscher",
+     "von_z": 4900,
+     "bis_z": 5550,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197522101/Asia-Afghanistan-Kohe-Urgunt"
+    },
+    {
+     "name": "Flanke auf den Nordgrat",
+     "von_z": 5550,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197522101/Asia-Afghanistan-Kohe-Urgunt"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 6150,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197522101/Asia-Afghanistan-Kohe-Urgunt"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 7038,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197522101/Asia-Afghanistan-Kohe-Urgunt"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197522101/Asia-Afghanistan-Kohe-Urgunt",
+    "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+   ],
+   "offen": "Belegt: neue Route über Ostgletscher und Nordgrat, 22.8.1974 Ryszard Koziol, Alicja Bednarz, Kapturkiewicz, Trzaska. Geschätzt: Lage der Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Urgunt 7038 Kohe Urgent 1968 Olech OR 1974 Kozioł droga północną granią Hindukusz wyprawa Kraków",
+    "Urgunt 1976 wyprawa Gliwice wschodnia ściana Kohe Urgunt Hindukusz",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-kohe-urgunt/ (Urgent 1974)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_URGENT_OSTGRAT_1977",
+   "name": "Ostgrat vom Shoghordok An über P6920 (Tschechen 1977)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Z. Drlik, M. Kriššak, Miloslav Neumann",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-i-Bala-Tal",
+     "lat": 36.72111,
+     "lon": 72.15333,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Shoghordok An",
+     "lat": 36.67222,
+     "lon": 72.185,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shoghordok An",
+     "lat": 36.66056,
+     "lon": 72.1975,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P6920 am Grenzkamm",
+     "lat": 36.65528,
+     "lon": 72.18,
+     "z": 6840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Gipfel",
+     "lat": 36.65694,
+     "lon": 72.17,
+     "z": 6724,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65944,
+     "lon": 72.16167,
+     "z": 7038,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talgletscher und Gletscherstufe",
+     "von_z": 4700,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+    },
+    {
+     "name": "Eisflanke zum Shoghordok An",
+     "von_z": 5600,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+    },
+    {
+     "name": "Kamm zum P6920",
+     "von_z": 6450,
+     "bis_z": 6840,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 6840,
+     "bis_z": 6724,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 6724,
+     "bis_z": 7038,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197863203/Asia-Afghanistan-Czech-Expedition-to-Kohe-Tez-Akher-Chaq-Kohe-Urgent-and-Other-Peaks",
+    "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+   ],
+   "offen": "Belegt: 12.7.1977 Drlik, Kriššak und Neumann über P6920 auf den Gipfel und zurück zum Shoghordok An; am Tag davor Shoghordok Zom und Shayok Zom. Vom Shoghordok An geht es also runter und rauf über den Kamm. Geschätzt: Lage von An und P6920, Bausteine und Grade.",
+   "gesucht": [
+    "Kohe Urgent 1977 Czech Drlik Kriššak Neumann traverse Shoghordok Zom P6920 Urgunt east ridge",
+    "Koh-e Urgunt peak coordinates 36° 72° Wakhan Hindu Kush 7038"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_URGENT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Erstbesteigung 1963 aus dem Urgend-i-Payan-Tal (Schweizer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Strickler, Max Eiselin, Burkhardt, Ryf",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-i-Payan-Tal",
+     "lat": 36.68972,
+     "lon": 72.10972,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Westflanke",
+     "lat": 36.67194,
+     "lon": 72.12194,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Hochlager",
+     "lat": 36.66778,
+     "lon": 72.12806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Hochlager",
+     "lat": 36.66306,
+     "lon": 72.14139,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Aufschwung unter dem Gipfel",
+     "lat": 36.66111,
+     "lon": 72.15194,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65944,
+     "lon": 72.16167,
+     "z": 7038,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und unterer Gletscher",
+     "von_z": 4750,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Firnrücken zum zweiten Lager",
+     "von_z": 5450,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Steiler Hang in der Westflanke",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelanstieg",
+     "von_z": 6450,
+     "bis_z": 7038,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20124-134%20Expeditions.pdf"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Aufstieg aus dem Urgend-i-Payan-Tal (von Urgend-i-Bala aus nicht möglich), zwei Hochlager, 4.9.1963 Strickler allein, zwei Stunden später Eiselin, Burkhardt und Ryf, 7.9. Strickler und Wyss. Geschätzt: Gletscher, Grat und alle Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Koh-e Urgunt 1963 first ascent Strickler Eiselin Urgend route glacier ridge Hindu Kush Swiss expedition",
+    "Urgend 7038 Erstbesteigung 1963 Strickler Eiselin Route Grat Schweizer Hindukusch Expedition SAC Die Alpen Urgent-e-Payan",
+    "Chwascinski Hindu Kush Alpine Journal 1966 Urgunt first ascent Swiss Eiselin Nadir Shah Shakhaur routes",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Urgent 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_URGENT_FIRST_ASCENT_NORMAL_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_URGENT_ABSTIEG",
+   "name": "Üblicher Abstieg: Erstbesteigung 1963 aus dem Urgend-i-Payan-Tal (Schweizer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Strickler, Max Eiselin, Burkhardt, Ryf",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-i-Payan-Tal",
+     "lat": 36.68972,
+     "lon": 72.10972,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Westflanke",
+     "lat": 36.67194,
+     "lon": 72.12194,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erstes Hochlager",
+     "lat": 36.66778,
+     "lon": 72.12806,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Hochlager",
+     "lat": 36.66306,
+     "lon": 72.14139,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Aufschwung unter dem Gipfel",
+     "lat": 36.66111,
+     "lon": 72.15194,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.65944,
+     "lon": 72.16167,
+     "z": 7038,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und unterer Gletscher",
+     "von_z": 4750,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gletscher zum ersten Lager",
+     "von_z": 5100,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Firnrücken zum zweiten Lager",
+     "von_z": 5450,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Steiler Hang in der Westflanke",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    },
+    {
+     "name": "Gipfelanstieg",
+     "von_z": 6450,
+     "bis_z": 7038,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1964_files/AJ%201964%20124-134%20Expeditions.pdf"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Aufstieg aus dem Urgend-i-Payan-Tal (von Urgend-i-Bala aus nicht möglich), zwei Hochlager, 4.9.1963 Strickler allein, zwei Stunden später Eiselin, Burkhardt und Ryf, 7.9. Strickler und Wyss. Geschätzt: Gletscher, Grat und alle Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Koh-e Urgunt 1963 first ascent Strickler Eiselin Urgend route glacier ridge Hindu Kush Swiss expedition",
+    "Urgend 7038 Erstbesteigung 1963 Strickler Eiselin Route Grat Schweizer Hindukusch Expedition SAC Die Alpen Urgent-e-Payan",
+    "Chwascinski Hindu Kush Alpine Journal 1966 Urgunt first ascent Swiss Eiselin Nadir Shah Shakhaur routes",
+    "Seite geöffnet https://www.himalayanclub.org/hj/27/2/development-of-mountaineering-in-the-hindu-kush/ (Urgent 1963)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_URGENT_FIRST_ASCENT_NORMAL_RIDGE_ROUTE"
+  }
+ ]
+}
