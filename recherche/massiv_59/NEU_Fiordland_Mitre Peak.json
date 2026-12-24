@@ -1,0 +1,779 @@
+{
+ "ziel": "NEU|Fiordland|Mitre Peak",
+ "name": "Mitre Peak",
+ "hoehe": 1683,
+ "lat": -44.6325,
+ "lon": 167.85611,
+ "gestein": [
+  {
+   "was": "Gipfelplatten",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Mitre_Peak"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mitre Peak",
+   "lat": -44.6325,
+   "lon": 167.85611,
+   "z": 1683,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mitre_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MITRE_PEAK_EAST_RIDGE",
+   "name": "East Ridge (Südostgrat über den Footstool)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "erstbegeher": "Jim Dennistoun",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "Neuseeländisch 2-, Schlüsselstelle etwa UIAA III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landung beim Sinbad River",
+     "lat": -44.6455,
+     "lon": 167.884,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Busch am Rücken",
+     "lat": -44.645,
+     "lon": 167.874,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Footstool",
+     "lat": -44.6418,
+     "lon": 167.8665,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze, Grat wird schmal",
+     "lat": -44.6387,
+     "lon": 167.8622,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte mit kurzer schwerer Stelle",
+     "lat": -44.6355,
+     "lon": 167.8592,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mitre Peak",
+     "lat": -44.6325,
+     "lon": 167.85611,
+     "z": 1683,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr steiler Busch bis zum Footstool",
+     "von_z": 10,
+     "bis_z": 835,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Flacherer Rücken und grasiger Aufschwung",
+     "von_z": 835,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Ausgesetzter Grat bis zur Scharte",
+     "von_z": 1200,
+     "bis_z": 1420,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Kurze Stelle nach der Scharte und Platten zum Gipfel",
+     "von_z": 1420,
+     "bis_z": 1683,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mitre_Peak",
+    "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075",
+    "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+   ],
+   "offen": "13. März 1911 laut Wikipedia, die Besteigung wurde damals angezweifelt und eine andere Seite nennt 1909. Die Quellen nennen den Grat mal Ost, mal Südost. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "climbnz Mitre Peak Milford routes first ascent face ridge Footstool route description",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mitre_Peak (East Ridge)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075 (East Ridge Original Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MITRE_PEAK_SOUTH_FACE",
+   "name": "South Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südseite",
+     "lat": -44.6395,
+     "lon": 167.8552,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwand",
+     "lat": -44.6372,
+     "lon": 167.8555,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": -44.6348,
+     "lon": 167.8558,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mitre Peak",
+     "lat": -44.6325,
+     "lon": 167.85611,
+     "z": 1683,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 600,
+     "bis_z": 950,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 950,
+     "bis_z": 1350,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1350,
+     "bis_z": 1683,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+   ],
+   "offen": "Nur Name und Wandseite belegt. Grad, Jahr und Verlauf unbekannt, Linie und Werte geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MITRE_PEAK_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordseite",
+     "lat": -44.6272,
+     "lon": 167.8552,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwand",
+     "lat": -44.6292,
+     "lon": 167.8554,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": -44.631,
+     "lon": 167.8558,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mitre Peak",
+     "lat": -44.6325,
+     "lon": 167.85611,
+     "z": 1683,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 500,
+     "bis_z": 950,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 950,
+     "bis_z": 1350,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1350,
+     "bis_z": 1683,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+   ],
+   "offen": "Nur Name und Wandseite belegt. Grad, Jahr und Verlauf unbekannt, Linie und Werte geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MITRE_PEAK_WEST_RIDGE",
+   "name": "West Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel westlich des Gipfels",
+     "lat": -44.633,
+     "lon": 167.849,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "lat": -44.6328,
+     "lon": 167.8515,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": -44.6326,
+     "lon": 167.854,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mitre Peak",
+     "lat": -44.6325,
+     "lon": 167.85611,
+     "z": 1683,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 1150,
+     "bis_z": 1350,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 1350,
+     "bis_z": 1550,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1550,
+     "bis_z": 1683,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+   ],
+   "offen": "Nur Name und Lage belegt. Grad, Jahr und Verlauf unbekannt, Linie und Werte geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MITRE_PEAK_ORIGINAL_TRAVERSE",
+   "name": "Original Traverse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/new-zealand/milford/area/15631075"
+   ],
+   "offen": "Nur der Name ist belegt, weder Seite noch Verlauf. Ob es diese Begehung vor 1963 gab, ist offen.",
+   "vor_1963": false,
+   "gesucht": [],
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_MITRE_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (über den Footstool)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "erstbegeher": "Jim Dennistoun",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landung beim Sinbad River",
+     "lat": -44.6455,
+     "lon": 167.884,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Busch am Rücken",
+     "lat": -44.645,
+     "lon": 167.874,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Footstool",
+     "lat": -44.6418,
+     "lon": 167.8665,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze, Grat wird schmal",
+     "lat": -44.6387,
+     "lon": 167.8622,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte mit kurzer schwerer Stelle",
+     "lat": -44.6355,
+     "lon": 167.8592,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mitre Peak",
+     "lat": -44.6325,
+     "lon": 167.85611,
+     "z": 1683,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr steiler Busch bis zum Footstool",
+     "von_z": 10,
+     "bis_z": 835,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Flacherer Rücken und grasiger Aufschwung",
+     "von_z": 835,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Ausgesetzter Grat bis zur Scharte",
+     "von_z": 1200,
+     "bis_z": 1420,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Kurze Stelle nach der Scharte und Platten zum Gipfel",
+     "von_z": 1420,
+     "bis_z": 1683,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mitre_Peak",
+    "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+   ],
+   "offen": "Üblicher Weg, Anfahrt mit Boot oder Kajak.",
+   "vor_1963": true,
+   "gesucht": [
+    "climbnz Mitre Peak Milford routes first ascent face ridge Footstool route description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MITRE_PEAK_EAST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MITRE_PEAK_ABSTIEG",
+   "name": "Abstieg über den Footstool",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landung beim Sinbad River",
+     "lat": -44.6455,
+     "lon": 167.884,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Busch am Rücken",
+     "lat": -44.645,
+     "lon": 167.874,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Footstool",
+     "lat": -44.6418,
+     "lon": 167.8665,
+     "z": 835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumgrenze, Grat wird schmal",
+     "lat": -44.6387,
+     "lon": 167.8622,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte mit kurzer schwerer Stelle",
+     "lat": -44.6355,
+     "lon": 167.8592,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mitre Peak",
+     "lat": -44.6325,
+     "lon": 167.85611,
+     "z": 1683,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr steiler Busch bis zum Footstool",
+     "von_z": 10,
+     "bis_z": 835,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Flacherer Rücken und grasiger Aufschwung",
+     "von_z": 835,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Ausgesetzter Grat bis zur Scharte",
+     "von_z": 1200,
+     "bis_z": 1420,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    },
+    {
+     "name": "Kurze Stelle nach der Scharte und Platten zum Gipfel",
+     "von_z": 1420,
+     "bis_z": 1683,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinemorii.ch/guidebook/mitre-peak-en/"
+   ],
+   "offen": "Abstieg auf dem Aufstiegsweg.",
+   "vor_1963": true,
+   "gesucht": [
+    "climbnz Mitre Peak Milford routes first ascent face ridge Footstool route description"
+   ],
+   "gleich_wie": "MM_NEU_MITRE_PEAK_EAST_RIDGE"
+  }
+ ]
+}

@@ -748,7 +748,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 50.1 Fiordland (3 Ziele, 4 Einträge)
 
-- [ ] Mitre Peak (1690 m), 0, `recherche/massiv_59/NEU_Fiordland_Mitre Peak.json`
+- [x] Mitre Peak (1690 m), 0, `recherche/massiv_59/NEU_Fiordland_Mitre Peak.json`
 - [ ] Sabre Peak (2160 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_SABRE_PEAK.json`
 - [ ] Mount Tutoko (2723 m), 2, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_TUTOKO.json`
 
