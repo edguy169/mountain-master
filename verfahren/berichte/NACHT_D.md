@@ -8,6 +8,9 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 234.1 | massiv_187_southern_patagonian_icefield_cerro_mayo | 24367 | 2, dazu 2 | 6.7 | ja, ja, 36 von 36 | 0 | Gestein Schiefer (nicht belegt), Schneegrenze 1200, Baumgrenze 1000, grob_rand nach Norden vergrößert. Beide Routen von Hand gelegt (setzen.json). Basislager 1984 an das bewaldete Ufer südlich des Gipfels verlegt, Start 1931 ans Seeufer, Linie über die Gletscherzunge. |
 <!--KARTEN-->
 
+## Alte Karten berichtigt
+- **6.1 Fitz Roy und Cerro Torre, Version 3.** Die Prüfregel hatte 8 falsche Bergseiten gemeldet. Zehn Routen stehen jetzt in der richtigen Wand (auch einige, die nur auf Prüfen standen). Fünf Meldungen bleiben, vier davon sind Routen, die vor dem Gipfel enden, die Prüfung misst dort den Zustieg. Bei der Travesía Cresta Sur fehlt das Stück vom Gipfel nach Süden. Beide Prüfungen ja.
+
 ## Hängt
 <!--HAENGT-->
 
