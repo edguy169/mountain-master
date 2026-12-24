@@ -42,7 +42,7 @@ public sealed partial class Abenteuer
     private void Frueh(Abenteuergruppe g)
     {
         var w = Heutiges(g); var grob = w.Grob; if (w.Sturm) { if (g.Sturmtage == 0) Melde(g, Wueste ? "abenteuer.sandsturm" : "berg.sturm"); g.Sturmtage++; } else { if (g.Sturmtage > 0) Melde(g, "berg.sturm_vorbei"); g.Sturmtage = 0; }
-        if (grob != g.LetztesWetter && !w.Sturm) { if (grob == Bergwetter.Nebel) Melde(g, "berg.nebel"); else if (grob is Bergwetter.Schnee or Bergwetter.WindSchnee && g.LetztesWetter is not (Bergwetter.Schnee or Bergwetter.WindSchnee)) Melde(g, w.Schritte[1].RegenMm > 0 ? "berg.regen" : "berg.schneefall"); }
+        if (grob != g.LetztesWetter && !w.Sturm) { if (grob == Bergwetter.Nebel) { if (Neu(g, "berg.nebel")) Melde(g, "berg.nebel"); } else if (grob is Bergwetter.Schnee or Bergwetter.WindSchnee && g.LetztesWetter is not (Bergwetter.Schnee or Bergwetter.WindSchnee) && (w.Schritte[1].RegenMm > 0 ? "berg.regen" : "berg.schneefall") is var was && Neu(g, was)) Melde(g, was); }
         g.LetztesWetter = grob;
         // Solange sie an einem Brunnen oder in einem Ort sind, geht dort nichts aus
         if (g.AmOrt == g.Km) Iss(g); else if (Wueste && g.LetzterBrunnenKm == g.Km && g.Km > 0) FuelleWasser(g);
@@ -70,7 +70,7 @@ public sealed partial class Abenteuer
     /// <summary>Gehen bis zum Abend. Unterwegs liegen Orte, Brunnen und Spalten.</summary>
     private void Gehe(Abenteuergruppe g, Dictionary<int, double> her)
     {
-        var w = Heutiges(g); double uhr = U.R.LosUm, uebrig = U.R.GehenStunden, vonKm = g.Km; if (w.GradMax >= U.R.HeissAb && !w.Dunkel) { uhr = U.R.HeissLosUm; if (!g.HeissGemeldet) { g.HeissGemeldet = true; Melde(g, "berg.hitze"); Melde(g, "abenteuer.nachts_gehen"); } } else g.HeissGemeldet = false;
+        var w = Heutiges(g); double uhr = U.R.LosUm, uebrig = U.R.GehenStunden, vonKm = g.Km; if (w.GradMax >= U.R.HeissAb && !w.Dunkel) { uhr = U.R.HeissLosUm; if (!g.HeissGemeldet) { g.HeissGemeldet = true; if (Neu(g, "berg.hitze")) { Melde(g, "berg.hitze"); Melde(g, "abenteuer.nachts_gehen"); } } } else g.HeissGemeldet = false;
         if (!g.Lebende.Any(l => Karte.Punkte > 0)) return; if (Suche(g, w, ref uhr, ref uebrig)) { her[0] = U.R.GehenStunden; g.HeuteStunden = U.R.GehenStunden; Koste(g, Karte.AbschnittBei(g.Km), g.Km, g.Km, U.R.GehenStunden, uhr - U.R.GehenStunden, w); return; }
         double ziel = g.WasserBis ?? g.AufgebenBis ?? (g.Richtung > 0 ? Karte.LaengeKm : 0), los = uhr; int abschnitt = Karte.AbschnittBei(g.Km).Nr, vorher = abschnitt; bool muede = false; int schwach = 0;
         while (uebrig > .01 && (ziel - g.Km) * g.Richtung > 1e-6)
@@ -89,7 +89,7 @@ public sealed partial class Abenteuer
         }
         if (g.WasserBis is not null) { if ((ziel - g.Km) * g.Richtung <= 1e-6) { g.WasserBis = null; g.Richtung = (g.AufgebenBis ?? Karte.LaengeKm) >= g.Km ? 1 : -1; g.LetzterBrunnenKm = g.Km; FuelleWasser(g); g.WasserGemeldet = g.KnappGemeldet = false; g.Knapp = 0; Melde(g, "abenteuer.brunnen", null, null, uhr % 24); } }
         else if ((ziel - g.Km) * g.Richtung <= 1e-6) { Angekommen(g, uhr); return; }
-        foreach (var l in g.Lebende) her[l.Nummer] = g.HeuteStunden; if (muede && uebrig > 1 && g.Lebende.Any(l => l.Nummer == schwach)) Melde(g, "abenteuer.kurzer_tag", new[] { schwach }, new object[] { Math.Round(g.HeuteKm) }, uhr % 24);
+        foreach (var l in g.Lebende) her[l.Nummer] = g.HeuteStunden; if (muede && uebrig > 1 && g.Lebende.Any(l => l.Nummer == schwach) && Neu(g, "abenteuer.kurzer_tag", schwach)) Melde(g, "abenteuer.kurzer_tag", new[] { schwach }, new object[] { Math.Round(g.HeuteKm) }, uhr % 24);
         else if (Ereignisse.Count == 0 || Ereignisse[^1].Tag != Heute || Ereignisse[^1].Gruppe != g.Nr) Melde(g, Tagsatz(Karte.AbschnittBei(g.Km)), null, new object[] { Math.Round(g.HeuteKm) }, 18);
     }
     private string Tagsatz(Abschnitt a) { var b = _boden[a.Nr]; return b.Boden == Untergrund.Packeis ? "abenteuer.tag_packeis" : b.Boden == Untergrund.Dschungel ? "abenteuer.tag_dschungel" : b.Eis ? "abenteuer.tag_eis" : Wueste ? "abenteuer.tag_wueste" : "abenteuer.tag_land"; }
@@ -206,6 +206,9 @@ public sealed partial class Abenteuer
         foreach (var q in U.L.MitWemReden(c.Jetzt(Abends), andere.Select(l => l.Jetzt(Abends)).ToArray(), Array.Empty<(Person, Person, double)>(), n => g.Geredet.TryGetValue(n, out int t) ? t : null, TagNr, _w)) { g.Geredet[q.Wer] = TagNr; if (q.Art == Gespraechsart.MutMachen) { g.Von(q.Wer).Koerper.Verfassung += U.MutMachen(c.Koerper.Koennen(Faehigkeit.Fuehrung)); Melde(g, "berg.mut_gemacht", new[] { c.Nummer, q.Wer }, null, 19); } else _bez.Trage(new Beziehungsfolge(Heute, q.Wer, c.Nummer, Folgeart.Geredet)); }
     }
 
+    /// <summary>Eine Szene gibt es, wenn sich etwas ändert (P39). ANNAHME: Dasselbe zählt erst nach einer Woche ohne es wieder als Änderung.</summary>
+    private bool Neu(Abenteuergruppe g, string kennung, int wer = 0) { string k = kennung + "/" + wer; bool neu = !g.Zuletzt.TryGetValue(k, out int t) || TagNr - t >= 7; g.Zuletzt[k] = TagNr; return neu; }
+
     /// <summary>Was die Körper melden, wird zu Ereignissen wie am Berg.</summary>
     private void ErzaehleKoerper(Abenteuergruppe g)
     {
@@ -216,7 +219,7 @@ public sealed partial class Abenteuer
                 Koerperereignis.Taub => "berg.kalt", Koerperereignis.Erfroren => "berg.erfroren", Koerperereignis.Unterkuehlt => "berg.unterkuehlt", Koerperereignis.Oedem => "berg.oedem", Koerperereignis.Erschoepft => "berg.erschoepft", Koerperereignis.Zusammengebrochen => "berg.leer", Koerperereignis.Durchnaesst => "berg.durchnaesst", Koerperereignis.Schlimmer => "berg.wird_schlimmer", Koerperereignis.Geheilt => "berg.besser",
                 Koerperereignis.Hoehenkrank => m.Stufe >= Stufe.Mittel ? "berg.hoehenkrank" : "berg.kopfweh", Koerperereignis.Krank => m.Zustand switch { Zustandsart.Hunger => "berg.hunger", Zustandsart.Durst => "berg.durst", Zustandsart.Hitze => "berg.hitze_krank", Zustandsart.Schneeblindheit => "berg.schneeblind", _ => "berg.krank" }, _ => null,
             };
-            if (k is null) continue; if (m.Was is Koerperereignis.Oedem or Koerperereignis.Zusammengebrochen or Koerperereignis.Erfroren || m.Was != Koerperereignis.Geheilt && m.Stufe >= Stufe.Mittel) (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Koerper); if (Ereignisse.All(e => e.Tag != Heute || e.Kennung != k || e.Beteiligte[0] != m.Kletterer)) Melde(g, k, new[] { m.Kletterer }, null, 21);
+            if (k is null) continue; if (m.Was is Koerperereignis.Oedem or Koerperereignis.Zusammengebrochen or Koerperereignis.Erfroren || m.Was != Koerperereignis.Geheilt && m.Stufe >= Stufe.Mittel) (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Koerper); if (Neu(g, k, m.Kletterer) && Ereignisse.All(e => e.Tag != Heute || e.Kennung != k || e.Beteiligte[0] != m.Kletterer)) Ereignisse.Add(Abenteuerereignis.Neu(k, Heute, 21, g.Km, g.Nr, new[] { m.Kletterer }) with { Zustand = m.Zustand });
         }
         Meldungen.RemoveAll(m => g.Leute.Any(l => l.Nummer == m.Kletterer));
     }

@@ -11,14 +11,16 @@ namespace MountainMaster.Kern.Abenteuer;
 /// <param name="Werte">In der Reihenfolge der Liste. ort ist die Nummer aus <see cref="Abenteuerkarte.Orte"/> oder -1, dann zählt nur der Kilometer.</param>
 public sealed record Abenteuerereignis(string Kennung, DateOnly Tag, double Uhr, double Km, int Gruppe, IReadOnlyList<int> Beteiligte, IReadOnlyList<object> Werte)
 {
+    /// <summary>Krankheit oder Verletzung, um die es geht. Danach richtet sich der Satz.</summary>
+    public Zustandsart? Zustand { get; init; }
     public bool WieAmBerg => Kennung.StartsWith("berg.", StringComparison.Ordinal);
     public static Abenteuerereignis Neu(string kennung, DateOnly tag, double uhr, double km, int gruppe, IReadOnlyList<int>? leute = null, IReadOnlyList<object>? werte = null)
     {
         leute ??= Array.Empty<int>(); werte ??= Array.Empty<object>(); var (l, w) = Abenteuerereignisse.Luecken(kennung);
         if (leute.Count != l || werte.Count != w) throw new ArgumentException($"{kennung} braucht {l} Beteiligte und {w} Werte, nicht {leute.Count} und {werte.Count}", nameof(kennung)); return new(kennung, tag, uhr, km, gruppe, leute, werte);
     }
-    internal JsonArray Speichern() => new(Kennung, Tag.DayNumber, Uhr, Km, Gruppe, new JsonArray(Beteiligte.Select(x => (JsonNode?)x).ToArray()), new JsonArray(Werte.Select(x => (JsonNode?)(x is string s ? JsonValue.Create(s) : JsonValue.Create(Convert.ToDouble(x, CultureInfo.InvariantCulture)))).ToArray()));
-    internal static Abenteuerereignis Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<string>(), DateOnly.FromDayNumber(a[1]!.GetValue<int>()), a[2]!.GetValue<double>(), a[3]!.GetValue<double>(), a[4]!.GetValue<int>(), a[5]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(), a[6]!.AsArray().Select(x => x!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)x.GetValue<string>() : x.GetValue<double>()).ToArray()); }
+    internal JsonArray Speichern() => new(Kennung, Tag.DayNumber, Uhr, Km, Gruppe, new JsonArray(Beteiligte.Select(x => (JsonNode?)x).ToArray()), new JsonArray(Werte.Select(x => (JsonNode?)(x is string s ? JsonValue.Create(s) : JsonValue.Create(Convert.ToDouble(x, CultureInfo.InvariantCulture)))).ToArray()), Zustand is { } z ? (int)z : null);
+    internal static Abenteuerereignis Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<string>(), DateOnly.FromDayNumber(a[1]!.GetValue<int>()), a[2]!.GetValue<double>(), a[3]!.GetValue<double>(), a[4]!.GetValue<int>(), a[5]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(), a[6]!.AsArray().Select(x => x!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)x.GetValue<string>() : x.GetValue<double>()).ToArray()) { Zustand = a.Count > 7 && a[7] is { } z ? (Zustandsart)z.GetValue<int>() : null }; }
 }
 
 /// <summary>Ereignisse, die es am Berg nicht gibt. Die Sätze dazu fehlen noch, <see cref="Alle"/> ist zugleich die Liste für den Bericht S8.</summary>

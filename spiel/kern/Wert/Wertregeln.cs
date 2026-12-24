@@ -38,6 +38,7 @@ public sealed class Wertregeln
     private readonly JsonElement _preise, _szene, _bergwert, _winter; private readonly Dictionary<string, double> _bergwerte; private readonly string[] _abgelegen; private readonly double _tropen;
     private readonly Dictionary<string, List<(JsonElement Ziel, string Id)>> _nachName = new(StringComparer.Ordinal);
     private readonly Dictionary<string, JsonElement> _nachId = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, double> _abenteuer = new(StringComparer.Ordinal);
     public readonly IReadOnlyDictionary<string, (string Route, int Jahr)> FrauWaende; public readonly IReadOnlyDictionary<string, int> FrauGipfelJahr;
     public readonly double WandOhneSeilAbM, WeltgrenzeBergwert, WeltgrenzeUnterM; public readonly int WandOhneSeilAbWert, WeltgrenzeAb;
     private readonly double[] _planGefahr;
@@ -82,11 +83,13 @@ public sealed class Wertregeln
         var j = daten["jahreszeiten"]; _winter = j.GetProperty("winterbegehung"); _tropen = Z(j, "tropen_bis_breite");
         var sa = daten["startansehen_1963"]; _szene = sa.GetProperty("ansehen_statt_bergwert"); _bergwerte = sa.GetProperty("bergwerte").EnumerateObject().ToDictionary(e => e.Name, e => e.Value.GetDouble(), StringComparer.Ordinal);
         _bergwert = d.GetProperty("bergwert");
+        // Abenteuer haben feste Werte, gestrichene gibt es nicht (P344)
+        var ab = daten["abenteuer"]; var gestrichen = ab.GetProperty("gestrichen").EnumerateArray().Select(x => x.GetString()).ToHashSet(StringComparer.Ordinal); foreach (var x in ab.GetProperty("abenteuer").GetProperty("liste").EnumerateArray()) _abenteuer[x.GetProperty("ziel").GetString()!] = Z(x, "berg");
         foreach (var m in daten["massivliste"].EnumerateArray())
             if (m.TryGetProperty("ziele", out var zl))
                 foreach (var e in zl.EnumerateArray())
                 {
-                    string id = e.GetProperty("id").GetString()!, name = e.GetProperty("name").GetString()!;
+                    string id = e.GetProperty("id").GetString()!, name = e.GetProperty("name").GetString()!; if (gestrichen.Contains(id)) continue;
                     if (!_nachName.TryGetValue(name, out var l)) _nachName[name] = l = new(); l.Add((e, id));
                     _nachId.TryAdd(id, e);
                 }
@@ -158,6 +161,7 @@ public sealed class Wertregeln
 
     private Bergangabe Angabe(string name, double hoehe, string id, JsonElement? z, string? nebengipfelVon)
     {
+        if (_abenteuer.TryGetValue(id, out double fest)) return new Bergangabe(id, name, hoehe, fest, Szene(fest), false, false, false, z is { } ez && ez.TryGetProperty("lat", out var br) && br.ValueKind == JsonValueKind.Number ? br.GetDouble() : 45);
         bool haupt8 = z is { } e1 && e1.TryGetProperty("hauptgipfel_8000", out var hg) && hg.GetBoolean();
         bool neben = nebengipfelVon is not null || (z is { } e2 && e2.TryGetProperty("nebengipfel_von", out var nv) && nv.ValueKind == JsonValueKind.String);
         if (!_bergwerte.TryGetValue(name, out double wert) || (z is null && neben))

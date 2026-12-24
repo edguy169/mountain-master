@@ -87,6 +87,8 @@
   "tiere": null,
   "menschen": null
  },
+ "_bergwoerter": "Sätze vom Berg, in denen so ein Wort steht, kommen auf einem Abenteuer nicht vor (P39)",
+ "bergwoerter": ["mountains?", "summits?", "walls?", "rocks?", "rockface", "climb\\w*", "faces?", "ridges?", "ledges?", "pitch\\w*", "belay\\w*", "abseil\\w*", "routes?", "couloirs?", "gull(y|ies)", "anchors?", "holds", "tops?", "peaks?", "slopes?", "valleys?", "base camp", "descen\\w*", "ascen\\w*", "down (there|below)", "way down", "going up", "gipfel", "huts?", "handholds?", "footholds?", "corniches?", "camp \\w+ is gone", "rope lengths?", "inside the cloud"],
  "annahmen": {
   "_": "Nicht im Konzept, steht als Frage mit Vorschlag im Bericht S8",
   "verfehlt_je_tag": 1,
@@ -99,7 +101,6 @@
   "los_um": 8,
   "heiss_ab_grad": 35,
   "_heiss": "Ist es am Tag heißer, gehen sie um 3 Uhr los statt um 8 (Nachtmarsch hilft, P65)",
-  "halbe_ration_wartet": true,
   "medizin_je_person": 2,
   "klima_jahre": 10
  },

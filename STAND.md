@@ -52,7 +52,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | FIX-2 | Funde der Prüfungen beheben, Körper, Lager, Leute. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | FIX-3 | Funde der Prüfungen beheben, Spielstand, Seiten, Oberfläche. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | S6 | Programmieren, Oberfläche: alle Seiten, 3D-Ansicht, Anschluss an das Spiel. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.3 angenommen (24.12.2026). S6.4 (Seiten an das Spiel hängen) freigegeben, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
-| S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Freigegeben am 24.12.2026 |
+| S8a | Abenteuer im Kern (S8.1). Auftrag `spiel/AUFTRAG_S8.md` | Fertig (24.12.2026), wartet auf Prüfung. Alle 20 Abenteuer laufen von Anfang bis Ende, mit und ohne Spieler. Südpol, Taklamakan und Amazonas passen zu echten Zeiten, Patagonien, Grönland quer und Neuseeland gehen zu schnell (`spiel/EICHEN.md`, U1 bis U8). 18 Fragen mit Vorschlag und 24 fehlende Sätze in `spiel/BERICHT_S8.md`, Beispiele in `spiel/BERICHT_S8_TEXTE.md` |
 | RED 2 | Zwei Prüfungen für S4 und S5. Auftrag `spiel/AUFTRAG_RED.md`, Runde 2 | Freigegeben am 24.12.2026 |
 | WM-G | World Mode, Gerüst samt Kalender. Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
 | WM-E | World Mode, Etappenblätter und ferne Touren (P345). Auftrag `spiel/AUFTRAG_WM.md` | Freigegeben am 24.12.2026 |
@@ -96,7 +96,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 
-**Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v2.jpg`. Offen bleibt, dass Spiel und Ansicht Abenteuerkarten noch nicht laden können.
+**Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v2.jpg`. Das Spiel lädt sie seit S8.1, die Ansicht folgt mit S8.2.
 
 **Musterkarte Südpol fertig, geprüft und angenommen (24.12.2026).** Grobe Reliefkarte mit Route, 1.130 km, 1,5 MB, liegt in `mountain-master-maps/abenteuer_suedpol/`. Eigene Prüfung für Abenteuer meldet `FERTIG: ja`, Format in `FORMAT.md` (Abschnitt Abenteuer), Programm für alle 21 Abenteuer und Bericht in `verfahren/landschaft/suedpol/`. Offen: Spiel und Ansicht können Abenteuerkarten noch nicht laden und müssen Einträge mit der Art „Abenteuer“ in `index.json` bis dahin überspringen.
 

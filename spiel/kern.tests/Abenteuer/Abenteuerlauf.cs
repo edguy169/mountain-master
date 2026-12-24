@@ -37,15 +37,28 @@ internal static class Abenteuerlauf
         return 0;
     }
 
+    /// <summary>Wie das Wetter in der üblichen Zeit an drei Punkten der Route ist, zum Vergleich mit echten Werten.</summary>
+    public static int Klima(TextWriter aus)
+    {
+        using var k = KletterHilfe.Neu(7); BrauchtKarten(k); foreach (var a in k.Abenteuerregeln.Alle) { var karte = k.Abenteuerkarte(a.Ziel); var t = Starte(k, a.Ziel, 5, 0); aus.Write(a.Kurz + " " + t.Wetter.Zone); foreach (double km in new[] { 0, karte.LaengeKm / 2, karte.LaengeKm }) { double g = 0, s = 0, neb = 0; int n = 0; for (int j = 1963; j < 1983; j++) for (int d = 0; d < 60; d++) { var w = t.Wetter.Am(Abenteuerregeln.Los(a, j).AddDays(d), karte.Hoehe(km)); n++; g += w.GradMax; if (w.Sturm) s++; if (w.Schritte[1].Nebel) neb++; } aus.Write($" | {karte.Hoehe(km):0} m {g / n:0.0} Grad, Sturm {100 * s / n:0} %, Nebel {100 * neb / n:0} %"); } aus.WriteLine(); } return 0;
+    }
+
+    /// <summary>Welche Ereignisse vorkommen, wie oft, und für welche es noch keinen passenden Satz gibt.</summary>
+    public static int Saetze(TextWriter aus, int zahl)
+    {
+        using var k = KletterHilfe.Neu(7); BrauchtKarten(k); var n = new SortedDictionary<string, (int Mal, int Ohne)>(StringComparer.Ordinal); foreach (var a in k.Abenteuerregeln.Alle) for (int i = 0; i < zahl; i++) { var t = Starte(k, a.Ziel, 4 + i % 3 * 2, i, i % 2 == 0 ? 1963 : null, 1 + i % 4, i % 5 == 0); var sagt = new Abenteuererzaehler(k, t); while (!t.Fertig) { if (t.Frage is { } f) t.Antworte(f.Rat); else t.Tag(); foreach (var e in t.Ereignisse) { var x = n.GetValueOrDefault(e.Kennung); n[e.Kennung] = (x.Mal + 1, x.Ohne + (sagt.Satz(e) is null ? 1 : 0)); } t.Ereignisse.Clear(); } }
+        foreach (var (was, x) in n) aus.WriteLine($"{was} | {x.Mal} | {x.Ohne}"); return 0;
+    }
+
     /// <summary>Ein ganzes Abenteuer als Text. Sätze gibt es bisher nur für die Ereignisse vom Berg, für die anderen steht in Klammern, was dort hinkommt.</summary>
     public static void Text(TextWriter aus, Spielkern k, Abenteuerangabe a, int koennen, int nr, bool genau = false)
     {
-        var t = Starte(k, a.Ziel, koennen, nr); aus.WriteLine($"# {t.Karte.Name}, Können {koennen}, {Math.Round(t.Karte.LaengeKm)} km, los am {t.Beginn:dd.MM.yyyy}"); int ruhig = 0; double kmRuhig = 0;
+        var t = Starte(k, a.Ziel, koennen, nr); aus.WriteLine($"# {t.Karte.Name}, Können {koennen}, {Math.Round(t.Karte.LaengeKm)} km, los am {t.Beginn:dd.MM.yyyy}"); var sagt = new Abenteuererzaehler(k, t); int ruhig = 0; double kmRuhig = 0;
         void Leise() { if (ruhig > 0) aus.WriteLine($"  {ruhig} ruhige Tage, {Math.Round(kmRuhig)} km"); ruhig = 0; kmRuhig = 0; }
         while (!t.Fertig)
         {
-            int tag = t.TagNr; t.Ereignisse.Clear(); if (tag == 1) aus.WriteLine($"  {t.Gruppen[0].Leute.Count} Leute, {Math.Round(t.Gruppen[0].Rationen)} Rationen, {Math.Round(t.Gruppen[0].Wasser)} kg Wasser, {t.Gruppen[0].Kamele} Kamele, Nachschub an {t.Gruppen[0].Nachschub.Count} Orten"); t.Tag(); var g = t.Tage[^1]; var laut = t.Ereignisse.Where(e => !Kern.Abenteuer.Abenteuer.IstRuhig(e.Kennung)).ToArray(); if (laut.Length == 0) { ruhig++; kmRuhig += Math.Abs(g.BisKm - g.VonKm); continue; }
-            Leise(); aus.WriteLine((genau ? $"({t.Gruppen[0].Rationen:0} Rationen, noch {t.TageBis(t.Gruppen[0], t.Karte.LaengeKm):0} Tage, Energie {string.Join(" ", t.Gruppen[0].Lebende.Select(l => l.Koerper.Energie.ToString("0")))}) " : "") + $"Tag {tag}, km {Math.Round(g.BisKm)}, {g.Tat}: " + string.Join(" ", laut.Select(e => Abenteuertext.Satz(k, t, e))));
+            int tag = t.TagNr; if (tag > 1) t.Ereignisse.Clear(); if (tag == 1) aus.WriteLine($"  {t.Gruppen[0].Leute.Count} Leute, {Math.Round(t.Gruppen[0].Rationen)} Rationen, {Math.Round(t.Gruppen[0].Wasser)} kg Wasser, {t.Gruppen[0].Kamele} Kamele, Nachschub an {t.Gruppen[0].Nachschub.Count} Orten"); t.Tag(); var g = t.Tage[^1]; var laut = t.Ereignisse.Where(e => !Kern.Abenteuer.Abenteuer.IstRuhig(e.Kennung)).ToArray(); if (laut.Length == 0) { ruhig++; kmRuhig += Math.Abs(g.BisKm - g.VonKm); continue; }
+            Leise(); aus.WriteLine((genau ? $"({t.Gruppen[0].Rationen:0} Rationen, noch {t.TageBis(t.Gruppen[0], t.Karte.LaengeKm):0} Tage, Energie {string.Join(" ", t.Gruppen[0].Lebende.Select(l => l.Koerper.Energie.ToString("0")))}) " : "") + $"Tag {tag}, km {Math.Round(g.BisKm)}, {g.Tat}: " + string.Join(" ", laut.Select(e => sagt.Satz(e) ?? Abenteuertext.Satz(k, t, e))));
         }
         Leise(); aus.WriteLine($"Ende nach {t.TagNr - 1} Tagen: " + string.Join(", ", t.Gruppen.Select(g => $"{g.Stand} {g.Lebende.Count()} von {g.Leute.Count}"))); foreach (var w in k.BeendeAbenteuer()) aus.WriteLine($"  {k.Kartei[w.Kletterer].Name}: Ansehen {w.Ansehen:0}, Ruhm {w.Ruhm:0}, " + string.Join(", ", w.Leistungen[0].Gipfel[0].Rekorde.Select(r => $"{r.Art} {r.Stufe} mal {r.Mal}"))); aus.WriteLine();
     }

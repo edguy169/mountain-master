@@ -31,6 +31,8 @@ public sealed class Abenteuerregeln
     /// <summary>ANNAHME: So viele Tage Vorrat nehmen sie mindestens mehr mit als nötig.</summary>
     public double ReserveTage { get; }
     public double LosUm { get; } public double HeissLosUm { get; } public double HeissAb { get; } public int MedizinJePerson { get; } public int KlimaJahre { get; }
+    /// <summary>Wörter, die nur am Berg stimmen.</summary>
+    public System.Text.RegularExpressions.Regex Bergwort { get; }
     private readonly Dictionary<string, Bodenart> _boden = new(StringComparer.Ordinal); private readonly Dictionary<string, Abenteuerangabe> _alle = new(StringComparer.Ordinal); private readonly Dictionary<string, string?> _gefahren = new(StringComparer.Ordinal); private readonly HashSet<string> _gestrichen;
     private readonly double _verfehlt, _weniger, _mehr, _nachts;
 
@@ -46,6 +48,7 @@ public sealed class Abenteuerregeln
         var a = d.GetProperty("annahmen"); VerfehltJeTag = Z(a, "verfehlt_je_tag"); EnergieMindestens = Z(a, "energie_mindestens"); LosUm = Z(a, "los_um"); ReserveTage = Z(a, "reserve_tage"); HeissLosUm = Z(a, "heiss_los_um"); HeissAb = Z(a, "heiss_ab_grad"); MedizinJePerson = (int)Z(a, "medizin_je_person"); KlimaJahre = (int)Z(a, "klima_jahre");
         foreach (var b in d.GetProperty("boden").EnumerateObject()) if (b.Value.ValueKind == JsonValueKind.Object) _boden[b.Name] = new(Enum.Parse<Untergrund>(b.Value.GetProperty("boden").GetString()!), b.Value.TryGetProperty("schnee", out var s) ? Enum.Parse<Schneestufe>(s.GetString()!) : Schneestufe.Keiner, b.Value.TryGetProperty("eis", out var e) && e.GetBoolean());
         foreach (var g in d.GetProperty("gefahren").EnumerateObject()) if (g.Name != "_") _gefahren[g.Name] = g.Value.ValueKind == JsonValueKind.Null ? null : g.Value.GetString();
+        Bergwort = new(@"\b(" + string.Join("|", d.GetProperty("bergwoerter").EnumerateArray().Select(x => x.GetString())) + @")\b", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Compiled);
         _gestrichen = d.GetProperty("gestrichen").EnumerateArray().Select(x => x.GetString()!).ToHashSet(StringComparer.Ordinal);
         foreach (var x in d.GetProperty("abenteuer").GetProperty("liste").EnumerateArray())
         {

@@ -222,7 +222,7 @@ public static class SpielstandSeitenTests
     [Pruefung]
     public static void Eine_gesperrte_Liste_der_Gegenden_wird_gemeldet()
     {
-        string wurzel = NeuerOrdner(), datei = Path.Combine(wurzel, "massive", "index.json");
+        string wurzel = NeuerOrdner(), datei = Path.Combine(wurzel, "massive", "index.json"); string? karten = Environment.GetEnvironmentVariable("MM_KARTEN"); Environment.SetEnvironmentVariable("MM_KARTEN", null);        // sonst kommen die Gegenden aus dem Kartenprojekt dazu
         try
         {
             Directory.CreateDirectory(Path.GetDirectoryName(datei)!);
@@ -235,7 +235,7 @@ public static class SpielstandSeitenTests
             kern.Starte();      // bricht nicht ab
             Ist.Wahr(kern.Bericht.Meldungen.Any(m => m.Datei == "massive/index.json"), "auch beim Start");
         }
-        finally { Ort.Aufraeumen(wurzel); }
+        finally { Environment.SetEnvironmentVariable("MM_KARTEN", karten); Ort.Aufraeumen(wurzel); }
     }
 
     [Pruefung]

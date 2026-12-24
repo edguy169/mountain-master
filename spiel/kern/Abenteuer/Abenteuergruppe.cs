@@ -61,7 +61,7 @@ public sealed class Abenteuergruppe
     public double HeuteKm { get; internal set; }
     public double HeuteStunden { get; internal set; }
 
-    internal readonly Dictionary<int, Spaltenlage> InSpalte = new(); internal readonly Dictionary<int, int> Geredet = new(); internal readonly HashSet<int> Tote = new(); internal int Notfall, BeiIhm;
+    internal readonly Dictionary<int, Spaltenlage> InSpalte = new(); internal readonly Dictionary<int, int> Geredet = new(); internal readonly HashSet<int> Tote = new(); internal readonly Dictionary<string, int> Zuletzt = new(StringComparer.Ordinal); internal int Notfall, BeiIhm;
     internal Bergwetter LetztesWetter; internal Lagenart Anlass = Lagenart.Planen; internal bool Morgens, NeuEntscheiden, WasserGemeldet, KnappGemeldet, HeissGemeldet, DoppeltGemeldet, KeineHilfeGemeldet; internal int Knapp, GefragtAm;
 
     public IEnumerable<Mitglied> Lebende { get { foreach (var l in Leute) if (l.Lebt) yield return l; } }
