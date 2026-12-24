@@ -8,6 +8,8 @@ Begonnen am 24.12.2026 um 22:20 Uhr. 27 Karten, je Karte ein eigener Agent, drei
 | 64.1 Pic du Midi d'Ossau | 583 km² | 279.304 | 36, 12 | 70,8 | ja, ja | rund 20 Routen, 8 Hütten und Pässe, 4 Nebengipfel | Grenze von Hand durch die Täler. Zwischenpunkte in den Wänden geschätzt |
 | 65.1 Aneto | 262 km² | 111.989 | 19, 6 | 30,8 | ja, ja | 9 Routen, 6 Pässe und Punkte | Grenze von Hand durch die Täler. Die Coronas-Route wird als falsch gemeldet, ist angesehen und stimmt |
 | 67.1 Pedraforca | 34 km² | 13.437 | 6, 0 | 5,4 | ja, ja | 1 Route (Abstieg) | Zwei Linien in der Nordwand des Calderer sind geschätzt (Homedes, Directíssima) |
+| 68.1 Montserrat | 64 km² | 36.095 | 7, 1 | 9,1 | ja, ja | 6 Routen | Wände sind im Gelände niedriger als in der Recherche, die Abschnitte entsprechend gestaucht. Neue Höhenquelle Katalonien (2 m) |
+| 153.1 Sierra Nevada | 93 km² | 28.556 | 5, 2 | 8,9 | ja, ja | 2 Routen, 2 Hütten und Pässe | Refugio de la Caldera und die Route von 1951 geschätzt (später nachsehen) |
 
 ## Hängt
 
@@ -20,6 +22,8 @@ In der Tabelle in `BP.md` stehen für beide keine Funde. Höhen nachgesehen, in 
 ## Am Programm
 
 - Neue Höhenquelle `quellen/grossbritannien.py`, Laserscan für Schottland (nicht überall), Wales und England.
+- Neue Höhenquelle `quellen/katalonien.py` (2 m).
+- Spanien kommt an der Grenze vor den alten französischen Höhen. Ein Stück wird nur noch als Vulkan angelegt, wenn alle Ziele Vulkangestein haben.
 
 ## Fragen mit Vorschlag
 - **Riglos** hat 22 statt 113 km², die Grenze läuft durch die Täler rundherum. Vorschlag: so lassen.

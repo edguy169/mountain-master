@@ -1,0 +1,211 @@
+{
+ "nr": 18,
+ "name": "Kaisergebirge",
+ "ordner": "massiv_18_kaisergebirge",
+ "stueck": "15.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  18
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "oesterreich",
+  "bayern",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1650,
+ "schneegrenze": 2750,
+ "hauptwind_grad": 280,
+ "gestein": {
+  "standard": "Wettersteinkalk",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Totenkirchl",
+   "lat": 47.57,
+   "lon": 12.31194,
+   "z": 2190,
+   "id": "OBJ_ALPS_KAISER_MOUNTAINS_TOTENKIRCHL",
+   "suche_m": 150
+  },
+  {
+   "name": "Fleischbank",
+   "lat": 47.56917,
+   "lon": 12.3175,
+   "z": 2186,
+   "id": "OBJ_ALPS_KAISER_MOUNTAINS_FLEISCHBANK",
+   "suche_m": 150
+  },
+  {
+   "name": "Bauernpredigtstuhl",
+   "lat": 47.56118,
+   "lon": 12.32583,
+   "z": 2119,
+   "id": "OBJ_ALPS_KAISER_MOUNTAINS_BAUERNPREDIGTSTUHL",
+   "suche_m": 0
+  },
+  {
+   "name": "Predigtstuhl",
+   "lat": 47.57057,
+   "lon": 12.32318,
+   "z": 2116,
+   "id": "OBJ_ALPS_KAISER_MOUNTAINS_PREDIGTSTUHL",
+   "suche_m": 60
+  },
+  {
+   "name": "Kleine Halt",
+   "lat": 47.567424,
+   "lon": 12.297495,
+   "z": 2116,
+   "id": "OBJ_ALPS_KAISER_MOUNTAINS_KLEINE_HALT",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 56 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a198": 4
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 2000,
+ "grenze_punkte": [
+  {
+   "name": "Kaisertal, Ausgang bei Sparchen",
+   "lat": 47.595,
+   "lon": 12.175,
+   "art": "tal"
+  },
+  {
+   "name": "Kaisertal",
+   "lat": 47.587,
+   "lon": 12.2527,
+   "art": "tal"
+  },
+  {
+   "name": "Hinterbärenbad",
+   "lat": 47.5803,
+   "lon": 12.277,
+   "art": "tal"
+  },
+  {
+   "name": "Feldalmsattel",
+   "lat": 47.58635,
+   "lon": 12.30175,
+   "art": "pass"
+  },
+  {
+   "name": "Tal nördlich des Feldbergs, oben",
+   "lat": 47.5934,
+   "lon": 12.3187,
+   "art": "tal"
+  },
+  {
+   "name": "Tal nördlich des Feldbergs, Mitte",
+   "lat": 47.5965,
+   "lon": 12.34,
+   "art": "tal"
+  },
+  {
+   "name": "Kohlalmtal unten",
+   "lat": 47.599,
+   "lon": 12.361,
+   "art": "tal"
+  },
+  {
+   "name": "Kohlenbach oberhalb Griesenau",
+   "lat": 47.595,
+   "lon": 12.375,
+   "art": "tal"
+  },
+  {
+   "name": "Griesenau",
+   "lat": 47.5813,
+   "lon": 12.388,
+   "art": "tal"
+  },
+  {
+   "name": "Kohlenbach bei Gasteig",
+   "lat": 47.563,
+   "lon": 12.411,
+   "art": "tal"
+  },
+  {
+   "name": "Großache bei Kirchdorf",
+   "lat": 47.54,
+   "lon": 12.435,
+   "art": "tal"
+  },
+  {
+   "name": "Tal südlich des Niederkaisers",
+   "lat": 47.528,
+   "lon": 12.41,
+   "art": "tal"
+  },
+  {
+   "name": "Going",
+   "lat": 47.517,
+   "lon": 12.36,
+   "art": "tal"
+  },
+  {
+   "name": "Ellmau",
+   "lat": 47.512,
+   "lon": 12.3,
+   "art": "tal"
+  },
+  {
+   "name": "Scheffau",
+   "lat": 47.512,
+   "lon": 12.25,
+   "art": "tal"
+  },
+  {
+   "name": "Söll",
+   "lat": 47.506,
+   "lon": 12.2,
+   "art": "tal"
+  },
+  {
+   "name": "Weißache bei Eiberg",
+   "lat": 47.534,
+   "lon": 12.168,
+   "art": "tal"
+  },
+  {
+   "name": "Weißache bei Kufstein",
+   "lat": 47.556,
+   "lon": 12.164,
+   "art": "tal"
+  }
+ ],
+ "grenze_regel": "Tallinie rund um den ganzen Wilden Kaiser mit dem Kamm von Stripsenkopf und Feldberg: Kaisertal, Feldalmsattel, Kohlalmtal, Kohlenbach, Tal von Going über Ellmau nach Söll, Weißache. Über einen Kamm nur am Feldalmsattel. Die selbst gerechnete Grenze schnitt den Hauptkamm westlich der Kleinen Halt in 2266 m Höhe durch, eine Grenze im Kaiserbachtal liefe genau über das Stripsenjoch mit der Hütte.",
+ "offen_punkte": [
+  "Gestein Wettersteinkalk, meist fest (Stufe 1). Der Kaiser besteht vor allem aus Wettersteinkalk, jüngerer Dolomit liegt in den Talmulden (austria-forum.org/af/AustriaWiki/Kaisergebirge, Recherche je Berg nach thecrag.com). Der Dolomit der Mulden ist nicht eigens eingetragen, das ist eine Annahme.",
+  "Baumgrenze 1650 m und Latschen bis rund 2000 m sind Annahmen nach der Lage am Alpennordrand, eine Quelle mit Zahlen war nicht zu finden.",
+  "Schneegrenze 2750 m ist nach der geografischen Breite geschätzt. Im Kaiser liegt nur der kleine Firnfleck Schneeloch zwischen Fleischbank und Totenkirchl (austria-forum.org).",
+  "Grenze von Hand als Tallinie um den ganzen Wilden Kaiser mit dem Kamm von Stripsenkopf und Feldberg, 155 km² statt 146 km² der Liste. Die selbst gerechnete Grenze schnitt den Hauptkamm in 2266 m Höhe durch.",
+  "Lagen aller Routen neu gesetzt. Führerweg, Herrweg, Kaiserschützensteig, Scharten und Hütten nach OpenStreetMap, Wandrouten auf die richtige Wand im 1-m-Geländemodell. Die Reihenfolge der Routen nebeneinander in Fleischbank-Ostwand, Predigtstuhl-Westwand, Totenkirchl-Westwand und Kleine-Halt-Nordwestwand ist nach den bekannten klassischen Linien geschätzt, die neuen Sportkletterrouten sind dazwischen verteilt.",
+  "Bauernpredigtstuhl: Der Turm ist im Geländemodell 2110 m hoch (amtlich 2119 m), 50 m östlich steigt der Kamm zur Nördlichen Törlspitze höher an. Der Gipfel bleibt deshalb fest auf dem Turm (suche_m 0), sonst rückt das Programm ihn auf den Kamm."
+ ],
+ "leichteste_frei_grund": {
+  "e01a198": "Die Route „Dülfer-Westwandl“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a198": 4
+ }
+}

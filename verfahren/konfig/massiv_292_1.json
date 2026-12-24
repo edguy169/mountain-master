@@ -17,8 +17,8 @@
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3800,
- "schneegrenze": 5300,
+ "baumgrenze": 4200,
+ "schneegrenze": 4800,
  "hauptwind_grad": 271,
  "grenze_ring": {
   "kern_m": 1500,
@@ -33,8 +33,8 @@
  "gipfel": [
   {
    "name": "Namcha Barwa",
-   "lat": 29.63056,
-   "lon": 95.05528,
+   "lat": 29.63129,
+   "lon": 95.05491,
    "z": 7782,
    "id": "OBJ_HIMALAYA_TIBET_HIMALAYA_NAMCHA_BARWA",
    "suche_m": 150
@@ -46,13 +46,3093 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
- ],
  "hma_kacheln": [
   619
  ],
- "luecke_glatt": []
+ "luecke_glatt": [
+  [
+   29.62844,
+   95.06418,
+   2100
+  ]
+ ],
+ "gras_bis": 4800,
+ "grat_nachformen": [
+  {
+   "name": "Südgrat vom Naipun über den Sattel zum Namcha Barwa",
+   "flanke": 40,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.62994,
+     95.05492,
+     7470
+    ],
+    [
+     29.62859,
+     95.05489,
+     7230
+    ],
+    [
+     29.62678,
+     95.05485,
+     7000
+    ],
+    [
+     29.62498,
+     95.05481,
+     6830
+    ],
+    [
+     29.62317,
+     95.05478,
+     6720
+    ],
+    [
+     29.62047,
+     95.05441,
+     6860
+    ],
+    [
+     29.61741,
+     95.05394,
+     7043
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Nordostgrat des Namcha Barwa",
+   "flanke": 40,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63218,
+     95.05611,
+     7600
+    ],
+    [
+     29.63307,
+     95.05728,
+     7460
+    ],
+    [
+     29.63425,
+     95.05884,
+     7380
+    ],
+    [
+     29.63543,
+     95.0604,
+     7340
+    ],
+    [
+     29.63662,
+     95.06196,
+     7320
+    ],
+    [
+     29.63925,
+     95.06543,
+     7356
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Nordwestgrat des Namcha Barwa",
+   "flanke": 40,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63207,
+     95.05367,
+     7600
+    ],
+    [
+     29.63284,
+     95.05241,
+     7450
+    ],
+    [
+     29.63388,
+     95.05071,
+     7330
+    ],
+    [
+     29.63491,
+     95.04902,
+     7260
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 0 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63264,
+     95.05497,
+     7430
+    ],
+    [
+     29.634,
+     95.055,
+     7150
+    ],
+    [
+     29.6358,
+     95.05503,
+     6920
+    ],
+    [
+     29.63761,
+     95.05507,
+     6800
+    ],
+    [
+     29.63941,
+     95.05511,
+     6700
+    ],
+    [
+     29.64211,
+     95.05516,
+     6500
+    ],
+    [
+     29.64482,
+     95.05522,
+     6300
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 6 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63263,
+     95.05513,
+     7451
+    ],
+    [
+     29.63398,
+     95.05532,
+     7189
+    ],
+    [
+     29.63577,
+     95.05557,
+     6978
+    ],
+    [
+     29.63756,
+     95.05583,
+     6868
+    ],
+    [
+     29.63935,
+     95.05608,
+     6778
+    ],
+    [
+     29.64204,
+     95.05646,
+     6605
+    ],
+    [
+     29.64472,
+     95.05684,
+     6425
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 12 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63261,
+     95.05529,
+     7472
+    ],
+    [
+     29.63393,
+     95.05564,
+     7228
+    ],
+    [
+     29.63569,
+     95.05611,
+     7035
+    ],
+    [
+     29.63744,
+     95.05657,
+     6935
+    ],
+    [
+     29.6392,
+     95.05704,
+     6855
+    ],
+    [
+     29.64184,
+     95.05773,
+     6710
+    ],
+    [
+     29.64447,
+     95.05843,
+     6550
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 18 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63257,
+     95.05545,
+     7494
+    ],
+    [
+     29.63385,
+     95.05595,
+     7266
+    ],
+    [
+     29.63556,
+     95.05663,
+     7092
+    ],
+    [
+     29.63726,
+     95.0573,
+     7002
+    ],
+    [
+     29.63897,
+     95.05797,
+     6932
+    ],
+    [
+     29.64153,
+     95.05898,
+     6815
+    ],
+    [
+     29.64408,
+     95.05999,
+     6675
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 24 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63252,
+     95.0556,
+     7515
+    ],
+    [
+     29.63374,
+     95.05625,
+     7305
+    ],
+    [
+     29.63538,
+     95.05713,
+     7150
+    ],
+    [
+     29.63701,
+     95.058,
+     7070
+    ],
+    [
+     29.63865,
+     95.05887,
+     7010
+    ],
+    [
+     29.6411,
+     95.06018,
+     6920
+    ],
+    [
+     29.64355,
+     95.06149,
+     6800
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 30 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63245,
+     95.05574,
+     7536
+    ],
+    [
+     29.63361,
+     95.05654,
+     7344
+    ],
+    [
+     29.63516,
+     95.0576,
+     7208
+    ],
+    [
+     29.6367,
+     95.05867,
+     7138
+    ],
+    [
+     29.63825,
+     95.05973,
+     7088
+    ],
+    [
+     29.64057,
+     95.06133,
+     7025
+    ],
+    [
+     29.64289,
+     95.06292,
+     6925
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 36 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63237,
+     95.05588,
+     7558
+    ],
+    [
+     29.63345,
+     95.05681,
+     7382
+    ],
+    [
+     29.63489,
+     95.05805,
+     7265
+    ],
+    [
+     29.63633,
+     95.05929,
+     7205
+    ],
+    [
+     29.63777,
+     95.06054,
+     7165
+    ],
+    [
+     29.63993,
+     95.0624,
+     7130
+    ],
+    [
+     29.6421,
+     95.06427,
+     7050
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 42 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63228,
+     95.056,
+     7579
+    ],
+    [
+     29.63327,
+     95.05706,
+     7421
+    ],
+    [
+     29.63459,
+     95.05847,
+     7322
+    ],
+    [
+     29.63591,
+     95.05987,
+     7272
+    ],
+    [
+     29.63723,
+     95.06128,
+     7242
+    ],
+    [
+     29.63921,
+     95.0634,
+     7235
+    ],
+    [
+     29.64118,
+     95.06551,
+     7175
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 54 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63207,
+     95.05621,
+     7600
+    ],
+    [
+     29.63284,
+     95.05748,
+     7459
+    ],
+    [
+     29.63388,
+     95.05917,
+     7361
+    ],
+    [
+     29.63491,
+     95.06086,
+     7303
+    ],
+    [
+     29.63595,
+     95.06256,
+     7260
+    ],
+    [
+     29.6375,
+     95.0651,
+     7246
+    ],
+    [
+     29.63905,
+     95.06763,
+     7172
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 60 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63195,
+     95.0563,
+     7600
+    ],
+    [
+     29.6326,
+     95.05765,
+     7457
+    ],
+    [
+     29.63348,
+     95.05946,
+     7342
+    ],
+    [
+     29.63435,
+     95.06127,
+     7266
+    ],
+    [
+     29.63523,
+     95.06307,
+     7200
+    ],
+    [
+     29.63654,
+     95.06578,
+     7151
+    ],
+    [
+     29.63785,
+     95.06849,
+     7045
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 66 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63182,
+     95.05637,
+     7600
+    ],
+    [
+     29.63235,
+     95.05779,
+     7456
+    ],
+    [
+     29.63305,
+     95.0597,
+     7323
+    ],
+    [
+     29.63376,
+     95.0616,
+     7229
+    ],
+    [
+     29.63446,
+     95.0635,
+     7140
+    ],
+    [
+     29.63552,
+     95.06635,
+     7057
+    ],
+    [
+     29.63657,
+     95.0692,
+     6917
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 72 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63169,
+     95.05642,
+     7600
+    ],
+    [
+     29.63208,
+     95.05791,
+     7455
+    ],
+    [
+     29.63261,
+     95.05988,
+     7303
+    ],
+    [
+     29.63314,
+     95.06186,
+     7192
+    ],
+    [
+     29.63366,
+     95.06383,
+     7080
+    ],
+    [
+     29.63445,
+     95.06679,
+     6962
+    ],
+    [
+     29.63524,
+     95.06976,
+     6789
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 78 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63155,
+     95.05646,
+     7600
+    ],
+    [
+     29.63181,
+     95.05798,
+     7454
+    ],
+    [
+     29.63215,
+     95.06001,
+     7284
+    ],
+    [
+     29.63249,
+     95.06204,
+     7155
+    ],
+    [
+     29.63284,
+     95.06407,
+     7020
+    ],
+    [
+     29.63335,
+     95.06711,
+     6868
+    ],
+    [
+     29.63387,
+     95.07015,
+     6662
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 84 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63141,
+     95.05649,
+     7600
+    ],
+    [
+     29.63153,
+     95.05803,
+     7452
+    ],
+    [
+     29.63168,
+     95.06009,
+     7265
+    ],
+    [
+     29.63184,
+     95.06214,
+     7118
+    ],
+    [
+     29.632,
+     95.0642,
+     6960
+    ],
+    [
+     29.63223,
+     95.06729,
+     6773
+    ],
+    [
+     29.63247,
+     95.07037,
+     6534
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 90 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63127,
+     95.05649,
+     7600
+    ],
+    [
+     29.63124,
+     95.05804,
+     7451
+    ],
+    [
+     29.63121,
+     95.0601,
+     7246
+    ],
+    [
+     29.63118,
+     95.06217,
+     7081
+    ],
+    [
+     29.63115,
+     95.06423,
+     6900
+    ],
+    [
+     29.6311,
+     95.06733,
+     6679
+    ],
+    [
+     29.63105,
+     95.07043,
+     6406
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 96 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63113,
+     95.05648,
+     7599
+    ],
+    [
+     29.63096,
+     95.05802,
+     7448
+    ],
+    [
+     29.63074,
+     95.06007,
+     7226
+    ],
+    [
+     29.63052,
+     95.06212,
+     7042
+    ],
+    [
+     29.6303,
+     95.06417,
+     6840
+    ],
+    [
+     29.62997,
+     95.06724,
+     6588
+    ],
+    [
+     29.62964,
+     95.07031,
+     6288
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 102 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63099,
+     95.05645,
+     7593
+    ],
+    [
+     29.63068,
+     95.05796,
+     7432
+    ],
+    [
+     29.63028,
+     95.05997,
+     7198
+    ],
+    [
+     29.62987,
+     95.06198,
+     6998
+    ],
+    [
+     29.62946,
+     95.064,
+     6780
+    ],
+    [
+     29.62885,
+     95.06701,
+     6512
+    ],
+    [
+     29.62824,
+     95.07003,
+     6212
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 108 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63085,
+     95.05641,
+     7587
+    ],
+    [
+     29.63041,
+     95.05787,
+     7418
+    ],
+    [
+     29.62982,
+     95.05982,
+     7172
+    ],
+    [
+     29.62923,
+     95.06178,
+     6952
+    ],
+    [
+     29.62865,
+     95.06373,
+     6720
+    ],
+    [
+     29.62776,
+     95.06666,
+     6438
+    ],
+    [
+     29.62688,
+     95.06958,
+     6138
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 114 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63072,
+     95.05635,
+     7581
+    ],
+    [
+     29.63015,
+     95.05775,
+     7402
+    ],
+    [
+     29.62938,
+     95.05962,
+     7144
+    ],
+    [
+     29.62862,
+     95.06149,
+     6908
+    ],
+    [
+     29.62786,
+     95.06336,
+     6660
+    ],
+    [
+     29.62671,
+     95.06617,
+     6362
+    ],
+    [
+     29.62557,
+     95.06898,
+     6062
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 120 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63059,
+     95.05627,
+     7575
+    ],
+    [
+     29.6299,
+     95.0576,
+     7388
+    ],
+    [
+     29.62897,
+     95.05937,
+     7118
+    ],
+    [
+     29.62804,
+     95.06114,
+     6862
+    ],
+    [
+     29.62711,
+     95.06291,
+     6600
+    ],
+    [
+     29.62571,
+     95.06556,
+     6288
+    ],
+    [
+     29.62432,
+     95.06822,
+     5988
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 126 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63048,
+     95.05618,
+     7569
+    ],
+    [
+     29.62966,
+     95.05742,
+     7372
+    ],
+    [
+     29.62858,
+     95.05907,
+     7090
+    ],
+    [
+     29.62749,
+     95.06071,
+     6818
+    ],
+    [
+     29.6264,
+     95.06236,
+     6540
+    ],
+    [
+     29.62477,
+     95.06484,
+     6212
+    ],
+    [
+     29.62314,
+     95.06731,
+     5912
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 132 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63037,
+     95.05608,
+     7563
+    ],
+    [
+     29.62945,
+     95.05721,
+     7358
+    ],
+    [
+     29.62821,
+     95.05872,
+     7064
+    ],
+    [
+     29.62698,
+     95.06023,
+     6772
+    ],
+    [
+     29.62575,
+     95.06174,
+     6480
+    ],
+    [
+     29.62391,
+     95.064,
+     6138
+    ],
+    [
+     29.62206,
+     95.06627,
+     5838
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 138 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63027,
+     95.05596,
+     7553
+    ],
+    [
+     29.62925,
+     95.05697,
+     7342
+    ],
+    [
+     29.62789,
+     95.05833,
+     7044
+    ],
+    [
+     29.62652,
+     95.05968,
+     6744
+    ],
+    [
+     29.62516,
+     95.06104,
+     6450
+    ],
+    [
+     29.62312,
+     95.06307,
+     6100
+    ],
+    [
+     29.62108,
+     95.0651,
+     5800
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 144 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63018,
+     95.05583,
+     7538
+    ],
+    [
+     29.62907,
+     95.05672,
+     7325
+    ],
+    [
+     29.6276,
+     95.0579,
+     7032
+    ],
+    [
+     29.62612,
+     95.05909,
+     6732
+    ],
+    [
+     29.62464,
+     95.06027,
+     6450
+    ],
+    [
+     29.62242,
+     95.06205,
+     6100
+    ],
+    [
+     29.62021,
+     95.06382,
+     5800
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 150 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63011,
+     95.05569,
+     7524
+    ],
+    [
+     29.62892,
+     95.05644,
+     7308
+    ],
+    [
+     29.62735,
+     95.05744,
+     7020
+    ],
+    [
+     29.62577,
+     95.05845,
+     6720
+    ],
+    [
+     29.62419,
+     95.05945,
+     6450
+    ],
+    [
+     29.62182,
+     95.06095,
+     6100
+    ],
+    [
+     29.61946,
+     95.06245,
+     5800
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 156 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63005,
+     95.05555,
+     7510
+    ],
+    [
+     29.6288,
+     95.05615,
+     7291
+    ],
+    [
+     29.62714,
+     95.05696,
+     7008
+    ],
+    [
+     29.62548,
+     95.05776,
+     6708
+    ],
+    [
+     29.62382,
+     95.05857,
+     6450
+    ],
+    [
+     29.62133,
+     95.05978,
+     6100
+    ],
+    [
+     29.61883,
+     95.06099,
+     5800
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 162 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63,
+     95.0554,
+     7497
+    ],
+    [
+     29.6287,
+     95.05585,
+     7275
+    ],
+    [
+     29.62698,
+     95.05645,
+     7000
+    ],
+    [
+     29.62525,
+     95.05705,
+     6713
+    ],
+    [
+     29.62353,
+     95.05766,
+     6477
+    ],
+    [
+     29.62094,
+     95.05856,
+     6140
+    ],
+    [
+     29.61835,
+     95.05947,
+     5850
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 168 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.62996,
+     95.05524,
+     7488
+    ],
+    [
+     29.62864,
+     95.05553,
+     7260
+    ],
+    [
+     29.62686,
+     95.05593,
+     7000
+    ],
+    [
+     29.62509,
+     95.05632,
+     6752
+    ],
+    [
+     29.62332,
+     95.05671,
+     6558
+    ],
+    [
+     29.62067,
+     95.0573,
+     6260
+    ],
+    [
+     29.61801,
+     95.05789,
+     6000
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 174 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.62994,
+     95.05508,
+     7479
+    ],
+    [
+     29.6286,
+     95.05521,
+     7245
+    ],
+    [
+     29.6268,
+     95.05539,
+     7000
+    ],
+    [
+     29.625,
+     95.05557,
+     6791
+    ],
+    [
+     29.6232,
+     95.05575,
+     6639
+    ],
+    [
+     29.62051,
+     95.05602,
+     6380
+    ],
+    [
+     29.61781,
+     95.05629,
+     6150
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 186 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.62995,
+     95.05475,
+     7473
+    ],
+    [
+     29.62861,
+     95.05456,
+     7233
+    ],
+    [
+     29.62682,
+     95.05431,
+     6955
+    ],
+    [
+     29.62502,
+     95.05406,
+     6731
+    ],
+    [
+     29.62323,
+     95.05381,
+     6564
+    ],
+    [
+     29.62055,
+     95.05343,
+     6320
+    ],
+    [
+     29.61786,
+     95.05305,
+     6090
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 192 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.62997,
+     95.05459,
+     7476
+    ],
+    [
+     29.62865,
+     95.05425,
+     7236
+    ],
+    [
+     29.6269,
+     95.05378,
+     6910
+    ],
+    [
+     29.62514,
+     95.05332,
+     6632
+    ],
+    [
+     29.62338,
+     95.05285,
+     6408
+    ],
+    [
+     29.62074,
+     95.05215,
+     6140
+    ],
+    [
+     29.61811,
+     95.05146,
+     5880
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 198 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63001,
+     95.05444,
+     7479
+    ],
+    [
+     29.62873,
+     95.05393,
+     7239
+    ],
+    [
+     29.62703,
+     95.05326,
+     6865
+    ],
+    [
+     29.62532,
+     95.05259,
+     6533
+    ],
+    [
+     29.62362,
+     95.05192,
+     6252
+    ],
+    [
+     29.62106,
+     95.05091,
+     5960
+    ],
+    [
+     29.6185,
+     95.0499,
+     5670
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 204 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63007,
+     95.05429,
+     7483
+    ],
+    [
+     29.62884,
+     95.05363,
+     7242
+    ],
+    [
+     29.6272,
+     95.05276,
+     6826
+    ],
+    [
+     29.62557,
+     95.05189,
+     6492
+    ],
+    [
+     29.62393,
+     95.05101,
+     6200
+    ],
+    [
+     29.62148,
+     95.0497,
+     5884
+    ],
+    [
+     29.61903,
+     95.04839,
+     5568
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 210 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63013,
+     95.05414,
+     7488
+    ],
+    [
+     29.62897,
+     95.05335,
+     7244
+    ],
+    [
+     29.62743,
+     95.05228,
+     6790
+    ],
+    [
+     29.62588,
+     95.05122,
+     6480
+    ],
+    [
+     29.62433,
+     95.05015,
+     6200
+    ],
+    [
+     29.62201,
+     95.04856,
+     5860
+    ],
+    [
+     29.61969,
+     95.04696,
+     5520
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 216 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63021,
+     95.05401,
+     7493
+    ],
+    [
+     29.62913,
+     95.05308,
+     7246
+    ],
+    [
+     29.62769,
+     95.05183,
+     6754
+    ],
+    [
+     29.62625,
+     95.05059,
+     6468
+    ],
+    [
+     29.62481,
+     95.04935,
+     6200
+    ],
+    [
+     29.62265,
+     95.04748,
+     5836
+    ],
+    [
+     29.62049,
+     95.04562,
+     5472
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 222 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.6303,
+     95.05389,
+     7498
+    ],
+    [
+     29.62931,
+     95.05283,
+     7249
+    ],
+    [
+     29.62799,
+     95.05142,
+     6718
+    ],
+    [
+     29.62667,
+     95.05001,
+     6456
+    ],
+    [
+     29.62536,
+     95.0486,
+     6200
+    ],
+    [
+     29.62338,
+     95.04649,
+     5812
+    ],
+    [
+     29.6214,
+     95.04438,
+     5424
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 228 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.6304,
+     95.05377,
+     7503
+    ],
+    [
+     29.62952,
+     95.0526,
+     7255
+    ],
+    [
+     29.62833,
+     95.05105,
+     6719
+    ],
+    [
+     29.62715,
+     95.04949,
+     6460
+    ],
+    [
+     29.62597,
+     95.04793,
+     6200
+    ],
+    [
+     29.62419,
+     95.04559,
+     5800
+    ],
+    [
+     29.62242,
+     95.04325,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 234 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63052,
+     95.05367,
+     7510
+    ],
+    [
+     29.62974,
+     95.05241,
+     7266
+    ],
+    [
+     29.62871,
+     95.05071,
+     6756
+    ],
+    [
+     29.62767,
+     95.04902,
+     6480
+    ],
+    [
+     29.62664,
+     95.04733,
+     6200
+    ],
+    [
+     29.62508,
+     95.04479,
+     5800
+    ],
+    [
+     29.62353,
+     95.04225,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 240 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63064,
+     95.05359,
+     7517
+    ],
+    [
+     29.62998,
+     95.05223,
+     7277
+    ],
+    [
+     29.62911,
+     95.05043,
+     6793
+    ],
+    [
+     29.62823,
+     95.04862,
+     6500
+    ],
+    [
+     29.62736,
+     95.04681,
+     6200
+    ],
+    [
+     29.62605,
+     95.0441,
+     5800
+    ],
+    [
+     29.62473,
+     95.0414,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 246 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63076,
+     95.05352,
+     7523
+    ],
+    [
+     29.63023,
+     95.05209,
+     7287
+    ],
+    [
+     29.62953,
+     95.05019,
+     6831
+    ],
+    [
+     29.62883,
+     95.04829,
+     6520
+    ],
+    [
+     29.62812,
+     95.04639,
+     6200
+    ],
+    [
+     29.62706,
+     95.04354,
+     5800
+    ],
+    [
+     29.62601,
+     95.04069,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 252 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.6309,
+     95.05346,
+     7530
+    ],
+    [
+     29.6305,
+     95.05198,
+     7298
+    ],
+    [
+     29.62997,
+     95.05001,
+     6868
+    ],
+    [
+     29.62945,
+     95.04803,
+     6540
+    ],
+    [
+     29.62892,
+     95.04606,
+     6200
+    ],
+    [
+     29.62813,
+     95.04309,
+     5800
+    ],
+    [
+     29.62734,
+     95.04013,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 258 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63103,
+     95.05342,
+     7537
+    ],
+    [
+     29.63078,
+     95.0519,
+     7309
+    ],
+    [
+     29.63043,
+     95.04987,
+     6905
+    ],
+    [
+     29.63009,
+     95.04785,
+     6560
+    ],
+    [
+     29.62974,
+     95.04582,
+     6200
+    ],
+    [
+     29.62923,
+     95.04278,
+     5800
+    ],
+    [
+     29.62871,
+     95.03974,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 264 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63117,
+     95.0534,
+     7543
+    ],
+    [
+     29.63106,
+     95.05186,
+     7319
+    ],
+    [
+     29.6309,
+     95.0498,
+     6943
+    ],
+    [
+     29.63074,
+     95.04774,
+     6580
+    ],
+    [
+     29.63059,
+     95.04569,
+     6200
+    ],
+    [
+     29.63035,
+     95.0426,
+     5800
+    ],
+    [
+     29.63012,
+     95.03951,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 270 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63132,
+     95.05339,
+     7550
+    ],
+    [
+     29.63134,
+     95.05185,
+     7330
+    ],
+    [
+     29.63137,
+     95.04978,
+     6980
+    ],
+    [
+     29.6314,
+     95.04772,
+     6600
+    ],
+    [
+     29.63144,
+     95.04565,
+     6200
+    ],
+    [
+     29.63148,
+     95.04255,
+     5800
+    ],
+    [
+     29.63153,
+     95.03946,
+     5400
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 276 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63146,
+     95.05341,
+     7559
+    ],
+    [
+     29.63162,
+     95.05187,
+     7351
+    ],
+    [
+     29.63184,
+     95.04982,
+     7042
+    ],
+    [
+     29.63206,
+     95.04777,
+     6716
+    ],
+    [
+     29.63228,
+     95.04572,
+     6359
+    ],
+    [
+     29.63261,
+     95.04265,
+     5924
+    ],
+    [
+     29.63294,
+     95.03957,
+     5506
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 282 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.6316,
+     95.05343,
+     7568
+    ],
+    [
+     29.6319,
+     95.05192,
+     7372
+    ],
+    [
+     29.63231,
+     95.04991,
+     7104
+    ],
+    [
+     29.63271,
+     95.0479,
+     6833
+    ],
+    [
+     29.63312,
+     95.04589,
+     6518
+    ],
+    [
+     29.63373,
+     95.04287,
+     6047
+    ],
+    [
+     29.63434,
+     95.03985,
+     5612
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 288 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63173,
+     95.05348,
+     7576
+    ],
+    [
+     29.63217,
+     95.05201,
+     7394
+    ],
+    [
+     29.63276,
+     95.05006,
+     7165
+    ],
+    [
+     29.63335,
+     95.04811,
+     6949
+    ],
+    [
+     29.63394,
+     95.04616,
+     6676
+    ],
+    [
+     29.63482,
+     95.04323,
+     6171
+    ],
+    [
+     29.6357,
+     95.0403,
+     5718
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 294 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63186,
+     95.05354,
+     7585
+    ],
+    [
+     29.63244,
+     95.05214,
+     7415
+    ],
+    [
+     29.6332,
+     95.05026,
+     7227
+    ],
+    [
+     29.63396,
+     95.04839,
+     7066
+    ],
+    [
+     29.63472,
+     95.04652,
+     6835
+    ],
+    [
+     29.63587,
+     95.04371,
+     6294
+    ],
+    [
+     29.63701,
+     95.04091,
+     5824
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 306 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63211,
+     95.05371,
+     7594
+    ],
+    [
+     29.63292,
+     95.05247,
+     7439
+    ],
+    [
+     29.63401,
+     95.05082,
+     7315
+    ],
+    [
+     29.63509,
+     95.04917,
+     7244
+    ],
+    [
+     29.63618,
+     95.04752,
+     7086
+    ],
+    [
+     29.63781,
+     95.04505,
+     6500
+    ],
+    [
+     29.63944,
+     95.04258,
+     6011
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 312 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63221,
+     95.05381,
+     7576
+    ],
+    [
+     29.63314,
+     95.05268,
+     7407
+    ],
+    [
+     29.63437,
+     95.05117,
+     7271
+    ],
+    [
+     29.6356,
+     95.04966,
+     7194
+    ],
+    [
+     29.63683,
+     95.04815,
+     7043
+    ],
+    [
+     29.63868,
+     95.04588,
+     6500
+    ],
+    [
+     29.64052,
+     95.04362,
+     6043
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 318 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63231,
+     95.05393,
+     7558
+    ],
+    [
+     29.63333,
+     95.05291,
+     7375
+    ],
+    [
+     29.6347,
+     95.05156,
+     7228
+    ],
+    [
+     29.63606,
+     95.0502,
+     7145
+    ],
+    [
+     29.63742,
+     95.04885,
+     7000
+    ],
+    [
+     29.63946,
+     95.04682,
+     6500
+    ],
+    [
+     29.64151,
+     95.04478,
+     6075
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 324 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.6324,
+     95.05405,
+     7539
+    ],
+    [
+     29.63351,
+     95.05317,
+     7343
+    ],
+    [
+     29.63499,
+     95.05198,
+     7184
+    ],
+    [
+     29.63647,
+     95.0508,
+     7096
+    ],
+    [
+     29.63794,
+     95.04961,
+     6957
+    ],
+    [
+     29.64016,
+     95.04784,
+     6500
+    ],
+    [
+     29.64238,
+     95.04606,
+     6107
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 330 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63248,
+     95.05419,
+     7521
+    ],
+    [
+     29.63366,
+     95.05344,
+     7311
+    ],
+    [
+     29.63524,
+     95.05244,
+     7140
+    ],
+    [
+     29.63682,
+     95.05144,
+     7046
+    ],
+    [
+     29.63839,
+     95.05044,
+     6914
+    ],
+    [
+     29.64076,
+     95.04894,
+     6500
+    ],
+    [
+     29.64313,
+     95.04744,
+     6139
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 336 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63254,
+     95.05434,
+     7503
+    ],
+    [
+     29.63378,
+     95.05373,
+     7279
+    ],
+    [
+     29.63544,
+     95.05293,
+     7096
+    ],
+    [
+     29.6371,
+     95.05212,
+     6997
+    ],
+    [
+     29.63877,
+     95.05131,
+     6871
+    ],
+    [
+     29.64126,
+     95.0501,
+     6500
+    ],
+    [
+     29.64375,
+     95.04889,
+     6171
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 342 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63259,
+     95.05449,
+     7485
+    ],
+    [
+     29.63388,
+     95.05404,
+     7246
+    ],
+    [
+     29.63561,
+     95.05343,
+     7052
+    ],
+    [
+     29.63733,
+     95.05283,
+     6948
+    ],
+    [
+     29.63906,
+     95.05223,
+     6829
+    ],
+    [
+     29.64164,
+     95.05132,
+     6500
+    ],
+    [
+     29.64423,
+     95.05042,
+     6204
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 348 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63262,
+     95.05465,
+     7466
+    ],
+    [
+     29.63395,
+     95.05435,
+     7214
+    ],
+    [
+     29.63572,
+     95.05396,
+     7008
+    ],
+    [
+     29.63749,
+     95.05357,
+     6899
+    ],
+    [
+     29.63926,
+     95.05317,
+     6786
+    ],
+    [
+     29.64192,
+     95.05258,
+     6500
+    ],
+    [
+     29.64457,
+     95.05199,
+     6236
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  },
+  {
+   "name": "Gipfelaufbau des Namcha Barwa, Rippe 354 Grad",
+   "flanke": 20,
+   "rau": 0,
+   "punkte": [
+    [
+     29.63129,
+     95.05494,
+     7782
+    ],
+    [
+     29.63264,
+     95.05481,
+     7448
+    ],
+    [
+     29.63399,
+     95.05467,
+     7182
+    ],
+    [
+     29.63578,
+     95.05449,
+     6964
+    ],
+    [
+     29.63758,
+     95.05432,
+     6849
+    ],
+    [
+     29.63938,
+     95.05414,
+     6743
+    ],
+    [
+     29.64208,
+     95.05387,
+     6500
+    ],
+    [
+     29.64477,
+     95.0536,
+     6268
+    ]
+   ],
+   "grund": "Rund um den Gipfel misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal. Verlauf nach Satellitenbild und den gemessenen Rändern, Höhen geschätzt"
+  }
+ ],
+ "wegpunkte_berichtigt": {
+  "MM_NEU_NAMCHA_BARWA_WNW_RIDGE_1990|Oberer Grat (6000 m)": [
+   29.630863,
+   95.041819,
+   6000
+  ],
+  "Gipfel Namcha Barwa": [
+   29.63129,
+   95.05491,
+   7782
+  ]
+ },
+ "orte_korrektur": {
+  "Basislager 1991 und 1992": {
+   "lat": 29.6031,
+   "lon": 94.96218,
+   "z": 3512
+  },
+  "Lager 5 am Nai Peng": {
+   "lat": 29.61737,
+   "lon": 95.05115,
+   "z": 6879
+  },
+  "Sattel zwischen Nai Peng und Namcha Barwa": {
+   "lat": 29.62317,
+   "lon": 95.05478,
+   "z": 6720
+  },
+  "Felsband": {
+   "lat": 29.62841,
+   "lon": 95.05488,
+   "z": 7355
+  },
+  "Namcha Barwa": {
+   "lat": 29.63129,
+   "lon": 95.05491,
+   "z": 7781
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_NAMCHA_BARWA_SOUTH_SOUTHWEST_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Basislager (3520 m)",
+     29.6031,
+     94.96218,
+     3512
+    ],
+    [
+     "Talboden",
+     29.61451,
+     94.97159,
+     3639
+    ],
+    [
+     "Tal",
+     29.61688,
+     94.98196,
+     3830
+    ],
+    [
+     "Tal oben",
+     29.61913,
+     94.99439,
+     4026
+    ],
+    [
+     "Gletscherzunge",
+     29.61943,
+     95.00473,
+     4257
+    ],
+    [
+     "Lager 1 (4350 m)",
+     29.61933,
+     95.01144,
+     4349
+    ],
+    [
+     "Gletscher",
+     29.61694,
+     95.02016,
+     4511
+    ],
+    [
+     "Lager 2 (4800 m)",
+     29.61524,
+     95.03097,
+     4799
+    ],
+    [
+     "Flanke",
+     29.61177,
+     95.034,
+     5229
+    ],
+    [
+     "Lager 3 (5600 m)",
+     29.6074,
+     95.03598,
+     5658
+    ],
+    [
+     "Gratfuß",
+     29.60665,
+     95.03782,
+     6029
+    ],
+    [
+     "Lager 4 (6200 m)",
+     29.60896,
+     95.04014,
+     6207
+    ],
+    [
+     "Schulter",
+     29.61296,
+     95.04404,
+     6521
+    ],
+    [
+     "Schulter oben",
+     29.61561,
+     95.04802,
+     6717
+    ],
+    [
+     "Lager 5 am Nai Peng (6900 m)",
+     29.61737,
+     95.05115,
+     6879
+    ],
+    [
+     "Westflanke Naipun",
+     29.62094,
+     95.05329,
+     6780
+    ],
+    [
+     "Lager 6 im Sattel (6700 m)",
+     29.62317,
+     95.05478,
+     6720
+    ],
+    [
+     "Felsband (7350 m)",
+     29.62841,
+     95.05488,
+     7355
+    ],
+    [
+     "Gipfel Namcha Barwa",
+     29.63129,
+     95.05494,
+     7782
+    ]
+   ],
+   "enden": [
+    4349,
+    4799,
+    5658,
+    6207,
+    6879,
+    6720,
+    7355
+   ]
+  },
+  "ROUTE_NAMCHA_BARWA_NORTHEAST_RIDGE_FACE_ATTEMPT_LINES": {
+   "punkte": [
+    [
+     "Fuß der Nordostseite",
+     29.67278,
+     95.08278,
+     4270
+    ],
+    [
+     "Unterer Nordostgrat",
+     29.65722,
+     95.07889,
+     5474
+    ],
+    [
+     "Vorgipfel am Grat",
+     29.64278,
+     95.07056,
+     6840
+    ],
+    [
+     "Schulter 7356 m",
+     29.63916,
+     95.06533,
+     7354
+    ],
+    [
+     "Gipfel Namcha Barwa",
+     29.63129,
+     95.05494,
+     7782
+    ]
+   ],
+   "enden": [
+    5474,
+    6840
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach Gelände und Landkarte gelegt, alle Lager geschätzt. Basislager am Lagerplatz der Landkarte (3512 m), Anstieg durch das Tal westlich des Naipun, über die Südwestflanke und den Südgrat auf die Schulter des Naipun, dann über den Sattel und den Südgrat zum Gipfel",
+ "offen_punkte": [
+  "**Gipfelaufbau geschätzt.** Rund um den Gipfel (etwa 3 mal 3 km) misst die NASA nichts, Copernicus und ASTER zeigen dort ein Tal mit 6.200 m. Die Lücke ist vom gemessenen Rand her glatt gespannt, darauf steht ein geformter Gipfel mit 7.782 m, mit Südgrat über den Sattel (6.720 m) zum Naipun, Nordostgrat zur gemessenen Schulter (7.356 m) und Nordwestgrat. Form und Steilheit der Wände am Gipfel sind nicht gemessen, die Ostseite zeigt deshalb gleichmäßige Rippen.",
+  "**Gipfellage** nach OpenStreetMap (29.63129, 95.05491), 90 m neben der Recherche. Der Naipun (7.043 m) ist gemessen und passt zur Landkarte.",
+  "**Lager der Erstbesteigung 1992 geschätzt.** Das Basislager liegt am Lagerplatz der Landkarte (3.512 m) im Westen, 2,6 km nördlich der Stelle aus der Recherche. Der Anstieg führt durch das Gletschertal westlich des Naipun, über die Südwestflanke und den Südgrat auf die Schulter des Naipun, dann in den Sattel und über den Südgrat zum Gipfel. Die Recherche hatte Lager 2 bis 4 im Tal südlich davon, das nach Osten entwässert. Später nachsehen.",
+  "Nordostgrat und Westnordwestgrat sind nie begangen, die Linien sind geschätzt.",
+  "Baumgrenze 4.200 m, Gras bis 4.800 m und Schnee ab 4.800 m sind geschätzt (feuchte Gegend an der Schleife des Yarlung Tsangpo). Gestein Gneis."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
 }

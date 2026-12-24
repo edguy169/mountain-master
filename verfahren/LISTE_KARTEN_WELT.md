@@ -101,7 +101,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 118.1 Cordillera Real, Huayna Potosí | 3 | 280 | Copernicus 30 m |
 | [x] | 119.1 Cordillera Real, Illampu | 2 | 162 | Copernicus 30 m |
 | [ ] | 120.1 Principal Cordillera, Aconcagua | 1 | 113 | Copernicus 30 m |
-| [ ] | 121.1 Principal Cordillera, Cerro Tupungato | 1 | 113 | Copernicus 30 m |
+| [x] | 121.1 Principal Cordillera, Cerro Tupungato | 1 | 113 | Copernicus 30 m |
 | [ ] | 122.1 Principal Cordillera, Cerro Mercedario | 3 | 328 | Copernicus 30 m |
 | [ ] | 123.1 Principal Cordillera, Cerro Juncal | 2 | 369 | Copernicus 30 m |
 | [ ] | 93.1 Cordón del Plata | 2 | 160 | Copernicus 30 m |
@@ -152,12 +152,12 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
 | [ ] | 206.1 Saint Elias Mountains, Mount Vancouver | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 267.1 Wrangell Mountains | 2 | 366 | ArcticDEM 2 m |
-| [ ] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
+| [x] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
 | [ ] | 240.1 Baffin Island, Walker Citadel | 2 | 214 | ArcticDEM 2 m |
 | [ ] | 241.1 Baffin Island, Scott Island towers | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 270.1 Ellesmere Island, Barbeau Peak | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 271.1 Ellesmere Island, Commonwealth Mountain | 1 | 113 | ArcticDEM 2 m |
-| [ ] | 244.1 Südgrönland, Tasermiut | 5 | 218 | ArcticDEM 2 m |
+| [x] | 244.1 Südgrönland, Tasermiut | 5 | 218 | ArcticDEM 2 m |
 | [ ] | 302.1 Schweizerland | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 304.1 Watkins Range | 1 | 113 | ArcticDEM 2 m |
 
@@ -239,9 +239,9 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 65.1 Pyrenäen, Aneto | 3 | 317 | IGN Frankreich 1 bis 5 m |
 | [x] | 66.1 Pyrenäen, Mallos de Riglos | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [x] | 67.1 Katalonische Berge, Pedraforca | 1 | 113 | Copernicus 30 m |
-| [ ] | 68.1 Katalonische Berge, Montserrat | 1 | 113 | Copernicus 30 m |
+| [x] | 68.1 Katalonische Berge, Montserrat | 1 | 113 | Copernicus 30 m |
 | [ ] | 69.1 Picos de Europa | 2 | 147 | Copernicus 30 m |
-| [ ] | 153.1 Sierra Nevada | 1 | 113 | Copernicus 30 m |
+| [x] | 153.1 Sierra Nevada | 1 | 113 | Copernicus 30 m |
 | [ ] | 154.1 Korsika | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [ ] | 150.1 Apennin | 1 | 113 | Copernicus 30 m |
 | [ ] | 169.1 Verdon Gorge | 1 | 113 | IGN Frankreich 1 bis 5 m |
@@ -300,8 +300,8 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 |---|---|---|---|---|
 | [ ] | 48.1 Neuseeländische Alpen, Aoraki / Mount Cook | 8 | 585 | LINZ Neuseeland 1 m, wo vorhanden |
 | [x] | 49.1 Neuseeländische Alpen, Mount Aspiring | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
-| [ ] | 50.1 Fiordland | 3 | 507 | LINZ Neuseeland 1 m, wo vorhanden |
-| [ ] | 51.1 Neuseeländische Alpen, Mount Whitcombe | 2 | 155 | LINZ Neuseeland 1 m, wo vorhanden |
+| [x] | 50.1 Fiordland | 3 | 507 | LINZ Neuseeland 1 m, wo vorhanden |
+| [x] | 51.1 Neuseeländische Alpen, Mount Whitcombe | 2 | 155 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 52.1 Neuseeländische Alpen, Mount Earnslaw | 1 | 113 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 53.1 Arthur’s Pass | 2 | 160 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 104.1 Snowy Mountains | 1 | 113 | Copernicus 30 m |
@@ -393,5 +393,5 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 272.1 Gangdise / Kailash Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 288.1 Labuche / Lapche Kang Group | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 291.1 Nalakankar Himal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 292.1 Namcha Barwa Himal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 292.1 Namcha Barwa Himal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 297.1 Yulong Snow Mountains | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

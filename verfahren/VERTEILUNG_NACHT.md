@@ -111,7 +111,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 118.1 Cordillera Real, Huayna Potosí, 280 km²
 - [x] 119.1 Cordillera Real, Illampu, 162 km²
 - [ ] 120.1 Principal Cordillera, Aconcagua, 113 km²
-- [ ] 121.1 Principal Cordillera, Cerro Tupungato, 113 km²
+- [x] 121.1 Principal Cordillera, Cerro Tupungato, 113 km²
 - [ ] 122.1 Principal Cordillera, Cerro Mercedario, 328 km²
 - [ ] 123.1 Principal Cordillera, Cerro Juncal, 369 km²
 - [ ] 93.1 Cordón del Plata, 160 km²
@@ -153,8 +153,8 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 - [ ] 48.1 Neuseeländische Alpen, Aoraki / Mount Cook, 585 km²
 - [x] 49.1 Neuseeländische Alpen, Mount Aspiring, 113 km²
-- [ ] 50.1 Fiordland, 507 km², Gipfel weit weg: Sabre Peak 2,2 km
-- [ ] 51.1 Neuseeländische Alpen, Mount Whitcombe, 155 km²
+- [x] 50.1 Fiordland, 507 km², Gipfel weit weg: Sabre Peak 2,2 km
+- [x] 51.1 Neuseeländische Alpen, Mount Whitcombe, 155 km²
 - [ ] 52.1 Neuseeländische Alpen, Mount Earnslaw, 113 km²
 - [ ] 53.1 Arthur’s Pass, 160 km²
 - [ ] 104.1 Snowy Mountains, 113 km²
@@ -177,12 +177,12 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
 - [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
 - [ ] 267.1 Wrangell Mountains, 366 km²
-- [ ] 209.1 Baffin Island, Auyuittuq, 519 km²
+- [x] 209.1 Baffin Island, Auyuittuq, 519 km²
 - [ ] 240.1 Baffin Island, Walker Citadel, 214 km², Gipfel weit weg: Walker Citadel 20,8 km, Gipfel weit weg: Polar Sun Spire 15,4 km
 - [ ] 241.1 Baffin Island, Scott Island towers, 113 km², Gipfel weit weg: Scott Island towers 1,6 km
 - [ ] 270.1 Ellesmere Island, Barbeau Peak, 113 km²
 - [ ] 271.1 Ellesmere Island, Commonwealth Mountain, 113 km²
-- [ ] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
+- [x] 244.1 Südgrönland, Tasermiut, 218 km², Gipfel weit weg: Hermelnbjerg 4,0 km, Gipfel weit weg: Agdlerussakasit 23,8 km
 - [ ] 302.1 Schweizerland, 113 km²
 - [ ] 304.1 Watkins Range, 113 km²
 
@@ -263,9 +263,9 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 65.1 Pyrenäen, Aneto, 317 km²
 - [x] 66.1 Pyrenäen, Mallos de Riglos, 113 km²
 - [x] 67.1 Katalonische Berge, Pedraforca, 113 km²
-- [ ] 68.1 Katalonische Berge, Montserrat, 113 km²
+- [x] 68.1 Katalonische Berge, Montserrat, 113 km²
 - [ ] 69.1 Picos de Europa, 147 km²
-- [ ] 153.1 Sierra Nevada, 113 km²
+- [x] 153.1 Sierra Nevada, 113 km²
 - [ ] 154.1 Korsika, 113 km²
 - [ ] 150.1 Apennin, 113 km²
 - [ ] 169.1 Verdon Gorge, 113 km², Gipfel weit weg: Escalès Wall 2,7 km
@@ -315,7 +315,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 - [ ] 4.1 Dolomiten, Marmolada, 1141 km²
 - [ ] 14.1 Wetterstein und Karwendel, 742 km²
-- [ ] 15.1 Kaisergebirge, 146 km²
+- [x] 15.1 Kaisergebirge, 146 km²
 - [ ] 16.1 Berchtesgadener Alpen, 372 km²
 - [ ] 20.1 Dachstein, 238 km²
 - [ ] 21.1 Gesäuse und Hochschwab, Planspitze, 130 km²
@@ -356,7 +356,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [x] 107.1 Garhwal Himalaya, Panchachuli II, 113 km²
 - [x] 242.1 Bhutan Himalaya, Gangkhar Puensum, 390 km²
 - [x] 243.1 Bhutan Himalaya, Jomolhari, 188 km²
-- [ ] 292.1 Namcha Barwa Himal, 113 km²
+- [x] 292.1 Namcha Barwa Himal, 113 km²
 - [ ] 272.1 Gangdise / Kailash Range, 113 km²
 - [ ] 135.1 Daxue Mountains, 723 km²
 - [x] 136.1 Qionglai Mountains, 352 km²

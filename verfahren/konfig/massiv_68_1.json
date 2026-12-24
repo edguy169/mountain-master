@@ -1,0 +1,311 @@
+{
+ "nr": 72,
+ "name": "Katalonische Berge, Montserrat",
+ "ordner": "massiv_72_katalonische_berge_montserrat",
+ "stueck": "68.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  72
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32631,
+ "hoehen": [
+  "katalonien",
+  "spanien",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2600,
+ "schneegrenze": 3500,
+ "hauptwind_grad": 316,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Konglomerat",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Montserrat",
+   "lat": 41.60538,
+   "lon": 1.8115,
+   "z": 1236,
+   "id": "NEU|Katalonische Berge|Montserrat",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Höhen: Institut Cartogràfic i Geològic de Catalunya (ICGC), Model d’elevacions del terreny 2 m, CC BY 4.0"
+ ],
+ "orte_korrektur": {
+  "Bergstation Sant Joan": {
+   "lat": 41.58848,
+   "lon": 1.83341,
+   "z": 972
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_MONTSERRAT_CAVALL_BERNAT_NORMALWEG": {
+   "punkte": [
+    [
+     "Einstieg an der Schulter (Südwestseite)",
+     41.60047,
+     1.82242,
+     1044
+    ],
+    [
+     "Erster Stand unter der großen Verschneidung",
+     41.60056,
+     1.82254,
+     1076
+    ],
+    [
+     "Zweiter Stand über der Verschneidung",
+     41.6006,
+     1.8226,
+     1099
+    ],
+    [
+     "Gipfel Cavall Bernat",
+     41.60068,
+     1.82272,
+     1109
+    ]
+   ],
+   "enden": [
+    1076,
+    1099
+   ]
+  },
+  "MM_NEU_MONTSERRAT_PUNSOLA_RENIU": {
+   "punkte": [
+    [
+     "Einstieg am Fuß der Nordostkante",
+     41.60119,
+     1.82283,
+     878
+    ],
+    [
+     "Untere Kante, Ende zweite Seillänge",
+     41.60101,
+     1.82277,
+     958
+    ],
+    [
+     "Kleines Dach",
+     41.60092,
+     1.82278,
+     992
+    ],
+    [
+     "Unter dem überhängenden Bauch",
+     41.600783,
+     1.822659,
+     1044
+    ],
+    [
+     "Obere Kante, Quergang",
+     41.600738,
+     1.82266,
+     1092
+    ],
+    [
+     "Gipfel Cavall Bernat",
+     41.60068,
+     1.82272,
+     1109
+    ]
+   ],
+   "enden": [
+    958,
+    992,
+    1044,
+    1092
+   ]
+  },
+  "MM_NEU_MONTSERRAT_DIABLES_GIL_PEREZ_GALI": {
+   "punkte": [
+    [
+     "Einstieg am Fuß des Vorbaus (Ostwand)",
+     41.60153,
+     1.82103,
+     909
+    ],
+    [
+     "Beginn der großen Verschneidung",
+     41.601528,
+     1.820665,
+     973
+    ],
+    [
+     "Unter der schwersten Seillänge",
+     41.601663,
+     1.820603,
+     1059
+    ],
+    [
+     "Ende der schweren Seillänge",
+     41.601392,
+     1.820548,
+     1114
+    ],
+    [
+     "Serrat de les Onze",
+     41.60153,
+     1.82043,
+     1137
+    ]
+   ],
+   "enden": [
+    973,
+    1059,
+    1114
+   ]
+  },
+  "MM_NEU_MONTSERRAT_SANCHEZ_MARTINEZ": {
+   "punkte": [
+    [
+     "Einstieg unter der Paret de Diables",
+     41.60189,
+     1.82114,
+     878
+    ],
+    [
+     "Breiter steiler Riss (vierte Seillänge)",
+     41.6018,
+     1.82066,
+     976
+    ],
+    [
+     "Unter den roten Dächern",
+     41.601978,
+     1.820597,
+     1003
+    ],
+    [
+     "Über den Dächern",
+     41.601843,
+     1.820599,
+     1045
+    ],
+    [
+     "Ende der Wand",
+     41.6018,
+     1.82054,
+     1117
+    ],
+    [
+     "Serrat de les Onze",
+     41.60153,
+     1.82043,
+     1137
+    ]
+   ],
+   "enden": [
+    976,
+    1003,
+    1045,
+    1117
+   ]
+  },
+  "MM_NEU_MONTSERRAT_VALENTIN_CASANOVAS": {
+   "punkte": [
+    [
+     "Einstieg in der Aeri-Wand",
+     41.60504,
+     1.81658,
+     934
+    ],
+    [
+     "Ende dritte Seillänge",
+     41.60499,
+     1.81616,
+     1040
+    ],
+    [
+     "Ende fünfte Seillänge",
+     41.60499,
+     1.8161,
+     1102
+    ],
+    [
+     "Luftige Plattenlängen",
+     41.60499,
+     1.81604,
+     1152
+    ],
+    [
+     "Ausstieg Serrat del Moro",
+     41.60499,
+     1.81598,
+     1182
+    ]
+   ],
+   "enden": [
+    1040,
+    1102,
+    1152
+   ]
+  },
+  "MM_NEU_MONTSERRAT_EASY_RIDER": {
+   "punkte": [
+    [
+     "Einstieg am Ende der Canal de l'Aeri",
+     41.60527,
+     1.81658,
+     943
+    ],
+    [
+     "Dach in der dritten Seillänge",
+     41.60518,
+     1.81622,
+     1027
+    ],
+    [
+     "Große Platte",
+     41.60531,
+     1.816156,
+     1084
+    ],
+    [
+     "Ausstieg bei der Antenne",
+     41.60508,
+     1.81598,
+     1195
+    ]
+   ],
+   "enden": [
+    1027,
+    1084
+   ]
+  }
+ },
+ "wegpunkte_grund": "Wandfuß und Ausstieg nach Landkarte (OpenStreetMap) und Laserscan-Höhen gesetzt, Verlauf in der Wand geschätzt",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "hoehen_name": "Model d’elevacions del terreny 2 m, ICGC Katalonien (Laserscan)",
+ "offen_punkte": [
+  "Annahme. Die Höhen kommen aus dem Laserscan Kataloniens mit 2 m (ICGC, frei mit Namensnennung). Dafür gibt es eine neue Quelldatei, die jetzt für ganz Katalonien gilt. Die noch feineren Höhen (1 m und 50 cm) gibt der Dienst nur als gefärbtes Bild heraus, nicht als Zahlen.",
+  "Annahme. Die Grenze läuft rund um den ganzen Berg durch das Vorland und im Osten am Llobregat. Das Stück hat 64 km² statt 113 km² in der Liste, der ganze Bergstock liegt darin.",
+  "Annahme. Alle sechs Kletterrouten sind neu gelegt. Die Gipfel Cavall Bernat und Roca de les Onze stimmen mit der Landkarte, die Einstiege und Linien der Recherche lagen aber 20 bis 120 m neben den Wänden. Der Normalweg am Cavall Bernat beginnt an der Schulter im Südwesten, die Punsola-Reniu am Fuß der Nordseite, die beiden Routen der Paret de Diables in der Ostwand unter der Roca de les Onze, die beiden Routen der Paret de l'Aeri in der Ostwand des Serrat del Moro unter der Roca 364. Der Verlauf in den Wänden bleibt geschätzt.",
+  "Annahme. Die Wände sind im gemessenen Gelände niedriger als in der Recherche. Paret de l'Aeri rund 250 m statt 285 m, Paret de Diables rund 230 bis 260 m statt 290 m plus Ausstieg, Normalweg am Cavall Bernat rund 65 m statt 95 m. Die Einstiege liegen am Fuß der senkrechten Wand, das flachere Gelände darunter zählt nicht mit. Die Abschnitte sind im selben Verhältnis gestaucht.",
+  "Annahme. Der Wanderweg auf den Sant Jeroni folgt den Wegen der Landkarte. Die Bergstation Sant Joan liegt am Pla de les Taràntules, 30 m neben der Lage der Recherche.",
+  "Annahme. Baumgrenze 2600 m und Schneegrenze 3500 m sind nach der Breite geschätzt, beide liegen weit über dem Berg. Gletscher gibt es keine.",
+  "Später nachsehen. Welche der beiden Aeri-Routen links und welche rechts liegt, ist nicht belegt. Easy Rider beginnt wie in der Recherche etwas nördlicher und endet bei der Roca 364 (dort wird die Antenne angenommen).",
+  "Frage. Sehr kurze Abschnitte (Gipfelwand am Cavall Bernat, Ausstieg zur Roca de les Onze) sind kürzer als ein Feld und haben deshalb kein eigenes Feld. Vorschlag, so lassen."
+ ]
+}

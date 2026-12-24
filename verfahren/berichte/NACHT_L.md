@@ -6,7 +6,7 @@ Reserviert am 24.12.2026, 22:21 Uhr. 16 Karten, je ein Agent mit eigenem Klon, d
 |---|---|---|---|---|---|---|---|---|
 | 4.1 Dolomiten, Marmolada | läuft | | | | | | | |
 | 14.1 Wetterstein und Karwendel | läuft | | | | | | | |
-| 15.1 Kaisergebirge | läuft | | | | | | | |
+| 15.1 Kaisergebirge | fertig 24.12., 23:58 | 155 | 84.419 | 85, 7 | 22,9 | ja, ja | alle Routen neu gesetzt, Zahl siehe Schluss | Höhen 1 m. Grenze von Hand, sonst hätte sie den Hauptkamm zerschnitten. Reihenfolge der Linien in den großen Wänden geschätzt |
 
 ## Hängt
 
