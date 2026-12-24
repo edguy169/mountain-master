@@ -1,0 +1,1093 @@
+{
+ "ziel": "NEU_Peak District_Stanage Edge",
+ "name": "Stanage Edge",
+ "hoehe": 458,
+ "lat": 53.34729,
+ "lon": -1.63326,
+ "gestein": [
+  {
+   "was": "ganze Kante",
+   "gestein": "Gritstone (grober Sandstein)",
+   "fest": "fest",
+   "quelle": "https://www.climber.co.uk/people/joe-brown-the-gritstone-legacy/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "High Neb",
+   "lat": 53.3626,
+   "lon": -1.6534,
+   "z": 458,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "recherche/LISTE_WELT.md",
+   "bemerkung": "Höchster Punkt, Höhe laut Liste."
+  },
+  {
+   "art": "markant",
+   "name": "Flying Buttress",
+   "lat": 53.347,
+   "lon": -1.6336,
+   "z": 421,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/v/flying-buttress/106303979"
+  },
+  {
+   "art": "markant",
+   "name": "Mississippi Buttress",
+   "lat": 53.3485,
+   "lon": -1.63465,
+   "z": 425,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/106509352/mississippi-buttress"
+  }
+ ],
+ "bemerkung_orte": "Kante mehrere Kilometer lang, keine Hütte in der Wand.",
+ "bemerkung_fehlend": "Stanage hat weit über tausend Routen. Erfasst sind 10 bekannte. Nicht erfasst sind zum Beispiel Black Hawk Hell Crack, Inverted V, Hargreaves' Original, Kirkus' Corner und Count's Buttress.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_STANAGE_HIGH_NEB_BUTTRESS",
+   "name": "High Neb Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": [
+    "Ivar Berg"
+   ],
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "VS 4c",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß High Neb Buttress",
+     "lat": 53.3626,
+     "lon": -1.65392,
+     "z": 425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte High Neb Buttress",
+     "lat": 53.3626,
+     "lon": -1.65386,
+     "z": 431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg High Neb Buttress",
+     "lat": 53.3626,
+     "lon": -1.6538,
+     "z": 437,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Henkelleiste aus der Höhle zur Wandmitte",
+     "von_z": 425,
+     "bis_z": 429,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106298655/high-neb-buttress"
+    },
+    {
+     "name": "Zum großen Querriss, gute Sicherung",
+     "von_z": 429,
+     "bis_z": 432,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106298655/high-neb-buttress"
+    },
+    {
+     "name": "Leere Stelle zwischen zwei Querrissen, Gleichgewicht",
+     "von_z": 432,
+     "bis_z": 435,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106298655/high-neb-buttress"
+    },
+    {
+     "name": "Abgerundete Griffe zum Ausstieg",
+     "von_z": 435,
+     "bis_z": 437,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106298655/high-neb-buttress"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106298655/high-neb-buttress",
+    "https://climbing-history.org/crag/101"
+   ],
+   "offen": "Allein erstbegangen. Länge 40 Fuß laut Quelle. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/106298655/high-neb-buttress High Neb Buttress",
+    "Goliath's Groove Stanage HVS Peter Harding 1947 High Neb Buttress Quietus roof description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_CHRISTMAS_CRACK",
+   "name": "Christmas Crack",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1926,
+   "erstbegeher": [
+    "George Bower"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HS 4b",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Christmas Crack",
+     "lat": 53.3474,
+     "lon": -1.63397,
+     "z": 404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Christmas Crack",
+     "lat": 53.3474,
+     "lon": -1.63391,
+     "z": 412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Christmas Crack",
+     "lat": 53.3474,
+     "lon": -1.63385,
+     "z": 421,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kleine Verschneidung zum Riss",
+     "von_z": 404,
+     "bis_z": 408,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_popular-104/christmas_crack-10344"
+    },
+    {
+     "name": "Langer gerader Riss",
+     "von_z": 408,
+     "bis_z": 418,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_popular-104/christmas_crack-10344"
+    },
+    {
+     "name": "Schräge Verschneidung oder ausgesetzt links hinaus",
+     "von_z": 418,
+     "bis_z": 421,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_popular-104/christmas_crack-10344"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/stanage_popular-104/christmas_crack-10344",
+    "https://www.mountainproject.com/route/108338182/christmas-crack",
+    "https://climbing-history.org/crag/101"
+   ],
+   "offen": "Länge 17 m laut Mountain Project (nur als Suchtreffer gelesen). Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crags/stanage_popular-104/christmas_crack-10344 Christmas Crack",
+    "Christmas Crack Stanage HS George Bower 1926 Left Unconquerable description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_GOLIATHS_GROOVE",
+   "name": "Goliath's Groove",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": [
+    "Peter Harding"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Goliath's Groove",
+     "lat": 53.3506,
+     "lon": -1.63642,
+     "z": 392,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Goliath's Groove",
+     "lat": 53.3506,
+     "lon": -1.63636,
+     "z": 403,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Goliath's Groove",
+     "lat": 53.3506,
+     "lon": -1.6363,
+     "z": 414,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Enge erste Verschneidung, verklemmt und gestemmt",
+     "von_z": 392,
+     "bis_z": 403,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/goliaths_groove-10065"
+    },
+    {
+     "name": "Band in halber Höhe und bauchige obere Rille",
+     "von_z": 403,
+     "bis_z": 414,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/goliaths_groove-10065"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/goliaths_groove-10065",
+    "https://climbing-history.org/crag/101"
+   ],
+   "offen": "Länge 22 m nach UK Climbing (Suchtreffer). Grad nach anderen Quellen, die geöffnete Seite nennt ihn nur in Kommentaren. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/goliaths_groove-10065 Goliath's Groove",
+    "Goliath's Groove Stanage HVS Peter Harding 1947 High Neb Buttress Quietus roof description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_RIGHT_UNCONQUERABLE",
+   "name": "The Right Unconquerable",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": [
+    "Joe Brown",
+    "Wilf White",
+    "Slim Sorrell"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß The Right Unconquerable",
+     "lat": 53.3512,
+     "lon": -1.63652,
+     "z": 398,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte The Right Unconquerable",
+     "lat": 53.3512,
+     "lon": -1.63646,
+     "z": 406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg The Right Unconquerable",
+     "lat": 53.3512,
+     "lon": -1.6364,
+     "z": 414,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Polierter Mittelriss und nach rechts zur Schuppe",
+     "von_z": 398,
+     "bis_z": 402,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ukclimbing.com/logbook/c.php?i=10177"
+    },
+    {
+     "name": "Schuppe an der gebrochenen Nase hangeln",
+     "von_z": 402,
+     "bis_z": 411,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ukclimbing.com/logbook/c.php?i=10177"
+    },
+    {
+     "name": "Über das Schlussdach oder leichter links herum",
+     "von_z": 411,
+     "bis_z": 414,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ukclimbing.com/logbook/c.php?i=10177"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ukclimbing.com/logbook/c.php?i=10177",
+    "https://climbing-history.org/crag/101"
+   ],
+   "offen": "Ein Stück der Schuppe brach 1988 ab. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Right Unconquerable Stanage Joe Brown 1949 flake crack overhang description layback"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_LEFT_UNCONQUERABLE",
+   "name": "Left Unconquerable",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1949,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "E1 5b",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Left Unconquerable",
+     "lat": 53.35126,
+     "lon": -1.63658,
+     "z": 398,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Left Unconquerable",
+     "lat": 53.35126,
+     "lon": -1.63652,
+     "z": 406,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Left Unconquerable",
+     "lat": 53.35126,
+     "lon": -1.63646,
+     "z": 414,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräger Riss mit Klemmern bis zum Querband",
+     "von_z": 398,
+     "bis_z": 408,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 93,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/the_left_unconquerable-10175"
+    },
+    {
+     "name": "Heikles Hangeln nach links oben zu großen Griffen",
+     "von_z": 408,
+     "bis_z": 414,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/the_left_unconquerable-10175"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/the_left_unconquerable-10175",
+    "https://climbing-history.org/crag/101"
+   ],
+   "offen": "Länge wie beim rechten Riss angenommen. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crags/stanage_plantation-101/the_left_unconquerable-10175 Left Unconquerable",
+    "Christmas Crack Stanage HS George Bower 1926 Left Unconquerable description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_QUIETUS",
+   "name": "Quietus",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": [
+    "Joe Brown"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "E2 5c",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Quietus",
+     "lat": 53.36252,
+     "lon": -1.65386,
+     "z": 423,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Quietus",
+     "lat": 53.36252,
+     "lon": -1.6538,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Quietus",
+     "lat": 53.36252,
+     "lon": -1.65374,
+     "z": 437,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Rille unter das Dach",
+     "von_z": 423,
+     "bis_z": 430,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=9984"
+    },
+    {
+     "name": "An guten Schuppen zur Dachkante",
+     "von_z": 430,
+     "bis_z": 433,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 130,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=9984"
+    },
+    {
+     "name": "Um die Dachkante, schwerste Stelle",
+     "von_z": 433,
+     "bis_z": 437,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=9984"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=9984",
+    "https://www.climber.co.uk/people/joe-brown-the-gritstone-legacy/"
+   ],
+   "offen": "Länge 14 m laut Quelle. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Quietus Stanage E2 Joe Brown 1954 roof route description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_FLYING_BUTTRESS",
+   "name": "Flying Buttress",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "erstbegeher": [
+    "Fergus Graham"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "HVD 4a",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Flying Buttress",
+     "lat": 53.347,
+     "lon": -1.63372,
+     "z": 404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Flying Buttress",
+     "lat": 53.347,
+     "lon": -1.63366,
+     "z": 412,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Flying Buttress",
+     "lat": 53.347,
+     "lon": -1.6336,
+     "z": 421,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linke Seite der Platte, Sicherung in einer Schuppe",
+     "von_z": 404,
+     "bis_z": 412,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/flying-buttress/106303979"
+    },
+    {
+     "name": "Aufstehen in einen Schlitz zur oberen Schuppe",
+     "von_z": 412,
+     "bis_z": 418,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/flying-buttress/106303979"
+    },
+    {
+     "name": "Ausstieg an großen Henkeln",
+     "von_z": 418,
+     "bis_z": 421,
+     "baustein": "Dach und Überhang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 5,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/flying-buttress/106303979"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/v/flying-buttress/106303979"
+   ],
+   "offen": "Länge 55 Fuß laut Mountain Project, theCrag nennt 24 m. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/v/flying-buttress/106303979 Flying Buttress",
+    "Flying Buttress Stanage HVD and Flying Buttress Direct E1 first ascent description"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_FLYING_BUTTRESS_DIRECT",
+   "name": "Flying Buttress Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "erstbegeher": [
+    "Paul Grey",
+    "David Johnson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E1 5b",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Flying Buttress Direct",
+     "lat": 53.34703,
+     "lon": -1.6337,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Flying Buttress Direct",
+     "lat": 53.34703,
+     "lon": -1.63364,
+     "z": 410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Flying Buttress Direct",
+     "lat": 53.34703,
+     "lon": -1.63358,
+     "z": 421,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte zur Mitte des Dachs, ungesichert",
+     "von_z": 400,
+     "bis_z": 412,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106092352/flying-buttress-direct"
+    },
+    {
+     "name": "An großen Griffen kraftvoll über das Dach",
+     "von_z": 412,
+     "bis_z": 421,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 120,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106092352/flying-buttress-direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/106092352/flying-buttress-direct"
+   ],
+   "offen": "Mountain Project nennt E1 5a, UK Climbing E1 5b. Länge 24 m laut Quelle, an der Wand gekürzt geschätzt. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://mountainproject.com/route/106092352/flying-buttress-direct Flying Buttress Direct",
+    "Flying Buttress Stanage HVD and Flying Buttress Direct E1 first ascent description"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STANAGE_MISSISSIPPI_BUTTRESS_DIRECT",
+   "name": "Mississippi Buttress Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VS 4c",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mississippi Buttress Direct",
+     "lat": 53.3485,
+     "lon": -1.63477,
+     "z": 405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mississippi Buttress Direct",
+     "lat": 53.3485,
+     "lon": -1.63471,
+     "z": 415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Mississippi Buttress Direct",
+     "lat": 53.3485,
+     "lon": -1.63465,
+     "z": 425,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kräftiger Einstieg an kantigen Rippen zum Spreizstand",
+     "von_z": 405,
+     "bis_z": 411,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106303984/mississippi-buttress-direct"
+    },
+    {
+     "name": "Schuppenreihe in einer flachen Verschneidung",
+     "von_z": 411,
+     "bis_z": 425,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106303984/mississippi-buttress-direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/106303984/mississippi-buttress-direct",
+    "https://www.mountainproject.com/area/106509352/mississippi-buttress"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Länge 18 bis 22 m je nach Quelle. Beschreibung nur als Suchtreffer gelesen. Lage an der Kante, Höhen an der Wand und Steilheit sind geschätzt.",
+   "gesucht": [
+    "Mississippi Buttress Direct Stanage VS 4c first ascent pitch description"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STANAGE_OLD_FRIENDS",
+   "name": "Old Friends",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": [
+    "John Allen"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E4",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/crag/101"
+   ],
+   "offen": "Teil der Kante nicht belegt, deshalb ohne Linie.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/crag/101 Old Friends"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_STANAGE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß durch die Rinne links vom Mississippi Buttress)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Rinne",
+     "lat": 53.34865,
+     "lon": -1.6353,
+     "z": 405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 53.34865,
+     "lon": -1.63495,
+     "z": 415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 53.34865,
+     "lon": -1.63455,
+     "z": 425,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Rinne zur Oberkante",
+     "von_z": 405,
+     "bis_z": 425,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106303984/mississippi-buttress-direct"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainproject.com/route/106303984/mississippi-buttress-direct",
+    "https://www.mountainproject.com/area/106509352/mississippi-buttress"
+   ],
+   "offen": "Die Quelle nennt die Rinne als Abstieg. Verlauf geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STANAGE_ABSTIEG",
+   "name": "Abstieg durch die Rinne links vom Mississippi Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Rinne",
+     "lat": 53.34865,
+     "lon": -1.6353,
+     "z": 405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rinne",
+     "lat": 53.34865,
+     "lon": -1.63495,
+     "z": 415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 53.34865,
+     "lon": -1.63455,
+     "z": 425,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg und Rinne zur Oberkante",
+     "von_z": 405,
+     "bis_z": 425,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/106303984/mississippi-buttress-direct"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mountainproject.com/route/106303984/mississippi-buttress-direct",
+    "https://www.mountainproject.com/area/106509352/mississippi-buttress"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg.",
+   "gesucht": [],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_STANAGE_LEICHTESTER_WEG"
+  }
+ ]
+}
