@@ -122,4 +122,6 @@ Beim Prüfen fiel auf, dass manche Chats nur vier oder fünf Sammelsuchen je Ber
 - `ohne_linie` nur, wenn nicht einmal die Wandseite bekannt ist.
 - Liegt ein Berg in `daten/massivliste.json` erkennbar am falschen Ort (mehr als 2 km), die richtige Lage nehmen und im Abschlussbericht nennen.
 - Geprüft wird ab Block M7 mit `python3 recherche/pruefen_recherche.py --streng <datei>`. Dann zählen kopierte Suchlisten, fehlende eigene Suchen und gleiche Linien als Fehler.
-- Die Zahl der Suchen je Antwort ist begrenzt. Ist sie erreicht, den Stand hochladen und kurz melden, was fertig ist und was fehlt. Lieber mehrere Runden als die letzten Berge schnell fertig machen. Ein Ziel wird erst abgehakt, wenn alle Regeln erfüllt sind.
+- **Durcharbeiten bis zum letzten Ziel.** Der Auftrag ist der ganze Block. Nach einem fertigen Ziel hochladen und sofort mit dem nächsten weitermachen, ohne Zwischenbericht und ohne auf ein „weiter“ zu warten. Der Auftraggeber gibt für den ganzen Block so viele Suchen frei, wie er braucht. „Fertig“ heißt, dass alle Ziele des Blocks abgehakt sind.
+- Meldet die Suche selbst eine Sperre, erst alles ohne Suche erledigen (Dateien schreiben, prüfen, hochladen), dann warten und weitermachen.
+- Ein Ziel wird erst abgehakt, wenn alle Regeln erfüllt sind. Schneller werden darf es nicht dadurch, dass Routen fehlen oder Suchlisten kopiert werden.
