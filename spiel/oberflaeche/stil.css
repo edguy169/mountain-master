@@ -352,6 +352,7 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .szene h1 { font-size: 34px; line-height: 1.05; font-weight: 700; }
 .szene p { font-size: 18px; line-height: 1.5; }
 .szene .hand { font-size: 20px; line-height: 1.35; }
+.meinung .ende-hier { font-size: 16px; line-height: 1.4; font-weight: 600; }
 .szene .antworten { padding-top: 4px; }
 .szene .moeglich { flex-wrap: wrap; gap: 2px 14px; padding: 8px 16px; }
 .szene .moeglich .was { white-space: nowrap; }

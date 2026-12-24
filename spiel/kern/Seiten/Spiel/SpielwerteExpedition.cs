@@ -50,7 +50,8 @@ public sealed partial class Spielwerte
         _t.VonHand.RemoveAll(h => !h.Ruhig || x.Leute.FirstOrDefault(l => l.Nummer == h.Wer) is not { Da: true } l || l.Wo != h.Von); BisHeute(x.Heute);
     }
     /// <summary>Auch für die anderen Teams vergeht die Zeit.</summary>
-    private void BisHeute(DateOnly tag) => _kern.UntenBis(tag);
+    private void BisHeute(DateOnly tag) => _kern.UntenBis(tag, !_spult);
+    private bool _spult;
     private string NachTag() => Ex is not { Stand: Expeditionsstand.Laeuft } x || !Mich.M.Lebt || Mich.Heim ? Beende() : x.LagerFrage is not null ? Frage(LagerWeg) : Seitennamen.Expedition;
     private string Frage(string was) { _t.Frage = was; return Seitennamen.Frage; }
 
@@ -109,6 +110,10 @@ public sealed partial class Spielwerte
     public string Vorspulen(string wie)
     {
         if (!_t.Laeuft) return _kern.Ablauf.Seite; if (_t.Unterwegs) return Seitennamen.AmBerg;                       // am Berg vergeht Zeit nur mit den Szenen
+        _spult = true; try { return Spule(wie); } finally { _spult = false; if (_t.Laeuft && _kern.Gemeinschaft is { } g) _kern.HobbysKommen(g.Heute); }
+    }
+    private string Spule(string wie)
+    {
         if (Ex is null)
         {
             int tage = wie == "tag" ? 1 : wie == "woche" ? 7 : 14; for (int i = 0; i < tage; i++) { string s = TuUnten(Warten); if (s != Seitennamen.Expedition) return s; if (wie == "ereignis" && Aussichten(1)[0] == Phase.Gut) break; } return Seitennamen.Expedition;
@@ -192,9 +197,10 @@ public sealed partial class Spielwerte
     private void Teile(int wer, Tagwerk was, int nach, int gruppe = 0, bool ruhig = false, int mit = 0) { var x = Ex!.Von(wer); _t.VonHand.RemoveAll(h => h.Wer == wer); _t.VonHand.Add(new(wer, was, x.Wo, nach, gruppe, false, mit, false, ruhig)); }
     private static string Kennung(Tagwerk was, int nach) => $"{(int)was}_{nach}";
 
+    /// <summary>In einer großen Gruppe ist erst nur der erste gewählt, dazunehmen geht leichter als abwählen.</summary>
     public bool MorgenOeffnen(int gruppe)
     {
-        if (!_t.Laeuft || _t.Unterwegs || Ex is null || Gruppen().ElementAtOrDefault(gruppe) is not { Leute: not null } g) return false; _t.MorgenGruppe = gruppe; _t.MorgenLeute = g.Leute.Select(l => l.Nummer).ToList(); _t.MorgenAufgabe = Kennung(g.Was, g.Nach); _t.MorgenRuhig = g.Leute.All(l => _t.VonHand.Any(h => h.Wer == l.Nummer && h.Ruhig)); return true;
+        if (!_t.Laeuft || _t.Unterwegs || Ex is null || Gruppen().ElementAtOrDefault(gruppe) is not { Leute: not null } g) return false; _t.MorgenGruppe = gruppe; _t.MorgenLeute = g.Leute.Take(g.Leute.Count > 6 ? 1 : 6).Select(l => l.Nummer).ToList(); _t.MorgenAufgabe = Kennung(g.Was, g.Nach); _t.MorgenRuhig = g.Leute.All(l => _t.VonHand.Any(h => h.Wer == l.Nummer && h.Ruhig)); return true;
     }
     private List<Expeditionsteilnehmer> Morgengruppe => Ex is { } x && !_t.Unterwegs ? Gruppen().ElementAtOrDefault(_t.MorgenGruppe) is { Leute: { } l } ? l : x.Da.Take(1).ToList() : new();
 

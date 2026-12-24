@@ -65,10 +65,11 @@ public sealed partial class Spielkern
     /// Die eigenen Leute warten unten, dort begegnet man niemandem. Teams mit Namen, Firmen und Expeditionen gehen in dieser Zeit weiter, grob gerechnet wie alles, was weit weg ist (P93).
     /// ANNAHME: Von den Freizeitgruppen dieser Tage bleiben nur die Spuren, genauso wie von denen vor der Tour (P115). Am letzten Morgen sind wieder neue unterwegs.
     /// </summary>
-    internal void UntenBis(DateOnly tag)
+    /// <param name="gruppen">Falsch, solange noch mehr Tage folgen. Wer nur einen Tag da ist, den der Spieler überspringt, muss gar nicht erst aufgestellt werden.</param>
+    internal void UntenBis(DateOnly tag, bool gruppen = true)
     {
         if (Gemeinschaft is not { } x || x.Heute >= tag) return; bool hobby = _hobby; int tage = tag.DayNumber - x.Heute.DayNumber; _hobby = false; x.RaeumeAuf(alleHobbys: true); x.WeitWeg = _ => true;
-        try { var bis = tag.ToDateTime(TimeOnly.MinValue); for (int i = 0; i < 200_000 && SchrittAmBerg(bis); i++) { } } finally { _hobby = hobby; x.WeitWeg = null; }
-        if (hobby) Andrang.LegeSpuren(tag, tage); if (x.Heute < tag) NeuerTagAmBerg(tag);
+        try { var bis = tag.ToDateTime(TimeOnly.MinValue); for (int i = 0; i < 200_000 && SchrittAmBerg(bis); i++) { } if (x.Heute < tag) NeuerTagAmBerg(tag); } finally { _hobby = hobby; x.WeitWeg = null; }
+        if (hobby) { Andrang.LegeSpuren(tag, tage); if (gruppen) HobbysKommen(tag); }
     }
 }

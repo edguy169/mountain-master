@@ -9,6 +9,7 @@ arg=lambda n,s=None:sys.argv[sys.argv.index(n)+1] if n in sys.argv else s
 NUR=arg('--nur');NUR=NUR.split(',') if NUR else None
 FOTOS=arg('--fotos',SPIEL+'/fotos');os.makedirs(FOTOS,exist_ok=True)
 KARTEN=os.path.realpath(os.environ.get('MM_KARTEN') or REPO+'/../mountain-master-maps')      # das Kartenprojekt daneben
+DLL=os.environ.get('MM_DLL',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll')
 SAAT=arg('--saat','1')      # dieselbe Startzahl gibt dieselben Leute und dieselben Touren
 CHROME=os.environ.get('CHROME','/usr/bin/google-chrome')
 rot=[];zeiten=[]
@@ -19,7 +20,7 @@ def ok(b,text):
 class Kern:
     """Der echte Kern in einem eigenen Prozess, jede Zeile ist eine Nachricht."""
     async def start(s,ordner):
-        s.p=await asyncio.create_subprocess_exec('dotnet',SPIEL+'/kern.tests/bin/Release/net10.0/MountainMaster.Tests.dll','bruecke-stdio','--repo',REPO,'--einstellungen',ordner,'--saat',SAAT,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<26);s.seiten=[]
+        s.p=await asyncio.create_subprocess_exec('dotnet',DLL,'bruecke-stdio','--repo',REPO,'--einstellungen',ordner,'--saat',SAAT,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE,limit=1<<26);s.seiten=[]
         s.lauf=asyncio.create_task(s.lies())
     async def lies(s):
         while z:=await s.p.stdout.readline():
@@ -28,7 +29,6 @@ class Kern:
                 except Exception as e:
                     if 'closed' not in str(e):print('!!',e)
     def an(s,n):
-        if os.environ.get('POST'):print('AN',n[:200])
         s.p.stdin.write((n+'\n').encode())
     async def ende(s):s.p.stdin.close();await s.p.wait();s.lauf.cancel()
 

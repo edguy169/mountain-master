@@ -105,6 +105,7 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
             elif w=='linie':await klick(M('fertig') if z<.3 and await g.evaluate('w=>window.__finde(w)',M('fertig')) else M('planen') if z<.6 and await g.evaluate('w=>window.__finde(w)',M('planen')) else M('zurueck'))
             elif w=='route':await klick(M('zurueck'))
             elif w=='packliste':await klick('.fuss .haupt, .fuss .gross')
+            elif w=='team':await klick(F)
             elif w in('profil','blatt','menue'):await klick('.kreuz, .fuss button')
             elif w=='ziel':log[-1]+=' (abgesagt)';await klick(M('Back'));break
             else:raise Exception('unerwartete Seite '+w)
@@ -131,7 +132,7 @@ def teil(nr,zahl=50):
                 rot+=1;ok(False,f'Tour {i} {log[-1:]}: {str(e)[:1600]}');import shutil
                 if rot>5:break
                 await kern.ende();shutil.rmtree(ordner,ignore_errors=True);await kern.start(ordner);await s.g.close();s=await neu(1600,900);await bereit()
-        z=sorted(zeiten,reverse=True);ok(rot==0,f'{zahl} ganze Touren, {schritte} Schritte, {geladen} mal zugemacht und wieder geladen, {time.time()-a:.0f} s, kein Abbruch und keine Sackgasse');print('     längste Schritte: '+', '.join(f'{t:.2f} s {w} {k}' for t,w,k in z[:8])+f'. Mitte {z[len(z)//2][0]*1000:.0f} ms')
+        z=sorted(zeiten,reverse=True);ok(rot==0,f'{zahl} ganze Touren, {schritte} Schritte, {geladen} mal zugemacht und wieder geladen, {time.time()-a:.0f} s, kein Abbruch und keine Sackgasse');print('     längste Schritte: '+', '.join(f'{t:.2f} s {w} {k}' for t,w,k in z[:8])+f'. Mitte {z[len(z)//2][0]*1000:.0f} ms. Am Berg und im Lager {sum(w in("berg","expedition") for t,w,k in z)} Schritte, davon über 1 s {sum(w in("berg","expedition") and t>1 for t,w,k in z)}. Sonst {sum(w not in("berg","expedition") for t,w,k in z)}, davon über 0,2 s {sum(w not in("berg","expedition") and t>.2 for t,w,k in z)}')
         ok(time.time()-a<1200,'unter 20 Minuten')
     return touren
 TOUREN=[(f'touren_{i}',teil(i)) for i in(1,2,3,4)]
