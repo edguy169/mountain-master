@@ -17,7 +17,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M10 Japan | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | 6 von 17 Zielen fertig (24.12.2026), Rest offen |
+| M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | 8 von 17 Zielen fertig (24.12.2026), ab Mirów und Podlesice offen |
 | M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M16 Ozeanien | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
