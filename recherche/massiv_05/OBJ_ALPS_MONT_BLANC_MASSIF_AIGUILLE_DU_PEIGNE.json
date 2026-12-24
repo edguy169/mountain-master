@@ -1,0 +1,695 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PEIGNE",
+ "name": "Aiguille du Peigne",
+ "hoehe": 3192,
+ "lat": 45.89583,
+ "lon": 6.89944,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/arete-des-papillons/341384"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Aiguille du Peigne",
+   "lat": 45.89569,
+   "lon": 6.90347,
+   "z": 3192,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "daten/massivliste.json"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge du Plan de l’Aiguille",
+   "lat": 45.90514,
+   "lon": 6.89125,
+   "z": 2207,
+   "genau": "geschätzt",
+   "baujahr": 1869,
+   "lager": "CAMP_ALPS_PLAN_AIGUILLE",
+   "quelle": "daten/lager_und_huetten.json"
+  },
+  {
+   "art": "scharte",
+   "name": "Brèche unter dem Gipfelturm",
+   "lat": 45.89542,
+   "lon": 6.90069,
+   "z": 3043,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+  },
+  {
+   "art": "markant",
+   "name": "Kleiner Gipfel 3009 m",
+   "lat": 45.89542,
+   "lon": 6.90014,
+   "z": 3009,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/arete-des-papillons/341384"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 3.192 m aus daten/massivliste.json. Die Koordinate der Massivliste (45,89583 N, 6,89944 E) liegt im 30-m-Höhengitter bei 2.979 m, rund 210 m unter dem Gipfel, deshalb steht der Gipfel auf dem Gitterpunkt 3.189 m bei 45,89569 N, 6,90347 E (Lage nur grob). Die Hütte Plan de l’Aiguille (2.207 m, seit 1869) kommt aus der Hüttenliste, die Lage aus dem Gitter. Die Brèche (3.043 m, Rockfax) und der kleine Gipfel (3.009 m, SummitPost) stehen auf Gitterpunkten dieser Höhen, der Beginn der Arête des Papillons (2.760 m) ist geschätzt, die Höhe des Gendarme Rouge steht nirgends.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf, Länge und Erstbegeher des Normalwegs, Erstbegeher und Jahr der Arête des Papillons und der Route Contamine-Labrunie-Vaucher (nach Gatta um 1960, ohne Jahr), Höhe und Verlauf bis zum Gendarme Rouge, der Südwestgrat (Rockfax III, 200 m, 6 Längen, Lépiney-Riss 5c, Pierre Dalloz und Jacques und Tom de Lépiney am 11. August 1922, nicht aufgenommen, unter 300 m und kein eigener Weg zum Gipfel in den Daten), die Nordgrat TD 6a+, die Britische Route von 1967 und die modernen Routen Maillon Manquant (300 m, 7b) und Lépidoptères (nicht aufgenommen). Jahre aus daten/routen.json (1901, 1901, 1963) stehen ohne Quelle.",
+ "routen": [
+  {
+   "id": "ROUTE_AIGUILLE_DU_PEIGNE_SOUTH_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg über den Südgrat (nur Name mit Angaben)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+ 4c (UKC-Artikel)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Arête des Papillons, Absatz unter dem ersten Turm (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.89681,
+     "lon": 6.89681,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche (Höhe nach Rockfax, Lage aus dem Gitter)",
+     "lat": 45.89542,
+     "lon": 6.90069,
+     "z": 3043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Block unter dem höchsten Punkt (Lage geschätzt)",
+     "lat": 45.89561,
+     "lon": 6.90269,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Peigne (Lage aus dem Gitter)",
+     "lat": 45.89569,
+     "lon": 6.90347,
+     "z": 3192,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Plan de l’Aiguille auf dem oberen Weg über einen Grashügel und das Blockfeld zum Beginn der Route, rund 45 bis 60 Minuten (Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+    },
+    {
+     "name": "Gelände zur Brèche, Wegfindung schwierig (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2760,
+     "bis_z": 3043,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=15473"
+    },
+    {
+     "name": "Von der Brèche zum Gipfel, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3043,
+     "bis_z": 3192,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=15473",
+    "https://www.ukclimbing.com/logbook/c.php?i=72202",
+    "https://www.summitpost.org/aiguille-du-peigne/climbers-log/151023",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Peigne normal route south ridge Papillons ridge Vaucher route Plan de l'Aiguille Rebuffat Peigne first ascent grade",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=72202",
+    "Abruf https://summitpost.org/arete-des-papillons/341384"
+   ],
+   "offen": "Nur der Name ist belegt. Ein UKC-Artikel nennt den Normalweg der Peigne AD+ 4c, ein gutes Kletterabenteuer, bei dem die Wegfindung der Schlüssel ist. Rockfax (UKC) beschreibt, dass der Normalweg zur Brèche (3.043 m) führt und dort die Südwestgrat-Variante abzweigt, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock, der Abstieg läuft über Abseile (25 m) am Weg zurück. SummitPost beschreibt den Abstieg des Normalwegs über steile Bänder auf der rechten Seite und ein Abseilen zum kleinen Gletscher. Weder Verlauf noch Erstbegeher des Normalwegs stehen in einer gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Zustieg ab Plan de l’Aiguille (2.207 m nach Hüttenliste), alle Höhen dazwischen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_PEIGNE_PAPILLONS_RIDGE",
+   "name": "Arête des Papillons (Westgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D sup (SummitPost), D+ 5c (Rockfax)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "endet_unter_gipfel": true,
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Arête des Papillons, Absatz unter dem ersten Turm (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.89681,
+     "lon": 6.89681,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Turm (Lage geschätzt)",
+     "lat": 45.89614,
+     "lon": 6.89841,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Gipfel 3009 m, Ende der Arête des Papillons (Höhe nach SummitPost, Lage aus dem Gitter)",
+     "lat": 45.89542,
+     "lon": 6.90014,
+     "z": 3009,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Plan de l’Aiguille auf dem oberen Weg über einen Grashügel und das Blockfeld zum Beginn der Route, rund 45 bis 60 Minuten (Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arete-des-papillons/341384"
+    },
+    {
+     "name": "Erster Turm mit einer Stelle V, Absatz unter dem ersten Turm (Teilhöhen geschätzt)",
+     "von_z": 2760,
+     "bis_z": 2820,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arete-des-papillons/341384"
+    },
+    {
+     "name": "Zweiter Turm, leichter, III bis IV",
+     "von_z": 2820,
+     "bis_z": 2880,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arete-des-papillons/341384"
+    },
+    {
+     "name": "Dritter Turm mit V-Stellen, Überhang V und kräftigem Ausstieg V, Rockfax 5c",
+     "von_z": 2880,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=132056"
+    },
+    {
+     "name": "Platte mit V-Riss vor dem vierten Turm, Gratende am kleinen Gipfel 3.009 m",
+     "von_z": 2950,
+     "bis_z": 3009,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/arete-des-papillons/341384"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/arete-des-papillons/341384",
+    "https://www.mountainproject.com/route/107774375/arete-des-papillons",
+    "https://www.ukclimbing.com/logbook/c.php?i=132056",
+    "https://www.ukclimbing.com/articles/page.php?id=15473",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Peigne normal route south ridge Papillons ridge Vaucher route Plan de l'Aiguille Rebuffat Peigne first ascent grade",
+    "Abruf https://summitpost.org/arete-des-papillons/341384",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=72202"
+   ],
+   "offen": "SummitPost führt die Arête des Papillons als meistbegangene Route der Aiguilles de Chamonix, D sup, 8 Längen, rund 250 m Gratklettern (Mountain Project 14 Längen, 248 m), vier Türme, Zustieg unter einer Stunde von der Seilbahn Plan de l’Aiguille zum Absatz unter dem ersten Turm, Abstieg über steile Bänder rechts und ein Abseilen zum kleinen Gletscher. Rockfax gibt D+ 5c, ein UKC-Artikel nennt einen guten kürzeren Tag mit schnellem Abstieg. Der Grat endet nach SummitPost auf einem kleinen Gipfel von 3.009 m und führt nicht zum Gipfel der Peigne (3.192 m), der Eintrag endet deshalb unter dem Gipfel. Erstbegeher und Jahr stehen in keiner gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Teilhöhen der Türme und der Fuß (2.760 m) sind geschätzt."
+  },
+  {
+   "id": "ROUTE_AIGUILLE_DU_PEIGNE_VAUCHER_ROUTE",
+   "name": "Contamine-Labrunie-Vaucher, Südwestwand des Gendarme Rouge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "Contamine, Labrunie und Vaucher (Jahr nicht belegt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD 6a (Gatta)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "wand",
+   "endet_unter_gipfel": true,
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Arête des Papillons, Absatz unter dem ersten Turm (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.89681,
+     "lon": 6.89681,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand (Lage geschätzt)",
+     "lat": 45.8961,
+     "lon": 6.89878,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarme Rouge (Höhe und Lage geschätzt, Gitterpunkt)",
+     "lat": 45.89542,
+     "lon": 6.90069,
+     "z": 3036,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Plan de l’Aiguille auf dem oberen Weg über einen Grashügel und das Blockfeld zum Beginn der Route, rund 45 bis 60 Minuten (Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.fr/?p=2026"
+    },
+    {
+     "name": "Wandfuß am ersten Stand der Maillon Manquant, dann nach links, Rinne zu Beginn (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2760,
+     "bis_z": 2830,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.fr/?p=2026"
+    },
+    {
+     "name": "Mittlere Wand mit dem Laminoir und Längen bis 6a (Höhen gleichmäßig verteilt, Werte geschätzt)",
+     "von_z": 2830,
+     "bis_z": 2950,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 6,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.fr/?p=2026"
+    },
+    {
+     "name": "Obere Wand zum Gendarme Rouge (Höhen gleichmäßig verteilt, Werte geschätzt)",
+     "von_z": 2950,
+     "bis_z": 3036,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.philippegatta.fr/?p=2026"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.philippegatta.fr/?p=2026",
+    "https://www.mountainproject.com/route/107495148/voie-contamine-west-face-of-gendarme-rougered?print=1",
+    "https://www.gulliver.it/?p=688621",
+    "https://www.ukclimbing.com/articles/page.php?id=15473",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Peigne normal route south ridge Papillons ridge Vaucher route Plan de l'Aiguille Rebuffat Peigne first ascent grade",
+    "Abruf https://www.philippegatta.fr/?p=2026",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=72202"
+   ],
+   "offen": "Philippe Gatta nennt die Route von Contamine, Labrunie und Vaucher TD 6a, 400 m, 15 Längen (nur neun Grade genannt: 4c, 4c, 2, 5b, 5c, 4c, 6a, 5b, 5b), vor fast 60 Jahren eröffnet, Zustieg 45 Minuten von Plan de l’Aiguille, Abstieg am einfachsten über die Maillon Manquant. Mountain Project nennt die Westwand des Gendarme Rouge 17 Längen, 576 m, 5.10a, Gulliver Südwest, 6a und 5c obligatorisch, 500 m. Die Längen unterscheiden sich je nach Quelle (400 m, 500 m, 576 m). Das genaue Jahr der Erstbegehung steht in keiner gelesenen Quelle, thecrag nennt für eine Voie Contamine-Vaucher François Blanchet und Godefroy Perroux 1995 (Rinne mit M5 und Eis), ob das eine Variante ist, bleibt offen, das Jahr 1963 aus daten/routen.json ist deshalb nicht belegt und steht nicht als Jahr. Die Route endet am Gendarme Rouge unter dem Gipfel, dessen Höhe in keiner Quelle steht, der Eintrag endet bei einem geschätzten Gitterpunkt von 3.036 m. Teilhöhen und Werte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_PEIGNE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Normalweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "nicht belegt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+ 4c (UKC-Artikel)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Arête des Papillons, Absatz unter dem ersten Turm (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.89681,
+     "lon": 6.89681,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche (Höhe nach Rockfax, Lage aus dem Gitter)",
+     "lat": 45.89542,
+     "lon": 6.90069,
+     "z": 3043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Block unter dem höchsten Punkt (Lage geschätzt)",
+     "lat": 45.89561,
+     "lon": 6.90269,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Peigne (Lage aus dem Gitter)",
+     "lat": 45.89569,
+     "lon": 6.90347,
+     "z": 3192,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Plan de l’Aiguille auf dem oberen Weg über einen Grashügel und das Blockfeld zum Beginn der Route, rund 45 bis 60 Minuten (Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+    },
+    {
+     "name": "Gelände zur Brèche, Wegfindung schwierig (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2760,
+     "bis_z": 3043,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=15473"
+    },
+    {
+     "name": "Von der Brèche zum Gipfel, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3043,
+     "bis_z": 3192,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=15473",
+    "https://www.ukclimbing.com/logbook/c.php?i=72202",
+    "https://www.summitpost.org/aiguille-du-peigne/climbers-log/151023",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Peigne normal route south ridge Papillons ridge Vaucher route Plan de l'Aiguille Rebuffat Peigne first ascent grade",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=72202",
+    "Abruf https://summitpost.org/arete-des-papillons/341384"
+   ],
+   "offen": "Nur der Name ist belegt. Ein UKC-Artikel nennt den Normalweg der Peigne AD+ 4c, ein gutes Kletterabenteuer, bei dem die Wegfindung der Schlüssel ist. Rockfax (UKC) beschreibt, dass der Normalweg zur Brèche (3.043 m) führt und dort die Südwestgrat-Variante abzweigt, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock, der Abstieg läuft über Abseile (25 m) am Weg zurück. SummitPost beschreibt den Abstieg des Normalwegs über steile Bänder auf der rechten Seite und ein Abseilen zum kleinen Gletscher. Weder Verlauf noch Erstbegeher des Normalwegs stehen in einer gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Zustieg ab Plan de l’Aiguille (2.207 m nach Hüttenliste), alle Höhen dazwischen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_PEIGNE_SOUTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AIGUILLE_DU_PEIGNE_ABSTIEG",
+   "name": "Üblicher Abstieg über Bänder und Abseile",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+ 4c (UKC-Artikel)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge du Plan de l’Aiguille (Höhe nach Hüttenliste, Lage aus dem Gitter)",
+     "lat": 45.90514,
+     "lon": 6.89125,
+     "z": 2207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Arête des Papillons, Absatz unter dem ersten Turm (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.89681,
+     "lon": 6.89681,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche (Höhe nach Rockfax, Lage aus dem Gitter)",
+     "lat": 45.89542,
+     "lon": 6.90069,
+     "z": 3043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Block unter dem höchsten Punkt (Lage geschätzt)",
+     "lat": 45.89561,
+     "lon": 6.90269,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Aiguille du Peigne (Lage aus dem Gitter)",
+     "lat": 45.89569,
+     "lon": 6.90347,
+     "z": 3192,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Plan de l’Aiguille auf dem oberen Weg über einen Grashügel und das Blockfeld zum Beginn der Route, rund 45 bis 60 Minuten (Höhen geschätzt)",
+     "von_z": 2207,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+    },
+    {
+     "name": "Gelände zur Brèche, Wegfindung schwierig (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 2760,
+     "bis_z": 3043,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=15473"
+    },
+    {
+     "name": "Von der Brèche zum Gipfel, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3043,
+     "bis_z": 3192,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=72202"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=15473",
+    "https://www.ukclimbing.com/logbook/c.php?i=72202",
+    "https://www.summitpost.org/aiguille-du-peigne/climbers-log/151023",
+    "daten/lager_und_huetten.json"
+   ],
+   "gesucht": [
+    "Aiguille du Peigne normal route south ridge Papillons ridge Vaucher route Plan de l'Aiguille Rebuffat Peigne first ascent grade",
+    "Abruf https://www.ukclimbing.com/logbook/c.php?i=72202",
+    "Abruf https://summitpost.org/arete-des-papillons/341384"
+   ],
+   "offen": "Der Abstieg geht nach Rockfax mit einem 25-m-Abseil am Gipfelblock, dann drei weiteren Abseilen zu den Bändern und weiter zur Brèche, nach SummitPost über steile Bänder rechts mit einem Abseil zum kleinen Gletscher, der Eintrag wiederholt den Aufstieg. Nur der Name ist belegt. Ein UKC-Artikel nennt den Normalweg der Peigne AD+ 4c, ein gutes Kletterabenteuer, bei dem die Wegfindung der Schlüssel ist. Rockfax (UKC) beschreibt, dass der Normalweg zur Brèche (3.043 m) führt und dort die Südwestgrat-Variante abzweigt, 20 m am Grat mit Rissen 4b, dann weiter zum Gipfelblock, der Abstieg läuft über Abseile (25 m) am Weg zurück. SummitPost beschreibt den Abstieg des Normalwegs über steile Bänder auf der rechten Seite und ein Abseilen zum kleinen Gletscher. Weder Verlauf noch Erstbegeher des Normalwegs stehen in einer gelesenen Quelle, das Jahr 1901 aus daten/routen.json ist ohne Quelle und steht nicht als Jahr. Zustieg ab Plan de l’Aiguille (2.207 m nach Hüttenliste), alle Höhen dazwischen sind geschätzt.",
+   "gleich_wie": "ROUTE_AIGUILLE_DU_PEIGNE_SOUTH_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
