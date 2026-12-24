@@ -1,0 +1,648 @@
+{
+ "ziel": "NEU_Cornwall_Land’s End",
+ "name": "Land’s End",
+ "hoehe": 55,
+ "lat": 50.0659,
+ "lon": -5.71618,
+ "gestein": [
+  {
+   "was": "ganze Wand",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.mountainproject.com/area/107335134/lands-end"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Oberkante über Hotel Buttress",
+   "lat": 50.0659,
+   "lon": -5.71505,
+   "z": 55,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/crags/lands_end-211",
+   "bemerkung": "Höhe aus dem 30-m-Höhenraster geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Longships Zawn",
+   "lat": 50.0644,
+   "lon": -5.7153,
+   "z": 2,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/116737094/longships-wall"
+  }
+ ],
+ "bemerkung_orte": "Keine Hütte in der Wand. Hotel Buttress ist bei fast jeder Tide erreichbar, Longships Zawn nur um Niedrigwasser.",
+ "bemerkung_fehlend": "UK Climbing führt 183 Routen. Erfasst sind 10. Die Routenliste dort ließ sich nicht öffnen, leichte und ältere Routen außer dem Long Climb fehlen deshalb. Nicht erfasst ist auch Yankee Doodle (E2, ohne Angaben).",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_LANDS_END_LONG_CLIMB",
+   "name": "Land's End Long Climb",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": [
+    "Royal Marines (Einzelne nicht genannt)"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "VD (teils HVD)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Land's End Long Climb",
+     "lat": 50.0659,
+     "lon": -5.71575,
+     "z": 2,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Land's End Long Climb",
+     "lat": 50.0659,
+     "lon": -5.71548,
+     "z": 27,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Land's End Long Climb",
+     "lat": 50.0659,
+     "lon": -5.7152,
+     "z": 52,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breite Risse am Fuß des ersten Pfeilers",
+     "von_z": 2,
+     "bis_z": 18,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107335150/long-climb"
+    },
+    {
+     "name": "Risse und Kamine",
+     "von_z": 18,
+     "bis_z": 36,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107335150/long-climb"
+    },
+    {
+     "name": "Platten und Absätze zum Ausstieg",
+     "von_z": 36,
+     "bis_z": 52,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107335150/long-climb"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/united-kingdom/lands-end/route/319378449",
+    "https://www.mountainproject.com/route/107335150/long-climb"
+   ],
+   "offen": "Länge 85 m laut theCrag, 300 Fuß laut Mountain Project. 5, 7 oder 8 Seillängen je nach Quelle. Einzelne Seillängengrade sind nicht belegt. Lage am Fels und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/en/climbing/united-kingdom/lands-end/route/319378449 Land's End Long Climb",
+    "Seite geöffnet https://www.mountainproject.com/route/107335150/long-climb Long Climb"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LANDS_END_LONGSHIPS_WALL",
+   "name": "Longships Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [
+    "Pat Littlejohn"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E3 5c",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Longships Wall",
+     "lat": 50.0644,
+     "lon": -5.71575,
+     "z": 2,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Longships Wall",
+     "lat": 50.0644,
+     "lon": -5.71548,
+     "z": 15,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Longships Wall",
+     "lat": 50.0644,
+     "lon": -5.7152,
+     "z": 29,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mittlere Risslinie durch die Wand",
+     "von_z": 2,
+     "bis_z": 29,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116737094/longships-wall"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/116737094/longships-wall",
+    "https://www.ukclimbing.com/logbook/crags/lands_end-211/antenna-69692"
+   ],
+   "offen": "Jahr der Erstbegehung nicht belegt. Länge laut Quelle 45 m, das Gelände ist dort niedriger. Nur bei Niedrigwasser zugänglich. Lage am Fels und Höhen sind geschätzt.",
+   "gesucht": [
+    "Longships Wall E3 Land's End climb first ascent pitches Longships Zawn",
+    "Seite geöffnet https://www.mountainproject.com/route/116737094/longships-wall Longships Wall"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LANDS_END_ANTENNA",
+   "name": "Antenna",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Antenna",
+     "lat": 50.06446,
+     "lon": -5.71575,
+     "z": 2,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Antenna",
+     "lat": 50.06446,
+     "lon": -5.71548,
+     "z": 16,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Antenna",
+     "lat": 50.06446,
+     "lon": -5.7152,
+     "z": 30,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünner Riss rechts der eckigen Überhänge, gemeinsam mit Longships Wall",
+     "von_z": 2,
+     "bis_z": 10,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/lands_end-211/antenna-69692"
+    },
+    {
+     "name": "Querung nach links über den oberen Überhang und gerade die Wand hinauf",
+     "von_z": 10,
+     "bis_z": 30,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/lands_end-211/antenna-69692"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/lands_end-211/antenna-69692"
+   ],
+   "offen": "Variante zu Longships Wall, Länge 28 m. Grad, Jahr und Erstbegeher nicht angegeben. Lage am Fels und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crags/lands_end-211/antenna-69692 Antenna"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_VIRGIN_ON_A_CRISIS",
+   "name": "Virgin on a Crisis",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": [
+    "Mark Edwards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E6",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/crag/211/lands-end"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Erstbegeher belegt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/crag/211/lands-end Virgin on a Crisis"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_ITS_A_SQUARE_WORLD",
+   "name": "It's A Square World",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Martin Crocker",
+    "Matt Ward"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E4",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/crag/211/lands-end"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Erstbegeher belegt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/crag/211/lands-end It's A Square World"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_DIAMOND_LIFE",
+   "name": "Diamond Life",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": [
+    "Mark Edwards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E7",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/crag/211/lands-end"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Erstbegeher belegt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/crag/211/lands-end Diamond Life"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_THE_EDWARDS_EDGE",
+   "name": "The Edwards Edge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1997,
+   "erstbegeher": [
+    "Mark Edwards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E8",
+   "grad_uiaa": "X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/crag/211/lands-end"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Erstbegeher belegt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/crag/211/lands-end The Edwards Edge"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_COUNTING_PIXIES",
+   "name": "Counting Pixies",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": [
+    "Ben Heason",
+    "Shane Ohly"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E6",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/crag/211/lands-end"
+   ],
+   "offen": "Nur Name, Grad, Jahr und Erstbegeher belegt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "Seite geöffnet https://climbing-history.org/crag/211/lands-end Counting Pixies"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_FIRST_AND_LAST_WALL",
+   "name": "The First and Last Wall",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2009,
+   "erstbegeher": [
+    "Mark Edwards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E6",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://climbing-history.org/climb/2557"
+   ],
+   "offen": "Begangen am 9. August 2009. Einige Schlitze für Sicherungen sind gebohrt. Welche Wand, ist nicht belegt. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "The First and Last Wall climbing-history"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_BLACK_WEDNESDAY",
+   "name": "Black Wednesday",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E5 6b",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/lands_end-211"
+   ],
+   "offen": "Nur Name und Grad belegt, Jahr und Erstbegeher nicht. Ohne Linie, weil nicht einmal die Wand bekannt ist.",
+   "gesucht": [
+    "Seite geöffnet https://www.ukclimbing.com/logbook/crags/lands_end-211 Black Wednesday"
+   ],
+   "vor_1963": null,
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LANDS_END_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (zu Fuß zur Oberkante)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Land's End",
+     "lat": 50.0661,
+     "lon": -5.713,
+     "z": 50,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Küstenweg",
+     "lat": 50.066,
+     "lon": -5.7142,
+     "z": 51,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 50.0659,
+     "lon": -5.71505,
+     "z": 52,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg zur Oberkante",
+     "von_z": 50,
+     "bis_z": 52,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/lands_end-211"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/lands_end-211",
+    "https://www.mountainproject.com/route/107335150/long-climb"
+   ],
+   "offen": "Vom großen Parkplatz zu Fuß, Verlauf und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LANDS_END_ABSTIEG",
+   "name": "Abstieg zu Fuß oder Abseilen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Land's End",
+     "lat": 50.0661,
+     "lon": -5.713,
+     "z": 50,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Küstenweg",
+     "lat": 50.066,
+     "lon": -5.7142,
+     "z": 51,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante",
+     "lat": 50.0659,
+     "lon": -5.71505,
+     "z": 52,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fußweg zur Oberkante",
+     "von_z": 50,
+     "bis_z": 52,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/lands_end-211"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/lands_end-211",
+    "https://www.mountainproject.com/route/107335150/long-climb"
+   ],
+   "offen": "Gleiche Linie wie der leichteste Weg. Aus den Buchten wird abgeseilt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_LANDS_END_LEICHTESTER_WEG"
+  }
+ ]
+}
