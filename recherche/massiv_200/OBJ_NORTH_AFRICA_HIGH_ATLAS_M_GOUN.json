@@ -1,0 +1,822 @@
+{
+ "ziel": "OBJ_NORTH_AFRICA_HIGH_ATLAS_M_GOUN",
+ "name": "M'Goun",
+ "hoehe": 4071,
+ "lat": 31.5091,
+ "lon": -6.4442,
+ "gestein": [
+  {
+   "was": "Gipfelkamm (Antiklinale)",
+   "gestein": "Kalk",
+   "fest": "fest",
+   "quelle": "https://de.wikipedia.org/wiki/Jbel_M%E2%80%99Goun"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Jebel M'Goun (Oumsoud)",
+   "lat": 31.5091,
+   "lon": -6.4442,
+   "z": 4071,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+  },
+  {
+   "art": "huette",
+   "name": "Tarkeddit-Hütte",
+   "lat": 31.5405,
+   "lon": -6.424,
+   "z": 2930,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbing7.com/?p=40897"
+  },
+  {
+   "art": "scharte",
+   "name": "Tizi n'Oumsoud",
+   "lat": 31.5434,
+   "lon": -6.4528,
+   "z": 2988,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+  },
+  {
+   "art": "scharte",
+   "name": "Tizi n'Aït Bou Oulli",
+   "lat": 31.57,
+   "lon": -6.4275,
+   "z": 3090,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+  },
+  {
+   "art": "ort",
+   "name": "Arous",
+   "lat": 31.613,
+   "lon": -6.491,
+   "z": 1950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+  },
+  {
+   "art": "ort",
+   "name": "Agouti",
+   "lat": 31.644,
+   "lon": -6.479,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_M_GOUN_TARKEDDIT_PLATEAU_SUMMIT_RIDGE",
+   "name": "Vom Tarkeddit-Plateau über den Gipfelkamm",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T3, Winter S3 bis S4 (Ski)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tarkeddit-Hütte",
+     "lat": 31.5405,
+     "lon": -6.424,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau im Süden",
+     "lat": 31.532,
+     "lon": -6.427,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Tal links",
+     "lat": 31.524,
+     "lon": -6.4315,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Schuttrampe",
+     "lat": 31.5172,
+     "lon": -6.4315,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Schlusskamm",
+     "lat": 31.5128,
+     "lon": -6.436,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jebel M'Goun (Oumsoud)",
+     "lat": 31.5091,
+     "lon": -6.4442,
+     "z": 4071,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über das Plateau nach Süden und erste Hänge",
+     "von_z": 2930,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Das dritte Tal links hinauf",
+     "von_z": 3150,
+     "bis_z": 3550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Schuttrampe an der linken Talflanke",
+     "von_z": 3550,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Breiter, ausgesetzter Gipfelkamm",
+     "von_z": 3800,
+     "bis_z": 4071,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing7.com/?p=40897",
+    "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+   ],
+   "gesucht": [
+    "Ighil M'Goun summit routes Tarkeddit refuge ridge traverse Arous gorge ascent",
+    "Seite geöffnet https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html (Tarkeddit-Plateau zum Gipfel)",
+    "Seite geöffnet https://climbing7.com/?p=40897 (Gipfeltag ab Tarkeddit-Hütte)"
+   ],
+   "offen": "Verlauf belegt, Lage der Zwischenpunkte am Höhenraster geschätzt. Alter Weg, Jahr und erste Begeher unbekannt.",
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_M_GOUN_AIT_BOUGOUMEZM_GOUN_NORTHSOUTH_TRAVERSE",
+   "name": "Nord-Süd-Überschreitung von Agouti (Aït Bouguemez) nach Süden",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Trekking ohne Kletterstellen, 2 bis 3 Tage",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Agouti",
+     "lat": 31.644,
+     "lon": -6.479,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arous",
+     "lat": 31.613,
+     "lon": -6.491,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schäfereien Ikkis n'Arous",
+     "lat": 31.578,
+     "lon": -6.466,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tizi n'Oughri",
+     "lat": 31.561,
+     "lon": -6.437,
+     "z": 3340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quellen der Tessaout",
+     "lat": 31.55,
+     "lon": -6.42,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Schuttrampe",
+     "lat": 31.5172,
+     "lon": -6.4315,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jebel M'Goun (Oumsoud)",
+     "lat": 31.5091,
+     "lon": -6.4442,
+     "z": 4071,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ifri n'Aït Hammou (Südseite)",
+     "lat": 31.445,
+     "lon": -6.44,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talweg durch die Dörfer von Arous",
+     "von_z": 1800,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+    },
+    {
+     "name": "Steiler Pfad zum Tizi n'Oughri",
+     "von_z": 2350,
+     "bis_z": 3340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+    },
+    {
+     "name": "Abstieg zum Tarkeddit-Plateau",
+     "von_z": 3340,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+    },
+    {
+     "name": "Aufstieg auf den Kamm",
+     "von_z": 2900,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+    },
+    {
+     "name": "Langer Kamm zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 4071,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+    },
+    {
+     "name": "Abstieg über die Südflanke",
+     "von_z": 4071,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Jbel_M%E2%80%99Goun"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Jbel_M%E2%80%99Goun",
+    "https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez"
+   ],
+   "gesucht": [
+    "M'Goun face nord couloir ski alpinisme hivernale arête est traversée Ighil n'Oumsoud",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Jbel_M%E2%80%99Goun (Nord-Süd-Überschreitung Agouti)",
+    "Seite geöffnet https://www.altituderando.com/Ascension-du-djebel-M-Goun-4071m-en-3-jours-depuis-la-vallee-des-Ait-Bougmez (Überschreitung ab Aït Bouguemez)"
+   ],
+   "offen": "Verlauf im Norden belegt, der Abstieg nach Süden in Richtung Amezri ist geschätzt. Der Weg geht zweimal runter (nach dem Tizi n'Oughri und vom Gipfel). Alter Weg, Jahr unbekannt.",
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_M_GOUN_OSTGRAT",
+   "name": "Ostgrat-Überschreitung über den M'Goun-Kamm",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "technisch leicht, stellenweise schmal und beidseits steil",
+   "grad_uiaa": "I",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Talat n-lydane unter dem Ostgrat",
+     "lat": 31.52,
+     "lon": -6.34,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Kamm",
+     "lat": 31.525,
+     "lon": -6.37,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kammgipfel 3.960",
+     "lat": 31.5235,
+     "lon": -6.4011,
+     "z": 3960,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kammgipfel 3.980",
+     "lat": 31.5175,
+     "lon": -6.4259,
+     "z": 3980,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jebel M'Goun (Oumsoud)",
+     "lat": 31.5091,
+     "lon": -6.4442,
+     "z": 4071,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg von der Schäferhütte auf den Grat",
+     "von_z": 3000,
+     "bis_z": 3500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ai.stanford.edu/~latombe/mountain/photo/atlas-10/mgoun-10.htm"
+    },
+    {
+     "name": "Schmaler Ostkamm mit mehreren Kuppen",
+     "von_z": 3500,
+     "bis_z": 3960,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ai.stanford.edu/~latombe/mountain/photo/atlas-10/mgoun-10.htm"
+    },
+    {
+     "name": "Kamm zwischen den Vorgipfeln",
+     "von_z": 3960,
+     "bis_z": 3980,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ai.stanford.edu/~latombe/mountain/photo/atlas-10/mgoun-10.htm"
+    },
+    {
+     "name": "Schlusskamm zum Gipfel",
+     "von_z": 3980,
+     "bis_z": 4071,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ai.stanford.edu/~latombe/mountain/photo/atlas-10/mgoun-10.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ai.stanford.edu/~latombe/mountain/photo/atlas-10/mgoun-10.htm",
+    "https://de.wikipedia.org/wiki/Jbel_M%E2%80%99Goun"
+   ],
+   "gesucht": [
+    "Ighil M'Goun summit routes Tarkeddit refuge ridge traverse Arous gorge ascent",
+    "M'Goun face nord couloir ski alpinisme hivernale arête est traversée Ighil n'Oumsoud",
+    "Seite geöffnet https://ai.stanford.edu/~latombe/mountain/photo/atlas-10/mgoun-10.htm (Traverse of the East Ridge)"
+   ],
+   "offen": "Verlauf aus einem Tourenbericht, Lage von Lager und Kuppen geschätzt. Jahr der ersten Begehung unbekannt.",
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_M_GOUN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (vom Tarkeddit-Plateau)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T3, Winter S3 bis S4 (Ski)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tarkeddit-Hütte",
+     "lat": 31.5405,
+     "lon": -6.424,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau im Süden",
+     "lat": 31.532,
+     "lon": -6.427,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Tal links",
+     "lat": 31.524,
+     "lon": -6.4315,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Schuttrampe",
+     "lat": 31.5172,
+     "lon": -6.4315,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Schlusskamm",
+     "lat": 31.5128,
+     "lon": -6.436,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jebel M'Goun (Oumsoud)",
+     "lat": 31.5091,
+     "lon": -6.4442,
+     "z": 4071,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über das Plateau nach Süden und erste Hänge",
+     "von_z": 2930,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Das dritte Tal links hinauf",
+     "von_z": 3150,
+     "bis_z": 3550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Schuttrampe an der linken Talflanke",
+     "von_z": 3550,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Breiter, ausgesetzter Gipfelkamm",
+     "von_z": 3800,
+     "bis_z": 4071,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing7.com/?p=40897",
+    "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+   ],
+   "gesucht": [
+    "Ighil M'Goun summit routes Tarkeddit refuge ridge traverse Arous gorge ascent",
+    "Seite geöffnet https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html (Tarkeddit-Plateau zum Gipfel)",
+    "Seite geöffnet https://climbing7.com/?p=40897 (Gipfeltag ab Tarkeddit-Hütte)"
+   ],
+   "offen": "Gleiche Linie wie die Route vom Tarkeddit-Plateau.",
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_M_GOUN_TARKEDDIT_PLATEAU_SUMMIT_RIDGE"
+  },
+  {
+   "id": "MM_NEU_M_GOUN_ABSTIEG",
+   "name": "Üblicher Abstieg (zurück zum Tarkeddit-Plateau)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "T3, Winter S3 bis S4 (Ski)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tarkeddit-Hütte",
+     "lat": 31.5405,
+     "lon": -6.424,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau im Süden",
+     "lat": 31.532,
+     "lon": -6.427,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drittes Tal links",
+     "lat": 31.524,
+     "lon": -6.4315,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Schuttrampe",
+     "lat": 31.5172,
+     "lon": -6.4315,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Schlusskamm",
+     "lat": 31.5128,
+     "lon": -6.436,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jebel M'Goun (Oumsoud)",
+     "lat": 31.5091,
+     "lon": -6.4442,
+     "z": 4071,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über das Plateau nach Süden und erste Hänge",
+     "von_z": 2930,
+     "bis_z": 3150,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Das dritte Tal links hinauf",
+     "von_z": 3150,
+     "bis_z": 3550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Schuttrampe an der linken Talflanke",
+     "von_z": 3550,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing7.com/?p=40897"
+    },
+    {
+     "name": "Breiter, ausgesetzter Gipfelkamm",
+     "von_z": 3800,
+     "bis_z": 4071,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbing7.com/?p=40897",
+    "https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html"
+   ],
+   "gesucht": [
+    "Ighil M'Goun summit routes Tarkeddit refuge ridge traverse Arous gorge ascent",
+    "Seite geöffnet https://www.bivouak.net/topos/topo-2079-m-goun-depuis-plateau-la-tarkeddit-sport-1.html (Tarkeddit-Plateau zum Gipfel)",
+    "Seite geöffnet https://climbing7.com/?p=40897 (Gipfeltag ab Tarkeddit-Hütte)"
+   ],
+   "offen": "Gleiche Linie, abwärts.",
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_M_GOUN_TARKEDDIT_PLATEAU_SUMMIT_RIDGE"
+  }
+ ]
+}

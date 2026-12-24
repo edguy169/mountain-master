@@ -929,7 +929,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 249.1 High Atlas, M'Goun (1 Ziele, 2 Einträge)
 
-- [ ] M'Goun (4071 m), 2, `recherche/massiv_200/OBJ_NORTH_AFRICA_HIGH_ATLAS_M_GOUN.json`
+- [x] M'Goun (4071 m), 2, `recherche/massiv_200/OBJ_NORTH_AFRICA_HIGH_ATLAS_M_GOUN.json`
 
 ### Stück 290.1 Mount Cameroon (1 Ziele, 2 Einträge)
 
