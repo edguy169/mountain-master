@@ -72,3 +72,5 @@ Aufruf `sh verfahren/landschaft/hima_b/bau.sh NN`, Annapurna ist 11, Dhaulagiri 
 | bau.py, stueck.py, gefahren.py | Wald nur bis 150 m, Wiese bis 1.200 m über der Baumgrenze | dunkler Fels im Schatten galt als Wald oder Wiese, bis auf 6.700 m | allgemein, Fehler. Betrifft wohl auch die fertigen Karten im Himalaya |
 | bau.py, `waende_auto` | Einheit ohne eigene hohe Wand bricht nicht mehr ab | Absturz in Einheit 4 am Dhaulagiri | allgemein, Fehler |
 | veroeffentlichen.py | `MM_PRUEF` nimmt die Ausgabe der Prüfungen, die nach dem Bau schon liefen | spart zwei schwere Läufe | allgemein |
+| bau.py | Flacher Gletscher (unter 18 Grad) mitten in einem Felsabschnitt bleibt Gehgelände, als eigener Abschnitt „Flacher Gletscher dazwischen“ | an der Dhaulagiri VI wurde das ebene Eisbecken zwischen zwei Lagern zu Fels 5 | allgemein |
+| bau.py | Ein Dach hat keinen Eiswert | Fels 7 und Eis 1 auf einem Überhang | allgemein, Fehler |
