@@ -1,4 +1,4 @@
-# Mountain Master Coding-Plan Prototyp v6
+# Mountain Master Coding-Plan Prototyp v7
 
 Dec 21, 2026 · @Pascal
 
@@ -34,7 +34,7 @@ Der Aufbau steht in P313 und ist derselbe wie bei All From Nothing. Neu festgele
 
 ## Pakete in Reihenfolge
 
-Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1, S2 und S6 nebeneinander, S3 bis S5 bauen aufeinander auf, S7 ist die Abnahme. Ein Paket ist so geschnitten, dass ein Auftrag es in einem Lauf fertig bekommt.
+Der Prototyp hat 35 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1, S2 und S6 nebeneinander, S3 bis S5 bauen aufeinander auf, S7 ist die Abnahme. Ein Paket ist so geschnitten, dass ein Auftrag es in einem Lauf fertig bekommt.
 
 | Nr. | Paket | Was es kann | Konzept | Vorlage in verfahren/spiel | Braucht |
 | --- | --- | --- | --- | --- | --- |
@@ -48,6 +48,7 @@ Der Prototyp hat 34 Pakete in acht Strängen. S0 kommt zuerst. Danach laufen S1,
 | S1.2 | Jahr und Stand der Welt | Ausrüstung, Hochträger und bekannte Routen eines Jahres, was es 1963 schon gab | P323, P140, P163 | erfolge\_bis\_1962 | S1.1 |
 | S1.3 | Wetter | Wetter je Tag und Zone, Vorhersage, Tageslicht | P302, P303 | wetter | S0.3 |
 | S1.4 | Eigene Karte | Was jeder Kletterer weiß, Spanne und Irrtum je Feld, Fernglas, Wissen lernen | P168, P179, P221 | karte, wissen\_lernen | S1.1 |
+| S1.5 | Schnee | Schnee je Klasse, setzen, tauen, weich und hart, Spuren, Neuschnee je Hang. Dazu, was jeder kennt | P58, P101, P335 | keine | S1.3, S1.4 |
 | S2.1 | Kletterer | Zehn Fähigkeiten, Talent, Schwerpunkt, 66 Eigenschaften mit Gegensätzen | P206, Kapitel 2 | eigenschaften\_probe | S0.4 |
 | S2.2 | Neuer Kletterer | Heimat, Aussehen, Talent mit Punkten, Charakter, Zufall je Schritt | P186, P311 | namen | S2.1 |
 | S2.3 | Vorlagen und Zufallsteam | Amateur 4 bis Elite 8, Schwerpunkt auf der Stufe, Rest 2 darunter. Gewürfeltes Team passt zur Route, vorerst nach der schwersten Stelle | P323, P334 | keine | S2.1 |

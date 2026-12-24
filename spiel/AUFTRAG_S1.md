@@ -1,6 +1,6 @@
 # Auftrag S1: Welt am Berg
 
-Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v6.md`) und das Konzept (`konzept/Konzept_v445.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
+Stand 24.12.2026. Freigegeben vom Auftraggeber. Grundlage sind der Coding-Plan (`konzept/Codingplan_Prototyp_v7.md`) und das Konzept (`konzept/Konzept_v446.txt`, per Suche nach der P-Nummer). Bei Widerspruch gilt `konzept/`.
 
 ## Regeln für diesen Chat
 
@@ -47,3 +47,29 @@ Dateien nur beim Start und beim Betreten einer Gegend lesen, geschrieben wird nu
 ## Bericht
 
 `spiel/BERICHT_S1.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
+
+## Nachtrag S1.5, 24.12.2026: Schnee und was jeder kennt
+
+S1.1 bis S1.4 sind geprüft und abgenommen. Antworten auf die sechs Fragen im Bericht:
+
+| Frage | Antwort |
+|---|---|
+| 1 Abstiege ohne Jahr | Regel im Konzept (P335). Der leichteste Weg und der übliche Abstieg sind bekannt, sobald der Berg bestiegen ist, auch ohne Jahr in den Daten. An den Recherchedaten nichts ändern. Erkennen am Eintrag selbst (`art` und Name), und die Liste der so behandelten Wege in den Bericht |
+| 2 Wanderwege | Wege, Pfade und Straßen von der Landkarte kennt jeder (P335) |
+| 3 Schnee | Ja, ist Paket S1.5, siehe unten |
+| 4 Erzählen macht enger (P238) | Mit S4.2 |
+| 5 Nachbarkarten | Wenn es zwei Stücke gibt, die aneinanderstoßen |
+| 6 Bergseiten für Bilder | Nur Gipfel mit eigenen Routen, nicht für den Prototyp |
+
+Die sieben Annahmen im Bericht bleiben so. Bei Annahme 4 gilt, was im Konzept bei P303 steht, falls dort mehr geregelt ist.
+
+**Paket S1.5, Schnee** (Konzept „Schnee auf den Feldern“ und „So wird der Schnee gerechnet“, dazu die Tabellen zu tiefem Schnee, Spuren und Schneelawinen, P58 und P101).
+
+- Schnee je Wetterzone, Höhenstufe, Richtung und Steilheit, nie je Feld. Neuschnee, Wind, Setzen, Tauen, Regen, weich und hart nach Tageszeit, auf der Südhalbkugel gespiegelt.
+- Je Feld und Stunde abfragbar: Stufe (keiner bis brusttief), weich oder hart, Neuschnee der letzten Tage für die Lawinenstufe des Hangs. Lawinen selbst und die Gehzeit kommen in S3, hier entstehen nur die Werte dafür.
+- Spuren: anlegen, verwehen, zuschneien, löschen nach den Tabellen.
+- Wo niemand ist, wird nichts gerechnet. Beim Hinkommen kommt dasselbe heraus, als hätte man jeden Tag gerechnet. Das ist eine eigene Probe.
+- Eine Tour im Jahr 2019 darf nicht länger rechnen als eine im Jahr 1963. Es wird nie seit 1963 nachgerechnet, sondern nur so weit zurück, wie der Schnee noch zählt. Im Spielstand steht nur, was jemand hinterlassen hat.
+- Fehlt im Konzept etwas, etwa der Schnee zum Beginn der Tour, als markierte Annahme mit Vorschlag in den Bericht.
+
+Prüfen am Eiger im Januar, Mai und August: Schneehöhe und Lawinenstufe nach einem Sturm, eine Woche danach, Nord gegen Süd. Die Zahlen kurz im Bericht, damit man sieht, ob es realistisch ist.
