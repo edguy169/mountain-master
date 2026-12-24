@@ -1,0 +1,1283 @@
+{
+ "nr": 56,
+ "name": "Neuseeländische Alpen, Mount Aspiring",
+ "ordner": "massiv_56_neuseelaendische_alpen_mount_aspiring",
+ "stueck": "49.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  56
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32759,
+ "hoehen": [
+  "neuseeland",
+  "copernicus"
+ ],
+ "rgi": 18,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1150,
+ "schneegrenze": 2050,
+ "hauptwind_grad": 267,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Aspiring",
+   "lat": -44.384339,
+   "lon": 168.72799,
+   "z": 3033,
+   "id": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 40 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Höhen: LiDAR der Region West Coast, Land Information New Zealand (LINZ), CC BY 4.0",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "offen_punkte": [
+  "Gestein Schiefer (Haast Schist). Quellen climbnz.org.nz Südwand und teara.govt.nz Aspiring",
+  "Baumgrenze 1150 m und Schneegrenze 2050 m sind Schätzwerte für die Täler am Matukituki, nicht einzeln belegt",
+  "Reihenfolge der Südwandrouten nach climbnz.org.nz von links nach rechts, genaue Linien aus Beschreibung und Laserhöhen geschätzt. Thales liegt nach der Reihenfolge der Seite rechts von Shooting Star, die Recherche hatte die Route links",
+  "Die Laserhöhen decken die Nordseite und den ganzen Gipfelbau (63 % des Rechtecks), südlich davon gibt es keine freien genauen Höhen, dort gilt Copernicus 30 m",
+  "Der Gipfel misst im Laserscan 3018 m (Mittel über 5 m, Firnkappe geschwunden), amtlich 3033 m. Das Gelände bleibt wie gemessen, am Gipfel steht 3033 m",
+  "Aspiring Hut (411 m) liegt 5 km südlich der Karte im Tal und gehört nicht zum Stück"
+ ],
+ "orte_zusatz": [
+  {
+   "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING",
+   "art": "pass",
+   "name": "Bevan Col",
+   "lat": -44.3932811,
+   "lon": 168.688645,
+   "z": 1834,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING",
+   "art": "pass",
+   "name": "Quarterdeck Pass",
+   "lat": -44.4166697,
+   "lon": 168.7194281,
+   "z": 2256,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  },
+  {
+   "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING",
+   "art": "gipfel",
+   "name": "Popes Nose",
+   "lat": -44.3913,
+   "lon": 168.7461,
+   "z": 2700,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "OpenStreetMap"
+  }
+ ],
+ "orte_korrektur": {
+  "Colin Todd Hut": {
+   "lat": -44.37202,
+   "lon": 168.69455,
+   "z": 1791
+  },
+  "French Ridge Hut": {
+   "lat": -44.42862,
+   "lon": 168.69385,
+   "z": 1465
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MOUNT_ASPIRING_NORTHWEST_RIDGE_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Grat nahe der Einmündung des Shipowner Ridge",
+     -44.3748,
+     168.7088,
+     2137
+    ],
+    [
+     "Punkt auf 2160 m",
+     -44.3757,
+     168.7093,
+     2160
+    ],
+    [
+     "Fuß des Grataufschwungs",
+     -44.3772,
+     168.7104,
+     2193
+    ],
+    [
+     "Punkt auf 2354 m",
+     -44.3785,
+     168.712,
+     2354
+    ],
+    [
+     "Punkt auf 2401 m",
+     -44.3799,
+     168.7145,
+     2401
+    ],
+    [
+     "Punkt auf 2479 m",
+     -44.3812,
+     168.7162,
+     2479
+    ],
+    [
+     "Flacher Grat über dem Aufschwung",
+     -44.3816,
+     168.7176,
+     2501
+    ],
+    [
+     "Punkt auf 2581 m",
+     -44.3822,
+     168.7197,
+     2581
+    ],
+    [
+     "Punkt auf 2667 m",
+     -44.38285,
+     168.7216,
+     2667
+    ],
+    [
+     "Punkt auf 2723 m",
+     -44.38312,
+     168.7226,
+     2723
+    ],
+    [
+     "Punkt auf 2810 m",
+     -44.38345,
+     168.7237,
+     2810
+    ],
+    [
+     "Eiskappe",
+     -44.3836,
+     168.7248,
+     2866
+    ],
+    [
+     "Punkt auf 2944 m",
+     -44.3841,
+     168.7265,
+     2944
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2193,
+    2501,
+    2866
+   ]
+  },
+  "ROUTE_MOUNT_ASPIRING_SOUTHWEST_RIDGE": {
+   "punkte": [
+    [
+     "Bonar Gletscher unter dem Felsband",
+     -44.3888,
+     168.719,
+     2297
+    ],
+    [
+     "Punkt auf 2490 m",
+     -44.3882,
+     168.7222,
+     2490
+    ],
+    [
+     "Südwestgrat über dem Felsband",
+     -44.387,
+     168.7234,
+     2635
+    ],
+    [
+     "Punkt auf 2697 m",
+     -44.3863,
+     168.7239,
+     2697
+    ],
+    [
+     "Offenes Couloir unter dem Gipfel",
+     -44.3853,
+     168.7255,
+     2829
+    ],
+    [
+     "Ausstieg auf den Nordwestgrat",
+     -44.3845,
+     168.7263,
+     2944
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2635,
+    2829,
+    2944
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_WEST_FACE_1909": {
+   "punkte": [
+    [
+     "Bonar Gletscher unter der Westwand",
+     -44.3852,
+     168.7185,
+     2369
+    ],
+    [
+     "Westwand",
+     -44.3848,
+     168.722,
+     2597
+    ],
+    [
+     "Ansatz des oberen Grats",
+     -44.3843,
+     168.7257,
+     2910
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2597,
+    2910
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_THE_RAMP": {
+   "punkte": [
+    [
+     "Spaltenhänge am Bonar",
+     -44.381,
+     168.7103,
+     2111
+    ],
+    [
+     "Fuß der Rampe",
+     -44.3815,
+     168.713,
+     2270
+    ],
+    [
+     "Punkt auf 2390 m",
+     -44.3818,
+     168.7152,
+     2390
+    ],
+    [
+     "Ausstieg der Rampe",
+     -44.3819,
+     168.7178,
+     2518
+    ],
+    [
+     "Punkt auf 2589 m",
+     -44.3823,
+     168.7198,
+     2589
+    ],
+    [
+     "Punkt auf 2685 m",
+     -44.38295,
+     168.7216,
+     2685
+    ],
+    [
+     "Punkt auf 2751 m",
+     -44.38322,
+     168.7226,
+     2751
+    ],
+    [
+     "Punkt auf 2811 m",
+     -44.38352,
+     168.7237,
+     2811
+    ],
+    [
+     "Eiskappe",
+     -44.3837,
+     168.7248,
+     2868
+    ],
+    [
+     "Punkt auf 2947 m",
+     -44.3842,
+     168.7265,
+     2947
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2270,
+    2518,
+    2868
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_SHIPOWNER_RIDGE": {
+   "punkte": [
+    [
+     "Shipowner Ridge von der Hütte",
+     -44.3724,
+     168.6955,
+     1781
+    ],
+    [
+     "Punkt auf 1840 m",
+     -44.3738,
+     168.6995,
+     1840
+    ],
+    [
+     "Punkt auf 1991 m",
+     -44.3728,
+     168.7025,
+     1991
+    ],
+    [
+     "Punkt auf 2104 m",
+     -44.37185,
+     168.7056,
+     2104
+    ],
+    [
+     "Zackiger unterer Grat",
+     -44.3733,
+     168.7079,
+     2104
+    ],
+    [
+     "Punkt auf 2160 m",
+     -44.3757,
+     168.7093,
+     2160
+    ],
+    [
+     "Punkt auf 2182 m",
+     -44.3768,
+     168.7102,
+     2182
+    ],
+    [
+     "Therma Wand",
+     -44.3778,
+     168.7116,
+     2271
+    ],
+    [
+     "Punkt auf 2351 m",
+     -44.3793,
+     168.7144,
+     2351
+    ],
+    [
+     "Punkt auf 2360 m",
+     -44.3806,
+     168.7164,
+     2360
+    ],
+    [
+     "Punkt auf 2466 m",
+     -44.38145,
+     168.7177,
+     2466
+    ],
+    [
+     "Punkt auf 2587 m",
+     -44.3822,
+     168.7199,
+     2587
+    ],
+    [
+     "Punkt auf 2660 m",
+     -44.38295,
+     168.7224,
+     2660
+    ],
+    [
+     "Eiskappe",
+     -44.3836,
+     168.725,
+     2871
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2104,
+    2271,
+    2871
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_NORTH_BUTTRESS": {
+   "punkte": [
+    [
+     "Obere Therma Mulde",
+     -44.3799,
+     168.725,
+     2396
+    ],
+    [
+     "Platten der Sonnenwand",
+     -44.3811,
+     168.7262,
+     2545
+    ],
+    [
+     "Band über der Nordwand",
+     -44.382,
+     168.7275,
+     2696
+    ],
+    [
+     "Letzte Felsstufe",
+     -44.38305,
+     168.7276,
+     2904
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2545,
+    2696,
+    2904
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_NORTH_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Grat zwischen Volta und Therma Gletscher",
+     -44.3783,
+     168.732,
+     2349
+    ],
+    [
+     "Punkt auf 2456 m",
+     -44.3791,
+     168.7326,
+     2456
+    ],
+    [
+     "Punkt auf 2437 m",
+     -44.3799,
+     168.7333,
+     2437
+    ],
+    [
+     "Umgehung auf der Volta Seite",
+     -44.3807,
+     168.7337,
+     2540
+    ],
+    [
+     "Punkt auf 2670 m",
+     -44.3819,
+     168.7339,
+     2670
+    ],
+    [
+     "Schwere Stufe",
+     -44.3828,
+     168.7335,
+     2746
+    ],
+    [
+     "Punkt auf 2875 m",
+     -44.3837,
+     168.7325,
+     2875
+    ],
+    [
+     "Einmündung in den Coxcomb",
+     -44.3844,
+     168.7317,
+     2955
+    ],
+    [
+     "Punkt auf 2987 m",
+     -44.3843,
+     168.73,
+     2987
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2540,
+    2746,
+    2955
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_COXCOMB_RIDGE": {
+   "punkte": [
+    [
+     "Firnsattel westlich von Popes Nose",
+     -44.3896,
+     168.7425,
+     2627
+    ],
+    [
+     "Punkt auf 2641 m",
+     -44.3885,
+     168.7407,
+     2641
+    ],
+    [
+     "Punkt auf 2633 m",
+     -44.3877,
+     168.7396,
+     2633
+    ],
+    [
+     "Brüchige Türme",
+     -44.3866,
+     168.7384,
+     2707
+    ],
+    [
+     "Überhang",
+     -44.3859,
+     168.737,
+     2761
+    ],
+    [
+     "Punkt auf 2758 m",
+     -44.3854,
+     168.7356,
+     2758
+    ],
+    [
+     "Punkt auf 2855 m",
+     -44.3848,
+     168.734,
+     2855
+    ],
+    [
+     "Langer Firngrat",
+     -44.3845,
+     168.7323,
+     2931
+    ],
+    [
+     "Punkt auf 2987 m",
+     -44.3843,
+     168.73,
+     2987
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2707,
+    2761,
+    2931
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_DENZ_THOMPSON": {
+   "punkte": [
+    [
+     "Denz Thompson, Einstieg",
+     -44.38786,
+     168.7241,
+     2507
+    ],
+    [
+     "Denz Thompson, Wandmitte",
+     -44.38608,
+     168.7254,
+     2699
+    ],
+    [
+     "Denz Thompson, oberer Teil",
+     -44.38474,
+     168.7284,
+     2927
+    ],
+    [
+     "Punkt auf 2996 m",
+     -44.3843,
+     168.729,
+     2996
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2699,
+    2927
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_SANTA_CLAWS": {
+   "punkte": [
+    [
+     "Santa Claws, Einstieg",
+     -44.38728,
+     168.7246,
+     2546
+    ],
+    [
+     "Santa Claws, Wandmitte",
+     -44.386,
+     168.7258,
+     2694
+    ],
+    [
+     "Santa Claws, oberer Teil",
+     -44.3852,
+     168.7267,
+     2883
+    ],
+    [
+     "Punkt auf 2966 m",
+     -44.3848,
+     168.7272,
+     2966
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2694,
+    2883
+   ]
+  },
+  "ROUTE_MOUNT_ASPIRING_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Original, Einstieg",
+     -44.38756,
+     168.7252,
+     2504
+    ],
+    [
+     "Original, Wandmitte",
+     -44.386,
+     168.7262,
+     2698
+    ],
+    [
+     "Original, oberer Teil",
+     -44.38526,
+     168.7269,
+     2859
+    ],
+    [
+     "Punkt auf 2919 m",
+     -44.3849,
+     168.7276,
+     2919
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2698,
+    2859,
+    2919
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_QUITE_DIRECT": {
+   "punkte": [
+    [
+     "Quite Direct, Einstieg",
+     -44.38744,
+     168.7258,
+     2502
+    ],
+    [
+     "Quite Direct, Wandmitte",
+     -44.38606,
+     168.7267,
+     2696
+    ],
+    [
+     "Quite Direct, oberer Teil",
+     -44.38512,
+     168.7273,
+     2879
+    ],
+    [
+     "Punkt auf 2920 m",
+     -44.38494,
+     168.7274,
+     2920
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2696,
+    2879,
+    2920
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_MIXED_ASPIRATIONS": {
+   "punkte": [
+    [
+     "Mixed Aspirations, Einstieg",
+     -44.38664,
+     168.7268,
+     2531
+    ],
+    [
+     "Mixed Aspirations, Wandmitte",
+     -44.38602,
+     168.7271,
+     2711
+    ],
+    [
+     "Mixed Aspirations, oberer Teil",
+     -44.385,
+     168.7277,
+     2887
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2711,
+    2887
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_24_HOUR_PARTY_PEOPLE": {
+   "punkte": [
+    [
+     "Party People, Einstieg",
+     -44.3866,
+     168.7273,
+     2525
+    ],
+    [
+     "Party People, Wandmitte",
+     -44.38586,
+     168.7277,
+     2711
+    ],
+    [
+     "Party People, oberer Teil",
+     -44.38496,
+     168.7285,
+     2893
+    ],
+    [
+     "Punkt auf 2994 m",
+     -44.3843,
+     168.7291,
+     2994
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2711,
+    2893
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_WHISTON_HYSLOP": {
+   "punkte": [
+    [
+     "Whiston Hyslop, Einstieg",
+     -44.38648,
+     168.7281,
+     2542
+    ],
+    [
+     "Whiston Hyslop, Wandmitte",
+     -44.38572,
+     168.7282,
+     2714
+    ],
+    [
+     "Whiston Hyslop, oberer Teil",
+     -44.38496,
+     168.728,
+     2887
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2714,
+    2887
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_SHOOTING_THAR": {
+   "punkte": [
+    [
+     "Shooting Thar, Einstieg",
+     -44.38628,
+     168.7288,
+     2553
+    ],
+    [
+     "Shooting Thar, Wandmitte",
+     -44.38562,
+     168.7297,
+     2711
+    ],
+    [
+     "Shooting Thar, oberer Teil",
+     -44.38468,
+     168.7304,
+     2888
+    ],
+    [
+     "Punkt auf 2992 m",
+     -44.3843,
+     168.7302,
+     2992
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2711,
+    2888
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_PERSPIRING": {
+   "punkte": [
+    [
+     "Perspiring, Einstieg",
+     -44.38602,
+     168.7297,
+     2574
+    ],
+    [
+     "Perspiring, Wandmitte",
+     -44.38562,
+     168.7295,
+     2712
+    ],
+    [
+     "Perspiring, oberer Teil",
+     -44.38492,
+     168.7288,
+     2891
+    ],
+    [
+     "Punkt auf 2991 m",
+     -44.3843,
+     168.7292,
+     2991
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2712,
+    2891
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_SHOOTING_STAR": {
+   "punkte": [
+    [
+     "Shooting Star, Einstieg",
+     -44.386,
+     168.7303,
+     2582
+    ],
+    [
+     "Shooting Star, Wandmitte",
+     -44.38554,
+     168.7304,
+     2717
+    ],
+    [
+     "Shooting Star, oberer Teil",
+     -44.38464,
+     168.7298,
+     2890
+    ],
+    [
+     "Punkt auf 2984 m",
+     -44.3843,
+     168.7296,
+     2984
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2717,
+    2890
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_THALES": {
+   "punkte": [
+    [
+     "Thales, Einstieg",
+     -44.38596,
+     168.731,
+     2591
+    ],
+    [
+     "Thales, Wandmitte",
+     -44.38542,
+     168.7311,
+     2726
+    ],
+    [
+     "Thales, oberer Teil",
+     -44.3847,
+     168.7311,
+     2894
+    ],
+    [
+     "Punkt auf 2986 m",
+     -44.3843,
+     168.7307,
+     2986
+    ],
+    [
+     "Punkt auf 2978 m",
+     -44.3842,
+     168.7298,
+     2978
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2726,
+    2894
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_LEO_HUGO": {
+   "punkte": [
+    [
+     "Leo Hugo, Einstieg",
+     -44.38588,
+     168.7317,
+     2598
+    ],
+    [
+     "Leo Hugo, Wandmitte",
+     -44.38526,
+     168.7317,
+     2746
+    ],
+    [
+     "Leo Hugo, oberer Teil",
+     -44.38466,
+     168.7316,
+     2914
+    ],
+    [
+     "Punkt auf 2978 m",
+     -44.3844,
+     168.7313,
+     2978
+    ],
+    [
+     "Punkt auf 2985 m",
+     -44.3842,
+     168.73,
+     2985
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2746,
+    2914
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_SHINY_BEAST": {
+   "punkte": [
+    [
+     "Shiny Beast, Einstieg",
+     -44.38594,
+     168.7324,
+     2603
+    ],
+    [
+     "Shiny Beast, Wandmitte",
+     -44.38536,
+     168.7323,
+     2724
+    ],
+    [
+     "Shiny Beast, oberer Teil",
+     -44.38468,
+     168.7322,
+     2880
+    ],
+    [
+     "Punkt auf 2964 m",
+     -44.3844,
+     168.7316,
+     2964
+    ],
+    [
+     "Punkt auf 2985 m",
+     -44.3842,
+     168.73,
+     2985
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2724,
+    2880
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_KIA_RAPU": {
+   "punkte": [
+    [
+     "Kia rapu, Einstieg",
+     -44.38582,
+     168.7332,
+     2612
+    ],
+    [
+     "Kia rapu, Wandmitte",
+     -44.38524,
+     168.7331,
+     2743
+    ],
+    [
+     "Kia rapu, oberer Teil",
+     -44.38466,
+     168.733,
+     2867
+    ],
+    [
+     "Punkt auf 2938 m",
+     -44.3845,
+     168.732,
+     2938
+    ],
+    [
+     "Punkt auf 2985 m",
+     -44.3842,
+     168.73,
+     2985
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2743,
+    2867
+   ]
+  },
+  "MM_NEU_MOUNT_ASPIRING_CHOCOLATE_FISH": {
+   "punkte": [
+    [
+     "Chocolate Fish, Einstieg",
+     -44.38586,
+     168.7349,
+     2641
+    ],
+    [
+     "Chocolate Fish, Wandmitte",
+     -44.3849,
+     168.7343,
+     2835
+    ],
+    [
+     "Chocolate Fish, oberer Teil",
+     -44.3845,
+     168.7325,
+     2924
+    ],
+    [
+     "Punkt auf 2992 m",
+     -44.3843,
+     168.7302,
+     2992
+    ],
+    [
+     "Gipfel Mount Aspiring",
+     -44.38434,
+     168.72799,
+     3018
+    ]
+   ],
+   "enden": [
+    2835,
+    2924
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach climbnz, Landkarte und Laserhöhen",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_MOUNT_ASPIRING_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "abschnitt": "Unterer Nordwestgrat",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Grat mit Zacken, die umgangen werden, sonst springt die Linie auf Gratfelder daneben"
+  },
+  {
+   "route": "ROUTE_MOUNT_ASPIRING_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "abschnitt": "Flacher Grat zur Eiskappe",
+   "setze": {
+    "baustein": "Fels mit Schnee und Eis",
+    "fels": 1
+   },
+   "grund": "climbnz.org.nz, breiter leichter Grat aus Firn oder plattigem Fels"
+  },
+  {
+   "route": "MM_NEU_MOUNT_ASPIRING_THE_RAMP",
+   "abschnitt": "Flacher Grat",
+   "setze": {
+    "baustein": "Fels mit Schnee und Eis",
+    "fels": 1
+   },
+   "grund": "climbnz.org.nz, breiter leichter Grat aus Firn oder plattigem Fels"
+  },
+  {
+   "route": "MM_NEU_MOUNT_ASPIRING_THE_RAMP",
+   "abschnitt": "Steile Firnrampe an der Südseite des Aufschwungs",
+   "setze": {
+    "gefahr_stufe": 2
+   },
+   "grund": "Lawinen sind belegt, die Rampe wird aber regelmäßig begangen, deshalb nicht die höchste Stufe"
+  },
+  {
+   "route": "ROUTE_MOUNT_ASPIRING_SOUTH_FACE",
+   "abschnitt": "Firnschneide unter der Gipfelwand",
+   "setze": {
+    "baustein": "Firnhang"
+   },
+   "grund": "Die Firnschneide liegt mitten in der Wand, sonst springt die Linie auf den Südwestgrat"
+  },
+  {
+   "route": "MM_NEU_MOUNT_ASPIRING_QUITE_DIRECT",
+   "abschnitt": "Gerade zur Firnschneide",
+   "setze": {
+    "baustein": "Eiswand"
+   },
+   "grund": "Die Firnschneide liegt mitten in der Wand, sonst springt die Linie auf den Südwestgrat"
+  }
+ ],
+ "hoehen_name": "LiDAR 1 m (LINZ, Neuseeland), südlich des Bonar Gletschers Copernicus DEM GLO-30 (30 m), gerechnet auf 5 m"
+}
