@@ -1,0 +1,383 @@
+{
+ "ziel": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_KIRKPATRICK",
+ "name": "Mount Kirkpatrick",
+ "hoehe": 4528,
+ "lat": -84.33333,
+ "lon": 166.41667,
+ "offen": "",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Sandstein und Tuff (Hanson-Formation) mit Dolerit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kirkpatrick"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Kirkpatrick",
+   "lat": -84.32765,
+   "lon": 166.44954,
+   "z": 4528,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kirkpatrick"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_KIRKPATRICK_BEARDMORE_GLACIER_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung durch Wissenschaftler (Weg nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": "Wissenschaftler der Grabungssaison (Namen nicht genannt)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199914100",
+    "https://en.wikipedia.org/wiki/Mount_Kirkpatrick"
+   ],
+   "gesucht": [
+    "Mount Kirkpatrick Queen Alexandra Range first ascent climbed mountaineers 1991 summit",
+    "Mount Kirkpatrick 1991 ascent geologists Hammer dinosaur expedition climbed summit mountaineer OR Gildea Transantarctic",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 Kirkpatrick climbed by scientists 1991",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kirkpatrick keine Besteigungsgeschichte"
+   ],
+   "offen": "Belegt ist nur, dass Wissenschaftler 1991 oben waren. Die Spieldaten nennen 1955 und einen Weg vom Beardmore-Gletscher mit erfundenen Namen, das ist falsch.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_KIRKPATRICK_NORDOSTHAENGE",
+   "name": "Nordosthänge vom Grindley Plateau (Vorschlag)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Firnflächen nordöstlich des Gipfels",
+     "lat": -84.31,
+     "lon": 166.75,
+     "z": 3896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Hang",
+     "lat": -84.317,
+     "lon": 166.6,
+     "z": 3929,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": -84.323,
+     "lon": 166.5,
+     "z": 4196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kirkpatrick",
+     "lat": -84.32765,
+     "lon": 166.44954,
+     "z": 4528,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Firnfläche",
+     "von_z": 3896,
+     "bis_z": 3929,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    },
+    {
+     "name": "Ansteigender Hang",
+     "von_z": 3929,
+     "bis_z": 4196,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    },
+    {
+     "name": "Felsiger Gipfelaufbau",
+     "von_z": 4196,
+     "bis_z": 4528,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199914100",
+    "https://en.wikipedia.org/wiki/Mount_Kirkpatrick"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kirkpatrick generally ice-free, Grindley Plateau"
+   ],
+   "offen": "Weg nur aus dem Höhenmodell geschätzt, keine Quelle beschreibt ihn."
+  },
+  {
+   "id": "MM_NEU_KIRKPATRICK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordosthänge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Firnflächen nordöstlich des Gipfels",
+     "lat": -84.31,
+     "lon": 166.75,
+     "z": 3896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Hang",
+     "lat": -84.317,
+     "lon": 166.6,
+     "z": 3929,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": -84.323,
+     "lon": 166.5,
+     "z": 4196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kirkpatrick",
+     "lat": -84.32765,
+     "lon": 166.44954,
+     "z": 4528,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Firnfläche",
+     "von_z": 3896,
+     "bis_z": 3929,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    },
+    {
+     "name": "Ansteigender Hang",
+     "von_z": 3929,
+     "bis_z": 4196,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    },
+    {
+     "name": "Felsiger Gipfelaufbau",
+     "von_z": 4196,
+     "bis_z": 4528,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199914100",
+    "https://en.wikipedia.org/wiki/Mount_Kirkpatrick"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kirkpatrick generally ice-free, Grindley Plateau"
+   ],
+   "offen": "Weg nur aus dem Höhenmodell geschätzt, keine Quelle beschreibt ihn.",
+   "gleich_wie": "MM_NEU_KIRKPATRICK_NORDOSTHAENGE"
+  },
+  {
+   "id": "MM_NEU_KIRKPATRICK_ABSTIEG",
+   "name": "Üblicher Abstieg über die Nordosthänge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "normal",
+   "wegpunkte": [
+    {
+     "name": "Firnflächen nordöstlich des Gipfels",
+     "lat": -84.31,
+     "lon": 166.75,
+     "z": 3896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Hang",
+     "lat": -84.317,
+     "lon": 166.6,
+     "z": 3929,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelaufbaus",
+     "lat": -84.323,
+     "lon": 166.5,
+     "z": 4196,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Kirkpatrick",
+     "lat": -84.32765,
+     "lon": 166.44954,
+     "z": 4528,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Firnfläche",
+     "von_z": 3896,
+     "bis_z": 3929,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": 30,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    },
+    {
+     "name": "Ansteigender Hang",
+     "von_z": 3929,
+     "bis_z": 4196,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    },
+    {
+     "name": "Felsiger Gipfelaufbau",
+     "von_z": 4196,
+     "bis_z": 4528,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199914100"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199914100",
+    "https://en.wikipedia.org/wiki/Mount_Kirkpatrick"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kirkpatrick generally ice-free, Grindley Plateau"
+   ],
+   "offen": "Weg nur aus dem Höhenmodell geschätzt, keine Quelle beschreibt ihn.",
+   "gleich_wie": "MM_NEU_KIRKPATRICK_NORDOSTHAENGE"
+  }
+ ]
+}

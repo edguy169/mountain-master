@@ -1,0 +1,573 @@
+{
+ "ziel": "OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_LISTER",
+ "name": "Mount Lister",
+ "hoehe": 4025,
+ "lat": -78.06667,
+ "lon": 162.68333,
+ "offen": "",
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "flach geschichteter Sandstein mit Dolerit-Lagen",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/12198514300/Mountaineering-in-Antarctica"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Lister",
+   "lat": -78.06045,
+   "lon": 162.68725,
+   "z": 4025,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Lister"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_LISTER_FIRST_ASCENT_RIDGE_ROUTE",
+   "name": "Erstbesteigung (Weg nicht genannt)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Bernie Gunn, Jim Wilson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": null,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ%201963%20323-324%20Hardie%20New%20Zealand%20Notes.pdf",
+    "https://publications.americanalpineclub.org/articles/12199914100"
+   ],
+   "gesucht": [
+    "Mount Lister Royal Society Range first ascent 1962 New Zealand route ascents American Alpine Journal",
+    "Gunn Mount Lister first ascent 1962 geologist route Gildea Royal Society Range climbs Lister ridge repeat ascent",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ%201963%20323-324%20Hardie%20New%20Zealand%20Notes.pdf first ascent Lister Gunn",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199914100 New Zealanders December 1962"
+   ],
+   "offen": "Dezember 1962, langer Anmarsch von einem Geologenzelt. Welcher Grat oder welche Wand, steht nicht da. Die Spieldaten nennen 1966, richtig ist 1962.",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_LISTER_NORDWESTGRAT",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat über Chaplains Tableland",
+     "lat": -78.03,
+     "lon": 162.62,
+     "z": 3176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gratteil",
+     "lat": -78.042,
+     "lon": 162.65,
+     "z": 3263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gipfelaufschwung",
+     "lat": -78.052,
+     "lon": 162.67,
+     "z": 3683,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lister",
+     "lat": -78.06045,
+     "lon": 162.68725,
+     "z": 4025,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat",
+     "von_z": 3176,
+     "bis_z": 3263,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    },
+    {
+     "name": "Ansteigender Grat",
+     "von_z": 3263,
+     "bis_z": 3683,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 3683,
+     "bis_z": 4025,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://adam.antarcticanz.govt.nz/nodes/view/14578",
+    "https://en.wikipedia.org/wiki/Mount_Lister"
+   ],
+   "gesucht": [
+    "\"Mount Lister\" Antarctica climbed 1980s 1990s New Zealand mountaineers ascent north ridge OR northwest ridge Royal Society Range",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lister ridges and features"
+   ],
+   "offen": "Belegt ist nur ein Foto von Leuten auf dem Nordwestgrat aus der Saison 1970/71. Ob sie den Gipfel erreichten, steht nicht da. Linie und Grad geschätzt."
+  },
+  {
+   "id": "MM_NEU_LISTER_CRAW_RIDGE",
+   "name": "Craw Ridge von Nordosten (bis etwa 3700 m)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1981,
+   "erstbegeher": "D. Craw und Geologen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Craw Ridge",
+     "lat": -78.032,
+     "lon": 162.8,
+     "z": 2239,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Rücken",
+     "lat": -78.04,
+     "lon": 162.77,
+     "z": 2329,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Aufschwung",
+     "lat": -78.047,
+     "lon": 162.745,
+     "z": 2955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt auf etwa 3700 m",
+     "lat": -78.0525,
+     "lon": 162.718,
+     "z": 3700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rücken",
+     "von_z": 2239,
+     "bis_z": 2329,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Lister"
+    },
+    {
+     "name": "Felsiger Aufschwung",
+     "von_z": 2329,
+     "bis_z": 2955,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": 30,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Lister"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2955,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Lister"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Lister"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lister Craw 3700 m"
+   ],
+   "offen": "Versuch oder Geländearbeit, nicht bis zum Gipfel. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_LISTER_SUEDOSTGRAT",
+   "name": "Südostgrat (Versuch der Italiener)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1974,
+   "erstbegeher": "Clemente, Piussi, Monteath",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": null,
+   "grad_uiaa": 3,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -78.095,
+     "lon": 162.8,
+     "z": 2349,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": -78.09,
+     "lon": 162.777,
+     "z": 3036,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt",
+     "lat": -78.085,
+     "lon": 162.755,
+     "z": 3291,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer unterer Grat",
+     "von_z": 2349,
+     "bis_z": 3036,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+    },
+    {
+     "name": "Grat mit Aufschwüngen",
+     "von_z": 3036,
+     "bis_z": 3291,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1975_files/AJ%201975%20271%20Brooke%20Polar.pdf SE ridge attempt"
+   ],
+   "offen": "Versuch, nach zwei Tagen abgebrochen, noch mehrere hundert Meter Grat fehlten. Jahr ungefähr, Umkehrpunkt und Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_LISTER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat über Chaplains Tableland",
+     "lat": -78.03,
+     "lon": 162.62,
+     "z": 3176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gratteil",
+     "lat": -78.042,
+     "lon": 162.65,
+     "z": 3263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gipfelaufschwung",
+     "lat": -78.052,
+     "lon": 162.67,
+     "z": 3683,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lister",
+     "lat": -78.06045,
+     "lon": 162.68725,
+     "z": 4025,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat",
+     "von_z": 3176,
+     "bis_z": 3263,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    },
+    {
+     "name": "Ansteigender Grat",
+     "von_z": 3263,
+     "bis_z": 3683,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 3683,
+     "bis_z": 4025,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://adam.antarcticanz.govt.nz/nodes/view/14578",
+    "https://en.wikipedia.org/wiki/Mount_Lister"
+   ],
+   "gesucht": [
+    "\"Mount Lister\" Antarctica climbed 1980s 1990s New Zealand mountaineers ascent north ridge OR northwest ridge Royal Society Range",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lister ridges and features"
+   ],
+   "offen": "Belegt ist nur ein Foto von Leuten auf dem Nordwestgrat aus der Saison 1970/71. Ob sie den Gipfel erreichten, steht nicht da. Linie und Grad geschätzt.",
+   "gleich_wie": "MM_NEU_LISTER_NORDWESTGRAT"
+  },
+  {
+   "id": "MM_NEU_LISTER_ABSTIEG",
+   "name": "Üblicher Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "nicht genannt",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat über Chaplains Tableland",
+     "lat": -78.03,
+     "lon": 162.62,
+     "z": 3176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Gratteil",
+     "lat": -78.042,
+     "lon": 162.65,
+     "z": 3263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Gipfelaufschwung",
+     "lat": -78.052,
+     "lon": 162.67,
+     "z": 3683,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Lister",
+     "lat": -78.06045,
+     "lon": 162.68725,
+     "z": 4025,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Grat",
+     "von_z": 3176,
+     "bis_z": 3263,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    },
+    {
+     "name": "Ansteigender Grat",
+     "von_z": 3263,
+     "bis_z": 3683,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "sturz",
+     "alle_tage": 30,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 3683,
+     "bis_z": 4025,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://adam.antarcticanz.govt.nz/nodes/view/14578"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://adam.antarcticanz.govt.nz/nodes/view/14578",
+    "https://en.wikipedia.org/wiki/Mount_Lister"
+   ],
+   "gesucht": [
+    "\"Mount Lister\" Antarctica climbed 1980s 1990s New Zealand mountaineers ascent north ridge OR northwest ridge Royal Society Range",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Lister ridges and features"
+   ],
+   "offen": "Belegt ist nur ein Foto von Leuten auf dem Nordwestgrat aus der Saison 1970/71. Ob sie den Gipfel erreichten, steht nicht da. Linie und Grad geschätzt.",
+   "gleich_wie": "MM_NEU_LISTER_NORDWESTGRAT"
+  }
+ ]
+}

@@ -1020,11 +1020,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 293.1 Queen Alexandra Range, Mount Kirkpatrick (1 Ziele, 1 Einträge)
 
-- [ ] Mount Kirkpatrick (4528 m), 1, `recherche/massiv_239/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_KIRKPATRICK.json`
+- [x] Mount Kirkpatrick (4528 m), 1, `recherche/massiv_239/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_KIRKPATRICK.json`
 
 ### Stück 301.1 Royal Society Range (1 Ziele, 1 Einträge)
 
-- [ ] Mount Lister (4025 m), 1, `recherche/massiv_246/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_LISTER.json`
+- [x] Mount Lister (4025 m), 1, `recherche/massiv_246/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_LISTER.json`
 
 ### Stück 274.1 Ross Island, Mount Erebus (1 Ziele, 2 Einträge)
 
@@ -1032,7 +1032,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 294.1 Queen Alexandra Range, Mount Elizabeth (1 Ziele, 1 Einträge)
 
-- [ ] Mount Elizabeth (4480 m), 1, `recherche/massiv_239/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_ELIZABETH.json`
+- [x] Mount Elizabeth (4480 m), 1, `recherche/massiv_239/OBJ_ANTARCTICA_TRANSANTARCTIC_MOUNTAINS_MOUNT_ELIZABETH.json`
 
 ### Stück 275.1 Ross Island, Mount Terror (1 Ziele, 1 Einträge)
 
