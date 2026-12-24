@@ -52,3 +52,6 @@ Aufruf jetzt `sh verfahren/landschaft/khumbu/bau.sh NN`, der Everest ist die 1. 
 | bau.py | Steinschlag hoch aus der Recherche nur bei brüchigem Fels, in Rinnen oder wenn die Beschreibung ihn nennt | Nachtrag vom 24.12.2026 | allgemein |
 | seiten.py (neu) | Himmelsrichtung im Namen gegen die gebaute Linie | Nachtrag vom 24.12.2026 | allgemein |
 | gipfellage.py, gipfelliste.py, grenzbild.py, lage.py, routenbericht.py, fotos.py, bilder.py, offen.py, stand.py, veroeffentlichen.py (neu) | Prüfen, Bilder, Bericht, Veröffentlichen | | allgemein |
+| index_eintrag.py (neu) | Eintrag in `index.json` des Kartenprojekts auf den Stand der anderen gesetzt, auch nach einem Konflikt beim Hochladen | mehrere Chats laden gleichzeitig hoch | allgemein |
+
+Ablauf für eine neue Karte: `anlegen.py`, `laden.py NN z eis`, `grenzbild.py` (Grenze ansehen, `grenze_dazu` und `grenze_aussen` aus `gipfelliste.py`), dann `laden.py`, `hoehen_putzen.py`, `gipfellage.py` (Gipfel gegen OpenStreetMap), `lage.py NN bild` (Wegpunkte ansehen, mit `k.py` setzen), `hoehen_putzen.py NN nurform`, `bau.sh NN gefahren`, `seiten.py`, `routenbericht.py`, `lage.py NN bild still fertig`, `bilder.py`, `offen.py`, `veroeffentlichen.py`, `stand.py`. Nach geänderten Wegpunkten genügt `stueck.py NN routen` und `bau.sh NN zusammen`, das Rechnen der Routen dauert nur Sekunden.
