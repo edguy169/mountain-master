@@ -77,7 +77,7 @@
    "grad_original": "II, Firn bis 40 Grad",
    "grad_uiaa": "II",
    "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
@@ -86,17 +86,17 @@
      "lat": 46.8205,
      "lon": 10.8257,
      "z": 2413,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Hintereisferners",
+     "lat": 46.812,
+     "lon": 10.795,
+     "z": 2600,
      "genau": "geschätzt"
     },
     {
-     "name": "Hintereisferner unten",
-     "lat": 46.807,
-     "lon": 10.785,
-     "z": 2700,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Hintereisferner oben",
+     "name": "Oberer Hintereisferner",
      "lat": 46.797,
      "lon": 10.75,
      "z": 3100,
@@ -106,14 +106,28 @@
      "name": "Hintereisjoch",
      "lat": 46.791,
      "lon": 10.728,
-     "z": 3460,
+     "z": 3469,
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgipfel über dem Matscher Wandl",
-     "lat": 46.794,
-     "lon": 10.7268,
-     "z": 3650,
+     "name": "Fuß des Matscher Wandls",
+     "lat": 46.7918,
+     "lon": 10.7272,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrücken",
+     "lat": 46.7935,
+     "lon": 10.7266,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.7956,
+     "lon": 10.7265,
+     "z": 3724,
      "genau": "geschätzt"
     },
     {
@@ -121,102 +135,136 @@
      "lat": 46.79642,
      "lon": 10.72633,
      "z": 3738,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Steig zum Gletscher",
      "von_z": 2413,
-     "bis_z": 2700,
+     "bis_z": 2600,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get"
     },
     {
-     "name": "Langer Gletscher",
-     "von_z": 2700,
+     "name": "Langer flacher Gletscher",
+     "von_z": 2600,
      "bis_z": 3100,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 15,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     },
     {
-     "name": "Steiler zum Joch",
+     "name": "Steiler Gletscher zum Joch",
      "von_z": 3100,
-     "bis_z": 3460,
+     "bis_z": 3469,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get"
+    },
+    {
+     "name": "Gletscherfeld nach Norden",
+     "von_z": 3469,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     },
     {
      "name": "Matscher Wandl",
-     "von_z": 3460,
-     "bis_z": 3650,
+     "von_z": 3500,
+     "bis_z": 3600,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get",
+     "laenge_m": 100
     },
     {
-     "name": "Ausgesetzter Gipfelgrat",
-     "von_z": 3650,
+     "name": "Breiter Rücken zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
+    },
+    {
+     "name": "Ausgesetzter Felsgrat",
+     "von_z": 3724,
      "bis_z": 3738,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.tourentipp.com/portal/touren/787/pdf/get",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf",
     "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel",
-    "https://www.outdooractive.com/de/route/bergsteigen/oetztal/weisskugel-vom-hochjoch-hospiz-ueber-den-hintereisferner/803542322/",
-    "https://www.tourentipp.com/portal/touren/787/pdf/get"
+    "https://www.outdooractive.com/de/route/bergsteigen/oetztal/weisskugel-vom-hochjoch-hospiz-ueber-den-hintereisferner/803542322/"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Lage der Punkte teils geschätzt",
    "gesucht": [
-    "Weißkugel Erstbesteigung 1861 Hintereisferner Normalweg Nordgrat Nordwand Erstbegehung Matscher Seite Anstiege",
-    "Weißkugel Nordwand OR Ostwand Erstbegehung Eiswand Ötztaler Alpen Nordgrat erstmals begangen",
-    "Weißkugel Normalweg Hintereisferner Hintereisjoch Matscher Wandl Schöne Aussicht Hütte Gipfelgrat Schwierigkeit"
+    "Weißkugel Hintereisferner Hintereisjoch Matscher Wandl Gipfelgrat Hochjoch-Hospiz Beschreibung Höhen",
+    "Weisskugel normal route Hintereisferner Hintereisjoch summit ridge description",
+    "Palla Bianca via normale ghiacciaio Hintereisferner Hintereisjoch cresta finale Muro di Mazia"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -233,7 +281,7 @@
    "grad_original": "II, Firn bis 40 Grad",
    "grad_uiaa": "II",
    "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
@@ -242,17 +290,17 @@
      "lat": 46.8205,
      "lon": 10.8257,
      "z": 2413,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Hintereisferners",
+     "lat": 46.812,
+     "lon": 10.795,
+     "z": 2600,
      "genau": "geschätzt"
     },
     {
-     "name": "Hintereisferner unten",
-     "lat": 46.807,
-     "lon": 10.785,
-     "z": 2700,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Hintereisferner oben",
+     "name": "Oberer Hintereisferner",
      "lat": 46.797,
      "lon": 10.75,
      "z": 3100,
@@ -262,14 +310,28 @@
      "name": "Hintereisjoch",
      "lat": 46.791,
      "lon": 10.728,
-     "z": 3460,
+     "z": 3469,
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgipfel über dem Matscher Wandl",
-     "lat": 46.794,
-     "lon": 10.7268,
-     "z": 3650,
+     "name": "Fuß des Matscher Wandls",
+     "lat": 46.7918,
+     "lon": 10.7272,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrücken",
+     "lat": 46.7935,
+     "lon": 10.7266,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.7956,
+     "lon": 10.7265,
+     "z": 3724,
      "genau": "geschätzt"
     },
     {
@@ -277,104 +339,140 @@
      "lat": 46.79642,
      "lon": 10.72633,
      "z": 3738,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Steig zum Gletscher",
      "von_z": 2413,
-     "bis_z": 2700,
+     "bis_z": 2600,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get"
     },
     {
-     "name": "Langer Gletscher",
-     "von_z": 2700,
+     "name": "Langer flacher Gletscher",
+     "von_z": 2600,
      "bis_z": 3100,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 15,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     },
     {
-     "name": "Steiler zum Joch",
+     "name": "Steiler Gletscher zum Joch",
      "von_z": 3100,
-     "bis_z": 3460,
+     "bis_z": 3469,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get"
+    },
+    {
+     "name": "Gletscherfeld nach Norden",
+     "von_z": 3469,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     },
     {
      "name": "Matscher Wandl",
-     "von_z": 3460,
-     "bis_z": 3650,
+     "von_z": 3500,
+     "bis_z": 3600,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get",
+     "laenge_m": 100
     },
     {
-     "name": "Ausgesetzter Gipfelgrat",
-     "von_z": 3650,
+     "name": "Breiter Rücken zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
+    },
+    {
+     "name": "Ausgesetzter Felsgrat",
+     "von_z": 3724,
      "bis_z": 3738,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel",
-    "https://www.outdooractive.com/de/route/bergsteigen/oetztal/weisskugel-vom-hochjoch-hospiz-ueber-den-hintereisferner/803542322/"
+    "https://www.outdooractive.com/de/route/bergsteigen/oetztal/weisskugel-vom-hochjoch-hospiz-ueber-den-hintereisferner/803542322/",
+    "https://www.tourentipp.com/portal/touren/787/pdf/get",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
    "gesucht": [
-    "Weißkugel Erstbesteigung 1861 Hintereisferner Normalweg Nordgrat Nordwand Erstbegehung Matscher Seite Anstiege",
-    "Weißkugel Nordwand OR Ostwand Erstbegehung Eiswand Ötztaler Alpen Nordgrat erstmals begangen",
-    "Weißkugel Normalweg Hintereisferner Hintereisjoch Matscher Wandl Schöne Aussicht Hütte Gipfelgrat Schwierigkeit"
+    "Weißkugel Hintereisferner Hintereisjoch Matscher Wandl Gipfelgrat Hochjoch-Hospiz Beschreibung Höhen",
+    "Weisskugel normal route Hintereisferner Hintereisjoch summit ridge description",
+    "Palla Bianca via normale ghiacciaio Hintereisferner Hintereisjoch cresta finale Muro di Mazia"
    ],
    "vor_1963": true,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WEIKUGEL_HINTEREISFERNER_NORMAL_ROUTE"
   },
   {
    "id": "MM_NEU_WEISSKUGEL_ABSTIEG",
@@ -388,7 +486,7 @@
    "grad_original": "II, Firn bis 40 Grad",
    "grad_uiaa": "II",
    "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
@@ -397,17 +495,17 @@
      "lat": 46.8205,
      "lon": 10.8257,
      "z": 2413,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Hintereisferners",
+     "lat": 46.812,
+     "lon": 10.795,
+     "z": 2600,
      "genau": "geschätzt"
     },
     {
-     "name": "Hintereisferner unten",
-     "lat": 46.807,
-     "lon": 10.785,
-     "z": 2700,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Hintereisferner oben",
+     "name": "Oberer Hintereisferner",
      "lat": 46.797,
      "lon": 10.75,
      "z": 3100,
@@ -417,14 +515,28 @@
      "name": "Hintereisjoch",
      "lat": 46.791,
      "lon": 10.728,
-     "z": 3460,
+     "z": 3469,
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgipfel über dem Matscher Wandl",
-     "lat": 46.794,
-     "lon": 10.7268,
-     "z": 3650,
+     "name": "Fuß des Matscher Wandls",
+     "lat": 46.7918,
+     "lon": 10.7272,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südrücken",
+     "lat": 46.7935,
+     "lon": 10.7266,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.7956,
+     "lon": 10.7265,
+     "z": 3724,
      "genau": "geschätzt"
     },
     {
@@ -432,101 +544,137 @@
      "lat": 46.79642,
      "lon": 10.72633,
      "z": 3738,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Steig zum Gletscher",
      "von_z": 2413,
-     "bis_z": 2700,
+     "bis_z": 2600,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 20,
+     "steil_grad": 15,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get"
     },
     {
-     "name": "Langer Gletscher",
-     "von_z": 2700,
+     "name": "Langer flacher Gletscher",
+     "von_z": 2600,
      "bis_z": 3100,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 15,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     },
     {
-     "name": "Steiler zum Joch",
+     "name": "Steiler Gletscher zum Joch",
      "von_z": 3100,
-     "bis_z": 3460,
+     "bis_z": 3469,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get"
+    },
+    {
+     "name": "Gletscherfeld nach Norden",
+     "von_z": 3469,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     },
     {
      "name": "Matscher Wandl",
-     "von_z": 3460,
-     "bis_z": 3650,
+     "von_z": 3500,
+     "bis_z": 3600,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.tourentipp.com/portal/touren/787/pdf/get",
+     "laenge_m": 100
     },
     {
-     "name": "Ausgesetzter Gipfelgrat",
-     "von_z": 3650,
+     "name": "Breiter Rücken zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
+    },
+    {
+     "name": "Ausgesetzter Felsgrat",
+     "von_z": 3724,
      "bis_z": 3738,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://austria-forum.org/af/AustriaWiki/Wei%C3%9Fkugel"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://austria-forum.org/af/AustriaWiki/Wei%C3%9Fkugel",
-    "https://www.outdooractive.com/de/route/bergsteigen/oetztal/weisskugel-vom-hochjoch-hospiz-ueber-den-hintereisferner/803542322/"
+    "https://www.outdooractive.com/de/route/bergsteigen/oetztal/weisskugel-vom-hochjoch-hospiz-ueber-den-hintereisferner/803542322/",
+    "https://de.wikipedia.org/wiki/Wei%C3%9Fkugel",
+    "https://www.tourentipp.com/portal/touren/787/pdf/get",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/05WUo9RmKeQqZ6CMS3JlyQ/weisskugel.pdf"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Weißkugel Erstbesteigung 1861 Hintereisferner Normalweg Nordgrat Nordwand Erstbegehung Matscher Seite Anstiege",
-    "Weißkugel Nordwand OR Ostwand Erstbegehung Eiswand Ötztaler Alpen Nordgrat erstmals begangen",
-    "Weißkugel Normalweg Hintereisferner Hintereisjoch Matscher Wandl Schöne Aussicht Hütte Gipfelgrat Schwierigkeit"
+    "Weißkugel Hintereisferner Hintereisjoch Matscher Wandl Gipfelgrat Hochjoch-Hospiz Beschreibung Höhen",
+    "Weisskugel normal route Hintereisferner Hintereisjoch summit ridge description",
+    "Palla Bianca via normale ghiacciaio Hintereisferner Hintereisjoch cresta finale Muro di Mazia"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_WEISSKUGEL_LEICHTESTER_WEG"
@@ -543,7 +691,7 @@
    "grad_original": "Hochtour, II",
    "grad_uiaa": "II",
    "wert_fels": 2,
-   "wert_eis": 2,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "gletscher",
    "wegpunkte": [
@@ -552,27 +700,41 @@
      "lat": 46.7775,
      "lon": 10.704,
      "z": 2677,
+     "genau": "belegt"
+    },
+    {
+     "name": "Seelein über der Hütte",
+     "lat": 46.782,
+     "lon": 10.709,
+     "z": 3000,
      "genau": "geschätzt"
     },
     {
      "name": "Matscher Ferner",
-     "lat": 46.786,
-     "lon": 10.715,
-     "z": 3150,
+     "lat": 46.785,
+     "lon": 10.713,
+     "z": 2900,
      "genau": "geschätzt"
     },
     {
      "name": "Hintereisjoch",
      "lat": 46.791,
      "lon": 10.728,
-     "z": 3460,
+     "z": 3469,
      "genau": "geschätzt"
     },
     {
-     "name": "Vorgipfel über dem Matscher Wandl",
-     "lat": 46.794,
-     "lon": 10.7268,
-     "z": 3650,
+     "name": "Südrücken",
+     "lat": 46.7935,
+     "lon": 10.7266,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.7956,
+     "lon": 10.7265,
+     "z": 3724,
      "genau": "geschätzt"
     },
     {
@@ -580,18 +742,18 @@
      "lat": 46.79642,
      "lon": 10.72633,
      "z": 3738,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Steig zum Gletscher",
+     "name": "Steinmännchen hinauf zum Seelein",
      "von_z": 2677,
-     "bis_z": 3150,
+     "bis_z": 3000,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
@@ -601,16 +763,32 @@
      "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/vLH4u5ZlHlLAURFvhbQNTA/weisskugel-matscher-tal.pdf"
     },
     {
-     "name": "Gletscher",
-     "von_z": 3150,
-     "bis_z": 3460,
-     "baustein": "Flacher Gletscher",
+     "name": "Rund 100 Höhenmeter hinab zum Gletscher",
+     "von_z": 3000,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/vLH4u5ZlHlLAURFvhbQNTA/weisskugel-matscher-tal.pdf"
+    },
+    {
+     "name": "Meist in Gletschermitte unter den Quellspitzen",
+     "von_z": 2900,
+     "bis_z": 3469,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
@@ -618,28 +796,44 @@
     },
     {
      "name": "Matscher Wandl",
-     "von_z": 3460,
-     "bis_z": 3650,
+     "von_z": 3469,
+     "bis_z": 3600,
      "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/vLH4u5ZlHlLAURFvhbQNTA/weisskugel-matscher-tal.pdf"
     },
     {
-     "name": "Gipfelgrat",
-     "von_z": 3650,
+     "name": "Rücken zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3724,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/vLH4u5ZlHlLAURFvhbQNTA/weisskugel-matscher-tal.pdf"
+    },
+    {
+     "name": "Gipfelgrat mit leichten Kletterstellen",
+     "von_z": 3724,
      "bis_z": 3738,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -653,11 +847,9 @@
    "quellen": [
     "https://www.alpenverein-muenchen-oberland.de/uploads/images/vLH4u5ZlHlLAURFvhbQNTA/weisskugel-matscher-tal.pdf"
    ],
-   "offen": "Jahr nicht gefunden, nur eine Quelle. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Höhe und Lage des Seeleins geschätzt. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Weißkugel Erstbesteigung 1861 Hintereisferner Normalweg Nordgrat Nordwand Erstbegehung Matscher Seite Anstiege",
-    "Weißkugel Nordwand OR Ostwand Erstbegehung Eiswand Ötztaler Alpen Nordgrat erstmals begangen",
-    "Weißkugel Normalweg Hintereisferner Hintereisjoch Matscher Wandl Schöne Aussicht Hütte Gipfelgrat Schwierigkeit"
+    "Weißkugel Oberetteshütte Matscher Ferner Aufstieg Hintereisjoch Beschreibung"
    ],
    "vor_1963": true
   },
@@ -672,7 +864,7 @@
    "frei_bis_1962": true,
    "grad_original": "II, Eis bis 40 Grad",
    "grad_uiaa": "II",
-   "wert_fels": 3,
+   "wert_fels": 2,
    "wert_eis": 2,
    "mixed": null,
    "linie_art": "grat",
@@ -681,28 +873,42 @@
      "name": "Weißkugelhütte",
      "lat": 46.8135,
      "lon": 10.701,
-     "z": 2544,
+     "z": 2542,
      "genau": "geschätzt"
     },
     {
-     "name": "Langtauferer Ferner",
-     "lat": 46.808,
-     "lon": 10.72,
-     "z": 2950,
+     "name": "Moräne am Langtauferer Ferner",
+     "lat": 46.8095,
+     "lon": 10.715,
+     "z": 2800,
      "genau": "geschätzt"
     },
     {
-     "name": "Ansatz des Nordgrats",
-     "lat": 46.803,
-     "lon": 10.728,
-     "z": 3200,
+     "name": "Bergschrund unter dem Grat",
+     "lat": 46.804,
+     "lon": 10.7245,
+     "z": 3100,
      "genau": "geschätzt"
     },
     {
-     "name": "Nordgrat in der Mitte",
-     "lat": 46.7995,
-     "lon": 10.727,
-     "z": 3500,
+     "name": "Grat hinter dem ersten Turm",
+     "lat": 46.8022,
+     "lon": 10.7262,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Gratturm",
+     "lat": 46.8005,
+     "lon": 10.7265,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel im Norden",
+     "lat": 46.7975,
+     "lon": 10.7265,
+     "z": 3700,
      "genau": "geschätzt"
     },
     {
@@ -710,85 +916,118 @@
      "lat": 46.79642,
      "lon": 10.72633,
      "z": 3738,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg",
-     "von_z": 2544,
-     "bis_z": 2950,
+     "name": "Hinab über die Moräne zum Gletscher",
+     "von_z": 2542,
+     "bis_z": 2800,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://bergportal.com/weisskugel-nordgrad-3738m"
+     "quelle": "https://summitpost.org/north-ridge/156178"
     },
     {
-     "name": "Gletscherbruch",
-     "von_z": 2950,
-     "bis_z": 3200,
-     "baustein": "Gletscherbruch",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "name": "Früh den Gletscher queren",
+     "von_z": 2800,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://bergportal.com/weisskugel-nordgrad-3738m"
+     "quelle": "https://summitpost.org/north-ridge/156178"
     },
     {
-     "name": "Grat unten",
-     "von_z": 3200,
-     "bis_z": 3500,
+     "name": "Eiswand rund 40 Grad",
+     "von_z": 3100,
+     "bis_z": 3250,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/156178"
+    },
+    {
+     "name": "Leichter Grat, zweiten Turm rechts auf breitem Band umgehen",
+     "von_z": 3250,
+     "bis_z": 3350,
      "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 45,
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://bergportal.com/weisskugel-nordgrad-3738m"
+     "quelle": "https://summitpost.org/north-ridge/156178"
     },
     {
-     "name": "Steiler Grat oben",
-     "von_z": 3500,
-     "bis_z": 3738,
+     "name": "Steiler eleganter Firngrat",
+     "von_z": 3350,
+     "bis_z": 3700,
      "baustein": "Firngrat",
-     "fels": 2,
+     "fels": 0,
      "eis": 2,
      "steil_grad": 40,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://bergportal.com/weisskugel-nordgrad-3738m"
+     "quelle": "https://summitpost.org/north-ridge/156178"
+    },
+    {
+     "name": "Flacherer Grat zum höchsten Punkt",
+     "von_z": 3700,
+     "bis_z": 3738,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge/156178"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/north-ridge/156178",
     "https://bergportal.com/weisskugel-nordgrad-3738m",
     "https://www.hikr.org/tour/post155271.html"
    ],
-   "offen": "Jahr nicht gefunden. Punkte geschätzt",
+   "offen": "Jahr nicht gefunden. Höhen am Grat geschätzt",
    "gesucht": [
-    "Weißkugel Erstbesteigung 1861 Hintereisferner Normalweg Nordgrat Nordwand Erstbegehung Matscher Seite Anstiege",
-    "Weißkugel Nordwand OR Ostwand Erstbegehung Eiswand Ötztaler Alpen Nordgrat erstmals begangen",
-    "Weißkugel Normalweg Hintereisferner Hintereisjoch Matscher Wandl Schöne Aussicht Hütte Gipfelgrat Schwierigkeit"
+    "Weißkugel Nordgrat Weißkugelhütte Langtauferer Ferner Tourenbericht Kletterstellen Höhen",
+    "Palla Bianca cresta nord dal Rifugio Pio XI salita descrizione",
+    "Weisskugel north ridge from Weißkugelhütte climbing description"
    ],
    "vor_1963": true
   },
@@ -803,8 +1042,8 @@
    "frei_bis_1962": true,
    "grad_original": "Eis bis 55 Grad",
    "grad_uiaa": "III",
-   "wert_fels": 3,
-   "wert_eis": 4,
+   "wert_fels": 0,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -812,28 +1051,42 @@
      "name": "Weißkugelhütte",
      "lat": 46.8135,
      "lon": 10.701,
-     "z": 2544,
+     "z": 2542,
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg Nordwestwand",
-     "lat": 46.801,
+     "name": "Unter dem Gratturm",
+     "lat": 46.8035,
      "lon": 10.721,
-     "z": 3150,
+     "z": 3200,
      "genau": "geschätzt"
     },
     {
-     "name": "Großes Eisfeld",
-     "lat": 46.799,
-     "lon": 10.723,
+     "name": "Scharte am Gratturm",
+     "lat": 46.801,
+     "lon": 10.725,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund der Nordwestwand",
+     "lat": 46.7995,
+     "lon": 10.724,
      "z": 3400,
+     "genau": "belegt"
+    },
+    {
+     "name": "Felseck",
+     "lat": 46.798,
+     "lon": 10.7255,
+     "z": 3600,
      "genau": "geschätzt"
     },
     {
-     "name": "Felsriegel",
-     "lat": 46.7977,
-     "lon": 10.7245,
-     "z": 3600,
+     "name": "Austritt auf den Nordgrat",
+     "lat": 46.7973,
+     "lon": 10.7264,
+     "z": 3680,
      "genau": "geschätzt"
     },
     {
@@ -841,71 +1094,103 @@
      "lat": 46.79642,
      "lon": 10.72633,
      "z": 3738,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über den Langtauferer Ferner",
-     "von_z": 2544,
-     "bis_z": 3150,
+     "name": "Langtauferer Ferner auf dem Normalweg",
+     "von_z": 2542,
+     "bis_z": 3200,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
     },
     {
-     "name": "Eisfeld",
-     "von_z": 3150,
-     "bis_z": 3400,
-     "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
+     "name": "Hinauf in die Scharte",
+     "von_z": 3200,
+     "bis_z": 3420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
     },
     {
-     "name": "Obere Eiswand",
+     "name": "Ins Gletscherbecken unter die Wand",
+     "von_z": 3420,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
+    },
+    {
+     "name": "Großes Eisfeld rechts vom Felsriegel",
      "von_z": 3400,
      "bis_z": 3600,
      "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 4,
+     "fels": 0,
+     "eis": 2,
      "steil_grad": 55,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
+    },
+    {
+     "name": "Kleine Rinne zum Nordgrat",
+     "von_z": 3600,
+     "bis_z": 3680,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
     },
     {
-     "name": "Ausstieg",
-     "von_z": 3600,
+     "name": "Nordgrat zum höchsten Punkt",
+     "von_z": 3680,
      "bis_z": 3738,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
     }
@@ -914,11 +1199,9 @@
    "quellen": [
     "https://www.bergsteigen.com/touren/eisklettern/weisskugel-nordwand/"
    ],
-   "offen": "Jahr der ersten Durchsteigung nicht gefunden. Nur eine Quelle, Punkte geschätzt",
+   "offen": "Jahr der ersten Durchsteigung nicht gefunden. 1941 gab es eine Variante durch den Felsriegel. Das Gestein weiter oben soll heute sehr brüchig sein. Unterwegs geht es kurz runter",
    "gesucht": [
-    "Weißkugel Erstbesteigung 1861 Hintereisferner Normalweg Nordgrat Nordwand Erstbegehung Matscher Seite Anstiege",
-    "Weißkugel Nordwand OR Ostwand Erstbegehung Eiswand Ötztaler Alpen Nordgrat erstmals begangen",
-    "Weißkugel Normalweg Hintereisferner Hintereisjoch Matscher Wandl Schöne Aussicht Hütte Gipfelgrat Schwierigkeit"
+    "Weißkugel Nordwestwand Eiswand Einstieg Felsriegel Ausstieg Langtaufers"
    ],
    "vor_1963": true
   },
