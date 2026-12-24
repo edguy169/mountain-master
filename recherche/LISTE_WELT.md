@@ -308,8 +308,8 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 57.1 Central Cairngorms (2 Ziele, 8 Einträge)
 
-- [ ] Ben Macdui (1309 m), 4, `recherche/massiv_62/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI.json`
-- [ ] Cairn Gorm (1245 m), 4, `recherche/massiv_62/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM.json`
+- [x] Ben Macdui (1309 m), 4, `recherche/massiv_62/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI.json`
+- [x] Cairn Gorm (1245 m), 4, `recherche/massiv_62/OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM.json`
 
 ## Block M8 Europa 2 (Phase 2: 12 Stücke, 23 Ziele, 81 Einträge)
 

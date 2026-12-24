@@ -1,0 +1,936 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI",
+ "name": "Ben Macdui",
+ "hoehe": 1309,
+ "lat": 57.07037,
+ "lon": -3.6691,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Ben Macdui",
+   "lat": 57.07037,
+   "lon": -3.6691,
+   "z": 1309,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Ben_Macdui"
+  },
+  {
+   "art": "markant",
+   "name": "Ruine der Vermesserhütte (Sapper’s Bothy)",
+   "lat": 57.0696,
+   "lon": -3.6683,
+   "z": 1300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.walkhighlands.co.uk/cairngorms/ben-macdui.shtml"
+  },
+  {
+   "art": "huette",
+   "name": "Hutchison-Hütte",
+   "lat": 57.08063,
+   "lon": -3.6118,
+   "z": 717,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+  },
+  {
+   "art": "huette",
+   "name": "Corrour-Hütte",
+   "lat": 57.04198,
+   "lon": -3.68099,
+   "z": 562,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.walkhighlands.co.uk/munros/ben-macdui"
+  },
+  {
+   "art": "ort",
+   "name": "Derry Lodge",
+   "lat": 57.02172,
+   "lon": -3.58124,
+   "z": 429,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+  },
+  {
+   "art": "ort",
+   "name": "Linn of Dee",
+   "lat": 56.98984,
+   "lon": -3.54368,
+   "z": 381,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BEN_MACDUI_COIRE_CAS_MIADAN_CREAG_AN_LETH_CHOIN_ROUTE",
+   "name": "Coire Cas – Miadan Creag an Leth-choin Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trittsteine über den Allt Coire an t-Sneachda",
+     "lat": 57.12647,
+     "lon": -3.67821,
+     "z": 654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken Miadan Creag an Leth-choin",
+     "lat": 57.11105,
+     "lon": -3.68908,
+     "z": 933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke des Cairn Lochain über der Lairig Ghru",
+     "lat": 57.10378,
+     "lon": -3.69535,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lochan Buidhe",
+     "lat": 57.08962,
+     "lon": -3.67985,
+     "z": 1126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Macdui",
+     "lat": 57.07037,
+     "lon": -3.6691,
+     "z": 1309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über das Moor und die Bäche",
+     "von_z": 616,
+     "bis_z": 654,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Auf den breiten Rücken",
+     "von_z": 654,
+     "bis_z": 933,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Flaches Stück und Querung am Cairn Lochain",
+     "von_z": 933,
+     "bis_z": 1126,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Steinige Hochfläche und Gipfelhang",
+     "von_z": 1126,
+     "bis_z": 1309,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Macdui from Cairngorm ski car park via Miadan Creag an Leth-choin and Lochan Buidhe",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml (Ben Macdui über Miadan)",
+    "Ben Macdui first recorded ascent history Sapper's Bothy paths Glen Derry Lairig Ghru route first climbed"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml",
+    "https://www.gps-routes.co.uk/routes/home.nsf/routeslinkswalks/ben-macdui-walking-route"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Im Nebel oder Winter schwer zu finden. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_BEN_MACDUI_GLEN_DERRY_LOCH_ETCHACHAN_ROUTE",
+   "name": "Glen Derry – Loch Etchachan Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Linn of Dee",
+     "lat": 56.98984,
+     "lon": -3.54368,
+     "z": 381,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Derry Lodge",
+     "lat": 57.02172,
+     "lon": -3.58124,
+     "z": 429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfad im Glen Derry",
+     "lat": 57.04945,
+     "lon": -3.59066,
+     "z": 499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hutchison-Hütte in der Coire Etchachan",
+     "lat": 57.08063,
+     "lon": -3.6118,
+     "z": 717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch Etchachan",
+     "lat": 57.08306,
+     "lon": -3.6317,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der Coire Sputan Dearg",
+     "lat": 57.06662,
+     "lon": -3.65242,
+     "z": 1189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Macdui",
+     "lat": 57.07037,
+     "lon": -3.6691,
+     "z": 1309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg durch das Glen Lui",
+     "von_z": 381,
+     "bis_z": 429,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+    },
+    {
+     "name": "Talpfad durch alte Kiefern",
+     "von_z": 429,
+     "bis_z": 717,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+    },
+    {
+     "name": "Am Bach steil hinauf zum See",
+     "von_z": 717,
+     "bis_z": 930,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+    },
+    {
+     "name": "Blockfelder und Schneeflecken um den Creagan a’ Choire Etchachan",
+     "von_z": 930,
+     "bis_z": 1189,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+    },
+    {
+     "name": "Über die Hochfläche an der Hüttenruine vorbei",
+     "von_z": 1189,
+     "bis_z": 1309,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=88"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Macdui from Linn of Dee Glen Derry Loch Etchachan route",
+    "Seite geöffnet: https://www.ukhillwalking.com/logbook/r/?i=88 (Glen Derry und Loch Etchachan)",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/munros/ben-macdui (From Glen Derry)",
+    "Ben Macdui first recorded ascent history Sapper's Bothy paths Glen Derry Lairig Ghru route first climbed"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/r/?i=88",
+    "https://www.walkhighlands.co.uk/munros/ben-macdui",
+    "https://www.walkhighlands.co.uk/cairngorms/ben-macdui.shtml"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_BEN_MACDUI_LAIRIG_GHRU_WEST_APPROACH",
+   "name": "Lairig Ghru – West Approach",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg, steil und weglos in Teilen",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Corrour-Hütte",
+     "lat": 57.04198,
+     "lon": -3.68099,
+     "z": 562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nördlich des Clach nan Taillear",
+     "lat": 57.05711,
+     "lon": -3.69157,
+     "z": 632,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Übergang über den Allt Clach nan Taillear",
+     "lat": 57.06533,
+     "lon": -3.68205,
+     "z": 846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Blockhang",
+     "lat": 57.06634,
+     "lon": -3.67385,
+     "z": 1101,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Macdui",
+     "lat": 57.07037,
+     "lon": -3.6691,
+     "z": 1309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg durch die Lairig Ghru bis zum Abzweig",
+     "von_z": 562,
+     "bis_z": 632,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/munros/ben-macdui"
+    },
+    {
+     "name": "Schwacher Pfad am Tailor’s Burn steil hinauf",
+     "von_z": 632,
+     "bis_z": 846,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?f=1&t=81309"
+    },
+    {
+     "name": "Grober Blockhang",
+     "von_z": 846,
+     "bis_z": 1101,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/munros/ben-macdui"
+    },
+    {
+     "name": "Flacher werdend zum Gipfel",
+     "von_z": 1101,
+     "bis_z": 1309,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/munros/ben-macdui"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Macdui western ascent from Lairig Ghru via March Burn or Allt Clach nan Taillear route from Corrour bothy",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/munros/ben-macdui (From Corrour Bothy)",
+    "Ben Macdui first recorded ascent history Sapper's Bothy paths Glen Derry Lairig Ghru route first climbed"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/munros/ben-macdui",
+    "https://www.walkhighlands.co.uk/Forum/viewtopic.php?f=1&t=81309",
+    "https://www.ukhillwalking.com/forums/hill_talk/ben_macdui_from_braeriach-460831"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_BEN_MACDUI_DERRY_CAIRNGORM_TRAVERSE",
+   "name": "Derry Cairngorm Traverse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit Blockfeldern",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Derry Lodge",
+     "lat": 57.02172,
+     "lon": -3.58124,
+     "z": 429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carn Crom",
+     "lat": 57.04024,
+     "lon": -3.6084,
+     "z": 871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kuppe Derry Cairngorm",
+     "lat": 57.06252,
+     "lon": -3.62255,
+     "z": 1155,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel nördlich des Derry Cairngorm",
+     "lat": 57.07402,
+     "lon": -3.63625,
+     "z": 1015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg vom Loch Etchachan",
+     "lat": 57.08011,
+     "lon": -3.65137,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfad zur Hochfläche",
+     "lat": 57.07372,
+     "lon": -3.65934,
+     "z": 1170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Macdui",
+     "lat": 57.07037,
+     "lon": -3.6691,
+     "z": 1309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Durch die Felsstufen am Südostrücken auf den Carn Crom",
+     "von_z": 429,
+     "bis_z": 871,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://theboyhope.com/2006/april/cairngorms/route/"
+    },
+    {
+     "name": "Langer Rücken mit Blockfeld zum Derry Cairngorm",
+     "von_z": 871,
+     "bis_z": 1155,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/ben-macdui.shtml"
+    },
+    {
+     "name": "Abstieg nach Norden Richtung Loch Etchachan",
+     "von_z": 1155,
+     "bis_z": 1015,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://theboyhope.com/2006/april/cairngorms/route/"
+    },
+    {
+     "name": "Auf den Weg und nach Westen auf den Ben Macdui",
+     "von_z": 1015,
+     "bis_z": 1309,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://theboyhope.com/2006/april/cairngorms/route/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Derry Cairngorm traverse to Ben Macdui ridge walk Carn Crom route description from Derry Lodge",
+    "Seite geöffnet: http://theboyhope.com/2006/april/cairngorms/route/ (Derry Cairngorm und Ben MacDui)",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/cairngorms/ben-macdui.shtml (Rückweg über Derry Cairngorm)"
+   ],
+   "quellen": [
+    "http://theboyhope.com/2006/april/cairngorms/route/",
+    "https://www.walkhighlands.co.uk/cairngorms/ben-macdui.shtml",
+    "http://munromagic.com/RouteInfo.cfm/20"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie geht zwischendurch runter. Walkhighlands geht den Kamm in der Gegenrichtung. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (vom Cairngorm-Parkplatz über Miadan)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trittsteine über den Allt Coire an t-Sneachda",
+     "lat": 57.12647,
+     "lon": -3.67821,
+     "z": 654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken Miadan Creag an Leth-choin",
+     "lat": 57.11105,
+     "lon": -3.68908,
+     "z": 933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke des Cairn Lochain über der Lairig Ghru",
+     "lat": 57.10378,
+     "lon": -3.69535,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lochan Buidhe",
+     "lat": 57.08962,
+     "lon": -3.67985,
+     "z": 1126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Macdui",
+     "lat": 57.07037,
+     "lon": -3.6691,
+     "z": 1309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über das Moor und die Bäche",
+     "von_z": 616,
+     "bis_z": 654,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Auf den breiten Rücken",
+     "von_z": 654,
+     "bis_z": 933,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Flaches Stück und Querung am Cairn Lochain",
+     "von_z": 933,
+     "bis_z": 1126,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Steinige Hochfläche und Gipfelhang",
+     "von_z": 1126,
+     "bis_z": 1309,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Macdui from Cairngorm ski car park via Miadan Creag an Leth-choin and Lochan Buidhe",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml (Ben Macdui über Miadan)",
+    "Ben Macdui first recorded ascent history Sapper's Bothy paths Glen Derry Lairig Ghru route first climbed"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml",
+    "https://www.gps-routes.co.uk/routes/home.nsf/routeslinkswalks/ben-macdui-walking-route",
+    "https://sectionhiker.com/walking-scotland-lairig-ghru-by-martin-rye/"
+   ],
+   "offen": "Als Erstbesteiger des Berges gilt laut SectionHiker Reverend George Keith 1810, sein Weg ist nicht bekannt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "ROUTE_BEN_MACDUI_COIRE_CAS_MIADAN_CREAG_AN_LETH_CHOIN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI_ABSTIEG",
+   "name": "Abstieg (über Miadan zum Cairngorm-Parkplatz)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trittsteine über den Allt Coire an t-Sneachda",
+     "lat": 57.12647,
+     "lon": -3.67821,
+     "z": 654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken Miadan Creag an Leth-choin",
+     "lat": 57.11105,
+     "lon": -3.68908,
+     "z": 933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke des Cairn Lochain über der Lairig Ghru",
+     "lat": 57.10378,
+     "lon": -3.69535,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lochan Buidhe",
+     "lat": 57.08962,
+     "lon": -3.67985,
+     "z": 1126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Macdui",
+     "lat": 57.07037,
+     "lon": -3.6691,
+     "z": 1309,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über das Moor und die Bäche",
+     "von_z": 616,
+     "bis_z": 654,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Auf den breiten Rücken",
+     "von_z": 654,
+     "bis_z": 933,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Flaches Stück und Querung am Cairn Lochain",
+     "von_z": 933,
+     "bis_z": 1126,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    },
+    {
+     "name": "Steinige Hochfläche und Gipfelhang",
+     "von_z": 1126,
+     "bis_z": 1309,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Macdui from Cairngorm ski car park via Miadan Creag an Leth-choin and Lochan Buidhe",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml (Rückweg)"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml",
+    "https://www.gps-routes.co.uk/routes/home.nsf/routeslinkswalks/ben-macdui-walking-route"
+   ],
+   "offen": "Derselbe Weg wie der Anstieg, hier abwärts. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_MACDUI_LEICHTESTER_WEG"
+  }
+ ]
+}

@@ -1,0 +1,911 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM",
+ "name": "Cairn Gorm",
+ "hoehe": 1245,
+ "lat": 57.11671,
+ "lon": -3.64448,
+ "gestein": [
+  {
+   "was": "Fiacaill Ridge und Northern Corries",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1598"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cairn Gorm",
+   "lat": 57.11671,
+   "lon": -3.64448,
+   "z": 1245,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cairn_Gorm"
+  },
+  {
+   "art": "markant",
+   "name": "Ptarmigan-Station",
+   "lat": 57.12422,
+   "lon": -3.64507,
+   "z": 1089,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+  },
+  {
+   "art": "markant",
+   "name": "Steinmann Punkt 1141",
+   "lat": 57.11511,
+   "lon": -3.65458,
+   "z": 1141,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mudandroutes.com/summit/fiacaill-a-choire-chais/"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz Cairngorm Mountain",
+   "lat": 57.13375,
+   "lon": -3.67193,
+   "z": 616,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+  },
+  {
+   "art": "markant",
+   "name": "Cairn Lochan",
+   "lat": 57.10223,
+   "lon": -3.67712,
+   "z": 1215,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cairn_Gorm"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CAIRN_GORM_WINDY_RIDGE_SRON_AN_AONAICH",
+   "name": "Windy Ridge / Sròn an Aonaich",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sròn an Aonaich",
+     "lat": 57.1286,
+     "lon": -3.6585,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ptarmigan-Station",
+     "lat": 57.12422,
+     "lon": -3.64507,
+     "z": 1089,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cairn Gorm",
+     "lat": 57.11671,
+     "lon": -3.64448,
+     "z": 1245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steintreppen auf den Rücken",
+     "von_z": 616,
+     "bis_z": 740,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Windy Ridge an den Schneezäunen entlang",
+     "von_z": 740,
+     "bis_z": 1089,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Steinpflasterweg und Steinmänner zum Gipfel",
+     "von_z": 1089,
+     "bis_z": 1245,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Sròn an Aonaich Windy Ridge path Cairn Gorm route from Coire Cas car park history",
+    "Seite geöffnet: https://www.ukhillwalking.com/logbook/r/?i=1553 (Windy Ridge)",
+    "Cairn Gorm Fiacaill Ridge Fiacaill a' Choire Chais Sròn an Aonaich first ascent history earliest recorded"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/r/?i=1553",
+    "https://en.wikipedia.org/wiki/Cairn_Gorm",
+    "https://www.cairngormhills.co.uk/site/view/route2.php?id=6"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_CAIRN_GORM_FIACAILL_A_CHOIRE_CHAIS",
+   "name": "Fiacaill a’ Choire Chais",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Fiacaill a’ Choire Chais",
+     "lat": 57.12212,
+     "lon": -3.66811,
+     "z": 844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Rückens",
+     "lat": 57.11953,
+     "lon": -3.65973,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinmann Punkt 1141",
+     "lat": 57.11511,
+     "lon": -3.65458,
+     "z": 1141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cairn Gorm",
+     "lat": 57.11671,
+     "lon": -3.64448,
+     "z": 1245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Coire Cas auf den Rücken",
+     "von_z": 616,
+     "bis_z": 844,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Steingepflasterter Zickzackweg am Rücken",
+     "von_z": 844,
+     "bis_z": 1141,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Flacher Sattel und Weg zum Gipfel",
+     "von_z": 1141,
+     "bis_z": 1245,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Fiacaill a' Choire Chais ridge path to Cairn 1141 and Cairn Gorm route description winter",
+    "Seite geöffnet: https://www.ukhillwalking.com/logbook/r/?i=1553 (Fiacaill a’ Choire Chais)",
+    "Cairn Gorm Fiacaill Ridge Fiacaill a' Choire Chais Sròn an Aonaich first ascent history earliest recorded"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/r/?i=1553",
+    "https://www.stevenfallon.co.uk/cairngorm-and-ben-macdui.html",
+    "https://www.walkhighlands.co.uk/cairngorms/macdui-cairngorm.shtml"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM_ABSTIEG"
+  },
+  {
+   "id": "ROUTE_CAIRN_GORM_FIACAILL_COIRE_AN_T_SNEACHDA_RIDGE",
+   "name": "Fiacaill Coire an t-Sneachda Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 1/2 (Winter I/II)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig vom Hauptweg in die Coire an t-Sneachda",
+     "lat": 57.11703,
+     "lon": -3.66743,
+     "z": 857,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Kraxelei über Granitblöcke",
+     "lat": 57.10946,
+     "lon": -3.67178,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle, Ecke rechts der Kante",
+     "lat": 57.10694,
+     "lon": -3.67211,
+     "z": 1120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Plateaurand",
+     "lat": 57.10576,
+     "lon": -3.67153,
+     "z": 1176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Plateaurand",
+     "lat": 57.10474,
+     "lon": -3.66643,
+     "z": 1111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stob Coire an t-Sneachda",
+     "lat": 57.10606,
+     "lon": -3.65913,
+     "z": 1176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinmann Punkt 1141",
+     "lat": 57.11511,
+     "lon": -3.65458,
+     "z": 1141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cairn Gorm",
+     "lat": 57.11671,
+     "lon": -3.64448,
+     "z": 1245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderpfad ins Kar",
+     "von_z": 616,
+     "bis_z": 857,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1598"
+    },
+    {
+     "name": "Blockfelder bis zum Grat",
+     "von_z": 857,
+     "bis_z": 1100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/fiacaill-ridge.shtml"
+    },
+    {
+     "name": "Granitblöcke und Rinne auf dem Grat",
+     "von_z": 1100,
+     "bis_z": 1120,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1598"
+    },
+    {
+     "name": "Schlüsselstelle an der Ecke und letzte Stufen",
+     "von_z": 1120,
+     "bis_z": 1176,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1598"
+    },
+    {
+     "name": "Kurz hinab an den Kopf der Coire an t-Sneachda",
+     "von_z": 1176,
+     "bis_z": 1111,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1598"
+    },
+    {
+     "name": "Am Kliffrand über den Stob Coire an t-Sneachda zu Punkt 1141",
+     "von_z": 1111,
+     "bis_z": 1141,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1598"
+    },
+    {
+     "name": "Weg zum Gipfel",
+     "von_z": 1141,
+     "bis_z": 1245,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/fiacaill-ridge.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet: https://www.ukhillwalking.com/logbook/r/?i=1598 (Fiacaill Ridge)",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/cairngorms/fiacaill-ridge.shtml (Fiacaill Ridge)",
+    "Cairn Gorm Fiacaill Ridge Fiacaill a' Choire Chais Sròn an Aonaich first ascent history earliest recorded"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/r/?i=1598",
+    "https://www.walkhighlands.co.uk/cairngorms/fiacaill-ridge.shtml",
+    "https://en.wikipedia.org/wiki/Cairn_Gorm"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie geht zwischendurch runter. Die schweren Stellen kann man rechts umgehen. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_CAIRN_GORM_NORTHERN_CORRIES_CLIFF_TOP_TRAVERSE",
+   "name": "Northern Corries Cliff-Top Traverse",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trittsteine über den Allt Coire an t-Sneachda",
+     "lat": 57.12647,
+     "lon": -3.67821,
+     "z": 654,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken Miadan Creag an Leth-choin",
+     "lat": 57.11105,
+     "lon": -3.68908,
+     "z": 933,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cairn Lochan",
+     "lat": 57.10223,
+     "lon": -3.67712,
+     "z": 1215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke vor dem Stob Coire an t-Sneachda",
+     "lat": 57.10238,
+     "lon": -3.66557,
+     "z": 1111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stob Coire an t-Sneachda",
+     "lat": 57.10606,
+     "lon": -3.65913,
+     "z": 1176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cairn Gorm",
+     "lat": 57.11671,
+     "lon": -3.64448,
+     "z": 1245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad über das Moor und die Bäche",
+     "von_z": 616,
+     "bis_z": 654,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml"
+    },
+    {
+     "name": "Über den Miadan-Rücken",
+     "von_z": 654,
+     "bis_z": 933,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml"
+    },
+    {
+     "name": "Auf die Hochfläche und am Rand der Coire an Lochain zum Cairn Lochan",
+     "von_z": 933,
+     "bis_z": 1215,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml"
+    },
+    {
+     "name": "Abstieg in die Senke, der Goat Track wird gemieden",
+     "von_z": 1215,
+     "bis_z": 1111,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml"
+    },
+    {
+     "name": "Am Kliffrand auf den Stob Coire an t-Sneachda",
+     "von_z": 1111,
+     "bis_z": 1176,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml"
+    },
+    {
+     "name": "Steinige Hänge zum Gipfel",
+     "von_z": 1176,
+     "bis_z": 1245,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Northern Corries cliff top walk Cairn Lochan Stob Coire an t-Sneachda Goat Track cornice route Cairn Gorm",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml (Northern Corries)",
+    "Cairn Gorm Fiacaill Ridge Fiacaill a' Choire Chais Sròn an Aonaich first ascent history earliest recorded"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/cairngorms/cairngorm.shtml",
+    "https://www.thegreatoutdoorsmag.com/spot/cairn-gorm-route-guide/",
+    "https://en.wikipedia.org/wiki/Cairn_Gorm"
+   ],
+   "offen": "Erstbegehung und Jahr des Weges nicht gefunden. Die Linie geht zwischendurch runter. Bei Wechten am Kliffrand Abstand halten. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Windy Ridge)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sròn an Aonaich",
+     "lat": 57.1286,
+     "lon": -3.6585,
+     "z": 740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ptarmigan-Station",
+     "lat": 57.12422,
+     "lon": -3.64507,
+     "z": 1089,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cairn Gorm",
+     "lat": 57.11671,
+     "lon": -3.64448,
+     "z": 1245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steintreppen auf den Rücken",
+     "von_z": 616,
+     "bis_z": 740,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Windy Ridge an den Schneezäunen entlang",
+     "von_z": 740,
+     "bis_z": 1089,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Steinpflasterweg und Steinmänner zum Gipfel",
+     "von_z": 1089,
+     "bis_z": 1245,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Sròn an Aonaich Windy Ridge path Cairn Gorm route from Coire Cas car park history",
+    "Seite geöffnet: https://www.ukhillwalking.com/logbook/r/?i=1553 (Windy Ridge)"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/r/?i=1553",
+    "https://en.wikipedia.org/wiki/Cairn_Gorm",
+    "https://www.cairngormhills.co.uk/site/view/route2.php?id=6"
+   ],
+   "offen": "Erstbegehung unbekannt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "ROUTE_CAIRN_GORM_WINDY_RIDGE_SRON_AN_AONAICH"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_CAIRN_GORM_ABSTIEG",
+   "name": "Abstieg (Fiacaill a’ Choire Chais)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Cairngorm Mountain",
+     "lat": 57.13375,
+     "lon": -3.67193,
+     "z": 616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Teil der Fiacaill a’ Choire Chais",
+     "lat": 57.12212,
+     "lon": -3.66811,
+     "z": 844,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Rückens",
+     "lat": 57.11953,
+     "lon": -3.65973,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steinmann Punkt 1141",
+     "lat": 57.11511,
+     "lon": -3.65458,
+     "z": 1141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cairn Gorm",
+     "lat": 57.11671,
+     "lon": -3.64448,
+     "z": 1245,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Coire Cas auf den Rücken",
+     "von_z": 616,
+     "bis_z": 844,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Steingepflasterter Zickzackweg am Rücken",
+     "von_z": 844,
+     "bis_z": 1141,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    },
+    {
+     "name": "Flacher Sattel und Weg zum Gipfel",
+     "von_z": 1141,
+     "bis_z": 1245,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukhillwalking.com/logbook/r/?i=1553"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Fiacaill a' Choire Chais ridge path to Cairn 1141 and Cairn Gorm route description winter",
+    "Seite geöffnet: https://www.ukhillwalking.com/logbook/r/?i=1553 (Abstieg)"
+   ],
+   "quellen": [
+    "https://www.ukhillwalking.com/logbook/r/?i=1553",
+    "https://www.stevenfallon.co.uk/cairngorm-and-ben-macdui.html"
+   ],
+   "offen": "Derselbe Weg wie die Fiacaill a’ Choire Chais, hier abwärts. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "ROUTE_CAIRN_GORM_FIACAILL_A_CHOIRE_CHAIS"
+  }
+ ]
+}
