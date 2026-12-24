@@ -1,0 +1,1814 @@
+{
+ "ziel": "OBJ_ALPS_KARWENDEL_LALIDERER_SPITZE",
+ "name": "Lalidererspitze",
+ "hoehe": 2588,
+ "lat": 47.39068,
+ "lon": 11.50131,
+ "gestein": [
+  {
+   "was": "Nordwand (Gesteinsart nach allgemeinem Wissen, Brüchigkeit nach der Quelle)",
+   "gestein": "Wettersteinkalk",
+   "fest": "brüchig",
+   "quelle": "https://www.bergzeit.de/magazin/laliderer-nordwand-karwendel-magic-line-klettern/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Lalidererspitze",
+   "lat": 47.39068,
+   "lon": 11.50131,
+   "z": 2588,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=150742"
+  },
+  {
+   "art": "huette",
+   "name": "Karl-Schuster-Biwak (Lalidererbiwak)",
+   "lat": 47.3897,
+   "lon": 11.5016,
+   "z": 2495,
+   "genau": "geschätzt",
+   "baujahr": 1971,
+   "lager": 3,
+   "quelle": "https://www.alpenverein.at/lalidererspitzenbiwak/index.php",
+   "bemerkung": "Notbiwak mit sechs Plätzen"
+  },
+  {
+   "art": "huette",
+   "name": "Falkenhütte",
+   "lat": 47.3997,
+   "lon": 11.4989,
+   "z": 1848,
+   "genau": "geschätzt",
+   "baujahr": 1924,
+   "lager": null,
+   "quelle": "https://austria-forum.org/af/AustriaWiki/Falkenh%C3%BCtte"
+  },
+  {
+   "art": "scharte",
+   "name": "Gratscharte über der Spindlerschlucht",
+   "lat": 47.39126,
+   "lon": 11.4975,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+  }
+ ],
+ "bemerkung_orte": "Die Reihenfolge der Nordwandrouten von West nach Ost ist aus den Beschreibungen abgeleitet. Punkte geschätzt.",
+ "bemerkung_fehlend": "Dibona und Mayer 1911 sowie Schmid und Krebs 1929 führen auf die Lalidererwand, die nicht in der Liste steht. Erdenkäufer und Sigl, Im Reich des Zyklopen und In einem anderen Land fehlen, weil Verlauf oder Gipfel unklar sind.",
+ "routen": [
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_HERZOGKANTE_NORTH_EDGE",
+   "name": "Herzogkante (Nordkante)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1911,
+   "erstbegeher": "Otto Herzog mit Christian und Paula Herzog, 9. August 1911 (alpinwiki, bergsteigen.com)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5-, 850 m, 21 Seillängen (theCrag)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schneefeld unter der Nordkante",
+     "lat": 47.3941,
+     "lon": 11.4998,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstiegsband der Herzogkante",
+     "lat": 47.3937,
+     "lon": 11.4996,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung an der Kante",
+     "lat": 47.3932,
+     "lon": 11.4997,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Teil der Kante",
+     "lat": 47.3921,
+     "lon": 11.4999,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Luftige siebzehnte Länge",
+     "lat": 47.3914,
+     "lon": 11.5002,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung in die Nordwand",
+     "lat": 47.3909,
+     "lon": 11.5006,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schuttband und Einstiegslängen",
+     "von_z": 1950,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/herzogkante-lalidererspitze/"
+    },
+    {
+     "name": "Längen 1 bis 7, Verschneidung und Stufen bis 5-",
+     "von_z": 2000,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Längen 8 bis 13 an der Kante, 3 bis 4+",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Längen 14 bis 16, gegliederter Fels",
+     "von_z": 2300,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Ausgesetzte Kantenlänge 5-",
+     "von_z": 2420,
+     "bis_z": 2500,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Querung in die Nordwand und Ausstieg",
+     "von_z": 2500,
+     "bis_z": 2588,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/herzogkante-lalidererspitze/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/herzogkante-lalidererspitze/",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Grade je Länge nach theCrag, Gliederung an der Wand geschätzt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_RAMBOKAMIN_NORTHWEST_FLANK",
+   "name": "Rambokamin in der Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1911,
+   "erstbegeher": "Otto Herzog allein (alpinwiki)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "5- (Panico)",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in die Nordwestflanke",
+     "lat": 47.3941,
+     "lon": 11.4985,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Kamins",
+     "lat": 47.3932,
+     "lon": 11.4988,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Kamin",
+     "lat": 47.3918,
+     "lon": 11.4995,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke unter dem Gipfel",
+     "lat": 47.391,
+     "lon": 11.5005,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel der Nordwestflanke",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3372"
+    },
+    {
+     "name": "Rambokamin",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3372"
+    },
+    {
+     "name": "Flanke oberhalb des Kamins",
+     "von_z": 2350,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3372"
+    },
+    {
+     "name": "Schrofen zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2588,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3372"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3372",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458"
+   ],
+   "offen": "Verlauf nicht beschrieben, nur Nordwestflanke und Kamin. Abschnitte geschätzt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_NORTH_WALL_AUCKENTHALERSCHMIDHUBER",
+   "name": "Nordwand Auckenthaler und Schmidhuber",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "erstbegeher": "Matthias Auckenthaler und Hans Schmidhuber (alpinwiki). Erste Alleinbegehung Hermann Buhl 1956",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6, 900 m (theCrag)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Geröllfeld am Fuß der Nordwand",
+     "lat": 47.3947,
+     "lon": 11.5016,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Plattensockel",
+     "lat": 47.3941,
+     "lon": 11.5016,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Steilzone",
+     "lat": 47.3932,
+     "lon": 11.5015,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbe Wandzone",
+     "lat": 47.3921,
+     "lon": 11.5015,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinnen",
+     "lat": 47.3914,
+     "lon": 11.5014,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel über dem Geröllfeld",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6806"
+    },
+    {
+     "name": "Plattiger unterer Wandteil",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6806"
+    },
+    {
+     "name": "Steile Risse im Mittelteil",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6806"
+    },
+    {
+     "name": "Brüchige Wandstufen",
+     "von_z": 2300,
+     "bis_z": 2420,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6806"
+    },
+    {
+     "name": "Rinnen und Schrofen zum Gipfel",
+     "von_z": 2420,
+     "bis_z": 2588,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6806"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6806",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Verlauf in keiner gelesenen Quelle beschrieben, Abschnitte geschätzt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_DIRECT_NORTH_WALL_REBITSCH",
+   "name": "Gerade Nordwand Rebitsch und Spiegl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": "Mathias Rebitsch mit Sepp Spiegl (unterer Teil) und Kuno Rainer (oberer Teil), 1946. Erster ganzer Durchstieg Hermann Buhl und Gefährten (bergsteigen.com)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "7, 6+ obligatorisch, 750 m, 27 Seillängen (bergsteigen.com)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Band mit der Gedenktafel",
+     "lat": 47.3947,
+     "lon": 11.5008,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss zum ersten Turm",
+     "lat": 47.3941,
+     "lon": 11.5009,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der Schlucht",
+     "lat": 47.3933,
+     "lon": 11.5008,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung aus der Schlucht",
+     "lat": 47.3928,
+     "lon": 11.5006,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbbrauner Überhang über dem zweiten Turm",
+     "lat": 47.3921,
+     "lon": 11.5005,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe zur Herzogkante",
+     "lat": 47.3914,
+     "lon": 11.5002,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse und Verschneidungen bis unter den ersten Turm",
+     "von_z": 1800,
+     "bis_z": 1900,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    },
+    {
+     "name": "Riss zum ersten Turm",
+     "von_z": 1900,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    },
+    {
+     "name": "Kletterei am Schluchtrand",
+     "von_z": 1950,
+     "bis_z": 2100,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    },
+    {
+     "name": "Querung aus der Schlucht",
+     "von_z": 2100,
+     "bis_z": 2200,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    },
+    {
+     "name": "Zwei Längen über den gelbbraunen Überhang",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    },
+    {
+     "name": "Flacher werdende Rampe",
+     "von_z": 2300,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    },
+    {
+     "name": "Oberste Herzogkante zum Gipfel",
+     "von_z": 2420,
+     "bis_z": 2588,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/rebitschspiegl-gerade-nordwand/",
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Höhen der Zwischenpunkte geschätzt. Freie Begehung der ganzen Route vor 1963 nicht belegt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_NORDVERSCHNEIDUNG_REBITSCHLORENZ",
+   "name": "Nordverschneidung Rebitsch und Lorenz",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "Mathias Rebitsch und Franz Lorenz, 11. und 12. September 1947 (alpinwiki)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "7/7+ frei oder 6+ mit A0, Erstbegeher VI+ (Panico, alpinwiki)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Dibona-Rampe",
+     "lat": 47.3947,
+     "lon": 11.5036,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweites Band",
+     "lat": 47.3941,
+     "lon": 11.5034,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Riesenverschneidung",
+     "lat": 47.3934,
+     "lon": 11.5031,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter dem Pfeiler",
+     "lat": 47.3932,
+     "lon": 11.5029,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakhöhlen in der Verschneidung",
+     "lat": 47.3921,
+     "lon": 11.5028,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites Rinnensystem",
+     "lat": 47.3914,
+     "lon": 11.503,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat links des Gratvorsprungs",
+     "lat": 47.39085,
+     "lon": 11.5035,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe der Dibona-Führe zum zweiten Band",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905"
+    },
+    {
+     "name": "Untere Riesenverschneidung",
+     "von_z": 1950,
+     "bis_z": 2150,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905"
+    },
+    {
+     "name": "Überhängende Verschneidung mit Quergängen und Höhlen",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905"
+    },
+    {
+     "name": "Rippe über der Verschneidung",
+     "von_z": 2300,
+     "bis_z": 2420,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905"
+    },
+    {
+     "name": "Rinnensystem nach rechts zum Grat",
+     "von_z": 2420,
+     "bis_z": 2530,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905"
+    },
+    {
+     "name": "Gratstück westwärts zum Gipfel",
+     "von_z": 2530,
+     "bis_z": 2588,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6905",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Die Gratstrecke zum Gipfel ist ergänzt. Höhen geschätzt. 1947 mit technischer Hilfe, freie Begehung später",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_CHARLIE_CHAPLIN",
+   "name": "Charly Chaplin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Peter Brandstätter und Heinz Mariacher, 2. Juli 1977 (alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, frei geklettert, oben IV und III (alpinwiki)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Charly Chaplin",
+     "lat": 47.3947,
+     "lon": 11.5025,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig von der Nordverschneidung",
+     "lat": 47.3937,
+     "lon": 11.5025,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten zwischen den beiden Führen",
+     "lat": 47.3928,
+     "lon": 11.5022,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der oberen Schlucht",
+     "lat": 47.3918,
+     "lon": 11.5021,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linker Ausstieg aus der Schlucht",
+     "lat": 47.3909,
+     "lon": 11.5019,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Sockel mit der Nordverschneidung",
+     "von_z": 1800,
+     "bis_z": 2000,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6901"
+    },
+    {
+     "name": "Plattenquergänge im unteren Wandteil",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6901"
+    },
+    {
+     "name": "Steile Wandlängen bis zur Schlucht",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6901"
+    },
+    {
+     "name": "Markante Schlucht",
+     "von_z": 2350,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6901"
+    },
+    {
+     "name": "Ausstieg links aus der Schlucht",
+     "von_z": 2500,
+     "bis_z": 2588,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6901"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6901",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458"
+   ],
+   "offen": "Höhen geschätzt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_KLAUS_WERNER_GEDACHTNISWEG",
+   "name": "Klaus-Werner-Gedächtnis-Weg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1976,
+   "erstbegeher": "G. Ritter und G. Schweißhelm (theCrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7-, 1200 m, 38 Seillängen (theCrag)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Klaus-Werner-Weg",
+     "lat": 47.3947,
+     "lon": 11.5042,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Schlüsselzone",
+     "lat": 47.3941,
+     "lon": 11.504,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenpassage mit der schwersten Länge",
+     "lat": 47.3932,
+     "lon": 11.5036,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittleres Band des Gedächtniswegs",
+     "lat": 47.3921,
+     "lon": 11.503,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Stufen des Gedächtniswegs",
+     "lat": 47.3914,
+     "lon": 11.5022,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Längen 1 bis 7 mit einer 6+",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Längen 8 bis 11, 6+ und 5+",
+     "von_z": 1950,
+     "bis_z": 2100,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Länge 12 im Grad 7-",
+     "von_z": 2100,
+     "bis_z": 2150,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Längen 13 bis 22, Wechsel zwischen 3 und 6-",
+     "von_z": 2150,
+     "bis_z": 2300,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Längen 23 bis 32 im dritten und vierten Grad",
+     "von_z": 2300,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Schlusslängen zum Gipfel",
+     "von_z": 2420,
+     "bis_z": 2588,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/100036458",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=8084",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Lage an der Wand unbekannt, Punkte geschätzt. Grade je Länge nach theCrag",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LALIDERER_SPITZE_ALPTRAUM",
+   "name": "Alptraum",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Ger und Reinhard Pickl (alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7 A3 (theCrag)",
+   "grad_uiaa": "VII A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Alptraum",
+     "lat": 47.3947,
+     "lon": 11.5048,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Hakenreihe im Alptraum",
+     "lat": 47.3934,
+     "lon": 11.5045,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhangzone im Alptraum",
+     "lat": 47.3921,
+     "lon": 11.504,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegswand Alptraum",
+     "lat": 47.3911,
+     "lon": 11.503,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil frei",
+     "von_z": 1800,
+     "bis_z": 2050,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6922"
+    },
+    {
+     "name": "Technische Zone A3",
+     "von_z": 2050,
+     "bis_z": 2300,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 5,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6922"
+    },
+    {
+     "name": "Freie Längen über den Überhängen",
+     "von_z": 2300,
+     "bis_z": 2480,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6922"
+    },
+    {
+     "name": "Gipfelschrofen",
+     "von_z": 2480,
+     "bis_z": 2588,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6922"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=6922",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458"
+   ],
+   "offen": "Verlauf nicht beschrieben, alpinwiki führt die Route an der Lalidererwand. Die A3-Stellen als 8 eingetragen, weil ihr freier Grad unbekannt ist",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LALIDERER_SPITZE_MAGIC_LINE",
+   "name": "Magic Line",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Ralf Sussmann, Andreas Reichert, Martin Mißlbeck, Michael Warscher und Andreas Wunsch, 2011 und 2012 (bergzeit)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8+, 960 m, 26 Seillängen (theCrag), 800 m laut bergzeit",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Magic Line",
+     "lat": 47.3947,
+     "lon": 11.5011,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachkante in der zweiten Länge",
+     "lat": 47.3945,
+     "lon": 11.5011,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Elfte Seillänge der Magic Line",
+     "lat": 47.3933,
+     "lon": 11.5012,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brüchiger Pfeiler",
+     "lat": 47.3928,
+     "lon": 11.5012,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Magic Line",
+     "lat": 47.3909,
+     "lon": 11.5013,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Länge 8+ und 8er Dachkante",
+     "von_z": 1800,
+     "bis_z": 1850,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/laliderer-nordwand-karwendel-magic-line-klettern/"
+    },
+    {
+     "name": "Längen 3 bis 10, meist 6 bis 8+",
+     "von_z": 1850,
+     "bis_z": 2100,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Elfte Länge 8+ und Folgelängen",
+     "von_z": 2100,
+     "bis_z": 2200,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/100036458"
+    },
+    {
+     "name": "Brüchiger Pfeiler und Wandstufen 5 bis 7-",
+     "von_z": 2200,
+     "bis_z": 2350,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/laliderer-nordwand-karwendel-magic-line-klettern/"
+    },
+    {
+     "name": "Obere Längen mit der 8- vor dem Ausstieg",
+     "von_z": 2350,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/laliderer-nordwand-karwendel-magic-line-klettern/"
+    },
+    {
+     "name": "Schrofen vom Ausstieg zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2588,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergzeit.de/magazin/laliderer-nordwand-karwendel-magic-line-klettern/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergzeit.de/magazin/laliderer-nordwand-karwendel-magic-line-klettern/",
+    "https://www.thecrag.com/de/klettern/austria/area/100036458",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LALIDERER_SPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Süden aus dem Roßloch über das Biwak",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbesteiger nicht gefunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unschwierig für geübte Wanderer (tourentipp)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fahrraddepot am Hinteren Boden im Roßloch",
+     "lat": 47.37314,
+     "lon": 11.48338,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig mit Steinmännern",
+     "lat": 47.37374,
+     "lon": 11.49575,
+     "z": 1630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bockkar",
+     "lat": 47.38094,
+     "lon": 11.50008,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karl-Schuster-Biwak",
+     "lat": 47.3897,
+     "lon": 11.5016,
+     "z": 2495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch Latschen rechts des Bachs",
+     "von_z": 1430,
+     "bis_z": 1630,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tourentipp.com/portal/touren/1602/pdf/get"
+    },
+    {
+     "name": "Wiesen und Fels am Aufschwung vorbei ins Bockkar",
+     "von_z": 1630,
+     "bis_z": 2100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tourentipp.com/portal/touren/1602/pdf/get"
+    },
+    {
+     "name": "Schotterhänge zur Biwakschachtel",
+     "von_z": 2100,
+     "bis_z": 2495,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tourentipp.com/portal/touren/1602/pdf/get"
+    },
+    {
+     "name": "Steiler brüchiger Schotter zum Gipfel",
+     "von_z": 2495,
+     "bis_z": 2588,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tourentipp.com/portal/touren/1602/pdf/get"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://tourentipp.com/portal/touren/1602/pdf/get",
+    "https://www.summitpost.org/view_object.php?object_id=150742",
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+   ],
+   "offen": "Jahr und Name der Erstbesteigung fehlen. Punkte geschätzt",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_LALIDERER_SPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg durch die Spindlerschlucht zur Falkenhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher der Schlucht nicht gefunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis II mit 8 Abseilstellen (Panico)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Falkenhütte",
+     "lat": 47.3997,
+     "lon": 11.4989,
+     "z": 1848,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kar am Fuß der Spindlerschlucht",
+     "lat": 47.39472,
+     "lon": 11.4968,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratscharte am Beginn der Spindlerschlucht",
+     "lat": 47.3909,
+     "lon": 11.4975,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karl-Schuster-Biwak",
+     "lat": 47.3897,
+     "lon": 11.5016,
+     "z": 2495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lalidererspitze",
+     "lat": 47.39068,
+     "lon": 11.50131,
+     "z": 2588,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg von der Hütte ins Kar",
+     "von_z": 1848,
+     "bis_z": 1950,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+    },
+    {
+     "name": "Spindlerschlucht mit acht gebohrten Abseilstellen",
+     "von_z": 1950,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf",
+     "abseilen": true,
+     "hoehe_m": 150
+    },
+    {
+     "name": "Steigspuren um den Ladizturm zum Biwak",
+     "von_z": 2400,
+     "bis_z": 2495,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+    },
+    {
+     "name": "Schotterflanke zum Gipfel",
+     "von_z": 2495,
+     "bis_z": 2588,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Karwendel_Panico_2020_Leseprobe.pdf",
+    "https://www.bergsteigen.com/touren/klettern/herzogkante-lalidererspitze/"
+   ],
+   "offen": "Von unten nach oben beschrieben. Die Abseilhöhe von 150 m ist aus acht Stellen zu 15 bis 20 m gerechnet",
+   "gesucht": [
+    "Laliderer Spitze Nordwand Routen Erstbegehung Dibona Mayer 1911 Herzog Schmid Krebs Auckenthaler Kante Geschichte Karwendel",
+    "Lalidererspitze Südanstieg Roßloch Normalweg II Erstbesteigung 1878 Zsigmondy Spindlerschlucht Biwakschachtel Karl Schuster",
+    "Laliderer Nordwand Auckenthaler Route Verlauf Schlucht Rambokamin Nordwestflanke Lalidererspitze Kletterbericht"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ]
+}
