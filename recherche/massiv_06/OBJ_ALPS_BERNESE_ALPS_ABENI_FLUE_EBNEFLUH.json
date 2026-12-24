@@ -90,8 +90,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+ (Bergsteigen.com); PD (Alpes bernoises 2002, Nordostgrat); ZS (Auswahlführer 2013, Nordostgrat)",
    "grad_uiaa": "III",
    "wert_fels": 1,
@@ -314,9 +314,10 @@
    "quellen": [
     "https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
-    "https://www.summitpost.org/view_object.php?object_id=150648"
+    "https://www.summitpost.org/view_object.php?object_id=150648",
+    "https://www.sac-cas.ch/de/die-alpen/ii-berner-alpen-1-4487/"
    ],
-   "offen": "Belegt sind Verlauf und Grad einer Linie von der Konkordiahütte, aber nur von Bergsteigen.com (Stand 13.04.2022, als Skitour beschrieben). Von der Hütte (2850 m) etwa 150 m über Stahlleitern zum Gletscher, über den Konkordiaplatz nach Westen, am linken Rand des Großen Aletschfirns entlang, dort wo der Kranzbergfirn einmündet steil nach Nordwesten bis zum Sattel zwischen Gletscherhorn und Ebnefluh (rund 3750 m, Spalten), dann die kurze steile Nordostflanke zum Grat und noch ein Stück zum Gipfel; PD+, die Schwierigkeit liegt in der kurzen Flanke (Skidepot an der Randkluft), 1500 m Aufstieg, etwa 5 Stunden. Der Name in daten/routen.json lautet „From Konkordiahütte / South Side“ mit Jahr 1868, „Charles Blanc“, „gewürfelt“; das ist ein Platzhalter und nicht belegt. Die Quellen führen keine Südseite von der Konkordiahütte; ich ordne den Namen der einzigen sicher beschriebenen Linie von der Konkordiahütte zu, die Nordostflanke. Das SAC-Archiv führt außerdem „direkter Aufstieg vom Konkordiaplatz her“ (WS, 2010) ohne Linie; diese Variante ist nicht gezeichnet. Das Jahr der ersten Begehung dieser Linie steht in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (Leitern zum Gletscher). Die Linie ist nach dem Raster geschätzt, der Weg über den Kranzbergfirn ist eine Annahme, weil kein Wegbild gelesen wurde. Neigungen und Anteile und der Grad III sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste.",
+   "offen": "Belegt sind Verlauf und Grad einer Linie von der Konkordiahütte, aber nur von Bergsteigen.com (Stand 13.04.2022, als Skitour beschrieben). Von der Hütte (2850 m) etwa 150 m über Stahlleitern zum Gletscher, über den Konkordiaplatz nach Westen, am linken Rand des Großen Aletschfirns entlang, dort wo der Kranzbergfirn einmündet steil nach Nordwesten bis zum Sattel zwischen Gletscherhorn und Ebnefluh (rund 3750 m, Spalten), dann die kurze steile Nordostflanke zum Grat und noch ein Stück zum Gipfel; PD+, die Schwierigkeit liegt in der kurzen Flanke (Skidepot an der Randkluft), 1500 m Aufstieg, etwa 5 Stunden. Der Name in daten/routen.json lautet „From Konkordiahütte / South Side“ mit Jahr 1868, „Charles Blanc“, „gewürfelt“; das ist ein Platzhalter und nicht belegt. Die Quellen führen keine Südseite von der Konkordiahütte; ich ordne den Namen der einzigen sicher beschriebenen Linie von der Konkordiahütte zu, die Nordostflanke. Das SAC-Archiv führt außerdem „direkter Aufstieg vom Konkordiaplatz her“ (WS, 2010) ohne Linie; diese Variante ist nicht gezeichnet. Das Jahr der ersten Begehung dieser Linie steht in keiner gelesenen Quelle. Der Weg geht zwischendurch runter (Leitern zum Gletscher). Die Linie ist nach dem Raster geschätzt, der Weg über den Kranzbergfirn ist eine Annahme, weil kein Wegbild gelesen wurde. Neigungen und Anteile und der Grad III sind geschätzt. Die Seiten habe ich über das Abrufwerkzeug als Zusammenfassung gelesen, nicht im Wortlaut. Alle Wegpunkt-Koordinaten sind geschätzt, außer dem Gipfel (Koordinate von Wikipedia und der Massivliste), weil in keiner gelesenen Quelle Koordinaten der Linien stehen. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle (Copernicus 30 m); wo sie mehr als 45 m abweicht, steht es im Text. Das Raster liest den Gipfel etwa 8 m zu niedrig (Raster 3953 m gegen 3961 m). Die Quellen nennen den Berg 3961 m (Wikipedia, Bergsteigen.com) und 3962 m (SAC, SummitPost), ich nehme 3961 m wie die Massivliste. Nachtrag 1963. Vor 1963: Die Alpen nennen um 1930 den Weg von der Konkordia über Gletscherhornfirn und Nordostgrat den üblichen.",
    "gesucht": [
     "Äbeni Flue Ebnefluh 3962 Erstbesteigung Normalweg Hollandiahütte Ebnefluhfirn Route Schwierigkeit",
     "Ebnefluh Nordwand Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung Route Welzenbach Feuz",
@@ -324,9 +325,10 @@
     "Ebnefluh north face first ascent 1895 Macdonald Jossi Bernet Lauterbrunnen Wall Äbeni Flue Nordwand Erstbegehung",
     "Abruf https://www.bergsteigen.com/touren/hochtour/aebeni-flue-ebnefluh-nordostflanke/",
     "Abruf https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/646/archive/",
-    "Abruf https://www.summitpost.org/view_object.php?object_id=150648"
+    "Abruf https://www.summitpost.org/view_object.php?object_id=150648",
+    "Ebnefluh Erstbesteigung 1868 von Süden Konkordia Route Äbeni Flue first ascent Nordostflanke"
    ],
-   "vor_1963": null,
+   "vor_1963": true,
    "jahr_genau": "wahrscheinlich"
   },
   {

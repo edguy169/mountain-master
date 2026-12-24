@@ -187,5 +187,5 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Normalweg von Rosenlaui über die Dossenhütte (`ROUTE_ROSENHORN_NORMAL_ROUTE_FROM_ROSENLAUI_DOSSENH_TTE`)
   - Von der Glecksteinhütte über die Rosenegg (Normalweg von Süden) (`MM_NEU_ROSENHORN_GLECKSTEIN_ROSENEGG`)
   - Westgrat (von der Glecksteinhütte) (`MM_NEU_ROSENHORN_WEST_RIDGE`)
-- [ ] Äbeni Flue / Ebnefluh, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH.json`
+- [x] Äbeni Flue / Ebnefluh, `recherche/massiv_06/OBJ_ALPS_BERNESE_ALPS_ABENI_FLUE_EBNEFLUH.json`
   - Nordostflanke von der Konkordiahütte (`ROUTE_BENI_FLUE_EBNEFLUH_FROM_KONKORDIAH_TTE_SOUTH_SIDE`)
