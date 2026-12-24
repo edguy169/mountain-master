@@ -1,0 +1,2024 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_COMBATANT",
+ "name": "Mount Combatant",
+ "hoehe": 3762,
+ "lat": 51.395,
+ "lon": -125.23708,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Südwestgipfel des Combatant",
+   "lat": 51.391,
+   "lon": -125.2495,
+   "z": 3620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel des Combatant",
+   "lat": 51.394,
+   "lon": -125.248,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "scharte",
+   "name": "Combatant Col",
+   "lat": 51.38659,
+   "lon": -125.25693,
+   "z": 3010,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Inzisor",
+   "lat": 51.3888,
+   "lon": -125.2412,
+   "z": 3420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+  },
+  {
+   "art": "markant",
+   "name": "Toothless Tower",
+   "lat": 51.3912,
+   "lon": -125.2442,
+   "z": 3600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+  },
+  {
+   "art": "huette",
+   "name": "Plummer Hut",
+   "lat": 51.37352,
+   "lon": -125.16468,
+   "z": 2663,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_COMBATANT_SOUTHWEST_BUTTRESS",
+   "name": "Skywalk (Südwestpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Scott Flavelle",
+    "Dave Lane"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bergschrund unter dem Skywalk-Pfeiler",
+     "lat": 51.3887,
+     "lon": -125.251,
+     "z": 3103,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grathöhe am Skywalk-Pfeiler",
+     "lat": 51.39,
+     "lon": -125.2502,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgipfel des Combatant",
+     "lat": 51.391,
+     "lon": -125.2495,
+     "z": 3620,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zum Bergschrund",
+     "von_z": 3010,
+     "bis_z": 3103,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Rinne und große Verschneidung zum Grat",
+     "von_z": 3103,
+     "bis_z": 3200,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Handquerung und Grat",
+     "von_z": 3200,
+     "bis_z": 3350,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Der Gratschneide nach zum Südwestgipfel",
+     "von_z": 3350,
+     "bis_z": 3620,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf",
+    "https://en.wikipedia.org/wiki/Combatant_Mountain"
+   ],
+   "gesucht": [
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Skywalk buttress Mount Combatant 5.9 pitches route description mountain project first ascent Flavelle Lane",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf (CAJ 1983)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058 (Skywalk und Kshatrya)"
+   ],
+   "offen": "Belegt: Ende Juli 1982, 22 Seillängen, V 5.9, Rinne, Kamin, dann die Gratschneide; endet am Südwestgipfel, nicht am Hauptgipfel. Abstieg damals durch etwa 16 Abseillängen. Höhen und Punkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_COMBATANT_SOUTH_RIDGE",
+   "name": "Südgrat über Inzisor und Jawbone (The Smoke Show)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "John Furneaux",
+    "Matt Maddaloni"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2, 5.12d A0",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Inzisor",
+     "lat": 51.3868,
+     "lon": -125.2398,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Inzisors",
+     "lat": 51.3888,
+     "lon": -125.2412,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Jawbone-Grats",
+     "lat": 51.3903,
+     "lon": -125.243,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Toothless Tower",
+     "lat": 51.3912,
+     "lon": -125.2442,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwand des Inzisors",
+     "von_z": 2900,
+     "bis_z": 3420,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    },
+    {
+     "name": "Messerscharfer Jawbone-Grat",
+     "von_z": 3420,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3520,
+     "bis_z": 3600,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    },
+    {
+     "name": "Obere Südwand zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3762,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/",
+    "https://alpinist.com/climbing-notes/mt-combatant/",
+    "https://gripped.com/news/first-ascent-of-a-4500-foot-5-12-in-b-c-smoke-and-mirrors/"
+   ],
+   "gesucht": [
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni",
+    "Mount Combatant Belligerence 1994 Child Collum Mascioli Incisor Jawbone route description American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/ (freie Begehung Incisor)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/ (Defiance)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://alpinist.com/climbing-notes/mt-combatant/ (Smoke Show)"
+   ],
+   "offen": "Die Spielliste nennt nur \"South Ridge\". Zugeordnet ist die Linie des Südgrats über den Inzisor (The Smoke Show, 17. Juli 2004, 1371 m, ED2 5.12d A0, andere Quelle 5.13 A0). Erstmals frei 2024 durch Will Stanhope und Tim Emmett (Smoke and Mirrors, 5.12+, oben über Kshatrya). Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_COMBATANT_COMBATANTWADDINGTON_TRAVERSE_LINE",
+   "name": "Übergang Waddington nach Combatant (Überschreitung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Don Serl",
+    "Peter Croft",
+    "Greg Foweraker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hauptgipfel des Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    },
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Westwand des Combatant",
+     "lat": 51.392,
+     "lon": -125.25,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Combatant",
+     "lat": 51.394,
+     "lon": -125.248,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen vom Gipfelturm",
+     "von_z": 4019,
+     "bis_z": 3900,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902",
+     "abseilen": true,
+     "hoehe_m": 120
+    },
+    {
+     "name": "Abstieg über den Angel Glacier",
+     "von_z": 3900,
+     "bis_z": 3010,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Schneehänge der Westwand",
+     "von_z": 3010,
+     "bis_z": 3450,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 3450,
+     "bis_z": 3700,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 3700,
+     "bis_z": 3762,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200521202 (Wiederholung 2004)",
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)"
+   ],
+   "offen": "Belegt: Juli 1985, vom Waddington zum Combatant Col, Schneehänge der Westwand zum Nordgipfel, dann Hauptgipfel (dort weiter Richtung Tiedemann). Beginnt auf dem Waddington, geht also zuerst runter. Grad für diesen Teil einzeln nicht genannt, Punkte und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_COMBATANT_WALK_ON_THE_WILD_SIDE",
+   "name": "Walk on the Wild Side (links am Skywalk-Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "John Stoddard",
+    "Dan McNerthney"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.11",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß links am Skywalk-Pfeiler",
+     "lat": 51.3888,
+     "lon": -125.2515,
+     "z": 3110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Pfeiler",
+     "lat": 51.3898,
+     "lon": -125.2508,
+     "z": 3330,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zum Wandfuß",
+     "von_z": 3010,
+     "bis_z": 3110,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Acht Seillängen links am Pfeiler",
+     "von_z": 3110,
+     "bis_z": 3330,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718501"
+   ],
+   "gesucht": [
+    "McNerthney brothers Waddington north face buttress 1986 new route Bebie Stoddard Combatant 1986",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718501 (Neue Wege 1986)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf (CAJ 1983)"
+   ],
+   "offen": "Belegt: 1986, linke Seite des Skywalk-Pfeilers, III 5.11, 8 Seillängen. Die Quelle schreibt \"John and Dan McNerthney\", gemeint ist wohl John Stoddard mit Dan McNerthney. Endet weit unter dem Gipfel. Punkte und Höhen geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_COMBATANT_BELLIGERENCE",
+   "name": "Belligerence (Südpfeiler über den Inzisor)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Greg Child",
+    "Greg Collum",
+    "Steve Mascioli"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.11 A3+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links am Inzisor",
+     "lat": 51.387,
+     "lon": -125.2408,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Inzisors links",
+     "lat": 51.3887,
+     "lon": -125.2418,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Jawbone-Grats",
+     "lat": 51.3903,
+     "lon": -125.243,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Toothless Tower",
+     "lat": 51.3912,
+     "lon": -125.2442,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westseite des Inzisors",
+     "von_z": 2920,
+     "bis_z": 3420,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    },
+    {
+     "name": "Jawbone-Grat",
+     "von_z": 3420,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    },
+    {
+     "name": "Zum oberen Pfeiler",
+     "von_z": 3520,
+     "bis_z": 3600,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    },
+    {
+     "name": "400 m Gipfelpfeiler",
+     "von_z": 3600,
+     "bis_z": 3762,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/",
+    "https://alpinist.com/?p=58032",
+    "https://en.wikipedia.org/wiki/Combatant_Mountain"
+   ],
+   "gesucht": [
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Mount Combatant Belligerence 1994 Child Collum Mascioli Incisor Jawbone route description American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/ (freie Begehung Incisor)",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/ (Defiance)"
+   ],
+   "offen": "Belegt: August 1994, acht Tage, VI 5.11 A3+, etwa 1200 m, 36 Seillängen, erste Begehung von Inzisor, Jawbone und oberer Südwand. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_KSHATRYA",
+   "name": "Kshatrya (rechter Südpfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Cam Cairns",
+    "Mike Down"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bergschrund unter dem Kshatrya-Pfeiler",
+     "lat": 51.389,
+     "lon": -125.244,
+     "z": 3185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm am Kshatrya-Pfeiler",
+     "lat": 51.3906,
+     "lon": -125.2448,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col über die Terrasse zum Schrund",
+     "von_z": 3010,
+     "bis_z": 3185,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Eisstufe und Blockterrasse",
+     "von_z": 3185,
+     "bis_z": 3450,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Gratschneide mit Dach und Gendarm",
+     "von_z": 3450,
+     "bis_z": 3762,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf",
+    "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/",
+    "https://en.wikipedia.org/wiki/Combatant_Mountain"
+   ],
+   "gesucht": [
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant",
+    "Combatant \"Kshatrya\" 1982 first ascent Down Cairn; \"Perseverance\" Kearney Cusick 2000 Combatant",
+    "\"Kshatrya\" Mount Combatant 1982 first ascent Serl guide buttress climbers",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf (CAJ 1983)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/ (Peaceful Warrior)"
+   ],
+   "offen": "Belegt: 30. Juli 1982, III 5.8, etwa 735 m, rechtester Pfeiler direkt zum Hauptgipfel. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_CENTRAL_BUTTRESS_1986",
+   "name": "Zentraler Pfeiler (Cauthorn und Mascioli)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Dan Cauthorn",
+    "Steve Mascioli"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des zentralen Pfeilers",
+     "lat": 51.3888,
+     "lon": -125.2465,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des zentralen Pfeilers",
+     "lat": 51.3905,
+     "lon": -125.2468,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zum Pfeiler",
+     "von_z": 3010,
+     "bis_z": 3170,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Zentraler Pfeiler",
+     "von_z": 3170,
+     "bis_z": 3450,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Oberer Teil zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3762,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718501"
+   ],
+   "gesucht": [
+    "McNerthney brothers Waddington north face buttress 1986 new route Bebie Stoddard Combatant 1986",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718501 (Neue Wege 1986)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant"
+   ],
+   "offen": "Belegt: 1986, zentraler Pfeiler des Combatant, III 5.8. Ob der Weg bis zum Hauptgipfel führt, sagt die Quelle nicht; Linie und Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_ANKER_CHIN_VARIATION",
+   "name": "Variante von Anker und Chin am Kshatrya-Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Conrad Anker",
+    "Jimmy Chin"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 5.10",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bergschrund unter dem Kshatrya-Pfeiler",
+     "lat": 51.389,
+     "lon": -125.244,
+     "z": 3185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Seite des rechten Pfeilers",
+     "lat": 51.3899,
+     "lon": -125.245,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm am Kshatrya-Pfeiler",
+     "lat": 51.3906,
+     "lon": -125.2448,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zum Schrund",
+     "von_z": 3010,
+     "bis_z": 3185,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    },
+    {
+     "name": "Zustiegsrinnen",
+     "von_z": 3185,
+     "bis_z": 3300,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    },
+    {
+     "name": "Fünf Seillängen links vom Kshatrya",
+     "von_z": 3300,
+     "bis_z": 3450,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    },
+    {
+     "name": "Auf dem Kshatrya-Grat zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3762,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+   ],
+   "gesucht": [
+    "\"Kshatrya\" Mount Combatant 1982 first ascent Serl guide buttress climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/ (Peaceful Warrior)",
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf (CAJ 1983)",
+    "Combatant \"Kshatrya\" 1982 first ascent Down Cairn; \"Perseverance\" Kearney Cusick 2000 Combatant"
+   ],
+   "offen": "Belegt: August 2002, fünf Seillängen, TD- 5.10, links vom Kshatrya am selben Pfeiler. Wie die Seillängen genau verlaufen, ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_PEACEFUL_WARRIOR",
+   "name": "Peaceful Warrior",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Paul McSorley",
+    "Paul Cordy",
+    "Tony Richardson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD-, 5.11a",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Linker Fuß des rechten Pfeilers",
+     "lat": 51.3891,
+     "lon": -125.2456,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Kshatrya",
+     "lat": 51.3906,
+     "lon": -125.2449,
+     "z": 3470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zum Wandfuß",
+     "von_z": 3010,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    },
+    {
+     "name": "Rillen und nach links ziehende Risse",
+     "von_z": 3200,
+     "bis_z": 3470,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    },
+    {
+     "name": "Gratschneide und Gipfelwand",
+     "von_z": 3470,
+     "bis_z": 3762,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/"
+   ],
+   "gesucht": [
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant",
+    "Combatant \"Kshatrya\" 1982 first ascent Down Cairn; \"Perseverance\" Kearney Cusick 2000 Combatant",
+    "\"Kshatrya\" Mount Combatant 1982 first ascent Serl guide buttress climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-peaceful-warrior/ (Peaceful Warrior)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)"
+   ],
+   "offen": "Belegt: August 2019, 750 m, TD- 5.11a, beginnt 15 m rechts vom linken Wandfuß, mündet in den Kshatrya-Grat. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_PERSEVERANCE",
+   "name": "Perseverance",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Alan Kearney",
+    "Brendan Cusick"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10c A2/3",
+   "grad_uiaa": "7",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Perseverance-Pfeilers",
+     "lat": 51.3878,
+     "lon": -125.2462,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Perseverance-Pfeilers",
+     "lat": 51.3896,
+     "lon": -125.2465,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum oberen Grat",
+     "lat": 51.3912,
+     "lon": -125.2465,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 3000,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58032"
+    },
+    {
+     "name": "Steile Kopfwand",
+     "von_z": 3450,
+     "bis_z": 3640,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58032"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3640,
+     "bis_z": 3762,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58032"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=58032",
+    "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+   ],
+   "gesucht": [
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni",
+    "Combatant \"Kshatrya\" 1982 first ascent Down Cairn; \"Perseverance\" Kearney Cusick 2000 Combatant",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/ (Defiance)",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history"
+   ],
+   "offen": "Belegt: 2000, VI 5.10c A2/3, 1000 m, Pfeiler links von Belligerence. Einzelheiten der Linie und Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_DEFIANCE",
+   "name": "Defiance",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Joshua Lavigne",
+    "Craig McGee"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED2, 5.12 A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Südostwand des Inzisors",
+     "lat": 51.3869,
+     "lon": -125.2403,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Kopf des Inzisors",
+     "lat": 51.3885,
+     "lon": -125.2414,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Jawbone-Grats",
+     "lat": 51.3903,
+     "lon": -125.243,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Toothless Tower",
+     "lat": 51.3912,
+     "lon": -125.2442,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fünfzehn Seillängen am Inzisor",
+     "von_z": 2910,
+     "bis_z": 3390,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+    },
+    {
+     "name": "Acht Seillängen Jawbone",
+     "von_z": 3390,
+     "bis_z": 3520,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+    },
+    {
+     "name": "Unter den Toothless Tower",
+     "von_z": 3520,
+     "bis_z": 3600,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+    },
+    {
+     "name": "Eigene Linie zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3762,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/"
+   ],
+   "gesucht": [
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Mount Combatant Belligerence 1994 Child Collum Mascioli Incisor Jawbone route description American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-combatant-defiance/ (Defiance)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/combatant-mountain-south-buttress-free-ascent-of-the-incisor/ (freie Begehung Incisor)",
+    "Skywalk buttress Mount Combatant 5.9 pitches route description mountain project first ascent Flavelle Lane"
+   ],
+   "offen": "Belegt: 26. bis 29. August 2009, ED2 5.12 A3, etwa 1450 m, Inzisor, Jawbone, Toothless Tower; teilt drei bis vier Seillängen mit Belligerence. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_GREAT_COULOIR",
+   "name": "Great Couloir (Combatant Couloir)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bergschrund am Fuß der Rinne",
+     "lat": 51.3895,
+     "lon": -125.2488,
+     "z": 3207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsige Engstelle der Rinne",
+     "lat": 51.3915,
+     "lon": -125.2486,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zur Rinne",
+     "von_z": 3010,
+     "bis_z": 3207,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Die große Rinne",
+     "von_z": 3207,
+     "bis_z": 3560,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    },
+    {
+     "name": "Ausstieg über Felsen zum Gipfel",
+     "von_z": 3560,
+     "bis_z": 3762,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf",
+    "https://www.onxmaps.com/backcountry/blog/the-fifty-combatant-couloir"
+   ],
+   "gesucht": [
+    "Mount Combatant \"Great Couloir\" route; \"Northwest Ridge\" Combatant first ascent 1933 Munday route up Combatant",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Seite geöffnet https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1983.pdf (CAJ 1983)",
+    "Seite geöffnet https://www.onxmaps.com/backcountry/blog/the-fifty-combatant-couloir (Combatant Couloir)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)"
+   ],
+   "offen": "Nur der Name ist belegt, dazu dass es eine steile, etwa 600 m hohe Rinne mit felsiger Engstelle ist, die 1982 schon als Eingehtour diente und heute auch befahren wird. Wer sie zuerst ging, ist unbekannt. Ob die Great Couloir von 1982 dieselbe Rinne ist, ist angenommen. Punkte und Grad geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_FIRST_ASCENT_1933",
+   "name": "Weg der Erstbesteigung von 1933",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1933,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Don Munday",
+    "Phyllis Munday",
+    "Hans Fuhrer",
+    "Henry Hall",
+    "Alfred Roovers"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scimitar Glacier",
+     "lat": 51.3975,
+     "lon": -125.256,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte nordwestlich des Gipfels",
+     "lat": 51.395,
+     "lon": -125.253,
+     "z": 3278,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Combatant",
+     "lat": 51.394,
+     "lon": -125.248,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher in die Scharte",
+     "von_z": 2700,
+     "bis_z": 3278,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Grat zum Nordgipfel",
+     "von_z": 3278,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Zum Hauptgipfel",
+     "von_z": 3700,
+     "bis_z": 3762,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Combatant_Mountain"
+   ],
+   "gesucht": [
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni",
+    "Mount Combatant \"Great Couloir\" route; \"Northwest Ridge\" Combatant first ascent 1933 Munday route up Combatant",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Waddington Range Mount Combatant first ascent Skywalk Buttress Incisor new route history",
+    "Seite geöffnet https://alpinist.com/?p=58032 (Routen an der Wand)"
+   ],
+   "offen": "Nur Datum (14. Juli 1933) und Namen sind belegt. Welchen Weg die Gruppe ging, stand in keiner geöffneten Quelle; die ganze Linie von Norden ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_NORTHWEST_RIDGE",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 5 (mittel)",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scimitar Glacier",
+     "lat": 51.3975,
+     "lon": -125.256,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 51.3955,
+     "lon": -125.2525,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Combatant",
+     "lat": 51.394,
+     "lon": -125.248,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher an den Grat",
+     "von_z": 2700,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Vom Nordgipfel zum Hauptgipfel",
+     "von_z": 3700,
+     "bis_z": 3762,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Combatant_Mountain",
+    "https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058"
+   ],
+   "gesucht": [
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant",
+    "Mount Combatant \"Great Couloir\" route; \"Northwest Ridge\" Combatant first ascent 1933 Munday route up Combatant",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058 (Skywalk und Kshatrya)",
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni"
+   ],
+   "offen": "Belegt ist der Nordwestgrat als leichtester Weg (mittlere Klasse 5); 2004 diente der Grat als Abstieg. Wer ihn zuerst ging, ist unbekannt. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 5 (mittel)",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scimitar Glacier",
+     "lat": 51.3975,
+     "lon": -125.256,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 51.3955,
+     "lon": -125.2525,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Combatant",
+     "lat": 51.394,
+     "lon": -125.248,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher an den Grat",
+     "von_z": 2700,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Vom Nordgipfel zum Hauptgipfel",
+     "von_z": 3700,
+     "bis_z": 3762,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Combatant_Mountain",
+    "https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058"
+   ],
+   "gesucht": [
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant",
+    "Mount Combatant \"Great Couloir\" route; \"Northwest Ridge\" Combatant first ascent 1933 Munday route up Combatant",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058 (Skywalk und Kshatrya)",
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni"
+   ],
+   "offen": "Leichtester Weg laut Quelle; Punkte und Abschnitte geschätzt.",
+   "gleich_wie": "MM_NEU_MOUNT_COMBATANT_NORTHWEST_RIDGE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_COMBATANT_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 5 (mittel)",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scimitar Glacier",
+     "lat": 51.3975,
+     "lon": -125.256,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 51.3955,
+     "lon": -125.2525,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel des Combatant",
+     "lat": 51.394,
+     "lon": -125.248,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscher an den Grat",
+     "von_z": 2700,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    },
+    {
+     "name": "Vom Nordgipfel zum Hauptgipfel",
+     "von_z": 3700,
+     "bis_z": 3762,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Combatant_Mountain"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Combatant_Mountain",
+    "https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058"
+   ],
+   "gesucht": [
+    "Combatant Mountain south ridge climb; Combatant Northwest Ridge; Kshatriya 1982 south face Combatant",
+    "Mount Combatant \"Great Couloir\" route; \"Northwest Ridge\" Combatant first ascent 1933 Munday route up Combatant",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Combatant_Mountain (Combatant Mountain)",
+    "Seite geöffnet https://cascadeclimbers.com/forum/ubbthreads.php/topics/382058 (Skywalk und Kshatrya)",
+    "Combatant Mountain 1933 first ascent Munday Fuhrer route; Northwest Ridge; Perseverance Kearney Cusick 2000; Smoke Show Furneaux Maddaloni"
+   ],
+   "offen": "Belegt ist ein Abstieg über den Grat nach Norden und Nordwesten; ob dabei abgeseilt wird und wie weit, ist geschätzt.",
+   "gleich_wie": "MM_NEU_MOUNT_COMBATANT_NORTHWEST_RIDGE"
+  }
+ ]
+}
