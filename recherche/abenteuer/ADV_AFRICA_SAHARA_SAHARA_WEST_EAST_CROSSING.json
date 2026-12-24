@@ -1,0 +1,207 @@
+{
+ "ziel": "ADV_AFRICA_SAHARA_SAHARA_WEST_EAST_CROSSING",
+ "name": "Sahara West-East Crossing",
+ "start": {
+  "name": "Nouakchott",
+  "lat": 18.09,
+  "lon": -15.98
+ },
+ "ende": {
+  "name": "Abu Simbel",
+  "lat": 22.34,
+  "lon": 31.63
+ },
+ "laenge_km": 7200.0,
+ "wegpunkte": [
+  {
+   "name": "Nouakchott",
+   "lat": 18.09,
+   "lon": -15.98,
+   "z": 5,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Chinguetti",
+   "lat": 20.46,
+   "lon": -12.37,
+   "z": 500,
+   "km": 550.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Oualata",
+   "lat": 17.3,
+   "lon": -7.03,
+   "z": 320,
+   "km": 1350.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Timbuktu",
+   "lat": 16.77,
+   "lon": -3.01,
+   "z": 260,
+   "km": 1850.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Agadez",
+   "lat": 16.97,
+   "lon": 7.99,
+   "z": 520,
+   "km": 3350.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nguigmi am Tschadsee",
+   "lat": 14.25,
+   "lon": 13.11,
+   "z": 290,
+   "km": 4100.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Abéché",
+   "lat": 13.83,
+   "lon": 20.83,
+   "z": 540,
+   "km": 5200.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Nil bei Dongola",
+   "lat": 19.17,
+   "lon": 30.48,
+   "z": 230,
+   "km": 6500.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Abu Simbel",
+   "lat": 22.34,
+   "lon": 31.63,
+   "z": 180,
+   "km": 7200.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Atlantik bis Adrar",
+   "von_km": 0.0,
+   "bis_km": 550.0,
+   "boden": "Dünen",
+   "hoehe_von": 5,
+   "hoehe_bis": 500,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Sandsturm"
+   ]
+  },
+  {
+   "name": "Mauretanien nach Osten",
+   "von_km": 550.0,
+   "bis_km": 1850.0,
+   "boden": "Sand",
+   "hoehe_von": 500,
+   "hoehe_bis": 260,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Verirren"
+   ]
+  },
+  {
+   "name": "Mali bis Aïr",
+   "von_km": 1850.0,
+   "bis_km": 3350.0,
+   "boden": "Sand",
+   "hoehe_von": 260,
+   "hoehe_bis": 520,
+   "gefahren": [
+    "Wassermangel",
+    "Überfälle",
+    "Sandsturm"
+   ]
+  },
+  {
+   "name": "Niger bis Tschadsee",
+   "von_km": 3350.0,
+   "bis_km": 4100.0,
+   "boden": "Sand",
+   "hoehe_von": 520,
+   "hoehe_bis": 290,
+   "gefahren": [
+    "Hitze",
+    "Sandsturm"
+   ]
+  },
+  {
+   "name": "Tschad",
+   "von_km": 4100.0,
+   "bis_km": 5200.0,
+   "boden": "Sand",
+   "hoehe_von": 290,
+   "hoehe_bis": 540,
+   "gefahren": [
+    "Krieg und Unruhen",
+    "Wassermangel"
+   ]
+  },
+  {
+   "name": "Sudan bis zum Nil",
+   "von_km": 5200.0,
+   "bis_km": 6500.0,
+   "boden": "Geröll",
+   "hoehe_von": 540,
+   "hoehe_bis": 230,
+   "gefahren": [
+    "Hitze",
+    "Wassermangel",
+    "Verirren"
+   ]
+  },
+  {
+   "name": "Am Nil nach Norden",
+   "von_km": 6500.0,
+   "bis_km": 7200.0,
+   "boden": "Sand",
+   "hoehe_von": 230,
+   "hoehe_bis": 180,
+   "gefahren": [
+    "Hitze",
+    "Erschöpfung"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "August 1986 bis Mai 1987 (neun Monate)",
+  "temperatur": "geschätzt, tags 25 bis 45 Grad, nachts bis um den Gefrierpunkt",
+  "wind": "Sandstürme, Harmattan aus Nordost im Winter (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1987,
+   "wer": "Michael Asher und Mariantonietta Peru, zu Fuß und mit Kamelen von Nouakchott nach Abu Simbel, rund 7.200 km in neun Monaten",
+   "quelle": "https://en.wikipedia.org/wiki/Desert_exploration"
+  }
+ ],
+ "stand_1963": "Noch nie gemacht. Erst Geoffrey Moorhouse versuchte es 1972 und kam etwa halb durch.",
+ "anreise": {
+  "wie": "Flug oder Schiff nach Nouakchott, Rückreise über Ägypten (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Sechs Staaten mit Visa und Grenzübertritten, teils gesperrte Gebiete (geschätzt)"
+ },
+ "stationen": [],
+ "varianten": "Ende am Roten Meer statt am Nil.",
+ "quellen": [
+  "https://en.wikipedia.org/wiki/Desert_exploration",
+  "https://en.wikipedia.org/wiki/Michael_Asher_(explorer)",
+  "https://journals.co.za/doi/pdf/10.10520/AJA02578301_169",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Start, Ziel und Länge belegt, Zwischenorte zum großen Teil angenommen, nur Chinguetti als Ort belegt. Höhen und Klima geschätzt. Keine weiteren Rekorde."
+}
