@@ -52,6 +52,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Nordflanke",
+     "lat": 46.3805,
+     "lon": 9.904,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Schulter am Fuss des Westgrats",
      "lat": 46.3715,
      "lon": 9.916,
@@ -75,9 +82,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscherbogen, Firn und Geröll zur Schulter",
+     "name": "Über das Gletscherplateau, im Bogen in die Nordflanke, schräg nach Süden über Firn oder Eis",
      "von_z": 3609,
-     "bis_z": 3760,
+     "bis_z": 3700,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -88,50 +95,67 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     },
     {
-     "name": "Erster Aufschwung",
-     "von_z": 3760,
-     "bis_z": 3820,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "name": "Über Fels und Geröll zur Schulter am Fuss des Westgrats",
+     "von_z": 3700,
+     "bis_z": 3760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     },
     {
-     "name": "Gratschneide, Stufen nordseitig umgangen",
+     "name": "Erster Aufschwung direkt oder auf der Südseite umgangen",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
+    },
+    {
+     "name": "Dem Grat oder knapp links (nördlich) davon zum höchsten Punkt",
      "von_z": 3820,
      "bis_z": 3870,
      "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423",
     "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/",
     "https://en.wikipedia.org/wiki/Crast%27_Ag%C3%BCzza"
    ],
    "gesucht": [
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+    "Crast' Agüzza Westgrat Marco e Rosa Kletterbericht Schulter Gratturm Seillängen",
+    "Cresta Guzza cresta ovest dal rifugio Marco e Rosa relazione",
+    "Crast' Agüzza west ridge shoulder first step climbing report summit ridge"
    ],
    "offen": "17. Juli 1865, der SAC nennt den 17. Juni."
   },
@@ -161,6 +185,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Nordflanke",
+     "lat": 46.3805,
+     "lon": 9.904,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Schulter am Fuss des Westgrats",
      "lat": 46.3715,
      "lon": 9.916,
@@ -184,9 +215,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscherbogen, Firn und Geröll zur Schulter",
+     "name": "Über das Gletscherplateau, im Bogen in die Nordflanke, schräg nach Süden über Firn oder Eis",
      "von_z": 3609,
-     "bis_z": 3760,
+     "bis_z": 3700,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -197,39 +228,55 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     },
     {
-     "name": "Erster Aufschwung",
-     "von_z": 3760,
-     "bis_z": 3820,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "name": "Über Fels und Geröll zur Schulter am Fuss des Westgrats",
+     "von_z": 3700,
+     "bis_z": 3760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     },
     {
-     "name": "Gratschneide, Stufen nordseitig umgangen",
+     "name": "Erster Aufschwung direkt oder auf der Südseite umgangen",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
+    },
+    {
+     "name": "Dem Grat oder knapp links (nördlich) davon zum höchsten Punkt",
      "von_z": 3820,
      "bis_z": 3870,
      "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     }
    ],
    "stufe": "A",
@@ -271,6 +318,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Nordflanke",
+     "lat": 46.3805,
+     "lon": 9.904,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Schulter am Fuss des Westgrats",
      "lat": 46.3715,
      "lon": 9.916,
@@ -294,9 +348,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscherbogen, Firn und Geröll zur Schulter",
+     "name": "Über das Gletscherplateau, im Bogen in die Nordflanke, schräg nach Süden über Firn oder Eis",
      "von_z": 3609,
-     "bis_z": 3760,
+     "bis_z": 3700,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
@@ -307,39 +361,55 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     },
     {
-     "name": "Erster Aufschwung",
-     "von_z": 3760,
-     "bis_z": 3820,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "name": "Über Fels und Geröll zur Schulter am Fuss des Westgrats",
+     "von_z": 3700,
+     "bis_z": 3760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     },
     {
-     "name": "Gratschneide, Stufen nordseitig umgangen",
+     "name": "Erster Aufschwung direkt oder auf der Südseite umgangen",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
+    },
+    {
+     "name": "Dem Grat oder knapp links (nördlich) davon zum höchsten Punkt",
      "von_z": 3820,
      "bis_z": 3870,
      "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 0,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/crastaguezza-452/alpinism/via-the-west-ridge-2423"
     }
    ],
    "stufe": "A",
@@ -458,11 +528,11 @@
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/crastaguezza-452/hochtouren/ueber-den-westgrat-2423/"
    ],
    "gesucht": [
-    "Crast' Agüzza Erstbesteigung 1865 Westgrat Ostgrat Südwand Routen Argient",
-    "Piz Zupò Normalweg Fuorcla dal Zupò Nordwestgrat Südostwand Erstbegehung 1863",
-    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina"
+    "Cresta Güzza cresta est forcola dell'Argient via normale relazione roccette II",
+    "Crast' Agüzza Ostgrat Fuorcla da l'Argient Normalweg Tourenbericht Gipfelgrat",
+    "Crast' Agüzza east ridge Fuorcla da l'Argient climbing report rocky ridge"
    ],
-   "offen": "August 1874. Wikipedia nennt ihn den üblichen Anstieg."
+   "offen": "August 1874. Wikipedia nennt ihn den üblichen Anstieg über den felsigen Ostgrat. Keine Quelle nennt den Verlauf im Einzelnen."
   },
   {
    "id": "ROUTE_CRAST_AGUZZA_EASTWEST_RIDGE_TRAVERSE",
