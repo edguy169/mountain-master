@@ -57,7 +57,7 @@
    "erstbegeher": "Otto Sendtner (erste belegte Besteigung, sein Weg ist nicht belegt)",
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
-   "grad_original": "T5 bis T6, kurze Kletterstellen",
+   "grad_original": "I, ausgesetztes Steilgras",
    "grad_uiaa": "II",
    "wert_fels": 2,
    "wert_eis": 0,
@@ -75,14 +75,21 @@
      "name": "Dietersbachalpe",
      "lat": 47.3593,
      "lon": 10.3415,
-     "z": 1350,
+     "z": 1325,
      "genau": "geschätzt"
     },
     {
      "name": "Älpelesattel",
      "lat": 47.3642,
      "lon": 10.3548,
-     "z": 1780,
+     "z": 1772,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Nebengipfel im Südostgrat",
+     "lat": 47.3658,
+     "lon": 10.3518,
+     "z": 2000,
      "genau": "geschätzt"
     },
     {
@@ -95,25 +102,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg nach Dietersbach",
+     "name": "Talweg zur Dietersbachalpe",
      "von_z": 1154,
-     "bis_z": 1350,
+     "bis_z": 1325,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 15,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
     },
     {
      "name": "Steiler Weg zum Älpelesattel",
-     "von_z": 1350,
-     "bis_z": 1780,
+     "von_z": 1325,
+     "bis_z": 1772,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -124,34 +131,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
     },
     {
-     "name": "Steiler Grasgrat mit kurzen Kletterstellen",
-     "von_z": 1780,
-     "bis_z": 2259,
-     "baustein": "Leichter Fels",
+     "name": "Steile Grasflanke auf Pfad zum Nebengipfel",
+     "von_z": 1772,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "rutsch",
+     "gefahr": "bei Nässe sehr rutschig",
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
+    },
+    {
+     "name": "Steiler zur ausgesetzten Felsstelle (I)",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
+    },
+    {
+     "name": "Letzter Grat zum Gipfelkreuz",
+     "von_z": 2200,
+     "bis_z": 2259,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://en.wikipedia.org/wiki/H%C3%B6fats",
-    "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+    "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
    ],
-   "offen": "Grasberg, bei Nässe sehr rutschig. Punkte geschätzt.",
+   "offen": "Verlauf nach dem Tourenblatt der Sektionen München und Oberland. Höhen am Grat geschätzt.",
    "gesucht": [
-    "Höfats Erstbesteigung Ostgipfel Westgipfel Nordwand Kletterroute Überschreitung Höfats Geschichte",
-    "Höfats Nordwand Erstbegehung 1900er Klettern Zweiter Gipfel Nordwestgrat Westgipfel Erstersteigung Barth Enzensperger"
+    "Höfats Ostgipfel Älpelesattel Grasgrat Route Gerstruben Höhenmeter Beschreibung hikr"
    ],
    "vor_1963": true
   },
@@ -164,7 +203,7 @@
    "erstbegeher": "Otto Sendtner (erste belegte Besteigung, sein Weg ist nicht belegt)",
    "rang_bis_1962": 1,
    "frei_bis_1962": true,
-   "grad_original": "T5 bis T6, kurze Kletterstellen",
+   "grad_original": "I, ausgesetztes Steilgras",
    "grad_uiaa": "II",
    "wert_fels": 2,
    "wert_eis": 0,
@@ -182,14 +221,21 @@
      "name": "Dietersbachalpe",
      "lat": 47.3593,
      "lon": 10.3415,
-     "z": 1350,
+     "z": 1325,
      "genau": "geschätzt"
     },
     {
      "name": "Älpelesattel",
      "lat": 47.3642,
      "lon": 10.3548,
-     "z": 1780,
+     "z": 1772,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleiner Nebengipfel im Südostgrat",
+     "lat": 47.3658,
+     "lon": 10.3518,
+     "z": 2000,
      "genau": "geschätzt"
     },
     {
@@ -202,25 +248,25 @@
    ],
    "abschnitte": [
     {
-     "name": "Talweg nach Dietersbach",
+     "name": "Talweg zur Dietersbachalpe",
      "von_z": 1154,
-     "bis_z": 1350,
+     "bis_z": 1325,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 15,
+     "steil_grad": 12,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
     },
     {
      "name": "Steiler Weg zum Älpelesattel",
-     "von_z": 1350,
-     "bis_z": 1780,
+     "von_z": 1325,
+     "bis_z": 1772,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -231,34 +277,66 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
     },
     {
-     "name": "Steiler Grasgrat mit kurzen Kletterstellen",
-     "von_z": 1780,
-     "bis_z": 2259,
-     "baustein": "Leichter Fels",
+     "name": "Steile Grasflanke auf Pfad zum Nebengipfel",
+     "von_z": 1772,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 45,
-     "griffe": 1,
+     "steil_grad": 42,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "rutsch",
+     "gefahr": "bei Nässe sehr rutschig",
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
+    },
+    {
+     "name": "Steiler zur ausgesetzten Felsstelle (I)",
+     "von_z": 2000,
+     "bis_z": 2200,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
+    },
+    {
+     "name": "Letzter Grat zum Gipfelkreuz",
+     "von_z": 2200,
+     "bis_z": 2259,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://en.wikipedia.org/wiki/H%C3%B6fats",
-    "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
+    "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021",
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/6VApuKf5Bqs0eQKKU1Y90A/hoefats.pdf"
    ],
    "offen": "Gleich dem leichtesten Weg.",
    "gesucht": [
-    "Höfats Erstbesteigung Ostgipfel Westgipfel Nordwand Kletterroute Überschreitung Höfats Geschichte",
-    "Höfats Nordwand Erstbegehung 1900er Klettern Zweiter Gipfel Nordwestgrat Westgipfel Erstersteigung Barth Enzensperger"
+    "Höfats Ostgipfel Älpelesattel Grasgrat Route Gerstruben Höhenmeter Beschreibung hikr"
    ],
    "vor_1963": true,
    "gleich_wie": "MM_NEU_HOEFATS_LEICHTESTER_WEG"
@@ -317,66 +395,66 @@
    ],
    "abschnitte": [
     {
-     "name": "Inneres Höfatstobel",
+     "name": "Inneres Höfatstobel mit kurzer Felsstelle",
      "von_z": 1154,
      "bis_z": 1960,
      "baustein": "Weg und Geröll",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 38,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
     },
     {
-     "name": "Gras und Schutt zum Westgipfel",
+     "name": "Gras und Schrofen zum Westgipfel, I bis II, bis 55 Grad",
      "von_z": 1960,
      "bis_z": 2200,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 1,
+     "steil_grad": 55,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "rutsch",
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "Steilgras",
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
     },
     {
-     "name": "Reitstelle",
+     "name": "Reitstelle, sehr schmales Gratstück",
      "von_z": 2200,
      "bis_z": 2207,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
-     "gefahr": "rutsch",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
     },
     {
-     "name": "Gratkletterei über zweiten und mittleren Gipfel",
+     "name": "Zweiter Gipfel und Mittelgipfel, Fels bis III und Gras",
      "von_z": 2207,
      "bis_z": 2259,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 50,
-     "griffe": 1,
+     "steil_grad": 55,
+     "griffe": 0,
      "haken": 0,
-     "fest": "brüchig",
-     "markant": true,
-     "gefahr": "rutsch",
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
     }
@@ -386,10 +464,9 @@
     "https://en.wikipedia.org/wiki/H%C3%B6fats",
     "https://www.alpenverein-muenchen-oberland.de/hochtouristengruppe/hoefatsueberschreitung2021"
    ],
-   "offen": "Wer den Grat zuerst ganz überschritten hat, wurde nicht gefunden. Punkte geschätzt.",
+   "offen": "Verlauf nach einem Tourenbericht der Hochtouristengruppe (T6, I bis III, bis 55 Grad). Wer den Grat zuerst ganz überschritten hat, wurde nicht gefunden.",
    "gesucht": [
-    "Höfats Erstbesteigung Ostgipfel Westgipfel Nordwand Kletterroute Überschreitung Höfats Geschichte",
-    "Höfats Nordwand Erstbegehung 1900er Klettern Zweiter Gipfel Nordwestgrat Westgipfel Erstersteigung Barth Enzensperger"
+    "Höfats Überschreitung Westgipfel Höfatsscharte Zweitgipfel Mittelgipfel Ostgipfel Tourenbericht Grat III Seillängen"
    ],
    "vor_1963": true
   },
