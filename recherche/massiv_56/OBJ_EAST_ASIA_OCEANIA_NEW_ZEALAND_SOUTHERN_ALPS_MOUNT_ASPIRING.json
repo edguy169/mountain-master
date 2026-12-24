@@ -1,0 +1,2932 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING",
+ "name": "Mount Aspiring",
+ "hoehe": 3033,
+ "lat": -44.38417,
+ "lon": 168.72639,
+ "gestein": [
+  {
+   "was": "Südwand",
+   "gestein": "Schiefer",
+   "fest": "normal",
+   "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Colin Todd Hut",
+   "lat": -44.368,
+   "lon": 168.715,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+  },
+  {
+   "art": "huette",
+   "name": "French Ridge Hut",
+   "lat": -44.419,
+   "lon": 168.718,
+   "z": 1465,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Aspiring",
+   "lat": -44.38417,
+   "lon": 168.72639,
+   "z": 3033,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_ASPIRING_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "North West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Samuel Turner, Harold Hodgkinson, Jack Murrell, George Robertson",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat nahe der Einmündung des Shipowner Ridge",
+     "lat": -44.3768,
+     "lon": 168.7188,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grataufschwungs",
+     "lat": -44.3792,
+     "lon": 168.7218,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Grat über dem Aufschwung",
+     "lat": -44.3812,
+     "lon": 168.7238,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -44.383,
+     "lon": 168.7255,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Nordwestgrat",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Grataufschwung, Nordhang",
+     "von_z": 2450,
+     "bis_z": 2680,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Flacher Grat zur Eiskappe",
+     "von_z": 2680,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Eiskappe und schmaler Grat",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge",
+    "https://alpineguides.co.nz/mount-aspiring"
+   ],
+   "offen": "11. März 1913, zweite Besteigung des Berges. Meist gegangener Weg. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge (North West Ridge)",
+    "Mount Aspiring North West Ridge South Face climb route guide first ascent 1971 Moore Bennett"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ASPIRING_SOUTHWEST_RIDGE",
+   "name": "South West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Harry Stevenson, Doug Dick, David Lewis",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bonar Gletscher unter dem Felsband",
+     "lat": -44.3905,
+     "lon": 168.718,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat über dem Felsband",
+     "lat": -44.3878,
+     "lon": 168.7212,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offenes Couloir unter dem Gipfel",
+     "lat": -44.3856,
+     "lon": 168.7245,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordwestgrat",
+     "lat": -44.3846,
+     "lon": 168.7256,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Westflanke vom Gletscher auf den Grat",
+     "von_z": 2350,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea/south-west-ridge"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 2600,
+     "bis_z": 2880,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea/south-west-ridge"
+    },
+    {
+     "name": "Steiles Couloir mit Schlüsselstufe",
+     "von_z": 2880,
+     "bis_z": 2980,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea/south-west-ridge"
+    },
+    {
+     "name": "Eiskappe und Gipfelschneide",
+     "von_z": 2980,
+     "bis_z": 3033,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea/south-west-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea/south-west-ridge",
+    "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea",
+    "https://alpineguides.co.nz/mount-aspiring"
+   ],
+   "offen": "Dezember 1936.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea (South West Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea/south-west-ridge (South West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ASPIRING_SOUTH_FACE",
+   "name": "South Face (Original Line)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1971,
+   "erstbegeher": "Pete Moore, Revill Bennett",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Original, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7232,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Original, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7244,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Original, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.7256,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnrampen und Felsstufen neben dem Südwestgrat",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Firnschneide unter der Gipfelwand",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Querung zu den Ausstiegsrinnen",
+     "von_z": 2900,
+     "bis_z": 2960,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Ausstiegsrinnen",
+     "von_z": 2960,
+     "bis_z": 3033,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face",
+    "https://www.montblanclines.com/products/tititea-mount-aspiring-south-face-ii"
+   ],
+   "offen": "24. Dezember 1971, erste Begehung der Südwand. Rund 530 m.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (South Face Original Line)",
+    "Mount Aspiring North West Ridge South Face climb route guide first ascent 1971 Moore Bennett"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_DENZ_THOMPSON",
+   "name": "Denz Thompson",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Bill Denz, Limbo Thompson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Denz Thompson, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7224,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Denz Thompson, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7236,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Denz Thompson, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.7248,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisklippen am Westende des unteren Felsbands",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Querung unter der Gipfelwand",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Zur Firnschneide des Coxcomb",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Mai 1972 war die zweite Begehung der Wand. Dass diese Linie ihre ist, hält die Seite nur für wahrscheinlich.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Denz Thompson)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_QUITE_DIRECT",
+   "name": "Quite Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "Pete Moore, Revill Bennett",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Quite Direct, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.724,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quite Direct, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7252,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quite Direct, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.72639999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Gerade zur Firnschneide",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Schmaler Eispfeiler",
+     "von_z": 2900,
+     "bis_z": 2905,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Rinne zum höchsten Punkt",
+     "von_z": 2905,
+     "bis_z": 3033,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "August 1973. Dass diese Linie der direkte Ausstieg der beiden ist, hält die Seite nur für wahrscheinlich.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Quite Direct)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_SANTA_CLAWS",
+   "name": "Santa Claws",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Santa Claws, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7236,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Santa Claws, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.72480000000002,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Santa Claws, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.726,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie die Originallinie",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Zur Gipfelwand aus Schiefer",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Rampe nach rechts und Kamin mit Eis",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Namen und Jahr fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_MIXED_ASPIRATIONS",
+   "name": "Mixed Aspirations",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mixed Aspirations, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7248,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixed Aspirations, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.726,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixed Aspirations, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.72719999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorsprung des unteren Felsbands",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Gemeinsamer Teil",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Direkter Ausstieg",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "12 Seillängen. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Mixed Aspirations)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_24_HOUR_PARTY_PEOPLE",
+   "name": "24 Hour Party People",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5+, auch ED2 Schottisch VII",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Party People, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7256,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Party People, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7268,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Party People, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.72799999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Felsband",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Mittlere Überhänge",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Ausstieg in die Route Perspiring",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (24 Hour Party People)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_WHISTON_HYSLOP",
+   "name": "Whiston Hyslop Line",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Ken Hyslop, Neil Whiston",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Whiston Hyslop, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.72639999999998,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whiston Hyslop, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7276,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whiston Hyslop, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.72879999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechts durch das untere Felsband",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Eisfeld auf halber Höhe",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Schräg links zu den Ausstiegsrinnen",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Januar 1976, Variante mit dem unteren Felsband. Dass diese Linie ihre ist, hält die Seite nur für wahrscheinlich.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Whiston Hyslop Line)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_PERSPIRING",
+   "name": "Perspiring",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Chris Fox, Howie McGhie",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Perspiring, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.72719999999998,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Perspiring, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7284,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Perspiring, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.72959999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampe rechts vom unteren Felsband",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Querung nach links",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Ausstieg auf den Coxcomb",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "19. Januar 2005.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Perspiring)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_SHOOTING_STAR",
+   "name": "Shooting Star",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 5+, WI3, M4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Shooting Star, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7278,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shooting Star, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.729,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shooting Star, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.7302,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wie Perspiring, dann unteres Felsband",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Rinne und Querung nach links unter eine Scharte",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Coxcomb zum höchsten Punkt",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Rund 12 Seillängen und 4 am Grat. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face (Shooting Star)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_SHOOTING_THAR",
+   "name": "Shooting Thar",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5+, WI4, M4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Shooting Thar, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7268,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shooting Thar, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.728,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shooting Thar, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.7292,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Start wie Whiston Hyslop",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Schlüsselseillänge, 60 m",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Neuer Ausstieg zwischen Shooting Star und Thule",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Winterverbindung. Namen und Jahr fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_LEO_HUGO",
+   "name": "Leo Hugo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Leo Hugo, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7282,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leo Hugo, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7294,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leo Hugo, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.73059999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Eisrampe",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Zweite Eisrampe",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Zum Coxcomb",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Beginnt links der Shiny Beast. Wo oben ausgestiegen wird, ist nicht belegt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_SHINY_BEAST",
+   "name": "Shiny Beast",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Shiny Beast, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7286,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiny Beast, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7298,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shiny Beast, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.731,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Eis durch das untere Felsband",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Auf halber Höhe zum Coxcomb",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 62,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Neun Seillängen, mit Biwak unter dem Grat. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_KIA_RAPU",
+   "name": "Kia rapu i tōku māramatanga",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5, WI3, M4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kia rapu, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.7294,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kia rapu, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7306,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kia rapu, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.7318,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Heikle Mixedzüge links von Chocolate Fish",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Fast gerade hinauf",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Zum Coxcomb und höchsten Punkt",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "300 m bis zum Grat. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_CHOCOLATE_FISH",
+   "name": "Chocolate Fish Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chocolate Fish, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.73,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chocolate Fish, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.7312,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chocolate Fish, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.73239999999998,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisschlitz rechts in der Wand, fünf Längen",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Coxcomb",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Firnschneide zum höchsten Punkt",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 44,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Variante als Zustieg zum Coxcomb. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_THALES",
+   "name": "Thales",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Thales, Einstieg",
+     "lat": -44.3894,
+     "lon": 168.72279999999998,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Thales, Wandmitte",
+     "lat": -44.3876,
+     "lon": 168.724,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Thales, oberer Teil",
+     "lat": -44.3856,
+     "lon": 168.72519999999997,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2500,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 64,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 56,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/south-face"
+   ],
+   "offen": "Belegt ist nur der Name in der Südwand. Linie und Werte sind frei geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_COXCOMB_RIDGE",
+   "name": "Coxcomb Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "Roy Beedham, Stuart Holmes",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Firnsattel westlich von Popes Nose",
+     "lat": -44.39,
+     "lon": 168.736,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brüchige Türme",
+     "lat": -44.3885,
+     "lon": 168.7335,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang",
+     "lat": -44.387,
+     "lon": 168.731,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Firngrat",
+     "lat": -44.3855,
+     "lon": 168.7288,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Brüchige Gratzacken",
+     "von_z": 2450,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Überhang seitlich umgehen",
+     "von_z": 2600,
+     "bis_z": 2750,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Langer Firngrat",
+     "von_z": 2750,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Zacken, Sprung und letzter Firngrat",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+   ],
+   "offen": "11. Januar 1953. Die meisten bleiben auf der Nordseite.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea (Coxcomb Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_NORTH_EAST_RIDGE",
+   "name": "North East Ridge (Surgeon Spur)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "erstbegeher": "Lindsay Bruce, Ian Bagley, Brian Wilkins, Reg Scott",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat zwischen Volta und Therma Gletscher",
+     "lat": -44.377,
+     "lon": 168.734,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgehung auf der Volta Seite",
+     "lat": -44.3795,
+     "lon": 168.7315,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwere Stufe",
+     "lat": -44.3815,
+     "lon": 168.7295,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Coxcomb",
+     "lat": -44.384,
+     "lon": 168.7285,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgesetzter brüchiger Grat",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Querung um steile Längen",
+     "von_z": 2550,
+     "bis_z": 2750,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Schwerere Stufe und steiler Firn",
+     "von_z": 2750,
+     "bis_z": 2950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Coxcomb zum höchsten Punkt",
+     "von_z": 2950,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+   ],
+   "offen": "4. Januar 1955, am selben Tag auch von Dick Tornquist, Ivan Pickens, Jack Rattenbury und J. D. Rockell.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea (North East Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_NORTH_BUTTRESS",
+   "name": "North Buttress",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 13, 3",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Obere Therma Mulde",
+     "lat": -44.3775,
+     "lon": 168.7262,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten der Sonnenwand",
+     "lat": -44.3795,
+     "lon": 168.7262,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band über der Nordwand",
+     "lat": -44.3815,
+     "lon": 168.7262,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzte Felsstufe",
+     "lat": -44.3832,
+     "lon": 168.7263,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und hellgraues Steilband",
+     "von_z": 2350,
+     "bis_z": 2550,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Ausgesetztes Band",
+     "von_z": 2550,
+     "bis_z": 2750,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Pfeilerschneide und Firnstück",
+     "von_z": 2750,
+     "bis_z": 2930,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    },
+    {
+     "name": "Flache Rinnen und kurzer Firnhang",
+     "von_z": 2930,
+     "bis_z": 3033,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+   ],
+   "offen": "Jahr und Namen der ersten Begehung nennt die Seite nicht. Auf fallendes Eis achten.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea (North Buttress)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_WEST_FACE_1909",
+   "name": "West Face (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "erstbegeher": "Bernard Head, Jack Clarke, Alec Graham",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bonar Gletscher unter der Westwand",
+     "lat": -44.384,
+     "lon": 168.718,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand",
+     "lat": -44.3838,
+     "lon": 168.7215,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des oberen Grats",
+     "lat": -44.3836,
+     "lon": 168.7248,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea"
+    },
+    {
+     "name": "Westwand",
+     "von_z": 2600,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea"
+    },
+    {
+     "name": "Grat zum höchsten Punkt",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea",
+    "https://www.montblanclines.com/products/tititea-mount-aspiring-south-face-ii"
+   ],
+   "offen": "23. November 1909, erste Besteigung des Berges. Erst 1965 wiederholt. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Aspiring Tititea climbnz North West Ridge South West Ridge Coxcomb South Face first ascent",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Aspiring_/_Tititea (West Face first ascent)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_SHIPOWNER_RIDGE",
+   "name": "Shipowner Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 2",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Shipowner Ridge von der Hütte",
+     "lat": -44.3735,
+     "lon": 168.718,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zackiger unterer Grat",
+     "lat": -44.3765,
+     "lon": 168.7205,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Therma Wand",
+     "lat": -44.3792,
+     "lon": 168.724,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -44.383,
+     "lon": 168.7255,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Shipowner Ridge und Firnquerung",
+     "von_z": 2150,
+     "bis_z": 2280,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Zacken und schräge Platte",
+     "von_z": 2280,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Therma Wand oder Bänder zum Grat",
+     "von_z": 2400,
+     "bis_z": 2900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Firngrat oder Platten zum höchsten Punkt",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+   ],
+   "offen": "Gratweg über den Shipowner Ridge mit Zacken, Platte und Therma Wand. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge (Shipowner Ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_THE_RAMP",
+   "name": "The Ramp",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 2",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Spaltenhänge am Bonar",
+     "lat": -44.3822,
+     "lon": 168.7172,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rampe",
+     "lat": -44.3815,
+     "lon": 168.7205,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rampe",
+     "lat": -44.3812,
+     "lon": 168.7232,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -44.383,
+     "lon": 168.7255,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Zustieg",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Steile Firnrampe an der Südseite des Aufschwungs",
+     "von_z": 2450,
+     "bis_z": 2660,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Flacher Grat",
+     "von_z": 2660,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Eiskappe",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+   ],
+   "offen": "Die Seite warnt vor Lawinen und nennt mehrere Tote. Jahr und Namen fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge (The Ramp)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (North West Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "erstbegeher": "Samuel Turner, Harold Hodgkinson, Jack Murrell, George Robertson",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat nahe der Einmündung des Shipowner Ridge",
+     "lat": -44.3768,
+     "lon": 168.7188,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grataufschwungs",
+     "lat": -44.3792,
+     "lon": 168.7218,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Grat über dem Aufschwung",
+     "lat": -44.3812,
+     "lon": 168.7238,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -44.383,
+     "lon": 168.7255,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Nordwestgrat",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Grataufschwung, Nordhang",
+     "von_z": 2450,
+     "bis_z": 2680,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Flacher Grat zur Eiskappe",
+     "von_z": 2680,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Eiskappe und schmaler Grat",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge",
+    "https://alpineguides.co.nz/mount-aspiring"
+   ],
+   "offen": "Meist geführter Weg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Aspiring North West Ridge South Face climb route guide first ascent 1971 Moore Bennett"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_ASPIRING_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_ASPIRING_ABSTIEG",
+   "name": "Abstieg über den North West Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grat nahe der Einmündung des Shipowner Ridge",
+     "lat": -44.3768,
+     "lon": 168.7188,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Grataufschwungs",
+     "lat": -44.3792,
+     "lon": 168.7218,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Grat über dem Aufschwung",
+     "lat": -44.3812,
+     "lon": 168.7238,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiskappe",
+     "lat": -44.383,
+     "lon": 168.7255,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Aspiring",
+     "lat": -44.38417,
+     "lon": 168.72639,
+     "z": 3033,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Nordwestgrat",
+     "von_z": 2250,
+     "bis_z": 2450,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Grataufschwung, Nordhang",
+     "von_z": 2450,
+     "bis_z": 2680,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Flacher Grat zur Eiskappe",
+     "von_z": 2680,
+     "bis_z": 2900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    },
+    {
+     "name": "Eiskappe und schmaler Grat",
+     "von_z": 2900,
+     "bis_z": 3033,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/main-divide-of-the-southern-alps/mt-aspiring/north-west-ridge"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/mount-aspiring",
+    "https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea"
+   ],
+   "offen": "Die Führer steigen auf demselben Weg ab.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/main-divide/mt-aspiring-tititea (Abstieg)"
+   ],
+   "gleich_wie": "ROUTE_MOUNT_ASPIRING_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

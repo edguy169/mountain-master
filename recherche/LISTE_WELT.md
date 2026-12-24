@@ -758,7 +758,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 49.1 Neuseeländische Alpen, Mount Aspiring (1 Ziele, 3 Einträge)
 
-- [ ] Mount Aspiring (3033 m), 3, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING.json`
+- [x] Mount Aspiring (3033 m), 3, `recherche/massiv_56/OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_ASPIRING.json`
 
 ### Stück 48.1 Neuseeländische Alpen, Aoraki / Mount Cook (8 Ziele, 29 Einträge)
 
