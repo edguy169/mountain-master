@@ -20,16 +20,12 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 29 | Dorn Direct | 5.9 A4 | Yaniro, Olevsky, 06/1977 | |
 | 30 | Quo Vadis | 5.9 A4+ | J. Czyż, 11/2002 | MP 106683500/quo-vadis |
 | 33 | False Shield | 5.9 A4 | Cole, 1984 | |
-| 36 | PreMuir | 5.13c | R. Miller, J. Sjong, 05/2007 | climbing-history.org/climb/5423 |
-| 37 | The Shaft | 5.13c | Caldwell, Sagar, 05/2001 | MP-Forum 201049126: Muir, Shaft, Shield, 33 Längen |
 | 38 | Mediterraneo | 5.10 A5 | Gallegos, 1982 | |
-| 39 | The Direct Line (Platinum Wall) | 5.13+ | R. Miller, R. Rudolf, 10/2017 | climbing-history.org/climb/6378 |
 | 40 | Turning Point | 5.11 A4+ | Grossman, 1984 | climbing-history.org/climb/8627 |
 | 44 | Central Scrutinizer | 5.11c A4+ | Grossman, Ladin, 08/1988 | |
 | 46 | Ephemeron | 5.10 A4 | Adams, Wickstrom, 04/2018 | MP 114404271/ephemeron, am 24.12. wegen Zugriffsgrenze nicht gelesen |
 | 47 | Competitive Edge (The Real Nose) | 5.10+ A4 | Cole, Grossman, 1984 | |
 | 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
-| 52 | Adrift | 5.10+ A3+ | Quinlan, Pritchard, 05/1995 | |
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
 | 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
 | 62 | Block Party | 5.9 A4 | D. Turner, 06/2005 | |
@@ -38,7 +34,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 67 | Ring of Fire | 5.10 A5 | M. Smith, R. Jensen, 08/1996 | |
 | 69 | Nightmare on California Street | 5.10 A5 | Gardner, Hollinger, 07/1998 | climbing-history.org/climb/6700 |
 | 70 | Wyoming Sheep Ranch | 5.8 A4 | Barbella, Slater, 08/1984 | MP 201938266/wyoming-sheep-ranch, am 24.12. wegen Zugriffsgrenze nicht gelesen |
-| 71 | Heavy Metal and Tinker Toys | 5.9 A4+ | Ayad, Bridwell, Hausdoerffer, 07/1998 | |
 | 73 | Heartland | 5.10 A4+ | Barbella, Brand, 08/1987 | |
 | 75 | New Jersey Turnpike | 5.10 A4 | Hawkins, Kauk, Bard, Burton, 04/1977 | |
 | 76 | Gulf Stream | 5.9 A5 | Gerberding, Smith, Harpole, 06/1999 (SummitPost 1993, A4) | |
@@ -53,13 +48,11 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 98 | Plastic Surgery Disaster | 5.8 A5 | E. Kohl, 06/1991 | |
 | 99 | Bad Seed | 5.9 A4 | T. Johnson, B. Russell, 10/1988 | |
 | 101 | Bad to the Bone | 5.9+ A4 | J. Smith, L. Painkiher, 08/1984 | |
-| 102 | Secret Passage | 5.13c | Favresse, Villanueva, 10/2006 | |
 | 104 | On the Waterfront | 5.9 A4 | Bosque, Corbett, Schneider, 08/1986 | |
 | 105 | High Plains Dripper | 5.11 A5 | Kohl, Humphrey, 07/1989 | |
 | 106 | Pressure Cooker | 5.10 A4 | E. Kohl, 07/1992 (SummitPost 1990) | |
 | 107 | Get Whacked | 5.10 A5 | E. Kohl, 06/1992 | |
 | 108 | Chinese Water Torture | 5.11 A4 | McConachie, J. Smith, 07/1981 | |
-| 109 | Lost in Translation | 5.12 | Favresse, Ninov, 08/2006 | |
 | 110 | Dark Star | 5.10 A5 | Bridwell, Groaz, 11/1999 | |
 | | Waterfall Route | offen | Teske, Polk, 1975 | |
 | | Snake | offen | Franek, Walace, 1983 | |
@@ -77,3 +70,6 @@ Alle unter https://americanalpineclub.org/publications/aaj/
 - el-capitan-ephemeron/
 
 Außerdem: https://gripped.com/?p=40751 (Iron Hawk: erst 5 Längen nach Westen), https://www.mountainproject.com/route/107057624/el-cap-tree (Lage des Einstiegs von Iron Hawk und Native Son)
+
+Nachtrag zum Öffnen (diese sind eingetragen, aber nur nach Suchtreffern, die Seiten selbst noch nicht gelesen): Direct Line (AAJ 13201214580), PreMuir und The Shaft (planetmountain), Secret Passage (ukclimbing 70070), Lost in Translation (planetmountain), Adrift (planetmountain).
+Atlantis: Suchtreffer sagt, Einstieg in der Nische links der Block Party, erste zwei Längen bis Nischenoberkante, teilt Längen mit Tempest, großes Band bei zwei Dritteln. Vor dem Eintragen die AAJ-Seite oben lesen.

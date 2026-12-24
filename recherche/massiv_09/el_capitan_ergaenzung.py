@@ -304,3 +304,58 @@ R('NEPTUNE','Neptune',2021,'Brandon Adams, Kristoffer Wickstrom','VI 5.10 A4, 22
   [UKCN,MP+'120817875/neptune'],
   'Länge für Länge belegt aus dem Bericht eines Wiederholers: Platte, Space, Dawn Direct, Gelände der Tempest, South Seas, Pillar of the Community, Pacific Ocean Wall bis Island in the Sky, dann über Every Man for Himself und drei Längen der Tempest. Seitliche Lage geschätzt, die Tempest ist noch nicht eingetragen.',
   ['Seite geöffnet: '+MP+'120817875/neptune (Neptune)','Seite geöffnet: '+UKCN+' (Neptune)'])
+
+# --- fuenfte Runde (24.12.2026, nur Suchtreffer, Seiten noch nicht geoeffnet)
+CHD=CH+'6378';CHS=CH+'6381/the-shaft'
+
+R('DIRECT_LINE','The Direct Line (Platinum Wall)',2017,'Rob Miller, Roby Rudolf','VI 5.13+, 39 Seillängen, rund 914 m',"X",
+  von('THE_NOSE',bis='Einstieg')+[('Glatte Platten links der Nose',-58,1420)]+von('SALATH_WALL',ab='Half',bis='Half')+[('Standing Rock',-72,1700),('Triple Direct Ledge unter Camp IV',-38,1870),('Quergang unter dem Muir-Dach',-95,1900)]+von('MUIR_WALL',ab='Obere',bis='Obere')+[('Kante zwischen Muir Wall und Nose',-105,2060),('Ausstieg neben der Muir Wall',-122,'T')],
+  [S('Lange technische Plattenlängen',1700,'Platte',8,85,5,4),S('Hinauf zum Triple Direct Ledge',1870,'Steile Wand',8,90,5,4),S('Schwerer Quergang unter dem Dach',1950,'Quergang',8,92,5,4,markant=True),S('Kante und Ausstieg','T','Steile Wand',8,92,5,4)],
+  [AAJ+'13201214580',CHD,'https://explorersweb.com/first-female-free-ascent-of-el-capitans-platinum-wall/'],
+  'Belegt: Beginn links der Nose, 22 Plattenlängen, über den Half Dollar und Standing Rock zum Triple Direct Ledge, obere Hälfte über die PreMuir oder The Shaft, gebohrte Längen an der Kante zwischen Muir und Nose. Seitliche Lage geschätzt.',
+  ['The Direct Line Platinum Wall El Capitan Rob Miller pitches route description'],stufe='C')
+
+R('THE_SHAFT','The Shaft',2001,'Tommy Caldwell, Nick Sagar','VI 5.13c, 33 Seillängen',"X",
+  von('MUIR_WALL',bis='Obere')+[('Große Verschneidung als Umgehung der oberen Muir Wall',-145,2000),('Langer Quergang nach links',-178,2070)]+von('THE_SHIELD',ab='Ausstieg'),
+  [S('Große Verschneidung mit losem Block',2030,'Verschneidung',8,92,4,2,fest='brüchig'),S('Langer Quergang nach links',2075,'Quergang',8,92,5,1,markant=True),S('Letzte Längen mit dem Shield','T','Riss',8,90,4,2)],
+  [CHS,'https://www.planetmountain.com/en/news/climbing/much-mayr-and-guido-unterwurzacher-repeat-the-shaft-on-el-capitan-yosemite.html'],
+  'Belegt: freie Variante der Muir Wall, umgeht deren obere Längen durch ein großes Verschneidungssystem, langer Quergang nach links, Ende mit den letzten Längen des Shield. Genaue Lage geschätzt.',
+  ['The Shaft El Capitan 5.13c Caldwell Sagar Muir Wall variation pitches Shield headwall'],stufe='C')
+
+R('PREMUIR','PreMuir',2007,'Rob Miller, Justen Sjong','VI 5.13c, 33 Seillängen',"X",
+  von('MUIR_WALL',bis='Gray')+[('Eigene freie Längen neben der Muir Wall',-128,1880)]+von('THE_SHAFT',ab='Obere'),
+  [S('Eigene schwere Längen',1950,'Steile Wand',8,92,5,2)],
+  [CH+'5423','https://www.planetmountain.com/en/news/climbing/amity-warme-repeats-premuir-wall-el-capitan-yosemite.html'],
+  'Belegt: folgt Längen der Muir Wall, von The Shaft und vom Shield, dazu eigene Längen im Grad 5.13. Wo die eigenen Längen liegen, ist geschätzt.',
+  ['PreMuir El Capitan free route Sjong Miller follows Muir Wall pitches'],stufe='C')
+
+R('SECRET_PASSAGE','The Secret Passage',2008,'Nicolas Favresse, Sean Villanueva','VI 5.13c, 15 Seillängen',"X",
+  [("Einstieg mit Eagle's Way rechts des Zodiac",688,'F'),("Untere Längen mit Eagle's Way",700,1620),("Ende der Längen mit Eagle's Way",706,1720),('Feiner versteckter Riss, hinüber zur Bad to the Bone',722,1800),('Obere Längen mit Bad to the Bone',732,1880),('Ausstieg',736,'T')],
+  [S("Steile Längen mit Eagle's Way",1720,'Riss',8,95,4,2),S('Feiner Riss The Secret Passage',1810,'Riss',8,95,5,2,markant=True),S('Längen mit Bad to the Bone','T','Steile Wand',8,95,5,2)],
+  ['https://planetmountain.com/en/news/climbing/favresse-and-villanueva-discover-the-secret-passage-new-route-on-el-capitan-yosemite.html','https://www.ukclimbing.com/news/item.php?id=70070'],
+  "Belegt: rechts nahe dem Zodiac, erst Eagle's Way, dann eigene Längen und die oberen Längen der Bad to the Bone, durchgehend überhängend. Eine Quelle nennt 2006 als Jahr. Lage geschätzt.",
+  ['Secret Passage El Capitan Favresse Villanueva free route pitches Nose AAJ'],stufe='C')
+
+R('LOST_IN_TRANSLATION','Lost in Translation',2006,'Nicolas Favresse, Ivo Ninov','V 5.12c R, 10 Seillängen, rund 400 m',"IX",
+  [('Einstieg an der äußersten Ostwand',925,'F'),('Längen mit der Waterfall Route',934,1580),('Längen mit Get Whacked und Dark Star',944,1690),('Längen mit Chinese Water Torture',952,1770),('Ausstieg',948,'T')],
+  [S('Weit gesicherte Längen an kleinen Klemmgeräten','T','Riss',8,88,4,2,gefahr=None)],
+  ['https://www.ukclimbing.com/news/item.php?id=28814','https://www.planetmountain.com/en/news/climbing/favresse-and-ninov-lost-in-translation-on-el-capitan.html'],
+  'Belegt: äußerste Ostwand, benutzt Längen der Waterfall Route, von Get Whacked, Dark Star und Chinese Water Torture, meist weit gesichert. Lage zwischen diesen Routen geschätzt. In den letzten Jahren gab es dort laut Forum einen Felssturz.',
+  ['Lost in Translation El Capitan Favresse Ninov 2006 free route location'],stufe='C')
+
+PMA='https://planetmountain.com/en/news/climbing/el-capitan-peter-zabrok-and-sean-warren-make-long-awaited-first-repeat-of-adrift-in-yosemite.html'
+AAJH=AAJ+'12199922300'
+
+R('ADRIFT','Adrift',1994,'Steve Quinlan, Paul Pritchard','VI 5.11 A3+, rund 1000 m',"VII und A3",
+  von('DAWN_WALL',bis='Länge 7')+[('Schräge Schwächezone nach rechts',195,1680),('Querung über die Pacific Ocean Wall Seite',238,1760)]+von('PACIFIC_OCEAN_WALL',ab='Mittlere'),
+  [S('Schräg nach rechts oben',1800,'Quergang',8,92,4,2,markant=True),S('Obere Längen der Pacific Ocean Wall','T','Steile Wand',8,90,4,2)],
+  [PMA,'https://gripped.com/?p=21356'],
+  'Belegt von einem Erstbegeher: die ersten 8 Längen der heutigen freien Dawn Wall, dann an einer schrägen Schwäche nach rechts zur Pacific Ocean Wall. Dass mit Free Dawn die Dawn Wall gemeint ist, ist angenommen. Eine Liste nennt 1995 statt 1994.',
+  ['Adrift El Capitan 1995 Pritchard Quinlan new route American Alpine Journal'],stufe='B')
+
+R('HEAVY_METAL','Heavy Metal and Tinker Toys',1998,'Boulos Ayad, Jim Bridwell, Tyson Hausdoerffer','VI 5.9 A4+, 19 Seillängen',"V+ und A4",
+  [('Einstieg rund 10 m rechts der Continental Drift',342,'F'),('Erste Längen, meist nach rechts',385,1520),('Lose Schuppen und Kupferköpfe',432,1640),('Zurück zum Gulf Stream',470,1730)]+von('ATLANTIC_OCEAN_WALL',ab='Boston'),
+  [S('Ernste erste Länge mit Sturz zum Boden',1520,'Steile Wand',8,92,4,2,markant=True,gefahr=None),S('Nach rechts über lose Schuppen',1780,'Quergang',8,90,4,2,fest='brüchig'),S('Mit Atlantic Ocean Wall und New Jersey Turnpike','T','Steile Wand',8,90,4,2)],
+  [AAJH,AAJ85],
+  'Belegt: beginnt rund 10 m rechts von Wyoming Sheep Ranch und Continental Drift, 11 eigene Längen meist nach rechts, dann 2 Längen Atlantic Ocean Wall und der New Jersey Turnpike bis oben. Seitliche Lage geschätzt.',
+  ['Gerberding El Capitan new route Gulf Stream Kaos Heavy Metal and Tinker Toys Every Man for Himself AAJ','Gulf Stream El Capitan Gerberding 1999 New Jersey Turnpike Boston Tea Party route'])
