@@ -1,0 +1,3224 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_COAST_MOUNTAINS_MOUNT_WADDINGTON",
+ "name": "Mount Waddington",
+ "hoehe": 4019,
+ "lat": 51.37361,
+ "lon": -125.26333,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nordwestgipfel",
+   "lat": 51.3748,
+   "lon": -125.2655,
+   "z": 4000,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+  },
+  {
+   "art": "gipfel",
+   "name": "The Tooth",
+   "lat": 51.37062,
+   "lon": -125.26145,
+   "z": 3808,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "scharte",
+   "name": "Combatant Col",
+   "lat": 51.38659,
+   "lon": -125.25693,
+   "z": 3010,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "scharte",
+   "name": "Fury Gap",
+   "lat": 51.39124,
+   "lon": -125.33102,
+   "z": 2500,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+  },
+  {
+   "art": "markant",
+   "name": "Rainy Knob",
+   "lat": 51.36117,
+   "lon": -125.20544,
+   "z": 2043,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "huette",
+   "name": "Plummer Hut",
+   "lat": 51.37352,
+   "lon": -125.16468,
+   "z": 2663,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12200110700"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_WADDINGTON_SOUTH_FACE_SOUTHEAST_CHIMNEY_NORMAL_ROUTE",
+   "name": "Südwand (Wiessner und House)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fritz Wiessner",
+    "William House"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.7, bis etwa 60 Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dais Glacier",
+     "lat": 51.362,
+     "lon": -125.29,
+     "z": 2528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Dais Glacier",
+     "lat": 51.366,
+     "lon": -125.27,
+     "z": 3189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter der Südwand",
+     "lat": 51.3705,
+     "lon": -125.2665,
+     "z": 3357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne rechts in der Südwand",
+     "lat": 51.3722,
+     "lon": -125.265,
+     "z": 3659,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefleck in der Südwand",
+     "lat": 51.3727,
+     "lon": -125.2643,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg über den Dais Glacier",
+     "von_z": 2528,
+     "bis_z": 3189,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Firnhang zum Wandfuß",
+     "von_z": 3189,
+     "bis_z": 3357,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Über den Bergschrund",
+     "von_z": 3357,
+     "bis_z": 3440,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Rinne rechts der Wand",
+     "von_z": 3440,
+     "bis_z": 3659,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Schneefeld in Wandmitte",
+     "von_z": 3659,
+     "bis_z": 3720,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Steiler Fels mit Überhängen",
+     "von_z": 3720,
+     "bis_z": 3850,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Quergang nach Osten",
+     "von_z": 3850,
+     "bis_z": 3920,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Vereiste Ausstiege zum Gipfel",
+     "von_z": 3920,
+     "bis_z": 4019,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/",
+    "https://publications.americanalpineclub.org/articles/12193702100",
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Seite geöffnet https://explorersweb.com/climbing-the-unclimbable-mount-waddington/ (Geschichte 1934 bis 1936)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193702100 (House, The Ascent of Mt. Waddington)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)"
+   ],
+   "offen": "Jahr, Erstbegeher, Verlauf in Stichworten und die Grade 5.7, etwa 60 Grad, sind belegt. Lager am Dais Glacier bei 1787 m laut Quelle (Icefall Point), die Wegpunkte beginnen höher und sind nach dem Gelände geschätzt, ebenso alle Höhen in der Wand. Die Spielliste schreibt die Namen falsch (Wiesinger, Howes) und nennt Südostkamin; der Südostkamin gehört zum Weg über den Bravo Glacier von 1950."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_BRAVO_GLACIER_SOUTHEAST_CHIMNEYS",
+   "name": "Bravo Glacier und Südostkamine",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Richard Houston",
+    "Oscar Cook",
+    "Raymond de Saussure",
+    "William Long"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.7 AI3 M3+",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Rainy Knob",
+     "lat": 51.36117,
+     "lon": -125.20544,
+     "z": 2043,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Bravo Glacier",
+     "lat": 51.362,
+     "lon": -125.217,
+     "z": 2317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Bravo Glacier",
+     "lat": 51.364,
+     "lon": -125.228,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spearman Saddle",
+     "lat": 51.3628,
+     "lon": -125.24199,
+     "z": 3201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter dem Tooth",
+     "lat": 51.3695,
+     "lon": -125.2585,
+     "z": 3577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Tooth und Gipfelturm",
+     "lat": 51.3718,
+     "lon": -125.2622,
+     "z": 3713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkamins",
+     "lat": 51.373,
+     "lon": -125.263,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Rainy Knob auf den Gletscher",
+     "von_z": 2043,
+     "bis_z": 2317,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Brüche des Bravo Glacier",
+     "von_z": 2317,
+     "bis_z": 2770,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Zum Sattel unter dem Spearman Peak",
+     "von_z": 2770,
+     "bis_z": 3201,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Lange Flanke zum Tooth",
+     "von_z": 3201,
+     "bis_z": 3577,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 3577,
+     "bis_z": 3640,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Band zur Scharte",
+     "von_z": 3640,
+     "bis_z": 3713,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Felsgrat",
+     "von_z": 3713,
+     "bis_z": 3760,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Kamin mit Klemmblöcken",
+     "von_z": 3760,
+     "bis_z": 3900,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Gipfelrinne",
+     "von_z": 3900,
+     "bis_z": 4019,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106986754",
+    "https://publications.americanalpineclub.org/articles/12200110700",
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Seite geöffnet https://www.mountainproject.com/route/106986754 (Bravo Glacier)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)"
+   ],
+   "offen": "Jahr (Juli 1950), Erstbegeher, Verlauf und Grade (V, 5.7, AI3, M3+) sind belegt; heute der übliche Weg. Höhen der Zwischenpunkte und Steilheit geschätzt. Fehlt in der Spielliste als eigener Weg."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_SOUTH_FACE_VARIATION_1977",
+   "name": "Südwand, Variante von 1977",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jack Tackle",
+    "Kenneth Currens"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dais Glacier",
+     "lat": 51.362,
+     "lon": -125.29,
+     "z": 2528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Dais Glacier",
+     "lat": 51.366,
+     "lon": -125.27,
+     "z": 3189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter der Südwand",
+     "lat": 51.3705,
+     "lon": -125.2665,
+     "z": 3357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandstufe links der Originalroute",
+     "lat": 51.3718,
+     "lon": -125.2655,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg über den Dais Glacier",
+     "von_z": 2528,
+     "bis_z": 3189,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197854904"
+    },
+    {
+     "name": "Firnhang zum Wandfuß",
+     "von_z": 3189,
+     "bis_z": 3357,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197854904"
+    },
+    {
+     "name": "Unterer Wandteil auf der Originalroute",
+     "von_z": 3357,
+     "bis_z": 3640,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197854904"
+    },
+    {
+     "name": "Variante im oberen Wandteil",
+     "von_z": 3640,
+     "bis_z": 3900,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197854904"
+    },
+    {
+     "name": "Vereiste Ausstiege",
+     "von_z": 3900,
+     "bis_z": 4019,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197854904"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197854904",
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)",
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys"
+   ],
+   "offen": "Verlauf geschätzt: Belegt ist nur, dass Tackle und Currens 1977 die dritte Durchsteigung der Südwand mit einer etwa 360 m langen Variante zur Originalroute machten. Wo die Variante liegt und wie schwer sie ist, steht in keiner geöffneten Quelle."
+  },
+  {
+   "id": "ROUTE_MOUNT_WADDINGTON_NORTHWEST_SUMMIT_MAIN_SUMMIT_ROUTE",
+   "name": "Von Fury Gap über Nordwestgrat und Nordwestgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, oberer Grat D 5.7",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fury Gap",
+     "lat": 51.39124,
+     "lon": -125.33102,
+     "z": 2500,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 51.3885,
+     "lon": -125.312,
+     "z": 2951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Nordwestgrat",
+     "lat": 51.3815,
+     "lon": -125.285,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angel Glacier",
+     "lat": 51.379,
+     "lon": -125.268,
+     "z": 3697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Angel Glacier",
+     "lat": 51.3765,
+     "lon": -125.2668,
+     "z": 3888,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels und Firn am unteren Grat",
+     "von_z": 2500,
+     "bis_z": 2951,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Langer Nordwestgrat",
+     "von_z": 2951,
+     "bis_z": 3200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Querung auf den Angel Glacier",
+     "von_z": 3200,
+     "bis_z": 3697,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Brüche des Angel Glacier",
+     "von_z": 3697,
+     "bis_z": 3888,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Hang zum Nordwestgipfel",
+     "von_z": 3888,
+     "bis_z": 4000,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Brüchiger Grat zum Hauptgipfel",
+     "von_z": 4000,
+     "bis_z": 4019,
+     "baustein": "Raueis und Eispilz",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198617902",
+    "https://publications.americanalpineclub.org/articles/12200521202",
+    "https://www.ukclimbing.com/news/item.php?id=72042"
+   ],
+   "gesucht": [
+    "Waddington 1979 McNerthney pillar 1982 Northwest Ridge first ascent Risse Kiwi route Waddington history Don Serl Flavelle-Lane",
+    "Waddington \"Risse Route\" first ascent Steve Risse; Waddington south ridge climb; Angel Glacier route Northwest Summit from Fury Gap",
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/ (West Ridge)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)"
+   ],
+   "offen": "Der Weg von Fury Gap zum Nordwestgipfel ist belegt (etwa 1956 begangen); der Grat vom Nordwest- zum Hauptgipfel ist mit 220 m, D 5.7 belegt. Wer die ganze Linie zuerst ging, fand sich nirgends, deshalb kein Jahr. Zwischenpunkte, Höhen und Schwierigkeit im unteren Teil geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_NORTHWEST_SUMMIT_1928_MUNDAY",
+   "name": "Versuch der Mundays von 1928 (Westgrat und Angel Glacier)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1928,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Don Munday",
+    "Phyllis Munday"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fury Gap",
+     "lat": 51.39124,
+     "lon": -125.33102,
+     "z": 2500,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 51.3885,
+     "lon": -125.312,
+     "z": 2951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Westgrat bei 3300 m",
+     "lat": 51.38,
+     "lon": -125.28,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angel Glacier",
+     "lat": 51.379,
+     "lon": -125.268,
+     "z": 3697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen am unteren Grat",
+     "von_z": 2500,
+     "bis_z": 2951,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=72042"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 2951,
+     "bis_z": 3300,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=72042"
+    },
+    {
+     "name": "Auf den Angel Glacier",
+     "von_z": 3300,
+     "bis_z": 3697,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=72042"
+    },
+    {
+     "name": "Eiswand zum Nordwestgipfel",
+     "von_z": 3697,
+     "bis_z": 4000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/news/item.php?id=72042"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/news/item.php?id=72042",
+    "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/",
+    "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/ (West Ridge)",
+    "Seite geöffnet https://explorersweb.com/climbing-the-unclimbable-mount-waddington/ (Geschichte 1934 bis 1936)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)"
+   ],
+   "offen": "Belegt: erste Besteigung des Nordwestgipfels 1928, unterer Westgrat bis etwa 3300 m und dann Angel Glacier. Der Hauptgipfel wurde nicht erreicht. Ausgangspunkt, Punkte dazwischen und Schwierigkeit geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_WADDINGTON_EAST_SPUR",
+   "name": "Ostsporn",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Fuller",
+    "Liska",
+    "Patterson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Tiedemann Glacier",
+     "lat": 51.3785,
+     "lon": -125.245,
+     "z": 2563,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostsporn",
+     "lat": 51.3755,
+     "lon": -125.255,
+     "z": 3338,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Ostsporn",
+     "lat": 51.3743,
+     "lon": -125.26,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Tiedemann Glacier auf den Sporn",
+     "von_z": 2563,
+     "bis_z": 3338,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200110700"
+    },
+    {
+     "name": "Felsiger Sporn",
+     "von_z": 3338,
+     "bis_z": 3760,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200110700"
+    },
+    {
+     "name": "Vereiste Gipfelfelsen",
+     "von_z": 3760,
+     "bis_z": 4019,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200110700"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200110700"
+   ],
+   "gesucht": [
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "1965 Waddington East Spur Beckey Liska Patterson Fuller new route American Alpine Journal 1966",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)",
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)"
+   ],
+   "offen": "Verlauf geschätzt: Belegt sind nur Name, Jahr 1965 und die vier Beteiligten Beckey, Fuller, Liska und Patterson. Die Vornamen von Fuller, Liska und Patterson nennt die Quelle nicht. Lage des Sporns, alle Punkte, Gelände und Schwierigkeit sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_WADDINGTON_WADDINGTONCOMBATANT_TRAVERSE_LINE",
+   "name": "Überschreitung Waddington und Combatant",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Don Serl",
+    "Peter Croft",
+    "Greg Foweraker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, 5.9, bis 60 Grad",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fury Gap",
+     "lat": 51.39124,
+     "lon": -125.33102,
+     "z": 2500,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": 51.3885,
+     "lon": -125.312,
+     "z": 2951,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Nordwestgrat",
+     "lat": 51.3815,
+     "lon": -125.285,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angel Glacier",
+     "lat": 51.379,
+     "lon": -125.268,
+     "z": 3697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Angel Glacier",
+     "lat": 51.3765,
+     "lon": -125.2668,
+     "z": 3888,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptgipfel des Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    },
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Combatant",
+     "lat": 51.39251,
+     "lon": -125.24614,
+     "z": 3762,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fels und Firn am unteren Grat",
+     "von_z": 2500,
+     "bis_z": 2951,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Nordwestgrat zum Biwak",
+     "von_z": 2951,
+     "bis_z": 3200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Auf den Angel Glacier",
+     "von_z": 3200,
+     "bis_z": 3697,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Angel Glacier",
+     "von_z": 3697,
+     "bis_z": 3888,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Gipfelturm auf dem üblichen Weg",
+     "von_z": 3888,
+     "bis_z": 4019,
+     "baustein": "Raueis und Eispilz",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Abstieg über den Angel Glacier",
+     "von_z": 4019,
+     "bis_z": 3400,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Zum Combatant Col",
+     "von_z": 3400,
+     "bis_z": 3010,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Westwand des Combatant",
+     "von_z": 3010,
+     "bis_z": 3550,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    },
+    {
+     "name": "Zum Nordgipfel und Hauptgipfel",
+     "von_z": 3550,
+     "bis_z": 3762,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198617902"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198617902",
+    "https://publications.americanalpineclub.org/articles/12200521202",
+    "https://publications.americanalpineclub.org/articles/12200110700"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington 1979 McNerthney pillar 1982 Northwest Ridge first ascent Risse Kiwi route Waddington history Don Serl Flavelle-Lane",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (Traverse 1985)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200521202 (Wiederholung 2004)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)"
+   ],
+   "offen": "Belegt: 26. bis 30. Juli 1985, Reihenfolge Fury Gap, Nordwestgrat, Angel Glacier, Waddington, Combatant Col, Westwand des Combatant und weiter über Tiedemann, Asperity und die Serra zur Plummer Hut. Hier endet die Linie am Combatant, deshalb unter der Waddington-Höhe und mit Höhenverlust vom Waddington zum Col (geht runter). Die Wiederholung von 2004 wird mit ED+, 5.9 und 60 Grad bewertet. Punkte und Abschnitte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MOUNT_WADDINGTON_SOUTH_RIDGE",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Dais Glacier",
+     "lat": 51.366,
+     "lon": -125.27,
+     "z": 3189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 51.368,
+     "lon": -125.26,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Tooth",
+     "lat": 51.37,
+     "lon": -125.2625,
+     "z": 3653,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Tooth und Gipfelturm",
+     "lat": 51.3718,
+     "lon": -125.2622,
+     "z": 3713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Grat",
+     "von_z": 3189,
+     "bis_z": 3450,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Waddington"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "von_z": 3450,
+     "bis_z": 3653,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Waddington"
+    },
+    {
+     "name": "Türme zur Scharte",
+     "von_z": 3653,
+     "bis_z": 3713,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Waddington"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3713,
+     "bis_z": 4019,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Waddington"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Waddington \"Risse Route\" first ascent Steve Risse; Waddington south ridge climb; Angel Glacier route Northwest Summit from Fury Gap",
+    "Waddington south ridge climbed Northwest Peak \"south ridge\" first ascent Coast Mountains",
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)"
+   ],
+   "offen": "Nur der Name ist belegt, und auch nur durch die Spielliste: Keine gefundene Quelle beschreibt eine Begehung eines Südgrats am Hauptgipfel; die angegebene Quelle belegt nur den Berg. Verlauf, Gelände und Schwierigkeit sind vollständig geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_COMPLETE_WEST_RIDGE",
+   "name": "Vollständiger Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Simon Richardson",
+    "Ian Welsted"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fury Gap",
+     "lat": 51.39124,
+     "lon": -125.33102,
+     "z": 2500,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fireworks Peak",
+     "lat": 51.38647,
+     "lon": -125.30174,
+     "z": 3188,
+     "genau": "belegt"
+    },
+    {
+     "name": "Herald Peak",
+     "lat": 51.38493,
+     "lon": -125.31073,
+     "z": 3120,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bodyguard Peak",
+     "lat": 51.3838,
+     "lon": -125.29561,
+     "z": 3316,
+     "genau": "belegt"
+    },
+    {
+     "name": "Councillor Peak",
+     "lat": 51.38171,
+     "lon": -125.29183,
+     "z": 3349,
+     "genau": "belegt"
+    },
+    {
+     "name": "Epaulette Ridge",
+     "lat": 51.379,
+     "lon": -125.278,
+     "z": 3678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "False Summit",
+     "lat": 51.3752,
+     "lon": -125.2668,
+     "z": 3980,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Grattürme zum Fireworks Peak",
+     "von_z": 2500,
+     "bis_z": 3188,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Zum Herald Peak",
+     "von_z": 3188,
+     "bis_z": 3120,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Men at Arms und Bodyguard",
+     "von_z": 3120,
+     "bis_z": 3316,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Zum Councillor",
+     "von_z": 3316,
+     "bis_z": 3349,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Versteckte Rinne und Epaulette Ridge",
+     "von_z": 3349,
+     "bis_z": 3678,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Oberer Epaulette Ridge",
+     "von_z": 3678,
+     "bis_z": 3980,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Zum Nordwestgipfel",
+     "von_z": 3980,
+     "bis_z": 4000,
+     "baustein": "Raueis und Eispilz",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    },
+    {
+     "name": "Zentraler Kamin im Gipfelturm",
+     "von_z": 4000,
+     "bis_z": 4019,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/",
+    "https://www.ukclimbing.com/news/item.php?id=72042"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mt-waddington-complete-west-ridge/ (West Ridge)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)",
+    "Waddington south ridge climbed Northwest Peak \"south ridge\" first ascent Coast Mountains"
+   ],
+   "offen": "Belegt: August 2019, erste vollständige Begehung des Westgrats von Fury Gap mit den genannten Gipfeln, Abstieg über den Bravo Glacier. Einen Gesamtgrad gibt es nicht. Zwischen Fireworks und Herald Peak geht es kurz runter. Höhen am Epaulette Ridge und die Schwierigkeit je Abschnitt geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_FLAVELLE_LANE",
+   "name": "Nordwandrinne (Flavelle und Lane)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Scott Flavelle",
+    "Dave Lane"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 5.8, 55 Grad",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 51.379,
+     "lon": -125.2615,
+     "z": 3437,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne in der Nordwand",
+     "lat": 51.3772,
+     "lon": -125.263,
+     "z": 3717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Nordwestgipfel",
+     "lat": 51.3757,
+     "lon": -125.2645,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col unter die Nordwand",
+     "von_z": 3010,
+     "bis_z": 3437,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200521202"
+    },
+    {
+     "name": "Unterer Teil der Rinne",
+     "von_z": 3437,
+     "bis_z": 3717,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200521202"
+    },
+    {
+     "name": "Enge Eisrinne",
+     "von_z": 3717,
+     "bis_z": 3870,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200521202"
+    },
+    {
+     "name": "Rechtsschwenk zum Gipfel",
+     "von_z": 3870,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200521202"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200521202",
+    "https://publications.americanalpineclub.org/articles/12200110700",
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Waddington 1979 McNerthney pillar 1982 Northwest Ridge first ascent Risse Kiwi route Waddington history Don Serl Flavelle-Lane",
+    "Waddington \"Flavelle\" \"Lane\" couloir 1979 first ascent Northwest Summit; \"Risse Route\" 1984; Kiwi route 1981 Rowat Richards; McNerthney 1985",
+    "bivouac.com Mount Waddington Flavelle-Lane route first ascent year Scott Flavelle Dave Lane Northwest Peak couloir; Rowat Richards Kiwi route year",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200521202 (Coast Mountains 2004)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)"
+   ],
+   "offen": "Name, Verlauf in Stichworten (Nordwandrinne zum Nordwestgipfel, etwa 980 m) und Grad TD+ 5.8 55 Grad sind belegt. Das Jahr der Erstbegehung wurde in keiner Quelle gefunden. 2012 erster Alleingang des Berges über diesen Weg durch Colin Haley. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_MCNERTHNEY_PILLAR",
+   "name": "McNerthney-Pfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Pat McNerthney",
+    "Dan McNerthney"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1/2, 5.10",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Pfeilers",
+     "lat": 51.3785,
+     "lon": -125.26,
+     "z": 3432,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 51.377,
+     "lon": -125.2618,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zum Pfeilerfuß",
+     "von_z": 3010,
+     "bis_z": 3432,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Unterer Felspfeiler",
+     "von_z": 3432,
+     "bis_z": 3700,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Gemischtes Gelände zum Nordwestgipfel",
+     "von_z": 3700,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718501",
+    "https://www.mountainproject.com/route/108375910"
+   ],
+   "gesucht": [
+    "Waddington \"Flavelle\" \"Lane\" couloir 1979 first ascent Northwest Summit; \"Risse Route\" 1984; Kiwi route 1981 Rowat Richards; McNerthney 1985",
+    "McNerthney brothers Waddington north face buttress 1986 new route Bebie Stoddard Combatant 1986",
+    "Waddington 1979 McNerthney pillar 1982 Northwest Ridge first ascent Risse Kiwi route Waddington history Don Serl Flavelle-Lane",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718501 (Neue Wege 1986)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)"
+   ],
+   "offen": "Belegt: 24. Juli 1986, zentraler Felspfeiler gleich rechts der Flavelle-Lane-Rinne (andere Quelle: links), ED1/2, 5.10, gemischt, etwa 980 m zum Nordwestgipfel. Zweite Begehung 2013. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_STODDARD_BEBIE_COULOIR",
+   "name": "Nordwandrinne zum Angel Glacier (Stoddard und Bebie)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1986,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "John Stoddard",
+    "Mark Bebie"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der rechtsziehenden Rinne",
+     "lat": 51.381,
+     "lon": -125.264,
+     "z": 3232,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Angel Glacier",
+     "lat": 51.379,
+     "lon": -125.268,
+     "z": 3697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Angel Glacier",
+     "lat": 51.3765,
+     "lon": -125.2668,
+     "z": 3888,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col zur Rinne",
+     "von_z": 3010,
+     "bis_z": 3232,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Rechtsziehende Rinne",
+     "von_z": 3232,
+     "bis_z": 3697,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Angel Glacier",
+     "von_z": 3697,
+     "bis_z": 3888,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    },
+    {
+     "name": "Gipfelturm",
+     "von_z": 3888,
+     "bis_z": 4019,
+     "baustein": "Raueis und Eispilz",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198718501"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198718501"
+   ],
+   "gesucht": [
+    "McNerthney brothers Waddington north face buttress 1986 new route Bebie Stoddard Combatant 1986",
+    "Waddington \"Flavelle\" \"Lane\" couloir 1979 first ascent Northwest Summit; \"Risse Route\" 1984; Kiwi route 1981 Rowat Richards; McNerthney 1985",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198718501 (Neue Wege 1986)",
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Waddington 1979 McNerthney pillar 1982 Northwest Ridge first ascent Risse Kiwi route Waddington history Don Serl Flavelle-Lane"
+   ],
+   "offen": "Belegt: 1986, eine rechtsziehende Rinne in der Nordwand zum Angel Glacier; danach stiegen die beiden auf den Waddington. Grad unbekannt, Punkte, Eisschwierigkeit und der Gipfelteil geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_KIWI_ROUTE",
+   "name": "Kiwi-Route in der Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Stuart Ross",
+    "Annette Richards"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7 AI3 M3+",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Combatant Col",
+     "lat": 51.38659,
+     "lon": -125.25693,
+     "z": 3010,
+     "genau": "belegt"
+    },
+    {
+     "name": "Linker Teil der Nordwand",
+     "lat": 51.3792,
+     "lon": -125.2585,
+     "z": 3296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schnee- und Eisrippe",
+     "lat": 51.3772,
+     "lon": -125.26,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band zum Gipfelturm",
+     "lat": 51.3752,
+     "lon": -125.2618,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col an den Wandfuß",
+     "von_z": 3010,
+     "bis_z": 3296,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109600896"
+    },
+    {
+     "name": "Schnee- und Eisrippe",
+     "von_z": 3296,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109600896"
+    },
+    {
+     "name": "Zum Band unter dem Gipfelturm",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109600896"
+    },
+    {
+     "name": "Kamin an der Scharte",
+     "von_z": 3850,
+     "bis_z": 4019,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109600896"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109600896",
+    "https://publications.americanalpineclub.org/articles/12198617902"
+   ],
+   "gesucht": [
+    "Waddington \"Flavelle\" \"Lane\" couloir 1979 first ascent Northwest Summit; \"Risse Route\" 1984; Kiwi route 1981 Rowat Richards; McNerthney 1985",
+    "bivouac.com Mount Waddington Flavelle-Lane route first ascent year Scott Flavelle Dave Lane Northwest Peak couloir; Rowat Richards Kiwi route year",
+    "Waddington north face \"Kiwi route\" Rowat Richards first ascent year American Alpine Journal",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12198617902 (erste Wiederholung 1985)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)"
+   ],
+   "offen": "Belegt: 18. September 1979, 939 m, von links in die Nordwand über eine Schnee- und Eisrippe und einen Kamin zum Gipfel, 5.7 AI3 M3+. Punkte und Höhen geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_RISSE_ROUTE",
+   "name": "Risse-Route (Südwand des Nordwestgipfels)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Steven Risse",
+    "Andy Tuthill"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.7",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dais Glacier",
+     "lat": 51.362,
+     "lon": -125.29,
+     "z": 2528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Dais Glacier",
+     "lat": 51.366,
+     "lon": -125.27,
+     "z": 3189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Nordwestgipfel",
+     "lat": 51.3718,
+     "lon": -125.2675,
+     "z": 3404,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Strebepfeiler",
+     "lat": 51.3735,
+     "lon": -125.2668,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "False Summit",
+     "lat": 51.3752,
+     "lon": -125.2668,
+     "z": 3980,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg über den Dais Glacier",
+     "von_z": 2528,
+     "bis_z": 3189,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/"
+    },
+    {
+     "name": "Firnbecken",
+     "von_z": 3189,
+     "bis_z": 3404,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/"
+    },
+    {
+     "name": "Einstiegsrinne und vereiste Rampe",
+     "von_z": 3404,
+     "bis_z": 3700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/"
+    },
+    {
+     "name": "Fliegender Strebepfeiler",
+     "von_z": 3700,
+     "bis_z": 3980,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/"
+    },
+    {
+     "name": "Gipfelschneide",
+     "von_z": 3980,
+     "bis_z": 4000,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/",
+    "https://cascadeclimbers.com/forum/topic/26935-tr-mount-waddington-northwest-peak-risse-route-7302004"
+   ],
+   "gesucht": [
+    "Waddington 1979 McNerthney pillar 1982 Northwest Ridge first ascent Risse Kiwi route Waddington history Don Serl Flavelle-Lane",
+    "Tuthill Risse 1987 Waddington northwest peak south face new route Risse Route first ascent year",
+    "\"Risse Route\" Waddington northwest peak August 1987 Tuthill Anderson Bebie",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-british-columbia-mount-waddington-and-other-peaks/ (Waddington and other peaks)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193702100 (House, The Ascent of Mt. Waddington)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)"
+   ],
+   "offen": "Belegt: neue Route in der etwa 900 m hohen Südwand des Nordwestgipfels, begangen an einem 5. August, IV 5.7, 17 Seillängen. Der Bericht erschien 1988 und nennt das Jahr nicht, deshalb bleibt es leer (vermutlich 1987). Erste Wiederholung 2004 laut Forum. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_NW_SUMMIT_SOUTHWEST_BUTTRESS",
+   "name": "Südwestpfeiler des Nordwestgipfels",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Paul McSorley",
+    "Ines Papert",
+    "Mayan Smith-Gobat"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1, 5.11+ WI3 M5",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Dais Glacier",
+     "lat": 51.362,
+     "lon": -125.29,
+     "z": 2528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Dais Glacier",
+     "lat": 51.366,
+     "lon": -125.27,
+     "z": 3189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestpfeilers",
+     "lat": 51.3735,
+     "lon": -125.27,
+     "z": 3478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 51.3742,
+     "lon": -125.2675,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgipfel",
+     "lat": 51.3748,
+     "lon": -125.2655,
+     "z": 4000,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg über den Dais Glacier",
+     "von_z": 2528,
+     "bis_z": 3189,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213606"
+    },
+    {
+     "name": "Firn zum Pfeilerfuß",
+     "von_z": 3189,
+     "bis_z": 3478,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213606"
+    },
+    {
+     "name": "Steiler Felspfeiler",
+     "von_z": 3478,
+     "bis_z": 3800,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213606"
+    },
+    {
+     "name": "Messerscharfer Grat",
+     "von_z": 3800,
+     "bis_z": 4000,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213606"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213606",
+    "https://alpinist.com/?p=50652",
+    "https://gripped.com/?p=18285"
+   ],
+   "gesucht": [
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Waddington south ridge climbed Northwest Peak \"south ridge\" first ascent Coast Mountains",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)"
+   ],
+   "offen": "Belegt: 18. und 19. August 2015, 800 m, über 20 Seillängen, 5.11+ WI3 M5 ED1, endet am Nordwestgipfel. Versuch 2011 durch Jason Kruk und Tony Richardson. Punkte geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_COWBOY_WAY",
+   "name": "Cowboy Way (obere Südostwand und Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.9 WI3",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Spearman Saddle",
+     "lat": 51.3628,
+     "lon": -125.24199,
+     "z": 3201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der oberen Südostwand",
+     "lat": 51.3685,
+     "lon": -125.253,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 51.3718,
+     "lon": -125.259,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Spearman Saddle unter die Wand",
+     "von_z": 3201,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cowboy-way/153091"
+    },
+    {
+     "name": "Obere Südostwand",
+     "von_z": 3300,
+     "bis_z": 3700,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cowboy-way/153091"
+    },
+    {
+     "name": "Südostgrat zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 4019,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cowboy-way/153091"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/cowboy-way/153091"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Seite geöffnet https://www.summitpost.org/cowboy-way/153091 (Cowboy Way)",
+    "American Alpine Journal Mount Waddington new route Northwest Summit southwest face northeast face first ascent",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Waddington \"Risse Route\" first ascent Steve Risse; Waddington south ridge climb; Angel Glacier route Northwest Summit from Fury Gap"
+   ],
+   "offen": "Belegt: Name, obere Südostwand zum Südostgrat, etwa 1150 m ab Spearman Col, IV 5.9 WI3. Wer und wann steht nicht dort und wurde sonst nicht gefunden. Punkte geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_SOUTHEAST_RIDGE_ATTEMPT_1934",
+   "name": "Versuch von 1934 Richtung Südostgrat",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Neal Carter",
+    "Alan Lambert",
+    "Alec Dalgleish",
+    "Eric Brooks"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Dais Glacier",
+     "lat": 51.362,
+     "lon": -125.29,
+     "z": 2528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Dais Glacier",
+     "lat": 51.366,
+     "lon": -125.27,
+     "z": 3189,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zum Südostgrat",
+     "lat": 51.37,
+     "lon": -125.2625,
+     "z": 3653,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Franklin Glacier und Dais Glacier",
+     "von_z": 2528,
+     "bis_z": 3189,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    },
+    {
+     "name": "Rinne in der Südseite",
+     "von_z": 3189,
+     "bis_z": 3653,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/climbing-the-unclimbable-mount-waddington/"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Seite geöffnet https://explorersweb.com/climbing-the-unclimbable-mount-waddington/ (Geschichte 1934 bis 1936)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)",
+    "Seite geöffnet https://www.alpineinstitute.com/?p=109675 (Besteigungen)"
+   ],
+   "offen": "Belegt: 1934 versuchte die Gruppe eine Rinne in der Südseite Richtung Südostgrat und kam auf etwa 3700 m; Alec Dalgleish stürzte am 26. Juni tödlich ab. Genaue Lage, Gelände und Schwierigkeit geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Bravo Glacier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1950,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Richard Houston",
+    "Oscar Cook",
+    "Raymond de Saussure",
+    "William Long"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.7 AI3 M3+",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Rainy Knob",
+     "lat": 51.36117,
+     "lon": -125.20544,
+     "z": 2043,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Bravo Glacier",
+     "lat": 51.362,
+     "lon": -125.217,
+     "z": 2317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Bravo Glacier",
+     "lat": 51.364,
+     "lon": -125.228,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spearman Saddle",
+     "lat": 51.3628,
+     "lon": -125.24199,
+     "z": 3201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter dem Tooth",
+     "lat": 51.3695,
+     "lon": -125.2585,
+     "z": 3577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Tooth und Gipfelturm",
+     "lat": 51.3718,
+     "lon": -125.2622,
+     "z": 3713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkamins",
+     "lat": 51.373,
+     "lon": -125.263,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Rainy Knob auf den Gletscher",
+     "von_z": 2043,
+     "bis_z": 2317,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Brüche des Bravo Glacier",
+     "von_z": 2317,
+     "bis_z": 2770,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Zum Sattel unter dem Spearman Peak",
+     "von_z": 2770,
+     "bis_z": 3201,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Lange Flanke zum Tooth",
+     "von_z": 3201,
+     "bis_z": 3577,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 3577,
+     "bis_z": 3640,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Band zur Scharte",
+     "von_z": 3640,
+     "bis_z": 3713,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Felsgrat",
+     "von_z": 3713,
+     "bis_z": 3760,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Kamin mit Klemmblöcken",
+     "von_z": 3760,
+     "bis_z": 3900,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Gipfelrinne",
+     "von_z": 3900,
+     "bis_z": 4019,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106986754",
+    "https://publications.americanalpineclub.org/articles/12200110700",
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Seite geöffnet https://www.mountainproject.com/route/106986754 (Bravo Glacier)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)"
+   ],
+   "offen": "Leichtester und heute üblichster Weg ist der über den Bravo Glacier von 1950; Höhen und Steilheit geschätzt.",
+   "gleich_wie": "MM_NEU_MOUNT_WADDINGTON_BRAVO_GLACIER_SOUTHEAST_CHIMNEYS"
+  },
+  {
+   "id": "MM_NEU_MOUNT_WADDINGTON_ABSTIEG",
+   "name": "Üblicher Abstieg (Bravo Glacier)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1950,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Richard Houston",
+    "Oscar Cook",
+    "Raymond de Saussure",
+    "William Long"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.7 AI3 M3+",
+   "grad_uiaa": "5",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Rainy Knob",
+     "lat": 51.36117,
+     "lon": -125.20544,
+     "z": 2043,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unterer Bravo Glacier",
+     "lat": 51.362,
+     "lon": -125.217,
+     "z": 2317,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Bravo Glacier",
+     "lat": 51.364,
+     "lon": -125.228,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spearman Saddle",
+     "lat": 51.3628,
+     "lon": -125.24199,
+     "z": 3201,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund unter dem Tooth",
+     "lat": 51.3695,
+     "lon": -125.2585,
+     "z": 3577,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen Tooth und Gipfelturm",
+     "lat": 51.3718,
+     "lon": -125.2622,
+     "z": 3713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelkamins",
+     "lat": 51.373,
+     "lon": -125.263,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Waddington",
+     "lat": 51.37371,
+     "lon": -125.26353,
+     "z": 4019,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Rainy Knob auf den Gletscher",
+     "von_z": 2043,
+     "bis_z": 2317,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Brüche des Bravo Glacier",
+     "von_z": 2317,
+     "bis_z": 2770,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Zum Sattel unter dem Spearman Peak",
+     "von_z": 2770,
+     "bis_z": 3201,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Lange Flanke zum Tooth",
+     "von_z": 3201,
+     "bis_z": 3577,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Bergschrund",
+     "von_z": 3577,
+     "bis_z": 3640,
+     "baustein": "Randkluft",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Band zur Scharte",
+     "von_z": 3640,
+     "bis_z": 3713,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Felsgrat",
+     "von_z": 3713,
+     "bis_z": 3760,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754"
+    },
+    {
+     "name": "Abseilen durch den Gipfelturm",
+     "von_z": 3760,
+     "bis_z": 4019,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106986754",
+     "abseilen": true,
+     "hoehe_m": 260
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106986754",
+    "https://publications.americanalpineclub.org/articles/12200110700",
+    "https://en.wikipedia.org/wiki/Mount_Waddington"
+   ],
+   "gesucht": [
+    "Mount Waddington climbing history routes 1936 Wiessner House Bravo Glacier 1950 Beckey south face first ascents",
+    "Waddington East Spur 1965 Beckey Fuller Liska Patterson; East Ridge; Angel Glacier route; Bravo Glacier 1950 Sierra Club first ascent Southeast Chimneys",
+    "Seite geöffnet https://www.mountainproject.com/route/106986754 (Bravo Glacier)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12200110700 (Tiedemann und Waddington)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Waddington (Mount Waddington)"
+   ],
+   "offen": "Belegt ist, dass man am selben Weg absteigt und den Gipfelturm abseilt. Länge der Abseilstrecke und Höhen geschätzt."
+  }
+ ]
+}
