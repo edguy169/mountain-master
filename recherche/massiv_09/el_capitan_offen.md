@@ -31,9 +31,6 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | 50 | Disorderly Conduct | 5.9 A4+ | Hollinger, Smart, Groendycke, 05/1998 | |
 | 52 | Adrift | 5.10+ A3+ | Quinlan, Pritchard, 05/1995 | |
 | 55 | Martyr's Brigade | 5.11 A5 | J. Beyer, 05/2002 | |
-| 57A | Hockey Night in Canada | A3 | Beckham, Flavelle, Lane, 05/1980 | gripped.com/?p=39445, Umbau der Wall of Early Morning Light |
-| 58 | Neptune | 5.10 A4 | Adams, Wickstrom, 05/2021 | MP 120817875/neptune, am 24.12. wegen Zugriffsgrenze nicht gelesen |
-| 59 | Space | 5.10 A4 | C. Cole, 07/1985 | AAJ 12198615703: beginnt rechts der Mescalito, Mitte gemeinsam, endet links |
 | 61 | Atlantis | 5.8 A4 | D. Turner, 09/2005 | |
 | 62 | Block Party | 5.9 A4 | D. Turner, 06/2005 | |
 | 63 | Tempest | 5.8 A4+ | Hornibrook, Lloyd, Jarrett, 06/1993 | |
@@ -68,3 +65,15 @@ Hinweis vom Betreuer (24.12.2026): Bei jeder Route gehören ihre eigenen Suchen 
 | | Snake | offen | Franek, Walace, 1983 | |
 | | Allied Forces | offen | O.R. Wiik, 1999 | climbing-history.org/climb/7667 |
 | | Iron-Son | offen | Variante | |
+| | Cowboys in Space | A5 | Child, Leavitt, 1985 | neu aufgetaucht (Jahrbuch 1985): zwischen Tangerine Trip und Zenyatta Mondatta, letzte Längen mit dieser |
+
+## Als Nächstes öffnen (beim Seitenabruf am 24.12. ans Stundenlimit gestoßen)
+
+Alle unter https://americanalpineclub.org/publications/aaj/
+
+- north-america-united-states-california-yosemite-valley-el-capitan-atlantis-porcelain-wall-house-of-cards/ (Atlantis, Block Party)
+- north-america-united-states-california-yosemite-valley-el-capitan-heavy-metal-and-tinker-toys/ (Heavy Metal: 11 Längen neu, dann 2 mit Atlantic Ocean, dann New Jersey Turnpike)
+- north-america-contiguous-united-states-california-yosemite-valley-various-activity/ (1999: Every Man for Himself, Dark Star mit 10 Längen zwischen Chinese Water Torture und East Buttress)
+- el-capitan-ephemeron/
+
+Außerdem: https://gripped.com/?p=40751 (Iron Hawk: erst 5 Längen nach Westen), https://www.mountainproject.com/route/107057624/el-cap-tree (Lage des Einstiegs von Iron Hawk und Native Son)

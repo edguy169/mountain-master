@@ -276,3 +276,31 @@ R('THE_PROPHET','The Prophet',2010,'Leo Houlding, Jason Pickles','VI 5.13d',"X",
 
 F('Born Under a Bad Sign','VI 5.10 A5, Price und Washick 1979, 14 Seillängen','nur die Lage rechts der Lunar Eclipse ist genannt')
 F('Lunar Eclipse','VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen','Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben')
+
+# --- vierte Runde (24.12.2026)
+AAJ85='https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/'
+UKCN='https://www.ukclimbing.com/articles/page.php?id=16062'
+HNQ='https://gripped.com/?p=39445'
+
+R('HOCKEY_NIGHT','Hockey Night in Canada',1980,'Perry Beckham, Scott Flavelle, Dave Lane','VI 5.10 A3',"VI+ und A3",
+  von('WALL_OF_EARLY_MORNING_LIGHT',bis='Einstieg')+[('Nach links auf Schuppen und Risse',172,1450),('The Blackhawk, hier abgebrochen und zurück',168,1700)]+von('MESCALITO',ab='Mittlere',bis='Mittlere')+von('WALL_OF_EARLY_MORNING_LIGHT',ab='Wino'),
+  [S('Erste Länge der Wall of Early Morning Light und Linksquerung',1500,'Verschneidung',8,90,4,2),S('Bis zum Blackhawk',1750,'Steile Wand',8,92,4,2),S('Über die Mescalito hinüber',1960,'Steile Wand',8,90,4,2),S('Alte Dawn Wall nach oben','T','Riss',8,88,3,1)],
+  [HNQ,MB],
+  'Belegt: Beginn mit der ersten Länge der Wall of Early Morning Light, nach links bis zum Ende des Blackhawk, rund 18 m zurück, über die Mescalito in die alte Dawn Wall. Seillängenzahl nicht genannt. Ein Erstbegeher nennt die Route selbst eher einen Umbau als eine neue Route.',
+  ['Seite geöffnet: '+HNQ+' (Hockey Night in Canada)'],stufe='C')
+
+R('SPACE','Space',1985,'Charles Cole (allein)','VI 5.10 A4 (im Jahrbuch A5)',"VI+ und A4",
+  [('Einstieg rechts der Mescalito',182,'F'),('Kopfhakenleiter am linken Rand der Nische',212,1420)]+von('MESCALITO',ab='Seagull',bis='Bismarck')+[('Obere eigene Längen links der Mescalito',135,2050),('Ausstieg',132,'T')],
+  [S('Unterer Teil und Kopfhakenleiter',1450,'Dach und Überhang',8,95,4,2),S('Schräg zur Mescalito',1550,'Steile Wand',8,90,4,2),S('Gemeinsamer Mittelteil mit der Mescalito',1960,'Steile Wand',8,90,4,2),S('Eigener Ausstieg links','T','Steile Wand',8,90,4,2)],
+  [AAJ85,UKCN,MB],
+  'Belegt nur grob: beginnt rechts der Mescalito, hat den Mittelteil mit ihr gemeinsam und endet links von ihr. Die Kopfhakenleiter in Länge 3 an der Nische stammt aus einem Bericht zur Neptune. Wo genau sie in die Mescalito mündet, ist geschätzt.',
+  ['Seite geöffnet: '+AAJ85+' (Space)','Seite geöffnet: '+UKCN+' (Space, Länge 3 und 8)'],stufe='C')
+
+R('NEPTUNE','Neptune',2021,'Brandon Adams, Kristoffer Wickstrom','VI 5.10 A4, 22 Seillängen, rund 900 m',"VI+ und A4",
+  [('Einstieg über die Platte der Wall of Early Morning Light',196,'F'),('Fuß von Space, linker Rand der Nische',206,1390)]+von('SPACE',ab='Kopfhaken',bis='Kopfhaken')
+  +[('Länge 6, Stück der Dawn Direct',226,1520),('Länge 9, hinüber ins Gelände der Tempest',240,1650)]+von('SOUTH_SEAS',ab='The Rubber',bis='The Rubber')
+  +[('Pillar of the Community, Länge 11',250,1750)]+von('PACIFIC_OCEAN_WALL',ab='Mittlere',bis='Island')+[('Every Man for Himself und Zyklopenauge, Länge 18',276,2020),('Ausstieg mit der Tempest',284,'T')],
+  [S('Platte mit Haken und Pendel',1390,'Platte',7,75,4,4),S('Überhängende Kopfhakenleiter',1450,'Dach und Überhang',8,95,4,2),S('Dünne Ritzen und Cliffs',1800,'Steile Wand',8,90,5,3),S('Gemeinsame Längen mit der Pacific Ocean Wall',1950,'Steile Wand',8,90,4,2),S('Lose steile Längen und Ausstieg','T','Steile Wand',8,92,4,2,fest='brüchig')],
+  [UKCN,MP+'120817875/neptune'],
+  'Länge für Länge belegt aus dem Bericht eines Wiederholers: Platte, Space, Dawn Direct, Gelände der Tempest, South Seas, Pillar of the Community, Pacific Ocean Wall bis Island in the Sky, dann über Every Man for Himself und drei Längen der Tempest. Seitliche Lage geschätzt, die Tempest ist noch nicht eingetragen.',
+  ['Seite geöffnet: '+MP+'120817875/neptune (Neptune)','Seite geöffnet: '+UKCN+' (Neptune)'])

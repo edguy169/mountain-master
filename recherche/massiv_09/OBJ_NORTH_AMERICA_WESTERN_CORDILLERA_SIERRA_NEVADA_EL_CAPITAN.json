@@ -9446,6 +9446,525 @@
    "gesucht": [],
    "offen": "Belegt: Beginn mit Bad to the Bone, Quergang, A1 Beauty und Ende mit Eagle's Way. Seitliche Lage geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
    "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_HOCKEY_NIGHT",
+   "name": "Hockey Night in Canada",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Perry Beckham, Scott Flavelle, Dave Lane",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A3",
+   "grad_uiaa": "VI+ und A3",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 190,
+   "verzweigt_von": [
+    "MESCALITO",
+    "WALL_OF_EARLY_MORNING_LIGHT"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts von Mescalito",
+     "lat": 37.72917,
+     "lon": -119.63521,
+     "z": 1318,
+     "genau": "geschätzt",
+     "saeule_m": 190
+    },
+    {
+     "name": "Nach links auf Schuppen und Risse",
+     "lat": 37.72935,
+     "lon": -119.63553,
+     "z": 1450,
+     "genau": "geschätzt",
+     "saeule_m": 172
+    },
+    {
+     "name": "The Blackhawk, hier abgebrochen und zurück",
+     "lat": 37.72968,
+     "lon": -119.63576,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": 168
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 37.72994,
+     "lon": -119.63584,
+     "z": 1850,
+     "genau": "geschätzt",
+     "saeule_m": 150
+    },
+    {
+     "name": "Wino Tower",
+     "lat": 37.73009,
+     "lon": -119.63627,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 115
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73019,
+     "lon": -119.63637,
+     "z": 2136,
+     "genau": "geschätzt",
+     "saeule_m": 110
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge der Wall of Early Morning Light und Linksquerung",
+     "bis_z": 1500,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39445",
+     "haken": 2,
+     "von_z": 1318
+    },
+    {
+     "name": "Bis zum Blackhawk",
+     "bis_z": 1750,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39445",
+     "haken": 2,
+     "von_z": 1500
+    },
+    {
+     "name": "Über die Mescalito hinüber",
+     "bis_z": 1960,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=39445",
+     "haken": 2,
+     "von_z": 1750
+    },
+    {
+     "name": "Vom Wino Tower zum Ausstieg",
+     "von_z": 1960,
+     "bis_z": 2136,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/climb/4994/wall-of-early-morning-light",
+     "haken": 1
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gripped.com/?p=39445",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://gripped.com/?p=39445 (Hockey Night in Canada)"
+   ],
+   "offen": "Belegt: Beginn mit der ersten Länge der Wall of Early Morning Light, nach links bis zum Ende des Blackhawk, rund 18 m zurück, über die Mescalito in die alte Dawn Wall. Seillängenzahl nicht genannt. Ein Erstbegeher nennt die Route selbst eher einen Umbau als eine neue Route. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_SPACE",
+   "name": "Space",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Charles Cole (allein)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4 (im Jahrbuch A5)",
+   "grad_uiaa": "VI+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 182,
+   "verzweigt_von": [
+    "MESCALITO"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts der Mescalito",
+     "lat": 37.72912,
+     "lon": -119.63526,
+     "z": 1313,
+     "genau": "geschätzt",
+     "saeule_m": 182
+    },
+    {
+     "name": "Kopfhakenleiter am linken Rand der Nische",
+     "lat": 37.72941,
+     "lon": -119.63533,
+     "z": 1420,
+     "genau": "geschätzt",
+     "saeule_m": 212
+    },
+    {
+     "name": "Seagull",
+     "lat": 37.72948,
+     "lon": -119.63564,
+     "z": 1550,
+     "genau": "geschätzt",
+     "saeule_m": 155
+    },
+    {
+     "name": "Molar Traverse",
+     "lat": 37.72958,
+     "lon": -119.63579,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": 140
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 37.72994,
+     "lon": -119.63584,
+     "z": 1850,
+     "genau": "geschätzt",
+     "saeule_m": 150
+    },
+    {
+     "name": "Bismarck",
+     "lat": 37.73,
+     "lon": -119.63588,
+     "z": 1960,
+     "genau": "geschätzt",
+     "saeule_m": 155
+    },
+    {
+     "name": "Obere eigene Längen links der Mescalito",
+     "lat": 37.73003,
+     "lon": -119.63602,
+     "z": 2050,
+     "genau": "geschätzt",
+     "saeule_m": 135
+    },
+    {
+     "name": "Ausstieg",
+     "lat": 37.73012,
+     "lon": -119.63611,
+     "z": 2140,
+     "genau": "geschätzt",
+     "saeule_m": 132
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil und Kopfhakenleiter",
+     "bis_z": 1450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/",
+     "haken": 2,
+     "von_z": 1313
+    },
+    {
+     "name": "Schräg zur Mescalito",
+     "bis_z": 1550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/",
+     "haken": 2,
+     "von_z": 1450
+    },
+    {
+     "name": "Gemeinsamer Mittelteil mit der Mescalito",
+     "bis_z": 1960,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/",
+     "haken": 2,
+     "von_z": 1550
+    },
+    {
+     "name": "Eigener Ausstieg links",
+     "bis_z": 2140,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/",
+     "haken": 2,
+     "von_z": 1960
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/",
+    "https://www.ukclimbing.com/articles/page.php?id=16062",
+    "https://montblanclines.com/product-page/el-capitan"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-united-states-california-yosemite-yosemite-valley-1985/ (Space)",
+    "Seite geöffnet: https://www.ukclimbing.com/articles/page.php?id=16062 (Space, Länge 3 und 8)"
+   ],
+   "offen": "Belegt nur grob: beginnt rechts der Mescalito, hat den Mittelteil mit ihr gemeinsam und endet links von ihr. Die Kopfhakenleiter in Länge 3 an der Nische stammt aus einem Bericht zur Neptune. Wo genau sie in die Mescalito mündet, ist geschätzt. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
+  },
+  {
+   "id": "MM_NEU_EL_CAPITAN_NEPTUNE",
+   "name": "Neptune",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2021,
+   "erstbegeher": "Brandon Adams, Kristoffer Wickstrom",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "VI 5.10 A4, 22 Seillängen, rund 900 m",
+   "grad_uiaa": "VI+ und A4",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "lage_m_von_nose": 196,
+   "verzweigt_von": [
+    "PACIFIC_OCEAN_WALL",
+    "SOUTH_SEAS",
+    "SPACE"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Einstieg über die Platte der Wall of Early Morning Light",
+     "lat": 37.72919,
+     "lon": -119.63517,
+     "z": 1322,
+     "genau": "geschätzt",
+     "saeule_m": 196
+    },
+    {
+     "name": "Fuß von Space, linker Rand der Nische",
+     "lat": 37.72935,
+     "lon": -119.63531,
+     "z": 1390,
+     "genau": "geschätzt",
+     "saeule_m": 206
+    },
+    {
+     "name": "Kopfhakenleiter am linken Rand der Nische",
+     "lat": 37.72941,
+     "lon": -119.63533,
+     "z": 1420,
+     "genau": "geschätzt",
+     "saeule_m": 212
+    },
+    {
+     "name": "Länge 6, Stück der Dawn Direct",
+     "lat": 37.72958,
+     "lon": -119.63534,
+     "z": 1520,
+     "genau": "geschätzt",
+     "saeule_m": 226
+    },
+    {
+     "name": "Länge 9, hinüber ins Gelände der Tempest",
+     "lat": 37.72969,
+     "lon": -119.6353,
+     "z": 1650,
+     "genau": "geschätzt",
+     "saeule_m": 240
+    },
+    {
+     "name": "The Rubber Band Man, Länge 8",
+     "lat": 37.72977,
+     "lon": -119.6355,
+     "z": 1700,
+     "genau": "geschätzt",
+     "saeule_m": 243
+    },
+    {
+     "name": "Pillar of the Community, Länge 11",
+     "lat": 37.72984,
+     "lon": -119.6355,
+     "z": 1750,
+     "genau": "geschätzt",
+     "saeule_m": 250
+    },
+    {
+     "name": "Mittlere Wand",
+     "lat": 37.72989,
+     "lon": -119.63547,
+     "z": 1800,
+     "genau": "geschätzt",
+     "saeule_m": 260
+    },
+    {
+     "name": "Island in the Sky",
+     "lat": 37.72992,
+     "lon": -119.63546,
+     "z": 1950,
+     "genau": "geschätzt",
+     "saeule_m": 265
+    },
+    {
+     "name": "Every Man for Himself und Zyklopenauge, Länge 18",
+     "lat": 37.72998,
+     "lon": -119.63543,
+     "z": 2020,
+     "genau": "geschätzt",
+     "saeule_m": 276
+    },
+    {
+     "name": "Ausstieg mit der Tempest",
+     "lat": 37.73005,
+     "lon": -119.63543,
+     "z": 2084,
+     "genau": "geschätzt",
+     "saeule_m": 284
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte mit Haken und Pendel",
+     "bis_z": 1390,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=16062",
+     "haken": 4,
+     "von_z": 1322
+    },
+    {
+     "name": "Überhängende Kopfhakenleiter",
+     "bis_z": 1450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=16062",
+     "haken": 2,
+     "von_z": 1390
+    },
+    {
+     "name": "Dünne Ritzen und Cliffs",
+     "bis_z": 1800,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 5,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=16062",
+     "haken": 3,
+     "von_z": 1450
+    },
+    {
+     "name": "Gemeinsame Längen mit der Pacific Ocean Wall",
+     "bis_z": 1950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=16062",
+     "haken": 2,
+     "von_z": 1800
+    },
+    {
+     "name": "Lose steile Längen und Ausstieg",
+     "bis_z": 2084,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=16062",
+     "haken": 2,
+     "von_z": 1950
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=16062",
+    "https://www.mountainproject.com/route/120817875/neptune"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/120817875/neptune (Neptune)",
+    "Seite geöffnet: https://www.ukclimbing.com/articles/page.php?id=16062 (Neptune)"
+   ],
+   "offen": "Länge für Länge belegt aus dem Bericht eines Wiederholers: Platte, Space, Dawn Direct, Gelände der Tempest, South Seas, Pillar of the Community, Pacific Ocean Wall bis Island in the Sky, dann über Every Man for Himself und drei Längen der Tempest. Seitliche Lage geschätzt, die Tempest ist noch nicht eingetragen. Lage der Wegpunkte geschätzt (Säule und Höhe nach der Beschreibung, auf das Höhenmodell gesetzt).",
+   "nachtrag": true
   }
  ],
  "bemerkung_fehlend": "Realm of the Flying Monkeys (VI 5.10 A3, Bosque und McDevitt 1985): bekannt ist nur, dass sie an einem großen Bogen im unteren Viertel die West Face verlässt und rechts von Mr. Midwest bleibt. Ready to Go (VI A6, Jim Beyer 2018, 17 Seillängen): Verlauf steht nur auf einem Topo, das nicht lesbar ist. Controlled Burn (A4, Jim Beyer 2021): nur der Einstieg zwischen Lurking Fear und Lost World ist beschrieben. Lost World (VI 5.10 A3+, Folsom, Anderson, Warburton 1975): bekannt sind nur die gemeinsamen ersten Längen mit Squeeze Play und der gerade Riss darüber, nicht der obere Teil. Hole World (VI 5.9 A4, Eric Kohl 1990): kein Verlauf gefunden. For Your Eyes Only / Octopussy (VI 5.9 A3, Dan und Sue McDevitt 1988): kein Verlauf gefunden. Horse Play (VI A3, Grossman und Harrington 1984): Ausstiegsvariante der Horse Chute, ab Truck Stop Ledge nur als schräg links hinauf beschrieben. Winds of Change (VI 5.10 A5, Richard Jensen allein 1991): bekannt ist nur, dass sie an der Pinnacle of Hammerdom vorbeikommt. Timbuktu Left (VI 5.10 A3, Fabrizio Perlotto 1988): kein Verlauf gefunden. Jolly Roger (VI 5.11 A5, Cole und Grossman 1979, 23 Seillängen): Einstieg über Little John und eigener Ausstieg sind belegt, der Verlauf dazwischen ist nicht beschrieben. Zenyatta Mondatta (VI 5.6 A4, Bridwell, Mayfield, Row 1981, 16 Seillängen): Einstieg am El Cap Pipe links vom Zodiac belegt, der Verlauf ist nicht beschrieben. Eagle's Way (VI 5.8 A3, Chapman, Orey, Graham 1976, 14 Seillängen): Einstieg rechts vom Zodiac belegt, der Verlauf ist nicht beschrieben. Native Son (VI 5.9 A4, Johnson und Shipley 1987, 17 Seillängen): nur Einstieg zwischen Highway to Hell und El Cap Tree und einzelne Längennamen. Virginia (VI 5.8 A3, Bosque und Clance 1992, 7 Seillängen): nur eine kurze Einstiegsvariante zum Tangerine Trip. Scorched Earth (VI 5.8 A4, Leavitt und Slater 1987, 15 Seillängen): kein Verlauf beschrieben. Born Under a Bad Sign (VI 5.10 A5, Price und Washick 1979, 14 Seillängen): nur die Lage rechts der Lunar Eclipse ist genannt. Lunar Eclipse (VI 5.7 A4, Barbella und Schneider 1982, 18 Seillängen): Einstieg rund 60 m hinter dem Zodiac belegt, der Verlauf ist nicht beschrieben."
