@@ -24,3 +24,10 @@ Ausgangspunkt ist die Kopie von Patagonien (24.12.2026, 14:03 Uhr), weil dort vi
 | `wegpunkte.py` | Einstieg einer Wandroute bleibt auf der Bergseite der Recherche. Wahre Lagen von Hütten und Scharten stehen in der Konfig (`wegpunkte_korrektur`) | Die Westwandrouten am Crozzon liefen durch die Nordostwand, Hütten lagen bis 1,9 km daneben | ja |
 | `bau.py` | Steinschlag aus der Recherche nur bei brüchigem Fels, in Rinnen oder wo der Abschnitt ihn nennt | Nachtrag vom 24.12.2026, Punkt 2 | ja |
 | `bau.py` | Keine Wanderwege auf Gletschern | Nachtrag vom 24.12.2026, Punkt 3 | ja |
+| `wegpunkte.py`, `bau.py` | Zusätzliche Punkte für einzelne Routen (`wegpunkte_einfuegen` in der Konfig, mit Grund), auf Wunsch mit geteiltem Abschnitt | Zustiege liefen über die falsche Seite (Cassin über den Gletscher, Westwände am Crozzon durch den Nordsporn) | ja |
+| `bau.py` | Beginnt die Beschreibung erst am Wandfuß, bekommt der Weg von der Hütte einen eigenen leichten Abschnitt | Sonst galt schon auf dem Weg von der Hütte der Grad der Wand | ja |
+| `bau.py` | Liegt in einer Einheit nur der Zustieg oder ein leichtes Stück, fällt die Route nicht mehr aus der Karte | Zehn Routen über den Tschiervagletscher waren verschwunden | ja |
+| `bau.py` | Eine Überschreitung darf zu ihrem Ausgangspunkt zurückkehren | Der ganze Berg galt als Umweg und wurde weggeschnitten | ja |
+| `bau.py` | Kurze Abseilstellen liegen in der Wand, aufeinander folgende bleiben getrennt | Abstieg vom Campanile Basso | ja |
+| `bau.py` | Landreste bis 12 Punkte zwischen Wasser und Grenze werden Wasser. Einzelne kleine Wände lassen sich in der Konfig weglassen (`waende_weglassen`) | Drei Felder ohne brauchbare Form | ja |
+| `bilder.py`, `strahl.c`, `veroeffentlichen.py` | Unverändert aus G3 übernommen | Bilder und Ablage im Kartenprojekt | steht in G3 |

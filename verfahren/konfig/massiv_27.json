@@ -786,28 +786,74 @@
    "lon": 10.871474,
    "ziel": "CROZZON",
    "grund": "In der Nordostwand des Crozzon, die Recherche lag auf der anderen Seite des Canalone oder darin"
+  },
+  {
+   "name": "Einstieg der Nordwestwand",
+   "z": 2696,
+   "lat": 46.521656,
+   "lon": 10.527403,
+   "grund": "Die Nordwestwand liegt zwischen Pleißhorngrat und Nordgrat, die Recherche lag auf der Südwestseite"
+  },
+  {
+   "name": "Schmaler Eisstreifen rechts des großen Seracs",
+   "z": 3200,
+   "lat": 46.518357,
+   "lon": 10.535198,
+   "grund": "Die Nordwestwand liegt zwischen Pleißhorngrat und Nordgrat, die Recherche lag auf der Südwestseite"
+  },
+  {
+   "name": "Oberer Wandteil",
+   "z": 3500,
+   "lat": 46.515868,
+   "lon": 10.536236,
+   "grund": "Die Nordwestwand liegt zwischen Pleißhorngrat und Nordgrat, die Recherche lag auf der Südwestseite"
+  },
+  {
+   "name": "Ausstieg am Grat, Umkehr",
+   "z": 3705,
+   "lat": 46.511911,
+   "lon": 10.539384,
+   "grund": "Die Nordwestwand liegt zwischen Pleißhorngrat und Nordgrat, die Recherche lag auf der Südwestseite"
   }
  ],
  "leichteste_frei": {
-  "Crozzon di Brenta, Nordostwand 3": 4,
+  "Königspitze, Nordostwand 3": 4,
+  "Ortler, Nordostwand 3": 3,
   "e01a098": 2,
-  "e01a101": 6,
+  "e01a113": 3,
   "e01a135": 4,
-  "e01a196": 4
+  "e01a196": 4,
+  "Crozzon di Brenta, Nordostwand 3": 4,
+  "Campanile Basso, Südwestwand": 6,
+  "e02a187": 2,
+  "e02a193": 6,
+  "e02a424": 4
  },
  "leichteste_frei_grund": {
+  "Königspitze, Nordostwand 3": "Die Route „Nordwand, Route Pichl“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Ortler, Nordostwand 3": "Die Route „Marltgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a098": "Die Routen „Ostgrat über das Thurwieserjoch“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 2. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a113": "Die Route „Rothböckgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a135": "Die Routen „Hintere Wandlen (Weg der Erstbesteiger)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a196": "Die Routen „Rothböckgrat“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
   "Crozzon di Brenta, Nordostwand 3": "Die Route „Nordsporn (Spigolo Nord, Schneider und Schulze)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a098": "Die Route „Normalweg über die Cima Tosa (Erstbegehung)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a101": "Die Route „Via Cristina, Nordwestkante der Schulter“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a135": "Die Routen „Normalweg über die Cima Tosa (Erstbegehung)“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 4. (aus den echten Routen, stueck.py wandwerte)",
-  "e01a196": "Die Route „Preuss, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+  "Campanile Basso, Südwestwand": "Die Routen „Fehrmann, Südwestverschneidung“, „Graffer-Miotto, Südwestpfeiler der Schulter“, „Via Armani, Nordwand“, „Via Cristina, Nordwestkante der Schulter“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 6. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a187": "Die Route „Normalweg über die Cima Tosa (Erstbegehung)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 2. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a193": "Die Route „Via Cristina, Nordwestkante der Schulter“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 6. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a424": "Die Route „Preuss, Ostwand“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
  },
  "leichteste_frei_netz": {
-  "e01a005": 4,
+  "e01a019": 4,
+  "e01a022": 3,
   "e01a098": 2,
-  "e01a101": 6,
+  "e01a113": 3,
   "e01a135": 4,
-  "e01a196": 4
+  "e01a196": 4,
+  "e02a007": 4,
+  "e02a019": 6,
+  "e02a187": 2,
+  "e02a193": 6,
+  "e02a424": 4
  },
  "wegpunkte_einfuegen": [
   {
@@ -825,6 +871,102 @@
    "lat": 46.16158,
    "lon": 10.89443,
    "z": 2590
+  },
+  {
+   "route": "Westwand, Castiglioni und Detassis",
+   "nach": "Rifugio Brentei",
+   "name": "Plateau unter dem Nordsporn",
+   "lat": 46.164685,
+   "lon": 10.86466,
+   "z": 2300,
+   "anker": true,
+   "grund": "Der Zustieg zur Vedretta dei Camosci geht unter dem Nordsporn herum, nicht durch seine Wände"
+  },
+  {
+   "route": "Westwand, Armani und Giuliano",
+   "nach": "Rifugio Brentei",
+   "name": "Plateau unter dem Nordsporn",
+   "lat": 46.164685,
+   "lon": 10.86466,
+   "z": 2300,
+   "anker": true,
+   "grund": "Der Zustieg zur Vedretta dei Camosci geht unter dem Nordsporn herum, nicht durch seine Wände"
+  },
+  {
+   "route": "Westwand, Direttissima Livanos",
+   "nach": "Rifugio Brentei",
+   "name": "Plateau unter dem Nordsporn",
+   "lat": 46.164685,
+   "lon": 10.86466,
+   "z": 2300,
+   "anker": true,
+   "grund": "Der Zustieg zur Vedretta dei Camosci geht unter dem Nordsporn herum, nicht durch seine Wände"
+  },
+  {
+   "route": "Soldàweg (Südwestwand)",
+   "nach": "Berglhütte",
+   "name": "Unterer Ortlerferner, Zunge",
+   "lat": 46.512383,
+   "lon": 10.517497,
+   "z": 2529,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Unteren Ortlerferner, nicht über den Pleißhorngrat"
+  },
+  {
+   "route": "Soldàweg (Südwestwand)",
+   "nach": "Unterer Ortlerferner, Zunge",
+   "name": "Unterer Ortlerferner, Becken",
+   "lat": 46.506864,
+   "lon": 10.526468,
+   "z": 2840,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Unteren Ortlerferner, nicht über den Pleißhorngrat"
+  },
+  {
+   "route": "Südwestpfeiler (Messnerführe)",
+   "nach": "Berglhütte",
+   "name": "Unterer Ortlerferner, Zunge",
+   "lat": 46.512383,
+   "lon": 10.517497,
+   "z": 2529,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Unteren Ortlerferner, nicht über den Pleißhorngrat"
+  },
+  {
+   "route": "Südwestpfeiler (Messnerführe)",
+   "nach": "Unterer Ortlerferner, Zunge",
+   "name": "Unterer Ortlerferner, Becken",
+   "lat": 46.506864,
+   "lon": 10.526468,
+   "z": 2840,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Unteren Ortlerferner, nicht über den Pleißhorngrat"
+  },
+  {
+   "route": "Südwestwand, Tomasson und Pinggera",
+   "nach": "Berglhütte",
+   "name": "Unterer Ortlerferner, Zunge",
+   "lat": 46.512383,
+   "lon": 10.517497,
+   "z": 2529,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Unteren Ortlerferner, nicht über den Pleißhorngrat"
+  },
+  {
+   "route": "Südwestwand, Tomasson und Pinggera",
+   "nach": "Unterer Ortlerferner, Zunge",
+   "name": "Unterer Ortlerferner, Becken",
+   "lat": 46.506864,
+   "lon": 10.526468,
+   "z": 2840,
+   "anker": true,
+   "grund": "Der Zustieg führt über den Unteren Ortlerferner, nicht über den Pleißhorngrat"
   }
+ ],
+ "waende_weglassen": [
+  [
+   47233.8,
+   44757.8
+  ]
  ]
 }

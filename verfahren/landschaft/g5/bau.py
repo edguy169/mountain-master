@@ -229,6 +229,8 @@ class Massiv:
             print('Wände selbst gefunden, Durchgang',durchgang+1,'Stücke',len(stk),'Netze',neu,flush=True)
             if not neu:break
     def wandstueck(s,pi,pj,wi,bel,gp,zahl):
+        fe_=getattr(s,'fen',None) or (0,0,0,0)
+        if any(math.hypot((pj.mean()+fe_[2])*s.res-q[0],(pi.mean()+fe_[0])*s.res-q[1])<60 for q in s.K.get('waende_weglassen',[])):return None      # kleine Wand, deren Netz kein Feld in Form ergibt: sie bleibt Gelände (Konfig, Meter im Gitter)
         res=s.res;ds=dh=4.;d=-np.array([s.gnx[pi,pj].mean(),s.gny[pi,pj].mean()]);d/=np.hypot(*d)+1e-9;e=np.array([-d[1],d[0]]);x=pj*res;y=pi*res      # d zeigt in den Berg, e laengs der Wand
         a=x*e[0]+y*e[1];b=x*d[0]+y*d[1];a0=np.floor(a.min()/ds)*ds-ds;nu=int((a.max()-a0)/ds)+3;ui=np.round((a-a0)/ds).astype(int);bmin=np.full(nu,1e9);bmax=np.full(nu,-1e9);np.minimum.at(bmin,ui,b);np.maximum.at(bmax,ui,b)
         bmin=np.minimum(bmin,np.minimum(np.r_[bmin[1:],1e9],np.r_[1e9,bmin[:-1]]));bmax=np.maximum(bmax,np.maximum(np.r_[bmax[1:],-1e9],np.r_[-1e9,bmax[:-1]]));da=bmax>=bmin
@@ -1318,7 +1320,7 @@ class Massiv:
             for D in s._rech:      # beginnt die Beschreibung erst am Wandfuß, die Linie aber an der Hütte: eigener Abschnitt für den Zustieg, sonst gilt dort der Grad der Wand
                 for r in D['routen']:
                     a_,w_=r['abschnitte'],r['wegpunkte']
-                    if a_ and a_[0]['von_z']-w_[0]['z']>60 and max(a_[0]['fels'] or 0,a_[0].get('eis') or 0)>=3:a_.insert(0,dict(a_[0],name='Zustieg zum Wandfuß',von_z=w_[0]['z'],bis_z=a_[0]['von_z'],baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False,fest=None))
+                    if a_ and a_[0]['von_z']-w_[0]['z']>30 and max(a_[0]['fels'] or 0,a_[0].get('eis') or 0)>=3:a_.insert(0,dict(a_[0],name='Zustieg zum Wandfuß',von_z=w_[0]['z'],bis_z=a_[0]['von_z'],baustein='Weg und Geröll',fels=0,eis=0,haken=0,griffe=0,markant=False,gefahr=None,abseilen=False,fest=None));b_=a_[1]['von_z'];n_=next((i for i,p in enumerate(w_) if i and not p.get('zwischen') and abs(p['z']-b_)<=30),0);w_[1:n_]=[p for p in w_[1:n_] if not p.get('zwischen')]      # ohne dichte Punkte sucht sich der Zustieg selbst den leichtesten Weg
             import wegpunkte;wegpunkte.einfuegen(s.K,s._rech)      # zusätzliche Punkte für einzelne Routen, damit der Zustieg auf der richtigen Seite bleibt
         return s._rech
     def feld_bei(s,i,j):
