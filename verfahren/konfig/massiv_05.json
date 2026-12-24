@@ -1,0 +1,977 @@
+{
+ "nr": 5,
+ "name": "Mont Blanc",
+ "ordner": "massiv_05_mont_blanc",
+ "stueck": "3.1",
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "montblanc",
+ "hoehen_name": "LiDAR HD (IGN, Frankreich), swissALTI3D (swisstopo, 2 m), DTM Valle d’Aosta (2 m), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: © IGN (LiDAR HD, RGE ALTI, Licence Ouverte), © swisstopo (swissALTI3D), Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d’Aosta (CC BY 4.0)",
+ "gletscher_name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)",
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 283,
+ "baumgrenze": 2100,
+ "schneegrenze": 3000,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "recherche_auch": [
+  7
+ ],
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "text": "Nach der bekannten geologischen Gliederung geschätzt, nicht aus einer Karte gelesen: Mont-Blanc-Granit im Kern (fest), Gneis und Glimmerschiefer im Westen, Kalk und Kalkschiefer am Rand und im Schweizer Val Ferret, Gneis und Grünschiefer am Vélan und am Combin.",
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Westlicher Gneis",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umriss": [
+     [
+      46.12,
+      7.02
+     ],
+     [
+      46.045,
+      6.985
+     ],
+     [
+      46.0,
+      6.975
+     ],
+     [
+      45.965,
+      6.95
+     ],
+     [
+      45.935,
+      6.925
+     ],
+     [
+      45.915,
+      6.9
+     ],
+     [
+      45.895,
+      6.878
+     ],
+     [
+      45.875,
+      6.868
+     ],
+     [
+      45.85,
+      6.862
+     ],
+     [
+      45.835,
+      6.862
+     ],
+     [
+      45.82,
+      6.85
+     ],
+     [
+      45.8,
+      6.845
+     ],
+     [
+      45.775,
+      6.835
+     ],
+     [
+      45.6,
+      6.835
+     ],
+     [
+      45.6,
+      6.55
+     ],
+     [
+      46.12,
+      6.55
+     ]
+    ]
+   },
+   {
+    "name": "Aiguille du Goûter und Bionnassay, Westseite",
+    "gestein": "Gneis",
+    "fest": 2,
+    "umriss": [
+     [
+      45.862,
+      6.812
+     ],
+     [
+      45.862,
+      6.836
+     ],
+     [
+      45.845,
+      6.837
+     ],
+     [
+      45.838,
+      6.822
+     ],
+     [
+      45.836,
+      6.8
+     ],
+     [
+      45.845,
+      6.795
+     ]
+    ]
+   },
+   {
+    "name": "Kalk und Schiefer am Col du Bonhomme und an der Vallée des Glaciers",
+    "gestein": "Kalk",
+    "fest": 2,
+    "umriss": [
+     [
+      45.8,
+      6.7
+     ],
+     [
+      45.785,
+      6.735
+     ],
+     [
+      45.765,
+      6.755
+     ],
+     [
+      45.766,
+      6.785
+     ],
+     [
+      45.768,
+      6.812
+     ],
+     [
+      45.776,
+      6.83
+     ],
+     [
+      45.772,
+      6.85
+     ],
+     [
+      45.755,
+      6.85
+     ],
+     [
+      45.6,
+      6.9
+     ],
+     [
+      45.6,
+      6.6
+     ]
+    ]
+   },
+   {
+    "name": "Kalkschiefer im Schweizer Val Ferret und am Grossen Sankt Bernhard",
+    "gestein": "Kalkschiefer",
+    "fest": 2,
+    "umriss": [
+     [
+      45.79,
+      7.06
+     ],
+     [
+      45.885,
+      7.068
+     ],
+     [
+      45.905,
+      7.075
+     ],
+     [
+      45.925,
+      7.085
+     ],
+     [
+      45.97,
+      7.1
+     ],
+     [
+      46.02,
+      7.12
+     ],
+     [
+      46.045,
+      7.105
+     ],
+     [
+      46.12,
+      7.085
+     ],
+     [
+      46.12,
+      7.45
+     ],
+     [
+      45.75,
+      7.45
+     ],
+     [
+      45.75,
+      7.06
+     ]
+    ]
+   },
+   {
+    "name": "Bernhard-Decke, Val d’Entremont",
+    "gestein": "Gneis",
+    "fest": 1,
+    "umriss": [
+     [
+      46.12,
+      7.17
+     ],
+     [
+      46.03,
+      7.165
+     ],
+     [
+      45.95,
+      7.165
+     ],
+     [
+      45.885,
+      7.15
+     ],
+     [
+      45.86,
+      7.17
+     ],
+     [
+      45.83,
+      7.2
+     ],
+     [
+      45.85,
+      7.235
+     ],
+     [
+      45.9,
+      7.225
+     ],
+     [
+      45.95,
+      7.255
+     ],
+     [
+      46.0,
+      7.27
+     ],
+     [
+      46.12,
+      7.25
+     ]
+    ]
+   },
+   {
+    "name": "Combin und Vélan",
+    "gestein": "Grünschiefer",
+    "fest": 2,
+    "umriss": [
+     [
+      45.865,
+      7.235
+     ],
+     [
+      45.9,
+      7.225
+     ],
+     [
+      45.95,
+      7.255
+     ],
+     [
+      46.0,
+      7.27
+     ],
+     [
+      46.0,
+      7.36
+     ],
+     [
+      45.93,
+      7.4
+     ],
+     [
+      45.87,
+      7.34
+     ]
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Mont Blanc",
+   "lat": 45.83278,
+   "lon": 6.865,
+   "z": 4806,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC"
+  },
+  {
+   "name": "Mont Blanc de Courmayeur",
+   "lat": 45.82838,
+   "lon": 6.86967,
+   "z": 4748,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DE_COURMAYEUR"
+  },
+  {
+   "name": "Rocher de la Tournette",
+   "lat": 45.83278,
+   "lon": 6.85944,
+   "z": 4677,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_ROCHER_DE_LA_TOURNETTE"
+  },
+  {
+   "name": "Pic Luigi Amedeo",
+   "lat": 45.82191,
+   "lon": 6.86513,
+   "z": 4469,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_PIC_LUIGI_AMEDEO"
+  },
+  {
+   "name": "Mont Maudit",
+   "lat": 45.8476,
+   "lon": 6.87435,
+   "z": 4465,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_MAUDIT"
+  },
+  {
+   "name": "Grand Combin",
+   "lat": 45.9375,
+   "lon": 7.29917,
+   "z": 4309,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_COMBIN"
+  },
+  {
+   "name": "Dôme du Goûter",
+   "lat": 45.84167,
+   "lon": 6.84333,
+   "z": 4304,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER"
+  },
+  {
+   "name": "Mont Blanc du Tacul",
+   "lat": 45.85639,
+   "lon": 6.88778,
+   "z": 4248,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BLANC_DU_TACUL"
+  },
+  {
+   "name": "Grand Pilier d’Angle",
+   "lat": 45.82808,
+   "lon": 6.88019,
+   "z": 4243,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_PILIER_D_ANGLE"
+  },
+  {
+   "name": "Grandes Jorasses",
+   "lat": 45.86808,
+   "lon": 6.98892,
+   "z": 4208,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDES_JORASSES"
+  },
+  {
+   "name": "Grandes Jorasses, Pointe Whymper",
+   "lat": 45.86876,
+   "lon": 6.98498,
+   "z": 4184,
+   "id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Whymper"
+  },
+  {
+   "name": "Combin de Valsorey",
+   "lat": 45.93801,
+   "lon": 7.29019,
+   "z": 4184,
+   "id": "NEU|Walliser Alpen|Combin de Valsorey"
+  },
+  {
+   "name": "Combin de la Tsessette",
+   "lat": 45.94288,
+   "lon": 7.31113,
+   "z": 4132,
+   "id": "NEU|Walliser Alpen|Combin de la Tsessette"
+  },
+  {
+   "name": "Aiguille Verte",
+   "lat": 45.93472,
+   "lon": 6.97,
+   "z": 4122,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_VERTE"
+  },
+  {
+   "name": "Aiguilles du Diable",
+   "lat": 45.85479,
+   "lon": 6.89046,
+   "z": 4114,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLES_DU_DIABLE"
+  },
+  {
+   "name": "Aiguille Blanche de Peuterey",
+   "lat": 45.82444,
+   "lon": 6.88278,
+   "z": 4112,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_BLANCHE_DE_PEUTEREY"
+  },
+  {
+   "name": "Grandes Jorasses, Pointe Croz",
+   "lat": 45.86924,
+   "lon": 6.98213,
+   "z": 4110,
+   "id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Croz"
+  },
+  {
+   "name": "Aiguilles du Diable, Pointe Carmen",
+   "lat": 45.85455,
+   "lon": 6.89178,
+   "z": 4109,
+   "id": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Carmen"
+  },
+  {
+   "name": "Grande Rocheuse",
+   "lat": 45.93444,
+   "lon": 6.97278,
+   "z": 4102,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE"
+  },
+  {
+   "name": "Aiguilles du Diable, Pointe Médiane",
+   "lat": 45.85453,
+   "lon": 6.89206,
+   "z": 4097,
+   "id": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Médiane"
+  },
+  {
+   "name": "Aiguilles du Diable, Pointe Chaubert",
+   "lat": 45.85441,
+   "lon": 6.89305,
+   "z": 4074,
+   "id": "NEU|Mont Blanc|Aiguilles du Diable, Pointe Chaubert"
+  },
+  {
+   "name": "Mont Brouillard",
+   "lat": 45.8175,
+   "lon": 6.865,
+   "z": 4069,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_BROUILLARD"
+  },
+  {
+   "name": "Grandes Jorasses, Pointe Marguerite",
+   "lat": 45.86857,
+   "lon": 6.97786,
+   "z": 4065,
+   "id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Marguerite"
+  },
+  {
+   "name": "Aiguilles du Diable, Corne du Diable",
+   "lat": 45.85434,
+   "lon": 6.89334,
+   "z": 4064,
+   "id": "NEU|Mont Blanc|Aiguilles du Diable, Corne du Diable"
+  },
+  {
+   "name": "Aiguille de Bionnassay",
+   "lat": 45.83583,
+   "lon": 6.81806,
+   "z": 4052,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BIONNASSAY"
+  },
+  {
+   "name": "Grandes Jorasses, Pointe Elena",
+   "lat": 45.86876,
+   "lon": 6.97934,
+   "z": 4045,
+   "id": "NEU|Mont Blanc|Grandes Jorasses, Pointe Elena"
+  },
+  {
+   "name": "Aiguille du Jardin",
+   "lat": 45.93389,
+   "lon": 6.97583,
+   "z": 4035,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_JARDIN"
+  },
+  {
+   "name": "Dôme de Rochefort",
+   "lat": 45.86433,
+   "lon": 6.96764,
+   "z": 4015,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DE_ROCHEFORT"
+  },
+  {
+   "name": "Dent du Géant",
+   "lat": 45.86194,
+   "lon": 6.95167,
+   "z": 4013,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_GEANT"
+  },
+  {
+   "name": "Punta Baretti",
+   "lat": 45.81444,
+   "lon": 6.86361,
+   "z": 4013,
+   "id": "NEU|Mont Blanc|Punta Baretti"
+  },
+  {
+   "name": "Aiguille de Rochefort",
+   "lat": 45.86194,
+   "lon": 6.95944,
+   "z": 4001,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROCHEFORT"
+  },
+  {
+   "name": "Les Droites",
+   "lat": 45.9318,
+   "lon": 6.9894,
+   "z": 4000,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_DROITES"
+  },
+  {
+   "name": "Aiguille de Tré-la-Tête",
+   "lat": 45.79476,
+   "lon": 6.8141,
+   "z": 3920,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRE_LA_TETE"
+  },
+  {
+   "name": "Aiguille d'Argentière",
+   "lat": 45.95976,
+   "lon": 7.02032,
+   "z": 3900,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_D_ARGENTIERE"
+  },
+  {
+   "name": "Aiguille de Triolet",
+   "lat": 45.91636,
+   "lon": 7.02434,
+   "z": 3870,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_TRIOLET"
+  },
+  {
+   "name": "Aiguille du Goûter",
+   "lat": 45.85056,
+   "lon": 6.83111,
+   "z": 3863,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GOUTER"
+  },
+  {
+   "name": "Les Courtes",
+   "lat": 45.92802,
+   "lon": 7.00176,
+   "z": 3856,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_LES_COURTES"
+  },
+  {
+   "name": "Aiguille du Midi",
+   "lat": 45.87889,
+   "lon": 6.8875,
+   "z": 3842,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MIDI"
+  },
+  {
+   "name": "Grand Capucin",
+   "lat": 45.85208,
+   "lon": 6.89833,
+   "z": 3838,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_CAPUCIN"
+  },
+  {
+   "name": "Aiguille du Chardonnet",
+   "lat": 45.96899,
+   "lon": 7.00143,
+   "z": 3824,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_CHARDONNET"
+  },
+  {
+   "name": "Mont Dolent",
+   "lat": 45.92197,
+   "lon": 7.04614,
+   "z": 3820,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_MONT_DOLENT"
+  },
+  {
+   "name": "Aiguille des Glaciers",
+   "lat": 45.77842,
+   "lon": 6.80252,
+   "z": 3817,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GLACIERS"
+  },
+  {
+   "name": "Tour Ronde",
+   "lat": 45.84514,
+   "lon": 6.90639,
+   "z": 3792,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_TOUR_RONDE"
+  },
+  {
+   "name": "Aiguille Noire de Peuterey",
+   "lat": 45.815,
+   "lon": 6.89361,
+   "z": 3773,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_NOIRE_DE_PEUTEREY"
+  },
+  {
+   "name": "Mont Vélan",
+   "lat": 45.8926,
+   "lon": 7.25064,
+   "z": 3765,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_VELAN"
+  },
+  {
+   "name": "Aiguille du Dru",
+   "lat": 45.93278,
+   "lon": 6.95639,
+   "z": 3754,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_DRU"
+  },
+  {
+   "name": "Dômes de Miage",
+   "lat": 45.81583,
+   "lon": 6.8,
+   "z": 3673,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE"
+  },
+  {
+   "name": "Aiguille du Plan",
+   "lat": 45.89167,
+   "lon": 6.90722,
+   "z": 3673,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PLAN"
+  },
+  {
+   "name": "Petites Jorasses",
+   "lat": 45.8819,
+   "lon": 7.00236,
+   "z": 3649,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_PETITES_JORASSES"
+  },
+  {
+   "name": "Pointe Lachenal",
+   "lat": 45.86528,
+   "lon": 6.895,
+   "z": 3613,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_POINTE_LACHENAL"
+  },
+  {
+   "name": "Grand Flambeau",
+   "lat": 45.847634,
+   "lon": 6.927485,
+   "z": 3559,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_GRAND_FLAMBEAU"
+  },
+  {
+   "name": "Aiguille du Tour",
+   "lat": 45.99442,
+   "lon": 7.00983,
+   "z": 3544,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_TOUR"
+  },
+  {
+   "name": "Aiguille de Blaitière",
+   "lat": 45.89889,
+   "lon": 6.89889,
+   "z": 3522,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_BLAITIERE"
+  },
+  {
+   "name": "Aiguille du Grépon",
+   "lat": 45.90278,
+   "lon": 6.91778,
+   "z": 3502,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_GREPON"
+  },
+  {
+   "name": "Aiguille du Fou",
+   "lat": 45.89722,
+   "lon": 6.91194,
+   "z": 3501,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_FOU"
+  },
+  {
+   "name": "Aiguille des Grands Charmoz",
+   "lat": 45.90444,
+   "lon": 6.91889,
+   "z": 3445,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_GRANDS_CHARMOZ"
+  },
+  {
+   "name": "Dent du Requin",
+   "lat": 45.8878,
+   "lon": 6.9175,
+   "z": 3422,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_DENT_DU_REQUIN"
+  },
+  {
+   "name": "Aiguille du Moine",
+   "lat": 45.91667,
+   "lon": 6.96139,
+   "z": 3412,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_MOINE"
+  },
+  {
+   "name": "Aiguille de Roc",
+   "lat": 45.90197,
+   "lon": 6.92098,
+   "z": 3409,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_ROC"
+  },
+  {
+   "name": "Aiguille des Pélerins",
+   "lat": 45.895,
+   "lon": 6.90167,
+   "z": 3318,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DES_PELERINS"
+  },
+  {
+   "name": "Aiguille du Peigne",
+   "lat": 45.89583,
+   "lon": 6.89944,
+   "z": 3192,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DU_PEIGNE"
+  },
+  {
+   "name": "Aiguille de l'M",
+   "lat": 45.91139,
+   "lon": 6.91229,
+   "z": 2844,
+   "id": "OBJ_ALPS_MONT_BLANC_MASSIF_AIGUILLE_DE_L_M"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "grob_rand": [
+  0.15,
+  0.2,
+  0.2,
+  0.2
+ ],
+ "grenze_punkte": [
+  {
+   "name": "Le Fayet, Arve",
+   "lat": 45.915,
+   "lon": 6.7
+  },
+  {
+   "name": "Les Contamines",
+   "lat": 45.822,
+   "lon": 6.728
+  },
+  {
+   "name": "Notre-Dame de la Gorge",
+   "lat": 45.795,
+   "lon": 6.722
+  },
+  {
+   "name": "Col du Bonhomme",
+   "lat": 45.7101,
+   "lon": 6.7009
+  },
+  {
+   "name": "Les Chapieux",
+   "lat": 45.697,
+   "lon": 6.733
+  },
+  {
+   "name": "Ville des Glaciers",
+   "lat": 45.7455,
+   "lon": 6.7625
+  },
+  {
+   "name": "Col de la Seigne",
+   "lat": 45.7519,
+   "lon": 6.8064
+  },
+  {
+   "name": "Lac Combal",
+   "lat": 45.776,
+   "lon": 6.862
+  },
+  {
+   "name": "La Visaille",
+   "lat": 45.79,
+   "lon": 6.9
+  },
+  {
+   "name": "Entrèves",
+   "lat": 45.815,
+   "lon": 6.96
+  },
+  {
+   "name": "Planpincieux",
+   "lat": 45.843,
+   "lon": 6.995
+  },
+  {
+   "name": "Lavachey",
+   "lat": 45.862,
+   "lon": 7.03
+  },
+  {
+   "name": "Arnouva",
+   "lat": 45.878,
+   "lon": 7.06
+  },
+  {
+   "name": "Grand Col Ferret",
+   "lat": 45.8886,
+   "lon": 7.0786
+  },
+  {
+   "name": "Ferret",
+   "lat": 45.913,
+   "lon": 7.106
+  },
+  {
+   "name": "Plan de la Chaux",
+   "lat": 45.893,
+   "lon": 7.122
+  },
+  {
+   "name": "Col de Fenêtre",
+   "lat": 45.8894,
+   "lon": 7.1486
+  },
+  {
+   "name": "Grosser Sankt Bernhard",
+   "lat": 45.8685,
+   "lon": 7.17
+  },
+  {
+   "name": "Saint-Rhémy",
+   "lat": 45.836,
+   "lon": 7.183
+  },
+  {
+   "name": "Etroubles",
+   "lat": 45.819,
+   "lon": 7.229
+  },
+  {
+   "name": "Mündung Artanavaz in den Buthier",
+   "lat": 45.785,
+   "lon": 7.303
+  },
+  {
+   "name": "Valpelline",
+   "lat": 45.826,
+   "lon": 7.327
+  },
+  {
+   "name": "Ollomont",
+   "lat": 45.849,
+   "lon": 7.311
+  },
+  {
+   "name": "Fenêtre de Durand",
+   "lat": 45.9094,
+   "lon": 7.3561
+  },
+  {
+   "name": "Chanrion",
+   "lat": 45.94,
+   "lon": 7.378
+  },
+  {
+   "name": "Lac de Mauvoisin",
+   "lat": 45.975,
+   "lon": 7.345
+  },
+  {
+   "name": "Fionnay",
+   "lat": 46.033,
+   "lon": 7.309
+  },
+  {
+   "name": "Lourtier",
+   "lat": 46.048,
+   "lon": 7.267
+  },
+  {
+   "name": "Le Châble",
+   "lat": 46.081,
+   "lon": 7.21
+  },
+  {
+   "name": "Sembrancher",
+   "lat": 46.078,
+   "lon": 7.152
+  },
+  {
+   "name": "Bovernier",
+   "lat": 46.078,
+   "lon": 7.087
+  },
+  {
+   "name": "Martigny",
+   "lat": 46.096,
+   "lon": 7.062
+  },
+  {
+   "name": "Col de la Forclaz",
+   "lat": 46.058,
+   "lon": 7.001
+  },
+  {
+   "name": "Le Châtelard",
+   "lat": 46.061,
+   "lon": 6.955
+  },
+  {
+   "name": "Vallorcine",
+   "lat": 46.033,
+   "lon": 6.932
+  },
+  {
+   "name": "Col des Montets",
+   "lat": 46.0037,
+   "lon": 6.9237
+  },
+  {
+   "name": "Argentière",
+   "lat": 45.981,
+   "lon": 6.927
+  },
+  {
+   "name": "Chamonix",
+   "lat": 45.923,
+   "lon": 6.869
+  },
+  {
+   "name": "Les Houches",
+   "lat": 45.891,
+   "lon": 6.798
+  },
+  {
+   "name": "Servoz, Schlucht der Arve",
+   "lat": 45.925,
+   "lon": 6.755
+  }
+ ],
+ "grenze_regel": "Tallinie rund um die Mont-Blanc-Gruppe und die Combin-Gruppe: Val Montjoie, Vallée des Glaciers, Val Veny, italienisches Val Ferret, Grand Col Ferret, Grosser Sankt Bernhard, Valpelline, Fenêtre de Durand, Val de Bagnes, Martigny, Col de la Forclaz, Tal von Chamonix",
+ "einheit_haupt": false,
+ "bild_anzahl": 4,
+ "osm_teile": 8
+}
