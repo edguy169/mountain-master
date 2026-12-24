@@ -174,14 +174,19 @@ def stufen_masken(z,res,ids=None,F=None,maske=None,dom=None,punkte=(),linien=(),
     from scipy import ndimage as ndi
     def dehnen(m,meter):
         k=2*max(1,int(round(meter/res)))+1;return cv2.dilate(m.astype('u1'),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(k,k)))>0
-    zs=cv2.blur(z,(3,3));gy,gx=np.gradient(zs,res);steil=np.degrees(np.arctan(np.hypot(gx,gy)))>30;del gx,gy,zs
+    zs=cv2.blur(z,(3,3));steil=np.zeros(z.shape,bool)      # G6: in Streifen gerechnet, sonst reicht der Speicher bei 200 Millionen Punkten nicht
+    for r0 in range(0,len(z),1000):
+        a_=max(r0-1,0);b_=min(r0+1001,len(z));gy,gx=np.gradient(zs[a_:b_],res);steil[r0:r0+1000]=(np.degrees(np.arctan(np.hypot(gx,gy)))>30)[r0-a_:r0-a_+1000]
+    del gx,gy,zs
     fein=steil.copy()
     if maske is not None:fein|=dehnen(maske>=128,40)      # Wand und Wandfuß
     if ids is not None and F is not None:
-        ok=ids!=LEER;f=np.zeros(z.shape,bool);ii=ids[ok].astype(np.int64)
-        f[ok]=(F['art'][ii]==0)|(F['art'][ii]==2)|(F['routen'][ii]>0);fein|=dehnen(f,10)
-        if gletscher is None and 'gletscher' in F:gletscher=np.zeros(z.shape,bool);gletscher[ok]=F['gletscher'][ii]>0
-        del f,ii
+        gut=np.r_[(F['art']==0)|(F['art']==2)|(F['routen']>0),False];gl=np.r_[F['gletscher']>0,False] if gletscher is None and 'gletscher' in F else None;f=np.zeros(z.shape,bool)
+        if gl is not None:gletscher=np.zeros(z.shape,bool)
+        for r0 in range(0,len(z),1000):
+            ii=np.minimum(ids[r0:r0+1000],len(gut)-1);f[r0:r0+1000]=gut[ii]      # ohne Feld (LEER) landet auf dem letzten Eintrag, der ist falsch
+            if gl is not None:gletscher[r0:r0+1000]=gl[ii]
+        fein|=dehnen(f,10);del f,ii
     p=np.zeros(z.shape,'u1')
     for x,y in punkte:
         i,j=int(round(y/res)),int(round(x/res))

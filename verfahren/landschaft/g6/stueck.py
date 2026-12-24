@@ -413,7 +413,7 @@ def zusammen(nr,nur=None):
         ng_out.append(dict(name=r['name'],hoehe=round(r['z']),lat=round(float(la_),6),lon=round(float(lo_),6),nebengipfel_von=r['von'],schartenhoehe=r['schartenhoehe'],benannt=r['benannt'],feld=f))
     json.dump(ng_out,open(A+'nebengipfel.json','w'),ensure_ascii=False);print('Nebengipfel',len(NGL),'davon mit Namen',sum(r['benannt'] for r in NGL),flush=True)
     # 5. Gelaende: Kacheln nur dort, wo das Stueck oder sein Streifen liegt
-    KA_=AU.KACHEL;ids=G.astype(np.int64);ids[G<0]=0xFFFFFFFF;ids=ids.astype(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
+    KA_=AU.KACHEL;ids=G.view(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);bis=max(nst-2,0);img=None;kb=int(K.get('bild_res',res)/res)
     if os.path.exists(A+'bild.npy'):
         b=np.load(A+'bild.npy').astype('f4');zb=z[::kb,::kb][:b.shape[0],:b.shape[1]];gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];p995=float(np.percentile(b[::7,::7],99.5))
         b=b/p995*.97;np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
