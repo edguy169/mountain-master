@@ -102,7 +102,7 @@ def rechnen(K,nur=None,bei=None,umkreis=None):
             for q,(_,i_) in zip(x,r_):q=min(q,s[-1]);J['linien'][i_]['bei']=[[round(float(np.interp(q,s,a[:,k])-nu[k]),1) for k in (0,1)]]
         if n:e['streifen']=[dict(name=i_,bei=J['linien'][i_]['bei'][0]) for _,i_ in r_]      # je Route ein eigener Streifen Felder
         gm=lab==i;zz=np.where(ndi.binary_dilation(gm,iterations=4),Z,-1e9);ii,jj=np.unravel_index(np.argmax(zz),Z.shape);gp=next((q for q in J['gipfel'] if q['id']==D.get('ziel')),None)
-        if gp and sum(q['recherche']==e['recherche'] for q in J['felsen'])==1:lo_,la_=TI.transform(x0+jj+.5,y1-ii-.5);gp.update(lat=round(la_,6),lon=round(lo_,6),z=round(float(Z[ii,jj])))
+        if gp and next(q for q in J['felsen'] if q['recherche']==e['recherche'])['kurz']==e['kurz']:lo_,la_=TI.transform(x0+jj+.5,y1-ii-.5);gp.update(lat=round(la_,6),lon=round(lo_,6),z=round(float(Z[ii,jj])))
         mi=a.mean(0)-nu;print('%s: %s, Höhe %d m, Fuß %d m lang, Mitte %d m Ost %d m Nord vom Nullpunkt, Höhen %d bis %d, %d Routen (Abstand %.0f m)'%(e['kurz'],'Turm' if zu else 'Wand nach %d Grad'%round(math.degrees(math.atan2(*(a.mean(0)-b.mean(0))))%360),h,ge,*mi,Z[gm].min(),Z[gm].max(),n,ab),'| ACHTUNG eng, laenge_m größer oder zweiter Fels' if n and ab<7 else '')
     J.setdefault('offen_punkte',[]);t='Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt.'
     if t not in J['offen_punkte']:J['offen_punkte'].append(t)
@@ -136,7 +136,7 @@ def nachbau(K,nur=None,grad=None,form=None):
             neu.append(x);[J['linien'][q[0]].update(wand=x['kurz'],bei=[]) for q in g]
             if k==0 and not turm:
                 for q in gehen:
-                    ab=q[2] is not None and (R[q[0]].get('art')=='ABSTIEG' or q[0].endswith('ABSTIEG'));B=[-vor*(tief+14),-vor*tief*.6,-vor*6.];J['linien'][q[0]]=dict(hang=1,bei=[[round(float(v),1) for v in w+quer*(um_+(6 if ab else -6))] for w in (B[::-1] if ab else B)],fels=x['kurz'])
+                    ab=q[2] is not None and (R[q[0]].get('art')=='ABSTIEG' or q[0].endswith('ABSTIEG'));B=[-vor*(tief+14),-vor*tief*.6,-vor*6.];J['linien'][q[0]]=dict(hang=1,bei=[[round(float(v),1) for v in w+quer*(um_+(1 if ab else -1)*max(4,b/2*.9-14))] for w in (B[::-1] if ab else B)],fels=x['kurz'])
             print('%s: %s, %d Routen, Höhe %.0f m, Breite %.0f m, schaut nach %.0f Grad'%(x['kurz'],'Turm' if turm else 'Wand',len(g),h,b,az))
     J['felsen']=neu;t='Die Felsen sind nachgebaut, weil es keine feinen Höhen gibt. Einstiege und Wandhöhe stammen aus der Recherche, Form und Rückseite sind geschätzt.'
     if t not in J.setdefault('offen_punkte',[]):J['offen_punkte'].append(t)

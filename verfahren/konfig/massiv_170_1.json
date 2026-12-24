@@ -1,0 +1,919 @@
+{
+ "nr": 136,
+ "name": "Mount Piddington",
+ "ordner": "massiv_136_mount_piddington",
+ "stueck": "170.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32756,
+ "halbkugel": "S",
+ "scan_quellen": [
+  "copernicus"
+ ],
+ "hoehen_name": "Copernicus DEM GLO-30 (30 m)",
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 266,
+ "baumgrenze": 3450,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.68,
+  0.62,
+  0.54
+ ],
+ "bild_monate": [
+  11,
+  12,
+  1,
+  2
+ ],
+ "gipfel": [
+  {
+   "id": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_PIDDINGTON_CLIMBING_AREA",
+   "name": "Mount Piddington climbing area",
+   "lat": -33.598715,
+   "lon": 150.257576,
+   "z": 1103
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "mount_piddington_climbin",
+   "name": "Mount Piddington climbing area",
+   "nullpunkt": [
+    245503,
+    6278878
+   ],
+   "umkreis_m": 60,
+   "recherche": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_PIDDINGTON_CLIMBING_AREA",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 11,
+   "hoehe_m": 11,
+   "tiefe": 20,
+   "absatz_m": 5,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     48.5,
+     81.5
+    ],
+    [
+     44.8,
+     84.1
+    ],
+    [
+     39.9,
+     85.2
+    ],
+    [
+     34.9,
+     85.9
+    ],
+    [
+     30.0,
+     86.7
+    ],
+    [
+     25.0,
+     87.4
+    ],
+    [
+     20.0,
+     88.1
+    ],
+    [
+     15.0,
+     88.7
+    ],
+    [
+     10.1,
+     89.4
+    ],
+    [
+     5.1,
+     90.1
+    ],
+    [
+     0.3,
+     89.6
+    ],
+    [
+     -2.0,
+     85.3
+    ],
+    [
+     -2.8,
+     80.3
+    ],
+    [
+     -4.1,
+     75.5
+    ],
+    [
+     -6.0,
+     70.9
+    ],
+    [
+     -6.0,
+     65.9
+    ],
+    [
+     -5.2,
+     61.0
+    ],
+    [
+     -4.1,
+     56.1
+    ],
+    [
+     -3.3,
+     51.1
+    ],
+    [
+     -3.1,
+     46.1
+    ],
+    [
+     -3.5,
+     41.2
+    ],
+    [
+     -2.5,
+     36.3
+    ],
+    [
+     -1.0,
+     31.5
+    ],
+    [
+     -1.1,
+     26.5
+    ],
+    [
+     -2.4,
+     21.6
+    ],
+    [
+     -2.7,
+     16.7
+    ],
+    [
+     -2.7,
+     11.6
+    ],
+    [
+     -2.7,
+     6.6
+    ],
+    [
+     -2.1,
+     1.6
+    ],
+    [
+     -2.6,
+     -3.3
+    ],
+    [
+     -2.6,
+     -8.4
+    ],
+    [
+     -1.9,
+     -13.3
+    ],
+    [
+     -2.7,
+     -18.2
+    ],
+    [
+     -4.4,
+     -22.9
+    ],
+    [
+     -4.9,
+     -27.9
+    ],
+    [
+     -2.8,
+     -32.4
+    ],
+    [
+     -1.2,
+     -37.1
+    ],
+    [
+     -3.6,
+     -41.4
+    ],
+    [
+     -6.7,
+     -45.3
+    ],
+    [
+     -6.1,
+     -50.0
+    ],
+    [
+     -3.2,
+     -54.1
+    ],
+    [
+     -1.1,
+     -58.5
+    ],
+    [
+     -1.4,
+     -63.5
+    ],
+    [
+     -1.1,
+     -68.5
+    ],
+    [
+     0.6,
+     -73.2
+    ],
+    [
+     -0.4,
+     -78.0
+    ],
+    [
+     -2.9,
+     -82.3
+    ],
+    [
+     -4.7,
+     -87.0
+    ],
+    [
+     -5.6,
+     -91.9
+    ],
+    [
+     -3.6,
+     -96.2
+    ],
+    [
+     1.3,
+     -96.7
+    ],
+    [
+     6.3,
+     -96.4
+    ],
+    [
+     11.3,
+     -95.7
+    ],
+    [
+     16.2,
+     -95.1
+    ],
+    [
+     21.2,
+     -94.5
+    ],
+    [
+     26.2,
+     -93.8
+    ],
+    [
+     31.2,
+     -93.2
+    ],
+    [
+     36.2,
+     -92.6
+    ],
+    [
+     41.1,
+     -91.8
+    ],
+    [
+     46.4,
+     -89.5
+    ]
+   ],
+   "oben": [
+    [
+     47.6,
+     81.2
+    ],
+    [
+     43.5,
+     81.3
+    ],
+    [
+     39.0,
+     81.9
+    ],
+    [
+     34.4,
+     82.5
+    ],
+    [
+     29.6,
+     83.2
+    ],
+    [
+     24.4,
+     84.0
+    ],
+    [
+     19.8,
+     84.6
+    ],
+    [
+     15.3,
+     85.2
+    ],
+    [
+     10.7,
+     85.8
+    ],
+    [
+     6.3,
+     85.9
+    ],
+    [
+     3.8,
+     84.9
+    ],
+    [
+     2.1,
+     82.9
+    ],
+    [
+     1.2,
+     79.1
+    ],
+    [
+     -0.2,
+     74.8
+    ],
+    [
+     -1.6,
+     70.4
+    ],
+    [
+     -1.2,
+     65.9
+    ],
+    [
+     0.0,
+     61.5
+    ],
+    [
+     1.1,
+     57.0
+    ],
+    [
+     1.5,
+     51.9
+    ],
+    [
+     1.7,
+     46.1
+    ],
+    [
+     1.9,
+     41.4
+    ],
+    [
+     2.9,
+     36.9
+    ],
+    [
+     4.4,
+     32.3
+    ],
+    [
+     4.0,
+     25.7
+    ],
+    [
+     3.0,
+     20.8
+    ],
+    [
+     2.8,
+     16.2
+    ],
+    [
+     2.8,
+     11.6
+    ],
+    [
+     3.2,
+     7.1
+    ],
+    [
+     3.0,
+     1.8
+    ],
+    [
+     2.8,
+     -4.0
+    ],
+    [
+     2.9,
+     -8.6
+    ],
+    [
+     3.5,
+     -13.4
+    ],
+    [
+     3.2,
+     -18.6
+    ],
+    [
+     1.2,
+     -22.7
+    ],
+    [
+     0.4,
+     -27.0
+    ],
+    [
+     2.4,
+     -31.1
+    ],
+    [
+     4.2,
+     -37.3
+    ],
+    [
+     1.8,
+     -42.4
+    ],
+    [
+     -0.7,
+     -46.0
+    ],
+    [
+     -0.4,
+     -48.7
+    ],
+    [
+     2.1,
+     -52.5
+    ],
+    [
+     4.2,
+     -57.5
+    ],
+    [
+     5.1,
+     -63.0
+    ],
+    [
+     5.8,
+     -67.5
+    ],
+    [
+     6.3,
+     -72.7
+    ],
+    [
+     5.1,
+     -79.2
+    ],
+    [
+     2.9,
+     -83.2
+    ],
+    [
+     1.8,
+     -86.6
+    ],
+    [
+     2.1,
+     -87.8
+    ],
+    [
+     3.0,
+     -89.0
+    ],
+    [
+     4.6,
+     -90.0
+    ],
+    [
+     7.5,
+     -90.9
+    ],
+    [
+     11.7,
+     -91.2
+    ],
+    [
+     16.3,
+     -91.2
+    ],
+    [
+     20.9,
+     -91.0
+    ],
+    [
+     25.9,
+     -90.4
+    ],
+    [
+     31.0,
+     -89.7
+    ],
+    [
+     35.5,
+     -89.1
+    ],
+    [
+     40.1,
+     -88.5
+    ],
+    [
+     45.3,
+     -88.6
+    ]
+   ],
+   "laenge_m": 400,
+   "umriss": "gerechnet",
+   "streifen": [
+    {
+     "name": "MM_NEU_PIDDINGTON_GENESIS",
+     "bei": [
+      -1.9,
+      85.3
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_HOCUS_POCUS",
+     "bei": [
+      -6.0,
+      70.1
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_LEICHTESTER_WEG",
+     "bei": [
+      -4.7,
+      58.7
+     ]
+    },
+    {
+     "name": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_AMEN_CORNER",
+     "bei": [
+      -3.1,
+      47.3
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_THE_KRAKEN",
+     "bei": [
+      -2.4,
+      35.9
+     ]
+    },
+    {
+     "name": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_JANICEPTS",
+     "bei": [
+      -1.6,
+      24.6
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_SINCERITY_DIRECT",
+     "bei": [
+      -2.7,
+      13.2
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_CHARITY",
+     "bei": [
+      -2.1,
+      1.7
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_ANGULAR_CRACK",
+     "bei": [
+      -2.4,
+      -9.8
+     ]
+    },
+    {
+     "name": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_FLAKE_CRACK",
+     "bei": [
+      -3.7,
+      -21.1
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_TOMBSTONE_WALL",
+     "bei": [
+      -3.0,
+      -32.1
+     ]
+    },
+    {
+     "name": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_PSYCHOPATH",
+     "bei": [
+      -4.4,
+      -42.4
+     ]
+    },
+    {
+     "name": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_THE_CARTHAGINIAN",
+     "bei": [
+      -4.3,
+      -52.5
+     ]
+    },
+    {
+     "name": "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_THE_ETERNITY",
+     "bei": [
+      -1.3,
+      -63.2
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_JOSEPH",
+     "bei": [
+      -1.5,
+      -79.8
+     ]
+    },
+    {
+     "name": "MM_NEU_PIDDINGTON_THE_SPARTAN",
+     "bei": [
+      -5.4,
+      -90.6
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_THE_CARTHAGINIAN": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -4.3,
+     -52.5
+    ]
+   ]
+  },
+  "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_FLAKE_CRACK": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -3.7,
+     -21.1
+    ]
+   ]
+  },
+  "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_PSYCHOPATH": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -4.4,
+     -42.4
+    ]
+   ]
+  },
+  "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_THE_ETERNITY": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -1.3,
+     -63.2
+    ]
+   ]
+  },
+  "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_AMEN_CORNER": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -3.1,
+     47.3
+    ]
+   ]
+  },
+  "ROUTE_MOUNT_PIDDINGTON_CLIMBING_AREA_JANICEPTS": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -1.6,
+     24.6
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_HOCUS_POCUS": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -6.0,
+     70.1
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_ANGULAR_CRACK": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -2.4,
+     -9.8
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_CHARITY": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -2.1,
+     1.7
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_JOSEPH": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -1.5,
+     -79.8
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_TOMBSTONE_WALL": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -3.0,
+     -32.1
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_THE_SPARTAN": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -5.4,
+     -90.6
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_GENESIS": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -1.9,
+     85.3
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_THE_KRAKEN": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -2.4,
+     35.9
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_SINCERITY_DIRECT": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -2.7,
+     13.2
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_LEICHTESTER_WEG": {
+   "wand": "mount_piddington_climbin",
+   "bei": [
+    [
+     -4.7,
+     58.7
+    ]
+   ]
+  },
+  "MM_NEU_PIDDINGTON_ABSTIEG": "folgt:MM_NEU_PIDDINGTON_LEICHTESTER_WEG"
+ },
+ "nachbau": [
+  {
+   "umriss": [
+    [
+     -33.6003479,
+     150.2572904
+    ],
+    [
+     -33.6002611,
+     150.2573155
+    ],
+    [
+     -33.6001749,
+     150.2573644
+    ],
+    [
+     -33.6000872,
+     150.2573468
+    ],
+    [
+     -33.6,
+     150.2573515
+    ],
+    [
+     -33.5999112,
+     150.257283
+    ],
+    [
+     -33.5998259,
+     150.2573747
+    ],
+    [
+     -33.5997373,
+     150.2573151
+    ],
+    [
+     -33.5996508,
+     150.2573516
+    ],
+    [
+     -33.599563,
+     150.2573301
+    ],
+    [
+     -33.5994764,
+     150.2573605
+    ],
+    [
+     -33.5993889,
+     150.2573526
+    ],
+    [
+     -33.5993016,
+     150.2573527
+    ],
+    [
+     -33.5992146,
+     150.2573658
+    ],
+    [
+     -33.599127,
+     150.2573539
+    ],
+    [
+     -33.5990399,
+     150.2573648
+    ],
+    [
+     -33.5989521,
+     150.2573438
+    ],
+    [
+     -33.5988646,
+     150.2573311
+    ],
+    [
+     -33.5987784,
+     150.2573849
+    ],
+    [
+     -33.5986912,
+     150.2573903
+    ],
+    [
+     -33.5987898,
+     150.2580944
+    ],
+    [
+     -33.6002817,
+     150.2580472
+    ]
+   ],
+   "hoehe_m": 30.9,
+   "steil_grad": 82,
+   "rau_m": 1.19,
+   "oben_m": 2.6,
+   "boden_m": 20,
+   "name": "Mount Piddington climbing area",
+   "vorn_grad": 270,
+   "kurz": "mount_piddington_climbin"
+  }
+ ],
+ "offen_punkte": [
+  "Die Felsen sind nachgebaut, weil es keine feinen Höhen gibt. Einstiege und Wandhöhe stammen aus der Recherche, Form und Rückseite sind geschätzt.",
+  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt."
+ ]
+}
