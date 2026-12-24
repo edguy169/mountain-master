@@ -1,0 +1,1666 @@
+{
+ "ziel": "OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO",
+ "name": "Monte Sarmiento",
+ "hoehe": 2207,
+ "lat": -54.44983,
+ "lon": -70.83132,
+ "gestein": [
+  {
+   "was": "Gipfelpyramide",
+   "gestein": "Gesteinsart nicht belegt, meist unter Eis und Raueis",
+   "fest": "normal",
+   "quelle": "https://www.montagna.tv/237889/sarmiento-cile-alpinismo-terra-del-fuoco/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Strand an der Nordseite (Basislager)",
+   "lat": -54.4,
+   "lon": -70.87,
+   "z": 160,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 0,
+   "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Norte",
+   "lat": -54.43,
+   "lon": -70.838,
+   "z": 1180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Westgipfel",
+   "lat": -54.44761,
+   "lon": -70.84132,
+   "z": 2145,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Ostgipfel",
+   "lat": -54.44983,
+   "lon": -70.83132,
+   "z": 2207,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_SARMIENTO_ORIGINAL_NORTH_FACE_ROUTE",
+   "name": "Südgrat (Mauri und Maffei 1956)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Carlo Mauri",
+    "Clemente Maffei"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer an der Südwestseite",
+     "lat": -54.47,
+     "lon": -70.885,
+     "z": 98,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lovisato Gletscher",
+     "lat": -54.4675,
+     "lon": -70.846,
+     "z": 604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Südgrat",
+     "lat": -54.459,
+     "lon": -70.836,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "lat": -54.4555,
+     "lon": -70.8345,
+     "z": 1428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": -54.4525,
+     "lon": -70.833,
+     "z": 1824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": -54.451,
+     "lon": -70.832,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ostgipfel (höchster Punkt)",
+     "lat": -54.44983,
+     "lon": -70.83132,
+     "z": 2207,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Moräne",
+     "von_z": 98,
+     "bis_z": 604,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Lovisato Gletscher",
+     "von_z": 604,
+     "bis_z": 1200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Südgrat am Gletscher entlang",
+     "von_z": 1200,
+     "bis_z": 2034,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Eisstufe von etwa hundert Metern",
+     "von_z": 2034,
+     "bis_z": 2207,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf La scalata ai Monti Sarmiento e Italia cresta sud",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/ first ascent south ridge 1956",
+    "Seite geöffnet https://thebmc.co.uk/historic-second-ascent-of-monte-sarmiento-in-cordillera-darwin 1956 south ridge",
+    "Monte Sarmiento climbing history routes west summit east summit first ascent 1956 Maffei Mauri",
+    "Seite geöffnet https://www.montagna.tv/268188/monte-sarmiento-7-marzo-1956-la-prima-ascensione/ prima ascensione 7 marzo 1956"
+   ],
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf",
+    "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/",
+    "https://thebmc.co.uk/historic-second-ascent-of-monte-sarmiento-in-cordillera-darwin"
+   ],
+   "offen": "Erstbesteigung am 07.03.1956, Sattel um 2000 m und Eisstufe von etwa 100 m sind belegt. Lage der Punkte und Grade sind geschätzt. Ein Bericht nennt statt Südgrat die Südwestseite."
+  },
+  {
+   "id": "ROUTE_MONTE_SARMIENTO_WEST_FACE_ROUTE",
+   "name": "Westgipfel, Nordwand der Ragni di Lecco (1986)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1986,
+   "erstbegeher": [
+    "Salvatore Panzeri",
+    "Lorenzo Mazzoleni",
+    "Bruno Pennati",
+    "Pinuccio Castelnuovo",
+    "Gianmaria Confalonieri"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Strand an der Nordseite",
+     "lat": -54.4,
+     "lon": -70.87,
+     "z": 160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wald über dem Strand",
+     "lat": -54.415,
+     "lon": -70.855,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher im Norden",
+     "lat": -54.434,
+     "lon": -70.84,
+     "z": 1400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter der Nordwand",
+     "lat": -54.4445,
+     "lon": -70.8378,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand des Westgipfels",
+     "lat": -54.4461,
+     "lon": -70.838,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen den Gipfeln",
+     "lat": -54.4478,
+     "lon": -70.838,
+     "z": 2026,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -54.44761,
+     "lon": -70.84132,
+     "z": 2145,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Magellanwald",
+     "von_z": 160,
+     "bis_z": 600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/"
+    },
+    {
+     "name": "Gletscher mit Spalten und tiefem Schnee",
+     "von_z": 600,
+     "bis_z": 1750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/"
+    },
+    {
+     "name": "Nordwand ab der Randkluft",
+     "von_z": 1750,
+     "bis_z": 2026,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/"
+    },
+    {
+     "name": "Eispilz am Grat",
+     "von_z": 2026,
+     "bis_z": 2145,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/ Racconto di Tore Panzeri 1986",
+    "Seite geöffnet https://www.montagna.tv/237889/sarmiento-cile-alpinismo-terra-del-fuoco/ prima ripetizione via dei Ragni 2024",
+    "Monte Sarmiento climbing history routes west summit 1986 Ragni",
+    "Monte Sarmiento West Peak 1986 Italians finally climbed",
+    "alpinist Confusing History Impacts Recent Sarmiento Ascent north face 1986"
+   ],
+   "quellen": [
+    "https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/",
+    "https://alpinist.com/?p=53960",
+    "https://www.montagna.tv/237889/sarmiento-cile-alpinismo-terra-del-fuoco/"
+   ],
+   "offen": "Gipfel am 24.12.1986 laut Panzeri, andere Quellen nennen den 08.12. und eine andere Mannschaft. Erste Wiederholung durch Chilenen 2024. Lage der Punkte und Grade sind geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_MONTE_SARMIENTO_SOUTH_FACE_SOUTHWEST_RIDGE_ROUTE",
+   "name": "Westgipfel, Südwestgrat und Südwestwand (1995)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1995,
+   "erstbegeher": [
+    "Tim Macartney-Snape",
+    "John Roskelley",
+    "Stephen Venables"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ufer an der Südwestseite",
+     "lat": -54.47,
+     "lon": -70.885,
+     "z": 98,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Fuß des Südwestgrats",
+     "lat": -54.459,
+     "lon": -70.866,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf einem Schneeband",
+     "lat": -54.455,
+     "lon": -70.858,
+     "z": 1187,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": -54.452,
+     "lon": -70.851,
+     "z": 1408,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Rinne in der Südwestwand",
+     "lat": -54.4495,
+     "lon": -70.846,
+     "z": 1777,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Gipfelgrat",
+     "lat": -54.448,
+     "lon": -70.843,
+     "z": 2067,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -54.44761,
+     "lon": -70.84132,
+     "z": 2145,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald bis über die Baumgrenze",
+     "von_z": 98,
+     "bis_z": 930,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Südwestgrat bis Lager 2",
+     "von_z": 930,
+     "bis_z": 1187,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Hänge zur Wand",
+     "von_z": 1187,
+     "bis_z": 1408,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Steile Rinne mit Wülsten",
+     "von_z": 1408,
+     "bis_z": 1900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Rampe unter dem Gipfelpilz",
+     "von_z": 1900,
+     "bis_z": 2145,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf Monte Sarmiento 1995 expedition report",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-tierra-del-fuego-monte-sarmiento-west-peak/ 1995 west peak southwest face",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ second ascent west summit 1995",
+    "Monte Sarmiento 1995 Venables Macartney-Snape Roskelley west summit new route"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf",
+    "https://americanalpineclub.org/publications/aaj/south-america-tierra-del-fuego-monte-sarmiento-west-peak/",
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+   ],
+   "offen": "Gipfel am 26.04.1995. Lager, Rinne mit etwa 70 Grad, Rampe und Gipfelscharte sind belegt, Höhen und Lage der Punkte geschätzt. Jim Wickwire leitete, Charlie Porter gehörte zur Mannschaft.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_ODISEA",
+   "name": "La Odisea de Magallanes (Nordgrat und Nordwand, 2010)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": [
+    "Ralf Gantzhorn",
+    "Robert Jasper",
+    "Jörn Heller"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4+",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Strand an der Nordseite",
+     "lat": -54.4,
+     "lon": -70.87,
+     "z": 160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Col Norte",
+     "lat": -54.42,
+     "lon": -70.836,
+     "z": 924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Norte",
+     "lat": -54.43,
+     "lon": -70.838,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat des Westgipfels",
+     "lat": -54.436,
+     "lon": -70.842,
+     "z": 1563,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -54.441,
+     "lon": -70.842,
+     "z": 1698,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt unter den Eispilzen",
+     "lat": -54.4463,
+     "lon": -70.8418,
+     "z": 2065,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg in die Nordwand",
+     "lat": -54.446,
+     "lon": -70.8392,
+     "z": 1915,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft im Osten der Wand",
+     "lat": -54.4455,
+     "lon": -70.837,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen den Gipfeln",
+     "lat": -54.4478,
+     "lon": -70.838,
+     "z": 2026,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -54.44761,
+     "lon": -70.84132,
+     "z": 2145,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald",
+     "von_z": 160,
+     "bis_z": 924,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Gletscher zum Col",
+     "von_z": 924,
+     "bis_z": 1180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Nordgrat bis unter die Pilze",
+     "von_z": 1180,
+     "bis_z": 2065,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/"
+    },
+    {
+     "name": "Abklettern in die Wand",
+     "von_z": 2065,
+     "bis_z": 1915,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/",
+     "abseilen": false
+    },
+    {
+     "name": "Querung zur Route von 1986",
+     "von_z": 1915,
+     "bis_z": 1900,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/"
+    },
+    {
+     "name": "Steile Stufen in der Wand",
+     "von_z": 1900,
+     "bis_z": 2026,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/"
+    },
+    {
+     "name": "Letzte Seillänge über Pilze",
+     "von_z": 2026,
+     "bis_z": 2145,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/ La Odisea de Magallanes 2010",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ third ascent west summit 2010",
+    "Germans triumph Sarmiento north face Gantzhorn Jasper Heller 2010",
+    "Monte Sarmiento Patagonia parete nord prima salita Gantzhorn",
+    "Sarmiento niente via nuova i tedeschi sulle orme dei Ragni"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento-west-summit-la-odisea-de-magallanes/",
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento/",
+    "https://thebmc.co.uk/historic-second-ascent-of-monte-sarmiento-in-cordillera-darwin"
+   ],
+   "offen": "Verlauf und WI4+ sind belegt, Lage der Punkte geschätzt. Vom Umkehrpunkt 150 m runter in die Wand. Das AAJ führt als Jahr 2009, die übrigen Quellen April 2010.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_SUERTE",
+   "name": "Suerte de Sarmiento (Nordwand des Ostgipfels, 2013)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": [
+    "Natalia Martínez",
+    "Camilo Rada"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Strand an der Nordseite",
+     "lat": -54.4,
+     "lon": -70.87,
+     "z": 160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum Col Norte",
+     "lat": -54.42,
+     "lon": -70.836,
+     "z": 924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Norte",
+     "lat": -54.43,
+     "lon": -70.838,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Conway Gletscher",
+     "lat": -54.437,
+     "lon": -70.832,
+     "z": 1385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken",
+     "lat": -54.443,
+     "lon": -70.832,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter dem Ostgipfel",
+     "lat": -54.4455,
+     "lon": -70.832,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Raueisrinne",
+     "lat": -54.4475,
+     "lon": -70.832,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Durchschlupf zwischen den Pilzen",
+     "lat": -54.449,
+     "lon": -70.8317,
+     "z": 2120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ostgipfel (höchster Punkt)",
+     "lat": -54.44983,
+     "lon": -70.83132,
+     "z": 2207,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Gletscherzunge",
+     "von_z": 160,
+     "bis_z": 1180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Conway Gletscher mit Ski",
+     "von_z": 1180,
+     "bis_z": 1800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Überhängende Randkluft",
+     "von_z": 1800,
+     "bis_z": 1810,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Gerade Rinne durch Raueis",
+     "von_z": 1810,
+     "bis_z": 2120,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Kanal zwischen Eispilzen zum Gipfel",
+     "von_z": 2120,
+     "bis_z": 2207,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ Suerte de Sarmiento 2013",
+    "Seite geöffnet https://thebmc.co.uk/historic-second-ascent-of-monte-sarmiento-in-cordillera-darwin 2013 winter ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/ second ascent winter 2013",
+    "nuova via sul Monte Sarmiento cima est Martinez Rada parete nord",
+    "alpinist Historically Complex Monte Sarmiento Climbed in Winter"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento/",
+    "https://thebmc.co.uk/historic-second-ascent-of-monte-sarmiento-in-cordillera-darwin",
+    "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/"
+   ],
+   "offen": "Erste Winterbesteigung am 24.08.2013, 400 m, D+, selten steiler als 75 Grad. Höhen der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_VERSUCH_AGNOLOTTI",
+   "name": "Versuche von Agnolotti am Westgipfel (1969 bis 1972)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": [
+    "Giuseppe Agnolotti"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Strand an der Nordseite",
+     "lat": -54.4,
+     "lon": -70.87,
+     "z": 160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Holzhütte als Hochlager",
+     "lat": -54.42,
+     "lon": -70.836,
+     "z": 924,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Norte",
+     "lat": -54.43,
+     "lon": -70.838,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat des Westgipfels",
+     "lat": -54.436,
+     "lon": -70.842,
+     "z": 1563,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": -54.441,
+     "lon": -70.842,
+     "z": 1698,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang aus Blumenkohleis",
+     "lat": -54.4466,
+     "lon": -70.8416,
+     "z": 2105,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad durch den Wald",
+     "von_z": 160,
+     "bis_z": 924,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Gletscher zum Col",
+     "von_z": 924,
+     "bis_z": 1180,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+    },
+    {
+     "name": "Nordgrat mit Eispilzen",
+     "von_z": 1180,
+     "bis_z": 2105,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197347803/South-America-Chilean-and-Argentine-Patagonia-Monte-Sarmiento-Western-Summit-Tirra-del-Fuego"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197347803/South-America-Chilean-and-Argentine-Patagonia-Monte-Sarmiento-Western-Summit-Tirra-del-Fuego third Agnolotti expedition 1972",
+    "Seite geöffnet https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/ Agnolotti 1969 1971 1972",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ Agnolotti attempts",
+    "Monte Sarmiento 1972 Agnolotti spedizione cima ovest cresta nord tentativo",
+    "South America Mount Sarmiento 1969 1970 Agnolotti west peak bad weather"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197347803/South-America-Chilean-and-Argentine-Patagonia-Monte-Sarmiento-Western-Summit-Tirra-del-Fuego",
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento/",
+    "https://www.montagna.tv/28386/sarmiento-1986-il-racconto-di-tore-panzeri/amp/"
+   ],
+   "offen": "Im dritten Anlauf 1972 bis etwa 38 m unter den Westgipfel. Dass die Linie am Nordgrat lief, ist belegt, Punkte und Grade sind geschätzt."
+  },
+  {
+   "id": "ROUTE_MONTE_SARMIENTO_EARLY_LINE",
+   "name": "Frühe Versuche, De Agostini am Nordwestgrat (1915)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1915,
+   "erstbegeher": [
+    "Alberto De Agostini"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Waldrand im Nordwesten",
+     "lat": -54.431,
+     "lon": -70.868,
+     "z": 685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "lat": -54.437,
+     "lon": -70.856,
+     "z": 1109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat des Westgipfels",
+     "lat": -54.442,
+     "lon": -70.848,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1915",
+     "lat": -54.4445,
+     "lon": -70.845,
+     "z": 1875,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grat",
+     "von_z": 685,
+     "bis_z": 1109,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 1109,
+     "bis_z": 1875,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf history of attempts 1915 north-west ridge",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ early attempts Lovisato De Agostini",
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf precedenti Lovisato Conway De Agostini",
+    "Monte Sarmiento Early Line attempt history Conway De Agostini",
+    "Sarmiento 1913 1915 De Agostini attempt north-west ridge 1875 m"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf",
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+   ],
+   "offen": "Höhe 1875 m am Nordwestgrat ist belegt, Lage der Punkte geschätzt. Weitere gescheiterte Versuche ohne bekannte Linie, unter anderem 1976 (Pérez de Tudela, Martínez kam ums Leben) und 1991.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_VERSUCH_CONWAY",
+   "name": "Conway und Maquignaz von Westen (1898)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1898,
+   "erstbegeher": [
+    "Martin Conway"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Küste am Magdalena Kanal",
+     "lat": -54.431,
+     "lon": -70.915,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waldgürtel im Westen",
+     "lat": -54.431,
+     "lon": -70.877,
+     "z": 730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiaparelli Gletscher",
+     "lat": -54.437,
+     "lon": -70.86,
+     "z": 900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald vom Ufer",
+     "von_z": 20,
+     "bis_z": 730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Gletscher des Schiaparelli",
+     "von_z": 730,
+     "bis_z": 900,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf Conway 1898 Schiaparelli glacier",
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf Conway con Maquignaz 1898",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/ Conway 1898 attempt",
+    "Conway 1898 Sarmiento attempt Maquignaz western approach",
+    "Martin Conway Monte Sarmiento 1898 Gletscher Versuch"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf",
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+   ],
+   "offen": "Erster ernsthafter Versuch über den Schiaparelli Gletscher. Erreichte Höhe und Linie sind nicht angegeben, alles geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_VERSUCH_SUEDOSTGRAT",
+   "name": "Britischer Versuch am Südostgrat (1993)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1993,
+   "erstbegeher": [
+    "Caradoc Jones"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bahía Escandallo",
+     "lat": -54.47,
+     "lon": -70.78,
+     "z": 354,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats",
+     "lat": -54.462,
+     "lon": -70.795,
+     "z": 483,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": -54.455,
+     "lon": -70.808,
+     "z": 1063,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrbereich am Südostgrat",
+     "lat": -54.453,
+     "lon": -70.818,
+     "z": 1367,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Fjord über Gletscherschliff",
+     "von_z": 354,
+     "bis_z": 483,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Aufschwung zum Grat",
+     "von_z": 483,
+     "bis_z": 1063,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 1063,
+     "bis_z": 1367,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf 1993 south-east ridge attempt",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ 1993 British team Susan Cooper",
+    "Monte Sarmiento 1993 Caradoc Jones British attempt south east ridge",
+    "Susan Cooper Sarmiento 1993 expedition Bahia Escandallo",
+    "Sarmiento Tierra del Fuego unclimbed ridges attempts 1990s"
+   ],
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-95-49.pdf",
+    "https://americanalpineclub.org/publications/aaj/monte-sarmiento/"
+   ],
+   "offen": "Versuch ab Bahía Escandallo, wegen Gletscherrückgang schwieriger Zustieg. Erreichte Höhe nicht angegeben, Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südgrat von 1956)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Carlo Mauri",
+    "Clemente Maffei"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer an der Südwestseite",
+     "lat": -54.47,
+     "lon": -70.885,
+     "z": 98,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lovisato Gletscher",
+     "lat": -54.4675,
+     "lon": -70.846,
+     "z": 604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Südgrat",
+     "lat": -54.459,
+     "lon": -70.836,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "lat": -54.4555,
+     "lon": -70.8345,
+     "z": 1428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": -54.4525,
+     "lon": -70.833,
+     "z": 1824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": -54.451,
+     "lon": -70.832,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ostgipfel (höchster Punkt)",
+     "lat": -54.44983,
+     "lon": -70.83132,
+     "z": 2207,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Moräne",
+     "von_z": 98,
+     "bis_z": 604,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Lovisato Gletscher",
+     "von_z": 604,
+     "bis_z": 1200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Südgrat am Gletscher entlang",
+     "von_z": 1200,
+     "bis_z": 2034,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Eisstufe von etwa hundert Metern",
+     "von_z": 2034,
+     "bis_z": 2207,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/ original south ridge still unrepeated",
+    "Seite geöffnet https://thebmc.co.uk/historic-second-ascent-of-monte-sarmiento-in-cordillera-darwin north face too dangerous in summer",
+    "Monte Sarmiento easiest route south ridge repeat",
+    "Sarmiento summitpost overview route"
+   ],
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf",
+    "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/"
+   ],
+   "offen": "Kein Weg am Berg ist leicht. Der Südgrat ist die Linie der Erstbesteiger und wurde laut 2020 nie wiederholt.",
+   "gleich_wie": "ROUTE_MONTE_SARMIENTO_ORIGINAL_NORTH_FACE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO_ABSTIEG",
+   "name": "Abstieg über den Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Carlo Mauri",
+    "Clemente Maffei"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ufer an der Südwestseite",
+     "lat": -54.47,
+     "lon": -70.885,
+     "z": 98,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lovisato Gletscher",
+     "lat": -54.4675,
+     "lon": -70.846,
+     "z": 604,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter dem Südgrat",
+     "lat": -54.459,
+     "lon": -70.836,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südgrat",
+     "lat": -54.4555,
+     "lon": -70.8345,
+     "z": 1428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südgrat",
+     "lat": -54.4525,
+     "lon": -70.833,
+     "z": 1824,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südgrat",
+     "lat": -54.451,
+     "lon": -70.832,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ostgipfel (höchster Punkt)",
+     "lat": -54.44983,
+     "lon": -70.83132,
+     "z": 2207,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald und Moräne",
+     "von_z": 98,
+     "bis_z": 604,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Lovisato Gletscher",
+     "von_z": 604,
+     "bis_z": 1200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Südgrat am Gletscher entlang",
+     "von_z": 1200,
+     "bis_z": 2034,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    },
+    {
+     "name": "Eisstufe von etwa hundert Metern",
+     "von_z": 2034,
+     "bis_z": 2207,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf discesa Mauri Maffei",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/monte-sarmiento/ descent 2013",
+    "Mauri Maffei descent 1956 Sarmiento",
+    "Monte Sarmiento descent south ridge"
+   ],
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_076_003-4_1957.pdf",
+    "https://americanalpineclub.org/publications/aaj/recon-cordillera-darwin/"
+   ],
+   "offen": "Kein Weg am Berg ist leicht. Der Südgrat ist die Linie der Erstbesteiger und wurde laut 2020 nie wiederholt. Wird vom Gipfel runter in umgekehrter Richtung begangen.",
+   "gleich_wie": "ROUTE_MONTE_SARMIENTO_ORIGINAL_NORTH_FACE_ROUTE"
+  }
+ ]
+}

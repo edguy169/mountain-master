@@ -1474,7 +1474,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 211.1 Cordillera Darwin, Monte Sarmiento (1 Ziele, 4 Einträge)
 
-- [ ] Monte Sarmiento (2207 m), 4, `recherche/massiv_172/OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO.json`
+- [x] Monte Sarmiento (2207 m), 4, `recherche/massiv_172/OBJ_PATAGONIA_CORDILLERA_DARWIN_MONTE_SARMIENTO.json`
 
 ### Stück 225.1 Central Volcanic Zone, Monte Pissis (2 Ziele, 5 Einträge)
 
