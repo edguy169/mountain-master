@@ -14,9 +14,9 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M8 Europa 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 23 Ziele, 145 Routen, 64 neu |
 | M9 Europa 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M10 Japan | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 18 Ziele, 146 Routen, 124 neu. Namen in lateinischer Schrift erledigt |
+| M10 Japan | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 18 Ziele, 146 Routen, 124 neu, Namen in lateinischer Schrift |
 | M11 Kaukasus | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 11 Ziele, 134 Routen, 84 neu |
-| M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M12 Klettergärten weltweit 1 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 16 Ziele, 157 Routen, 149 neu |
 | M13 Klettergärten weltweit 2 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 17 Ziele, 158 Routen, 139 neu |
 | M14 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M15 Nordamerika und Arktis 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
