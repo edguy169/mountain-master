@@ -1,0 +1,247 @@
+{
+ "nr": 29,
+ "name": "Bernina und Bergell",
+ "ordner": "massiv_29_bernina_bergell",
+ "stueck": "25.1",
+ "art": "Massiv",
+ "welle": 2,
+ "grenzen": null,
+ "recherche": [
+  29,
+  30
+ ],
+ "epsg": 32632,
+ "res": 5,
+ "hoehen_quellen": [
+  "schweiz",
+  "lombardei",
+  "tinitaly"
+ ],
+ "hoehen_name": "swissALTI3D (swisstopo, 2 m) und DTM 5x5 (Regione Lombardia, 5 m), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: © swisstopo (swissALTI3D), Regione Lombardia (DTM 5x5)",
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 283,
+ "baumgrenze": 2200,
+ "schneegrenze": 2950,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "hinweis": "Umrisse geschätzt nach der geologischen Übersicht (Bergeller Granit, Malenco-Serpentinit), nicht aus einer Karte gelesen.",
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Bergeller Granit",
+    "gestein": "Granit",
+    "fest": 0,
+    "umriss": [
+     [
+      46.325,
+      9.55
+     ],
+     [
+      46.345,
+      9.63
+     ],
+     [
+      46.35,
+      9.67
+     ],
+     [
+      46.32,
+      9.71
+     ],
+     [
+      46.285,
+      9.72
+     ],
+     [
+      46.25,
+      9.69
+     ],
+     [
+      46.21,
+      9.67
+     ],
+     [
+      46.2,
+      9.58
+     ],
+     [
+      46.205,
+      9.45
+     ],
+     [
+      46.235,
+      9.44
+     ],
+     [
+      46.26,
+      9.5
+     ],
+     [
+      46.3,
+      9.53
+     ]
+    ]
+   },
+   {
+    "name": "Malenco-Serpentinit",
+    "gestein": "Serpentinit",
+    "fest": 1,
+    "umriss": [
+     [
+      46.34,
+      9.73
+     ],
+     [
+      46.33,
+      9.8
+     ],
+     [
+      46.3,
+      9.88
+     ],
+     [
+      46.26,
+      9.9
+     ],
+     [
+      46.235,
+      9.85
+     ],
+     [
+      46.24,
+      9.76
+     ],
+     [
+      46.255,
+      9.71
+     ],
+     [
+      46.285,
+      9.725
+     ],
+     [
+      46.31,
+      9.715
+     ]
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Piz Bernina",
+   "lat": 46.38239,
+   "lon": 9.90811,
+   "z": 4048,
+   "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_BERNINA"
+  },
+  {
+   "name": "Piz Zupò",
+   "lat": 46.36833,
+   "lon": 9.93111,
+   "z": 3996,
+   "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_ZUPO"
+  },
+  {
+   "name": "Piz Scerscen",
+   "lat": 46.37825,
+   "lon": 9.90058,
+   "z": 3971,
+   "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_SCERSCEN"
+  },
+  {
+   "name": "Piz Roseg",
+   "lat": 46.37375,
+   "lon": 9.88308,
+   "z": 3937,
+   "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_ROSEG"
+  },
+  {
+   "name": "Bellavista",
+   "lat": 46.37371,
+   "lon": 9.93227,
+   "z": 3922,
+   "id": "OBJ_ALPS_BERNINA_RANGE_BELLAVISTA"
+  },
+  {
+   "name": "Piz Palü",
+   "lat": 46.37884,
+   "lon": 9.96015,
+   "z": 3899,
+   "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_PALU"
+  },
+  {
+   "name": "Crast' Agüzza",
+   "lat": 46.37083,
+   "lon": 9.91806,
+   "z": 3870,
+   "id": "OBJ_ALPS_BERNINA_RANGE_CRAST_AGUZZA"
+  },
+  {
+   "name": "Piz Morteratsch",
+   "lat": 46.40278,
+   "lon": 9.90194,
+   "z": 3751,
+   "id": "OBJ_ALPS_BERNINA_RANGE_PIZ_MORTERATSCH"
+  },
+  {
+   "name": "Monte Disgrazia",
+   "lat": 46.26917,
+   "lon": 9.74917,
+   "z": 3678,
+   "id": "OBJ_ALPS_BREGAGLIA_RANGE_MONTE_DISGRAZIA"
+  },
+  {
+   "name": "Piz Cengalo",
+   "lat": 46.29491,
+   "lon": 9.60196,
+   "z": 3369,
+   "id": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_CENGALO"
+  },
+  {
+   "name": "Piz Badile",
+   "lat": 46.29478,
+   "lon": 9.58767,
+   "z": 3308,
+   "id": "OBJ_ALPS_BREGAGLIA_RANGE_PIZ_BADILE"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "grob_rand": [
+  0.12,
+  0.22,
+  0.12,
+  0.15
+ ],
+ "einheit_zusammen": [
+  [
+   "Piz Bernina",
+   "Piz Scerscen",
+   "Piz Roseg",
+   "Piz Zupò",
+   "Bellavista",
+   "Piz Palü",
+   "Crast' Agüzza",
+   "Piz Morteratsch"
+  ],
+  [
+   "Piz Badile",
+   "Piz Cengalo"
+  ],
+  [
+   "Monte Disgrazia"
+  ]
+ ]
+}
