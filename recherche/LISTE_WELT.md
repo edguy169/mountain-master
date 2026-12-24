@@ -1282,7 +1282,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 204.1 Saint Elias Mountains, Mount Bona (1 Ziele, 3 Einträge)
 
-- [ ] Mount Bona (5005 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BONA.json`
+- [x] Mount Bona (5005 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BONA.json`
 
 ### Stück 203.1 Saint Elias Mountains, Mount Blackburn (1 Ziele, 3 Einträge)
 

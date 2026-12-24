@@ -1,0 +1,1019 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BONA",
+ "name": "Mount Bona",
+ "hoehe": 5005,
+ "lat": 61.3857,
+ "lon": -141.7499,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_BONA_EAST_RIDGE_RUSSELL_GLACIER_ROUTE",
+   "name": "Russell-Gletscher und Westgrat (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Allen Carpé, Terris Moore, Andrew Taylor",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Moräne am Russell-Gletscher",
+     "lat": 61.425,
+     "lon": -141.81,
+     "z": 2433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (etwa 8.700 Fuß)",
+     "lat": 61.415,
+     "lon": -141.805,
+     "z": 2702,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der steilsten Stufe (etwa 10.300 Fuß)",
+     "lat": 61.405,
+     "lon": -141.81,
+     "z": 3093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel auf dem Sporn (etwa 13.000 Fuß)",
+     "lat": 61.3857,
+     "lon": -141.82,
+     "z": 3957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter",
+     "lat": 61.3807,
+     "lon": -141.79,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher bis unter die große Wand",
+     "von_z": 2433,
+     "bis_z": 2702,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/"
+    },
+    {
+     "name": "Lawinenkegel und zwischen Eisbrüchen zu einer Terrasse, dann steiler",
+     "von_z": 2702,
+     "bis_z": 3093,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/"
+    },
+    {
+     "name": "Steilster Hang und Spalten bis zum Sattel",
+     "von_z": 3093,
+     "bis_z": 3957,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/"
+    },
+    {
+     "name": "Grat zur Schulter",
+     "von_z": 3957,
+     "bis_z": 4700,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/"
+    },
+    {
+     "name": "Hügel und welliges Gelände, dann der Gipfelkegel",
+     "von_z": 4700,
+     "bis_z": 5005,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43%201931%2069-74%20Carpe%20Mt%20Bona%20Alaska.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Bona"
+   ],
+   "gesucht": [
+    "Mount Bona Alaska climbing routes first ascent Wikipedia",
+    "Mount Bona East Ridge Russell Glacier route Churchill traverse climb AAJ first ascent east ridge Bona",
+    "Mount Bona new route south face OR southeast ridge OR north ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-ascent-of-mount-bona/ (Weg 1930)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1931_files/AJ43%201931%2069-74%20Carpe%20Mt%20Bona%20Alaska.pdf (Weg 1930)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Bona (Weg 1930)"
+   ],
+   "offen": "Gipfel am 2. Juli 1930 gegen 18.30 Uhr. Die Spielliste nennt 1936 und Martin White, das ist falsch; der Name \"East Ridge\" passt auch nicht, der Weg führt über die Nordwand in einen Sattel und dann über den Grat von Westen. Lage der Punkte auf der Karte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_BONA_SOUTH_RIDGE",
+   "name": "Neuer Weg von Süden (Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1955,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberer Hawkins-Gletscher",
+     "lat": 61.355,
+     "lon": -141.745,
+     "z": 3066,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 61.364,
+     "lon": -141.747,
+     "z": 3975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südgrat",
+     "lat": 61.373,
+     "lon": -141.745,
+     "z": 4349,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Flanke vom Gletscher zum Grat",
+     "von_z": 3066,
+     "bis_z": 3975,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195613101/North-America-United-States-Alaska-University-Peak-St-Elias-Range"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 3975,
+     "bis_z": 4349,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195613101/North-America-United-States-Alaska-University-Peak-St-Elias-Range"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4349,
+     "bis_z": 5005,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195613101/North-America-United-States-Alaska-University-Peak-St-Elias-Range"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195613101/North-America-United-States-Alaska-University-Peak-St-Elias-Range"
+   ],
+   "gesucht": [
+    "Mount Bona south ridge OR Hawkins Glacier first ascent expedition AAJ Alaska",
+    "1955 Mount Bona third ascent from south Hawkins Glacier Brooks Kelley Sanders",
+    "Mount Bona new route south face OR southeast ridge OR north ridge first ascent American Alpine Journal",
+    "Mount Bona Alaska climbing routes first ascent Wikipedia",
+    "AAJ Mount Bona first ascent of east ridge Klutlan Glacier 1960s University Peak Bona Churchill traverse",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195613101/North-America-United-States-Alaska-University-Peak-St-Elias-Range (Weg von Süden)"
+   ],
+   "offen": "Belegt ist nur: am 24. Juni (1955) Besteigung auf neuem Weg von Süden, dritte Besteigung überhaupt. Wer oben war, steht nicht da. Verlauf und Schwierigkeit ganz geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_BONA_BONACHURCHILL_HIGH_TRAVERSE_LINE",
+   "name": "Überschreitung Churchill nach Bona",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mount Churchill",
+     "lat": 61.419,
+     "lon": -141.715,
+     "z": 4710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau zwischen Churchill und Bona",
+     "lat": 61.4,
+     "lon": -141.705,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des Gipfelhangs von Nordosten",
+     "lat": 61.392,
+     "lon": -141.722,
+     "z": 4521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Churchill runter auf das Plateau",
+     "von_z": 4710,
+     "bis_z": 4455,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Weites Plateau",
+     "von_z": 4455,
+     "bis_z": 4521,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Breiter Hang zum Bona",
+     "von_z": 4521,
+     "bis_z": 5005,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+   ],
+   "gesucht": [
+    "Mount Bona East Ridge Russell Glacier route Churchill traverse climb AAJ first ascent east ridge Bona",
+    "AAJ Mount Bona first ascent of east ridge Klutlan Glacier 1960s University Peak Bona Churchill traverse",
+    "Mount Bona east ridge first ascent year Klutlan Glacier second ascent 1950s 1960s",
+    "Mount Bona Alaska climbing routes first ascent Wikipedia",
+    "Mount Bona new route south face OR southeast ridge OR north ridge first ascent American Alpine Journal",
+    "Seite geöffnet https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona (Überschreitung)"
+   ],
+   "offen": "Nur der Name ist belegt. Beide Gipfel werden oft zusammen bestiegen; eine erste Überschreitung fand sich nicht. Der Weg geht zuerst vom Churchill runter auf das Plateau. Verlauf geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BONA_OSTGRAT_KLUTLAN",
+   "name": "Ostseite über den Klutlan-Gletscher (heutiger Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz am Klutlan-Gletscher (etwa 10.000 Fuß)",
+     "lat": 61.4,
+     "lon": -141.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplatz neben dem Eisbruch (etwa 12.500 Fuß)",
+     "lat": 61.398,
+     "lon": -141.65,
+     "z": 3671,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Kraterplateaus (etwa 14.000 Fuß)",
+     "lat": 61.397,
+     "lon": -141.68,
+     "z": 4207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau zwischen Churchill und Bona",
+     "lat": 61.4,
+     "lon": -141.705,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des Gipfelhangs von Nordosten",
+     "lat": 61.392,
+     "lon": -141.722,
+     "z": 4521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Links neben dem zerrissenen Eisrücken hoch",
+     "von_z": 3254,
+     "bis_z": 3671,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Stark zerspaltene Mulde",
+     "von_z": 3671,
+     "bis_z": 4207,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Aufs Plateau",
+     "von_z": 4207,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Plateau queren",
+     "von_z": 4455,
+     "bis_z": 4521,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Breiter Gipfelhang, 30 bis 40 Grad",
+     "von_z": 4521,
+     "bis_z": 5005,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona",
+    "https://en.wikipedia.org/wiki/Mount_Bona"
+   ],
+   "gesucht": [
+    "AAJ Mount Bona first ascent of east ridge Klutlan Glacier 1960s University Peak Bona Churchill traverse",
+    "Mount Bona east ridge first ascent year Klutlan Glacier second ascent 1950s 1960s",
+    "Mount Bona East Ridge Russell Glacier route Churchill traverse climb AAJ first ascent east ridge Bona",
+    "Seite geöffnet https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona (Ostseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Bona (Ostseite)"
+   ],
+   "offen": "Wann der Weg erstmals begangen wurde, fand sich nicht. Erste Winterbegehung im Februar 1985 durch Paul Denkelwalter, Earl Redman, Rich Burton und Dave Pahlke. Verlauf der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BONA_WESTGRAT",
+   "name": "Westgrat vom Ostarm des Russell-Gletschers",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Erica Engle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostarm des Russell-Gletschers",
+     "lat": 61.4,
+     "lon": -141.845,
+     "z": 3323,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Westgrat",
+     "lat": 61.385,
+     "lon": -141.85,
+     "z": 3506,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat (etwa 12.700 Fuß)",
+     "lat": 61.369,
+     "lon": -141.845,
+     "z": 3867,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung im Westgrat",
+     "lat": 61.3715,
+     "lon": -141.815,
+     "z": 4297,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westschulter",
+     "lat": 61.3805,
+     "lon": -141.787,
+     "z": 4734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3323,
+     "bis_z": 3506,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=13709"
+    },
+    {
+     "name": "Hang zum Grat",
+     "von_z": 3506,
+     "bis_z": 3867,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=13709"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 3867,
+     "bis_z": 4297,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=13709"
+    },
+    {
+     "name": "Langer Grat",
+     "von_z": 4297,
+     "bis_z": 4734,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=13709"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4734,
+     "bis_z": 5005,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://mountainguides.com/wordpress/?p=13709"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainguides.com/wordpress/?p=13709"
+   ],
+   "gesucht": [
+    "Mount Bona new route south face OR southeast ridge OR north ridge first ascent American Alpine Journal",
+    "Mount Bona East Ridge Russell Glacier route Churchill traverse climb AAJ first ascent east ridge Bona",
+    "Seite geöffnet https://mountainguides.com/wordpress/?p=13709 (Westgrat)"
+   ],
+   "offen": "Erste vollständige Begehung im Frühjahr 2015 durch eine Gruppe von International Mountain Guides unter Erica Engle; die übrigen Namen stehen nicht da. Verlauf der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BONA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz am Klutlan-Gletscher (etwa 10.000 Fuß)",
+     "lat": 61.4,
+     "lon": -141.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplatz neben dem Eisbruch (etwa 12.500 Fuß)",
+     "lat": 61.398,
+     "lon": -141.65,
+     "z": 3671,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Kraterplateaus (etwa 14.000 Fuß)",
+     "lat": 61.397,
+     "lon": -141.68,
+     "z": 4207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau zwischen Churchill und Bona",
+     "lat": 61.4,
+     "lon": -141.705,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des Gipfelhangs von Nordosten",
+     "lat": 61.392,
+     "lon": -141.722,
+     "z": 4521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Links neben dem zerrissenen Eisrücken hoch",
+     "von_z": 3254,
+     "bis_z": 3671,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Stark zerspaltene Mulde",
+     "von_z": 3671,
+     "bis_z": 4207,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Aufs Plateau",
+     "von_z": 4207,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Plateau queren",
+     "von_z": 4455,
+     "bis_z": 4521,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Breiter Gipfelhang, 30 bis 40 Grad",
+     "von_z": 4521,
+     "bis_z": 5005,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona",
+    "https://en.wikipedia.org/wiki/Mount_Bona"
+   ],
+   "gesucht": [
+    "AAJ Mount Bona first ascent of east ridge Klutlan Glacier 1960s University Peak Bona Churchill traverse",
+    "Mount Bona east ridge first ascent year Klutlan Glacier second ascent 1950s 1960s",
+    "Mount Bona East Ridge Russell Glacier route Churchill traverse climb AAJ first ascent east ridge Bona",
+    "Seite geöffnet https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona (Ostseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Bona (Ostseite)"
+   ],
+   "offen": "Wie der heutige Normalweg vom Klutlan-Gletscher.",
+   "gleich_wie": "MM_NEU_MOUNT_BONA_OSTGRAT_KLUTLAN"
+  },
+  {
+   "id": "MM_NEU_MOUNT_BONA_ABSTIEG",
+   "name": "Abstieg über die Ostseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade 2",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz am Klutlan-Gletscher (etwa 10.000 Fuß)",
+     "lat": 61.4,
+     "lon": -141.62,
+     "z": 3254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagerplatz neben dem Eisbruch (etwa 12.500 Fuß)",
+     "lat": 61.398,
+     "lon": -141.65,
+     "z": 3671,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des Kraterplateaus (etwa 14.000 Fuß)",
+     "lat": 61.397,
+     "lon": -141.68,
+     "z": 4207,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterplateau zwischen Churchill und Bona",
+     "lat": 61.4,
+     "lon": -141.705,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ansatz des Gipfelhangs von Nordosten",
+     "lat": 61.392,
+     "lon": -141.722,
+     "z": 4521,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Bona",
+     "lat": 61.3857,
+     "lon": -141.7499,
+     "z": 5005,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Links neben dem zerrissenen Eisrücken hoch",
+     "von_z": 3254,
+     "bis_z": 3671,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Stark zerspaltene Mulde",
+     "von_z": 3671,
+     "bis_z": 4207,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Aufs Plateau",
+     "von_z": 4207,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Plateau queren",
+     "von_z": 4455,
+     "bis_z": 4521,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    },
+    {
+     "name": "Breiter Gipfelhang, 30 bis 40 Grad",
+     "von_z": 4521,
+     "bis_z": 5005,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona",
+    "https://en.wikipedia.org/wiki/Mount_Bona"
+   ],
+   "gesucht": [
+    "AAJ Mount Bona first ascent of east ridge Klutlan Glacier 1960s University Peak Bona Churchill traverse",
+    "Mount Bona east ridge first ascent year Klutlan Glacier second ascent 1950s 1960s",
+    "Mount Bona East Ridge Russell Glacier route Churchill traverse climb AAJ first ascent east ridge Bona",
+    "Seite geöffnet https://www.tokairservice.com/wrangell-st-elias-national-park/mount-bona (Ostseite)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Bona (Ostseite)"
+   ],
+   "offen": "Üblicher Abstieg ist der Normalweg zurück zum Klutlan-Gletscher.",
+   "gleich_wie": "MM_NEU_MOUNT_BONA_OSTGRAT_KLUTLAN"
+  }
+ ]
+}
