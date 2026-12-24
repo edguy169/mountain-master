@@ -1,0 +1,1137 @@
+{
+ "ziel": "NEU|Cottische Alpen|Monviso",
+ "name": "Monviso",
+ "hoehe": 3841,
+ "lat": 44.6675,
+ "lon": 7.09167,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "Metamorphe Gesteine (Prasinit, Metagabbro, Metabasalt)",
+   "fest": null,
+   "quelle": "https://www.summitpost.org/monte-viso/150676"
+  },
+  {
+   "was": "Zustieg und Querungen der Südwand",
+   "gestein": "Lockerer Blockfels",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+  },
+  {
+   "was": "Schlussgrat",
+   "gestein": "Fester Fels",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Monviso (Punta Trieste)",
+   "lat": 44.6675,
+   "lon": 7.09167,
+   "z": 3841,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/monte-viso/150676"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Quintino Sella",
+   "lat": 44.6773,
+   "lon": 7.1117,
+   "z": 2640,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Vallanta",
+   "lat": 44.6715,
+   "lon": 7.0678,
+   "z": 2450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/monte-viso/150676"
+  },
+  {
+   "art": "lager",
+   "name": "Bivacco Andreotti",
+   "lat": 44.663,
+   "lon": 7.0955,
+   "z": 3225,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/monte-viso/150676"
+  },
+  {
+   "art": "lager",
+   "name": "Bivacco Villata",
+   "lat": 44.6765,
+   "lon": 7.0933,
+   "z": 2680,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://mono.gulliver.it/itinerari/monviso-parete-nord-couloir-centrale"
+  },
+  {
+   "art": "scharte",
+   "name": "Passo delle Sagnette",
+   "lat": 44.658,
+   "lon": 7.099,
+   "z": 2991,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MONVISO_LEICHTESTER_WEG",
+   "name": "Normalweg über die Südwand (Via Mathews) vom Rifugio Quintino Sella",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "William Mathews und Frederick Jacomb mit Jean-Baptiste und Michel Croz",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SummitPost, Gulliver PD bis PD+), Stellen bis III UIAA, Infokasten II",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Quintino Sella",
+     "lat": 44.6773,
+     "lon": 7.1117,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo delle Sagnette",
+     "lat": 44.658,
+     "lon": 7.099,
+     "z": 2991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Andreotti",
+     "lat": 44.663,
+     "lon": 7.0955,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghiacciaio Sella und Beginn der Bänder",
+     "lat": 44.6645,
+     "lon": 7.0945,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sala da pranzo",
+     "lat": 44.6655,
+     "lon": 7.094,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Testa d'Aquila, Canalone Grande",
+     "lat": 44.6662,
+     "lon": 7.0945,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat im Osten",
+     "lat": 44.6674,
+     "lon": 7.0926,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monviso",
+     "lat": 44.6675,
+     "lon": 7.09167,
+     "z": 3841,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Passo delle Sagnette, Rinne mit Steinschlag oder rechts der gesicherte Pfad",
+     "von_z": 2640,
+     "bis_z": 2991,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Blockfeld und Moräne zum Bivacco Andreotti",
+     "von_z": 2991,
+     "bis_z": 3225,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Schneezunge des Sella-Gletschers zu den Bändern",
+     "von_z": 3225,
+     "bis_z": 3320,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Waagrechtes Band, glatte Platte, Rippe, Rinne und Verschneidung",
+     "von_z": 3320,
+     "bis_z": 3420,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Schräge Bänder und Wandstufen unter dem Duomo di Milano zur Scharte",
+     "von_z": 3420,
+     "bis_z": 3540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Kamin I Fornelli zum leichteren Rücken unter der Testa d'Aquila",
+     "von_z": 3540,
+     "bis_z": 3650,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Querung über den Canalone Grande di Viso",
+     "von_z": 3650,
+     "bis_z": 3720,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Schlussgrat im Osten und enge Rinne zum Gipfelkreuz",
+     "von_z": 3720,
+     "bis_z": 3841,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/monte-viso-normal-route-south-face/162314",
+    "https://www.summitpost.org/monte-viso/150676",
+    "https://www.montagna.tv/178918/monviso/amp/"
+   ],
+   "offen": "Verlauf und Grad nach SummitPost. Zwischenhöhen und Lagen geschätzt, nur Rifugio (2640 m) und Biwak (3225 m) sind belegt. Die Erstbegeher kamen 1861 aus dem Varaita-Tal und lagen im unteren Teil anders als der heutige Zustieg vom Sella-Haus. Rang 4, weil eine kleine Seilschaft ohne Fixseile ging. Der Eisanteil hängt von der Jahreszeit ab.",
+   "gesucht": [
+    "Monviso via normale parete sud Quintino Sella bivacco Andreotti Sagnette PD difficoltà Mathews Jacomb 1861",
+    "Monviso cresta Est 1887 Guido Rey parete Nord Coolidge 1881 parete Nord-Ovest via cresta Nord-Ovest prima salita",
+    "Monviso parete ovest cresta nord-ovest prima salita Via Perotti cresta est Rey 1887 difficoltà AD III Coolidge couloir nord 1881 D"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MONVISO_ABSTIEG",
+   "name": "Abstieg über den Normalweg in der Südwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1861,
+   "erstbegeher": "William Mathews und Frederick Jacomb mit Jean-Baptiste und Michel Croz",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SummitPost, Gulliver PD bis PD+), Stellen bis III UIAA, Infokasten II",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Quintino Sella",
+     "lat": 44.6773,
+     "lon": 7.1117,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo delle Sagnette",
+     "lat": 44.658,
+     "lon": 7.099,
+     "z": 2991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Andreotti",
+     "lat": 44.663,
+     "lon": 7.0955,
+     "z": 3225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghiacciaio Sella und Beginn der Bänder",
+     "lat": 44.6645,
+     "lon": 7.0945,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sala da pranzo",
+     "lat": 44.6655,
+     "lon": 7.094,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Testa d'Aquila, Canalone Grande",
+     "lat": 44.6662,
+     "lon": 7.0945,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlussgrat im Osten",
+     "lat": 44.6674,
+     "lon": 7.0926,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monviso",
+     "lat": 44.6675,
+     "lon": 7.09167,
+     "z": 3841,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Passo delle Sagnette, Rinne mit Steinschlag oder rechts der gesicherte Pfad",
+     "von_z": 2640,
+     "bis_z": 2991,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Blockfeld und Moräne zum Bivacco Andreotti",
+     "von_z": 2991,
+     "bis_z": 3225,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Schneezunge des Sella-Gletschers zu den Bändern",
+     "von_z": 3225,
+     "bis_z": 3320,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Waagrechtes Band, glatte Platte, Rippe, Rinne und Verschneidung",
+     "von_z": 3320,
+     "bis_z": 3420,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Schräge Bänder und Wandstufen unter dem Duomo di Milano zur Scharte",
+     "von_z": 3420,
+     "bis_z": 3540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Kamin I Fornelli zum leichteren Rücken unter der Testa d'Aquila",
+     "von_z": 3540,
+     "bis_z": 3650,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Querung über den Canalone Grande di Viso",
+     "von_z": 3650,
+     "bis_z": 3720,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    },
+    {
+     "name": "Schlussgrat im Osten und enge Rinne zum Gipfelkreuz",
+     "von_z": 3720,
+     "bis_z": 3841,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/monte-viso-normal-route-south-face/162314"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/monte-viso-normal-route-south-face/162314",
+    "https://www.summitpost.org/monte-viso/150676",
+    "https://www.montagna.tv/178918/monviso/amp/"
+   ],
+   "offen": "Üblicher Abstieg ist der Aufstiegsweg zurück (SummitPost). Manche seilen an den steilsten Stellen kurz ab (Gulliver nennt Abseilen bei Begehungen), dafür ist kein fester Abschnitt belegt.",
+   "gesucht": [
+    "Monviso via normale parete sud Quintino Sella bivacco Andreotti Sagnette PD difficoltà Mathews Jacomb 1861",
+    "Monviso cresta Est 1887 Guido Rey parete Nord Coolidge 1881 parete Nord-Ovest via cresta Nord-Ovest prima salita",
+    "Monviso parete ovest cresta nord-ovest prima salita Via Perotti cresta est Rey 1887 difficoltà AD III Coolidge couloir nord 1881 D"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "MM_NEU_MONVISO_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_MONVISO_OSTGRAT",
+   "name": "Ostgrat (Cresta Est) mit Torrione Saint Robert",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "erstbegeher": "Guido Rey mit Antonio Castagneri (oberer Teil); ganzer Grat 1902 Ubaldo Valbusa, Alberto Weber, Elena und Adolfo Kind",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "AD (Gulliver), meist II bis III, Türme bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Quintino Sella",
+     "lat": 44.6773,
+     "lon": 7.1117,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Einstiegsrinne",
+     "lat": 44.6668,
+     "lon": 7.101,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschneide unter dem Saint Robert",
+     "lat": 44.6665,
+     "lon": 7.099,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Torrione Saint Robert",
+     "lat": 44.6667,
+     "lon": 7.0968,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kreuzung mit der Via della Lepre",
+     "lat": 44.667,
+     "lon": 7.0945,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Ostgrat beim Normalweg",
+     "lat": 44.6674,
+     "lon": 7.0926,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monviso",
+     "lat": 44.6675,
+     "lon": 7.09167,
+     "z": 3841,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg am Lago Grande, Moräne und Schneefeld zum Fuß der Rinne",
+     "von_z": 2640,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/monviso-cresta-est/"
+    },
+    {
+     "name": "Unterer Grat, anhaltend II mit Stellen III",
+     "von_z": 2850,
+     "bis_z": 3400,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/monviso-cresta-est/"
+    },
+    {
+     "name": "Torrione Saint Robert, Platte und Verschneidung bis IV (umgehbar)",
+     "von_z": 3400,
+     "bis_z": 3520,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/monviso-cresta-est/"
+    },
+    {
+     "name": "Grat und zweiter Turm mit einer Stelle IV (umgehbar)",
+     "von_z": 3520,
+     "bis_z": 3700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/monviso-cresta-est/"
+    },
+    {
+     "name": "Leichterer Schlussgrat zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 3841,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/monviso-cresta-est/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/itinerari/monviso-cresta-est/",
+    "https://www.montagna.tv/178918/monviso/amp/",
+    "https://www.summitpost.org/monte-viso/150676"
+   ],
+   "offen": "Jahr 1887 nach SummitPost und montagna.tv für den oberen Grat. Gulliver führt als Erstbegehung den 7. August 1902 (Kind, Valbusa, Weber), montagna.tv nennt dieses Datum für die Ostwand. Welche Seilschaft die heutige ganze Linie zuerst ging, ist offen. Höhen der Türme (Saint Robert rund 3500 m) ungefähr, Rest geschätzt. Gulliver meldet einen Felssturz am Saint Robert mit neuer Einstiegsvariante.",
+   "gesucht": [
+    "Monviso cresta Est 1887 Guido Rey parete Nord Coolidge 1881 parete Nord-Ovest via cresta Nord-Ovest prima salita",
+    "Monviso parete ovest cresta nord-ovest prima salita Via Perotti cresta est Rey 1887 difficoltà AD III Coolidge couloir nord 1881 D",
+    "Monviso cresta est relazione quote III IV cresta Est Rey bivacco Villata; cresta nord-ovest Monviso prima salita 1884"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MONVISO_COOLIDGE",
+   "name": "Nordwand, Couloir Coolidge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1881,
+   "erstbegeher": "W. A. B. Coolidge mit Christian Almer Vater und Sohn (laut Quellen Christian und Ulrich Almer)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (IV/3, M), Eis 55 bis 60 Grad, Fels III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Villata",
+     "lat": 44.6765,
+     "lon": 7.0933,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unteres Couloir",
+     "lat": 44.6745,
+     "lon": 7.0935,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängender Coolidge-Gletscher",
+     "lat": 44.6715,
+     "lon": 7.0925,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Couloir",
+     "lat": 44.67,
+     "lon": 7.0915,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corda molla",
+     "lat": 44.6692,
+     "lon": 7.0908,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter der Nordnordwestgrat-Kante",
+     "lat": 44.6682,
+     "lon": 7.091,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monviso",
+     "lat": 44.6675,
+     "lon": 7.09167,
+     "z": 3841,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Geröll und Firnkegel",
+     "von_z": 2680,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    },
+    {
+     "name": "Unteres Couloir, Rinne 55 bis 60 Grad und Felsengstelle III",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 57,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    },
+    {
+     "name": "Hängender Gletscher",
+     "von_z": 3250,
+     "bis_z": 3420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    },
+    {
+     "name": "Oberes Couloir mit Engstelle 55 Grad",
+     "von_z": 3420,
+     "bis_z": 3600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    },
+    {
+     "name": "Firnschneide Corda molla",
+     "von_z": 3600,
+     "bis_z": 3720,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    },
+    {
+     "name": "Nordnordwestgrat oder Rinne links mit 60 Grad zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3841,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gulliver.it/?p=175500",
+    "https://www.summitpost.org/monte-viso/150676",
+    "https://www.montagna.tv/178918/monviso/amp/"
+   ],
+   "offen": "Erstbegehung 28. Juli 1881 nach SummitPost (dort als Nordostwand). Gulliver nennt 28. Juli 1891, das ist offenbar ein Druckfehler. Lagen und Höhen der Wegpunkte geschätzt, nur Biwak Villata (2680 m) belegt.",
+   "gesucht": [
+    "Monviso cresta Est 1887 Guido Rey parete Nord Coolidge 1881 parete Nord-Ovest via cresta Nord-Ovest prima salita",
+    "Monviso parete ovest cresta nord-ovest prima salita Via Perotti cresta est Rey 1887 difficoltà AD III Coolidge couloir nord 1881 D",
+    "Monviso cresta est relazione quote III IV cresta Est Rey bivacco Villata; cresta nord-ovest Monviso prima salita 1884"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MONVISO_COULOIR_CENTRALE",
+   "name": "Nordwand, zentrales Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1957,
+   "erstbegeher": "E. Bano, A. Boero, G. Collino",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (IV/3), 55 Grad auf 400 m",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bivacco Villata",
+     "lat": 44.6765,
+     "lon": 7.0933,
+     "z": 2680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängender Coolidge-Gletscher",
+     "lat": 44.6715,
+     "lon": 7.0925,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrales Couloir",
+     "lat": 44.67,
+     "lon": 7.09,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschneide am Ende der Rinne",
+     "lat": 44.6687,
+     "lon": 7.0898,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordnordwestgrat",
+     "lat": 44.668,
+     "lon": 7.0908,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monviso",
+     "lat": 44.6675,
+     "lon": 7.09167,
+     "z": 3841,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Coolidge-Couloir bis zum Hängegletscher",
+     "von_z": 2680,
+     "bis_z": 3250,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=175500"
+    },
+    {
+     "name": "Hängender Gletscher nach rechts um den großen Felsblock",
+     "von_z": 3250,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/monviso-parete-nord-couloir-centrale"
+    },
+    {
+     "name": "Zentrales Couloir 55 Grad",
+     "von_z": 3300,
+     "bis_z": 3660,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/monviso-parete-nord-couloir-centrale"
+    },
+    {
+     "name": "Kleine Firnschneide zum Nordnordwestgrat und zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3841,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/monviso-parete-nord-couloir-centrale"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mono.gulliver.it/itinerari/monviso-parete-nord-couloir-centrale",
+    "https://www.gulliver.it/?p=175500"
+   ],
+   "offen": "Prima salita 25. Juli 1957 nach Gulliver. Fels III am Gipfelgrat geschätzt nach der Beschreibung der Coolidge-Route. Lagen geschätzt.",
+   "gesucht": [
+    "Monviso cresta Est 1887 Guido Rey parete Nord Coolidge 1881 parete Nord-Ovest via cresta Nord-Ovest prima salita",
+    "Monviso parete ovest cresta nord-ovest prima salita Via Perotti cresta est Rey 1887 difficoltà AD III Coolidge couloir nord 1881 D",
+    "Monviso cresta est relazione quote III IV cresta Est Rey bivacco Villata; cresta nord-ovest Monviso prima salita 1884",
+    "Monviso Parete Nord Couloir Centrale Bano Boero Collino (Abruf über Suchtreffer)"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MONVISO_NORDWESTGRAT",
+   "name": "Nordwestgrat vom Rifugio Vallanta",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1929,
+   "erstbegeher": "Franco Falchi, allein",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "IV+ (SummitPost), rund 1400 m",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rifugio Vallanta",
+     "lat": 44.6715,
+     "lon": 7.0678,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo di Vallanta Gegend, Einstieg",
+     "lat": 44.6745,
+     "lon": 7.076,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grosser Grataufschwung",
+     "lat": 44.6708,
+     "lon": 7.083,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spalla 3446",
+     "lat": 44.669,
+     "lon": 7.087,
+     "z": 3446,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordwestgrat",
+     "lat": 44.6681,
+     "lon": 7.09,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monviso",
+     "lat": 44.6675,
+     "lon": 7.09167,
+     "z": 3841,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Fuß des Grats",
+     "von_z": 2450,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-viso/150676"
+    },
+    {
+     "name": "Unterer und mittlerer Grat",
+     "von_z": 2850,
+     "bis_z": 3446,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-viso/150676"
+    },
+    {
+     "name": "Von der Schulter über den oberen Grat zum Gipfel",
+     "von_z": 3446,
+     "bis_z": 3841,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/monte-viso/150676"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/monte-viso/150676",
+    "https://www.montagna.tv/178918/monviso/amp/",
+    "https://summitpost.org/all-routes-to-mont-gel-3-519m/924148"
+   ],
+   "offen": "Grad IV+ und Höhe 1400 m nach SummitPost, Jahr 1929 und Falchi als Alleingänger nach montagna.tv (dort Spigolo nord-ovest). Dass beide dieselbe Linie meinen, ist angenommen. Die Verteilung der Schwierigkeit und alle Wegpunkte sind geschätzt, als schwerster Feldwert steht 5 für IV+. Schulter 3446 m nach einer Gratbeschreibung.",
+   "gesucht": [
+    "Monviso cresta Est 1887 Guido Rey parete Nord Coolidge 1881 parete Nord-Ovest via cresta Nord-Ovest prima salita",
+    "Monviso parete ovest cresta nord-ovest prima salita Via Perotti cresta est Rey 1887 difficoltà AD III Coolidge couloir nord 1881 D",
+    "Monviso parete nord-ovest Guillemin 1879 itinerario; parete ovest Bonacossa Bramani 1931 relazione; cresta nord-ovest da rifugio Vallanta IV"
+   ],
+   "vor_1963": true
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten und Biwaks stehen in keiner gelesenen Quelle. Höhen von Rifugio Sella und Vallanta nach SummitPost. Das 30-m-Raster liest den spitzen Gipfel rund 100 m zu tief (3747 m).",
+ "bemerkung_fehlend": "Nicht eingetragen sind Routen ohne bekannten Verlauf: Nordwestwand (Guillemin und Salvador de Quatrefages 1879), Westwand (Bonacossa und Bramani 1931), Nordostwand direkt (Giacoletti 1955), Südostgrat 1903 und neuere Eislinien."
+}
