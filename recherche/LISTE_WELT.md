@@ -677,7 +677,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 82.1 Kanadische Rockies, Mount Temple (5 Ziele, 17 Einträge)
 
 - [x] Mount Temple (3544 m), 5, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_TEMPLE.json`
-- [ ] Mount Victoria (3464 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_VICTORIA.json`
+- [x] Mount Victoria (3464 m), 4, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_VICTORIA.json`
 - [ ] Mount Lefroy (3423 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LEFROY.json`
 - [ ] Mount Stephen (3199 m), 3, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_STEPHEN.json`
 - [ ] Mount Hungabee (3492 m), 2, `recherche/massiv_78/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_HUNGABEE.json`
