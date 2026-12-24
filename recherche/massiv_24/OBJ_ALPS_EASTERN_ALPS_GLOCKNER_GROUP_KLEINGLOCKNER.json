@@ -1,0 +1,638 @@
+{
+ "ziel": "OBJ_ALPS_EASTERN_ALPS_GLOCKNER_GROUP_KLEINGLOCKNER",
+ "name": "Kleinglockner",
+ "hoehe": 3770,
+ "lat": 47.07389,
+ "lon": 12.69611,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Kleinglockner",
+   "lat": 47.074,
+   "lon": 12.6945,
+   "z": 3770,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kleinglockner"
+  },
+  {
+   "art": "huette",
+   "name": "Stüdlhütte",
+   "lat": 47.0595,
+   "lon": 12.6783,
+   "z": 2801,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+  },
+  {
+   "art": "huette",
+   "name": "Erzherzog-Johann-Hütte",
+   "lat": 47.0718,
+   "lon": 12.6995,
+   "z": 3454,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt.",
+ "bemerkung_fehlend": "Gestein nicht belegt.",
+ "routen": [
+  {
+   "id": "ROUTE_KLEINGLOCKNER_NORMAL_ROUTE_VIA_GLOCKNERSCHARTE",
+   "name": "Normalweg über das Glocknerleitl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1799,
+   "erstbegeher": "Martin und Sepp Klotz, S. von Hohenwart, J. Zopoth und zwei Zimmerleute (25. August 1799)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erzherzog-Johann-Hütte",
+     "lat": 47.0718,
+     "lon": 12.6995,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Glocknerleitl",
+     "lat": 47.0736,
+     "lon": 12.6972,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ködnitzkees und Felssteig",
+     "von_z": 2801,
+     "bis_z": 3454,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    },
+    {
+     "name": "Glocknerleitl",
+     "von_z": 3454,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Kleinglockner",
+    "https://en.wikipedia.org/wiki/Kleinglockner"
+   ],
+   "offen": "Der Weg führt nicht durch die Glocknerscharte, die liegt dahinter. Punkte geschätzt",
+   "gesucht": [
+    "Kleinglockner Glocknerscharte Normalweg Theo-Riml-Gedächtnisweg Erstbegehung",
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KLEINGLOCKNER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über das Glocknerleitl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1799,
+   "erstbegeher": "Brüder Klotz und Gefährten",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erzherzog-Johann-Hütte",
+     "lat": 47.0718,
+     "lon": 12.6995,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Glocknerleitl",
+     "lat": 47.0736,
+     "lon": 12.6972,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ködnitzkees und Felssteig",
+     "von_z": 2801,
+     "bis_z": 3454,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    },
+    {
+     "name": "Glocknerleitl",
+     "von_z": 3454,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Kleinglockner",
+    "https://en.wikipedia.org/wiki/Kleinglockner"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Kleinglockner Glocknerscharte Normalweg Theo-Riml-Gedächtnisweg Erstbegehung",
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KLEINGLOCKNER_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Stüdlhütte",
+     "lat": 47.0595,
+     "lon": 12.6783,
+     "z": 2801,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erzherzog-Johann-Hütte",
+     "lat": 47.0718,
+     "lon": 12.6995,
+     "z": 3454,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Glocknerleitl",
+     "lat": 47.0736,
+     "lon": 12.6972,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ködnitzkees und Felssteig",
+     "von_z": 2801,
+     "bis_z": 3454,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    },
+    {
+     "name": "Glocknerleitl",
+     "von_z": 3454,
+     "bis_z": 3660,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Kleinglockner"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Kleinglockner",
+    "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Kleinglockner Glocknerscharte Normalweg Theo-Riml-Gedächtnisweg Erstbegehung",
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_KLEINGLOCKNER_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_KLEINGLOCKNER_THEO_RIML_GEDACHTNISWEG",
+   "name": "Theo-Riml-Gedächtnisweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Klaus Hoi, Leo Baumgartner, Georg Häfele, Walter Laserer und Max Rust (29. August 1984)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Eis bis 90 Grad",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Glockner-Biwak",
+     "lat": 47.0765,
+     "lon": 12.7035,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnrinne unter dem Hängegletscher",
+     "lat": 47.0758,
+     "lon": 12.6995,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherbruch",
+     "lat": 47.075,
+     "lon": 12.6975,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Eismauer",
+     "lat": 47.0744,
+     "lon": 12.6958,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3205,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/theo-riml-gedenkweg/"
+    },
+    {
+     "name": "Firnrinne",
+     "von_z": 3350,
+     "bis_z": 3520,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/theo-riml-gedenkweg/"
+    },
+    {
+     "name": "Gletscherbruch",
+     "von_z": 3520,
+     "bis_z": 3660,
+     "baustein": "Gletscherbruch",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/theo-riml-gedenkweg/"
+    },
+    {
+     "name": "Senkrechte Eismauer",
+     "von_z": 3660,
+     "bis_z": 3770,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/theo-riml-gedenkweg/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/theo-riml-gedenkweg/",
+    "http://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10784"
+   ],
+   "offen": "Die Eismauer hat sich seit 1984 stark verändert. Punkte geschätzt",
+   "gesucht": [
+    "Kleinglockner Glocknerscharte Normalweg Theo-Riml-Gedächtnisweg Erstbegehung",
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KLEINGLOCKNER_SMARAGDPFEILER",
+   "name": "Smaragdpfeiler (Nordostpfeiler Glocknerkamp)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "Leo Baumgartner, Klaus Hoi, Georg Häfele, Walter Haiden, Walter Laserer und Max Rust (1. September 1984)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Glockner-Biwak",
+     "lat": 47.0765,
+     "lon": 12.7035,
+     "z": 3205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Smaragdpfeilers",
+     "lat": 47.0752,
+     "lon": 12.7,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 47.0746,
+     "lon": 12.698,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Glocknerkamp",
+     "lat": 47.0742,
+     "lon": 12.696,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kleinglockner",
+     "lat": 47.074,
+     "lon": 12.6945,
+     "z": 3770,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3205,
+     "bis_z": 3300,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10794"
+    },
+    {
+     "name": "Pfeiler unten",
+     "von_z": 3300,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10794"
+    },
+    {
+     "name": "Pfeiler oben",
+     "von_z": 3500,
+     "bis_z": 3680,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10794"
+    },
+    {
+     "name": "Grat",
+     "von_z": 3680,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10794"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10794",
+    "http://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=10784"
+   ],
+   "offen": "Jahr aus den Lebensläufen der Erstbegeher, eine Liste nennt 2014. Punkte geschätzt",
+   "gesucht": [
+    "Kleinglockner Glocknerscharte Normalweg Theo-Riml-Gedächtnisweg Erstbegehung",
+    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  }
+ ]
+}
