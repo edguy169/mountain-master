@@ -1,0 +1,1117 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_KING_PEAK",
+ "name": "King Peak",
+ "hoehe": 5173,
+ "lat": 60.58306,
+ "lon": -140.65389,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "King Peak",
+   "lat": 60.58306,
+   "lon": -140.65389,
+   "z": 5173,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/King_Peak_(Yukon)"
+  },
+  {
+   "art": "scharte",
+   "name": "Hochsattel am Westgrat (15.000 Fuß)",
+   "lat": 60.586,
+   "lon": -140.672,
+   "z": 4572,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KING_PEAK_WEST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordflanke und oberer Westgrat (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Alston Paige, Keith Hart, Elton Thayer",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem King-Gletscher unter der Nordwand",
+     "lat": 60.6,
+     "lon": -140.66,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über den Eisbrüchen (13.000 Fuß)",
+     "lat": 60.596,
+     "lon": -140.65,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband unter den Eisüberhängen",
+     "lat": 60.59,
+     "lon": -140.664,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochsattel am Westgrat (15.000 Fuß)",
+     "lat": 60.586,
+     "lon": -140.672,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher und Eisbrüche",
+     "von_z": 3650,
+     "bis_z": 3962,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Steiler verharschter Hang unter der Nordwand",
+     "von_z": 3962,
+     "bis_z": 4400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Querung nach Westen unter hängendem Eis, Stufen geschlagen",
+     "von_z": 4400,
+     "bis_z": 4572,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Westgrat mit Felstürmen, Wechten, Messerschneide und letztem Turm",
+     "von_z": 4572,
+     "bis_z": 5173,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195341000/King-Peak",
+    "https://en.wikipedia.org/wiki/King_Peak_(Yukon)",
+    "https://publications.americanalpineclub.org/articles/12196815702/North-America-Canada-Yukon-Territory-King-Peak-Correction"
+   ],
+   "gesucht": [
+    "King Peak Yukon 5173 m routes first ascent 1952 West Ridge South Ridge North Face American Alpine Journal",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195341000/King-Peak (First ascent 1952)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/King_Peak_(Yukon) (King Peak)"
+   ],
+   "offen": "Gipfel am 6.6.1952. Ohne Gesamtgrad. Lage der Punkte nach der Beschreibung geschätzt. In daten/routen.json steht Neil Richardson, das ist falsch."
+  },
+  {
+   "id": "MM_NEU_KING_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordflanke und Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Alston Paige, Keith Hart, Elton Thayer",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem King-Gletscher unter der Nordwand",
+     "lat": 60.6,
+     "lon": -140.66,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über den Eisbrüchen (13.000 Fuß)",
+     "lat": 60.596,
+     "lon": -140.65,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband unter den Eisüberhängen",
+     "lat": 60.59,
+     "lon": -140.664,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochsattel am Westgrat (15.000 Fuß)",
+     "lat": 60.586,
+     "lon": -140.672,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher und Eisbrüche",
+     "von_z": 3650,
+     "bis_z": 3962,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Steiler verharschter Hang unter der Nordwand",
+     "von_z": 3962,
+     "bis_z": 4400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Querung nach Westen unter hängendem Eis, Stufen geschlagen",
+     "von_z": 4400,
+     "bis_z": 4572,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Westgrat mit Felstürmen, Wechten, Messerschneide und letztem Turm",
+     "von_z": 4572,
+     "bis_z": 5173,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195341000/King-Peak",
+    "https://en.wikipedia.org/wiki/King_Peak_(Yukon)",
+    "https://publications.americanalpineclub.org/articles/12196815702/North-America-Canada-Yukon-Territory-King-Peak-Correction"
+   ],
+   "gesucht": [
+    "King Peak Yukon 5173 m routes first ascent 1952 West Ridge South Ridge North Face American Alpine Journal",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195341000/King-Peak (First ascent 1952)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/King_Peak_(Yukon) (King Peak)"
+   ],
+   "offen": "Gleiche Linie wie der Weg der Erstbesteiger. Ein eigener Normalweg ist nicht belegt, dieser gilt hier als leichtester.",
+   "gleich_wie": "ROUTE_KING_PEAK_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KING_PEAK_ABSTIEG",
+   "name": "Abstieg über den Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Alston Paige, Keith Hart, Elton Thayer",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem King-Gletscher unter der Nordwand",
+     "lat": 60.6,
+     "lon": -140.66,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 über den Eisbrüchen (13.000 Fuß)",
+     "lat": 60.596,
+     "lon": -140.65,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeband unter den Eisüberhängen",
+     "lat": 60.59,
+     "lon": -140.664,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochsattel am Westgrat (15.000 Fuß)",
+     "lat": 60.586,
+     "lon": -140.672,
+     "z": 4572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher und Eisbrüche",
+     "von_z": 3650,
+     "bis_z": 3962,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Steiler verharschter Hang unter der Nordwand",
+     "von_z": 3962,
+     "bis_z": 4400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Querung nach Westen unter hängendem Eis, Stufen geschlagen",
+     "von_z": 4400,
+     "bis_z": 4572,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Westgrat mit Felstürmen, Wechten, Messerschneide und letztem Turm",
+     "von_z": 4572,
+     "bis_z": 5143,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+    },
+    {
+     "name": "Felsstufe unter dem Gipfel, im Abstieg an einer Felsschuppe abgeseilt",
+     "von_z": 5143,
+     "bis_z": 5173,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/",
+     "abseilen": true,
+     "hoehe_m": 25
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195341000/King-Peak",
+    "https://en.wikipedia.org/wiki/King_Peak_(Yukon)",
+    "https://publications.americanalpineclub.org/articles/12196815702/North-America-Canada-Yukon-Territory-King-Peak-Correction"
+   ],
+   "gesucht": [
+    "King Peak Yukon 5173 m routes first ascent 1952 West Ridge South Ridge North Face American Alpine Journal",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195341000/King-Peak (First ascent 1952)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/King_Peak_(Yukon) (King Peak)"
+   ],
+   "offen": "Üblicher Abstieg auf dem Weg der Erstbesteiger, belegt durch Josephson und House 1998 mit einer Abseilstelle an der Felsstufe unter dem Gipfel (runter). Höhe der Abseilstelle geschätzt.",
+   "gleich_wie": "ROUTE_KING_PEAK_WEST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "ROUTE_KING_PEAK_SOUTH_RIDGE",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1969,
+   "jahr_genau": "geschätzt",
+   "vor_1963": false,
+   "erstbegeher": "Takanori Okubo, Kinji Okumura, Tetsuji Oda",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels IV, Eis 5 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Quintino-Sella-Gletscher (8.850 Fuß)",
+     "lat": 60.55,
+     "lon": -140.7,
+     "z": 2697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Südgrat am Schneekopf (12.500 Fuß)",
+     "lat": 60.556,
+     "lon": -140.653,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel (15.400 Fuß)",
+     "lat": 60.566,
+     "lon": -140.658,
+     "z": 4694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter dem Südgipfel (14.425 Fuß)",
+     "lat": 60.572,
+     "lon": -140.656,
+     "z": 4397,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südwestsporn mit Felstürmen, 200 m Fixseil",
+     "von_z": 2697,
+     "bis_z": 3810,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-king-peak-south-ridge/"
+    },
+    {
+     "name": "Grat mit Wechten, Schnee- und Felswand zum Südgipfel",
+     "von_z": 3810,
+     "bis_z": 4694,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-king-peak-south-ridge/"
+    },
+    {
+     "name": "Dünner Schneegrat mit Schneepilzen hinunter in den Sattel",
+     "von_z": 4694,
+     "bis_z": 4397,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-king-peak-south-ridge/"
+    },
+    {
+     "name": "Rinne mit Schwarzeis und Ostgrat zum Gipfel",
+     "von_z": 4397,
+     "bis_z": 5173,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-king-peak-south-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-king-peak-south-ridge/"
+   ],
+   "gesucht": [
+    "King Peak Yukon 5173 m routes first ascent 1952 West Ridge South Ridge North Face American Alpine Journal",
+    "King Peak St Elias new route north face OR southwest face American Alpine Journal Yukon King Peak first ascent of face 1990s 2000s",
+    "King Peak Kluane new route 2010s first ascent alpine style Yukon 5173",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-king-peak-south-ridge/ (South Ridge 1969)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/ (Zahl der Routen)"
+   ],
+   "offen": "Gipfel am 6.6., das Jahr 1969 folgt aus dem Band 1970 des American Alpine Journal. Japanische Schülergruppe, Namen der Leiter, wer genau oben war, ist nicht einzeln belegt. Vom Südgipfel geht es hinunter in den Sattel (runter). Ohne Gesamtgrad. In daten/routen.json stehen 1960 und Harry Bell, beides ist falsch."
+  },
+  {
+   "id": "ROUTE_KING_PEAK_NORTH_FACE",
+   "name": "Nordwand (unbestiegen)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter der Nordwand am King Col",
+     "lat": 60.594,
+     "lon": -140.652,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der großen Felswand",
+     "lat": 60.589,
+     "lon": -140.654,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil der Nordwand",
+     "lat": 60.5858,
+     "lon": -140.654,
+     "z": 4800,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Schneehang unter der Wand",
+     "von_z": 3790,
+     "bis_z": 4350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/"
+    },
+    {
+     "name": "Senkrechte Felswand",
+     "von_z": 4350,
+     "bis_z": 4800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/",
+    "https://publications.americanalpineclub.org/articles/12195341000/King-Peak"
+   ],
+   "gesucht": [
+    "King Peak Yukon 5173 m routes first ascent 1952 West Ridge South Ridge North Face American Alpine Journal",
+    "King Peak St Elias new route north face OR southwest face American Alpine Journal Yukon King Peak first ascent of face 1990s 2000s",
+    "King Peak Kluane new route 2010s first ascent alpine style Yukon 5173",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/ (unclimbed north face)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195341000/King-Peak (Blick in die Nordwand 1952)"
+   ],
+   "offen": "Nur der Name ist belegt. Die Nordwand gilt laut American Alpine Journal als unbestiegen. Linie, Höhen und Schwierigkeit sind frei geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KING_EAST_RIDGE",
+   "name": "Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Pete Schoening, Gibson Reynolds",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels III, Eis 4 (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Nunatak südlich des King Peak (6.500 Fuß)",
+     "lat": 60.505,
+     "lon": -140.62,
+     "z": 1981,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Gletscherschluss unter dem Südostkessel (9.500 Fuß)",
+     "lat": 60.572,
+     "lon": -140.625,
+     "z": 2896,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager auf der Spitze der Ostschulter (13.000 Fuß)",
+     "lat": 60.5793,
+     "lon": -140.626,
+     "z": 3962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm 60 m unter dem Gipfel",
+     "lat": 60.5825,
+     "lon": -140.6515,
+     "z": 5110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher hinauf in den Südostkessel",
+     "von_z": 1981,
+     "bis_z": 2896,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/king-peak-yukon-expedition-1952/"
+    },
+    {
+     "name": "Sporngrat südlich der Ostschulter",
+     "von_z": 2896,
+     "bis_z": 3962,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/king-peak-yukon-expedition-1952/"
+    },
+    {
+     "name": "Ostgrat, steile Schneequerungen in der Nordflanke um die Felsen",
+     "von_z": 3962,
+     "bis_z": 5110,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/king-peak-yukon-expedition-1952/"
+    },
+    {
+     "name": "Gendarm nordseitig umgangen zum Gipfel",
+     "von_z": 5110,
+     "bis_z": 5173,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/king-peak-yukon-expedition-1952/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/king-peak-yukon-expedition-1952/",
+    "https://en.wikipedia.org/wiki/King_Peak_(Yukon)"
+   ],
+   "gesucht": [
+    "King Peak Yukon 5173 m routes first ascent 1952 West Ridge South Ridge North Face American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/king-peak-yukon-expedition-1952/ (East Ridge 1952)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/King_Peak_(Yukon) (King Peak)"
+   ],
+   "offen": "Gipfel um den 23.7.1952, am 24.7. folgten McGowan und Niendorff. Über 180 m Fixseil. Ohne Gesamtgrad. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_KING_WEST_RIDGE",
+   "name": "Gesamter Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Joe Davidson, Art Davidson, Boyd Everett, Jim Birney, Dennis Eberl, Gray Thompson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "Fels IV, Eis 4 (geschätzt)",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager 1 am Fuß des Westgrats (10.000 Fuß)",
+     "lat": 60.606,
+     "lon": -140.735,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 auf dem Westgrat (11.000 Fuß)",
+     "lat": 60.6035,
+     "lon": -140.737,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 im kleinen Eisbruch (12.200 Fuß)",
+     "lat": 60.601,
+     "lon": -140.732,
+     "z": 3719,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Schneedom (14.200 Fuß)",
+     "lat": 60.592,
+     "lon": -140.7125,
+     "z": 4328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 5 am Ende der Querung (14.400 Fuß)",
+     "lat": 60.591,
+     "lon": -140.704,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6 am Westgrat (15.100 Fuß)",
+     "lat": 60.5862,
+     "lon": -140.678,
+     "z": 4602,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee- und Eisflanke, oben 120 m mit 45 bis 50 Grad",
+     "von_z": 3048,
+     "bis_z": 3353,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/"
+    },
+    {
+     "name": "Grat in den kleinen Eisbruch",
+     "von_z": 3353,
+     "bis_z": 3719,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/"
+    },
+    {
+     "name": "Oberer Grat mit ersten Fels- und Eisstellen",
+     "von_z": 3719,
+     "bis_z": 4328,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/"
+    },
+    {
+     "name": "Messerschneide, unter 30 cm breit, beidseits 45 bis 60 Grad",
+     "von_z": 4328,
+     "bis_z": 4389,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/"
+    },
+    {
+     "name": "Fels- und Eisseillängen",
+     "von_z": 4389,
+     "bis_z": 4602,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/"
+    },
+    {
+     "name": "300-Fuß-Querung über steilem Abbruch und Felsseillänge zum Gipfel",
+     "von_z": 4602,
+     "bis_z": 5173,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "mittel",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/",
+    "https://publications.americanalpineclub.org/articles/12196815702/North-America-Canada-Yukon-Territory-King-Peak-Correction"
+   ],
+   "gesucht": [
+    "King Peak entire West Ridge 1966 first ascent Everett American Alpine Journal 1967",
+    "\"King Peak\" 1966 west ridge Everett expedition July Yukon AAJ 1967 page 264",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-west-ridge-to-logan/ (The West Ridge to Logan)"
+   ],
+   "offen": "Joe und Art Davidson am 5.7.1966, die übrigen am 6.7., erste Begehung des ganzen Westgrats als Teil einer Überschreitung zum Mount Logan. Ohne Gesamtgrad. Lage der Lager geschätzt. Die Route deckt sich auf dem letzten Stück mit dem Weg von 1952."
+  },
+  {
+   "id": "MM_NEU_KING_CALL_OF_THE_WILD",
+   "name": "Südwestwand: Call of the Wild",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Joe Josephson, Steve House",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, WI6",
+   "grad_uiaa": "Eis 8",
+   "wert_fels": 4,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß der Südwestwand über dem Quintino-Sella-Gletscher",
+     "lat": 60.569,
+     "lon": -140.695,
+     "z": 2887,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Schlüsselrinne über dem kleinen Eisbruch",
+     "lat": 60.578,
+     "lon": -140.68,
+     "z": 4110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Schlüsselrinne",
+     "lat": 60.58,
+     "lon": -140.676,
+     "z": 4265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Südwestwand auf den Westgrat",
+     "lat": 60.5857,
+     "lon": -140.667,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Peak",
+     "lat": 60.58306,
+     "lon": -140.65389,
+     "z": 5173,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "The Great Sweep, rund 1.200 m Eis mit 50 bis 60 Grad und kleiner Eisbruch",
+     "von_z": 2887,
+     "bis_z": 4110,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/"
+    },
+    {
+     "name": "Schlüsselrinne, 150 m Mixed mit 20 m überhängendem lockerem Eis",
+     "von_z": 4110,
+     "bis_z": 4265,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 8,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/"
+    },
+    {
+     "name": "Obere Wand, Eis um 50 Grad mit Felsen",
+     "von_z": 4265,
+     "bis_z": 4850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 4850,
+     "bis_z": 5173,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/",
+    "https://publications.americanalpineclub.org/articles/12199926502/North-America-Canada-Kluane-National-Park-Reserve-King-Peak-Call-of-the-Wild"
+   ],
+   "gesucht": [
+    "Josephson House \"Call of the Wild\" King Peak southwest face 1998 route description",
+    "Josephson House King Peak \"Call of the Wild\" AAJ 1999 couloir bivouac west ridge summit",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-southwest-face-of-king-peak-personal-evolution-on-an-overlooked-gem/ (Call of the Wild)"
+   ],
+   "offen": "18. und 19.6.1998, Abstieg über den Westgrat. Sie blieben wegen Wechten rund zehn Meter unter dem höchsten Punkt. Lage der Linie in der Wand geschätzt."
+  }
+ ]
+}
