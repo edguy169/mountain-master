@@ -59,43 +59,43 @@
      "name": "Fuß der linken Seite",
      "lat": 33.99446,
      "lon": -116.14002,
-     "z": 1391,
-     "genau": "geschätzt"
+     "z": 1372,
+     "genau": false
     },
     {
-     "name": "Band über dem Sockel",
+     "name": "Band mit Standhaken",
      "lat": 33.99442,
      "lon": -116.13992,
-     "z": 1408,
-     "genau": "geschätzt"
+     "z": 1398,
+     "genau": false
     },
     {
-     "name": "Großes Band",
+     "name": "Große Terrasse",
      "lat": 33.99437,
      "lon": -116.13982,
-     "z": 1420,
-     "genau": "geschätzt"
+     "z": 1410,
+     "genau": false
     },
     {
      "name": "Stand unter der Steilstufe",
      "lat": 33.99432,
      "lon": -116.13972,
-     "z": 1438,
-     "genau": "geschätzt"
+     "z": 1432,
+     "genau": false
     },
     {
-     "name": "Unterer Kopf",
-     "lat": 33.99424,
-     "lon": -116.13958,
-     "z": 1455,
-     "genau": "geschätzt"
+     "name": "Scharte am Ausstieg",
+     "lat": 33.9942,
+     "lon": -116.13962,
+     "z": 1451,
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Glatter Sockel",
-     "von_z": 1391,
-     "bis_z": 1408,
+     "name": "Glatte Platte an einem Haken vorbei, weit gesichert, zu einem Band (Seillänge 1)",
+     "von_z": 1372,
+     "bis_z": 1398,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
@@ -109,15 +109,15 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Steiler Handriss",
-     "von_z": 1408,
-     "bis_z": 1420,
+     "name": "Kurzer steiler ausgesetzter Handriss auf eine große Terrasse (Seillänge 2)",
+     "von_z": 1398,
+     "bis_z": 1410,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -125,9 +125,9 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Breiter Riss und Platte",
-     "von_z": 1420,
-     "bis_z": 1438,
+     "name": "Breiten Riss im Kamin hinauf, oben schmaler zum Plattenriss (Seillänge 3)",
+     "von_z": 1410,
+     "bis_z": 1432,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -141,11 +141,11 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Griffige Risse zur Scharte",
-     "von_z": 1438,
-     "bis_z": 1455,
+     "name": "Steile griffige Risse in eine Scharte (Seillänge 4)",
+     "von_z": 1432,
+     "bis_z": 1451,
      "baustein": "Riss",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
@@ -163,19 +163,13 @@
     "https://www.summitpost.org/saddle-rocks/694364",
     "https://www.mountainproject.com/area/106239042/saddle-rocks-area"
    ],
-   "offen": "Vier Seillängen. Endet am unteren Kopf, nicht am höchsten Punkt. Grad von der Gebietsseite. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Vier Seillängen, zusammen 350 bis 400 Fuß. Endet in einer Scharte, nicht am höchsten Punkt. Grad von der Gebietsseite.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Right On Saddle Rocks Joshua Tree 5.5 pitches description"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SADDLE_ROCKS_WALK_ON_THE_WILD_SIDE",
@@ -194,25 +188,25 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der rechten Seite",
+     "name": "Höchste Stelle der angelehnten Blöcke",
      "lat": 33.99428,
      "lon": -116.14008,
-     "z": 1398,
-     "genau": "geschätzt"
+     "z": 1375,
+     "genau": false
     },
     {
      "name": "Stand in der Felsnische",
      "lat": 33.99425,
      "lon": -116.13992,
-     "z": 1418,
-     "genau": "geschätzt"
+     "z": 1405,
+     "genau": false
     },
     {
      "name": "Zweiter Stand",
      "lat": 33.99424,
      "lon": -116.13976,
-     "z": 1437,
-     "genau": "geschätzt"
+     "z": 1432,
+     "genau": false
     },
     {
      "name": "Unterer Kopf",
@@ -224,15 +218,15 @@
    ],
    "abschnitte": [
     {
-     "name": "Platte mit Bohrhaken",
-     "von_z": 1398,
-     "bis_z": 1418,
+     "name": "Erst leicht links, dann nach rechts zu Standhaken in einem Loch, sechs Haken (Seillänge 1)",
+     "von_z": 1375,
+     "bis_z": 1405,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 2,
-     "haken": 2,
+     "haken": 1,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
@@ -240,15 +234,15 @@
      "quelle": "https://www.mountainproject.com/route/105721828/walk-on-the-wild-side"
     },
     {
-     "name": "Schräg links hinauf",
-     "von_z": 1418,
-     "bis_z": 1437,
+     "name": "Schräg links hinauf zum nächsten Stand, vier Haken (Seillänge 2)",
+     "von_z": 1405,
+     "bis_z": 1432,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
      "steil_grad": 60,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -256,8 +250,8 @@
      "quelle": "https://www.mountainproject.com/route/105721828/walk-on-the-wild-side"
     },
     {
-     "name": "Ausstieg mit weiten Hakenabständen",
-     "von_z": 1437,
+     "name": "Zwei Haken mit weiten Abständen, etwas leichter (Seillänge 3)",
+     "von_z": 1432,
      "bis_z": 1455,
      "baustein": "Platte",
      "fels": 4,
@@ -277,19 +271,13 @@
     "https://www.mountainproject.com/route/105721828/walk-on-the-wild-side",
     "https://www.summitpost.org/saddle-rocks/694364"
    ],
-   "offen": "Drei Seillängen, gilt als leichteste gefragte Route am Fels. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Drei Seillängen, 250 bis 340 Fuß. Abseilen über die Route oder über eine Rampe zur Seite.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Walk on the Wild Side Saddle Rocks Joshua Tree pitch by pitch lengths"
    ],
    "vor_1963": false,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SADDLE_ROCKS_WHERE_HAVE_ALL_THE_COWBOYS_GONE",
@@ -538,43 +526,43 @@
      "name": "Fuß der linken Seite",
      "lat": 33.99446,
      "lon": -116.14002,
-     "z": 1391,
-     "genau": "geschätzt"
+     "z": 1372,
+     "genau": false
     },
     {
-     "name": "Band über dem Sockel",
+     "name": "Band mit Standhaken",
      "lat": 33.99442,
      "lon": -116.13992,
-     "z": 1408,
-     "genau": "geschätzt"
+     "z": 1398,
+     "genau": false
     },
     {
-     "name": "Großes Band",
+     "name": "Große Terrasse",
      "lat": 33.99437,
      "lon": -116.13982,
-     "z": 1420,
-     "genau": "geschätzt"
+     "z": 1410,
+     "genau": false
     },
     {
      "name": "Stand unter der Steilstufe",
      "lat": 33.99432,
      "lon": -116.13972,
-     "z": 1438,
-     "genau": "geschätzt"
+     "z": 1432,
+     "genau": false
     },
     {
-     "name": "Unterer Kopf",
-     "lat": 33.99424,
-     "lon": -116.13958,
-     "z": 1455,
-     "genau": "geschätzt"
+     "name": "Scharte am Ausstieg",
+     "lat": 33.9942,
+     "lon": -116.13962,
+     "z": 1451,
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Glatter Sockel",
-     "von_z": 1391,
-     "bis_z": 1408,
+     "name": "Glatte Platte an einem Haken vorbei, weit gesichert, zu einem Band (Seillänge 1)",
+     "von_z": 1372,
+     "bis_z": 1398,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
@@ -588,15 +576,15 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Steiler Handriss",
-     "von_z": 1408,
-     "bis_z": 1420,
+     "name": "Kurzer steiler ausgesetzter Handriss auf eine große Terrasse (Seillänge 2)",
+     "von_z": 1398,
+     "bis_z": 1410,
      "baustein": "Riss",
      "fels": 5,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -604,9 +592,9 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Breiter Riss und Platte",
-     "von_z": 1420,
-     "bis_z": 1438,
+     "name": "Breiten Riss im Kamin hinauf, oben schmaler zum Plattenriss (Seillänge 3)",
+     "von_z": 1410,
+     "bis_z": 1432,
      "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
@@ -620,11 +608,11 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Griffige Risse zur Scharte",
-     "von_z": 1438,
-     "bis_z": 1455,
+     "name": "Steile griffige Risse in eine Scharte (Seillänge 4)",
+     "von_z": 1432,
+     "bis_z": 1451,
      "baustein": "Riss",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
@@ -644,17 +632,11 @@
    ],
    "offen": "Leichteste belegte Route, gleiche Linie wie Right On. Ein Weg zum höchsten Punkt ohne Klettern war nicht zu finden. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Right On Saddle Rocks Joshua Tree 5.5 pitches description"
    ],
    "vor_1963": null,
-   "gleich_wie": "MM_NEU_SADDLE_ROCKS_RIGHT_ON"
+   "gleich_wie": "MM_NEU_SADDLE_ROCKS_RIGHT_ON",
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_SADDLE_ROCKS_ABSTIEG",
@@ -667,7 +649,7 @@
    "frei_bis_1962": null,
    "grad_original": "Klasse 3",
    "grad_uiaa": "III",
-   "wert_fels": 3,
+   "wert_fels": 2,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "flanke",
@@ -676,35 +658,28 @@
      "name": "Fuß der linken Seite",
      "lat": 33.99446,
      "lon": -116.14002,
-     "z": 1391,
-     "genau": "geschätzt"
+     "z": 1372,
+     "genau": false
     },
     {
-     "name": "Rückseite unter der Scharte",
+     "name": "Fuß der kurzen Rückseite",
      "lat": 33.99405,
      "lon": -116.13972,
      "z": 1432,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Abseilhaken an der Scharte",
+     "name": "Scharte am Ausstieg",
      "lat": 33.9942,
      "lon": -116.13962,
      "z": 1451,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Unterer Kopf",
-     "lat": 33.99424,
-     "lon": -116.13958,
-     "z": 1455,
-     "genau": "geschätzt"
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Um den Fels herum",
-     "von_z": 1391,
+     "name": "Um den Fels herum auf die höher gelegene Rückseite",
+     "von_z": 1372,
      "bis_z": 1432,
      "baustein": "Weg und Geröll",
      "fels": 2,
@@ -719,38 +694,22 @@
      "quelle": "https://www.mountainproject.com/route/105721810/right-on"
     },
     {
-     "name": "Abseilstelle",
+     "name": "Von der Scharte über die kurze Rückseite abseilen, zwei Haken",
      "von_z": 1432,
      "bis_z": 1451,
      "baustein": "Steile Wand",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 4,
-     "haken": 0,
+     "haken": 1,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/105721810/right-on",
      "abseilen": true,
-     "hoehe_m": 20
-    },
-    {
-     "name": "Von der Scharte zum Kopf",
-     "von_z": 1451,
-     "bis_z": 1455,
-     "baustein": "Leichter Fels",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 4,
-     "haken": 0,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105721810/right-on"
+     "hoehe_m": 19
     }
    ],
    "stufe": "B",
@@ -758,18 +717,12 @@
     "https://www.mountainproject.com/route/105721810/right-on",
     "https://www.summitpost.org/saddle-rocks/694364"
    ],
-   "offen": "Weg runter: links der Scharte an zwei Haken auf die Rückseite abseilen. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Ein Seil genügt. Wegpunkte stehen in Aufstiegsrichtung. Den Fußweg um den Fels beschreibt keine gelesene Quelle genauer.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Right On Saddle Rocks Joshua Tree 5.5 pitches description"
    ],
-   "vor_1963": null
+   "vor_1963": null,
+   "endet_unter_gipfel": true
   }
  ],
  "bemerkung_orte": "",

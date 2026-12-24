@@ -157,25 +157,25 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Westwand",
+     "name": "Flache Platten links von Half Track",
      "lat": 34.01505,
      "lon": -116.16352,
      "z": 1278,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Band unter dem Dach",
      "lat": 34.0151,
      "lon": -116.1634,
      "z": 1295,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Fuß des Kamins",
      "lat": 34.01515,
      "lon": -116.16335,
      "z": 1308,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Kopf des Intersection Rock",
@@ -187,7 +187,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Flache Platten",
+     "name": "Flach geneigte Platten zu einem Band unter einem Überhang (Seillänge 1)",
      "von_z": 1278,
      "bis_z": 1295,
      "baustein": "Platte",
@@ -200,10 +200,10 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/original-zigzag-5-5/718101"
+     "quelle": "https://summitpost.org/original-zigzag-5-5/718101"
     },
     {
-     "name": "Um das Dach herum",
+     "name": "Den Überhang rechts umgehen und oben nach links zum Fuß eines Kamins",
      "von_z": 1295,
      "bis_z": 1308,
      "baustein": "Quergang",
@@ -216,10 +216,10 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/original-zigzag-5-5/718101"
+     "quelle": "https://summitpost.org/original-zigzag-5-5/718101"
     },
     {
-     "name": "Verschneidung nach links",
+     "name": "Nach links zur ersten flachen Verschneidung und zum höchsten Punkt (Seillänge 2)",
      "von_z": 1308,
      "bis_z": 1320,
      "baustein": "Verschneidung",
@@ -232,23 +232,17 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/original-zigzag-5-5/718101"
+     "quelle": "https://summitpost.org/original-zigzag-5-5/718101"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.summitpost.org/original-zigzag-5-5/718101"
+    "https://www.summitpost.org/original-zigzag-5-5/718101",
+    "https://summitpost.org/original-zigzag-5-5/718101"
    ],
-   "offen": "Gilt als vermutlich erste Kletterroute in Joshua Tree. Jahr unbekannt, welche Variante die ursprüngliche ist, ist umstritten. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Zwei Seillängen ohne genannte Längen. Gilt als vermutlich erste Kletterroute in Joshua Tree. Jahr unbekannt, welche Variante die ursprüngliche ist, ist umstritten.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Original Zigzag Intersection Rock Joshua Tree description pitches Upper Right Ski Track descent"
    ],
    "vor_1963": null
   },
@@ -386,21 +380,28 @@
      "lat": 34.01505,
      "lon": -116.16352,
      "z": 1278,
-     "genau": "geschätzt"
+     "genau": false
+    },
+    {
+     "name": "Einstieg links der großen Schuppe",
+     "lat": 34.01508,
+     "lon": -116.16345,
+     "z": 1290,
+     "genau": false
     },
     {
      "name": "Stand unter dem Gipfeldach",
      "lat": 34.01512,
      "lon": -116.16335,
      "z": 1306,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Luftiges Band",
      "lat": 34.01512,
      "lon": -116.16327,
      "z": 1311,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Kopf des Intersection Rock",
@@ -412,11 +413,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Leichter Riss links der Schuppe",
+     "name": "Kraxeln über leichte Stufen zum Einstieg",
      "von_z": 1278,
-     "bis_z": 1306,
-     "baustein": "Riss",
-     "fels": 4,
+     "bis_z": 1290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
      "eis": 0,
      "steil_grad": 70,
      "griffe": 3,
@@ -428,11 +429,11 @@
      "quelle": "https://www.mountainproject.com/route/105721648/overhang-bypass"
     },
     {
-     "name": "Ausgesetzter Quergang",
-     "von_z": 1306,
-     "bis_z": 1311,
-     "baustein": "Quergang",
-     "fels": 5,
+     "name": "Leichter Riss links der großen Schuppe bis unter das Gipfeldach (Seillänge 1)",
+     "von_z": 1290,
+     "bis_z": 1306,
+     "baustein": "Riss",
+     "fels": 4,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
@@ -444,7 +445,23 @@
      "quelle": "https://www.mountainproject.com/route/105721648/overhang-bypass"
     },
     {
-     "name": "Wand mit Bohrhaken",
+     "name": "Ausgesetzter Quergang nach rechts, gute Hände, schlechte Tritte, auf ein luftiges Band (Seillänge 2)",
+     "von_z": 1306,
+     "bis_z": 1311,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721648/overhang-bypass"
+    },
+    {
+     "name": "An einem Haken vorbei die Wand hinauf zum höchsten Punkt",
      "von_z": 1311,
      "bis_z": 1320,
      "baustein": "Steile Wand",
@@ -464,16 +481,9 @@
    "quellen": [
     "https://www.mountainproject.com/route/105721648/overhang-bypass"
    ],
-   "offen": "Erste Begehung unbekannt. Frei zuerst John Wolfe und Howard Weamer im Juni 1969. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Zwei Seillängen, zusammen rund 100 Fuß. Erste Begehung unbekannt. Frei zuerst John Wolfe und Howard Weamer im Juni 1969.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Overhang Bypass 5.7 Intersection Rock traverse description length"
    ],
    "vor_1963": null
   },
@@ -611,21 +621,21 @@
      "lat": 34.01535,
      "lon": -116.16322,
      "z": 1279,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Nische rechts in der Nordwand",
+     "name": "Große Nische",
      "lat": 34.01522,
      "lon": -116.1632,
      "z": 1303,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Ecke unter dem Handriss",
+     "name": "Ecke unter dem Dach",
      "lat": 34.01516,
      "lon": -116.16318,
      "z": 1310,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Kopf des Intersection Rock",
@@ -637,10 +647,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Einstieg zur Nische",
+     "name": "Platten und leichte Risse zu einer großen Nische (Seillänge 1)",
      "von_z": 1279,
      "bis_z": 1303,
-     "baustein": "Leichter Fels",
+     "baustein": "Platte",
      "fels": 4,
      "eis": 0,
      "steil_grad": 70,
@@ -650,56 +660,50 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105721651/north-overhang"
+     "quelle": "https://summitpost.org/north-overhang-5-9/666035"
     },
     {
-     "name": "Haken und Riss um die Ecke",
+     "name": "Unter dem Dach um die Ecke (Beginn Seillänge 2, die schwerste Stelle)",
      "von_z": 1303,
      "bis_z": 1310,
-     "baustein": "Steile Wand",
+     "baustein": "Quergang",
      "fels": 6,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105721651/north-overhang"
+     "quelle": "https://summitpost.org/north-overhang-5-9/666035"
     },
     {
-     "name": "Überhängender Handriss",
+     "name": "Überhängender Handriss und Ausstiegsriss zum höchsten Punkt",
      "von_z": 1310,
      "bis_z": 1320,
-     "baustein": "Dach und Überhang",
+     "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 95,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105721651/north-overhang"
+     "quelle": "https://summitpost.org/north-overhang-5-9/666035"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105721651/north-overhang",
-    "https://www.pbssocal.org/shows/artbound/landscape-of-belonging-joshua-trees-climbing-legacy"
+    "https://www.pbssocal.org/shows/artbound/landscape-of-belonging-joshua-trees-climbing-legacy",
+    "https://summitpost.org/north-overhang-5-9/666035"
    ],
-   "offen": "Erstbegehung mit Hilfsmitteln, erste freie Begehung mit John Long, Jahr dazu unbekannt. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Zwei Seillängen ohne genannte Längen. Erstbegehung mit Hilfsmitteln, erste freie Begehung mit John Long, Jahr dazu unbekannt.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "North Overhang 5.9 Intersection Rock description hand crack length"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -969,7 +973,7 @@
      "von_z": 1290,
      "bis_z": 1320,
      "baustein": "Steile Wand",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 4,
@@ -990,14 +994,7 @@
    ],
    "offen": "Weg runter: vom Haken am Kopf nach Norden abseilen, dann abklettern. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Overhang Bypass 5.7 Intersection Rock traverse description length"
    ],
    "vor_1963": null
   }

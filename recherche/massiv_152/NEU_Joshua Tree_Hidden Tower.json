@@ -44,18 +44,18 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Nordostwand",
+     "name": "Rechter Riss in der Nordostwand",
      "lat": 34.0144,
      "lon": -116.16568,
      "z": 1280,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Unter der Kante",
+     "name": "Schuppe unter dem Ausstieg",
      "lat": 34.01433,
      "lon": -116.16574,
      "z": 1298,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Kopf des Hidden Tower",
@@ -67,7 +67,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Rechter Hand- und Fingerriss",
+     "name": "Der rechte der zwei Risse, Hand und Fingerklemmer, sehr gut absicherbar (rund 60 Fuß, 5.8)",
      "von_z": 1280,
      "bis_z": 1298,
      "baustein": "Riss",
@@ -80,14 +80,14 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105722179/sail-away"
+     "quelle": "https://www.mountainproject.com/v/sail-away/105722179"
     },
     {
-     "name": "Kante und Schuppe",
+     "name": "Kurzer Quergang an einer Schuppe zum Kopf",
      "von_z": 1298,
      "bis_z": 1304,
-     "baustein": "Steile Wand",
-     "fels": 4,
+     "baustein": "Quergang",
+     "fels": 5,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 4,
@@ -96,24 +96,20 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105722179/sail-away"
+     "quelle": "https://www.mountainproject.com/v/sail-away/105722179"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105722179/sail-away",
-    "https://www.mountainproject.com/area/105720726/hidden-tower"
+    "https://www.mountainproject.com/area/105720726/hidden-tower",
+    "https://www.mountainproject.com/v/sail-away/105722179",
+    "https://summitpost.org/sail-away/494275",
+    "https://app.advcollective.com/climbing/sail-away-at-hidden-tower-joshua-tree"
    ],
-   "offen": "Eine der meistbegangenen Routen im Park. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Eine Seillänge von rund 60 Fuß. Abseilen an zwei Haken, ein 60 m Seil genügt.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Sail Away Joshua Tree Hidden Tower 5.8 route description length flake"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -135,18 +131,18 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Nordostwand",
-     "lat": 34.0144,
-     "lon": -116.16568,
+     "name": "Fuß des Kaminsystems links von Sail Away",
+     "lat": 34.01436,
+     "lon": -116.16595,
      "z": 1280,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Mitte der Wand",
-     "lat": 34.0142,
-     "lon": -116.16568,
-     "z": 1293,
-     "genau": "geschätzt"
+     "name": "Kopf des Kamins",
+     "lat": 34.0143,
+     "lon": -116.1659,
+     "z": 1298,
+     "genau": false
     },
     {
      "name": "Kopf des Hidden Tower",
@@ -158,11 +154,11 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Teil",
+     "name": "Kaminsystem um die Ecke links von Sail Away",
      "von_z": 1280,
-     "bis_z": 1293,
-     "baustein": "Leichter Fels",
-     "fels": 4,
+     "bis_z": 1298,
+     "baustein": "Kamin",
+     "fels": 5,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
@@ -171,14 +167,14 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/area/105720726/hidden-tower"
+     "quelle": "https://www.thecrag.com/es/escalar/united-states/joshua-tree/area/12566311/guide"
     },
     {
-     "name": "Oberer Teil",
-     "von_z": 1293,
+     "name": "Ausstieg zum Kopf",
+     "von_z": 1298,
      "bis_z": 1304,
-     "baustein": "Riss",
-     "fels": 5,
+     "baustein": "Leichter Fels",
+     "fels": 3,
      "eis": 0,
      "steil_grad": 75,
      "griffe": 3,
@@ -187,23 +183,18 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/area/105720726/hidden-tower"
+     "quelle": "https://www.thecrag.com/es/escalar/united-states/joshua-tree/area/12566311/guide"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/area/105720726/hidden-tower"
+    "https://www.mountainproject.com/area/105720726/hidden-tower",
+    "https://www.thecrag.com/es/escalar/united-states/joshua-tree/area/12566311/guide"
    ],
-   "offen": "Nur Name und Grad belegt, Verlauf und Abschnitte geschätzt. Erstbegeher waren auf keiner gelesenen Seite zu finden. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Die Quelle nennt nur das Kaminsystem links, den Ausstieg beschreibt keine gelesene Quelle. Erstbegeher waren auf keiner gelesenen Seite zu finden.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Splotch Hidden Tower Joshua Tree 5.6 route description",
+    "Sail Away Joshua Tree Hidden Tower 5.8 route description length flake"
    ],
    "vor_1963": null
   },
@@ -267,7 +258,7 @@
      "von_z": 1282,
      "bis_z": 1304,
      "baustein": "Steile Wand",
-     "fels": 1,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 4,
@@ -283,18 +274,12 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105722179/sail-away"
+    "https://www.mountainproject.com/route/105722179/sail-away",
+    "https://summitpost.org/sail-away/494275"
    ],
    "offen": "Weg runter: am Haken auf dem Kopf abseilen. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "Sail Away Joshua Tree Hidden Tower 5.8 route description length flake"
    ],
    "vor_1963": null
   }

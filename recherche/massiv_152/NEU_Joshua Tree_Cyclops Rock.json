@@ -44,25 +44,25 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Fuß der Westwand",
+     "name": "Nische in der Mitte der Westwand",
      "lat": 34.01498,
      "lon": -116.15985,
      "z": 1278,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Ende der flachen Rinne",
+     "name": "Ende der flachen Rissrinne",
      "lat": 34.0149,
      "lon": -116.15968,
      "z": 1294,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Unter dem Auge",
+     "name": "Am Auge",
      "lat": 34.01484,
      "lon": -116.15958,
      "z": 1305,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Kopf des Cyclops Rock",
@@ -74,7 +74,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Flache Rissrinne",
+     "name": "Flach geneigte Rissrinne aus der Nische, bis sie steiler wird",
      "von_z": 1278,
      "bis_z": 1294,
      "baustein": "Rinne",
@@ -90,7 +90,7 @@
      "quelle": "https://www.mountainproject.com/route/105721930/the-eye"
     },
     {
-     "name": "Steile Stufe mit guten Griffen",
+     "name": "Etwas nach rechts auf eine steile Wand mit guten Griffen bis zum Auge (schwer abzusichern)",
      "von_z": 1294,
      "bis_z": 1305,
      "baustein": "Steile Wand",
@@ -106,7 +106,7 @@
      "quelle": "https://www.mountainproject.com/route/105721930/the-eye"
     },
     {
-     "name": "Ausstieg",
+     "name": "Vom Auge zum höchsten Punkt",
      "von_z": 1305,
      "bis_z": 1310,
      "baustein": "Leichter Fels",
@@ -124,18 +124,12 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105721930/the-eye"
+    "https://www.mountainproject.com/route/105721930/the-eye",
+    "https://www.summitpost.org/cyclops-rock-5-3-5-12b/531511"
    ],
-   "offen": "In alten Führern als 5.1 geführt, heute meist 5.4. Weg vom Auge zum höchsten Punkt geschätzt. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Eine Seillänge von rund 115 Fuß. In alten Führern als 5.1 geführt, heute meist 5.4. Das Stück vom Auge zum höchsten Punkt nennt keine gelesene Quelle genauer.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "The Eye Cyclops Rock Joshua Tree 5.1 route description crack gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -157,25 +151,25 @@
    "linie_art": "rinne",
    "wegpunkte": [
     {
-     "name": "Fuß der Westwand",
+     "name": "Nische in der Mitte der Westwand",
      "lat": 34.01498,
      "lon": -116.15985,
      "z": 1278,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Ende der flachen Rinne",
+     "name": "Ende der flachen Rissrinne",
      "lat": 34.0149,
      "lon": -116.15968,
      "z": 1294,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
-     "name": "Unter dem Auge",
+     "name": "Am Auge",
      "lat": 34.01484,
      "lon": -116.15958,
      "z": 1305,
-     "genau": "geschätzt"
+     "genau": false
     },
     {
      "name": "Kopf des Cyclops Rock",
@@ -187,7 +181,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Flache Rissrinne",
+     "name": "Flach geneigte Rissrinne aus der Nische, bis sie steiler wird",
      "von_z": 1278,
      "bis_z": 1294,
      "baustein": "Rinne",
@@ -203,7 +197,7 @@
      "quelle": "https://www.mountainproject.com/route/105721930/the-eye"
     },
     {
-     "name": "Steile Stufe mit guten Griffen",
+     "name": "Etwas nach rechts auf eine steile Wand mit guten Griffen bis zum Auge (schwer abzusichern)",
      "von_z": 1294,
      "bis_z": 1305,
      "baustein": "Steile Wand",
@@ -219,7 +213,7 @@
      "quelle": "https://www.mountainproject.com/route/105721930/the-eye"
     },
     {
-     "name": "Ausstieg",
+     "name": "Vom Auge zum höchsten Punkt",
      "von_z": 1305,
      "bis_z": 1310,
      "baustein": "Leichter Fels",
@@ -237,18 +231,12 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105721930/the-eye"
+    "https://www.mountainproject.com/route/105721930/the-eye",
+    "https://www.summitpost.org/cyclops-rock-5-3-5-12b/531511"
    ],
    "offen": "Leichtester bekannter Weg, gleiche Linie wie The Eye. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "The Eye Cyclops Rock Joshua Tree 5.1 route description crack gully"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_CYCLOPS_ROCK_THE_EYE"
@@ -350,18 +338,12 @@
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.mountainproject.com/route/105721930/the-eye"
+    "https://www.mountainproject.com/route/105721930/the-eye",
+    "https://www.summitpost.org/cyclops-rock-5-3-5-12b/531511"
    ],
-   "offen": "Weg runter: nach Osten abklettern und über die Nordseite zurück. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Zu Fuß nach Osten hinunter. Den genauen Verlauf beschreibt keine gelesene Quelle. Wegpunkte stehen in Aufstiegsrichtung.",
    "gesucht": [
-    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
-    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
-    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
-    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
-    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
-    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
-    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
-    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+    "The Eye Cyclops Rock Joshua Tree 5.1 route description crack gully"
    ],
    "vor_1963": null
   }

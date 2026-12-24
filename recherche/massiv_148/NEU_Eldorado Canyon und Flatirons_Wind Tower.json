@@ -507,7 +507,7 @@
      "von_z": 1830,
      "bis_z": 1868,
      "baustein": "Steile Wand",
-     "fels": 2,
+     "fels": 0,
      "eis": 0,
      "steil_grad": 35,
      "griffe": 5,
@@ -517,7 +517,8 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/105748361/wind-ridge",
-     "abseilen": true
+     "abseilen": true,
+     "hoehe_m": 38
     },
     {
      "name": "Vom Kopf des Turms kurz hinunter in die Scharte",
