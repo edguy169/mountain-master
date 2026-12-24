@@ -121,7 +121,7 @@ public static class SicherungTests
         Nahe(0, new Fixseilstueck().Reisst(Regeln.Fixseil), 0, "ein gutes reißt nicht"); Nahe(1.0 / 5000, kaputt.First(k => k.Zustand == Geraetezustand.Angeschlagen).Reisst(Regeln.Fixseil), 1e-9, "ein angeschlagenes 1 zu 5.000"); Nahe(1, kaputt.First(k => k.Zustand == Geraetezustand.Kaputt).Reisst(Regeln.Fixseil), 0, "ein kaputtes sofort");
         // Hinaufsteigen am frischen Seil, ohne muss man klettern, und legen dauert länger
         int wo = Feld(g, i => g.Fels[i] == 7 && g.Eis[i] == 0 && g.Steil[i] > 62 && !felder.Contains(i)); var st = An(g, wo); var leute = new[] { Mensch(5, u.Welt.Jahr), Mensch(5, u.Welt.Jahr), Mensch(5, u.Welt.Jahr) };
-        var (t, uhr) = Zeit(s.V, wo, w => !w.Dunkel && !w.Schlimm && w.Grad > 2, 1963, 7, 9);
+        var (t, uhr) = Zeit(s.V, wo, w => !w.Dunkel && !w.Schlimm && w.Nass < .1 && w.Grad > 2, 1963, 7, 9);
         Ist.Gleich(Hindernis.KeinFixseil, u.Frage(leute, st, new Vorgehen { AmFixseil = true }, t, uhr).Hindernis, "hier hängt keins");
         x.Lege(st, t); var am = u.Frage(leute, st, new Vorgehen { AmFixseil = true }, t, uhr); Nahe(1, am.Klappt, 1e-9, "am guten Seil kommt jeder hinauf"); Nahe(0, am.JeKletterer[0].Sturz + am.JeKletterer[0].Fixseil, 1e-9, "und stürzt nicht");
         var gut = new[] { Mensch(9, u.Welt.Jahr), Mensch(9, u.Welt.Jahr), Mensch(9, u.Welt.Jahr) }; var lege = u.Plane(gut, st, new Vorgehen { FixseilLegen = true }, t, uhr); Ist.Gleich(Hindernis.Keins, lege.Hindernis, "legen geht"); double legen = lege.Stunden, ohne = u.Plane(gut, st, new Vorgehen(), t, uhr).Stunden; Ist.Wahr(legen > ohne * 1.2, $"Legen dauert länger ({legen:0.0} statt {ohne:0.0} h)");
