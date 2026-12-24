@@ -1,0 +1,179 @@
+{
+ "ziel": "ADV_SOUTH_AMERICA_AMAZON_BASIN_AMAZON_JUNGLE_TRAVERSE",
+ "name": "Amazon Jungle Traverse",
+ "start": {
+  "name": "San Francisco am Apurímac",
+  "lat": -12.63,
+  "lon": -73.79
+ },
+ "ende": {
+  "name": "Atlantikküste bei Marudá",
+  "lat": -0.63,
+  "lon": -47.66
+ },
+ "laenge_km": 6200.0,
+ "wegpunkte": [
+  {
+   "name": "San Francisco am Apurímac",
+   "lat": -12.63,
+   "lon": -73.79,
+   "z": 600,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Pucallpa",
+   "lat": -8.38,
+   "lon": -74.53,
+   "z": 150,
+   "km": 800.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Gegend von Iquitos",
+   "lat": -3.75,
+   "lon": -73.25,
+   "z": 100,
+   "km": 1800.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Leticia",
+   "lat": -4.21,
+   "lon": -69.94,
+   "z": 80,
+   "km": 2400.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Tefé",
+   "lat": -3.37,
+   "lon": -64.71,
+   "z": 45,
+   "km": 3300.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Manaus",
+   "lat": -3.1,
+   "lon": -60.02,
+   "z": 30,
+   "km": 4000.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Santarém",
+   "lat": -2.44,
+   "lon": -54.7,
+   "z": 15,
+   "km": 4900.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Atlantikküste bei Marudá",
+   "lat": -0.63,
+   "lon": -47.66,
+   "z": 0,
+   "km": 6200.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Bergwald am Fuß der Anden",
+   "von_km": 0.0,
+   "bis_km": 800.0,
+   "boden": "Dschungel",
+   "hoehe_von": 600,
+   "hoehe_bis": 150,
+   "gefahren": [
+    "Flüsse",
+    "steile Hänge",
+    "bewaffnete Gruppen",
+    "Schlangen"
+   ]
+  },
+  {
+   "name": "Ucayali-Tiefland",
+   "von_km": 800.0,
+   "bis_km": 1800.0,
+   "boden": "Dschungel",
+   "hoehe_von": 150,
+   "hoehe_bis": 100,
+   "gefahren": [
+    "Flüsse",
+    "Überschwemmung",
+    "Krankheiten",
+    "Schlangen"
+   ]
+  },
+  {
+   "name": "Oberes Amazonasbecken",
+   "von_km": 1800.0,
+   "bis_km": 3300.0,
+   "boden": "Dschungel",
+   "hoehe_von": 100,
+   "hoehe_bis": 45,
+   "gefahren": [
+    "Überschwemmung",
+    "Sumpf",
+    "Krankheiten",
+    "Insekten"
+   ]
+  },
+  {
+   "name": "Mittellauf bis Manaus",
+   "von_km": 3300.0,
+   "bis_km": 4000.0,
+   "boden": "Dschungel",
+   "hoehe_von": 45,
+   "hoehe_bis": 30,
+   "gefahren": [
+    "Flussquerungen",
+    "Sumpf",
+    "Kaimane"
+   ]
+  },
+  {
+   "name": "Unterlauf bis zum Meer",
+   "von_km": 4000.0,
+   "bis_km": 6200.0,
+   "boden": "Dschungel",
+   "hoehe_von": 30,
+   "hoehe_bis": 0,
+   "gefahren": [
+    "Flussquerungen",
+    "Sumpf",
+    "Hitze",
+    "Krankheiten"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "Ganzes Jahr, die Tour dauert rund zwei Jahre, Hochwasser etwa März bis Juni",
+  "temperatur": "geschätzt, 22 bis 33 Grad, sehr feucht",
+  "wind": "meist schwach, kurze Gewitterböen (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 2010,
+   "wer": "Ed Stafford, erster belegter Fußweg entlang des ganzen Amazonas, Start 2008, Ankunft 2010",
+   "quelle": "https://en.wikipedia.org/wiki/Walking_the_Amazon"
+  }
+ ],
+ "stand_1963": "Noch nie zu Fuß gemacht. Der Fluss wurde seit Orellana 1542 mit Booten befahren.",
+ "anreise": {
+  "wie": "Flug nach Lima, über die Anden zum Apurímac (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Peru, Kolumbien und Brasilien, Visa, Gebiete der Ureinwohner nur mit deren Zustimmung (nicht nachgeprüft)"
+ },
+ "stationen": [],
+ "varianten": "Start schon an der Pazifikküste und an der Quelle (Stafford, Camaná). Querung des Waldes abseits des Flusses ist nicht belegt.",
+ "quellen": [
+  "https://en.wikipedia.org/wiki/Walking_the_Amazon",
+  "https://www.wiredforadventure.com/article/ed-stafford/",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Linie entlang des Flusses nach Staffords Weg angenommen, Start erst am Waldrand. Koordinaten, Höhen, Länge und Klima geschätzt. Keine Rekorde für schnellster, Winter oder allein."
+}
