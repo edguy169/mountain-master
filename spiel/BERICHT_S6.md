@@ -89,7 +89,7 @@ Gemessen auf einem Rechner mit zwei Kernen und ohne Grafikkarte. Das Malen des B
 | Eiger betreten | 4,7 s | 11,4 s, **über der Grenze** | 5 s |
 | Eiger als allererste Gegend nach dem Start | 8,3 s, **über der Grenze** | nicht gemessen | 5 s |
 | Klick auf ein Feld am Eiger (nur Kern) | Mitte 0,06 s, längster 0,15 s | | 0,2 s |
-| Seitenwechsel auf Tour, 99 gemessen | Mitte 0,03 s, längster 0,14 s | längster 0,4 bis 1,3 s | 0,2 s |
+| Seitenwechsel auf Tour, 99 gemessen | Mitte 0,03 s, längster in sieben Läufen 0,10 bis 0,14 s, in einem achten 0,206 s (Am Berg, **knapp über der Grenze**) | längster 0,4 bis 1,3 s, **über der Grenze** | 0,2 s |
 
 Ob das Drehen flüssig ist, lässt sich ohne Grafikkarte nicht sagen. Gespart wird mit gröberen Stufen in der Ferne, und gezeichnet wird nur, wenn sich etwas bewegt. Der nackte Berg steht schon da, während der Kern noch rechnet.
 
