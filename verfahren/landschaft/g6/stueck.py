@@ -63,10 +63,26 @@ def einheiten(nr,prom=250,klein=30.,gross=110.):
     E[dom!=1]=0;leer=(dom==1)&(E==0)
     if leer.any():      # Rand, an dem grobe und feine Grenze nicht genau aufeinanderliegen: zur nächsten Einheit
         q=4;kl=E[::q,::q];ix=ndi.distance_transform_edt(kl==0,return_distances=False,return_indices=True);i,j=np.nonzero(leer);E[i,j]=kl[ix[0][i//q,j//q],ix[1][i//q,j//q]]
-    E=zipfel(nr,klippen(nr,E));np.save(A+'einheit.npy',E);fa=np.bincount(E.ravel(),minlength=ne+1)*res*res/1e6;info=[]
+    del best,leer;E=zipfel(nr,klippen(nr,E));np.save(A+'einheit.npy',E);fa=np.bincount(E.ravel(),minlength=ne+1)*res*res/1e6;info=[]
     for e in range(1,ne+1):
         rr=np.flatnonzero((E==e).any(1));cc=np.flatnonzero((E==e).any(0));info.append(dict(nr=e,km2=round(float(fa[e]),1),zeilen=[int(rr[0]),int(rr[-1])+1],spalten=[int(cc[0]),int(cc[-1])+1]))
     json.dump(info,open(A+'einheiten.json','w'));print('Einheiten',ne,'km²',[x['km2'] for x in info],'ohne Einheit',int(((dom==1)&(E==0)).sum()),flush=True);return info
+def dom_aus(E,dom):
+    d=(E>0).astype('u1');d[(E==0)&(dom>0)]=2;return d      # sparsam, eine Zahl je Punkt in einem Byte
+def naechste(E,m,quelle,rand=300,block=2000):
+    """Punkte aus m bekommen den Wert des nächsten Punkts aus quelle. In Blöcken, damit bei einem Raster von 200 Millionen Punkten der Speicher reicht (G6)"""
+    ny,nx=E.shape;alt=E.copy();rest=0
+    for a in range(0,ny,block):
+        zeile=m[a:a+block]
+        if not zeile.any():continue
+        for b in range(0,nx,block):
+            t=zeile[:,b:b+block]
+            if not t.any():continue
+            i0,i1,j0,j1=max(a-rand,0),min(a+block+rand,ny),max(b-rand,0),min(b+block+rand,nx);q=quelle[i0:i1,j0:j1]
+            if not q.any():rest+=int(t.sum());continue
+            ix=ndi.distance_transform_edt(~q,return_distances=False,return_indices=True);i,j=np.nonzero(t);i+=a-i0;j+=b-j0;E[i+i0,j+j0]=alt[i0:i1,j0:j1][ix[0][i,j],ix[1][i,j]]
+    if rest:print('ohne Nachbarn in der Nähe geblieben',rest,flush=True)
+    return E
 def am_nachbarn(nr,form,m=100.):
     """Maske: höchstens m Meter vom Rechteck der fertigen Nachbarkarte (G6). Dort wird die Grenze des Stücks nie verlegt"""
     R=nachbarrechteck(nr);M=np.zeros(form,bool)
@@ -77,7 +93,7 @@ def rand_halten(nr,E,dom):
     M=am_nachbarn(nr,E.shape)
     if not M.any():return E
     E[M&(dom!=1)]=0;f=M&(dom==1)&(E==0)
-    if f.any():ix=ndi.distance_transform_edt(E==0,return_distances=False,return_indices=True);E[f]=E[ix[0][f],ix[1][f]]
+    if f.any():E=naechste(E,f,E>0)
     return E
 def inseln(E):
     """jede Einheit ist ein einziges Stück (über Kanten verbunden): was abseits liegt, kommt zur Einheit daneben. Wiederholt, bis nichts mehr abseits liegt"""
@@ -85,10 +101,13 @@ def inseln(E):
     for lauf in range(6):
         klein=np.zeros((ny,nx),bool)
         for e in range(1,int(E.max())+1):
-            lab,n=ndi.label(E==e)
-            if n>1:gr_=np.bincount(lab.ravel());gr_[0]=0;klein|=(lab>0)&(lab!=int(gr_.argmax()))
+            m=E==e;ii=np.flatnonzero(m.any(1));jj=np.flatnonzero(m.any(0))
+            if not len(ii):continue
+            sl=(slice(ii[0],ii[-1]+1),slice(jj[0],jj[-1]+1));lab,n=ndi.label(m[sl]);del m
+            if n>1:gr_=np.bincount(lab.ravel());gr_[0]=0;klein[sl]|=(lab>0)&(lab!=int(gr_.argmax()))
+            del lab
         if not klein.any():break
-        ix=ndi.distance_transform_edt(klein|(E==0),return_distances=False,return_indices=True);alt=E[klein].copy();E[klein]=E[ix[0][klein],ix[1][klein]];print('Inseln von Einheiten zur Einheit daneben gelegt:',int(klein.sum()),'Punkte',flush=True)
+        alt=E[klein].copy();E=naechste(E,klein,~(klein|(E==0)));print('Inseln von Einheiten zur Einheit daneben gelegt:',int(klein.sum()),'Punkte',flush=True)
         if (E[klein]==alt).all():      # liegt nur noch Gelaende ausserhalb des Stuecks dazwischen, gehoert die Insel nicht mehr zum Stueck
             E[klein]=0;print('Inseln hinter Gelände außerhalb des Stücks aus dem Stück genommen:',int(klein.sum()),'Punkte',flush=True)
     return E
@@ -112,7 +131,7 @@ def zipfel(nr,E,breit_m=25.,nah_m=30.):
         if not weg.any():continue
         ix=ndi.distance_transform_edt(~fremd,return_distances=False,return_indices=True);Es=E[sl];Es[weg]=Es[ix[0][weg],ix[1][weg]];zahl+=int(weg.sum())
     print('Schmale Streifen Land zwischen Wasser und einer Grenze zur anderen Seite gelegt:',zahl,'Punkte',flush=True);E=rand_halten(nr,inseln(E),dom)
-    neu=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1')
+    neu=dom_aus(E,dom)
     if (neu!=dom).any():np.save(A+'dom_neu.npy',neu);os.replace(A+'dom_neu.npy',A+'dom.npy');print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
     return E
 def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
@@ -137,7 +156,7 @@ def klippen(nr,E,steil=60.,rand_m=30.,band_m=45.):
         if not gewechselt:break
     # keine Inseln: jede Einheit ist ein Stueck, was abseits liegt, kommt zur Einheit daneben
     E=inseln(E);E[dom==0]=0;E=rand_halten(nr,E,dom)
-    neu=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1');print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
+    neu=dom_aus(E,dom);print('Rand des Stücks dabei verlegt um',int((neu!=dom).sum()),'Punkte',flush=True)
     if (neu!=dom).any():np.save(A+'dom_neu.npy',neu);os.replace(A+'dom_neu.npy',A+'dom.npy')
     return E
 AUTO=' (aus den echten Routen, stueck.py wandwerte)'
@@ -191,7 +210,7 @@ def grenzreste(nr):
     if not zahl:return False
     E=rand_halten(nr,inseln(E),np.load(A+'dom.npy',mmap_mode='r'));d=E!=E0
     if not d.any():return False
-    neu=sorted((set(np.unique(E0[d]).tolist())|set(np.unique(E[d]).tolist()))-{0});dom=np.load(A+'dom.npy');dn=np.where(E>0,1,np.where(dom>0,2,0)).astype('u1')
+    neu=sorted((set(np.unique(E0[d]).tolist())|set(np.unique(E[d]).tolist()))-{0});dom=np.load(A+'dom.npy');dn=dom_aus(E,dom)
     if (dn!=dom).any():np.save(A+'dom_neu.npy',dn);os.replace(A+'dom_neu.npy',A+'dom.npy')
     np.save(A+'einheit_neu.npy',E);os.replace(A+'einheit_neu.npy',A+'einheit.npy')
     for q in inf:
