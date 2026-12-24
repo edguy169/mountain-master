@@ -57,8 +57,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD+, 3a (SAC), PD (Wikipedia)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -214,16 +214,20 @@
     "https://www.summitpost.org/mountain/rock/150275/dom.html",
     "https://www.bergwelten.com/t/b/41400",
     "https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/dom",
-    "https://www.refuges.info/point/2267/refuge-garde/Domhtte/"
+    "https://www.refuges.info/point/2267/refuge-garde/Domhtte/",
+    "https://dogedaos.com/wiki/Dom_(mountain).html"
    ],
-   "offen": "Nordflanke (Normalweg) von der Domhütte. SAC-Portal: PD+, 3a (steiler Abschnitt unter dem Festijoch WS+, 3a), 6 bis 7 Stunden, 1640 m, Domhütte 2937 m (Infokasten 2940 m), Moräne bis 3300 m in 1 Stunde, Festijoch 3722 m in 1,5 Stunden, vorbei an der Seraczone bei rund 3950 m, rund 3,5 Stunden vom Festijoch zum Gipfel, Gabelsattel zwischen Gipfel und P. 4479, Wächte links des Gipfels, die mehrfach abgebrochen ist. Wikipedia: leichteste Route PD, Hohberggletscher. Abstieg über den Aufstieg, der steile Abschnitt unter dem Festijoch ist auch im Abstieg heikel. Erste Begehung der Nordflanke in keiner gelesenen Quelle (Erstbesteigung 1858 über den Festigrat), deshalb Jahr und Begeher offen, die Platzhalterliste (1918) ist nicht bestätigt. Die Höhe des Gabelsattels (4400 m) und alle Neigungen außer „steil“ sind geschätzt, die SAC-Seite nennt keine Winkel. Die Hütte liegt nach refuges.info bei 46.10278 / 7.81769 (Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordflanke (Normalweg) von der Domhütte. SAC-Portal: PD+, 3a (steiler Abschnitt unter dem Festijoch WS+, 3a), 6 bis 7 Stunden, 1640 m, Domhütte 2937 m (Infokasten 2940 m), Moräne bis 3300 m in 1 Stunde, Festijoch 3722 m in 1,5 Stunden, vorbei an der Seraczone bei rund 3950 m, rund 3,5 Stunden vom Festijoch zum Gipfel, Gabelsattel zwischen Gipfel und P. 4479, Wächte links des Gipfels, die mehrfach abgebrochen ist. Wikipedia: leichteste Route PD, Hohberggletscher. Abstieg über den Aufstieg, der steile Abschnitt unter dem Festijoch ist auch im Abstieg heikel. Erste Begehung der Nordflanke in keiner gelesenen Quelle (Erstbesteigung 1858 über den Festigrat), deshalb Jahr und Begeher offen, die Platzhalterliste (1918) ist nicht bestätigt. Die Höhe des Gabelsattels (4400 m) und alle Neigungen außer „steil“ sind geschätzt, die SAC-Seite nennt keine Winkel. Die Hütte liegt nach refuges.info bei 46.10278 / 7.81769 (Luftbild). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true. Der erste Skiaufstieg am 18. Juni 1917 durch Arnold Lunn und Josef Knubel ging über den Hohberggletscher, also über die Nordflanke, und sie ist heute der Normalweg. Das Jahr der ersten Begehung bleibt offen.",
    "gesucht": [
     "Dom Festigrat Normalweg Nordflanke Domhütte Erstbesteigung 1858 Davies Route Beschreibung Festijoch",
     "refuges.info Domhütte 2940 Randa refuge gardé coordonnées Mischabeljoch Biwak Täschhütte Kinhütte",
     "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/dom-7758/alpinism/from-the-domhuette-via-the-nord-flank-650",
-    "Abruf https://en.wikipedia.org/wiki/Dom_(mountain)"
+    "Abruf https://en.wikipedia.org/wiki/Dom_(mountain)",
+    "Dom Mischabel Erstbesteigung 1858 Davies Route Festigrat Nordflanke Normalweg erste Begehung Nordflanke",
+    "Dom Nordflanke Hohberggletscher erste Besteigung Normalweg Geschichte Domhütte Aufstieg früher Festigrat 1890 Route Nordflanke erstmals",
+    "Dom Mischabel 1858 Davies descent Hohberg glacier north side first ascent normal route history Alpine Journal"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_DOM_FESTIGRAT",
