@@ -1309,7 +1309,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 278.1 Zion Canyon (2 Ziele, 3 Einträge)
 
-- [ ] Angels Landing (1765 m), 2, `recherche/massiv_226/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_ANGELS_LANDING.json`
+- [x] Angels Landing (1765 m), 2, `recherche/massiv_226/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_ANGELS_LANDING.json`
 - [ ] Great White Throne (2063 m), 1, `recherche/massiv_226/OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_GREAT_WHITE_THRONE.json`
 
 ### Stück 235.1 Wind River Range, Wolf’s Head (4 Ziele, 9 Einträge)

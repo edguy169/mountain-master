@@ -1,0 +1,2195 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_ANGELS_LANDING",
+ "name": "Angels Landing",
+ "hoehe": 1765,
+ "lat": 37.26931,
+ "lon": -112.94799,
+ "gestein": [
+  "Sandstein"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Great White Throne",
+   "lat": 37.26109,
+   "lon": -112.94105,
+   "z": 2063,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "scharte",
+   "name": "Scout Lookout",
+   "lat": 37.27481,
+   "lon": -112.9507,
+   "z": 1630,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/angels-landing/150599"
+  },
+  {
+   "art": "lager",
+   "name": "Grotto-Haltestelle",
+   "lat": 37.2596,
+   "lon": -112.9511,
+   "z": 1310,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/angels-landing/150599"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ANGELS_LANDING_LOWE_ROUTE_NORTH_FACE",
+   "name": "Lowe Route (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jeff Lowe",
+    "Cactus Bryan"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.8 A2",
+   "grad_uiaa": "7",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 37.2712,
+     "lon": -112.9472,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Riss",
+     "lat": 37.2707,
+     "lon": -112.9474,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umgekehrte Treppe",
+     "lat": 37.2703,
+     "lon": -112.9476,
+     "z": 1590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 37.2698,
+     "lon": -112.9478,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 1350,
+     "bis_z": 1480,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717874/lowe-route"
+    },
+    {
+     "name": "Techno-Seillängen durch die Wandmitte",
+     "von_z": 1480,
+     "bis_z": 1590,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717874/lowe-route"
+    },
+    {
+     "name": "Bolzenleiter und Schlüsselstelle",
+     "von_z": 1590,
+     "bis_z": 1690,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717874/lowe-route"
+    },
+    {
+     "name": "Letzte Seillängen zum Gipfel",
+     "von_z": 1690,
+     "bis_z": 1765,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717874/lowe-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717874/lowe-route",
+    "https://www.summitpost.org/angels-landing/150599",
+    "https://alpinist.com/?p=57709"
+   ],
+   "gesucht": [
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line",
+    "Seite geöffnet https://www.mountainproject.com/route/105717874/lowe-route (Lowe Route)",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "Seite geöffnet https://alpinist.com/?p=57709 (Lowe frei, Ball and Chain)"
+   ],
+   "offen": "Belegt: 1970, durch die Mitte der Nordwand, etwa 365 m, 12 Seillängen, V 5.8 A2; im Dezember 2004 frei durch Mike Anderson. Lage und Höhen der Zwischenpunkte sind geschätzt. Ein Alpinist-Text nennt fürs Freiklettern 15 Seillängen mit Variante."
+  },
+  {
+   "id": "ROUTE_ANGELS_LANDING_PRODIGAL_SUN",
+   "name": "Prodigal Sun",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ron Olevsky"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.8 C2",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem markanten Dach",
+     "lat": 37.26985,
+     "lon": -112.9467,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bequemer Absatz",
+     "lat": 37.26975,
+     "lon": -112.9469,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachbogen",
+     "lat": 37.2696,
+     "lon": -112.9472,
+     "z": 1620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandiges Band",
+     "lat": 37.26945,
+     "lon": -112.9475,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste drei Seillängen an Bohrhaken und Rissen",
+     "von_z": 1430,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717709/prodigal-sun"
+    },
+    {
+     "name": "Pendeln durch die Runzeln und Riss durchs Dach",
+     "von_z": 1500,
+     "bis_z": 1620,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717709/prodigal-sun"
+    },
+    {
+     "name": "Verschneidungen mit Pendelquergang",
+     "von_z": 1620,
+     "bis_z": 1690,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717709/prodigal-sun"
+    },
+    {
+     "name": "Kamin, lose Rinne und Grat",
+     "von_z": 1690,
+     "bis_z": 1765,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717709/prodigal-sun"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717709/prodigal-sun",
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Seite geöffnet https://www.mountainproject.com/route/105717709/prodigal-sun (Prodigal Sun)",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001"
+   ],
+   "offen": "Belegt: 1981, Nordostwand, etwa 270 m, 9 Seillängen, reines Techno ohne Hammer; Grade V (Mountain Project) bzw. IV 5.8 C2. Der Ausstieg endet bei Bäumen, der letzte Weg zum höchsten Punkt ist geschätzt. Lage und Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_NORTHEAST_BUTTRESS",
+   "name": "Nordostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Randy Aton",
+    "Mark Austin",
+    "Phil Haney"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.11a",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 37.2704,
+     "lon": -112.946,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flake-Riss",
+     "lat": 37.2701,
+     "lon": -112.9462,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Dach und großes Band",
+     "lat": 37.2699,
+     "lon": -112.9467,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sandiges Band",
+     "lat": 37.2696,
+     "lon": -112.9472,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flake, breiter Riss und sandiger Fingerriss",
+     "von_z": 1340,
+     "bis_z": 1430,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717937/northeast-buttress"
+    },
+    {
+     "name": "Lose Buschrinne und Schlüsselverschneidung",
+     "von_z": 1430,
+     "bis_z": 1560,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717937/northeast-buttress"
+    },
+    {
+     "name": "Verschneidung und Riss",
+     "von_z": 1560,
+     "bis_z": 1690,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717937/northeast-buttress"
+    },
+    {
+     "name": "Buschige Rinne zum Gipfel",
+     "von_z": 1690,
+     "bis_z": 1765,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105717937/northeast-buttress"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105717937/northeast-buttress",
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Seite geöffnet https://www.mountainproject.com/route/105717937/northeast-buttress (Northeast Buttress)",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "Seite geöffnet https://www.mountainproject.com/area/105717000 (Routenliste)"
+   ],
+   "offen": "Belegt: 1981, 8 Seillängen, etwa 300 m, IV 5.11a, weite Sicherungsabstände und loser Fels. Die 5.11a-Stelle soll eine spätere Variante sein. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_APOLLYON",
+   "name": "Apollyon (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2018,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Dakota Walz",
+    "Collin Turbet"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.10+",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 37.2674,
+     "lon": -112.9478,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Faustriss",
+     "lat": 37.2679,
+     "lon": -112.948,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der fünften Seillänge",
+     "lat": 37.2683,
+     "lon": -112.94805,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abenteuerseillängen",
+     "lat": 37.2688,
+     "lon": -112.948,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ecke oder Faustriss",
+     "von_z": 1360,
+     "bis_z": 1440,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/zion-wall-routes-free-ascents-and-virgin-peaks/"
+    },
+    {
+     "name": "Risse bis zur fünften Seillänge",
+     "von_z": 1440,
+     "bis_z": 1550,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/zion-wall-routes-free-ascents-and-virgin-peaks/"
+    },
+    {
+     "name": "Wilde obere Seillängen",
+     "von_z": 1550,
+     "bis_z": 1680,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/zion-wall-routes-free-ascents-and-virgin-peaks/"
+    },
+    {
+     "name": "Ausstieg an der Kette des Wanderwegs",
+     "von_z": 1680,
+     "bis_z": 1765,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/zion-wall-routes-free-ascents-and-virgin-peaks/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/zion-wall-routes-free-ascents-and-virgin-peaks/",
+    "https://www.mountainproject.com/area/105717000"
+   ],
+   "gesucht": [
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/zion-wall-routes-free-ascents-and-virgin-peaks/ (Zion 2018)",
+    "Seite geöffnet https://www.mountainproject.com/area/105717000 (Routenliste)",
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe"
+   ],
+   "offen": "Belegt: 2018, etwa 400 m, IV 5.10+, fünf Risslängen und fünf weitere bis zur Kette des Wanderwegs. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_SOUTHWEST_BUTTRESS",
+   "name": "Südwestpfeiler (auch South Buttress)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter dem Todesblock",
+     "lat": 37.2666,
+     "lon": -112.9488,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter dem Offwidth",
+     "lat": 37.26668,
+     "lon": -112.94878,
+     "z": 1388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Offwidths",
+     "lat": 37.26676,
+     "lon": -112.94875,
+     "z": 1425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Südwestpfeilers",
+     "lat": 37.26684,
+     "lon": -112.94872,
+     "z": 1455,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Quergang unter dem Block und Riss",
+     "von_z": 1370,
+     "bis_z": 1388,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southwest-buttress-5-10-3-pitches/911725"
+    },
+    {
+     "name": "Breiter sandiger Riss",
+     "von_z": 1388,
+     "bis_z": 1425,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southwest-buttress-5-10-3-pitches/911725"
+    },
+    {
+     "name": "Breiter Riss und Dach",
+     "von_z": 1425,
+     "bis_z": 1455,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southwest-buttress-5-10-3-pitches/911725"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/southwest-buttress-5-10-3-pitches/911725",
+    "https://www.mountainproject.com/route/106370801/south-buttress"
+   ],
+   "gesucht": [
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Seite geöffnet https://summitpost.org/southwest-buttress-5-10-3-pitches/911725 (Southwest Buttress)",
+    "Seite geöffnet https://www.mountainproject.com/route/106370801/south-buttress (South Buttress)"
+   ],
+   "offen": "Belegt: drei Seillängen, etwa 90 m, bis 5.10+, auf einem eigenen Pfeiler im Süden, endet weit unter dem Gipfel. Erstbegeher und Jahr unbekannt. Mountain Project nennt dieselbe Linie South Buttress. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_CIVIL_DISOBEDIENCE",
+   "name": "Civil Disobedience (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Nathan Brown"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9 A3",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts der Lowe Route",
+     "lat": 37.27125,
+     "lon": -112.947,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss rechts der Lowe Route",
+     "lat": 37.2707,
+     "lon": -112.94718,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Dach",
+     "lat": 37.27015,
+     "lon": -112.94748,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Riss",
+     "von_z": 1350,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/nathan-brown-adds-civil-disobedience-angels-landing-zion-canyon.html"
+    },
+    {
+     "name": "Dünne Nagelrisse bis zum Dach",
+     "von_z": 1500,
+     "bis_z": 1640,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/nathan-brown-adds-civil-disobedience-angels-landing-zion-canyon.html"
+    },
+    {
+     "name": "Neuland über dem Dach",
+     "von_z": 1640,
+     "bis_z": 1765,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/nathan-brown-adds-civil-disobedience-angels-landing-zion-canyon.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/nathan-brown-adds-civil-disobedience-angels-landing-zion-canyon.html"
+   ],
+   "gesucht": [
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Seite geöffnet https://www.planetmountain.com/en/news/climbing/nathan-brown-adds-civil-disobedience-angels-landing-zion-canyon.html (Civil Disobedience)",
+    "Seite geöffnet https://www.mountainproject.com/area/105717000 (Routenliste)",
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line"
+   ],
+   "offen": "Belegt: Juni 2024, direkt rechts der Lowe Route, V 5.9 A3, 10 Seillängen. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_ANGEL_HAIR",
+   "name": "Angel Hair",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Dean Tschappat",
+    "James Dunn"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9 A3",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordwand",
+     "lat": 37.271,
+     "lon": -112.9478,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.27058,
+     "lon": -112.94798,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.27004,
+     "lon": -112.94807,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1350,
+     "bis_z": 1490,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1490,
+     "bis_z": 1640,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1640,
+     "bis_z": 1765,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr, Erstbegeher und Grad. Die Lage in der Nordwand folgt aus Lucifer's Ladder (nächster Riss links); Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_LUCIFERS_LADDER",
+   "name": "Lucifer's Ladder",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1998,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Klaus Shock",
+    "Geoff Trump"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, A3+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordwand",
+     "lat": 37.27094,
+     "lon": -112.948,
+     "z": 1355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.27054,
+     "lon": -112.94818,
+     "z": 1495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.27002,
+     "lon": -112.94821,
+     "z": 1645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1355,
+     "bis_z": 1495,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106645813/lucifers-ladder"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1495,
+     "bis_z": 1645,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106645813/lucifers-ladder"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1645,
+     "bis_z": 1765,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106645813/lucifers-ladder"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/106645813/lucifers-ladder"
+   ],
+   "gesucht": [
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Seite geöffnet https://www.mountainproject.com/route/106645813/lucifers-ladder (Lucifer Ladder)",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line"
+   ],
+   "offen": "Belegt: 1998, nächster Riss links von Angel Hair gerade zum Ausstieg, 8 Seillängen, VI A3+. Verlauf im Einzelnen geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_ARCHANGEL",
+   "name": "Archangel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ron Olevsky"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.8 A3",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordwand",
+     "lat": 37.27136,
+     "lon": -112.9466,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.27082,
+     "lon": -112.94678,
+     "z": 1490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.27016,
+     "lon": -112.94723,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1350,
+     "bis_z": 1490,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1490,
+     "bis_z": 1640,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1640,
+     "bis_z": 1765,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr, Erstbegeher und Grad aus der SummitPost-Liste. Wandseite und Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_BALL_AND_CHAIN",
+   "name": "Ball and Chain",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Glenn Randall"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.10 A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordwand",
+     "lat": 37.27142,
+     "lon": -112.9464,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.27086,
+     "lon": -112.94658,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.27018,
+     "lon": -112.94709,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1360,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1500,
+     "bis_z": 1650,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1650,
+     "bis_z": 1765,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599",
+    "https://alpinist.com/?p=57709"
+   ],
+   "gesucht": [
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "Seite geöffnet https://alpinist.com/?p=57709 (Lowe frei, Ball and Chain)"
+   ],
+   "offen": "Belegt: 1978, Nordwand, etwa 270 m, VI 5.10 A4; 2003 bis auf eine Stelle frei durch Brian McCray. Die Linie in der Wand ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_DAYS_OF_NO_FUTURE",
+   "name": "Days of No Future",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "John Middendorf",
+    "Barry Ward"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.9 A3+",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Südwand",
+     "lat": 37.2674,
+     "lon": -112.9478,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.26795,
+     "lon": -112.94795,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.2686,
+     "lon": -112.948,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1360,
+     "bis_z": 1480,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1480,
+     "bis_z": 1640,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1640,
+     "bis_z": 1765,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr, Erstbegeher und Grad aus der SummitPost-Liste. Wandseite und Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_SOUTH_OF_HEAVEN",
+   "name": "South of Heaven",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Brian McCray",
+    "Kurt Arend",
+    "Ammon McNeely"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI",
+   "grad_uiaa": "8",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Südwand",
+     "lat": 37.2674,
+     "lon": -112.9484,
+     "z": 1365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.26795,
+     "lon": -112.94855,
+     "z": 1485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.2686,
+     "lon": -112.94836,
+     "z": 1645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1365,
+     "bis_z": 1485,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822406/south-of-heaven"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1485,
+     "bis_z": 1645,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822406/south-of-heaven"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1645,
+     "bis_z": 1765,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106822406/south-of-heaven"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/106822406/south-of-heaven"
+   ],
+   "gesucht": [
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Seite geöffnet https://www.mountainproject.com/route/106822406/south-of-heaven (South of Heaven)",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line"
+   ],
+   "offen": "Belegt sind Erstbegeher, VI, 6 Seillängen und die Lage etwa 60 m rechts von Days of No Future an einer großen Schuppe. Jahr unbekannt, Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_EMPTY_PAGES",
+   "name": "Empty Pages",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Dave Jones",
+    "Mark Pey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.8 A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordostwand",
+     "lat": 37.2703,
+     "lon": -112.946,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.27,
+     "lon": -112.9466,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.26965,
+     "lon": -112.9472,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1340,
+     "bis_z": 1480,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1480,
+     "bis_z": 1640,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1640,
+     "bis_z": 1765,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr, Erstbegeher und Grad aus der SummitPost-Liste. Wandseite und Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_SWISS_AMERICAN",
+   "name": "Swiss American Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Xaver Bongard",
+    "John Middendorf"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 5.9 A4",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordostwand",
+     "lat": 37.27,
+     "lon": -112.946,
+     "z": 1348,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.2697,
+     "lon": -112.9466,
+     "z": 1488,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.26947,
+     "lon": -112.9472,
+     "z": 1648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1348,
+     "bis_z": 1488,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1488,
+     "bis_z": 1648,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1648,
+     "bis_z": 1765,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599"
+   ],
+   "gesucht": [
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr, Erstbegeher und Grad aus der SummitPost-Liste. Wandseite und Verlauf geschätzt. Fehlt in der Spielliste. 2000 erstmals an einem Tag durch Burt Arend und Brian McCray (AAJ)."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_MOSTLY_AMERICAN",
+   "name": "Mostly American",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Brian Bird",
+    "Eric Draper",
+    "Nate Brown",
+    "John Sedon"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Nordostwand",
+     "lat": 37.2706,
+     "lon": -112.946,
+     "z": 1344,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.2703,
+     "lon": -112.9466,
+     "z": 1484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.26983,
+     "lon": -112.9472,
+     "z": 1644,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1344,
+     "bis_z": 1484,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106485080/mostly-american"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1484,
+     "bis_z": 1644,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106485080/mostly-american"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1644,
+     "bis_z": 1765,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106485080/mostly-american"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/106485080/mostly-american"
+   ],
+   "gesucht": [
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Seite geöffnet https://www.mountainproject.com/route/106485080/mostly-american (Mostly American)",
+    "Seite geöffnet https://www.mountainproject.com/area/105717000 (Routenliste)"
+   ],
+   "offen": "Belegt: Mai 2001, V, 10 Seillängen, etwa 365 m. Wandseite und Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_DANCIN_WITH_THE_DEVIL",
+   "name": "Dancin' With The Devil",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in der Südwand",
+     "lat": 37.2674,
+     "lon": -112.9473,
+     "z": 1366,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": 37.26795,
+     "lon": -112.94745,
+     "z": 1486,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 37.2686,
+     "lon": -112.9477,
+     "z": 1646,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1366,
+     "bis_z": 1486,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105717000"
+    },
+    {
+     "name": "Wandmitte",
+     "von_z": 1486,
+     "bis_z": 1646,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105717000"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1646,
+     "bis_z": 1765,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105717000"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105717000"
+   ],
+   "gesucht": [
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Seite geöffnet https://www.mountainproject.com/area/105717000 (Routenliste)"
+   ],
+   "offen": "Nur der Name ist belegt (Liste bei Mountain Project, 5.9). Jahr und Erstbegeher unbekannt, Verlauf geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Wanderweg mit Ketten)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grotto-Haltestelle",
+     "lat": 37.2596,
+     "lon": -112.9511,
+     "z": 1310,
+     "genau": "belegt"
+    },
+    {
+     "name": "Walter's Wiggles",
+     "lat": 37.2742,
+     "lon": -112.9523,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scout Lookout",
+     "lat": 37.27481,
+     "lon": -112.9507,
+     "z": 1630,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestrippe",
+     "lat": 37.272,
+     "lon": -112.9492,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgebauter Weg und Serpentinen",
+     "von_z": 1310,
+     "bis_z": 1540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Spitzkehren zum Scout Lookout",
+     "von_z": 1540,
+     "bis_z": 1630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausgesetzte Rippe an Ketten",
+     "von_z": 1630,
+     "bis_z": 1680,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 1680,
+     "bis_z": 1765,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599",
+    "https://wikiwand.com/en/Angels_Landing"
+   ],
+   "gesucht": [
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line"
+   ],
+   "offen": "Belegt: 4 km Wanderweg, 1926 in den Fels gebaut, zuletzt Klasse 3 an Ketten über die Nordwestrippe. Kein Erstbesteiger überliefert. Der kurze Riss Gabriel (18 m) am Weg ist als eigener Kletterweg nicht aufgenommen, weil er nicht auf den Berg führt."
+  },
+  {
+   "id": "MM_NEU_ANGELS_LANDING_ABSTIEG",
+   "name": "Üblicher Abstieg (Wanderweg zurück)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Grotto-Haltestelle",
+     "lat": 37.2596,
+     "lon": -112.9511,
+     "z": 1310,
+     "genau": "belegt"
+    },
+    {
+     "name": "Walter's Wiggles",
+     "lat": 37.2742,
+     "lon": -112.9523,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scout Lookout",
+     "lat": 37.27481,
+     "lon": -112.9507,
+     "z": 1630,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordwestrippe",
+     "lat": 37.272,
+     "lon": -112.9492,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Angels Landing",
+     "lat": 37.26931,
+     "lon": -112.94799,
+     "z": 1765,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgebauter Weg und Serpentinen",
+     "von_z": 1310,
+     "bis_z": 1540,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Spitzkehren zum Scout Lookout",
+     "von_z": 1540,
+     "bis_z": 1630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Ausgesetzte Rippe an Ketten",
+     "von_z": 1630,
+     "bis_z": 1680,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 1680,
+     "bis_z": 1765,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/angels-landing/150599"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/angels-landing/150599",
+    "https://wikiwand.com/en/Angels_Landing"
+   ],
+   "gesucht": [
+    "Angels Landing Zion rock climbing routes Prodigal Sun first ascent Northeast Buttress Lowe",
+    "Seite geöffnet https://www.summitpost.org/angels-landing/150599 (Angels Landing)",
+    "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
+    "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line",
+    "Angels Landing \"Ball and Chain\" Glenn Randall 1978 OR \"Archangel\" Olevsky 1978 OR \"Angel Hair\" Tschappat Dunn 1974 route line"
+   ],
+   "offen": "Belegt: die Kletterer steigen oben auf den Wanderweg aus und gehen ihn zurück.",
+   "gleich_wie": "MM_NEU_ANGELS_LANDING_LEICHTESTER_WEG"
+  }
+ ]
+}
