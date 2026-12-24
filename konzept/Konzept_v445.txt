@@ -1,4 +1,4 @@
-Mountain Master Konzept v444
+Mountain Master Konzept v445
 Dec 15, 2026 · @Pascal
 
 Mountain Master ist ein textbasiertes Bergsteiger-Karrierespiel mit echten Bergen. Es startet 1963, und
@@ -6,7 +6,7 @@ ab dann schreiben du und die anderen Kletterer die Geschichte neu.
 
 Die Kapitel 1 bis 4 enthalten, was aus dem alten Stand unkritisch übernommen wurde und was seitdem
 entschieden ist. Nummern mit § zeigen die Fundstelle im alten Regelwerk (Living Bible), Nummern mit P
-eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P333. Bei der Ansicht (P24) steht
+eine Entscheidung zu diesem Konzept. Entschieden sind bisher P1 bis P334. Bei der Ansicht (P24) steht
 der Berg in 3D (P106, P303), die übrigen Seiten sind gezeichnet (P304). Was aus dem alten Regelwerk
 schon übernommen ist, steht in Kapitel 5, Lücken in Kapitel 6, Oberfläche und Arbeitsregeln in Kapitel 7.
 
@@ -651,7 +651,8 @@ Hochträger (P163).
     •     In Nepal sind zwei von drei Kletterern Sherpas, das ist geschätzt. 90 % von ihnen wohnen im
           Khumbu, der Rest in Kathmandu. Alle anderen Nepalesen gehören zu anderen Gruppen, für sie
           gilt die Zeile Nepal, Indien.
-    •     In Indien ist jeder Sherpa, der in Darjeeling wohnt.
+    •     In Indien wohnen die Sherpas in Darjeeling. Dort ist gut die Hälfte der Kletterer Sherpa, die
+          anderen sind Nepalesen und Inder (P310).
     •     Niedriges Talent gibt es bei ihnen nicht, und sie starten mit mehr Punkten als andere. Das steht
           bei den Startpunkten.
     •     Vorlieben wie bei allen in Nepal. In der Probe mögen 68 % große Höhe, 34 % Belagerung und 3
@@ -19911,6 +19912,16 @@ malen, umplanen, erkunden, Lager bauen und einen anderen Berg im Gebiet angehen.
    •    Vorlagen (Startwerte). Amateur 4, guter Amateur 5, sehr gut 6, im Land vorn 7, Elite 8. Die
         Fähigkeiten des Schwerpunkts stehen auf dieser Stufe, alle anderen 2 darunter, mindestens 1.
         Talent und Charakter werden gewürfelt wie bei jedem neuen Kletterer.
+   •    Gewürfeltes Team (P334). Ein Klick gibt ein Team, das zur gewählten Route passt. Genommen
+        wird die niedrigste Stufe, auf der sich die Leute dort noch wohlfühlen (P170), höchstens im Land
+        vorn. Reicht das nicht, ist einer im Team Elite, mehr nie. Der Schwerpunkt passt zur Route, also
+        Fels an der Nose und Höhe am Everest. Die Figur des Spielers wird nicht angepasst und auch
+        nicht mitgezählt. Wer etwas Bestimmtes will, stellt die Stufe um oder erstellt seine Leute selbst.
+        Bis das Entscheiden am Berg gebaut ist, richtet sich die Stufe nach der schwersten Stelle der
+        Route.
+   •    Alter und Vorlieben (P334, Startwerte). Leute aus Vorlagen und gewürfelten Teams sind 20 bis
+        40, Elite mindestens 25. Was jemand mag und nie macht, wird im Prototyp nur gewürfelt. Ein
+        Allrounder aus der Vorlage steht überall 1 unter seiner Stufe.
    •    Die Tour endet, wenn alle wieder am Ausgangspunkt oder tot sind. Dann kommt der Bericht
         über die ganze Tour, und man kann neu wählen.
    •    Andere Teams (P328). Hobbygruppen sind dabei wie im ganzen Spiel, so viele, wie der Andrang
@@ -19920,20 +19931,16 @@ malen, umplanen, erkunden, Lager bauen und einen anderen Berg im Gebiet angehen.
         selbst nach denselben Regeln. Große Expeditionen aus der echten Geschichte des Jahres gibt es
         im Prototyp nur so, als selbst angelegtes Team.
 
-Probe für neue Routen (P136). An fertigen Bergen, deren echte Routen alle eingebaut sind, sucht das
+                                                                                                   356 / 375
+Probe für neue Routen (P136). An fertigen Bergen, deren echte Routen alle eingebaut sind, sucht das
 Spiel weitere Linien, die nicht in unseren Daten stehen. Das brauchen die anderen Kletterer und faule
 Spieler. Angefangen wird am El Capitan und am Half Dome, danach kommen Eiger, Mönch und Jungfrau.
 
-   •    Neu ist eine Linie ab 30 % neuen Feldern, wie im Spiel.
-   •    Realistisch ist sie, wenn sie einer logischen Form folgt (Grat, Rinne, Pfeiler, Risssystem),
-        Biwakplätze hat, wo man welche braucht, nicht leichter ist als die leichteste echte Route und
-        nicht ohne Grund unter Seracs oder durch Steinschlag führt.
-
-
-
-
-                                                                                                   356 / 375
-   •   Der beste Beweis ist, wenn das Spiel dabei echte Routen findet, die es gibt, die wir aber nie
+   •   Neu ist eine Linie ab 30 % neuen Feldern, wie im Spiel.
+   •   Realistisch ist sie, wenn sie einer logischen Form folgt (Grat, Rinne, Pfeiler, Risssystem),
+       Biwakplätze hat, wo man welche braucht, nicht leichter ist als die leichteste echte Route und
+       nicht ohne Grund unter Seracs oder durch Steinschlag führt.
+   •   Der beste Beweis ist, wenn das Spiel dabei echte Routen findet, die es gibt, die wir aber nie
        eingetragen haben. Am El Capitan sind das rund 85.
    •   Verschiedene Kletterer müssen verschiedene Linien finden, je nach Können, Wissen und
        Charakter.
@@ -19976,69 +19983,67 @@ Schwierigkeit an der falschen Stelle.
        Routen je Wand, höchstens zehn. Ob das reicht, zeigt die Blindprobe. Liegt die Schätzung meist
        höchstens einen Punkt neben den echten Routen, reichen die wichtigen. Sonst wird zuerst die
        Schätzung für alle Karten besser gemacht.
-   •   Zweiter Test am El Capitan. Dort sind 25 echte Routen eingebaut, es gibt aber rund 110. Nach
-       der Blindprobe am Eiger sucht das Spiel dort selbst Linien und speichert sie, danach werden die
-       fehlenden großen Routen recherchiert, verglichen und eingebaut.
 
 
+                                                                                                 357 / 375
+      •   Zweiter Test am El Capitan. Dort sind 25 echte Routen eingebaut, es gibt aber rund 110. Nach
+          der Blindprobe am Eiger sucht das Spiel dort selbst Linien und speichert sie, danach werden die
+          fehlenden großen Routen recherchiert, verglichen und eingebaut.
 
 
-                                                                                                  357 / 375
-5. Übernahme aus dem alten Regelwerk
+5. Übernahme aus dem alten Regelwerk
 Am Ende stehen alle Regeln und Pläne in diesem Konzept (P19). Das alte Regelwerk hat 22 Teile, die der
 Reihe nach durchgegangen werden. Gutes kommt hier rein, Weggelassenes steht mit Grund in der
 zweiten Tabelle.
 
 Stand der Übernahme
- Teil                Thema                                                 Stand
+ Teil                  Thema                                                  Stand
 
- 1                   Spielidee und Grundsätze                              Fertig
+ 1                     Spielidee und Grundsätze                               Fertig
 
- 2                   Zeit                                                  Fertig
+ 2                     Zeit                                                   Fertig
 
- 3                   Fähigkeiten, Talent, Eigenschaften                    Fertig
+ 3                     Fähigkeiten, Talent, Eigenschaften                     Fertig
 
- 4                   Kraft, Höhe, Verletzungen, Alter                      Fertig
+ 4                     Kraft, Höhe, Verletzungen, Alter                       Fertig
 
- 5                   Wetter, Verhältnisse, Gefahren                        Fertig
+ 5                     Wetter, Verhältnisse, Gefahren                         Fertig
 
- 6                   Berge, Routen, Abschnitte                             Fertig
+ 6                     Berge, Routen, Abschnitte                              Fertig
 
- 7                   Schwierigkeit                                         Fertig
+ 7                     Schwierigkeit                                          Fertig
 
- 8                   Expedition, Stil und Taktik                           Fertig
+ 8                     Expedition, Stil und Taktik                            Fertig
 
- 9                   Team, Rollen, Träger                                  Fertig
+ 9                     Team, Rollen, Träger                                   Fertig
 
- 10                  Ausrüstung und Last                                   Fertig
+ 10                    Ausrüstung und Last                                    Fertig
 
- 11                  Lager, Hütten, Depots                                 Fertig
+ 11                    Lager, Hütten, Depots                                  Fertig
 
- 12                  Überschreitungen                                      Fertig
+ 12                    Überschreitungen                                       Fertig
 
- 13                  Ereignisse                                            Fertig
+ 13                    Ereignisse                                             Fertig
 
- 14                  Rettung                                               Fertig
+ 14                    Rettung                                                Fertig
 
- 15                  Vorlagen und freies Spiel                             Fertig
+ 15                    Vorlagen und freies Spiel                              Fertig
 
- 16                  Oberfläche                                            Fertig
+ 16                    Oberfläche                                             Fertig
 
- 17                  Start 1963 und Geschichte                             Fertig
+ 17                    Start 1963 und Geschichte                              Fertig
 
- 18                  Karriere, rund 60 % des ganzen Regelwerks             Fertig
+ 18                    Karriere, rund 60 % des ganzen Regelwerks              Fertig
 
- 19                  Recherche und Quellen                                 Fertig
+ 19                    Recherche und Quellen                                  Fertig
 
- 20 bis 22           Arbeitsregeln fürs Programmieren und Testen           Fertig
+ 20 bis 22             Arbeitsregeln fürs Programmieren und Testen            Fertig
 
- Eigene Dateien      Routenbau, Schwierigkeit von Abschnitten,             Fertig
-                     gemeinsame Lager
-
-
+ Eigene Dateien        Routenbau, Schwierigkeit von Abschnitten,              Fertig
+                       gemeinsame Lager
 
 
-                                                                                                358 / 375
+                                                                                                   358 / 375
 Bewusst weggelassen
  Alte Regel                                        Warum nicht                    Stattdessen
 
