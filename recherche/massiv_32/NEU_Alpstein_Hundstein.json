@@ -49,7 +49,7 @@
    "frei_bis_1962": true,
    "grad_original": "T5",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "flanke",
@@ -70,10 +70,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schulter unter dem Gipfelaufbau",
-     "lat": 47.2535,
-     "lon": 9.404,
-     "z": 1980,
+     "name": "Kamin",
+     "lat": 47.2525,
+     "lon": 9.403,
+     "z": 1950,
      "genau": "geschätzt"
     },
     {
@@ -97,16 +97,16 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+     "quelle": "https://blog.komoot.de/highlight/2654067"
     },
     {
-     "name": "Unter den Widderalpstöcken",
+     "name": "Weiss blau markierter Alpinweg bis zum Kamin, etwa vier Stellen mit leichtem Kraxeln (T4)",
      "von_z": 1551,
-     "bis_z": 1980,
+     "bis_z": 1950,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 35,
      "griffe": 2,
@@ -115,36 +115,52 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+     "quelle": "https://blog.komoot.de/highlight/2654067"
     },
     {
-     "name": "Gipfelstufe",
-     "von_z": 1980,
-     "bis_z": 2157,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "name": "Kamin (II), die schwerste Stelle",
+     "von_z": 1950,
+     "bis_z": 1975,
+     "baustein": "Kamin",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 60,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.hikr.org/tour/post95948.html"
+     "quelle": "https://www.komoot.com/highlight/2654044"
+    },
+    {
+     "name": "Steiles Schlussstück (T5) zum Gipfel",
+     "von_z": 1975,
+     "bis_z": 2157,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://blog.komoot.de/highlight/2654067"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://blog.komoot.de/highlight/2654067",
+    "https://www.komoot.com/highlight/2654044",
     "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)",
     "https://www.hikr.org/tour/post95948.html"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Bergweg Bollenwees Hundsteinhütte Widderalpstöcke Gipfel T5 Beschreibung"
    ],
-   "offen": "Markiert, aber anspruchsvoll."
+   "offen": "Markiert, aber anspruchsvoll. Höhe des Kamins geschätzt."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_ABSTIEG",
@@ -158,7 +174,7 @@
    "frei_bis_1962": true,
    "grad_original": "T5",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "flanke",
@@ -179,10 +195,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Schulter unter dem Gipfelaufbau",
-     "lat": 47.2535,
-     "lon": 9.404,
-     "z": 1980,
+     "name": "Kamin",
+     "lat": 47.2525,
+     "lon": 9.403,
+     "z": 1950,
      "genau": "geschätzt"
     },
     {
@@ -206,16 +222,16 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+     "quelle": "https://blog.komoot.de/highlight/2654067"
     },
     {
-     "name": "Unter den Widderalpstöcken",
+     "name": "Weiss blau markierter Alpinweg bis zum Kamin, etwa vier Stellen mit leichtem Kraxeln (T4)",
      "von_z": 1551,
-     "bis_z": 1980,
+     "bis_z": 1950,
      "baustein": "Weg und Geröll",
-     "fels": 1,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 35,
      "griffe": 2,
@@ -224,23 +240,39 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+     "quelle": "https://blog.komoot.de/highlight/2654067"
     },
     {
-     "name": "Gipfelstufe",
-     "von_z": 1980,
-     "bis_z": 2157,
-     "baustein": "Leichter Fels",
-     "fels": 2,
+     "name": "Kamin (II), die schwerste Stelle",
+     "von_z": 1950,
+     "bis_z": 1975,
+     "baustein": "Kamin",
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 60,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.hikr.org/tour/post95948.html"
+     "quelle": "https://www.komoot.com/highlight/2654044"
+    },
+    {
+     "name": "Steiles Schlussstück (T5) zum Gipfel",
+     "von_z": 1975,
+     "bis_z": 2157,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://blog.komoot.de/highlight/2654067"
     }
    ],
    "stufe": "A",
@@ -334,14 +366,13 @@
    "quellen": [
     "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)",
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227",
-    "https://www.bergrausch.ch/hundstein"
+    "https://www.bergrausch.ch/hundstein",
+    "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Alpstein Südwand Klettern 1937 Seillängen Bericht Verschneidung"
    ],
-   "offen": "8. August 1937. Sieben Seillängen, 220 m. Frei ist die 4b, schwerste Stelle heute 5c."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. 8. August 1937. Sieben Seillängen, 220 m."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_SUEDVERSCHNEIDUNG",
@@ -420,14 +451,13 @@
    "stufe": "A",
    "quellen": [
     "https://saentis-guides.ch/touren/hundstein-suedverschneidung/",
-    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227"
+    "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227",
+    "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Südverschneidung 5c+ Seillängen Topo Tourenbericht Alpstein"
    ],
-   "offen": "Acht bis neun Seillängen."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. Acht bis neun Seillängen."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_DIREKTE_SUEDWAND",
@@ -509,11 +539,9 @@
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Direkte Südwand 6a+ VI A0 Kletterbericht"
    ],
-   "offen": "Erste drei Seillängen wie die Südverschneidung."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. Erste drei Seillängen wie die Südverschneidung."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_SUEDOSTKANTE",
@@ -592,14 +620,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227",
-    "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+    "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)",
+    "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Südostkante Kletterei 170 m vier Seillängen Alpstein"
    ],
-   "offen": "170 m, vier Seillängen."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. 170 m, vier Seillängen."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_SUEDWESTKANTE",
@@ -764,14 +791,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227",
-    "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+    "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)",
+    "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Alte Bäuche Kletterroute Alpstein A1"
    ],
-   "offen": "Technische Kletterei durch die Wandbäuche. Verlauf geschätzt."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. Technische Kletterei durch die Wandbäuche, 5b A1."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_DIREKTE_BAEUCHE",
@@ -936,14 +962,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227",
-    "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)"
+    "https://de.wikipedia.org/wiki/Hundstein_(Alpstein)",
+    "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Hundstein Donnerkeil 6b+ Kletterroute Alpstein Bericht"
    ],
-   "offen": "260 m, sieben Seillängen. Verlauf geschätzt."
+   "offen": "Keine gelesene Quelle nennt den Verlauf je Seillänge. 260 m, sieben Seillängen."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_ALPSTEINMARATHON",
@@ -978,6 +1003,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Ende der schweren Kletterei",
+     "lat": 47.2523,
+     "lon": 9.4019,
+     "z": 2057,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Hundstein",
      "lat": 47.2525,
      "lon": 9.40194,
@@ -987,49 +1019,65 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandgürtel",
+     "name": "Einstieg bei der Fählenalp, unterer Wandgürtel",
      "von_z": 1500,
      "bis_z": 1900,
-     "baustein": "Platte",
+     "baustein": "Steile Wand",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "haken": 1,
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227"
+     "quelle": "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
     },
     {
-     "name": "Obere Südwand",
+     "name": "Obere Südwand bis zum Ende der 21. Seillänge, kein Ausweg auf den Wanderweg",
      "von_z": 1900,
-     "bis_z": 2157,
+     "bis_z": 2057,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
-     "fest": "fest",
+     "haken": 1,
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227"
+     "quelle": "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
+    },
+    {
+     "name": "Rund 100 m im II. Grad zum Gipfel, ein Bohrhakenstand etwa in der Mitte",
+     "von_z": 2057,
+     "bis_z": 2157,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes",
+     "laenge_m": 100
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.thecrag.com/de/klettern/switzerland/alpen/appenzeller-alpen/area/689119227",
-    "https://www.outdooractive.com/de/route/alpinklettern/schwende-ruete/alpsteinmarathon/2807194/"
+    "https://www.outdooractive.com/de/route/alpinklettern/schwende-ruete/alpsteinmarathon/2807194/",
+    "https://www.thecrag.com/fr/grimper/switzerland/alpen/appenzeller-alpen/area/689119227/nodes"
    ],
    "gesucht": [
-    "Hundstein Alpstein Klettern Südwand Westgrat Routen Erstbegehung Fählensee",
-    "Kreuzberge Alpstein Kletterrouten Erstbegehung Westkante Südwand achter Kreuzberg erster Kreuzberg",
-    "Altmann Alpstein Klettern Westgrat Südwand Ostgrat Schaffhauserkamin Erstbegehung SAC"
+    "Alpsteinmarathon Hundstein 22 Seillängen 930 m Kletterroute Bericht"
    ],
-   "offen": "930 m, 22 Seillängen, längste Kletterroute im Alpstein."
+   "offen": "Keine gelesene Quelle nennt den Verlauf der unteren Seillängen. 930 m, 22 Seillängen, 9 bis 10 Stunden Kletterzeit."
   },
   {
    "id": "MM_NEU_HUNDSTEIN_SAISONSCHLUSS",
