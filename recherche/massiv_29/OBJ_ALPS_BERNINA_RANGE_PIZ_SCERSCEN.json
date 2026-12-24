@@ -1,0 +1,1177 @@
+{
+ "ziel": "OBJ_ALPS_BERNINA_RANGE_PIZ_SCERSCEN",
+ "name": "Piz Scerscen",
+ "hoehe": 3971,
+ "lat": 46.37825,
+ "lon": 9.90058,
+ "gestein": [
+  {
+   "was": "Nordseite Eis und Firn mit Hängegletscher, Südseite Felswände",
+   "gestein": "Gneis und Diorit",
+   "fest": "brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Chamanna da Tschierva",
+   "lat": 46.3958,
+   "lon": 9.8815,
+   "z": 2583,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Marinelli",
+   "lat": 46.3615,
+   "lon": 9.901,
+   "z": 2813,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_PIZ_SCERSCEN_LEICHTESTER_WEG",
+   "name": "Eisnase (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt mit Hans Grass und Caspar Capat",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "S, III, Eis bis 60 Grad",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piz Umur, Felsgrat",
+     "lat": 46.387,
+     "lon": 9.896,
+     "z": 3253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Eisnase",
+     "lat": 46.3815,
+     "lon": 9.8975,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Firnplateau",
+     "lat": 46.3798,
+     "lon": 9.899,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Geröll zum Felsgrat am Piz Umur",
+     "von_z": 2583,
+     "bis_z": 3253,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/5681"
+    },
+    {
+     "name": "Felsgrat bis III",
+     "von_z": 3253,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/5681"
+    },
+    {
+     "name": "Eisnase",
+     "von_z": 3600,
+     "bis_z": 3720,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Firnflanke zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3971,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Scerscen",
+    "https://www.summitpost.org/piz-scerscen/150739",
+    "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/5681"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "13. September 1877, SummitPost nennt den 22. September. Die Eisnase schwindet und ändert sich."
+  },
+  {
+   "id": "MM_NEU_PIZ_SCERSCEN_ABSTIEG",
+   "name": "Abstieg über die Eisnase",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt und Gefährten",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "S, Abseilen",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piz Umur, Felsgrat",
+     "lat": 46.387,
+     "lon": 9.896,
+     "z": 3253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Eisnase",
+     "lat": 46.3815,
+     "lon": 9.8975,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Firnplateau",
+     "lat": 46.3798,
+     "lon": 9.899,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Geröll zum Felsgrat am Piz Umur",
+     "von_z": 2583,
+     "bis_z": 3253,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/5681"
+    },
+    {
+     "name": "Felsgrat bis III",
+     "von_z": 3253,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/5681"
+    },
+    {
+     "name": "Eisnase",
+     "von_z": 3600,
+     "bis_z": 3720,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Firnflanke zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3971,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Scerscen",
+    "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/5681"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert. An der Eisnase wird an Eisuhren abgeseilt.",
+   "gleich_wie": "MM_NEU_PIZ_SCERSCEN_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_PIZ_SCERSCEN_SOUTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Südwestgrat von der Porta da Roseg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1887,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt mit Emile Rey und J. B. Aymonod",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "S, III bis IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porta da Roseg",
+     "lat": 46.37361,
+     "lon": 9.889,
+     "z": 3522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Mitte",
+     "lat": 46.376,
+     "lon": 9.895,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehaube",
+     "lat": 46.3772,
+     "lon": 9.8975,
+     "z": 3875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Porta da Roseg",
+     "von_z": 2813,
+     "bis_z": 3522,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+    },
+    {
+     "name": "Unterer Südwestgrat, Fels III bis IV",
+     "von_z": 3522,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Grat über die Schneehaube",
+     "von_z": 3750,
+     "bis_z": 3875,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 3875,
+     "bis_z": 3971,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Scerscen",
+    "https://www.summitpost.org/piz-scerscen/150739"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "22. September 1887 im Zuge der Überschreitung. Die Liste führt 1877 und nennt ihn Normalweg, der Normalweg ist die Eisnase. Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_PIZ_SCERSCEN_SCERSCEN_BERNINA_TRAVERSE",
+   "name": "Überschreitung Scerscen zum Bernina",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Güssfeldt mit Emile Rey und J. B. Aymonod",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "S, III bis IV",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porta da Roseg",
+     "lat": 46.37361,
+     "lon": 9.889,
+     "z": 3522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Mitte",
+     "lat": 46.376,
+     "lon": 9.895,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehaube",
+     "lat": 46.3772,
+     "lon": 9.8975,
+     "z": 3875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Porta da Roseg",
+     "von_z": 2813,
+     "bis_z": 3522,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+    },
+    {
+     "name": "Unterer Südwestgrat, Fels III bis IV",
+     "von_z": 3522,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Grat über die Schneehaube",
+     "von_z": 3750,
+     "bis_z": 3875,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 3875,
+     "bis_z": 3971,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Piz_Scerscen",
+    "https://www.summitpost.org/piz-scerscen/150739"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "22. September 1887. Gespeichert bis zum Scerscen, geht weiter über den Nordostgrat und die Scharte 3882 m zum Piz Bernina. Die Liste führt 1891.",
+   "gleich_wie": "ROUTE_PIZ_SCERSCEN_SOUTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "ROUTE_PIZ_SCERSCEN_VIA_NOPPA",
+   "name": "Via Noppa (Nordwestwand über den Chapütschin da Naiv)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rosa Morotti und Tito Arosio",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, A1",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Wand",
+     "lat": 46.385,
+     "lon": 9.891,
+     "z": 3140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Gendarmen",
+     "lat": 46.3818,
+     "lon": 9.897,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chapütschin da Naiv",
+     "lat": 46.3797,
+     "lon": 9.8992,
+     "z": 3871,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Gletscher",
+     "von_z": 2583,
+     "bis_z": 3140,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbesteigung-als-hommage-3780/"
+    },
+    {
+     "name": "Gemischtes Gelände III",
+     "von_z": 3140,
+     "bis_z": 3320,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbesteigung-als-hommage-3780/"
+    },
+    {
+     "name": "Acht Seillängen Fels am Gendarmen",
+     "von_z": 3320,
+     "bis_z": 3840,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbesteigung-als-hommage-3780/"
+    },
+    {
+     "name": "Schneehang",
+     "von_z": 3840,
+     "bis_z": 3871,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbesteigung-als-hommage-3780/"
+    },
+    {
+     "name": "Grat zum Piz Scerscen",
+     "von_z": 3871,
+     "bis_z": 3971,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/eine-erstbesteigung-als-hommage-3780/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/eine-erstbesteigung-als-hommage-3780/",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=60830"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "Juni 2017. 550 Meter Felsteil. A1 Stelle, freier Grad hier mit VI+ angesetzt."
+  },
+  {
+   "id": "MM_NEU_PIZ_SCERSCEN_NORDWESTWAND",
+   "name": "Nordwestwand (Klucker und Norman-Neruda)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1890,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Christian Klucker und Ludwig Norman-Neruda",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "SS, Eis",
+   "grad_uiaa": 5,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuss Nordwest",
+     "lat": 46.382,
+     "lon": 9.892,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängegletscher",
+     "lat": 46.38,
+     "lon": 9.897,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Tschiervagletscher",
+     "von_z": 2583,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Obere Wand mit Seraks",
+     "von_z": 3600,
+     "bis_z": 3971,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Christian_Klucker",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=9943",
+    "https://www.summitpost.org/piz-scerscen/150739"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "9. Juli 1890. SummitPost rät wegen Eisschlag ab. Verlauf angenommen."
+  },
+  {
+   "id": "MM_NEU_PIZ_SCERSCEN_SUEDWAND",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS, III bis IV, andere bis V+",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Südwand",
+     "lat": 46.3745,
+     "lon": 9.901,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.3762,
+     "lon": 9.9008,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Scerscengletscher",
+     "von_z": 2813,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Untere Felswand",
+     "von_z": 3350,
+     "bis_z": 3650,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+    },
+    {
+     "name": "Obere Felswand",
+     "von_z": 3650,
+     "bis_z": 3971,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Piz_Scerscen"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/piz-scerscen/150739",
+    "https://de.wikipedia.org/wiki/Piz_Scerscen"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "Nur Name und Grad belegt. Jahr und Verlauf unbekannt."
+  },
+  {
+   "id": "MM_NEU_PIZ_SCERSCEN_SUEDWESTCOULOIR",
+   "name": "Südwestcouloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Marinelli",
+     "lat": 46.3615,
+     "lon": 9.901,
+     "z": 2813,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Couloirs",
+     "lat": 46.374,
+     "lon": 9.896,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südwestgrat",
+     "lat": 46.3765,
+     "lon": 9.8965,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Scerscengletscher",
+     "von_z": 2813,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Couloir",
+     "von_z": 3350,
+     "bis_z": 3800,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 3971,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/piz-scerscen/150739",
+    "https://de.wikipedia.org/wiki/Piz_Scerscen"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "Nur Name und Grad belegt. Jahr und Verlauf unbekannt."
+  },
+  {
+   "id": "MM_NEU_PIZ_SCERSCEN_NORDFLANKE",
+   "name": "Nordflanke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SS",
+   "grad_uiaa": 5,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Chamanna da Tschierva",
+     "lat": 46.3958,
+     "lon": 9.8815,
+     "z": 2583,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Nordflanke",
+     "lat": 46.385,
+     "lon": 9.899,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seraks",
+     "lat": 46.381,
+     "lon": 9.9,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Piz Scerscen",
+     "lat": 46.37825,
+     "lon": 9.90058,
+     "z": 3971,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2583,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Vergletscherte Flanke",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    },
+    {
+     "name": "Obere Eisflanke",
+     "von_z": 3600,
+     "bis_z": 3971,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-scerscen/150739"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/piz-scerscen/150739",
+    "https://de.wikipedia.org/wiki/Piz_Scerscen"
+   ],
+   "gesucht": [
+    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017",
+    "Piz Bernina Nordostwand Eiswand Erstbegehung 1890 OR Bernina NE face first ascent; Porta da Roseg Südwestgrat Güssfeldt 1887",
+    "Piz Bernina Biancograt, Spallagrat, Ostgrat, Nordostwand, Südwand Routen Erstbegehung Bernina",
+    "Piz Bernina Südwand Südrinne Corti Sala 1914 Breccia Scerscen via italiana",
+    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung"
+   ],
+   "offen": "Nur Name und Grad belegt. Wird kaum mehr begangen."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "WNW Flanke und Südostflanke nur als Name bekannt, nicht aufgenommen."
+}
