@@ -1,0 +1,953 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_CHAPAEV_PEAK",
+ "name": "Chapaev Peak",
+ "hoehe": 6371,
+ "lat": 42.1985,
+ "lon": 80.136,
+ "gestein": [
+  {
+   "was": "Südwand",
+   "gestein": "nicht genannt, gemischtes Gelände",
+   "fest": "normal",
+   "quelle": "https://risk.ru/blog/213160"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pik Tschapajew",
+   "lat": 42.1985,
+   "lon": 80.136,
+   "z": 6371,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+   "lat": 42.155,
+   "lon": 80.085,
+   "z": 4000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214491"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_CHAPAEV_PEAK_FIRST_ASCENT_ROUTE",
+   "name": "Weg der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "drei Bergsteiger aus Alma-Ata unter Iwan Tjutjunnikow, 20.8.1937",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad genannt",
+   "grad_uiaa": "geschätzt III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semjonowski-Gletscher (4500 m)",
+     "lat": 42.18528,
+     "lon": 80.15917,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semjonowski-Gletscher (5300 m)",
+     "lat": 42.19472,
+     "lon": 80.16083,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel des Khan Tengri (5850 m)",
+     "lat": 42.20556,
+     "lon": 80.16056,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf 6100 m",
+     "lat": 42.20417,
+     "lon": 80.14333,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Tschapajew",
+     "lat": 42.1985,
+     "lon": 80.136,
+     "z": 6371,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Semjonowski-Gletscher unten",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+    },
+    {
+     "name": "Gletscherbruch im Semjonowski-Becken",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+    },
+    {
+     "name": "Aufstieg zum Westsattel",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+    },
+    {
+     "name": "Ostgrat mit Felsen",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6100,
+     "bis_z": 6371,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Chapaev_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ru.wikipedia.org/wiki/%D0%9F%D0%B8%D0%BA_%D0%A7%D0%B0%D0%BF%D0%B0%D0%B5%D0%B2%D0%B0",
+    "https://en.wikipedia.org/wiki/Chapaev_Peak"
+   ],
+   "offen": "Nur die Erstbesteigung selbst ist belegt, die Linie nicht. Hier frei über den Westsattel geschätzt.",
+   "gesucht": [
+    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
+    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHAPAEV_SUEDWAND_WESTTEIL",
+   "name": "Westlicher Teil der Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Mannschaft unter Boris Schura, 26.7. bis 2.8.1980",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch, vorgeschlagen)",
+   "grad_uiaa": "VI+, A2",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche unter der Südwand (4700 m)",
+     "lat": 42.18306,
+     "lon": 80.12194,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westliche Südwand auf 5200 m",
+     "lat": 42.18806,
+     "lon": 80.12194,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westliche Südwand auf 5900 m",
+     "lat": 42.19472,
+     "lon": 80.13,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Tschapajew",
+     "lat": 42.1985,
+     "lon": 80.136,
+     "z": 6371,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Eisbruch",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Eisbruch zur Hochfläche",
+     "von_z": 4200,
+     "bis_z": 4700,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 5900,
+     "bis_z": 6371,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781938"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64781938",
+    "https://www.summitx.info/en/objects/peaks/12775196/materials"
+   ],
+   "offen": "Höhenunterschied 2371 m, im Mittel 55 Grad. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
+    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHAPAEV_SCHASCHKA",
+   "name": "Schaschka (Säbel), linke Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "Denis Urubko, Maria Cardell, 25. bis 27.8.2017",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A (russisch), IV/4 M4, Eis bis 90 Grad",
+   "grad_uiaa": "IV+, WI5, M4",
+   "wert_fels": 5,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochfläche unter der Südwand (4700 m)",
+     "lat": 42.18306,
+     "lon": 80.12194,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand auf 5400 m",
+     "lat": 42.19056,
+     "lon": 80.12944,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf 6100 m",
+     "lat": 42.19667,
+     "lon": 80.12694,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Tschapajew",
+     "lat": 42.1985,
+     "lon": 80.136,
+     "z": 6371,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Eisbruch",
+     "von_z": 4000,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214491"
+    },
+    {
+     "name": "Eisbruch mit senkrechten Eisstufen",
+     "von_z": 4200,
+     "bis_z": 4700,
+     "baustein": "Gletscherbruch",
+     "fels": 2,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/213160"
+    },
+    {
+     "name": "Unter die linke Südwand",
+     "von_z": 4700,
+     "bis_z": 5400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/213160"
+    },
+    {
+     "name": "Eislinie mit kurzer Mixedstelle",
+     "von_z": 5400,
+     "bis_z": 6100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/213160"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 6100,
+     "bis_z": 6371,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214491"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214491",
+    "https://risk.ru/blog/213160"
+   ],
+   "offen": "35 Seillängen, drei Nächte in Spalten ohne Zelt. Abstieg auf demselben Weg.",
+   "gesucht": [
+    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
+    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHAPAEV_SUEDOSTGRAT",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1980,
+   "erstbegeher": "Spartak Kirgisien unter A. Onin mit Kim, Potaschow, Schibkow, 19. bis 23.8.1980",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südostgrats (4150 m)",
+     "lat": 42.17611,
+     "lon": 80.15194,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat auf 5120 m",
+     "lat": 42.1875,
+     "lon": 80.14667,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat auf 6100 m",
+     "lat": 42.19944,
+     "lon": 80.14111,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel (6250 m)",
+     "lat": 42.19889,
+     "lon": 80.13917,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Tschapajew",
+     "lat": 42.1985,
+     "lon": 80.136,
+     "z": 6371,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4000,
+     "bis_z": 4150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781931"
+    },
+    {
+     "name": "Unterer Felsteil, 820 m um 70 Grad",
+     "von_z": 4150,
+     "bis_z": 5120,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781931"
+    },
+    {
+     "name": "Langer Wechtengrat, 2320 m",
+     "von_z": 5120,
+     "bis_z": 6100,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781931"
+    },
+    {
+     "name": "Pfeiler um 60 Grad",
+     "von_z": 6100,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781931"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6250,
+     "bis_z": 6371,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64781931"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64781931",
+    "https://www.summitx.info/en/objects/peaks/12775196/materials"
+   ],
+   "offen": "Eine Seite führt ihn auch als Nordostgrat. Lage der Punkte geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
+    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHAPAEV_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Westsattel und Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "üblicher Weg zum Westsattel des Khan Tengri",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad gelesen",
+   "grad_uiaa": "geschätzt III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semjonowski-Gletscher (4500 m)",
+     "lat": 42.18528,
+     "lon": 80.15917,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semjonowski-Gletscher (5300 m)",
+     "lat": 42.19472,
+     "lon": 80.16083,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel des Khan Tengri (5850 m)",
+     "lat": 42.20556,
+     "lon": 80.16056,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf 6100 m",
+     "lat": 42.20417,
+     "lon": 80.14333,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Tschapajew",
+     "lat": 42.1985,
+     "lon": 80.136,
+     "z": 6371,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Semjonowski-Gletscher unten",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Gletscherbruch im Semjonowski-Becken",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Aufstieg zum Westsattel",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Ostgrat mit Felsen",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6100,
+     "bis_z": 6371,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://leninpeak.net/pik-han-tengri/",
+    "https://publications.americanalpineclub.org/articles/13201214491"
+   ],
+   "offen": "Bis zum Westsattel ist es der Normalweg auf den Khan Tengri. Der Grat vom Sattel zum Gipfel ist geschätzt.",
+   "gesucht": [
+    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
+    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_CHAPAEV_ABSTIEG",
+   "name": "Abstieg: Ostgrat und Semjonowski-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Linie des leichtesten Wegs",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern und Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am südlichen Inyltschek-Gletscher (4000 m)",
+     "lat": 42.155,
+     "lon": 80.085,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semjonowski-Gletscher (4500 m)",
+     "lat": 42.18528,
+     "lon": 80.15917,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Semjonowski-Gletscher (5300 m)",
+     "lat": 42.19472,
+     "lon": 80.16083,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel des Khan Tengri (5850 m)",
+     "lat": 42.20556,
+     "lon": 80.16056,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat auf 6100 m",
+     "lat": 42.20417,
+     "lon": 80.14333,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Tschapajew",
+     "lat": 42.1985,
+     "lon": 80.136,
+     "z": 6371,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Semjonowski-Gletscher ins Basislager",
+     "von_z": 4000,
+     "bis_z": 4500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Durch den Gletscherbruch",
+     "von_z": 4500,
+     "bis_z": 5300,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Vom Westsattel hinab",
+     "von_z": 5300,
+     "bis_z": 5850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    },
+    {
+     "name": "Abseilen an den Felsen",
+     "von_z": 5850,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/",
+     "abseilen": true,
+     "hoehe_m": 120
+    },
+    {
+     "name": "Gipfelgrat hinab",
+     "von_z": 6100,
+     "bis_z": 6371,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://leninpeak.net/pik-han-tengri/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://leninpeak.net/pik-han-tengri/",
+    "https://publications.americanalpineclub.org/articles/13201214491"
+   ],
+   "offen": "Abseilhöhe geschätzt.",
+   "gesucht": [
+    "пик Чапаева 6371 маршруты первовосхождение 1937 по восточному гребню 5А северный гребень с ледника Северный Иныльчек южная стена Шашка Урубко",
+    "восхождение на пик Чапаева 6371 с перемычки по восточному гребню; по северному гребню 1995 казахстанские альпинисты",
+    "пик Чапаева по западной части южной стены 1980 Жура 6Б"
+   ]
+  }
+ ]
+}

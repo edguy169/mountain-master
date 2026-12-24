@@ -233,7 +233,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Military Topographers Peak (6873 m), 4, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MILITARY_TOPOGRAPHERS_PEAK.json`
 - [x] Marble Wall (6400 m), 2, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_MARBLE_WALL.json`
 - [x] Gorky Peak (6050 m), 2, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_GORKY_PEAK.json`
-- [ ] Chapaev Peak (6371 m), 1, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_CHAPAEV_PEAK.json`
+- [x] Chapaev Peak (6371 m), 1, `recherche/massiv_99/OBJ_TIEN_SHAN_CENTRAL_TIEN_SHAN_CHAPAEV_PEAK.json`
 
 ### Stück 87.1 Ala Archa / Kyrgyz Ala-Too (3 Ziele, 7 Einträge)
 
