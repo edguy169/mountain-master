@@ -1,0 +1,1029 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS",
+ "name": "Balaïtous",
+ "hoehe": 3144,
+ "lat": 42.83892,
+ "lon": -0.29015,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "http://korpa.fr/balaitous/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Brèche des Ciseaux",
+   "lat": 42.8432,
+   "lon": -0.2995,
+   "z": 2625,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://refugedelarribet.ffcam.fr/randonnee.html"
+  },
+  {
+   "art": "lager",
+   "name": "Abri Michaud",
+   "lat": 42.8388,
+   "lon": -0.2945,
+   "z": 2698,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://azunpeche.free.fr/ascension_balaitous_diagonale.htm"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Larribet",
+   "lat": 42.862,
+   "lon": -0.28,
+   "z": 2072,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://refugedelarribet.ffcam.fr/randonnee.html"
+  },
+  {
+   "art": "gipfel",
+   "name": "Balaïtous",
+   "lat": 42.83892,
+   "lon": -0.29015,
+   "z": 3144,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BALATOUS_GRANDE_DIAGONALE_NORMAL_ROUTE",
+   "name": "Grande Diagonale (französischer Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, am Ende II+",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Larribet",
+     "lat": 42.862,
+     "lon": -0.28,
+     "z": 2072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche des Ciseaux",
+     "lat": 42.8432,
+     "lon": -0.2995,
+     "z": 2625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abri Michaud",
+     "lat": 42.8388,
+     "lon": -0.2945,
+     "z": 2698,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Grande Diagonale",
+     "lat": 42.84,
+     "lon": -0.2938,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Bandes nahe der Brèche des Isards",
+     "lat": 42.8399,
+     "lon": -0.2913,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zur Brèche des Ciseaux",
+     "von_z": 2072,
+     "bis_z": 2625,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://refugedelarribet.ffcam.fr/randonnee.html"
+    },
+    {
+     "name": "Auf die spanische Seite und zum Abri Michaud",
+     "von_z": 2625,
+     "bis_z": 2698,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous_diagonale.htm"
+    },
+    {
+     "name": "Unter den Wänden zurück zur französischen Seite",
+     "von_z": 2698,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous_diagonale.htm"
+    },
+    {
+     "name": "Die Grande Diagonale, breites schräges Band über steilen Abbrüchen",
+     "von_z": 2760,
+     "bis_z": 3030,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.topopyrenees.com/andonnee-balaitous-3144m-par-le-refuge-de-larribet/"
+    },
+    {
+     "name": "Gipfelwand mit den Händen, II+",
+     "von_z": 3030,
+     "bis_z": 3144,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.topopyrenees.com/andonnee-balaitous-3144m-par-le-refuge-de-larribet/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Balaïtous voie normale Grande Diagonale brèche des Ciseaux Abri Michaud itinéraire première ascension 1825 Peytier Hossard",
+    "Balaïtous face nord voie première ascension glacier des Néous paroi 300 m escalade topo",
+    "Balaïtous arête de Costerillou itinéraire cotation première ascension longueurs col Noir"
+   ],
+   "quellen": [
+    "https://refugedelarribet.ffcam.fr/randonnee.html",
+    "https://www.topopyrenees.com/andonnee-balaitous-3144m-par-le-refuge-de-larribet/",
+    "http://azunpeche.free.fr/ascension_balaitous_diagonale.htm",
+    "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous"
+   ],
+   "offen": "Die Linie geht an der Brèche des Ciseaux kurz runter und dann wieder hinauf. Erste auf dem Gipfel waren Peytier und Hossard am 3.8.1825, wahrscheinlich aber nicht auf diesem Weg. Wer das Band zuerst beging, ist nicht belegt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_BALATOUS_ARTE_DE_COSTRILLOU",
+   "name": "Arête de Costérillou",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD, III+",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Brèche Demeure Soulé",
+     "lat": 42.8368,
+     "lon": -0.282,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille d’Ussel",
+     "lat": 42.8375,
+     "lon": -0.2856,
+     "z": 3022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tour de Costérillou",
+     "lat": 42.838,
+     "lon": -0.287,
+     "z": 3049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche unter der Tour de Costérillou",
+     "lat": 42.8383,
+     "lon": -0.288,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gratzacken ab der Brèche Demeure Soulé",
+     "von_z": 2900,
+     "bis_z": 3022,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.carnets-de-montagne.com/balaitous-3144-m-par-larete-de-costerillou-depuis-la-centrale-de-migouelou/"
+    },
+    {
+     "name": "Über die Aiguille d’Ussel zur Tour de Costérillou",
+     "von_z": 3022,
+     "bis_z": 3049,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/24700-balaitous-marmure-arete-de-costerillou-traversee-w-e"
+    },
+    {
+     "name": "Hinunter in die Scharte",
+     "von_z": 3049,
+     "bis_z": 2990,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/24700-balaitous-marmure-arete-de-costerillou-traversee-w-e"
+    },
+    {
+     "name": "Von der Scharte zum Gipfel",
+     "von_z": 2990,
+     "bis_z": 3144,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://whympr.com/fr/route/24700-balaitous-marmure-arete-de-costerillou-traversee-w-e"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Balaïtous arête de Costerillou itinéraire cotation première ascension longueurs col Noir",
+    "arête de Costérillou Balaïtous première traversée intégrale en 19.. par qui historique crête du Diable Ledormeur Cadier",
+    "Balaïtous face nord-ouest voie d'escalade ouverture Ravier Santé pilier paroi nord Balaïtous TD longueurs historique"
+   ],
+   "quellen": [
+    "https://www.carnets-de-montagne.com/balaitous-3144-m-par-larete-de-costerillou-depuis-la-centrale-de-migouelou/",
+    "https://whympr.com/fr/route/24700-balaitous-marmure-arete-de-costerillou-traversee-w-e",
+    "https://pyrenees.ouvaton.org/Pyreneisme/QuiEstCePic/Cadier_Tour.htm"
+   ],
+   "offen": "Die erste ganze Überschreitung gelang Jacques Bursaux und Antoine Knobel 1928 oder 1929, deshalb steht kein festes Jahr da. Die Linie geht über Zacken auch wieder runter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "ROUTE_BALATOUS_NORTH_FACE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nord",
+     "lat": 42.8433,
+     "lon": -0.2898,
+     "z": 2690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 42.8418,
+     "lon": -0.2896,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 42.8408,
+     "lon": -0.29,
+     "z": 2920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 42.8398,
+     "lon": -0.2899,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 2690,
+     "bis_z": 2920,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.apnp.fr/le-balaitous-3-146-m/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 2920,
+     "bis_z": 3144,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.etonnantes-pyrenees.com/pic-du-balaitous-3144-m-objet-de-convoitise/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Balaïtous face nord voie première ascension glacier des Néous paroi 300 m escalade topo",
+    "Balaïtous face nord-ouest voie d'escalade ouverture Ravier Santé pilier paroi nord Balaïtous TD longueurs historique",
+    "Balaïtous voie normale Grande Diagonale brèche des Ciseaux Abri Michaud itinéraire première ascension 1825 Peytier Hossard"
+   ],
+   "quellen": [
+    "https://www.apnp.fr/le-balaitous-3-146-m/",
+    "https://www.etonnantes-pyrenees.com/pic-du-balaitous-3144-m-objet-de-convoitise/"
+   ],
+   "offen": "Bekannt ist nur, dass es steile Nordwände gibt. Einen bestimmten Durchstieg, Jahr, Grad und Erstbegeher nannte keine gelesene Quelle. Die Liste nennt 1835, dafür gibt es keine Quelle. Werte und Abschnitte sind geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS_ARETE_NORD_OCCIDENTALE",
+   "name": "Nordwestgrat (Arête Nord-Occidentale)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "erstbegeher": "Henri Lamathe, Henry Le Breton und Jean Senmartin, 8. August 1932",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "III, mit Abseilstellen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstiegsrampe",
+     "lat": 42.8442,
+     "lon": -0.2952,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Rampe auf dem Gratrücken",
+     "lat": 42.8432,
+     "lon": -0.2942,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aiguille Lamathe",
+     "lat": 42.8413,
+     "lon": -0.2926,
+     "z": 2931,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte hinter der Aiguille",
+     "lat": 42.8407,
+     "lon": -0.292,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufsteigende Rampe nach rechts, 150 m, II",
+     "von_z": 2600,
+     "bis_z": 2700,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://topospyreneens.unblog.fr/arete-nord-occidentale-au-balaitous/"
+    },
+    {
+     "name": "Drei Seillängen auf der Gratschneide und weiter zur Aiguille Lamathe",
+     "von_z": 2700,
+     "bis_z": 2931,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://mes.pyrenees.free.fr/balaitousNW.htm"
+    },
+    {
+     "name": "Abseilen oder Abklettern in die Scharte",
+     "von_z": 2931,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://mes.pyrenees.free.fr/balaitousNW.htm"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2900,
+     "bis_z": 3144,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://topospyreneens.unblog.fr/arete-nord-occidentale-au-balaitous/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Balaïtous face nord voie première ascension glacier des Néous paroi 300 m escalade topo",
+    "Balaïtous face nord-ouest voie d'escalade ouverture Ravier Santé pilier paroi nord Balaïtous TD longueurs historique"
+   ],
+   "quellen": [
+    "http://topospyreneens.unblog.fr/arete-nord-occidentale-au-balaitous/",
+    "http://mes.pyrenees.free.fr/balaitousNW.htm"
+   ],
+   "offen": "Die Kletterei wird mit etwa 500 m angegeben. Die Linie geht an der Aiguille auch kurz runter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS_LAS_NEOUS",
+   "name": "Weg über den Glacier de Las Néous",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1872,
+   "erstbegeher": "Henry Russell mit den Führern Gaspard und Lacoste, 1872",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Kamin etwa III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Larribet",
+     "lat": 42.862,
+     "lon": -0.28,
+     "z": 2072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Pabat",
+     "lat": 42.8468,
+     "lon": -0.2815,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Las Néous",
+     "lat": 42.8415,
+     "lon": -0.2856,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Kamins",
+     "lat": 42.8399,
+     "lon": -0.288,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Col du Pabat",
+     "von_z": 2072,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous"
+    },
+    {
+     "name": "Hinüber zum Gletscher",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous"
+    },
+    {
+     "name": "Gletscher bis zur Randkluft",
+     "von_z": 2800,
+     "bis_z": 2950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous.htm"
+    },
+    {
+     "name": "Cheminée de Las Néous, die ersten 50 m am schwersten",
+     "von_z": 2950,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous.htm"
+    },
+    {
+     "name": "Über Stufen zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3144,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://korpa.fr/balaitous/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Balaïtous face nord voie première ascension glacier des Néous paroi 300 m escalade topo",
+    "Balaïtous voie normale Grande Diagonale brèche des Ciseaux Abri Michaud itinéraire première ascension 1825 Peytier Hossard"
+   ],
+   "quellen": [
+    "http://korpa.fr/balaitous/",
+    "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous",
+    "http://azunpeche.free.fr/ascension_balaitous.htm"
+   ],
+   "offen": "Russell ging den Weg 1872. Der Führer Jacques Orteig hatte ihm schon 1870 davon erzählt, ob er ihn selbst vorher beging, ist offen. Der Grad des Kamins ist geschätzt. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS_LEICHTESTER_WEG",
+   "name": "Weg über den Glacier de Las Néous (leichtester Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1872,
+   "erstbegeher": "Henry Russell mit den Führern Gaspard und Lacoste, 1872",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Kamin etwa III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Larribet",
+     "lat": 42.862,
+     "lon": -0.28,
+     "z": 2072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col du Pabat",
+     "lat": 42.8468,
+     "lon": -0.2815,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glacier de Las Néous",
+     "lat": 42.8415,
+     "lon": -0.2856,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Kamins",
+     "lat": 42.8399,
+     "lon": -0.288,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zum Col du Pabat",
+     "von_z": 2072,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous"
+    },
+    {
+     "name": "Hinüber zum Gletscher",
+     "von_z": 2700,
+     "bis_z": 2800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous"
+    },
+    {
+     "name": "Gletscher bis zur Randkluft",
+     "von_z": 2800,
+     "bis_z": 2950,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous.htm"
+    },
+    {
+     "name": "Cheminée de Las Néous, die ersten 50 m am schwersten",
+     "von_z": 2950,
+     "bis_z": 3000,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous.htm"
+    },
+    {
+     "name": "Über Stufen zum Gipfel",
+     "von_z": 3000,
+     "bis_z": 3144,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "http://korpa.fr/balaitous/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Balaïtous face nord voie première ascension glacier des Néous paroi 300 m escalade topo"
+   ],
+   "quellen": [
+    "https://fr.wikipedia.org/wiki/Pic_du_Bala%C3%AFtous",
+    "http://korpa.fr/balaitous/"
+   ],
+   "offen": "Gleiche Linie wie der Weg über Las Néous. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "jahr_genau": "wahrscheinlich",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS_LAS_NEOUS"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_BALAITOUS_ABSTIEG",
+   "name": "Abstieg über die Grande Diagonale",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "wie der Aufstieg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Refuge de Larribet",
+     "lat": 42.862,
+     "lon": -0.28,
+     "z": 2072,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brèche des Ciseaux",
+     "lat": 42.8432,
+     "lon": -0.2995,
+     "z": 2625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abri Michaud",
+     "lat": 42.8388,
+     "lon": -0.2945,
+     "z": 2698,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Grande Diagonale",
+     "lat": 42.84,
+     "lon": -0.2938,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Bandes nahe der Brèche des Isards",
+     "lat": 42.8399,
+     "lon": -0.2913,
+     "z": 3030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Balaïtous",
+     "lat": 42.83892,
+     "lon": -0.29015,
+     "z": 3144,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte zur Brèche des Ciseaux",
+     "von_z": 2072,
+     "bis_z": 2625,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://refugedelarribet.ffcam.fr/randonnee.html"
+    },
+    {
+     "name": "Auf die spanische Seite und zum Abri Michaud",
+     "von_z": 2625,
+     "bis_z": 2698,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous_diagonale.htm"
+    },
+    {
+     "name": "Unter den Wänden zurück zur französischen Seite",
+     "von_z": 2698,
+     "bis_z": 2760,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://azunpeche.free.fr/ascension_balaitous_diagonale.htm"
+    },
+    {
+     "name": "Die Grande Diagonale, breites schräges Band über steilen Abbrüchen",
+     "von_z": 2760,
+     "bis_z": 3030,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.topopyrenees.com/andonnee-balaitous-3144m-par-le-refuge-de-larribet/"
+    },
+    {
+     "name": "Gipfelwand mit den Händen, II+",
+     "von_z": 3030,
+     "bis_z": 3144,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.topopyrenees.com/andonnee-balaitous-3144m-par-le-refuge-de-larribet/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Balaïtous voie normale Grande Diagonale brèche des Ciseaux Abri Michaud itinéraire première ascension 1825 Peytier Hossard"
+   ],
+   "quellen": [
+    "https://refugedelarribet.ffcam.fr/randonnee.html",
+    "https://www.topopyrenees.com/andonnee-balaitous-3144m-par-le-refuge-de-larribet/"
+   ],
+   "offen": "Gleiche Linie wie die Grande Diagonale, hinunter. Die Linie geht an der Brèche des Ciseaux wieder hinauf und dann runter. Die Linie auf der Karte und die Höhen der Zwischenpunkte sind geschätzt.",
+   "gleich_wie": "ROUTE_BALATOUS_GRANDE_DIAGONALE_NORMAL_ROUTE"
+  }
+ ]
+}
