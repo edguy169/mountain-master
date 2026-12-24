@@ -42,7 +42,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | FIX-1 | Funde der Prüfungen beheben, Bewegen, Gefahren, Schnee. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026). Alle acht Annahmen im Bericht gelten |
 | FIX-2 | Funde der Prüfungen beheben, Körper, Lager, Leute. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
 | FIX-3 | Funde der Prüfungen beheben, Spielstand, Seiten, Oberfläche. Auftrag `spiel/AUFTRAG_FIX.md` | Fertig, geprüft und angenommen (24.12.2026) |
-| S6 | Programmieren, Oberfläche: alle Seiten mit Beispielwerten, danach die 3D-Ansicht. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.2 angenommen. S6.3 (3D-Ansicht im Spiel) fertig am 24.12.2026, alle sieben Punkte, Bericht in `spiel/BERICHT_S6.md`. Offen sind die Abnahme, der Lauf unter Windows und das Tempo mit echter Grafikkarte |
+| S6 | Programmieren, Oberfläche: alle Seiten, 3D-Ansicht, Anschluss an das Spiel. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 bis S6.3 angenommen (24.12.2026). S6.4 (Seiten an das Spiel hängen) freigegeben, siehe Nachtrag im Auftrag. Offen ist der Lauf unter Windows |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).
