@@ -39,7 +39,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 2. **Lagen rückt zuerst das Programm:** `lagen.py KARTE rechnen`. Von Hand angefasst wird danach nur, was die Prüfung als **FALSCH** meldet, dazu ein Gipfel am falschen Berg und ein Lager an einer unmöglichen Stelle. Ein paar hundert Meter daneben ist kein Fehler. Es bleibt als geschätzt stehen.
 3. **Genau gelegt** werden nur Routen mit Bekanntheit A, höchstens fünf je Karte.
 4. **Bilder.** Je Karte höchstens Übersicht und Hauptwand, beides am Ende. Keine Bilder einzelner Routen, außer eine ist als FALSCH gemeldet.
-5. **Kleine Karten** (bis 150 km², bis 15 Routen): Ein Agent baut drei nacheinander, dann muss nur einer lesen.
+5. **Agenten weiterverwenden** (vom Auftraggeber, 23:38 Uhr). Der Chat startet keine neuen Agenten, sondern gibt seinen drei die nächste Karte weiter. Sie haben die Anleitung schon gelesen. Erst wenn einer nicht mehr antwortet oder nach etwa fünf Karten sehr langsam wird, kommt ein frischer.
 6. **Kein Warten in kleinen Schritten.** Lange Läufe mit einem einzigen Befehl abwarten, nicht alle paar Sekunden nachsehen.
 7. **Rückmeldung** an den Chat höchstens fünf Zeilen, Bericht eine Zeile je Karte.
 8. **Reihenfolge.** Zuerst Karten des Grundspiels, dann berühmte Berge, unbekannte zuletzt.
@@ -47,7 +47,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 ## So wird gearbeitet
 
 1. **Nur mit `verfahren/programm/`** und seiner Anleitung, nicht mit der eigenen alten Kopie. Vorher beide Projekte frisch holen. Zwischendurch oft holen, Verbesserungen am Programm gelten für alle.
-2. **Der Chat baut keine Karte selbst.** Er startet für jede Karte einen frischen Agenten (stärkstes Modell, eigener Klon), immer drei zugleich. Ist einer fertig, startet sofort der nächste mit der nächsten Karte. Der Agent bekommt nur, was er braucht: Kartennummer, Anleitung, die Hinweise unten. Er meldet höchstens zehn Zeilen zurück. So läuft der Chat nicht voll.
+2. **Der Chat baut keine Karte selbst.** Er hat drei Agenten (stärkstes Modell, je eigener Klon). Ist einer mit seiner Karte fertig, bekommt derselbe Agent die nächste. Der Agent bekommt nur, was er braucht: Kartennummer, Anleitung, die Hinweise unten. Er meldet höchstens zehn Zeilen zurück. So läuft der Chat nicht voll.
 3. **Vor dem Hochladen** sieht der Chat Übersicht und Hauptwand an. `pruefen.py` und `widerspruch.py` sagen ja, die Prüfung der Lagen meldet nichts Falsches oder es ist einzeln angesehen. Danach sofort ins Kartenprojekt, Haken in dieser Datei und in `LISTE_KARTEN_WELT.md`.
 4. **Reihenfolge:** wie in der Liste, Berühmtes zuerst. Große Karten (über 800 km²) nie zwei zugleich.
 5. **Hängt eine Karte** nach drei ernsthaften Versuchen, kommt sie mit Grund auf die Liste „Hängt“ im Bericht, und die nächste ist dran. Antwortet ein Dienst nicht, warten und eine andere Karte vorziehen.
