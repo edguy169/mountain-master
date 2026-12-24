@@ -198,7 +198,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 
 ## Liste H, Wüste, Türme, Afrika, Tepuis, Mexiko
 
-- [ ] 278.1 Zion Canyon, 126 km²
+- [x] 278.1 Zion Canyon, 126 km²
 - [ ] 173.1 Castleton Tower, Felsen
 - [ ] 173.2 Fisher Towers, The Titan, 113 km²
 - [x] 172.1 Navajo Volcanic Field, 113 km²
