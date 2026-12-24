@@ -1,0 +1,2565 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS",
+ "name": "Ben Nevis",
+ "hoehe": 1345,
+ "lat": 56.79689,
+ "lon": -5.00368,
+ "gestein": [
+  {
+   "was": "Nordwand",
+   "gestein": "Andesit",
+   "fest": "fest",
+   "quelle": "https://climbing-history.org/crag/16877/ben-nevis"
+  },
+  {
+   "was": "Carn Mòr Dearg und Arête",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://www.walkhighlands.co.uk/Forum/viewtopic.php?f=9&t=6345"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Ben Nevis",
+   "lat": 56.79689,
+   "lon": -5.00368,
+   "z": 1345,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/ben-nevis/150801"
+  },
+  {
+   "art": "huette",
+   "name": "CIC-Hütte",
+   "lat": 56.805,
+   "lon": -5.0034,
+   "z": 690,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/carn-mor-dearg-ar-te/387429"
+  },
+  {
+   "art": "markant",
+   "name": "Carn Dearg Buttress",
+   "lat": 56.805374,
+   "lon": -5.010212,
+   "z": 885,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/ben-nevis/area/2940110931"
+  },
+  {
+   "art": "scharte",
+   "name": "Tower Gap",
+   "lat": 56.7987,
+   "lon": -5.0058,
+   "z": 1190,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+  },
+  {
+   "art": "markant",
+   "name": "Douglas Boulder",
+   "lat": 56.8024,
+   "lon": -5.0038,
+   "z": 850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+  },
+  {
+   "art": "scharte",
+   "name": "Tiefster Punkt der Carn Mòr Dearg Arête",
+   "lat": 56.793,
+   "lon": -4.994,
+   "z": 1058,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukhillwalking.com/logbook/r/?i=47"
+  },
+  {
+   "art": "ort",
+   "name": "Achintee",
+   "lat": 56.8103,
+   "lon": -5.076,
+   "z": 20,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ben-nevis.com/walks/ascent_routes/ascent_routes.php"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BEN_NEVIS_MOUNTAIN_TRACK",
+   "name": "Mountain Track (Pony Track)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Achintee im Glen Nevis",
+     "lat": 56.8103,
+     "lon": -5.076,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel beim Lochan Meall an t-Suidhe",
+     "lat": 56.806,
+     "lon": -5.043,
+     "z": 570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung des Red Burn",
+     "lat": 56.799,
+     "lon": -5.036,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kehren am Westhang",
+     "lat": 56.7985,
+     "lon": -5.03,
+     "z": 913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der Gipfelfläche über Five Finger Gully",
+     "lat": 56.796,
+     "lon": -5.015,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Saumpfad zum Lochan",
+     "von_z": 20,
+     "bis_z": 570,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ben-nevis.com/walks/ascent_routes/ascent_routes.php"
+    },
+    {
+     "name": "Über den Red Burn auf den rauen Weg",
+     "von_z": 570,
+     "bis_z": 650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    },
+    {
+     "name": "Weite Kehren durch Blöcke und Geröll",
+     "von_z": 650,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    },
+    {
+     "name": "Gipfelfläche zwischen den Rinnen Five Finger und Gardyloo",
+     "von_z": 1200,
+     "bis_z": 1345,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Ledge Route, Carn Mor Dearg Arete, Mountain Track Pony Track route description summit",
+    "Ben Nevis Mountain Track route Achintee Red Burn zig-zags Five Finger Gully summit path description",
+    "Seite geöffnet: https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml (Mountain Track)"
+   ],
+   "quellen": [
+    "https://ben-nevis.com/walks/ascent_routes/ascent_routes.php",
+    "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+   ],
+   "offen": "1883 als Saumpfad für das Observatorium gebaut, ein Erstbegeher ist nicht bekannt. Der Berg wurde schon 1771 von James Robertson bestiegen, der Weg dieser Besteigung ist unbekannt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_CARN_M_R_DEARG_AR_TE",
+   "name": "Carn Mòr Dearg Arête",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "leichter Grat (Winter I)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "CIC-Hütte",
+     "lat": 56.805,
+     "lon": -5.0034,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carn Beag Dearg",
+     "lat": 56.8085,
+     "lon": -4.9895,
+     "z": 1010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Carn Mòr Dearg (Nebengipfel)",
+     "lat": 56.802,
+     "lon": -4.986,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefster Punkt der Arête",
+     "lat": 56.793,
+     "lon": -4.994,
+     "z": 1058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markierung der alten Abseilpfosten",
+     "lat": 56.793,
+     "lon": -4.999,
+     "z": 1090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Hang auf den Kamm",
+     "von_z": 690,
+     "bis_z": 1010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/ben-nevis-and-cmd-arete.html"
+    },
+    {
+     "name": "Kamm zum Carn Mòr Dearg",
+     "von_z": 1010,
+     "bis_z": 1220,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/ben-nevis-and-cmd-arete.html"
+    },
+    {
+     "name": "Schmaler Granitgrat im Bogen um die Coire Leis",
+     "von_z": 1220,
+     "bis_z": 1058,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/carn-mor-dearg-ar-te/387429"
+    },
+    {
+     "name": "Steiler Blockhang zum Gipfel",
+     "von_z": 1058,
+     "bis_z": 1345,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stevenfallon.co.uk/ben-nevis-and-cmd-arete.html"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Ledge Route, Carn Mor Dearg Arete, Mountain Track Pony Track route description summit",
+    "Carn Mor Dearg Arete route description abseil posts Coire Leis Ben Nevis summit boulder slope",
+    "Seite geöffnet: https://www.summitpost.org/carn-mor-dearg-ar-te/387429 (Carn Mòr Dearg Arête)"
+   ],
+   "quellen": [
+    "https://www.stevenfallon.co.uk/ben-nevis-and-cmd-arete.html",
+    "https://www.summitpost.org/carn-mor-dearg-ar-te/387429"
+   ],
+   "offen": "Die Linie geht am Ende erst runter zum Sattel und dann wieder hoch. Erstbegehung nicht gefunden. Die Linie auf der Karte und die Höhen sind geschätzt."
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_LEDGE_ROUTE",
+   "name": "Ledge Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1897,
+   "erstbegeher": "Gruppe des Scottish Mountaineering Club, Ostern 1897",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Scramble Grade 2 (Winter II)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Unten in der Number Five Gully",
+     "lat": 56.8035,
+     "lon": -5.0103,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräges Band über Carn Dearg Buttress",
+     "lat": 56.8042,
+     "lon": -5.0118,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höheres Band mit großem Block",
+     "lat": 56.8038,
+     "lon": -5.0138,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamm des Carn Dearg Buttress mit Steinmann",
+     "lat": 56.804,
+     "lon": -5.0152,
+     "z": 1130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Carn Dearg Nordwest-Gipfel",
+     "lat": 56.8033,
+     "lon": -5.0175,
+     "z": 1221,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg in der Rinne",
+     "von_z": 930,
+     "bis_z": 1000,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/ledge_route-123463"
+    },
+    {
+     "name": "Abschüssiges Band und flache Mulde zum höheren Band",
+     "von_z": 1000,
+     "bis_z": 1080,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/ledge_route-123463"
+    },
+    {
+     "name": "Band nach rechts auf den Kamm",
+     "von_z": 1080,
+     "bis_z": 1130,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/ledge_route-123463"
+    },
+    {
+     "name": "Kamm zum Carn Dearg",
+     "von_z": 1130,
+     "bis_z": 1221,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/ledge_route-123463"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Ledge Route, Carn Mor Dearg Arete, Mountain Track Pony Track route description summit",
+    "Ledge Route Ben Nevis scramble description Number Five Gully Carn Dearg Buttress sloping ledge first ascent",
+    "Seite geöffnet: https://www.summitpost.org/ledge-route/488229 (Ledge Route)"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/ledge_route-123463",
+    "https://www.summitpost.org/ledge-route/488229",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Endet am Carn Dearg, von dort Gehgelände zum Hauptgipfel. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_CASTLE_RIDGE",
+   "name": "Castle Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1895,
+   "erstbegeher": "J. N. Collie, W. W. Naismith, G. Thomson und M. W. Travers, 12. April 1895",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Moderate (Winter III)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leichter Fels neben der Castle Gully",
+     "lat": 56.8069,
+     "lon": -5.0122,
+     "z": 780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Verschneidung zum Band",
+     "lat": 56.8062,
+     "lon": -5.0137,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sehr ausgesetzter Kamin",
+     "lat": 56.8057,
+     "lon": -5.0148,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf dem Carn Dearg",
+     "lat": 56.8049,
+     "lon": -5.0164,
+     "z": 1180,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Wände und Platten",
+     "von_z": 780,
+     "bis_z": 900,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/castle_ridge-502"
+    },
+    {
+     "name": "Steile Rinne zum Band und Quergang",
+     "von_z": 900,
+     "bis_z": 970,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/castle_ridge-502"
+    },
+    {
+     "name": "Ausgesetzter Kamin mit guten Griffen",
+     "von_z": 970,
+     "bis_z": 1010,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/castle_ridge-502"
+    },
+    {
+     "name": "Leichter werdender Grat zum Ausstieg",
+     "von_z": 1010,
+     "bis_z": 1180,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/castle-ridge/157922"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Tower Ridge, Castle Ridge, Observatory Ridge, North-East Buttress first ascent history description",
+    "Castle Ridge Ben Nevis climb description pitches slab chimney first ascent 1895 Collie Naismith",
+    "Seite geöffnet: https://www.montblanclines.com/products/ben-nevis-northeast-face (Castle Ridge)"
+   ],
+   "quellen": [
+    "http://www.electricscotland.com/history/mountaineering/bennevis.pdf",
+    "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/castle_ridge-502",
+    "https://www.summitpost.org/castle-ridge/157922",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Eine Liste (Mont Blanc Lines) nennt Sommerbegehung 1899 durch die Familie Inglis, SummitPost nennt Raeburn 1901 allein. Der Club-Führer und das UKC-Logbuch nennen 1895. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_TOWER_RIDGE",
+   "name": "Tower Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1894,
+   "erstbegeher": "Norman Collie, Godfrey Solly und J. Collier, 29. März 1894",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Difficult (Winter IV,3)",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Douglas Boulder bei der CIC-Hütte",
+     "lat": 56.8028,
+     "lon": -5.0036,
+     "z": 781,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Douglas Gap",
+     "lat": 56.8015,
+     "lon": -5.0042,
+     "z": 921,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Little Tower",
+     "lat": 56.8002,
+     "lon": -5.0048,
+     "z": 1046,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Great Tower",
+     "lat": 56.7992,
+     "lon": -5.0055,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tower Gap",
+     "lat": 56.7987,
+     "lon": -5.0058,
+     "z": 1190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf die Gipfelfläche",
+     "lat": 56.7976,
+     "lon": -5.0052,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Umgehung des Douglas Boulder durch die East Gully",
+     "von_z": 781,
+     "bis_z": 921,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+    },
+    {
+     "name": "20 Meter Kamin und waagrechter Gratteil",
+     "von_z": 921,
+     "bis_z": 1046,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+    },
+    {
+     "name": "Little Tower und Great Tower mit Eastern Traverse",
+     "von_z": 1046,
+     "bis_z": 1170,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+    },
+    {
+     "name": "Tower Gap, Scharte mit schmalem Grat",
+     "von_z": 1170,
+     "bis_z": 1200,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+    },
+    {
+     "name": "Letzte Kraxelei auf die Gipfelfläche",
+     "von_z": 1200,
+     "bis_z": 1345,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Tower_Ridge"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Tower Ridge, Castle Ridge, Observatory Ridge, North-East Buttress first ascent history description",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Tower_Ridge (Tower Ridge)",
+    "Seite geöffnet: https://www.montblanclines.com/products/ben-nevis-northeast-face (Tower Ridge)"
+   ],
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Tower_Ridge",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Schon am 3. September 1892 stiegen die Brüder Hopkinson den Grat ab. Seit einem Felssturz 2011 gilt der Kamin als Schlüsselstelle. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_OBSERVATORY_RIDGE",
+   "name": "Observatory Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1901,
+   "erstbegeher": "Harold Raeburn allein, 22. Juni 1901",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "V Diff (Winter V,4)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Grats in der Observatory Gully",
+     "lat": 56.8,
+     "lon": -5.001,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten und Verschneidungen",
+     "lat": 56.7995,
+     "lon": -5.0013,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilwand, rechts umgangen",
+     "lat": 56.7988,
+     "lon": -5.0016,
+     "z": 1130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Grat",
+     "lat": 56.798,
+     "lon": -5.002,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über Platten und Verschneidungen",
+     "von_z": 960,
+     "bis_z": 1090,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.eliteguides.co.uk/observatory-ridge-guide"
+    },
+    {
+     "name": "Steile Wand rechts umgehen",
+     "von_z": 1090,
+     "bis_z": 1150,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.eliteguides.co.uk/observatory-ridge-guide"
+    },
+    {
+     "name": "Zweite schwere Länge rechts über der Gully",
+     "von_z": 1150,
+     "bis_z": 1220,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.eliteguides.co.uk/observatory-ridge-guide"
+    },
+    {
+     "name": "Blockige Stufen zum Gipfel",
+     "von_z": 1220,
+     "bis_z": 1345,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/ben-nevis/150801"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Tower Ridge, Castle Ridge, Observatory Ridge, North-East Buttress first ascent history description",
+    "Observatory Ridge Ben Nevis route description pitches Raeburn 1901 slabs tower",
+    "Seite geöffnet: https://www.montblanclines.com/products/ben-nevis-northeast-face (Observatory Ridge)"
+   ],
+   "quellen": [
+    "http://www.electricscotland.com/history/mountaineering/bennevis.pdf",
+    "https://en.wikipedia.org/wiki/Harold_Raeburn",
+    "https://www.eliteguides.co.uk/observatory-ridge-guide",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face",
+    "https://www.summitpost.org/ben-nevis/150801"
+   ],
+   "offen": "Erste Winterbegehung 1920 durch Raeburn, Goggs und Mounsey. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_NORTH_EAST_BUTTRESS",
+   "name": "North-East Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "erstbegeher": "J. E. und B. Hopkinson, 6. September 1892",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V Diff (Winter IV,5)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter der First Platform",
+     "lat": 56.8007,
+     "lon": -4.9983,
+     "z": 893,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "First Platform",
+     "lat": 56.8,
+     "lon": -4.9988,
+     "z": 988,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der First Platform",
+     "lat": 56.7992,
+     "lon": -4.9993,
+     "z": 1120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Man-Trap und 40 Foot Corner",
+     "lat": 56.7982,
+     "lon": -5.0,
+     "z": 1254,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg auf die First Platform",
+     "von_z": 893,
+     "bis_z": 988,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.abacusmountainguides.com/blog/north-east-buttress-ben-nevis"
+    },
+    {
+     "name": "Langer ausgesetzter Grat",
+     "von_z": 988,
+     "bis_z": 1220,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lochaberguides.com/north-east-buttress-guide/"
+    },
+    {
+     "name": "Man-Trap, kurze leicht überhängende Stufe",
+     "von_z": 1220,
+     "bis_z": 1235,
+     "baustein": "Dach und Überhang",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lochaberguides.com/north-east-buttress-guide/"
+    },
+    {
+     "name": "40 Foot Corner und Ausstieg",
+     "von_z": 1235,
+     "bis_z": 1345,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://lochaberguides.com/north-east-buttress-guide/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Tower Ridge, Castle Ridge, Observatory Ridge, North-East Buttress first ascent history description",
+    "North-East Buttress Ben Nevis First Platform Man-Trap 40 Foot Corner climb description",
+    "Seite geöffnet: https://www.montblanclines.com/products/ben-nevis-northeast-face (Northeast Buttress)"
+   ],
+   "quellen": [
+    "http://www.electricscotland.com/history/mountaineering/bennevis.pdf",
+    "https://lochaberguides.com/north-east-buttress-guide/",
+    "https://www.abacusmountainguides.com/blog/north-east-buttress-ben-nevis",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Erste Winterbegehung April 1896 durch Naismith und Begleiter. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_POINT_FIVE_GULLY",
+   "name": "Point Five Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Ian Clough, D. Pipes, R. Shaw und J. M. Alexander, 12. bis 16. Januar 1959",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V,5",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Rinne",
+     "lat": 56.7992,
+     "lon": -5.0022,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enger senkrechter Kamin",
+     "lat": 56.7987,
+     "lon": -5.0023,
+     "z": 1140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rogue Pitch",
+     "lat": 56.7983,
+     "lon": -5.0024,
+     "z": 1190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Rinne",
+     "lat": 56.7975,
+     "lon": -5.0026,
+     "z": 1315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Eisplatte und senkrechtes Eis",
+     "von_z": 1070,
+     "bis_z": 1125,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/point-five-gully/165700"
+    },
+    {
+     "name": "Enger Eiskamin",
+     "von_z": 1125,
+     "bis_z": 1175,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/point-five-gully/165700"
+    },
+    {
+     "name": "Rogue Pitch mit überhängendem Ausstieg",
+     "von_z": 1175,
+     "bis_z": 1225,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/point-five-gully/165700"
+    },
+    {
+     "name": "Leichtere Rinne mit kurzen Eisstufen",
+     "von_z": 1225,
+     "bis_z": 1345,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/point-five-gully/165700"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Point Five Gully, Zero Gully, Orion Direct first ascent winter route line description",
+    "Point Five Gully 1959 first ascent Ian Clough fixed ropes six days",
+    "Seite geöffnet: https://www.summitpost.org/point-five-gully/165700 (Point Five Gully)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/point-five-gully/165700",
+    "https://www.mountainproject.com/route/108027604/point-five-gully",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face",
+    "https://www.thebmc.co.uk/en/5-of-the-best-scottish-winter-routes"
+   ],
+   "offen": "Die Erstbegeher arbeiteten sich in sechs Tagen mit Fixseilen und Haken hinauf. Marshall und Smith wiederholten die Rinne im Februar 1960 an einem Tag, das ist der beste Stil bis 1962. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_ZERO_GULLY",
+   "name": "Zero Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1957,
+   "erstbegeher": "Hamish MacInnes, Graham Nicol und Tom Patey, 18. Februar 1957",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V,4",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß zwischen Orion Face und Observatory Ridge",
+     "lat": 56.7997,
+     "lon": -5.0004,
+     "z": 997,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linksschräger Kamin",
+     "lat": 56.7992,
+     "lon": -5.0007,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quergang nach rechts zurück in die Rinne",
+     "lat": 56.7987,
+     "lon": -5.0009,
+     "z": 1130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Firnteil",
+     "lat": 56.7982,
+     "lon": -5.0011,
+     "z": 1220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichtes Schneeeis mit einer Stufe",
+     "von_z": 997,
+     "bis_z": 1060,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108027666/zero-gully"
+    },
+    {
+     "name": "Kamin bis zum runden Zacken",
+     "von_z": 1060,
+     "bis_z": 1100,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108027666/zero-gully"
+    },
+    {
+     "name": "Quergang über dünnes Eis und steile Stufen",
+     "von_z": 1100,
+     "bis_z": 1180,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108027666/zero-gully"
+    },
+    {
+     "name": "Firnrinne zur Gipfelfläche",
+     "von_z": 1180,
+     "bis_z": 1345,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108027666/zero-gully"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Point Five Gully, Zero Gully, Orion Direct first ascent winter route line description",
+    "Ben Nevis Zero Gully first ascent 1957 MacInnes Patey Nicol, Observatory Buttress Ordinary Route, Orion Directissima first ascent",
+    "Seite geöffnet: https://www.mountainproject.com/route/108027666/zero-gully (Zero Gully)"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/108027666/zero-gully",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face",
+    "https://www.summitpost.org/ben-nevis/150801"
+   ],
+   "offen": "300 m, 7 Seillängen. Wenig Sicherungen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_ORION_DIRECT",
+   "name": "Orion Face Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Robin Smith und Jimmy Marshall, 13. Februar 1960",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V,5",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg links unter der Zero Gully",
+     "lat": 56.79985,
+     "lon": -5.0002,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Basin",
+     "lat": 56.799,
+     "lon": -5.0,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Plattenrippe",
+     "lat": 56.79875,
+     "lon": -5.00045,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegskamin",
+     "lat": 56.7982,
+     "lon": -5.0005,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante des North-East Buttress",
+     "lat": 56.7977,
+     "lon": -5.0008,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne und flache Verschneidung",
+     "von_z": 980,
+     "bis_z": 1070,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/orion-face-direct/559565"
+    },
+    {
+     "name": "Steiler werdendes Eis zum Basin",
+     "von_z": 1070,
+     "bis_z": 1150,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/orion-face-direct/559565"
+    },
+    {
+     "name": "Schnee im Basin und Quergang nach rechts",
+     "von_z": 1150,
+     "bis_z": 1180,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/orion-face-direct/559565"
+    },
+    {
+     "name": "Schräge Bänder, Eiswand und bauchiges Eis",
+     "von_z": 1180,
+     "bis_z": 1260,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/orion-face-direct/559565"
+    },
+    {
+     "name": "Offene Verschneidung zum Ausstieg",
+     "von_z": 1260,
+     "bis_z": 1345,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/orion-face-direct/559565"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Point Five Gully, Zero Gully, Orion Direct first ascent winter route line description",
+    "Seite geöffnet: https://www.summitpost.org/orion-face-direct/559565 (Orion Face Direct)",
+    "Seite geöffnet: https://www.ukclimbing.com/news/2010/02/exclusive_video_marshallsmith_week-52032 (Orion Direct)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/orion-face-direct/559565",
+    "https://www.ukclimbing.com/news/2010/02/exclusive_video_marshallsmith_week-52032",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Etwa 300 bis 420 m, je nach Quelle. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_SMITH_S_ROUTE",
+   "name": "Smith’s Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": "Robin Smith und Jimmy Marshall, 8. Februar 1960",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V,5",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg an der Flanke des Gardyloo Buttress",
+     "lat": 56.7982,
+     "lon": -5.0036,
+     "z": 1185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand im Kamin",
+     "lat": 56.798,
+     "lon": -5.00375,
+     "z": 1215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneerinne über der Schlüsselstelle",
+     "lat": 56.79775,
+     "lon": -5.00395,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Kopf des Pfeilers",
+     "lat": 56.79735,
+     "lon": -5.00405,
+     "z": 1320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze erste Länge zum Kamin",
+     "von_z": 1185,
+     "bis_z": 1215,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/smith-s-route/498366"
+    },
+    {
+     "name": "Eiszapfen oder Linie links, fast senkrecht",
+     "von_z": 1215,
+     "bis_z": 1260,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 88,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/smith-s-route/498366"
+    },
+    {
+     "name": "Ausstieg nach links oder rechts",
+     "von_z": 1260,
+     "bis_z": 1345,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/smith-s-route/498366"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Green Gully, Glover's Chimney, Smith's Route Gardyloo Buttress first ascent description",
+    "Smith's Route Gardyloo Buttress 1960 first ascent Robin Smith Jimmy Marshall week Ben Nevis February",
+    "Seite geöffnet: https://www.summitpost.org/smith-s-route/498366 (Smith's Route)"
+   ],
+   "quellen": [
+    "https://www.summitpost.org/smith-s-route/498366",
+    "https://www.ukclimbing.com/news/2010/02/exclusive_video_marshallsmith_week-52032",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Etwa 130 m, 3 Seillängen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_OBSERVATORY_BUTTRESS",
+   "name": "Observatory Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1902,
+   "erstbegeher": "Harold Raeburn allein, Juni 1902",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "V Diff (Winter V,4)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Pfeilers in der Observatory Gully",
+     "lat": 56.7991,
+     "lon": -5.0027,
+     "z": 1076,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glatte Platten",
+     "lat": 56.7987,
+     "lon": -5.0029,
+     "z": 1140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefer Kamin",
+     "lat": 56.7983,
+     "lon": -5.003,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": 56.7975,
+     "lon": -5.0031,
+     "z": 1310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Glatte Platten zum Sicherungsplatz",
+     "von_z": 1076,
+     "bis_z": 1140,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.electricscotland.com/history/mountaineering/bennevis.pdf"
+    },
+    {
+     "name": "Tief eingeschnittener Kamin",
+     "von_z": 1140,
+     "bis_z": 1200,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.electricscotland.com/history/mountaineering/bennevis.pdf"
+    },
+    {
+     "name": "Bänder und schräge Platten",
+     "von_z": 1200,
+     "bis_z": 1345,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.electricscotland.com/history/mountaineering/bennevis.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Echo Wall MacLeod 2008, Agrippa 1983, Orion Directissima 1994, Observatory Buttress climb",
+    "Orion Directissima Ben Nevis winter VI first ascent, Observatory Buttress Ordinary Route V Diff description",
+    "Observatory Buttress Original Route Ben Nevis Raeburn 1902 slabs Observatory Gully description"
+   ],
+   "quellen": [
+    "http://www.electricscotland.com/history/mountaineering/bennevis.pdf",
+    "https://en.wikipedia.org/wiki/Harold_Raeburn",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Erste Winterbegehung 9. Februar 1960 durch Marshall und Smith. Die Abschnitte stammen aus Bruchstücken des alten Club-Führers, die Zuordnung ist unsicher. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_GREEN_GULLY",
+   "name": "Green Gully",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "erstbegeher": "Harold Raeburn und E. Phildius, April 1906",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV,4",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Rinne in der oberen Coire na Ciste",
+     "lat": 56.799,
+     "lon": -5.009,
+     "z": 1075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Eisstufe",
+     "lat": 56.7987,
+     "lon": -5.0097,
+     "z": 1110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Eisstufe",
+     "lat": 56.7985,
+     "lon": -5.0105,
+     "z": 1139,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zwischen Comb und No. 3 Gully Buttress",
+     "lat": 56.7978,
+     "lon": -5.011,
+     "z": 1214,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gute erste Eislänge",
+     "von_z": 1075,
+     "bis_z": 1110,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.masterplan-mountaineering.co.uk/2014/12/green-gully/"
+    },
+    {
+     "name": "Drei Eisstufen",
+     "von_z": 1110,
+     "bis_z": 1170,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.masterplan-mountaineering.co.uk/2014/12/green-gully/"
+    },
+    {
+     "name": "Leichte Länge zum Ausstieg",
+     "von_z": 1170,
+     "bis_z": 1214,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.masterplan-mountaineering.co.uk/2014/12/green-gully/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Green Gully, Glover's Chimney, Smith's Route Gardyloo Buttress first ascent description",
+    "Green Gully Ben Nevis winter route description pitches Comb Buttress Number 3 Gully Buttress",
+    "Seite geöffnet: https://www.masterplan-mountaineering.co.uk/2014/12/green-gully/ (Green Gully)"
+   ],
+   "quellen": [
+    "https://www.masterplan-mountaineering.co.uk/2014/12/green-gully/",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face",
+    "https://en.wikipedia.org/wiki/Harold_Raeburn",
+    "https://www.ukclimbing.com/articles/destinations/ben_nevis_winter-2218"
+   ],
+   "offen": "UKC nennt April 1904, Wikipedia und Mont Blanc Lines 1906. Lage der Rinne frei geschätzt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_GLOVER_S_CHIMNEY",
+   "name": "Glover’s Chimney",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1902,
+   "erstbegeher": "George Glover, Jane und William Inglis Clark, 27. Juni 1902",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Difficult (Winter III,4)",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg aus der Coire na Ciste",
+     "lat": 56.7993,
+     "lon": -5.0073,
+     "z": 1147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der ersten Eisstufe",
+     "lat": 56.7991,
+     "lon": -5.0068,
+     "z": 1160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlusskamins",
+     "lat": 56.7989,
+     "lon": -5.0061,
+     "z": 1175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tower Gap am Tower Ridge",
+     "lat": 56.7987,
+     "lon": -5.0058,
+     "z": 1190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile erste Länge",
+     "von_z": 1147,
+     "bis_z": 1160,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gloovers-chimney/156504"
+    },
+    {
+     "name": "Schneerinne",
+     "von_z": 1160,
+     "bis_z": 1175,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.expeditionguide.com/Glovers%20Chimney.htm"
+    },
+    {
+     "name": "Schlusskamin in die Scharte",
+     "von_z": 1175,
+     "bis_z": 1190,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.expeditionguide.com/Glovers%20Chimney.htm"
+    },
+    {
+     "name": "Oberer Tower Ridge zum Gipfel",
+     "von_z": 1190,
+     "bis_z": 1345,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.expeditionguide.com/Glovers%20Chimney.htm"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Green Gully, Glover's Chimney, Smith's Route Gardyloo Buttress first ascent description",
+    "Glover's Chimney Ben Nevis first winter ascent 1935 Tower Gap Chimney history",
+    "Seite geöffnet: http://www.expeditionguide.com/Glovers%20Chimney.htm (Glover's Chimney)"
+   ],
+   "quellen": [
+    "https://climbing-history.org/crag/16877/ben-nevis",
+    "http://www.electricscotland.com/history/mountaineering/bennevis.pdf",
+    "https://www.summitpost.org/gloovers-chimney/156504",
+    "http://www.expeditionguide.com/Glovers%20Chimney.htm",
+    "https://www.scotland.org.uk/scottish-mountaineers/george-graham-macphee"
+   ],
+   "offen": "Erste Winterbegehung 17. März 1935 durch Macphee, Williams und Henderson. Der alte Club-Führer deutet an, dass 1902 nur der Schneehang bis unter die Felsen sicher ist. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_AGRIPPA",
+   "name": "Agrippa",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Pete Whillance und Rab Anderson, 29. August 1983",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E5 6b",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am rechten Teil von Carn Dearg Buttress",
+     "lat": 56.8051,
+     "lon": -5.0099,
+     "z": 860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Mitte der Wand",
+     "lat": 56.805,
+     "lon": -5.0104,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil des Pfeilers",
+     "lat": 56.8048,
+     "lon": -5.0109,
+     "z": 1010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Kletterei am Kopf des Pfeilers",
+     "lat": 56.8046,
+     "lon": -5.0115,
+     "z": 1080,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten zum steilen Wandteil",
+     "von_z": 860,
+     "bis_z": 940,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/ben-nevis/area/2940110931"
+    },
+    {
+     "name": "Schlüssellänge in der steilen Wand",
+     "von_z": 940,
+     "bis_z": 1010,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbing-history.org/crag/16877/ben-nevis"
+    },
+    {
+     "name": "Leichtere Längen zum Kopf",
+     "von_z": 1010,
+     "bis_z": 1080,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/united-kingdom/ben-nevis/area/2940110931"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Ben Nevis Echo Wall MacLeod 2008, Agrippa 1983, Orion Directissima 1994, Observatory Buttress climb",
+    "Agrippa E5 Ben Nevis Carn Dearg Buttress Whillance Anderson line pitches Echo Wall location Comb",
+    "Agrippa Ben Nevis E5 6b pitches Carn Dearg Buttress Torro King Kong climb description"
+   ],
+   "quellen": [
+    "https://climbing-history.org/crag/16877/ben-nevis",
+    "https://www.thecrag.com/en/climbing/united-kingdom/ben-nevis/area/2940110931"
+   ],
+   "offen": "Verlauf und Seillängen wurden nicht gefunden, die Linie im rechten Wandteil ist frei geschätzt. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_ORION_DIRECTISSIMA",
+   "name": "Orion Directissima",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Simon Richardson und R. Webb, April 1994",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI,5",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Fuß des Orion Face",
+     "lat": 56.7998,
+     "lon": -5.0003,
+     "z": 985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dünne Wandkletterei am Anfang",
+     "lat": 56.7994,
+     "lon": -5.0003,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gerade durch das Basin",
+     "lat": 56.7989,
+     "lon": -5.0003,
+     "z": 1140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schöne Verschneidung oben",
+     "lat": 56.7982,
+     "lon": -5.0007,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dünne Wandkletterei",
+     "von_z": 985,
+     "bis_z": 1060,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/orion_directissima-150903"
+    },
+    {
+     "name": "Gerade über das Basin",
+     "von_z": 1060,
+     "bis_z": 1180,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/orion_directissima-150903"
+    },
+    {
+     "name": "Verschneidung zum Ausstieg",
+     "von_z": 1180,
+     "bis_z": 1345,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/orion_directissima-150903"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Ben Nevis Echo Wall MacLeod 2008, Agrippa 1983, Orion Directissima 1994, Observatory Buttress climb",
+    "Ben Nevis Zero Gully first ascent 1957 MacInnes Patey Nicol, Observatory Buttress Ordinary Route, Orion Directissima first ascent",
+    "Orion Directissima Ben Nevis winter VI first ascent, Observatory Buttress Ordinary Route V Diff description",
+    "Orion Directissima 1994 first ascent Ben Nevis Orion Face new direct line"
+   ],
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/ben_nevis-16877/orion_directissima-150903",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Gerade Variante der Orion Direct, etwa 375 m. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BEN_NEVIS_ECHO_WALL",
+   "name": "Echo Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2008,
+   "erstbegeher": "Dave MacLeod, 28. Juli 2008",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "E11 (etwa französisch 8c)",
+   "grad_uiaa": "X",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Band unter der Kante an der Nordwand des Carn Dearg",
+     "lat": 56.8056,
+     "lon": -5.0112,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle an der Kante",
+     "lat": 56.8055,
+     "lon": -5.0114,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Seillänge",
+     "lat": 56.8054,
+     "lon": -5.0117,
+     "z": 1010,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sehr schwere, kaum gesicherte Kante",
+     "von_z": 940,
+     "bis_z": 975,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/echo-wall-ben-nevis-by-dave-macleod.html"
+    },
+    {
+     "name": "Leichterer, fast ungesicherter Ausstieg",
+     "von_z": 975,
+     "bis_z": 1010,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/echo-wall-ben-nevis-by-dave-macleod.html"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Ben Nevis Echo Wall MacLeod 2008, Agrippa 1983, Orion Directissima 1994, Observatory Buttress climb",
+    "Agrippa E5 Ben Nevis Carn Dearg Buttress Whillance Anderson line pitches Echo Wall location Comb",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/echo-wall-ben-nevis-by-dave-macleod.html (Echo Wall)"
+   ],
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/echo-wall-ben-nevis-by-dave-macleod.html",
+    "https://climbing-history.org/crag/16877/ben-nevis",
+    "https://www.montblanclines.com/products/ben-nevis-northeast-face"
+   ],
+   "offen": "Eine Seillänge von 70 m, mit der Höhe nur ein kurzer Teil des Berges. Die Lage ist frei geschätzt, eine gefundene Koordinate passt nicht zur Nordwand. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Mountain Track)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Achintee im Glen Nevis",
+     "lat": 56.8103,
+     "lon": -5.076,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel beim Lochan Meall an t-Suidhe",
+     "lat": 56.806,
+     "lon": -5.043,
+     "z": 570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung des Red Burn",
+     "lat": 56.799,
+     "lon": -5.036,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kehren am Westhang",
+     "lat": 56.7985,
+     "lon": -5.03,
+     "z": 913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der Gipfelfläche über Five Finger Gully",
+     "lat": 56.796,
+     "lon": -5.015,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Saumpfad zum Lochan",
+     "von_z": 20,
+     "bis_z": 570,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ben-nevis.com/walks/ascent_routes/ascent_routes.php"
+    },
+    {
+     "name": "Über den Red Burn auf den rauen Weg",
+     "von_z": 570,
+     "bis_z": 650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    },
+    {
+     "name": "Weite Kehren durch Blöcke und Geröll",
+     "von_z": 650,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    },
+    {
+     "name": "Gipfelfläche zwischen den Rinnen Five Finger und Gardyloo",
+     "von_z": 1200,
+     "bis_z": 1345,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Ledge Route, Carn Mor Dearg Arete, Mountain Track Pony Track route description summit",
+    "Ben Nevis Mountain Track route Achintee Red Burn zig-zags Five Finger Gully summit path description"
+   ],
+   "quellen": [
+    "https://ben-nevis.com/walks/ascent_routes/ascent_routes.php",
+    "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+   ],
+   "offen": "Derselbe Weg wie der Mountain Track. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "ROUTE_BEN_NEVIS_MOUNTAIN_TRACK"
+  },
+  {
+   "id": "MM_NEU_OBJ_EUROPE_OUTSIDE_ALPS_SCOTTISH_HIGHLANDS_BEN_NEVIS_ABSTIEG",
+   "name": "Abstieg (Mountain Track)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Achintee im Glen Nevis",
+     "lat": 56.8103,
+     "lon": -5.076,
+     "z": 20,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel beim Lochan Meall an t-Suidhe",
+     "lat": 56.806,
+     "lon": -5.043,
+     "z": 570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung des Red Burn",
+     "lat": 56.799,
+     "lon": -5.036,
+     "z": 650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kehren am Westhang",
+     "lat": 56.7985,
+     "lon": -5.03,
+     "z": 913,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand der Gipfelfläche über Five Finger Gully",
+     "lat": 56.796,
+     "lon": -5.015,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Ben Nevis",
+     "lat": 56.79689,
+     "lon": -5.00368,
+     "z": 1345,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Saumpfad zum Lochan",
+     "von_z": 20,
+     "bis_z": 570,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ben-nevis.com/walks/ascent_routes/ascent_routes.php"
+    },
+    {
+     "name": "Über den Red Burn auf den rauen Weg",
+     "von_z": 570,
+     "bis_z": 650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 5,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    },
+    {
+     "name": "Weite Kehren durch Blöcke und Geröll",
+     "von_z": 650,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    },
+    {
+     "name": "Gipfelfläche zwischen den Rinnen Five Finger und Gardyloo",
+     "von_z": 1200,
+     "bis_z": 1345,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Ben Nevis Mountain Track route Achintee Red Burn zig-zags Five Finger Gully summit path description"
+   ],
+   "quellen": [
+    "https://www.walkhighlands.co.uk/fortwilliam/bennevis.shtml"
+   ],
+   "offen": "Derselbe Weg, hier abwärts. Bei Nebel führen Wegränder nahe an steile Rinnen. Die Linie auf der Karte und die Höhen sind geschätzt.",
+   "gleich_wie": "ROUTE_BEN_NEVIS_MOUNTAIN_TRACK"
+  }
+ ]
+}
