@@ -1,0 +1,2069 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_WOLF_S_HEAD",
+ "name": "Wolf's Head",
+ "hoehe": 3703,
+ "lat": 42.78051,
+ "lon": -109.23291,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Wolf's Head",
+   "lat": 42.78051,
+   "lon": -109.23291,
+   "z": 3703,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "see",
+   "name": "Cirque Lake",
+   "lat": 42.777,
+   "lon": -109.2295,
+   "z": 3370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105967159/south-face-left"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_WOLF_S_HEAD_EAST_RIDGE",
+   "name": "East Ridge (Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "William Buckingham",
+    "William Plummer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.6",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Platten über dem Cirque Lake",
+     "lat": 42.7793,
+     "lon": -109.2302,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Tiger Tower und Kopf",
+     "lat": 42.78025,
+     "lon": -109.23065,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Türme",
+     "lat": 42.78035,
+     "lon": -109.2314,
+     "z": 3610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stelle mit den Haken",
+     "lat": 42.78045,
+     "lon": -109.232,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hohe Gratschneide",
+     "lat": 42.78048,
+     "lon": -109.2325,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Bänder und Risse zum Sattel",
+     "von_z": 3430,
+     "bis_z": 3570,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge"
+    },
+    {
+     "name": "Schmale Gratschneide und freie Platte",
+     "von_z": 3570,
+     "bis_z": 3610,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge"
+    },
+    {
+     "name": "Enger Kamin an den Türmen",
+     "von_z": 3610,
+     "bis_z": 3650,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge"
+    },
+    {
+     "name": "Heikle Platte an alten Haken und Risse auf die Schneide",
+     "von_z": 3650,
+     "bis_z": 3680,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge"
+    },
+    {
+     "name": "Kamin, Loch zurück auf die Nordseite und Gipfelstufen",
+     "von_z": 3680,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105848762/east-ridge",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-southern-section/",
+    "https://www.summitpost.org/wolfs-head/150579"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.mountainproject.com/route/105848762/east-ridge (East Ridge)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-wind-rivers-southern-section/ (AAJ 1960)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)"
+   ],
+   "offen": "Belegt: 28. August 1959, etwa 300 m, 10 Seillängen, IV 5.6 (andere Quellen III oder 5.5). Der erste Sattel wurde von unten über Bänder erreicht, heute auch über den Tiger Tower mit Abseilen. Lage und Höhen der Zwischenpunkte sind geschätzt. Die Spielliste nennt Harry Bell, das ist falsch."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_WEST_FACE",
+   "name": "West Face (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.0",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westseite",
+     "lat": 42.781,
+     "lon": -109.2348,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufen in der Westwand",
+     "lat": 42.7807,
+     "lon": -109.2339,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen unten",
+     "von_z": 3480,
+     "bis_z": 3600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    },
+    {
+     "name": "Stufen oben",
+     "von_z": 3600,
+     "bis_z": 3703,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/wolfs-head/150579"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)"
+   ],
+   "offen": "Nur der Name ist belegt. Laut SummitPost führt Kelsey eine West Face mit 5.0. Verlauf, Jahr und Erstbegeher fehlen; die Linie ist ganz geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "ROUTE_MX_WOLF_S_HEAD_EAST_FACE",
+   "name": "East Face (nur Spielliste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostseite",
+     "lat": 42.7799,
+     "lon": -109.2306,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostseite",
+     "lat": 42.7803,
+     "lon": -109.2315,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 3480,
+     "bis_z": 3590,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    },
+    {
+     "name": "Oberer Teil und Grat",
+     "von_z": 3590,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/wolfs-head/150579"
+   ],
+   "gesucht": [
+    "Wolf's Head Wind River \"East Face\" first ascent 1962 American Alpine Journal Cirque of the Towers",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)"
+   ],
+   "offen": "Nur der Name ist belegt, und zwar nur durch die Spielliste. In keiner geöffneten Quelle stand eine East Face am Wolf's Head; Jahr 1962 und James Harrison sind nicht bestätigt. Verlauf und Grad ganz geschätzt."
+  },
+  {
+   "id": "ROUTE_MX_WOLF_S_HEAD_SOUTH_FACE",
+   "name": "South Face, Center",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Mitte am Fuß der Südwand",
+     "lat": 42.7796,
+     "lon": -109.2326,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Risse in der Wandmitte",
+     "lat": 42.78,
+     "lon": -109.23275,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "lat": 42.7803,
+     "lon": -109.23285,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Wand",
+     "von_z": 3450,
+     "bis_z": 3570,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    },
+    {
+     "name": "Schwerste Stelle in der Mitte",
+     "von_z": 3570,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3703,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/wolfs-head/150579"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost nennt nach Kelsey eine South Face, Center mit 5.10+. Jahr und Erstbegeher fehlen, die Linie ist ganz geschätzt. Die Spielliste nennt nur \"South Face\"."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_SOUTH_FACE_LEFT",
+   "name": "South Face, Left",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Jerry Fuller"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.8",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter dem großen Turm",
+     "lat": 42.7795,
+     "lon": -109.2316,
+     "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine",
+     "lat": 42.7799,
+     "lon": -109.2317,
+     "z": 3530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuppen und Platte",
+     "lat": 42.7802,
+     "lon": -109.23185,
+     "z": 3610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Ostgrat",
+     "lat": 42.78042,
+     "lon": -109.2321,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kamine",
+     "von_z": 3440,
+     "bis_z": 3530,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967159/south-face-left"
+    },
+    {
+     "name": "Schuppen",
+     "von_z": 3530,
+     "bis_z": 3610,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967159/south-face-left"
+    },
+    {
+     "name": "Platte zum Ostgrat",
+     "von_z": 3610,
+     "bis_z": 3655,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967159/south-face-left"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3655,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105967159/south-face-left"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105967159/south-face-left",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Seite geöffnet https://www.mountainproject.com/route/105967159/south-face-left (South Face-Left)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 1966, etwa 245 m, IV 5.8, Kamine, Schuppen und Platte bis zum Ostgrat; erste freie Begehung 1978 durch Buck Tilley. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_SOUTH_FACE_RIGHT",
+   "name": "South Face, Right",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1988,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "George Esson",
+    "Jim Montgomery"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.10a",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Grasbänder links vom schmutzigen Kamin",
+     "lat": 42.77975,
+     "lon": -109.2321,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites schräges Band",
+     "lat": 42.7801,
+     "lon": -109.23225,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung",
+     "lat": 42.78033,
+     "lon": -109.2324,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über der Gratschneide",
+     "lat": 42.78046,
+     "lon": -109.23262,
+     "z": 3682,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegslänge",
+     "von_z": 3500,
+     "bis_z": 3580,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107805648/south-face-right"
+    },
+    {
+     "name": "Rampe nach links",
+     "von_z": 3580,
+     "bis_z": 3640,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107805648/south-face-right"
+    },
+    {
+     "name": "Große rechts offene Verschneidung",
+     "von_z": 3640,
+     "bis_z": 3682,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107805648/south-face-right"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3682,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107805648/south-face-right"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/107805648/south-face-right",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.mountainproject.com/route/107805648/south-face-right (South Face Right)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 1988, vier Seillängen, III 5.10a, endet über der Gratschneide auf dem Ostgrat. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_DRIESE_KEHOE",
+   "name": "Driese-Kehoe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Ken Driese",
+    "Mike Kehoe"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.10",
+   "grad_uiaa": "7",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tiefe rechts offene Verschneidung",
+     "lat": 42.77945,
+     "lon": -109.2323,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange saubere Verschneidungen",
+     "lat": 42.7799,
+     "lon": -109.2324,
+     "z": 3510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem großen Dach",
+     "lat": 42.78018,
+     "lon": -109.2325,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende auf dem Ostgrat",
+     "lat": 42.78045,
+     "lon": -109.2324,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Verschneidung",
+     "von_z": 3420,
+     "bis_z": 3510,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113397842/driese-kehoe"
+    },
+    {
+     "name": "Verschneidungen die Südwand hinauf",
+     "von_z": 3510,
+     "bis_z": 3600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113397842/driese-kehoe"
+    },
+    {
+     "name": "Quergang unter dem großen Dach",
+     "von_z": 3600,
+     "bis_z": 3660,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113397842/driese-kehoe"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/113397842/driese-kehoe"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/113397842/driese-kehoe",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.mountainproject.com/route/113397842/driese-kehoe (Driese-Kehoe)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 1981, etwa 260 m, 8 Seillängen, III 5.10, Verschneidungen bis zu einem großen Dach, Quergang in der sechsten Länge. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_DIRECT_SOUTHWEST_FACE",
+   "name": "Direct Southwest Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Yvon Chouinard",
+    "Ken Weeks"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.9",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß am Knick zur Südwand",
+     "lat": 42.7799,
+     "lon": -109.2342,
+     "z": 3390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter flacher Kamin",
+     "lat": 42.7801,
+     "lon": -109.2339,
+     "z": 3490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwerste Länge",
+     "lat": 42.7803,
+     "lon": -109.2336,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 42.78045,
+     "lon": -109.23325,
+     "z": 3660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter, nach rechts geneigter Kamin",
+     "von_z": 3390,
+     "bis_z": 3490,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b58a5d45-2ce3-5542-a544-ded518396a40/direct-southwest-face"
+    },
+    {
+     "name": "Risse",
+     "von_z": 3490,
+     "bis_z": 3590,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b58a5d45-2ce3-5542-a544-ded518396a40/direct-southwest-face"
+    },
+    {
+     "name": "Schlüssellänge",
+     "von_z": 3590,
+     "bis_z": 3660,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b58a5d45-2ce3-5542-a544-ded518396a40/direct-southwest-face"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3660,
+     "bis_z": 3703,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b58a5d45-2ce3-5542-a544-ded518396a40/direct-southwest-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b58a5d45-2ce3-5542-a544-ded518396a40/direct-southwest-face",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/b58a5d45-2ce3-5542-a544-ded518396a40/direct-southwest-face (Direct Southwest Face)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 1960, etwa 7 Seillängen und 335 m, III, 5.6 bis 5.9, Einstieg am Fuß der Westseite, wo der Pfeiler zur Südwand umbiegt. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_FRED_BECKEY_S_ROUTE",
+   "name": "Fred Beckey's Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Fred Beckey"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9+",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter der Daumennadel",
+     "lat": 42.77985,
+     "lon": -109.23345,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Riss",
+     "lat": 42.7801,
+     "lon": -109.23335,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geneigter Kamin",
+     "lat": 42.78028,
+     "lon": -109.2332,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glatter Riss oben",
+     "lat": 42.78042,
+     "lon": -109.23305,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Körperbreiter Riss",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110900212/fred-beckeys-route"
+    },
+    {
+     "name": "Geneigter Kamin",
+     "von_z": 3500,
+     "bis_z": 3580,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110900212/fred-beckeys-route"
+    },
+    {
+     "name": "Sauberer Riss",
+     "von_z": 3580,
+     "bis_z": 3655,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110900212/fred-beckeys-route"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 3655,
+     "bis_z": 3703,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110900212/fred-beckeys-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/110900212/fred-beckeys-route",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/110900212/fred-beckeys-route (Fred Beckey's Route)",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 6 Seillängen, etwa 300 m, 5.9+, Einstieg unter der Daumennadel, breiter Riss, geneigter Kamin, sauberer Riss. Das Jahr ist nicht angegeben. Möglich, dass es dieselbe Linie wie die Direct Southwest Face ist. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_BRASS_MONKEY",
+   "name": "Brass Monkey",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Brandon Gust",
+    "Paul Kimbrough"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.12c",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Platte mit Fingerrissen",
+     "lat": 42.77962,
+     "lon": -109.23275,
+     "z": 3455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der dritten Seillänge",
+     "lat": 42.77998,
+     "lon": -109.2329,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüssellänge",
+     "lat": 42.78022,
+     "lon": -109.23295,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kantiger Grat mit Dächern",
+     "lat": 42.7804,
+     "lon": -109.23295,
+     "z": 3675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fingerrisse in der Platte",
+     "von_z": 3455,
+     "bis_z": 3560,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    },
+    {
+     "name": "Schlüssellänge",
+     "von_z": 3560,
+     "bis_z": 3620,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    },
+    {
+     "name": "Dächer am kantigen Grat",
+     "von_z": 3620,
+     "bis_z": 3675,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3675,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/ (AAJ 2018)",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: erste freie Begehung im Sommer 2017, III 5.12c, an der Südwand, von 2012 bis 2016 vorbereitet. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_GREEN_DRAGON",
+   "name": "Green Dragon",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Brandon Gust",
+    "Paul Kimbrough"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.11",
+   "grad_uiaa": "8",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gemeinsamer Einstieg mit Brass Monkey",
+     "lat": 42.77962,
+     "lon": -109.23278,
+     "z": 3455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach links",
+     "lat": 42.77998,
+     "lon": -109.23305,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuppenreihe",
+     "lat": 42.7802,
+     "lon": -109.23325,
+     "z": 3625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drachenschwanz",
+     "lat": 42.78043,
+     "lon": -109.23312,
+     "z": 3684,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste drei Längen wie Brass Monkey",
+     "von_z": 3455,
+     "bis_z": 3560,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    },
+    {
+     "name": "Schuppen nach links",
+     "von_z": 3560,
+     "bis_z": 3625,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    },
+    {
+     "name": "Risse zum Drachenschwanz",
+     "von_z": 3625,
+     "bis_z": 3684,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    },
+    {
+     "name": "Felszacke und Gipfelgrat",
+     "von_z": 3684,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/wolfs-head-brass-monkey-and-green-dragon/ (AAJ 2018)",
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 2017, III 5.11 PG-13, Rissfolgen westlich von Brass Monkey, die ersten drei Längen gemeinsam, Ausstieg über eine kleine Zacke. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_RED_CLOUD",
+   "name": "Red Cloud",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Greg Collins",
+    "Brandon Gust"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.12-",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß unter dem roten Speer",
+     "lat": 42.78008,
+     "lon": -109.23268,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Red Spear Verschneidung",
+     "lat": 42.78028,
+     "lon": -109.23272,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelgrat",
+     "lat": 42.78043,
+     "lon": -109.23278,
+     "z": 3675,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in der Wand",
+     "von_z": 3560,
+     "bis_z": 3620,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110825691/red-cloud"
+    },
+    {
+     "name": "Rote Verschneidung",
+     "von_z": 3620,
+     "bis_z": 3675,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110825691/red-cloud"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3675,
+     "bis_z": 3703,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110825691/red-cloud"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/110825691/red-cloud",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "\"Wind Walker\" Wolf's Head traverse first ascent; Wolf's Head \"Red Cloud\" 5.12 Red Spear dihedral first ascent year",
+    "Seite geöffnet https://mountainproject.com/route/110825691/red-cloud (Red Cloud)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: Südwand unter dem Gipfel, auffällige rote Verschneidung, 6 Seillängen, etwa 120 m, IV 5.12-. Das Jahr steht nicht da. Lage und Höhen der Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_WHITE_BUFFALO",
+   "name": "White Buffalo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [
+    "Greg Collins",
+    "Kent McBride"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.13a",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der harten Längen",
+     "lat": 42.78012,
+     "lon": -109.23255,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängender Teil",
+     "lat": 42.7803,
+     "lon": -109.23262,
+     "z": 3630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelgrat",
+     "lat": 42.78044,
+     "lon": -109.23266,
+     "z": 3678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Längen",
+     "von_z": 3580,
+     "bis_z": 3630,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111959262/white-buffalo"
+    },
+    {
+     "name": "Schwerste Länge",
+     "von_z": 3630,
+     "bis_z": 3678,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111959262/white-buffalo"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 3678,
+     "bis_z": 3703,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111959262/white-buffalo"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/111959262/white-buffalo",
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/111959262/white-buffalo (White Buffalo)",
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Belegt: 5 Seillängen, etwa 105 m, IV 5.12d bis 5.13a. Jahr und genaue Linie stehen nicht da; die Linie ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_DIRECT_SOUTH_FACE",
+   "name": "Direct South Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11a",
+   "grad_uiaa": "8",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Direkter Fuß unter dem Gipfel",
+     "lat": 42.77968,
+     "lon": -109.2329,
+     "z": 3445,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 42.78005,
+     "lon": -109.23283,
+     "z": 3565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse",
+     "von_z": 3445,
+     "bis_z": 3565,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105848711"
+    },
+    {
+     "name": "Steile Gipfelwand",
+     "von_z": 3565,
+     "bis_z": 3703,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105848711"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Nur der Name ist belegt. Mountain Project listet sie mit 5.11a. Jahr, Erstbegeher und Verlauf fehlen; die Linie ist ganz geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_WIND_WALKER_TRAVERSE",
+   "name": "Wind Walker Traverse",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9-",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Beginn des Quergangs am Westfuß",
+     "lat": 42.78045,
+     "lon": -109.2347,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange Bänder",
+     "lat": 42.78015,
+     "lon": -109.2333,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende am Grat",
+     "lat": 42.78046,
+     "lon": -109.2328,
+     "z": 3680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräg hinauf",
+     "von_z": 3420,
+     "bis_z": 3520,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105848711"
+    },
+    {
+     "name": "Langer Quergang",
+     "von_z": 3520,
+     "bis_z": 3680,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105848711"
+    },
+    {
+     "name": "Gratende",
+     "von_z": 3680,
+     "bis_z": 3703,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/105848711"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/area/105848711"
+   ],
+   "gesucht": [
+    "\"Wind Walker\" Wolf's Head traverse first ascent; Wolf's Head \"Red Cloud\" 5.12 Red Spear dihedral first ascent year",
+    "\"Wind Walker Traverse\" Wolf's Head 5.9 Cirque of the Towers first ascent description",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)"
+   ],
+   "offen": "Nur der Name ist belegt. Mountain Project listet sie mit 5.9-. Jahr, Erstbegeher und Verlauf fehlen; die Linie ist ganz geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (West Face)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.0",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westseite",
+     "lat": 42.781,
+     "lon": -109.2348,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stufen in der Westwand",
+     "lat": 42.7807,
+     "lon": -109.2339,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen unten",
+     "von_z": 3480,
+     "bis_z": 3600,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    },
+    {
+     "name": "Stufen oben",
+     "von_z": 3600,
+     "bis_z": 3703,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/wolfs-head/150579"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/wolfs-head/150579"
+   ],
+   "gesucht": [
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Wind Rivers \"Red Cloud\" OR \"Green Dragon\" OR \"Brass Monkey\" first free ascent AAJ Collins McBride White Buffalo",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)"
+   ],
+   "offen": "Nur der Name ist belegt. Die West Face hat mit 5.0 den niedrigsten genannten Grad, ist also der leichteste Weg. Ihr Verlauf ist ganz geschätzt. Der bekannte Normalweg ist der Ostgrat mit 5.6.",
+   "gleich_wie": "MM_NEU_WOLF_S_HEAD_WEST_FACE"
+  },
+  {
+   "id": "MM_NEU_WOLF_S_HEAD_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen nach Westen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schuttrinne nach Osten",
+     "lat": 42.7799,
+     "lon": -109.2345,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Overhanging Tower",
+     "lat": 42.78075,
+     "lon": -109.2344,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Abseilstellen im Westen",
+     "lat": 42.7807,
+     "lon": -109.2337,
+     "z": 3610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Wolf's Head",
+     "lat": 42.78051,
+     "lon": -109.23291,
+     "z": 3703,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Letzte Abseilstelle und Rinne",
+     "von_z": 3420,
+     "bis_z": 3560,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge",
+     "abseilen": true,
+     "hoehe_m": 30
+    },
+    {
+     "name": "Pfad zur Scharte",
+     "von_z": 3560,
+     "bis_z": 3610,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge"
+    },
+    {
+     "name": "Abseilen über die Westseite",
+     "von_z": 3610,
+     "bis_z": 3703,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105848762/east-ridge",
+     "abseilen": true,
+     "hoehe_m": 90
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105848762/east-ridge",
+    "https://www.summitpost.org/wolfs-head/150579"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105848762/east-ridge (East Ridge, Abstieg)",
+    "Seite geöffnet https://www.summitpost.org/wolfs-head/150579 (Wolf's Head)",
+    "Wolf's Head Cirque of the Towers east ridge first ascent 1959 other routes south face",
+    "Wolf's Head Cirque of Towers West Face first ascent OR \"Beckey\" 1960s OR \"Orrin Bonney\" early ascent AAJ south face center",
+    "Seite geöffnet https://www.mountainproject.com/area/105848711 (Routenliste)"
+   ],
+   "offen": "Belegt: Abseilen nach Westen, Pfad nach Süden zur Scharte vor dem Overhanging Tower, letzte Abseilstelle in die Rinne und nach Osten in den Talkessel. Höhen und Meter geschätzt; das Jahr meint die Erstbegehung des Ostgrats.",
+   "endet_unter_gipfel": true
+  }
+ ]
+}
