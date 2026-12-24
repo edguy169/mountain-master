@@ -869,7 +869,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 91.1 Bariloche mit Frey, Cerro Catedral (1 Ziele, 0 Einträge)
 
-- [ ] Cerro Catedral (2405 m), 0, `recherche/massiv_85/NEU_Bariloche mit Frey_Cerro Catedral.json`
+- [x] Cerro Catedral (2405 m), 0, `recherche/massiv_85/NEU_Bariloche mit Frey_Cerro Catedral.json`
 
 ### Stück 92.1 Bariloche mit Frey, Tronador (1 Ziele, 0 Einträge)
 
