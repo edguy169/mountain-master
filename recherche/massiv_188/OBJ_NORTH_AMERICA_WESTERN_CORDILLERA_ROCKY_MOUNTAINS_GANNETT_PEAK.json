@@ -1,0 +1,1369 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GANNETT_PEAK",
+ "name": "Gannett Peak",
+ "hoehe": 4209,
+ "lat": 43.18425,
+ "lon": -109.65421,
+ "gestein": [
+  "Granit"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gannett Peak",
+   "lat": 43.18425,
+   "lon": -109.65421,
+   "z": 4209,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Gannett_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GANNETT_PEAK_GOOSENECK_GLACIER_ROUTE",
+   "name": "Gooseneck Glacier Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Arthur Tate",
+    "Floyd Stahlnaker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3, Schnee bis 40°",
+   "grad_uiaa": "1",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Dinwoody Glacier",
+     "lat": 43.177,
+     "lon": -109.64,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gooseneck-Rinne",
+     "lat": 43.1825,
+     "lon": -109.647,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 43.182,
+     "lon": -109.648,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband",
+     "lat": 43.1818,
+     "lon": -109.6508,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Schlussgrat",
+     "lat": 43.1827,
+     "lon": -109.6532,
+     "z": 4140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter der Südostflanke",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Randkluft mit Schneebrücke",
+     "von_z": 3900,
+     "bis_z": 3940,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Linke Rinne",
+     "von_z": 3940,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Querung des Felsbands und Firn",
+     "von_z": 4050,
+     "bis_z": 4140,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Grat nach Norden",
+     "von_z": 4140,
+     "bis_z": 4209,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route",
+    "https://sunlitsummit.com/?p=651",
+    "https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892",
+    "https://en.wikipedia.org/wiki/Gannett_Peak"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105886243/gooseneck-glacier-route (Gooseneck Glacier Route)",
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gannett_Peak (Erstbesteigung)",
+    "Gannett Peak first ascent 1922 routes Gooseneck Glacier Tourist Creek history"
+   ],
+   "offen": "Belegt: Erstbesteigung 1922 durch Tate und Stahlnaker, heute von fast allen begangen, Rinne rund 40 Grad. Zwischenpunkte sind geschätzt. Spielliste nennt David Butler, dafür gibt es keine Quelle."
+  },
+  {
+   "id": "ROUTE_GANNETT_PEAK_DINWOODY_GLACIER_ROUTE",
+   "name": "Dinwoody Glacier Route (nur Spielliste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Unterer Dinwoody Glacier",
+     "lat": 43.1745,
+     "lon": -109.637,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken",
+     "lat": 43.178,
+     "lon": -109.646,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltiger Gletscher",
+     "von_z": 3480,
+     "bis_z": 3800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    },
+    {
+     "name": "Steile Flanke zum Gipfelgrat",
+     "von_z": 3800,
+     "bis_z": 4209,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://sunlitsummit.com/?p=651"
+   ],
+   "gesucht": [
+    "Gannett Peak 1922 Stahlnaker Tate first ascent route; 1930s north face first ascent Gannett Glacier; Dinwoody Glacier 1935; American Alpine Journal Gannett new route",
+    "Gannett Peak first ascent 1922 routes Gooseneck Glacier Tourist Creek history",
+    "\"Gannett\" Henderson Underhill Hall 1929 Wind River new route Gannett Glacier; Gannett Peak new route American Alpine Journal face 1960s 1970s",
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)"
+   ],
+   "offen": "Nur der Name ist belegt, und zwar durch die Spielliste (1935, Lawrence Harvey, dafür keine Quelle). Der Dinwoody Glacier ist der übliche Zugang zu den Routen auf der Südostseite, eine eigene Route dieses Namens fand sich nicht. Verlauf geschätzt."
+  },
+  {
+   "id": "ROUTE_GANNETT_PEAK_NORTH_RIDGE",
+   "name": "North Ridge (Westrinne vom Minor Glacier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 4",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Minor Glacier",
+     "lat": 43.1856,
+     "lon": -109.6625,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der schrägen Rinne",
+     "lat": 43.186,
+     "lon": -109.659,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordgrat",
+     "lat": 43.1864,
+     "lon": -109.6548,
+     "z": 4090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefirn am Nordgrat",
+     "lat": 43.185,
+     "lon": -109.6543,
+     "z": 4170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher an der Westseite",
+     "von_z": 3720,
+     "bis_z": 3850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tourist-creek/536366"
+    },
+    {
+     "name": "Schräge Schuttrinne",
+     "von_z": 3850,
+     "bis_z": 4090,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tourist-creek/536366"
+    },
+    {
+     "name": "Steile Felsstufe am Grat",
+     "von_z": 4090,
+     "bis_z": 4170,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tourist-creek/536366"
+    },
+    {
+     "name": "Luftiger Firnrand",
+     "von_z": 4170,
+     "bis_z": 4209,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tourist-creek/536366"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/tourist-creek/536366",
+    "https://sunlitsummit.com/?p=651",
+    "https://mountainproject.com/route/119378001/west-face",
+    "https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/tourist-creek/536366 (Tourist Creek)",
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Seite geöffnet https://mountainproject.com/route/119378001/west-face (West Face)",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)",
+    "Gannett Peak routes first ascent history north ridge Henderson 1930s West Face Tourist Creek first ascent AAJ",
+    "Gannett Peak north ridge first ascent 1930s Tourist Creek party; Gooseneck Pinnacle Ridge Gannett first ascent; Southeast Couloir first ascent",
+    "Gannett Peak Gooseneck Pinnacle Ridge first ascent year; \"Tourist Creek\" first ascent west side Gannett; 1949 Bates Carter Case Holcombe Gannett northeast ridge"
+   ],
+   "offen": "Belegt: Zugang über Tourist Creek oder Wells Creek, Rinne bis 40 Grad, Klasse 4 am Nordgrat. Manche Quellen nennen dieselbe Linie West Face. Erstbegeher und Jahr stehen nirgends; das Jahr 1935 und Arthur Miller aus der Spielliste sind nicht belegt. Zwischenpunkte sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_NORTH_FACE",
+   "name": "North Face (Gannett Glacier)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1929,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Henry Hall",
+    "Kenneth Henderson",
+    "Robert Underhill"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 45°, 5.0",
+   "grad_uiaa": "3",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Zunge des Gooseneck Glacier",
+     "lat": 43.1875,
+     "lon": -109.641,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordostgrat",
+     "lat": 43.1885,
+     "lon": -109.6475,
+     "z": 3860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Felsband",
+     "lat": 43.1874,
+     "lon": -109.6515,
+     "z": 4030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kerbe zum Nordgrat",
+     "lat": 43.1862,
+     "lon": -109.6542,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am großen Turm vorbei",
+     "von_z": 3600,
+     "bis_z": 3860,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-grade-iii-snow-ice-rock-5/167206"
+    },
+    {
+     "name": "Fünf bis sechs Längen Firn oder Eis",
+     "von_z": 3860,
+     "bis_z": 4030,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-grade-iii-snow-ice-rock-5/167206"
+    },
+    {
+     "name": "Felsstufe zum Nordgrat",
+     "von_z": 4030,
+     "bis_z": 4100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-grade-iii-snow-ice-rock-5/167206"
+    },
+    {
+     "name": "Grat und Gipfelfirn",
+     "von_z": 4100,
+     "bis_z": 4209,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-face-grade-iii-snow-ice-rock-5/167206"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/north-face-grade-iii-snow-ice-rock-5/167206",
+    "https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/north-face-grade-iii-snow-ice-rock-5/167206 (North Face)",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)",
+    "Gannett Peak 1922 Stahlnaker Tate first ascent route; 1930s north face first ascent Gannett Glacier; Dinwoody Glacier 1935; American Alpine Journal Gannett new route",
+    "\"Gannett\" Henderson Underhill Hall 1929 Wind River new route Gannett Glacier; Gannett Peak new route American Alpine Journal face 1960s 1970s",
+    "Gannett Peak routes first ascent history north ridge Henderson 1930s West Face Tourist Creek first ascent AAJ"
+   ],
+   "offen": "Belegt: Juli 1929, Schnee oder Eis bis 45 Grad, Fels am Nordgrat 4. bis leichter 5. Grad der US-Skala, Grade III. Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_NORTHEAST_RIDGE",
+   "name": "Northeast Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Bob Bates",
+    "Ad Carter",
+    "John Case",
+    "Waldo Holcombe"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.6",
+   "grad_uiaa": "4",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen den Gletschern",
+     "lat": 43.1886,
+     "lon": -109.6476,
+     "z": 3865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rötlicher Pfeiler",
+     "lat": 43.1879,
+     "lon": -109.6493,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin und Handriss",
+     "lat": 43.1873,
+     "lon": -109.6507,
+     "z": 4010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten und Firnfeld",
+     "lat": 43.1864,
+     "lon": -109.653,
+     "z": 4090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder, Fels mit Schnee",
+     "von_z": 3865,
+     "bis_z": 3940,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110939878/northeast-ridge"
+    },
+    {
+     "name": "Kamin in einen sauberen Riss",
+     "von_z": 3940,
+     "bis_z": 4010,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110939878/northeast-ridge"
+    },
+    {
+     "name": "Verschneidungen und Platten",
+     "von_z": 4010,
+     "bis_z": 4090,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110939878/northeast-ridge"
+    },
+    {
+     "name": "Firnfeld zum Gipfel",
+     "von_z": 4090,
+     "bis_z": 4209,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/110939878/northeast-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/110939878/northeast-ridge"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainproject.com/route/110939878/northeast-ridge (Northeast Ridge)",
+    "Gannett Peak Gooseneck Pinnacle Ridge first ascent year; \"Tourist Creek\" first ascent west side Gannett; 1949 Bates Carter Case Holcombe Gannett northeast ridge",
+    "Gannett Peak north ridge first ascent 1930s Tourist Creek party; Gooseneck Pinnacle Ridge Gannett first ascent; Southeast Couloir first ascent",
+    "Gannett Peak routes first ascent history north ridge Henderson 1930s West Face Tourist Creek first ascent AAJ",
+    "Gannett Peak first ascent 1922 routes Gooseneck Glacier Tourist Creek history"
+   ],
+   "offen": "Belegt: 1949, 5.6, etwa 420 m, vom Sattel zwischen Gannett und Gooseneck Glacier über Bänder, Pfeiler, Kamin, Riss, Platten und Firn. Lose Steine. Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_SOUTHEAST_COULOIR",
+   "name": "Southeast Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3, AI1-2",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Dinwoody Glacier unter der Südostrinne",
+     "lat": 43.1785,
+     "lon": -109.6445,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randspalte der Südostrinne",
+     "lat": 43.179,
+     "lon": -109.649,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Südostrinne",
+     "lat": 43.1798,
+     "lon": -109.653,
+     "z": 4060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spaltenzone",
+     "von_z": 3750,
+     "bis_z": 3850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    },
+    {
+     "name": "Steile, anhaltende Rinne",
+     "von_z": 3850,
+     "bis_z": 4060,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4060,
+     "bis_z": 4209,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://sunlitsummit.com/?p=651"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Gannett Peak north ridge first ascent 1930s Tourist Creek party; Gooseneck Pinnacle Ridge Gannett first ascent; Southeast Couloir first ascent",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)",
+    "Gannett Peak first ascent 1922 routes Gooseneck Glacier Tourist Creek history",
+    "Gannett Peak routes first ascent history north ridge Henderson 1930s West Face Tourist Creek first ascent AAJ"
+   ],
+   "offen": "Belegt: steiler als die Gooseneck-Rinne, im Spätsommer oft eisig, AI1-2; wird auch mit Ski befahren. Steilheit und Zwischenpunkte sind geschätzt. Erstbegehung unbekannt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_GOOSENECK_RIDGE",
+   "name": "Gooseneck Pinnacle Ridge (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 4",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ende des unteren Dinwoody Glacier",
+     "lat": 43.1775,
+     "lon": -109.638,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Felsrippe",
+     "lat": 43.181,
+     "lon": -109.6445,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gooseneck-Zacken",
+     "lat": 43.181,
+     "lon": -109.65,
+     "z": 4020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneegrat über dem Zacken",
+     "lat": 43.1823,
+     "lon": -109.653,
+     "z": 4130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache Felsrippe",
+     "von_z": 3560,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    },
+    {
+     "name": "Grat bis zum Zacken",
+     "von_z": 3850,
+     "bis_z": 4020,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    },
+    {
+     "name": "Zacken links umgehen",
+     "von_z": 4020,
+     "bis_z": 4130,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    },
+    {
+     "name": "Fels und Schnee zum Gipfel",
+     "von_z": 4130,
+     "bis_z": 4209,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sunlitsummit.com/?p=651"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sunlitsummit.com/?p=651",
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-winter-ascent-of-gannett-peak-wind-river-range/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-wyoming-winter-ascent-of-gannett-peak-wind-river-range/ (AAJ 1960)",
+    "Gannett Peak north ridge first ascent 1930s Tourist Creek party; Gooseneck Pinnacle Ridge Gannett first ascent; Southeast Couloir first ascent",
+    "Gannett Peak Gooseneck Pinnacle Ridge first ascent year; \"Tourist Creek\" first ascent west side Gannett; 1949 Bates Carter Case Holcombe Gannett northeast ridge",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)"
+   ],
+   "offen": "Belegt: Am 23. Dezember 1959 erstmals im Winter begangen (Caywood, Patterson und Begleiter), den Zacken links umgangen. Wer den Grat zuerst im Sommer ging, steht nirgends. Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_SOUTHWEST_COULOIR",
+   "name": "Southwest Couloir",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rand des Mammoth Glacier",
+     "lat": 43.177,
+     "lon": -109.6615,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Klemmblöcke unten in der Rinne",
+     "lat": 43.1775,
+     "lon": -109.6585,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zum Südgipfel",
+     "lat": 43.1785,
+     "lon": -109.6548,
+     "z": 3995,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Klemmblöcke umgehen",
+     "von_z": 3720,
+     "bis_z": 3840,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southwest-couloir/859557"
+    },
+    {
+     "name": "Lose Schuttrinne",
+     "von_z": 3840,
+     "bis_z": 3995,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southwest-couloir/859557"
+    },
+    {
+     "name": "Leichter Hang und Grat nach Norden",
+     "von_z": 3995,
+     "bis_z": 4209,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/southwest-couloir/859557"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/southwest-couloir/859557",
+    "https://sunlitsummit.com/?p=651"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/southwest-couloir/859557 (Southwest Couloir)",
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Gannett Peak north ridge first ascent 1930s Tourist Creek party; Gooseneck Pinnacle Ridge Gannett first ascent; Southeast Couloir first ascent",
+    "Gannett Peak routes first ascent history north ridge Henderson 1930s West Face Tourist Creek first ascent AAJ",
+    "Gannett Peak Gooseneck Pinnacle Ridge first ascent year; \"Tourist Creek\" first ascent west side Gannett; 1949 Bates Carter Case Holcombe Gannett northeast ridge"
+   ],
+   "offen": "Belegt: rund 200 m lange lose Rinne zur Scharte zwischen Haupt- und Südgipfel, Klasse 3. Erstbegehung unbekannt. Zwischenpunkte sind geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Gooseneck Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Arthur Tate",
+    "Floyd Stahlnaker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3, Schnee bis 40°",
+   "grad_uiaa": "1",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Dinwoody Glacier",
+     "lat": 43.177,
+     "lon": -109.64,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gooseneck-Rinne",
+     "lat": 43.1825,
+     "lon": -109.647,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 43.182,
+     "lon": -109.648,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband",
+     "lat": 43.1818,
+     "lon": -109.6508,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Schlussgrat",
+     "lat": 43.1827,
+     "lon": -109.6532,
+     "z": 4140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter der Südostflanke",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Randkluft mit Schneebrücke",
+     "von_z": 3900,
+     "bis_z": 3940,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Linke Rinne",
+     "von_z": 3940,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Querung des Felsbands und Firn",
+     "von_z": 4050,
+     "bis_z": 4140,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Grat nach Norden",
+     "von_z": 4140,
+     "bis_z": 4209,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route",
+    "https://sunlitsummit.com/?p=651",
+    "https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892",
+    "https://en.wikipedia.org/wiki/Gannett_Peak"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105886243/gooseneck-glacier-route (Gooseneck Glacier Route)",
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gannett_Peak (Erstbesteigung)",
+    "Gannett Peak first ascent 1922 routes Gooseneck Glacier Tourist Creek history"
+   ],
+   "offen": "Belegt: die meistbegangene und sicherste Route. Zwischenpunkte sind geschätzt.",
+   "gleich_wie": "ROUTE_GANNETT_PEAK_GOOSENECK_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_GANNETT_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (Gooseneck Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "Arthur Tate",
+    "Floyd Stahlnaker"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 3, Schnee bis 40°",
+   "grad_uiaa": "1",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Dinwoody Glacier",
+     "lat": 43.177,
+     "lon": -109.64,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gooseneck-Rinne",
+     "lat": 43.1825,
+     "lon": -109.647,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 43.182,
+     "lon": -109.648,
+     "z": 3940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsband",
+     "lat": 43.1818,
+     "lon": -109.6508,
+     "z": 4050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Schlussgrat",
+     "lat": 43.1827,
+     "lon": -109.6532,
+     "z": 4140,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gannett Peak",
+     "lat": 43.18425,
+     "lon": -109.65421,
+     "z": 4209,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher unter der Südostflanke",
+     "von_z": 3550,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Randkluft mit Schneebrücke",
+     "von_z": 3900,
+     "bis_z": 3940,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalte",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Linke Rinne",
+     "von_z": 3940,
+     "bis_z": 4050,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Querung des Felsbands und Firn",
+     "von_z": 4050,
+     "bis_z": 4140,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    },
+    {
+     "name": "Grat nach Norden",
+     "von_z": 4140,
+     "bis_z": 4209,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105886243/gooseneck-glacier-route",
+    "https://sunlitsummit.com/?p=651",
+    "https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892",
+    "https://en.wikipedia.org/wiki/Gannett_Peak"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.mountainproject.com/route/105886243/gooseneck-glacier-route (Gooseneck Glacier Route)",
+    "Seite geöffnet https://sunlitsummit.com/?p=651 (Routenführer)",
+    "Seite geöffnet https://www.summitpost.org/gannett-peak/four-sides-of-gannett-peak/199892 (vier Seiten)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Gannett_Peak (Erstbesteigung)",
+    "Gannett Peak first ascent 1922 routes Gooseneck Glacier Tourist Creek history"
+   ],
+   "offen": "Belegt: Abstieg über die Gooseneck-Seite zum Bonney Pass. Zwischenpunkte sind geschätzt.",
+   "gleich_wie": "ROUTE_GANNETT_PEAK_GOOSENECK_GLACIER_ROUTE"
+  }
+ ]
+}

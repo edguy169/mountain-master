@@ -1321,7 +1321,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 236.1 Wind River Range, Gannett Peak (1 Ziele, 3 Einträge)
 
-- [ ] Gannett Peak (4209 m), 3, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GANNETT_PEAK.json`
+- [x] Gannett Peak (4209 m), 3, `recherche/massiv_188/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_GANNETT_PEAK.json`
 
 ### Stück 198.1 Bugaboos (3 Ziele, 20 Einträge)
 
