@@ -6,7 +6,7 @@ Stand 24.12.2026. Auftrag in `spiel/AUFTRAG_S4_2.md`, Konzept v449 (P72, P130, P
 
 Der Notfall ist fertig und hochgeladen. Keine Tour endet mehr mit „braucht Hilfe“. Alle 17 eigenen Prüfungen sind in Ordnung.
 
-**Der Gesamtlauf am Ende war nicht ganz grün.** Von 435 Prüfungen waren 433 in Ordnung und 2 rot (7 Minuten, unter Linux). Beide roten gehören nicht zum Notfall. Ich habe sie nicht angefasst, weil in den Ordnern gerade andere arbeiten.
+**Der Gesamtlauf vor dem Nachtrag war nicht ganz grün** (inzwischen behoben). Von 435 Prüfungen waren 433 in Ordnung und 2 rot (7 Minuten, unter Linux). Beide roten gehören nicht zum Notfall. Ich habe sie nicht angefasst, weil in den Ordnern gerade andere arbeiten.
 
 | Rote Prüfung | Was fehlt | Wer |
 |---|---|---|
@@ -14,6 +14,60 @@ Der Notfall ist fertig und hochgeladen. Keine Tour endet mehr mit „braucht Hil
 | `Jeder_Schluessel_im_Code_hat_einen_englischen_Text…` | Die Prüfung hält sieben Wortanfänge aus dem Code für fehlende Texte (etwa `szene.du_`, `berg.will_`). Alle sieben stehen in `kern/Szenen` | S5a |
 
 Nach dem Gesamtlauf habe ich den neuesten Stand geholt und nur diese beiden noch einmal laufen lassen, sie waren weiter rot. Unter Windows ist nichts gelaufen.
+
+## Nachtrag S4.4b, Ereignisse am Berg (24.12.2026)
+
+Alle sechs Punkte aus dem Nachtrag in `spiel/AUFTRAG_S4_2.md` sind bearbeitet. Der eine Gesamtlauf am Ende war ganz grün, alle 481 Prüfungen in Ordnung (knapp 10 Minuten, unter Linux). Unter Windows ist nichts gelaufen.
+
+| Nr. | Punkt | Stand |
+|---|---|---|
+| 1 | Fehlende Ereignisse | Alle Zeilen Notfall, Bewegung am Berg sowie Körper und Lager aus beiden Tabellen in `BERICHT_S5a.md` sind angeschlossen, bis auf vier. Zu denen fehlt die Regel im Konzept, siehe Fragen 6 bis 8 |
+| 2 | Schlaf bei Gefahr in der Nacht | Bei einer Lawine wacht einer in 50 % der Fälle rechtzeitig auf, mit leichtem Schlaf in 60 %, mit tiefem in 39 %. Beim Zelt fehlt es noch, weil ein Zelt bisher nur in den Lagern kaputtgeht, und die gehören S4e |
+| 3 | Für tot gehalten und zurück | Feste 300 statt Berg mal 2, nur für den, der zurückkommt |
+| 4 | Zurück zum Ausgangspunkt | Die Tour endet erst dort. Der Weg kostet Zeit und Kraft und wird mit einem Ereignis erzählt. An The Nose sind es rund 1,7 km um den Berg herum |
+| 5 | Fernglas | Hilft in jeder Suchrunde. Wer vom Ausgangspunkt aus zu sehen ist, wird bei guter Sicht gleich gefunden. In 24 gestellten Fällen waren 16 zu sehen, 14 davon fand man in der ersten Runde |
+| 6 | 1.000 Touren je Route | Neu gerechnet, Tabelle unten |
+
+**Neue Regeln nach dem Konzept**, die es im Spiel vorher nicht gab:
+
+- Klemmt das Seil, klettern sie noch einmal hinauf oder schneiden es ab. Mit dem halben Seil dauert Abseilen doppelt so lang.
+- Das Sauerstoffgerät kann kaputtgehen und lässt sich vielleicht flicken.
+- Im Biwak wärmt einer dem anderen die tauben Füße.
+- Ohne Zelt graben sie bei genug Schnee eine Höhle, wenn sie sich sonst nicht erholen würden.
+- Der Zweite wird gezogen, wenn es schneller geht.
+- Kennen sie vom Gipfel einen leichteren Weg hinunter als den geplanten, können sie ihn nehmen.
+- Wer mit einem Ödem übernachten muss, bekommt Medizin, solange welche da ist.
+- Wer nach Wochen zurückkommt, trifft die anderen noch oder steht vor einem leeren Lager.
+
+**Je 1.000 Touren zu zweit, vor und nach dem Nachtrag**
+
+| Route | Können | Oben vorher | Oben jetzt | Tote vorher | Tote jetzt | Ganze Tour vorher | Ganze Tour jetzt |
+|---|---|---|---|---|---|---|---|
+| The Nose 1963 | 6 | 951 | 951 | 7 | 7 | 146 h | 148 h |
+| The Nose 1963 | 4 | 83 | 83 | 9 | 9 | 267 h | 273 h |
+| The Nose 1975 | 6 | 973 | 973 | 6 | 6 | 55 h | 60 h |
+| The Nose 1975 | 4 | 362 | 362 | 6 | 6 | 112 h | 117 h |
+| Eiger-Nordwand 1966 | 6 | 1 | 2 | 79 | 82 | zu wenige | zu wenige |
+| Eiger-Nordwand 1966 | 4 | 0 | 0 | 12 | 12 | keine | keine |
+| Eiger-Westflanke 1966 | 4 | 389 | 389 | 17 | 18 | 40 h | 40 h |
+
+Es ändert sich fast nichts, und das soll so sein. An The Nose dauert die Tour wegen des Wegs zurück 2 bis 6 Stunden länger. Drei Tote mehr an der Nordwand und einer an der Westflanke liegen im Zufall. Mit Können 2 geht an der Westflanke weiter keiner los. Neues zum Eichen ist nicht dazugekommen, N1 bleibt offen. 1.000 Touren dauern 16 bis 45 Sekunden.
+
+**Annahmen im Nachtrag**, im Code markiert:
+
+| Was | Angenommen |
+|---|---|
+| Rechtzeitig wach | Dann gilt alles wie am Tag. Wer weiterschläft, befreit sich nicht selbst und gräbt keinen aus |
+| Weg zurück | Er führt um Gletscher, Gefahr und Kletterstellen herum, und dort passiert nichts mehr. Wer nicht gehen kann, wird abgeholt, wer keine Kraft hat, schläft erst |
+| Klemmendes Seil | Hinauf klettern sie nur, wenn es für alle unter ihrer eigenen Grenze liegt, sonst schneiden sie ab |
+| Schwerer oder leichter als gedacht | ab einem ganzen Punkt neben seiner Schätzung beim Losgehen |
+| Lawine oder Blitz „nah“ | auf einem Nachbarfeld |
+| Winterraum | Hütten sind von Dezember bis Februar zu, auf der Südhalbkugel von Juni bis August |
+| Schneehöhle | nur, wenn danach noch mindestens drei Stunden Nacht bleiben |
+| Füße wärmen | macht der mit dem besten Überleben, der selbst nichts Taubes hat |
+| Toter „von früher“ | liegt dort seit mindestens einem Jahr |
+| Fernglas | bis 5 km, nicht bei Nebel, Schneefall oder Sturm |
+| 300 Ruhm | zählen wie jede andere Schlagzeile zu einem Zehntel, ohne Zuschlag für Drama |
 
 ## Was jetzt geht
 
@@ -66,9 +120,12 @@ Das sind kleine Zahlen. Sie zeigen, dass alles läuft, aber nicht, wie oft es im
 |---|---|---|---|
 | 1 | **Rettung aus großen Wänden.** Darf der Trupp auf dem leichten Weg hinauf und sich von oben zum Verletzten ablassen? Das Konzept sagt nur, dass er hochsteigt | Ja, und zwar in jedem Jahr. Ohne das starben an der Nose 1963 mit Können 6 von 1.000 Teams 18 statt 7 Leute, weil der Weg von unten zu gefährlich ist | So lassen, aber beim Eichen prüfen, ob es in den frühen Jahren länger dauern oder öfter scheitern soll |
 | 2 | **Tote am Berg.** Wann nehmen die anderen einen Toten mit? | Nur wenn genug Leute da sind, alle mitmachen, es nicht gefährlicher ist als eine normale Tour, und nicht über 7.000 m. Wo es eine Bergrettung gibt, holt sie erreichbare Tote | So lassen |
-| 3 | **Leichter Schlaf.** Wer leicht schläft, soll Gefahren 20 % eher merken. Wie oft man nachts überhaupt etwas merkt, steht nirgends | Noch ohne Wirkung | Geht nachts eine Lawine ab oder gibt das Zelt nach, wacht einer normal in der Hälfte der Fälle rechtzeitig auf, der leichte Schläfer in 60 %, der tiefe in 39 % |
+| 3 | **Leichter Schlaf.** Wer leicht schläft, soll Gefahren 20 % eher merken. Wie oft man nachts überhaupt etwas merkt, steht nirgends | Mit S4.4b so gebaut wie vorgeschlagen, beim Zelt noch nicht | Geht nachts eine Lawine ab oder gibt das Zelt nach, wacht einer normal in der Hälfte der Fälle rechtzeitig auf, der leichte Schläfer in 60 %, der tiefe in 39 % |
 | 4 | **Länder, die das Konzept nicht nennt.** Welche Rettung gibt es in Schweden, Mexiko oder Südafrika? | Wie in der ähnlichsten Gegend, die genannt ist (Liste unten) | So lassen |
 | 5 | **Wer glaubt wem?** Nach P130 halten die anderen einen nach einem Todesfall für schuldig oder unschuldig | Nur die Beziehung zwischen Retter und Gerettetem oder Zurückgelassenem ändert sich | Zusammen mit dem Leben zwischen den Touren bauen |
+| 6 | **Tabletten.** Schmerz- und Aufputschmittel wirken im Spiel schon, und zu viele vergiften. Wann jemand welche nimmt, steht nirgends, nur dass es sein Charakter entscheidet | Niemand nimmt welche | Schmerztabletten nimmt, wer ab mittel verletzt ist und noch selbst gehen muss, eine am Tag. Aufputschmittel nimmt nur ein Waghalsiger mit wenig Energie, wenn das Ziel nah ist. Der Spieler darf beides selbst wählen |
+| 7 | **Einer rennt davon.** Es gibt Sätze dafür, dass einer allein davonläuft, aber keine Regel, wann | Kommt nicht vor, die Gruppe bleibt zusammen oder teilt sich nach einer Entscheidung | Weglassen, das Teilen der Gruppe deckt es ab |
+| 8 | **Sonne auf Schnee.** Schneeblind wird man nur ohne Brille, und eine Brille geht im Spiel nie verloren | Kommt nicht vor | Reißt am Berg ein Teil ab (2 % nach einem Fehlversuch), kann es auf Schnee und Eis auch die Brille sein. Dann warnt das Ereignis davor |
 
 ## Annahmen
 
@@ -109,13 +166,8 @@ Im Code als ANNAHME markiert, die Zahlen stehen in `daten/notfall.json`.
 
 | Was | Wer |
 |---|---|
-| `RechneTagMitNotfall` statt `RechneTag` aufrufen, sonst läuft der Notfall in den Lagern im Spiel nicht mit. `kern/Leiten` habe ich nicht angefasst | S4e |
-| Den Weg ins leere Lager und heim starten (`GehtAlleinHeim`). Gerechnet und geprüft ist er, aufgerufen wird er noch nicht | S4e |
-| Den Gruppen Funk und Medizin aus dem Lager mitgeben | S4e |
-| Ruhm, wenn einer für tot gehalten wurde und zurückkommt (`TotGeglaubt`) | S4b |
 | Die Frage im Notfall und die Meldungen zeigen (`Notfrage`, `AntworteNotfall`, `Notmeldungen`) | S6 |
-| Grob gerechnete Gruppen einer Expedition, in denen der Spieler nicht ist, werden nie überfällig | offen |
-| Das Fernglas hilft nur in der ersten Suchrunde | offen |
+| Leichter und tiefer Schlaf, wenn nachts im Lager das Zelt nachgibt (`Koerper.WachtRechtzeitigAuf` ist fertig zum Benutzen) | S4e |
 | Krankenhauspreise in den USA in Stufen | Leben zuhause |
 
 ## Abweichungen von den Vorlagen
@@ -131,8 +183,17 @@ Die drei Python-Vorlagen sind unverändert. Suche, Heimweg und Helfen treffen di
 | `daten/notfall.json` (neu), `daten_pflicht.json` | Zahlen aus P72 und P151, dazu die Annahmen |
 | `texte/en.json`, `texte/de.json` | Texte unter `notfall.` |
 | `kern.tests/Entscheiden/Umkehrtouren.cs`, `Program.cs` | Touren mit und ohne Rettung rechnen |
-| `RED_K_LISTE.md` | Zeilen zu S4.4 nachgezogen. K141 steht auf „Halb“, bis der Heimweg im Spiel startet |
+| `RED_K_LISTE.md` | Zeilen zu S4.4 nachgezogen. |
+
+Mit dem Nachtrag S4.4b dazu:
+
+| Datei | Warum |
+|---|---|
+| `kern/Entscheiden/BergtourEreignisse.cs`, `kern/Bewegung/Fussweg.cs` (neu) | Was gemeldet wird, die neuen Regeln und der Weg zurück |
+| `kern/Bewegung/`, `kern/Gefahren/Treffer.cs` | Wie es zum Unfall kam, Schlafende in der Lawine, halbes Seil |
+| `kern/Koerper/`, `kern/Wert/` | Rechtzeitig wach, 300 Ruhm |
+| `daten/` (`koerper`, `tourwert`, `szenen`, `ereignisliste`), `texte/` | Zwei Zahlen, das neue Ereignis `berg.rueckweg` mit vier englischen Sätzen, drei doppelte Meldungen entfernt |
 
 ## Zum Nachrechnen
 
-In `spiel/kern.tests`, nach dem Bauen: `umkehr --zahl 1000` für die Tabelle oben, mit `--ohne-rettung` für die Spalte „vorher“. Die eigenen Prüfungen laufen mit `tests --filter Notfall`, `tests --filter Expeditionsnot` und `tests --filter SpalteTests`.
+In `spiel/kern.tests`, nach dem Bauen: `umkehr --zahl 1000` für die Tabelle oben, mit `--ohne-rettung` für die Spalte „vorher“. Die eigenen Prüfungen laufen mit `tests --filter Notfall`, `tests --filter Expeditionsnot`, `tests --filter SpalteTests` und `tests --filter EreignisTests`.

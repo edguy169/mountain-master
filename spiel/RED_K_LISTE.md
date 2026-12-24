@@ -4,13 +4,13 @@ Geprüfter Stand `b8935ad`. Vom Konzept v448 aus gelesen, von vorn bis hinten. D
 
 | Ergebnis | Zahl |
 |---|---|
-| Stimmt | 439 |
-| Kommt noch | 133 |
+| Stimmt | 443 |
+| Kommt noch | 132 |
 | Offen | 41 |
 | Vergessen | 5 |
-| Halb | 14 |
+| Halb | 12 |
 | Falsch | 8 |
-| Fehlt | 6 |
+| Fehlt | 5 |
 | Widerspruch | 1 |
 
 ## Übersprungene Kapitel und Grund
@@ -59,7 +59,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K013 | P15, P121 | 431 | Robust: Rückfälle und Dauerschäden 12 % seltener, verletzungsanfällig 15 % öfter, beim Sturz selbst keine Wirkung | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K014 | P15 | 435 | Starker / schwacher Magen: Durchfall 25 % seltener / 30 % öfter | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K015 | P15, P60 | 440 | Appetit in der Höhe / keiner: Auszehrung 12 % langsamer / schneller | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K016 | P15 | 448 | Leichter Schlaf: Nächte stören 15 % mehr, Gefahren merkt er 20 % eher. Tiefer Schlaf: 15 % weniger, 22 % seltener | Halb | C. Schlaf stimmt, dass leichte Schläfer Gefahren eher merken fehlt |
+| K016 | P15 | 448 | Leichter Schlaf: Nächte stören 15 % mehr, Gefahren merkt er 20 % eher. Tiefer Schlaf: 15 % weniger, 22 % seltener | Halb | S4.4b: Bei einer Lawine in der Nacht wachen 50, 60 und 39 % rechtzeitig auf, geprüft. Wenn nachts im Lager das Zelt nachgibt, zählt es noch nicht (`Koerper.WachtRechtzeitigAuf`) |
 | K017 | P15 | 457 | Furchtlos, abgebrüht, gefühlskalt, ruhig unter Druck getrennt: Schreck durch Gefahr, Trauer, Hilfe für Partner, Panik im Notfall | Kommt noch | S4.1 |
 | K018 | P15 | 477 | Charakter am Berg: waghalsig/vorsichtig, stur, geduldig, Panik, entschlossen, optimistisch, anpassungsfähig, diszipliniert, stolz wirken auf Umkehr, Warten, Tempo | Kommt noch | S4.1 |
 | K019 | P150 | 586 | Vorlieben: mag 2 bis 4 aus 12 Arten, Gegend 0 bis 2 aus 4, macht nie 0 bis 2 aus 4. Was er nie macht, macht er nie | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer`, mit K037 |
@@ -234,7 +234,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K188 | Verirren | 6158 | Verirren aus Orientierung, Sicht, Gelände, Müdigkeit, Kenntnis; nachts 1,42-mal, schnell 1,22-mal | Stimmt | S3 und S4a: `Unterwegs.VerfehltChance`, geprüft in `Fix4Tests` und `FixTests`. Müdigkeit zählt über den Abzug bei der Orientierung |
 | K189 | P192 | 6161 | Hunger in fehlenden Tagesrationen: ab 0,5 spürbar, ab 1,5 Ausdauer minus 0,5, ab 3 auch Kraft und Nerven je 0,5, ab 5 Ausdauer und Kraft 1, ab 10 zwei, ab 20 tot; Stufen leicht 0,5, mittel 3, schwer 10 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K190 | §28 | 6172 | Ausrüstung nutzt sich langsam ab, geht vor allem durch Stürze und Schläge kaputt; schlechter Zustand versagt eher | Vergessen | B. Ausrüstung nutzt sich weder im Einsatz noch durch Alter ab, `HaeltJahre` liest niemand |
-| K191 | P125 | 6177 | Nach einem Fehlversuch geht mit 2 % ein Teil verloren, mit tauben Fingern 5 %; im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh, für den Rest der Tour weg | Fehlt | B. Nach einem Fehlversuch geht nie etwas verloren, `Koerper.TaubeHaende` fragt niemand ab |
+| K191 | P125 | 6177 | Nach einem Fehlversuch geht mit 2 % ein Teil verloren, mit tauben Fingern 5 %; im Fels Hammer oder Handschuh, im Eis Pickel oder Handschuh, für den Rest der Tour weg | Stimmt | Gebaut mit FIX-1, S4.4b: auf ganzen Touren gesehen (`berg.teil_verloren`) |
 | K192 | P118 | 6183 | Lager im Sturm werden schlechter je nach Schutz des Platzes; wer da ist, kann sichern oder abwarten | Stimmt | Nachgerechnet mit eigenem Programm, Teil Lager, `spiel/kern/Lager`, mit K534 |
 | K193 | Griff | 6187 | Griff bricht aus nach Festigkeit; in brüchigem Fels schützt Können nur zum Teil | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand, mit K256 |
 | K194 | P125 | 6194 | Blitz nur im Gewitter und auf Gratfeldern und Gipfeln, 0,15 % je Stunde; 20 % sterben, sonst vier Stufen gleich wahrscheinlich | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
@@ -288,7 +288,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K242 | P124 | 6728-6736 | Vorsteiger stirbt bei Sturz in festem Fels: gute Risse 5, 0,7, 0,3; dünne 17, 2,4, 0,8; kaum 63, 32, 15 % | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K243 | P124 | 6720 | Bohrhaken setzt er nur, wo sonst nichts hineingeht und er weiter will | Kommt noch | S4.1 |
 | K244 | P125 | 6742 | Abseilen: Seillänge zu zweit 20 Minuten, ein Haken, außer es steckt ein Stand | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
-| K245 | P125 | 6745 | Seil klemmt mit 2 % je Seillänge, im Sturm oder brüchigem Fels 5 %; noch einmal hinauf oder abschneiden und nur halbes Seil | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
+| K245 | P125 | 6745 | Seil klemmt mit 2 % je Seillänge, im Sturm oder brüchigem Fels 5 %; noch einmal hinauf oder abschneiden und nur halbes Seil | Stimmt | Zahlen nachgerechnet. S4.4b: hinauf oder abschneiden entscheiden sie nach der Gefahr, das halbe Seil verdoppelt die Zeit, `BergtourEreignisse.SeilKlemmt` |
 | K246 | P125 | 6747 | Tödlicher Fehler 1 zu 50.000 je Seillänge, wenig Energie fünfmal, Dunkel und Sturm je doppelt | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K247 | P44 | 6754, 6775-6788 | Chance beim ersten Versuch: +3 immer, +2 99,5, +1 97, 0 85, -1 50, -2 15, -3 3, -4 0,5 %, dazwischen über das Verhältnis Klappen zu Nichtklappen | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
 | K248 | P44 | 6775-6788 | Mit fünf Versuchen: 0 fast immer, -1 97, -2 56, -3 14, -4 3 % | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
@@ -356,7 +356,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K310 | P44 | 7476-7491 | Probe Wand mit acht Stellen am Seil (+2 bis -2): 100, 100, 99, 36, 0 % oben | Kommt noch | S7.1, Probe über ganze Touren, braucht das Umkehren aus S4.1 |
 | K311 | P44 | 7493-7510 | Probe Mittellegigrat mit Können 4, 5, 6, 8: 54, 96, 100, 100 %, 19, 14, 10, 8 h | Kommt noch | S7.1, Probe über ganze Touren, braucht das Umkehren aus S4.1 |
 | K312 | P45 | 7514-7527 | Seilschaft: gesichert der Bessere vor, der Nachsteiger hat 1 Punkt mehr; gleichzeitig zählt der Schwächere; ohne Seil jeder für sich | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
-| K313 | P45 | 7528 | Ziehen gibt dem Zweiten noch 1 Punkt, kostet 4 und 2 Energie und beide 20 Minuten | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
+| K313 | P45 | 7528 | Ziehen gibt dem Zweiten noch 1 Punkt, kostet 4 und 2 Energie und beide 20 Minuten | Stimmt | Zahlen nachgerechnet. S4.4b: gezogen wird, wenn es im Mittel schneller geht, `Vorausschau` |
 | K314 | P45 | 7530 | Sturz des Zweiten am Seil von oben fast immer harmlos | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
 | K315 | P45 | 7531 | Quergang: kein Bonus für den Zweiten, nicht ziehen, pendelt bei Sturz | Stimmt | Nachgerechnet mit eigenem Programm, Teil Zuschläge, Welt und Spielstand |
 | K316 | P45 | 7532 | Abklettern ab Wert 3 mit einem halben Punkt Abzug, 1,2-mal so lang, bis Wert 2 Gehen bergab; der Schwächere zuerst mit Seil von oben | Stimmt | Nachgerechnet mit eigenem Programm, Teil Bewegung, `spiel/kern/Bewegung` |
@@ -384,7 +384,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K338 | P63 | 8056-8077 | Faktoren: über 7.500 m ohne Flasche 1,5, Energie unter 30 1,5, nass 2, Handschuh weg 4 (nur diese Hand), kälteresistent 0,88/1,12, Kunststoffschuhe ab 1980 0,7, Zufall 0,7 bis 1,3 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K339 | P63 | 8079-8090 | Ab 20 taub, 40 leicht (2 Wochen), 70 tief (6 Wochen), 100 schwer (4 Monate) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K340 | P63 | 8091 | Hände sammeln halb; Biwaksack zählt nächste wärmere Zeile; Wärme nimmt 5 je Stunde, ab 40 bleibt der Schaden | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
-| K341 | P63 | 8096 | Gegenseitig wärmen senkt 5 je Stunde | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
+| K341 | P63 | 8096 | Gegenseitig wärmen senkt 5 je Stunde | Stimmt | Zahlen nachgerechnet. S4.4b: geschieht im Biwak von selbst, `BergtourEreignisse.WaermenFuesse` |
 | K342 | P63 | 8101-8112 | Probe Erfrierungen (5 Zeilen) | Kommt noch | S7.1, Probe über ganze Touren, braucht das Umkehren aus S4.1 |
 | K343 | P63 | 8138-8153 | Unterkühlung je Stunde: Tabelle 5 mal 4 | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
 | K344 | P63 | 8154 | Ab 34 leicht, 60 mittel, 82 schwer; drei Stunden bei 100 tot | Stimmt | Nachgerechnet mit eigenem Programm, Teil Körper, `spiel/kern/Koerper` |
@@ -529,7 +529,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K483 | P170 | 15251-15262 | Verirren: Orientierung 5 5 % der Stellen, je Punkt weniger ein Drittel öfter, mehr ein Viertel seltener, nachts 1,42, schnell 1,22; zurück finden 18 % plus 6,5 und 2,5 je Stunde | Stimmt | S3, S4a und S4c: `VerfehltChance` und `FindetWeg`, alle Zahlen geprüft |
 | K484 | P170 | 15265 | Essen strecken: halbe Rationen, wenn es nicht bis einen Tag nach Ende reicht | Stimmt | Nachgerechnet mit eigenem Programm, Teil Lager, `spiel/kern/Lager` |
 | K485 | P170 | 15267 | Flasche nach Plan: nie, Notfall, Gipfeltag, ab Lager | Kommt noch | S4.1 |
-| K486 | P170 | 15269 | Sauerstoffgerät kaputt je Einsatztag 2 % bis 1979, danach 1 %; Flicken 10 % je Punkt Überleben | Kommt noch | S4.1 |
+| K486 | P170 | 15269 | Sauerstoffgerät kaputt je Einsatztag 2 % bis 1979, danach 1 %; Flicken 10 % je Punkt Überleben | Stimmt | S4.4b: `BergtourEreignisse.Atemgeraet`, die drei Zahlen geprüft |
 | K487 | P170 | 15272-15284 | Der Spieler sieht keine Punkte und darf alles | Kommt noch | S4.1 |
 | K488 | P170 | 15285-15333 | Proben Entscheiden (Tabelle 10 Lagen) | Kommt noch | S4.1 |
 | K489 | P18 | 15348-15385 | Hochträger wird Bergsteiger (Ereignis nach Führung des Leiters) | Kommt noch | Karriere, nicht im Prototyp |
@@ -638,7 +638,7 @@ Regeln für Pakete, die noch nicht dran sind (S4, S5, S7), stehen in der Liste, 
 | K592 | P323 | 19933 | Vorlagen Amateur 4, guter 5, sehr gut 6, Land vorn 7, Elite 8; Schwerpunkt auf der Stufe, andere 2 darunter, mindestens 1; Talent und Charakter gewürfelt | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K593 | P334 | 19936-19946 | Gewürfeltes Team passt zur Route, niedrigste Stufe zum Wohlfühlen, höchstens 7, sonst genau einer Elite; Schwerpunkt zur Route; Spielerfigur zählt nicht; Stufe umstellbar; große Wände 300 m ab 5, 600 m ab 6 (S2.6) | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
 | K594 | P334 | 19946 | Alter 20 bis 40, Elite ab 25; Allrounder überall 1 unter der Stufe | Stimmt | Nachgerechnet mit eigenem Programm, Teil Kletterer, `spiel/kern/Kletterer` |
-| K595 | P323 | 19949 | Tour endet, wenn alle am Ausgangspunkt oder tot sind, dann Bericht | Halb | Die Tour endet, wenn alle unten, gerettet oder tot sind, dann kommt der Bericht. Unten ist der Fuß des Abstiegs, nicht immer der Ausgangspunkt (Frage 1 in `BERICHT_S5a.md`) |
+| K595 | P323 | 19949 | Tour endet, wenn alle am Ausgangspunkt oder tot sind, dann Bericht | Stimmt | S4.4b: Die Tour endet erst am Ausgangspunkt, der Weg dorthin kostet Zeit und Kraft, `BergtourEreignisse.GehenZurueck`, geprüft an The Nose |
 | K596 | P328 | 19951-19957 | Hobbygruppen nach Andrang, eigene weitere Teams anlegbar | Stimmt | S4d: `LegeTeamAn`, `LegeTeamAnDerWandAn`, `LegeExpeditionAn`, `MehrereTeamsTests.Hobbygruppen_kommen_klettern_und_gehen_wieder` |
 | K597 | P136 | 19958-19984 | Neue Linien: realistisch, Blindprobe | Kommt noch | S4.3 |
 | K598 | P304 | 20499-20640 | Vier Hauptseiten, Expedition und Am Berg; Wichtiges höchstens drei Dinge; Aufbau der Seiten | Stimmt | Seiten im Kern gelesen, Texte gezählt, Fotos von Expedition und Am Berg angesehen, bisher nur Beispielwerte |
