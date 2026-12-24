@@ -754,7 +754,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 52.1 Neuseeländische Alpen, Mount Earnslaw (1 Ziele, 0 Einträge)
 
-- [ ] Mount Earnslaw (2830 m), 0, `recherche/massiv_56/NEU_Neuseeländische Alpen_Mount Earnslaw.json`
+- [x] Mount Earnslaw (2830 m), 0, `recherche/massiv_56/NEU_Neuseeländische Alpen_Mount Earnslaw.json`
 
 ### Stück 49.1 Neuseeländische Alpen, Mount Aspiring (1 Ziele, 3 Einträge)
 

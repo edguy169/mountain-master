@@ -1,0 +1,1482 @@
+{
+ "ziel": "NEU_Neuseeländische Alpen_Mount Earnslaw",
+ "name": "Mount Earnslaw",
+ "hoehe": 2830,
+ "lat": -44.6225,
+ "lon": 168.4103,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "nicht genau belegt, Seiten nennen sehr lockeren Fels am Black Peak und brüchigen Fels",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+  }
+ ],
+ "orte": [
+  {
+   "art": "biwak",
+   "name": "Esquilant Biwak",
+   "lat": -44.615,
+   "lon": 168.423,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://queenstownmountainguides.co.nz/climb/mt-earnslaw/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Earnslaw East Peak",
+   "lat": -44.6225,
+   "lon": 168.4103,
+   "z": 2819,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Earnslaw"
+  },
+  {
+   "art": "gipfel",
+   "name": "Mount Earnslaw West Peak",
+   "lat": -44.6267,
+   "lon": 168.3947,
+   "z": 2809,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Earnslaw"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_NORTH_FACE",
+   "name": "North Face (East Peak, Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 1+",
+   "grad_uiaa": "II-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Untere Stufen der Nordwand",
+     "lat": -44.613,
+     "lon": 168.409,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt nach rechts",
+     "lat": -44.6165,
+     "lon": 168.41,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptfelsstufen",
+     "lat": -44.62,
+     "lon": 168.4105,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Stufen und Schutt",
+     "von_z": 1900,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Schräg nach rechts zu Bändern und Rinne",
+     "von_z": 2250,
+     "bis_z": 2580,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Hauptstufen und leichter Gipfelhang",
+     "von_z": 2580,
+     "bis_z": 2819,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://queenstownmountainguides.co.nz/climb/mt-earnslaw/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk",
+    "https://queenstownmountainguides.co.nz/climb/mt-earnslaw/"
+   ],
+   "offen": "Jahr und Erstbegeher nennt keine Quelle. Übliche Führerroute von Esquilant Biwak, ab Dezember meist schneefrei.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk (North Face East Peak)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_EAST_FACE",
+   "name": "East Face (Weg der Erstbegehung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1890,
+   "erstbegeher": "Harry Birley",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch I, 2",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wright Col",
+     "lat": -44.6275,
+     "lon": 168.418,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südlicher Teil des Birley Gletschers",
+     "lat": -44.6255,
+     "lon": 168.417,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": -44.622,
+     "lon": 168.4135,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung auf den Birley Gletscher",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Direkt hinauf zum Nordostgrat",
+     "von_z": 2350,
+     "bis_z": 2650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Nordostgrat zum Gipfel",
+     "von_z": 2650,
+     "bis_z": 2819,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk",
+    "https://en.wikipedia.org/wiki/Mount_Earnslaw"
+   ],
+   "offen": "16. März 1890, allein. Heute selten begangen. Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk (East Face)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Earnslaw (first ascent East Peak)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_SOUTH_EAST_RIDGE",
+   "name": "South East Ridge (East Peak)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Wright Col",
+     "lat": -44.6275,
+     "lon": 168.4182,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfelder unter dem Südostgrat",
+     "lat": -44.6268,
+     "lon": 168.4155,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": -44.6245,
+     "lon": 168.4128,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Col um den Gletscher",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Firn zum Grat",
+     "von_z": 2350,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2600,
+     "bis_z": 2819,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+   ],
+   "offen": "Jahr und Erstbegeher nicht genannt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk (South East Ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_UEBERSCHREITUNG_WEST_OST",
+   "name": "Traverse vom West Peak (Gipfelgrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte nahe dem West Peak",
+     "lat": -44.6267,
+     "lon": 168.396,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gendarm an der Nordseite",
+     "lat": -44.6255,
+     "lon": 168.401,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verbindungsgrat",
+     "lat": -44.6235,
+     "lon": 168.407,
+     "z": 2720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus der Scharte auf den Grat",
+     "von_z": 2640,
+     "bis_z": 2660,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Um den Gendarm in der Nordseite",
+     "von_z": 2660,
+     "bis_z": 2720,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Grat zum East Peak",
+     "von_z": 2720,
+     "bis_z": 2819,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+   ],
+   "offen": "Belegt ist nur die erste Überschreitung in umgekehrter Richtung (Ost nach West, 11. Januar 1933, Scott Gilkison und A. Jackson). Für diese Richtung kein Jahr.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk (Traverse from West Peak)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_SOUTH_FACE_EAST_PEAK",
+   "name": "South Face (East Peak)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wright Col Seite",
+     "lat": -44.6282,
+     "lon": 168.4165,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß über dem Gletscher",
+     "lat": -44.628,
+     "lon": 168.413,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwand",
+     "lat": -44.625,
+     "lon": 168.4115,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Um den Gletscher zum Wandfuß",
+     "von_z": 2180,
+     "bis_z": 2300,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Südwand",
+     "von_z": 2300,
+     "bis_z": 2550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2550,
+     "bis_z": 2819,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+   ],
+   "offen": "Die Quelle nennt nur den Zustieg vom Wright Col. Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_WRIGHT_ROBERTSON",
+   "name": "Wright Robertson Route (West Peak)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1914,
+   "erstbegeher": "H. F. Wright, J. Robertson",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Schutter Band an der Nordostschulter",
+     "lat": -44.6185,
+     "lon": 168.406,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem West Peak",
+     "lat": -44.6225,
+     "lon": 168.399,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Kamins",
+     "lat": -44.6248,
+     "lon": 168.3952,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kaminmitte",
+     "lat": -44.626,
+     "lon": 168.3948,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw West Peak",
+     "lat": -44.6267,
+     "lon": 168.3947,
+     "z": 2809,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band vom East Peak her",
+     "von_z": 2300,
+     "bis_z": 2320,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Zum Kaminfuß",
+     "von_z": 2320,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Unterer Kamin",
+     "von_z": 2350,
+     "bis_z": 2600,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Oberer Kamin zum Gipfel",
+     "von_z": 2600,
+     "bis_z": 2809,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk",
+    "https://en.wikipedia.org/wiki/Mount_Earnslaw"
+   ],
+   "offen": "6. Februar 1914, erste Begehung des West Peak. Kamin rund 500 m, bei wenig Schnee wasserpolierte Stufen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk (Wright Robertson Route)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Earnslaw (West Peak 1914)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_LEADER_ROUTE",
+   "name": "Leader Route (West Peak)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1935,
+   "erstbegeher": "V. J. Leader",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Schutter Band an der Nordostschulter",
+     "lat": -44.6185,
+     "lon": 168.4062,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Scharte zwischen den Gipfeln",
+     "lat": -44.623,
+     "lon": 168.3998,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte nahe dem West Peak",
+     "lat": -44.6262,
+     "lon": 168.3985,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw West Peak",
+     "lat": -44.6267,
+     "lon": 168.3947,
+     "z": 2809,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Band vom Wright Col her",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Steiler brüchiger Riss zur Scharte",
+     "von_z": 2400,
+     "bis_z": 2640,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Kurz in die Südwand und Grat zum Gipfel",
+     "von_z": 2640,
+     "bis_z": 2809,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+   ],
+   "offen": "10. März 1935.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk (Leader Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_NORTH_RIDGE",
+   "name": "North Ridge (West Peak)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "erstbegeher": "Scott Gilkison, Arthur Jackson, Doug Knowles, Jock Sim",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2+",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Pluto Col",
+     "lat": -44.62,
+     "lon": 168.393,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Rinne unter dem Gipfel",
+     "lat": -44.6235,
+     "lon": 168.3938,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Eisgrat",
+     "lat": -44.6252,
+     "lon": 168.394,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw West Peak",
+     "lat": -44.6267,
+     "lon": 168.3947,
+     "z": 2809,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordgrat vom Pluto Col",
+     "von_z": 2350,
+     "bis_z": 2660,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Rinne queren und Nebenrippe",
+     "von_z": 2660,
+     "bis_z": 2740,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Schmaler Eisgrat und Gipfelhang",
+     "von_z": 2740,
+     "bis_z": 2809,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+   ],
+   "offen": "Dezember 1932. Variante durch das große Couloir.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk (North Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_WEST_FACE_SW_RIDGE",
+   "name": "West Face, South West Ridge (West Peak)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Geröll aus dem Spaniard Valley",
+     "lat": -44.633,
+     "lon": 168.383,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Treffpunkt mit dem Seven Sisters Grat",
+     "lat": -44.6315,
+     "lon": 168.388,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Hauptgrat",
+     "lat": -44.6292,
+     "lon": 168.3915,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw West Peak",
+     "lat": -44.6267,
+     "lon": 168.3947,
+     "z": 2809,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll",
+     "von_z": 1800,
+     "bis_z": 2300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Lockeres Couloir zur Scharte",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Grat mit Umgehungen",
+     "von_z": 2600,
+     "bis_z": 2809,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+   ],
+   "offen": "Jahr und Erstbegeher nicht genannt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk (West Face Southwest Ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_SOUTH_FACE_EAST_RIDGE_WEST_PEAK",
+   "name": "South Face, East Ridge (West Peak)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Earnslaw Burn",
+     "lat": -44.634,
+     "lon": 168.406,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col zwischen Black Peak und East Peak",
+     "lat": -44.63,
+     "lon": 168.4085,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbrüche des Earnslaw Gletschers",
+     "lat": -44.6275,
+     "lon": 168.405,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zwischen den Gipfeln",
+     "lat": -44.6252,
+     "lon": 168.402,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw West Peak",
+     "lat": -44.6267,
+     "lon": 168.3947,
+     "z": 2809,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Col",
+     "von_z": 1900,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Gletscher queren",
+     "von_z": 2300,
+     "bis_z": 2400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Schräg durch die Eisbrüche",
+     "von_z": 2400,
+     "bis_z": 2660,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "eisschlag",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Ostgrat zum West Peak",
+     "von_z": 2660,
+     "bis_z": 2809,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+   ],
+   "offen": "Jahr und Erstbegeher nicht genannt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk (South Face East Ridge)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_SOUTH_FACE_1973",
+   "name": "South Face (West Peak, 1973)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1973,
+   "erstbegeher": "Peter Glasson, Colin Strang",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Buschbänder am Earnslaw Burn",
+     "lat": -44.636,
+     "lon": 168.396,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechte Eisrippe",
+     "lat": -44.6325,
+     "lon": 168.3955,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder durch die Hauptstufen",
+     "lat": -44.629,
+     "lon": 168.395,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw West Peak",
+     "lat": -44.6267,
+     "lon": 168.3947,
+     "z": 2809,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Buschbänder und untere Stufen",
+     "von_z": 1900,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Rechte Eisrippe",
+     "von_z": 2250,
+     "bis_z": 2580,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    },
+    {
+     "name": "Bänder zum Gipfelhang",
+     "von_z": 2580,
+     "bis_z": 2809,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+   ],
+   "offen": "Januar 1973. Die Beschreibung auf der Seite ist in sich unklar.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (North Face, East Peak)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Untere Stufen der Nordwand",
+     "lat": -44.613,
+     "lon": 168.409,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt nach rechts",
+     "lat": -44.6165,
+     "lon": 168.41,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptfelsstufen",
+     "lat": -44.62,
+     "lon": 168.4105,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Stufen und Schutt",
+     "von_z": 1900,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Schräg nach rechts zu Bändern und Rinne",
+     "von_z": 2250,
+     "bis_z": 2580,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Hauptstufen und leichter Gipfelhang",
+     "von_z": 2580,
+     "bis_z": 2819,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://queenstownmountainguides.co.nz/climb/mt-earnslaw/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk",
+    "https://queenstownmountainguides.co.nz/climb/mt-earnslaw/"
+   ],
+   "offen": "Schwierigkeit I, 1+ ist die niedrigste auf beiden Gipfeln.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Earnslaw Pikirakatahi climbnz routes East Peak West Peak first ascent East Face North Face"
+   ],
+   "gleich_wie": "MM_NEU_MOUNT_EARNSLAW_NORTH_FACE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_EARNSLAW_ABSTIEG",
+   "name": "Abstieg über die North Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Untere Stufen der Nordwand",
+     "lat": -44.613,
+     "lon": 168.409,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt nach rechts",
+     "lat": -44.6165,
+     "lon": 168.41,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hauptfelsstufen",
+     "lat": -44.62,
+     "lon": 168.4105,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Earnslaw East Peak",
+     "lat": -44.6225,
+     "lon": 168.4103,
+     "z": 2819,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Stufen und Schutt",
+     "von_z": 1900,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "lose",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Schräg nach rechts zu Bändern und Rinne",
+     "von_z": 2250,
+     "bis_z": 2580,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk"
+    },
+    {
+     "name": "Hauptstufen und leichter Gipfelhang",
+     "von_z": 2580,
+     "bis_z": 2819,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://queenstownmountainguides.co.nz/climb/mt-earnslaw/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-east-pk",
+    "https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk"
+   ],
+   "offen": "Die Seite nennt den normalen Nordwandweg als Abstieg nach der Überschreitung.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aspiring/forbes-mountains/mt-earnslaw-pikirakatahi-west-pk (Abstieg)"
+   ],
+   "gleich_wie": "MM_NEU_MOUNT_EARNSLAW_NORTH_FACE"
+  }
+ ]
+}
