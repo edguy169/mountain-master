@@ -1,0 +1,2514 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_FALKENSTEIN",
+ "name": "Falkenstein",
+ "hoehe": 381,
+ "lat": 50.91717,
+ "lon": 14.19946,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Sandstein (Elbsandstein)",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Falkenstein",
+   "lat": 50.91717,
+   "lon": 14.19946,
+   "z": 381,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://homeoftravel.de/schusterweg-falkenstein-elbsandsteingebirge/"
+  },
+  {
+   "art": "markant",
+   "name": "Abseilösen am Turnerweg",
+   "lat": 50.91735,
+   "lon": 14.19946,
+   "z": 335,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_FALKENSTEIN_SCHUSTERWEG",
+   "name": "Schusterweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oscar Schuster, Martin Klimmer",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III (bergsteigen.com nennt 4)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "abschnitte": [
+    {
+     "name": "Einstiegsstufen",
+     "von_z": 305,
+     "bis_z": 325,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/schusterweg-falkenstein/"
+    },
+    {
+     "name": "Porzellanriss",
+     "von_z": 325,
+     "bis_z": 345,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/schusterweg-falkenstein/"
+    },
+    {
+     "name": "Kamine und Absätze im Mittelteil",
+     "von_z": 345,
+     "bis_z": 365,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg zur Gipfelplatte",
+     "von_z": 365,
+     "bis_z": 381,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf",
+    "https://homeoftravel.de/schusterweg-falkenstein-elbsandsteingebirge/",
+    "https://www.bergsteigen.com/touren/klettern/schusterweg-falkenstein/"
+   ],
+   "offen": "Belegt sind Grad, Datum (27.9.1892) und der Porzellanriss, die Länge (rund 130 m, 3 Seillängen laut theCrag) und die Reihenfolge der Abschnitte sind nur grob. Ein Drahtseil von 1894 wurde laut SBB 1900, laut Wikipedia bis 1937 entfernt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordostseite",
+     "lat": 50.91735,
+     "lon": 14.19971,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porzellanriss",
+     "lat": 50.91726,
+     "lon": 14.19959,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_TURNERWEG",
+   "name": "Turnerweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Tröger, Fischer, Wähnert, Frenzel und ein fünfter Schandauer Turner, frei 1892 Friedrich und Reinhard Meurer",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "abschnitte": [
+    {
+     "name": "Kamin auf die vorgelagerten Klippen",
+     "von_z": 305,
+     "bis_z": 315,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+    },
+    {
+     "name": "Wandstufe mit Kunststufen und überhängender Turnerkamin",
+     "von_z": 315,
+     "bis_z": 335,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+    },
+    {
+     "name": "Rippe zum Winkel und dreiteiliger Kamin",
+     "von_z": 335,
+     "bis_z": 355,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+    },
+    {
+     "name": "Künstliche Treppe zum Band",
+     "von_z": 355,
+     "bis_z": 365,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+    },
+    {
+     "name": "Querung nach links über die Schlucht",
+     "von_z": 365,
+     "bis_z": 368,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+    },
+    {
+     "name": "Schräger Kamin, Gipfelplattform und Turnersprung",
+     "von_z": 368,
+     "bis_z": 381,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf",
+    "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+   ],
+   "offen": "Erstbesteigung 6.3.1864 mit Leitern, Seilen und gehauenen Stufen. Höhen der Abschnitte geschätzt. Die alten Daten führen 1892, das ist die erste freie Begehung.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.91742,
+     "lon": 14.19946,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform mit zweiter Abseilöse",
+     "lat": 50.91729,
+     "lon": 14.19946,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_KUNZEWEG",
+   "name": "Kunzeweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1903,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oliver Perry-Smith und andere",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Westseite",
+     "von_z": 295,
+     "bis_z": 340,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Teil zum Gipfel",
+     "von_z": 340,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf",
+    "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes"
+   ],
+   "offen": "Nur Name, Datum (1.3.1903) und Perry-Smith als Beteiligter sind belegt. Grad, Verlauf und Seite sind geschätzt. Der Name deutet auf Albert Kunze, nicht belegt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band auf halber Höhe der Westseite",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_NORDWEG",
+   "name": "Nordweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VI",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Nordwand bis zum Absatz",
+     "von_z": 305,
+     "bis_z": 340,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Aufschwung",
+     "von_z": 340,
+     "bis_z": 381,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+   ],
+   "offen": "Laut SBB-Heft 2014 lag die Erstbegehung am 1.9.1906 an der Zinne (früher Kleine Zinne) und nicht am Falkenstein selbst. Vor dem Bau klären. Verlauf geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.91742,
+     "lon": 14.19946,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz in der Nordwand",
+     "lat": 50.91729,
+     "lon": 14.19946,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_NEUER_WESTWEG",
+   "name": "Neuer Westweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1907,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudolf Fehrmann",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIa",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Sockel der Westseite",
+     "von_z": 295,
+     "bis_z": 320,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Riss durch die Westwand",
+     "von_z": 320,
+     "bis_z": 360,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 360,
+     "bis_z": 381,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+   ],
+   "offen": "19.5.1907. Belegt ist eine Rissroute, später mit einem nachträglichen Ring. Höhen und Aufteilung geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken. Später kam ein zusätzlicher Ring dazu.",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des oberen Risses",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_SUDWESTWEG",
+   "name": "Südwestweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VII (Untergrad nicht genannt)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Südwestflanke bis zum Abseilpunkt",
+     "von_z": 290,
+     "bis_z": 340,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 340,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt. 1907 zuerst abgeklettert und 1908 im Führer beschrieben. Das Jahr des ersten Aufstiegs ist nicht genannt, die 1909 aus den alten Daten passt nicht dazu.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.91692,
+     "lon": 14.19946,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilpunkt im Südwestweg",
+     "lat": 50.91705,
+     "lon": 14.19946,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_SUDRISS",
+   "name": "Südriss",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1913,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oliver Perry-Smith mit den Brüdern Fehrmann",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIa",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "abschnitte": [
+    {
+     "name": "Unterer Südriss",
+     "von_z": 290,
+     "bis_z": 335,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Südriss",
+     "von_z": 335,
+     "bis_z": 370,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+    },
+    {
+     "name": "Gipfelausstieg",
+     "von_z": 370,
+     "bis_z": 381,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://en.wikipedia.com/wiki/Falkenstein_(Saxon_Switzerland)",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+   ],
+   "offen": "Der Riss zieht durch fast die ganze Südwand. Höhen der Abschnitte geschätzt. Daneben gibt es den Südriss direkt (VIIb).",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.91692,
+     "lon": 14.19946,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Risses in der Südwand",
+     "lat": 50.91705,
+     "lon": 14.19946,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_UBER_DEN_DRACHENRUCKEN",
+   "name": "Über den Drachenrücken",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIIc",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 300,
+     "bis_z": 340,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Gestufter Rücken",
+     "von_z": 340,
+     "bis_z": 370,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Gipfelkopf",
+     "von_z": 370,
+     "bis_z": 381,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestseite",
+     "lat": 50.91735,
+     "lon": 14.19921,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rücken über dem Sockel",
+     "lat": 50.91726,
+     "lon": 14.19933,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_BUNTSCHILLERNDE_SEIFENBLASE",
+   "name": "Buntschillernde Seifenblase",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1981,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXb",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 295,
+     "bis_z": 345,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Schlüsselzone",
+     "von_z": 345,
+     "bis_z": 365,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 365,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://en.wikipedia.com/wiki/Falkenstein_(Saxon_Switzerland)"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle in der Westwand",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_WESTPFEILER",
+   "name": "Westpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXc",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "abschnitte": [
+    {
+     "name": "Westpfeiler unten",
+     "von_z": 295,
+     "bis_z": 330,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Westpfeiler Kante",
+     "von_z": 330,
+     "bis_z": 355,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Vom Pfeilerkopf zum Gipfel",
+     "von_z": 355,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf im Westpfeiler",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_VAKUUM",
+   "name": "Vakuum",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Xa",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Südwandsockel",
+     "von_z": 290,
+     "bis_z": 330,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Glatte Schlüsselwand",
+     "von_z": 330,
+     "bis_z": 350,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 350,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.91692,
+     "lon": 14.19946,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselwand im Vakuum",
+     "lat": 50.91705,
+     "lon": 14.19946,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_FALKENSTEIN_STERN_DES_SUDENS",
+   "name": "Stern des Südens",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXb",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Südwand unten",
+     "von_z": 290,
+     "bis_z": 345,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Südwand oben",
+     "von_z": 345,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.91692,
+     "lon": 14.19946,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz rechts in der Südwand",
+     "lat": 50.91705,
+     "lon": 14.19946,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_NORDOSTKAMIN",
+   "name": "Nordostkamin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1896,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oscar Schuster",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "abschnitte": [
+    {
+     "name": "Unterer Kamin",
+     "von_z": 305,
+     "bis_z": 340,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Kamin und Gipfel",
+     "von_z": 340,
+     "bis_z": 381,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordostseite",
+     "lat": 50.91735,
+     "lon": 14.19971,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Nordostkamins",
+     "lat": 50.91726,
+     "lon": 14.19959,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_ALTER_WESTWEG",
+   "name": "Alter Westweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1897,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oscar Schuster, Erwin Hübner",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "abschnitte": [
+    {
+     "name": "Westflanke",
+     "von_z": 295,
+     "bis_z": 335,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Kaminreihe nach oben",
+     "von_z": 335,
+     "bis_z": 381,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz im Alten Westweg",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_HOHER_RISS",
+   "name": "Hoher Riss",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Max Matthäus",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Riss",
+     "von_z": 302,
+     "bis_z": 320,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Hoher Riss",
+     "von_z": 320,
+     "bis_z": 365,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Gipfelstufe",
+     "von_z": 365,
+     "bis_z": 381,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.91717,
+     "lon": 14.19981,
+     "z": 302,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Hohen Risses",
+     "lat": 50.91717,
+     "lon": 14.19964,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_STRUBICHWEG",
+   "name": "Strubichweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1915,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emanuel Strubich",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIb",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Sockel",
+     "von_z": 300,
+     "bis_z": 335,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Wandstelle",
+     "von_z": 335,
+     "bis_z": 360,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 360,
+     "bis_z": 381,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestseite",
+     "lat": 50.91735,
+     "lon": 14.19921,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe über dem Sockel",
+     "lat": 50.91726,
+     "lon": 14.19933,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_WESTKANTE",
+   "name": "Westkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1920,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Otto Dietrich",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIc",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "abschnitte": [
+    {
+     "name": "Westkante unten",
+     "von_z": 300,
+     "bis_z": 345,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Westkante oben",
+     "von_z": 345,
+     "bis_z": 381,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestseite",
+     "lat": 50.91735,
+     "lon": 14.19921,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz an der Westkante",
+     "lat": 50.91726,
+     "lon": 14.19933,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_ILLMERWEG",
+   "name": "Illmerweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Paul Illmer",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIc",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 302,
+     "bis_z": 330,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Querung",
+     "von_z": 330,
+     "bis_z": 335,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 335,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.91717,
+     "lon": 14.19981,
+     "z": 302,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band im Illmerweg",
+     "lat": 50.91717,
+     "lon": 14.19964,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_HANTZSCHELWEG",
+   "name": "Häntzschelweg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1933,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Willy Häntzschel",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIb",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Nordwandriss",
+     "von_z": 305,
+     "bis_z": 335,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Wand über dem Absatz",
+     "von_z": 335,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.91742,
+     "lon": 14.19946,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz im Häntzschelweg",
+     "lat": 50.91729,
+     "lon": 14.19946,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_WESTGRAT",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1948,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Dietrich Hasse",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "abschnitte": [
+    {
+     "name": "Gratsockel",
+     "von_z": 295,
+     "bis_z": 340,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Gratkante",
+     "von_z": 340,
+     "bis_z": 370,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Gratende",
+     "von_z": 370,
+     "bis_z": 381,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt. Lezec nennt für den Westgrat den 12.8.1951, Wikipedia 1948.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratabsatz im Westgrat",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_SUDWAND",
+   "name": "Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Lothar Brandler",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Südwand bis zum Ring",
+     "von_z": 290,
+     "bis_z": 335,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Südwand über dem Ring",
+     "von_z": 335,
+     "bis_z": 381,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt. 13.6.1954.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.91692,
+     "lon": 14.19946,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ringstand in der Südwand",
+     "lat": 50.91705,
+     "lon": 14.19946,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_DIREKTE_WESTKANTE",
+   "name": "Direkte Westkante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Wulf Scheffler",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIb",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "abschnitte": [
+    {
+     "name": "Direkter Einstieg an der Kante",
+     "von_z": 295,
+     "bis_z": 335,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Kante bis zum Gipfel",
+     "von_z": 335,
+     "bis_z": 381,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf",
+    "https://en.wikipedia.com/wiki/Falkenstein_(Saxon_Switzerland)"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt. 27.7.1956.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.91717,
+     "lon": 14.19911,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kantenabsatz der Direkten Westkante",
+     "lat": 50.91717,
+     "lon": 14.19928,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Schusterweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1892,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oscar Schuster, Martin Klimmer",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III (bergsteigen.com nennt 4)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "abschnitte": [
+    {
+     "name": "Einstiegsstufen",
+     "von_z": 305,
+     "bis_z": 325,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/schusterweg-falkenstein/"
+    },
+    {
+     "name": "Porzellanriss",
+     "von_z": 325,
+     "bis_z": 345,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/schusterweg-falkenstein/"
+    },
+    {
+     "name": "Kamine und Absätze im Mittelteil",
+     "von_z": 345,
+     "bis_z": 365,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg zur Gipfelplatte",
+     "von_z": 365,
+     "bis_z": 381,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29",
+    "https://bergsteigerbund.de/wp-content/uploads/2015/07/mtb_2014_1.pdf",
+    "https://homeoftravel.de/schusterweg-falkenstein-elbsandsteingebirge/",
+    "https://www.bergsteigen.com/touren/klettern/schusterweg-falkenstein/"
+   ],
+   "offen": "Belegt sind Grad, Datum (27.9.1892) und der Porzellanriss, die Länge (rund 130 m, 3 Seillängen laut theCrag) und die Reihenfolge der Abschnitte sind nur grob. Ein Drahtseil von 1894 wurde laut SBB 1900, laut Wikipedia bis 1937 entfernt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordostseite",
+     "lat": 50.91735,
+     "lon": 14.19971,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Porzellanriss",
+     "lat": 50.91726,
+     "lon": 14.19959,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "gleich_wie": "ROUTE_FALKENSTEIN_SCHUSTERWEG"
+  },
+  {
+   "id": "MM_NEU_FALKENSTEIN_ABSTIEG",
+   "name": "Abseilen an der Nordseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Untere Abseilstrecke",
+     "von_z": 305,
+     "bis_z": 335,
+     "baustein": "Kamin",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes",
+     "abseilen": true,
+     "hoehe_m": 30
+    },
+    {
+     "name": "Obere Abseilstrecke ab der Abseilöse an der Treppe",
+     "von_z": 335,
+     "bis_z": 381,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes",
+     "abseilen": true,
+     "hoehe_m": 45
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/germany/sachsische-schweiz/falkenstein/area/223999605/nodes",
+    "https://de.wikipedia.org/wiki/Falkenstein_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Wird von oben nach unten begangen. Belegt sind zwei Abseilösen am Turnerweg und dass er der alte Abstieg war. Längen und heutiger Abseilweg sind geschätzt.",
+   "gesucht": [
+    "Falkenstein Sächsische Schweiz Kletterwege Erstbegehung Schusterweg Südriss",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "sicherung": "Abseilen an vorhandenen Abseilösen.",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.91742,
+     "lon": 14.19946,
+     "z": 305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattform mit zweiter Abseilöse",
+     "lat": 50.91729,
+     "lon": 14.19946,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Falkenstein",
+     "lat": 50.91717,
+     "lon": 14.19946,
+     "z": 381,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  }
+ ]
+}

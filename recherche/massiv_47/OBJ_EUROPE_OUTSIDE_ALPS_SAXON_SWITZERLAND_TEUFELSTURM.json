@@ -1,0 +1,760 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SAXON_SWITZERLAND_TEUFELSTURM",
+ "name": "Teufelsturm",
+ "hoehe": 370,
+ "lat": 50.90523,
+ "lon": 14.21891,
+ "gestein": [
+  {
+   "was": "ganzer Turm, rund 50 m",
+   "gestein": "Sandstein (Elbsandstein)",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Teufelsturm",
+   "lat": 50.90523,
+   "lon": 14.21891,
+   "z": 370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TEUFELSTURM_ALTER_WEG",
+   "name": "Alter Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oliver Perry-Smith, Walter Hünig, A. Hoyer, Rudolf Fehrmann",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VIIb mit Unterstützung, VIIc ohne",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Einstiegswand",
+     "von_z": 345,
+     "bis_z": 355,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Teil zum Gipfelkopf",
+     "von_z": 355,
+     "bis_z": 370,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29",
+    "https://en.wikipedia.org/wiki/Teufelsturm_(Saxon_Switzerland)",
+    "https://www.thecrag.com/fr/grimper/germany/sachsische-schweiz/schmilka/route/227382378"
+   ],
+   "offen": "9.9.1906, mit Schwebesicherung. Die Mitbegeher stammen aus einem theCrag-Eintrag ohne Gipfelnamen, der nach Datum, Grad und Gebiet hierher passt. Verlauf und Höhen geschätzt.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.90548,
+     "lon": 14.21891,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle im Alten Weg",
+     "lat": 50.90536,
+     "lon": 14.21891,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_TEUFELSTURM_TALSEITE",
+   "name": "Talseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Rudolf Stolle",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VIIIb (Lezec: VIIIa, rotpunkt VIIIb)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Untere Talwand mit Zusatzringen",
+     "von_z": 320,
+     "bis_z": 345,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+    },
+    {
+     "name": "Obere Talwand",
+     "von_z": 345,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29",
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "9.8.1936. Belegt sind zusätzliche Ringe unten und an der Schlüsselstelle und ein Steigbaum (Mensch als Tritt). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken. Die Erstbegeher setzten zusätzliche Ringe.",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.90498,
+     "lon": 14.21891,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle der Talseite",
+     "lat": 50.90511,
+     "lon": 14.21891,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_TEUFELSTURM_OSTWAND",
+   "name": "Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kurt Richter",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIIIc",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Ostwand unten",
+     "von_z": 345,
+     "bis_z": 357,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ostwand oben",
+     "von_z": 357,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29",
+    "https://en.wikipedia.org/wiki/Teufelsturm_(Saxon_Switzerland)",
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Abschnitte und Höhen nach dem Namen geschätzt. 17.8.1965.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.90523,
+     "lon": 14.21926,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Ostwand",
+     "lat": 50.90523,
+     "lon": 14.21908,
+     "z": 357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_TEUFELSTURM_SONNENUHR",
+   "name": "Sonnenuhr",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IXa",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Westwand unten",
+     "von_z": 325,
+     "bis_z": 345,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Westwand oben",
+     "von_z": 345,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Westseite",
+     "lat": 50.90523,
+     "lon": 14.21856,
+     "z": 325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Sonnenuhr",
+     "lat": 50.90523,
+     "lon": 14.21873,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_TEUFELSTURM_TEUFELEI",
+   "name": "Teufelei",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bernd Arnold",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Xa",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Sockelwand",
+     "von_z": 335,
+     "bis_z": 350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Überhängende Zone",
+     "von_z": 350,
+     "bis_z": 362,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 362,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Verlauf nicht gelesen, Seite, Linie, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordwestseite",
+     "lat": 50.90541,
+     "lon": 14.21866,
+     "z": 335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang in der Teufelei",
+     "lat": 50.90532,
+     "lon": 14.21878,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "ROUTE_TEUFELSTURM_PFERDEFUSS",
+   "name": "Pferdefuß",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Werner Schönlebe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Xc (rotpunkt)",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "abschnitte": [
+    {
+     "name": "Markante Kante unten",
+     "von_z": 320,
+     "bis_z": 345,
+     "baustein": "Felsgrat",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+    },
+    {
+     "name": "Markante Kante oben",
+     "von_z": 345,
+     "bis_z": 370,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Belegt ist der Verlauf an einer markanten Kante. Seite, Höhen und Abschnitte geschätzt.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.90498,
+     "lon": 14.21891,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der markanten Kante",
+     "lat": 50.90511,
+     "lon": 14.21891,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_TEUFELSTURM_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Alter Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Oliver Perry-Smith, Walter Hünig, A. Hoyer, Rudolf Fehrmann",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "VIIb mit Unterstützung, VIIc ohne",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Einstiegswand",
+     "von_z": 345,
+     "bis_z": 355,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Teil zum Gipfelkopf",
+     "von_z": 355,
+     "bis_z": 370,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29",
+    "https://en.wikipedia.org/wiki/Teufelsturm_(Saxon_Switzerland)",
+    "https://www.thecrag.com/fr/grimper/germany/sachsische-schweiz/schmilka/route/227382378"
+   ],
+   "offen": "Annahme, dass der Alte Weg der leichteste ist. Keine gelesene Quelle sagt das ausdrücklich.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.90548,
+     "lon": 14.21891,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle im Alten Weg",
+     "lat": 50.90536,
+     "lon": 14.21891,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "gleich_wie": "ROUTE_TEUFELSTURM_ALTER_WEG"
+  },
+  {
+   "id": "MM_NEU_TEUFELSTURM_ABSTIEG",
+   "name": "Abseilen vom Gipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "abschnitte": [
+    {
+     "name": "Abseilstrecke zur Bergseite",
+     "von_z": 345,
+     "bis_z": 370,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 25
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Teufelsturm_%28S%C3%A4chsische_Schweiz%29"
+   ],
+   "offen": "Wird von oben nach unten begangen. Abseilstelle nicht belegt, Seite und Länge geschätzt.",
+   "gesucht": [
+    "Teufelsturm Sächsische Schweiz Alter Weg Talseite Ostwand Erstbegehung",
+    "Falkenstein Kunzeweg Südwestweg Teufelsturm Talseite Stolle Erstbegehung Riss Kamin",
+    "Sächsische Kletterregeln Knotenschlingen Ringe Klemmgeräte Magnesia verboten Abseilen"
+   ],
+   "sicherung": "Abseilen an vorhandener Abseilöse.",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordseite",
+     "lat": 50.90548,
+     "lon": 14.21891,
+     "z": 345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Halbe Höhe an der Abseilstrecke",
+     "lat": 50.90536,
+     "lon": 14.21891,
+     "z": 357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Teufelsturm",
+     "lat": 50.90523,
+     "lon": 14.21891,
+     "z": 370,
+     "genau": "geschätzt"
+    }
+   ],
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  }
+ ]
+}
