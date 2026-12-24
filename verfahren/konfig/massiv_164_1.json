@@ -1,0 +1,1050 @@
+{
+ "nr": 130,
+ "name": "Damaraland / Spitzkoppe",
+ "ordner": "massiv_130_damaraland_spitzkoppe",
+ "stueck": "164.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  130
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32733,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 9999,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 55,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Great Spitzkoppe",
+   "lat": -21.8271,
+   "lon": 15.1688,
+   "z": 1728,
+   "id": "OBJ_SOUTHERN_AFRICA_DAMARALAND_GREAT_SPITZKOPPE",
+   "suche_m": 150,
+   "lage": "aus den Schatten auf fünf Satellitenbildern bestimmt, 430 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "lawine_faktor": 0,
+ "wueste": {
+  "fels_ab_m": 5,
+  "fels_ab_grad": 17
+ },
+ "sand": {
+  "rot": 1.9,
+  "schutt_ab": 6.0,
+  "steil_bis": 14.0
+ },
+ "turm_muster": 0.7,
+ "tuerme": [
+  {
+   "name": "Große Spitzkoppe",
+   "lat": -21.8271,
+   "lon": 15.1688,
+   "z": 1728,
+   "profil": [
+    [
+     0,
+     [
+      [
+       50,
+       1692
+      ],
+      [
+       110,
+       1655
+      ],
+      [
+       230,
+       1625
+      ],
+      [
+       320,
+       1590
+      ],
+      [
+       370,
+       1500
+      ],
+      [
+       410,
+       null
+      ]
+     ]
+    ],
+    [
+     18,
+     [
+      [
+       50,
+       1688
+      ],
+      [
+       110,
+       1640
+      ],
+      [
+       200,
+       1590
+      ],
+      [
+       270,
+       1500
+      ],
+      [
+       320,
+       null
+      ]
+     ]
+    ],
+    [
+     45,
+     [
+      [
+       40,
+       1690
+      ],
+      [
+       95,
+       1610
+      ],
+      [
+       180,
+       1500
+      ],
+      [
+       235,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       40,
+       1685
+      ],
+      [
+       100,
+       1580
+      ],
+      [
+       165,
+       1475
+      ],
+      [
+       200,
+       null
+      ]
+     ]
+    ],
+    [
+     135,
+     [
+      [
+       40,
+       1690
+      ],
+      [
+       100,
+       1595
+      ],
+      [
+       165,
+       1480
+      ],
+      [
+       205,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       50,
+       1692
+      ],
+      [
+       105,
+       1615
+      ],
+      [
+       150,
+       1525
+      ],
+      [
+       200,
+       1440
+      ],
+      [
+       240,
+       1380
+      ],
+      [
+       265,
+       null
+      ]
+     ]
+    ],
+    [
+     205,
+     [
+      [
+       50,
+       1690
+      ],
+      [
+       120,
+       1590
+      ],
+      [
+       165,
+       1500
+      ],
+      [
+       215,
+       1370
+      ],
+      [
+       245,
+       null
+      ]
+     ]
+    ],
+    [
+     225,
+     [
+      [
+       55,
+       1680
+      ],
+      [
+       145,
+       1555
+      ],
+      [
+       185,
+       1480
+      ],
+      [
+       235,
+       1340
+      ],
+      [
+       262,
+       null
+      ]
+     ]
+    ],
+    [
+     250,
+     [
+      [
+       60,
+       1672
+      ],
+      [
+       150,
+       1575
+      ],
+      [
+       235,
+       1480
+      ],
+      [
+       275,
+       1370
+      ],
+      [
+       300,
+       1310
+      ],
+      [
+       320,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       60,
+       1665
+      ],
+      [
+       130,
+       1605
+      ],
+      [
+       235,
+       1500
+      ],
+      [
+       285,
+       1430
+      ],
+      [
+       315,
+       1330
+      ],
+      [
+       335,
+       null
+      ]
+     ]
+    ],
+    [
+     295,
+     [
+      [
+       55,
+       1660
+      ],
+      [
+       120,
+       1580
+      ],
+      [
+       200,
+       1490
+      ],
+      [
+       270,
+       1430
+      ],
+      [
+       310,
+       null
+      ]
+     ]
+    ],
+    [
+     320,
+     [
+      [
+       50,
+       1665
+      ],
+      [
+       100,
+       1575
+      ],
+      [
+       170,
+       1480
+      ],
+      [
+       250,
+       1420
+      ],
+      [
+       300,
+       null
+      ]
+     ]
+    ],
+    [
+     340,
+     [
+      [
+       50,
+       1675
+      ],
+      [
+       90,
+       1595
+      ],
+      [
+       125,
+       1535
+      ],
+      [
+       200,
+       1450
+      ],
+      [
+       250,
+       1415
+      ],
+      [
+       300,
+       null
+      ]
+     ]
+    ],
+    [
+     352,
+     [
+      [
+       50,
+       1688
+      ],
+      [
+       110,
+       1640
+      ],
+      [
+       170,
+       1590
+      ],
+      [
+       215,
+       1520
+      ],
+      [
+       255,
+       1430
+      ],
+      [
+       320,
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Nordkuppe",
+   "lat": -21.824,
+   "lon": 15.1674,
+   "z": 1645,
+   "profil": [
+    [
+     0,
+     [
+      [
+       50,
+       1610
+      ],
+      [
+       120,
+       1520
+      ],
+      [
+       185,
+       1425
+      ],
+      [
+       215,
+       null
+      ]
+     ]
+    ],
+    [
+     45,
+     [
+      [
+       70,
+       1605
+      ],
+      [
+       140,
+       1510
+      ],
+      [
+       200,
+       1450
+      ],
+      [
+       235,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       60,
+       1635
+      ],
+      [
+       100,
+       1605
+      ],
+      [
+       150,
+       1560
+      ],
+      [
+       220,
+       1480
+      ],
+      [
+       260,
+       null
+      ]
+     ]
+    ],
+    [
+     112,
+     [
+      [
+       60,
+       1630
+      ],
+      [
+       90,
+       1600
+      ],
+      [
+       115,
+       1540
+      ],
+      [
+       140,
+       null
+      ]
+     ]
+    ],
+    [
+     137,
+     [
+      [
+       35,
+       1630
+      ],
+      [
+       50,
+       1580
+      ],
+      [
+       65,
+       1450
+      ],
+      [
+       95,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       24,
+       1630
+      ],
+      [
+       36,
+       1570
+      ],
+      [
+       50,
+       1450
+      ],
+      [
+       85,
+       null
+      ]
+     ]
+    ],
+    [
+     225,
+     [
+      [
+       32,
+       1628
+      ],
+      [
+       48,
+       1560
+      ],
+      [
+       66,
+       1450
+      ],
+      [
+       100,
+       null
+      ]
+     ]
+    ],
+    [
+     250,
+     [
+      [
+       85,
+       1610
+      ],
+      [
+       105,
+       1540
+      ],
+      [
+       125,
+       1420
+      ],
+      [
+       155,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       80,
+       1622
+      ],
+      [
+       125,
+       1580
+      ],
+      [
+       155,
+       1480
+      ],
+      [
+       180,
+       1390
+      ],
+      [
+       205,
+       null
+      ]
+     ]
+    ],
+    [
+     315,
+     [
+      [
+       60,
+       1612
+      ],
+      [
+       120,
+       1540
+      ],
+      [
+       185,
+       1420
+      ],
+      [
+       215,
+       null
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "gipfel_dazu": [
+  {
+   "name": "Pontok",
+   "lat": -21.8261,
+   "lon": 15.195,
+   "z": 1629,
+   "suche_m": 80
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "wegpunkte_berichtigt": {
+  "Gipfel Great Spitzkoppe": [
+   -21.8271,
+   15.1688,
+   1728
+  ],
+  "Tor zwischen Spitzkoppe und Pontoks": [
+   -21.828927,
+   15.179134,
+   1093
+  ],
+  "Fuß der unteren Rinnen": [
+   -21.8258,
+   15.17535,
+   1143
+  ],
+  "Biwakplatz über dem großen Kamin": [
+   -21.824869,
+   15.172114,
+   1330
+  ],
+  "Einstieg in die obere Schlucht": [
+   -21.825096,
+   15.17076,
+   1420
+  ],
+  "Fuß des Quetschkamins": [
+   -21.825142,
+   15.170034,
+   1470
+  ],
+  "Ausgang des Quetschkamins": [
+   -21.825594,
+   15.169309,
+   1605
+  ],
+  "Abseilstelle zur Kletterei": [
+   -21.825685,
+   15.168583,
+   1608
+  ],
+  "Beginn der Seillängen": [
+   -21.826182,
+   15.168439,
+   1595
+  ],
+  "Stand nach der ersten Seillänge": [
+   -21.8265,
+   15.1685,
+   1635
+  ],
+  "Nische nach der dritten Seillänge": [
+   -21.8267,
+   15.1686,
+   1678
+  ],
+  "Abseilband bei der Nische": [
+   -21.8267,
+   15.1686,
+   1678
+  ],
+  "Band unter dem Gipfel": [
+   -21.82695,
+   15.16873,
+   1718
+  ],
+  "Scharte am Gendarm": [
+   -21.8267,
+   15.1687,
+   1690
+  ],
+  "Gendarm": [
+   -21.8266,
+   15.16885,
+   1690
+  ],
+  "Einstieg Pontok 3 Südwand": [
+   -21.8318,
+   15.1965,
+   1149
+  ],
+  "Stand 1 Beyond Plaisir": [
+   -21.8311,
+   15.1965,
+   1193
+  ],
+  "Stand 2 Beyond Plaisir": [
+   -21.8304,
+   15.1965,
+   1238
+  ],
+  "Stand 3 Beyond Plaisir": [
+   -21.8296,
+   15.1965,
+   1282
+  ],
+  "Stand 4 Beyond Plaisir": [
+   -21.8285,
+   15.1965,
+   1327
+  ],
+  "Stand 5 Beyond Plaisir": [
+   -21.8279,
+   15.1965,
+   1371
+  ],
+  "Stand 6 Beyond Plaisir": [
+   -21.8275,
+   15.1965,
+   1408
+  ],
+  "Ausstieg Pontok 3": [
+   -21.8273,
+   15.1965,
+   1430
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5|Einstieg Mamba": [
+   -21.826998,
+   15.165779,
+   1349
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5|Ende des Schuppensystems": [
+   -21.826817,
+   15.166069,
+   1404
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5|Anfang der großen Rinne": [
+   -21.826591,
+   15.166359,
+   1451
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5|Stand unter dem Feigenbaum": [
+   -21.8264,
+   15.1673,
+   1520
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5|Kopf der langen Platte": [
+   -21.8263,
+   15.1679,
+   1565
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_HERERO_ARCH|Einstieg Herero Arch": [
+   -21.827335,
+   15.165957,
+   1365
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_HERERO_ARCH|Ende des Risses": [
+   -21.827348,
+   15.166298,
+   1430
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_HERERO_ARCH|Beginn des Bogens": [
+   -21.827333,
+   15.166783,
+   1505
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_HERERO_ARCH|Ende des Bogens": [
+   -21.827312,
+   15.167195,
+   1561
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_HERERO_ARCH|Wandausstieg Herero Arch": [
+   -21.827147,
+   15.168514,
+   1700
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ACTIVE_SIDE_OF_INFINITY|Einstieg Active Side of Infinity": [
+   -21.827731,
+   15.166101,
+   1359
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ACTIVE_SIDE_OF_INFINITY|Stand 1 Active Side of Infinity": [
+   -21.82761,
+   15.166618,
+   1469
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ACTIVE_SIDE_OF_INFINITY|Stand 2 Active Side of Infinity": [
+   -21.827452,
+   15.167398,
+   1580
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ACTIVE_SIDE_OF_INFINITY|Wandausstieg Active Side of Infinity": [
+   -21.827205,
+   15.168455,
+   1690
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_INXS|Einstieg INXS": [
+   -21.827968,
+   15.166255,
+   1361
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_INXS|Mitte der großen Platte": [
+   -21.827741,
+   15.167017,
+   1520
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_INXS|Wandausstieg INXS": [
+   -21.827277,
+   15.168355,
+   1680
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_SOUTHWEST_WALL_WEST_FACE_DIRECT|Einstieg Südwestwand": [
+   -21.828299,
+   15.166581,
+   1364
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_SOUTHWEST_WALL_WEST_FACE_DIRECT|Ende der ersten Seillänge": [
+   -21.828265,
+   15.166644,
+   1388
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_SOUTHWEST_WALL_WEST_FACE_DIRECT|Oberer Teil der Südwestwand": [
+   -21.827753,
+   15.16764,
+   1580
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_SOUTHWEST_WALL_WEST_FACE_DIRECT|Wandausstieg Südwestwand": [
+   -21.82726,
+   15.168565,
+   1700
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_NOTHING_IN_MODERATION|Einstieg Nothing in Moderation": [
+   -21.828661,
+   15.167189,
+   1355
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_NOTHING_IN_MODERATION|Beginn des großen Bogens": [
+   -21.828406,
+   15.167498,
+   1475
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_NOTHING_IN_MODERATION|Wulst am rechten Bogenende": [
+   -21.82809,
+   15.167881,
+   1565
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_NOTHING_IN_MODERATION|Beginn der Wandlängen": [
+   -21.827931,
+   15.168055,
+   1595
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_NOTHING_IN_MODERATION|Wandausstieg Nothing in Moderation": [
+   -21.827407,
+   15.168553,
+   1690
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_WATERSPORTS|Einstieg Watersports": [
+   -21.828902,
+   15.167597,
+   1362
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_WATERSPORTS|Stand 1 Watersports": [
+   -21.828787,
+   15.167674,
+   1395
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_WATERSPORTS|Stand 2 Watersports": [
+   -21.828672,
+   15.167751,
+   1430
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_WATERSPORTS|Wandausstieg Watersports": [
+   -21.828595,
+   15.167802,
+   1465
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Einstieg Royale Flush": [
+   -21.829096,
+   15.168025,
+   1374
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Stand 1 Royale Flush": [
+   -21.828841,
+   15.168124,
+   1427
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Stand 2 Royale Flush": [
+   -21.82866,
+   15.168227,
+   1479
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Stand 3 Royale Flush": [
+   -21.82854,
+   15.168301,
+   1502
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Stand 4 Royale Flush": [
+   -21.828375,
+   15.168384,
+   1536
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Stand 5 Royale Flush": [
+   -21.828208,
+   15.168461,
+   1573
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Stand 6 Royale Flush": [
+   -21.827907,
+   15.168569,
+   1626
+  ],
+  "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH|Wandausstieg Royale Flush": [
+   -21.827714,
+   15.168637,
+   1660
+  ],
+  "MM_NEU_SPITZKOPPE_SCHREIBER_WESTWAND|Einstieg Westwand Schreiber": [
+   -21.827103,
+   15.165825,
+   1357
+  ],
+  "MM_NEU_SPITZKOPPE_SCHREIBER_WESTWAND|Wandmitte Schreiber": [
+   -21.827102,
+   15.16655,
+   1480
+  ],
+  "MM_NEU_SPITZKOPPE_SCHREIBER_WESTWAND|Oberer Teil der Westwand": [
+   -21.826909,
+   15.167632,
+   1610
+  ]
+ },
+ "wegpunkte_grund": "Berg nach Schatten auf Satellitenbildern neu geformt, Linien nach Himmelsrichtung und Höhe der Recherche auf den Berg gelegt",
+ "offen_punkte": [
+  "Dem freien Höhenmodell fehlen an der Großen Spitzkoppe 265 m, der Gipfelbau ist dort nur eine glatte Kuppe. Form, Lage und Höhen des Gipfelbaus sind aus den Schatten auf Satellitenbildern von sechs Tagen abgeleitet. Die Schatten der Karte decken sich mit den echten, einzelne Rinnen und Kamine sind geschätzt.",
+  "Der höchste Punkt liegt nach den Schatten rund 260 m südlich des Punkts in OpenStreetMap und 430 m südlich der Kartenliste. Eine Vermessung lag nicht vor.",
+  "Die Höhe von 1.629 m für den höchsten Pontok stammt aus OpenStreetMap, die Kuppe wurde dafür um 78 m angehoben. Welche Kuppe genau die höchste ist, sagt nur ihr Schatten.",
+  "Alle Linien sind geschätzt. Die Routen der Südwestwand liegen in der Reihenfolge der Recherche nebeneinander, die Normalroute kommt von Osten und Nordosten durch die Rinnen zum Grat und quert dort auf die Nordwestseite. Einzelne Seillängen hat keine Quelle mit Lage beschrieben.",
+  "Welche Kuppe Pontok 3 ist, ist geschätzt (die dritte von Westen in der Reihe). Beyond Plaisir liegt auf ihrer Südseite.",
+  "Der Weg Spitzkoppe trail in OpenStreetMap ist nur mit Führer erlaubt und hat Ketten. Er führt über die Westseite und reicht bis nahe an den Gipfelgrat.",
+  "Mamba No. 5 macht in der Mitte einen Haken, die Südwestwand und Nothing in Moderation kreuzen je einmal kurz die Nachbarlinie. Der genaue Verlauf ist nirgends mit Lage beschrieben.",
+  "Welche Teile der Ebene Sand und welche Kies sind, ist aus der Farbe des Satellitenbilds geschätzt."
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5",
+   "abschnitt": "Zwei Längen große Rinne mit Stemmen und Spreizen",
+   "setze": {
+    "baustein": "Steile Wand"
+   },
+   "grund": "Mit dem alten Baustein sprang die Linie bis zur Nordkuppe und zurück"
+  },
+  {
+   "route": "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5",
+   "abschnitt": "Weiter in der Rinne und nach links zum Feigenbaum",
+   "setze": {
+    "baustein": "Steile Wand"
+   },
+   "grund": "Mit dem alten Baustein sprang die Linie bis zur Nordkuppe und zurück"
+  }
+ ],
+ "ohne_waende": [
+  {
+   "name": "Westflanke des Grats nördlich vom Gipfel",
+   "grund": "Das schmale Wandnetz zog die Linie von Mamba No. 5 200 m nach Norden und zurück. Keine Route führt dort durch",
+   "umriss": [
+    [
+     -21.8244,
+     15.1677
+    ],
+    [
+     -21.8244,
+     15.1692
+    ],
+    [
+     -21.8262,
+     15.1692
+    ],
+    [
+     -21.8262,
+     15.1677
+    ]
+   ]
+  }
+ ]
+}
