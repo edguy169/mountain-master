@@ -82,7 +82,7 @@ Beides als Allererstes anlegen und hochladen, noch ohne Rechnung dahinter.
 
 ## Abnahme (24.12.2026)
 
-**S4a** angenommen (376 Prüfungen in Ordnung, eine misst nur die Ladezeit und war unter Last rot). Zu den Fragen in `BERICHT_S4a.md`: 2 und 3 so lassen. 1 und 4 wie vorgeschlagen, wartet auf den Auftraggeber.
+**S4a** angenommen (376 Prüfungen in Ordnung, eine misst nur die Ladezeit und war unter Last rot). Zu den Fragen in `BERICHT_S4a.md`: 2 und 3 so lassen. 1 und 4 wie vorgeschlagen, vom Auftraggeber entschieden (P341, P342). Frage 1 ist eingeschaltet, Frage 4 baut S4e.
 
 **S5T** angenommen, beide Fragen wie vorgeschlagen. **S4b** angenommen (256 Prüfungen in Ordnung). Zu den Fragen in `BERICHT_S4b.md`:
 

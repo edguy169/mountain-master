@@ -282,7 +282,7 @@ public sealed partial class Bergtour
     /// <summary>
     /// OFFENE FRAGE im Bericht S4a, ohne Entscheidung aus: Weigert sich einer und sie dürfen sich nicht teilen, kehren laut P170 alle um, auch wenn beide lieber gewartet hätten. Ist das hier an, nehmen sie zuerst etwas, wobei sich keiner weigert.
     /// </summary>
-    public bool ErstEinenAnderenWeg { get; set; }
+    public bool ErstEinenAnderenWeg { get; set; } = true;
 
     private int? FuerAlle(Person[] ps, IReadOnlyList<Moeglichkeit>[] ms, double[] gr, Beschluss e, Person? fuehrer, bool auftrag)
     {

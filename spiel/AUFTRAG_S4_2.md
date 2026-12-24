@@ -42,6 +42,7 @@ S4a hat die Expedition Tag für Tag und einen Teil des Basislagers schon gebaut.
 - **Hochträger als Leute** mit ihren vier Stufen, Fähigkeiten und Ausrüstung (P140, P163, P165), nicht nur als Zahl.
 - **Zwei Modi** (P22): endgültiger Tod mit Speichern von selbst, oder frei speichern und laden. Gespeichert wird nach jeder Entscheidung und jedem Tag (P325).
 - **Abnutzung** (P139): je Einsatztag und nach Lebensdauer.
+- **Zu schwache Expedition** (P342, entschieden am 24.12.2026): Alle zwei Wochen rechnet der Leiter nach, ob die Zeit nach seiner Schätzung noch für den Gipfel reicht. Reicht sie nicht, sucht er ein kleineres Ziel oder bricht ab. Das ist Frage 4 aus `BERICHT_S4a.md`.
 - Danach die Expeditionen aus `BERICHT_S4a.md` noch einmal rechnen, am Everest mit der echten Karte `massiv_01_everest` aus dem Kartenprojekt, sobald sie da ist.
 
 ## S5a Szenen (S5.1)

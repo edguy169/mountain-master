@@ -21,8 +21,8 @@ public static class Umkehrtouren
         new(Probetouren.Alle[3], Zielgewicht.Gross, 6, 4, 6), new(Probetouren.Alle[0], Zielgewicht.Gross, 6, 4, 6), new(Probetouren.Alle[1], Zielgewicht.Gross, 6, 4, 4), new(Probetouren.Alle[2], Zielgewicht.Normal, 4, 2, 2),
     };
 
-    /// <summary>Die offene Frage aus dem Bericht: erst suchen, wobei sich keiner weigert.</summary>
-    public static bool ErstAnders;
+    /// <summary>Erst suchen, wobei sich keiner weigert (P341), --ohne-erst rechnet die alte Regel.</summary>
+    public static bool ErstAnders = true;
 
     public sealed class Ausgegangen { public bool Oben, Heil; public Gruppenstand Stand; public int Tote, Stuerze, Schwer, Biwaks; public double Stunden, Auf, UmkehrHoehe; public Dictionary<string, int> Woran = new(); public bool Geweigert; public string? Warum; public Bergtour Tour = null!; public Berggruppe Gruppe = null!; }
 
