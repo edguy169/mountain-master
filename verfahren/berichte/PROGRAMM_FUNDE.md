@@ -67,3 +67,6 @@ Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netze
 - **J, 25.12.2026. Zu hohes Feld in einer sehr hohen Wand** (`bau.py`, `form_retten` teilt es, `umschlossen_weg` legt es gleich wieder zusammen, Trollwand). Karte blieb bei `FERTIG: nein`. Umgangen mit `waende_auto` `steil` 67. Vorschlag: die Ausnahme für zu hohe Felder in `umschlossen_weg` auch in Wandnetzen anwenden.
 
 - **`tuerme` ohne `profil` bricht beim Laden des Eises ab (Liste H, 25.12.2026, nicht geändert).** `tuerme.py`, `eis_setzen`, `turm.npz` fehlt dann. Vorschlag: `eis_setzen` nur aufrufen, wenn ein Turm ein `profil` hat. Umgehung: `grat_nachformen`.
+
+- **packung.py, Zeile 230 (Nacht A, Ojos del Salado).** Ist das Gitter etwas breiter als 8.192 Spalten (hier 8.202), fehlt beim Zusammensetzen eine Elternkachel und der Lauf bricht mit KeyError (1, 0) ab. Umgangen, indem die Grenze um 2,4 km gekürzt wurde.
+- **wegpunkte.py, Zeile 157 (Nacht A, Ruiz).** `lagen.py rechnen` brach mit IndexError ab, vermutlich wegen zweier Routen ohne Wegpunkte.
