@@ -98,3 +98,14 @@ Die Reihenfolge bleibt: Dolomiten abgeben, dann das gemeinsame Bauprogramm (BP),
 - **Probe.** Von jeder Landschaft ein kleiner Ausschnitt mit bekannter Wand, neu gebaut und mit der fertigen Karte verglichen: beide Prüfungen ja, Vergleichsrouten gleich schwer, Felder und Flächen ähnlich, Bild nebeneinander angesehen. Danach eine kleine ganze Karte. Fertige Karten werden nicht ersetzt.
 - Anleitung `verfahren/programm/ANLEITUNG.md`: so kurz, dass ein neuer Chat damit eine Karte bauen kann, mit allen Schaltern und einem Beispiel.
 - Bericht `verfahren/berichte/BP.md`, darin auch Bauzeit je 100 km².
+
+# Drei Agenten je Chat (24.12.2026, vom Auftraggeber erlaubt)
+
+Gilt für alle Karten, die noch fehlen, im Grundspiel und im Rest der Welt. Limit zu sparen ist dabei kein Ziel.
+
+1. Höchstens drei Agenten zugleich, jeder mit dem stärksten Modell und einer eigenen Karte von Anfang bis Ende. Nachbarkarten mit gemeinsamem Rand baut derselbe Agent.
+2. Jeder arbeitet in einem eigenen Klon des Projekts, damit sich keiner etwas überschreibt.
+3. **Nur zwei schwere Berechnungen zugleich** (Bau, Gefahren, Prüfungen), bei Karten über 600 km² nur eine. Dafür jeden schweren Schritt über eine Sperre starten, zum Beispiel `flock /tmp/schwer1.lock`. Bricht etwas wegen Speicher ab, den Schritt wiederholen und die Teile prüfen.
+4. Leichte Arbeit läuft gleichzeitig: Daten laden, Lagen setzen, Bilder ansehen.
+5. Der Chat selbst sieht vor dem Hochladen jeder Karte Übersicht und Hauptwand an und achtet auf beide Prüfungen. `index.json` und `massivliste.json` immer erst frisch holen, dann den eigenen Eintrag ändern.
+6. Will eine Karte nach drei ernsthaften Versuchen nicht, kommt sie auf eine Liste im Bericht und die nächste ist dran.
