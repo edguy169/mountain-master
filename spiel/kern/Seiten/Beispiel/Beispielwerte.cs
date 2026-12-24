@@ -264,7 +264,7 @@ public sealed partial class Beispielwerte : ISeitenwerte
 
     private Person Gewuerfelte(string woher, int vorlage)
     {
-        var p = new Person { Woher = woher, Vorlage = vorlage, Frau = W.Random() < .25, Alter = (int)W.RandInt(20, 45), Farbe = Farben[_z.Teams.Sum(t => t.Leute.Count) % Farben.Length] };
+        var p = new Person { Woher = woher, Vorlage = vorlage, Frau = W.Random() < .25, Alter = (int)W.RandInt(vorlage == _v.Vorlagen.Count - 1 ? 25 : 20, 40), Farbe = Farben[_z.Teams.Sum(t => t.Leute.Count) % Farben.Length] };
         WuerfleHeimat(p);
         WuerfleName(p);
         WuerfleAussehen(p);
