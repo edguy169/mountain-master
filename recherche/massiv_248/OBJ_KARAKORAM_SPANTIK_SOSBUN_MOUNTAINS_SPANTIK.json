@@ -154,23 +154,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Gras und Felsrücken zur Schneegrenze",
+     "name": "Gras und fester Felsrücken zur Schneegrenze, Lager 1 (5100 m)",
      "von_z": 4370,
      "bis_z": 5100,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 20,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.adventurepeaks.com/shop/spantik"
+     "quelle": "https://www.journeyera.com/?p=35305"
     },
     {
-     "name": "Schneerücken mit einzelnen Spalten",
+     "name": "Gewellter Schneegrat mit einzelnen Spalten zum Lager 2 (5650 m), rund 4 km",
      "von_z": 5100,
      "bis_z": 5650,
      "baustein": "Firngrat",
@@ -183,10 +183,10 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.adventurepeaks.com/shop/spantik"
+     "quelle": "https://grahamwyllie.blogspot.com/2019/08/spantik-7027m-altitude-style-and.html"
     },
     {
-     "name": "Steilster Hang zum Plateau mit Fixseil",
+     "name": "Steilstes Stück, 30 bis 45 Grad, mit rund 1000 m Fixseil zum Lager 3 (6280 m)",
      "von_z": 5650,
      "bis_z": 6295,
      "baustein": "Firnhang",
@@ -197,17 +197,17 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://jagged-globe.co.uk/news/report.php?id=1579"
     },
     {
-     "name": "Weites Plateau und Aufschwung am Südgrat",
+     "name": "Ein paar hundert Meter mit 30 Grad, dann flacher zum Plateau",
      "von_z": 6295,
      "bis_z": 6700,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 2,
+     "eis": 1,
      "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
@@ -218,15 +218,15 @@
      "quelle": "https://jagged-globe.co.uk/news/report.php?id=1579"
     },
     {
-     "name": "Breiter Rücken mit Felsen zum Gipfel",
+     "name": "Breiter Rücken mit Felsen und Schneeflecken zum großen flachen Gipfel",
      "von_z": 6700,
      "bis_z": 7027,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
@@ -241,12 +241,11 @@
     "https://www.adventurepeaks.com/shop/spantik",
     "https://jagged-globe.co.uk/news/report.php?id=1579"
    ],
-   "offen": "Erstbesteigung. Der alte Bestand nennt den Goldenen Pfeiler im Namen, das ist falsch, der Weg führt über den Südostgrat. Versucht schon 1906.",
+   "offen": "Heutiger Verlauf nach Expeditionsberichten.",
    "gesucht": [
+    "Spantik southeast ridge normal route camp 1 camp 2 camp 3 altitude slope angle description",
     "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge"
    ]
   },
   {
@@ -396,12 +395,9 @@
     "https://explorersweb.com/new-route-on-east-ridge-of-spantik-in-the-karakoram/",
     "https://en.wikipedia.org/wiki/Spantik"
    ],
-   "offen": "Belegt sind Grat, Datum, Namen und die Lawinengefahr. Verlauf geschätzt.",
+   "offen": "Die Quellen nennen nur den Gipfeltag am 8. August und große Lawinengefahr. Abschnitte nennt keine, der Verlauf bleibt grob.",
    "gesucht": [
-    "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "スパンティーク 南稜 1978 日本隊 中村 登頂 雪崩 ルート キャンプ"
    ]
   },
   {
@@ -416,7 +412,7 @@
    "frei_bis_1962": null,
    "grad_original": "über die Hälfte der 40 oberen Seillängen mindestens Schottisch 5",
    "grad_uiaa": "Mixed VI, Eis 75 Grad",
-   "wert_fels": 6,
+   "wert_fels": 7,
    "wert_eis": 6,
    "mixed": null,
    "linie_art": "pfeiler",
@@ -466,23 +462,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Hängegletscher",
+     "name": "Gletscher und in einer Nacht rund 1000 m zum Hängegletscher",
      "von_z": 4100,
      "bis_z": 4900,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": "serac",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12198802100"
+     "quelle": "https://www.himalayanclub.org/hj/44/23/the-golden-pillar/"
     },
     {
-     "name": "Zustieg zum Pfeilerfuß",
+     "name": "Hängegletscher zum Pfeilerfuß",
      "von_z": 4900,
      "bis_z": 5200,
      "baustein": "Firnhang",
@@ -493,50 +489,82 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12198802100"
+     "quelle": "https://www.himalayanclub.org/hj/44/23/the-golden-pillar/"
     },
     {
-     "name": "Platten und Wände ins Amphitheater",
+     "name": "Rund 10 Seillängen Platten und Wändchen, schlecht zu sichern, ins Amphitheater",
      "von_z": 5200,
      "bis_z": 6000,
      "baustein": "Platte",
      "fels": 6,
-     "eis": 5,
-     "steil_grad": 70,
+     "eis": 4,
+     "steil_grad": 60,
      "griffe": 2,
-     "haken": 3,
-     "fest": "normal",
+     "haken": "keine",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.himalayanclub.org/hj/44/23/the-golden-pillar/"
     },
     {
-     "name": "Steile Marmorwand mit vereisten Verschneidungen",
+     "name": "Aus dem Amphitheater durch steile Kamine und Rillen, überhängende Verschneidung im Schiefer und vereister Kamin",
      "von_z": 6000,
-     "bis_z": 6700,
-     "baustein": "Fels mit Schnee und Eis",
+     "bis_z": 6300,
+     "baustein": "Kamin",
      "fels": 6,
      "eis": 6,
-     "steil_grad": 75,
+     "steil_grad": 80,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": "brüchig",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://services.thebmc.co.uk/giri-giri-boys-on-spantiks-golden-pillar"
+     "quelle": "https://www.himalayanclub.org/hj/44/23/the-golden-pillar/"
     },
     {
-     "name": "Schlusshang zum Gipfel",
+     "name": "Rechte Wand mit einer Länge in Hakenkletterei zu einer Rampenfolge und verstecktem Kamin, Hängebiwak",
+     "von_z": 6300,
+     "bis_z": 6500,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/44/23/the-golden-pillar/"
+    },
+    {
+     "name": "Blanke Rampen unter Pulverschnee mit 30 m ohne Sicherung, dann senkrechte Buchverschneidung unter einem Serac",
+     "von_z": 6500,
+     "bis_z": 6700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/44/23/the-golden-pillar/"
+    },
+    {
+     "name": "Tiefer Schnee über das Plateau zum Gipfel",
      "von_z": 6700,
      "bis_z": 7027,
      "baustein": "Firnhang",
-     "fels": 1,
+     "fels": 0,
      "eis": 3,
-     "steil_grad": 45,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -553,12 +581,9 @@
     "https://services.thebmc.co.uk/giri-giri-boys-on-spantiks-golden-pillar",
     "https://en.wikipedia.org/wiki/Spantik"
    ],
-   "offen": "2000 m Kletterei, sieben Tage. 2009 von Japanern als dritte Begehung wiederholt. Grade in Alpenstufen umgerechnet geschätzt.",
+   "offen": "Nach Saunders im Himalayan Journal. 40 Seillängen, mehr als die Hälfte schottisch 5 oder höher (BMC). Höhen im Pfeiler geschätzt.",
    "gesucht": [
-    "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "Spantik Golden Pillar 1987 Fowler Saunders pitches bivouac amphitheatre account"
    ]
   },
   {
@@ -573,8 +598,8 @@
    "frei_bis_1962": null,
    "grad_original": "VI WI4 M8, 2300 m",
    "grad_uiaa": "M8",
-   "wert_fels": 7,
-   "wert_eis": 7,
+   "wert_fels": 9,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -623,26 +648,10 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Hängegletscher",
+     "name": "Gletscher zum Wandfuß",
      "von_z": 4100,
      "bis_z": 4900,
      "baustein": "Gletscherbruch",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "http://publications.americanalpineclub.org/articles/12201008700/The-Golden-Peak"
-    },
-    {
-     "name": "Zustieg zum Wandfuß",
-     "von_z": 4900,
-     "bis_z": 5200,
-     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 45,
@@ -650,70 +659,68 @@
      "haken": 0,
      "fest": null,
      "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-golden-peak/"
+    },
+    {
+     "name": "Rund 1000 m steiler Schnee rechts vom Goldenen Pfeiler",
+     "von_z": 4900,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "http://publications.americanalpineclub.org/articles/12201008700/The-Golden-Peak"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-golden-peak/"
     },
     {
-     "name": "Untere Wand mit Eis und Mixed",
-     "von_z": 5200,
-     "bis_z": 5900,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 5,
-     "eis": 6,
-     "steil_grad": 75,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "http://publications.americanalpineclub.org/articles/12201008700/The-Golden-Peak"
-    },
-    {
-     "name": "Schwerste Mixedlängen",
+     "name": "Fünf Seillängen schneebedeckter Fels und schwere Mixedlängen (bis M8, WI4)",
      "von_z": 5900,
      "bis_z": 6500,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 7,
-     "eis": 7,
-     "steil_grad": 80,
+     "fels": 9,
+     "eis": 5,
+     "steil_grad": 85,
      "griffe": 2,
-     "haken": 3,
-     "fest": "normal",
+     "haken": "wenige",
+     "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://publications.americanalpineclub.org/articles/12201008700/The-Golden-Peak"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-golden-peak/"
     },
     {
-     "name": "Oberer Ausstieg und Gipfelhang",
+     "name": "Weitere Längen durch Felsrinnen und Ausstieg zum Gipfel",
      "von_z": 6500,
      "bis_z": 7027,
      "baustein": "Rinne",
-     "fels": 3,
+     "fels": 4,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://publications.americanalpineclub.org/articles/12201008700/The-Golden-Peak"
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-golden-peak/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "http://publications.americanalpineclub.org/articles/12201008700/The-Golden-Peak",
-    "https://en.wikipedia.org/wiki/Spantik"
+    "https://en.wikipedia.org/wiki/Spantik",
+    "https://americanalpineclub.org/publications/aaj/the-golden-peak/"
    ],
-   "offen": "Eigene Linie in der Nordwestwand neben dem Goldenen Pfeiler. Lage in der Wand geschätzt.",
+   "offen": "Nach Kim Hyung-il im AAJ, 2300 m, 8. bis 14. Juli 2009. Höhen der Biwaks nennt er nicht.",
    "gesucht": [
-    "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "스팬틱 골든피크 2009 김형일 Dream 루트 캠프 피치 M8 신루트 등반기"
    ]
   },
   {
@@ -863,12 +870,9 @@
     "https://publications.americanalpineclub.org/articles/12200534502",
     "https://explorersweb.com/new-route-on-east-ridge-of-spantik-in-the-karakoram/"
    ],
-   "offen": "Quellen nennen Südwestsporn oder Nordwestsporn. Verlauf geschätzt.",
+   "offen": "Der AAJ-Bericht nennt Lager 1 auf dem Sporn bei 5500 m, rund 150 m Fixseil durch den Seracriegel am Spornende, Lager 2 auf dem Plateau und den oberen Südwestgrat ab rund 6500 m. Mehr Abschnitte nennt keine Quelle.",
    "gesucht": [
-    "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "Spantik southwest spur descent route Fowler 1987 Japanese 2004 ascent camps plateau description"
    ]
   },
   {
@@ -883,8 +887,8 @@
    "frei_bis_1962": null,
    "grad_original": "1800 m, M5, A1, 80 Grad",
    "grad_uiaa": "M5, A1",
-   "wert_fels": 6,
-   "wert_eis": 6,
+   "wert_fels": 7,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -922,17 +926,24 @@
      "lon": 74.96806,
      "z": 6800,
      "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt kurz unter dem Gipfel (6999 m)",
+     "lat": 36.05806,
+     "lon": 74.96806,
+     "z": 6999,
+     "genau": false
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Wandfuß",
+     "name": "Basin-Gletscher zum Bergschrund unter dem Ostgrat (5200 m)",
      "von_z": 4370,
      "bis_z": 5200,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -942,15 +953,15 @@
      "quelle": "https://publications.americanalpineclub.org/articles/13201217434"
     },
     {
-     "name": "Aufschwung auf den Grat",
+     "name": "Aufschwung auf den Grat, unerwartet heiß, erstes gutes Biwak auf der Schneide",
      "von_z": 5200,
      "bis_z": 5900,
-     "baustein": "Firnhang",
+     "baustein": "Firngrat",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
@@ -958,34 +969,50 @@
      "quelle": "https://publications.americanalpineclub.org/articles/13201217434"
     },
     {
-     "name": "Messerscharfer Grat mit der Mixed-Schlüsselstelle",
+     "name": "Schärfer werdender Grat mit Mixedstufe, Taschen nachgezogen",
      "von_z": 5900,
-     "bis_z": 6700,
+     "bis_z": 6500,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 6,
-     "eis": 6,
-     "steil_grad": 80,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://explorersweb.com/climbers-detail-new-route-on-karakorams-spantik/"
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217434"
     },
     {
-     "name": "Auslauf auf das Plateau",
+     "name": "Schlusspfeiler mit zwei Längen M5 und Hakenkletterei A1 um 6600 m",
+     "von_z": 6500,
+     "bis_z": 6700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201217434"
+    },
+    {
+     "name": "Auslauf mit Triebschnee, Umkehr 28 m unter dem Gipfel (6999 m)",
      "von_z": 6700,
-     "bis_z": 6800,
-     "baustein": "Firngrat",
+     "bis_z": 6999,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "lawine",
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/13201217434"
     }
@@ -996,12 +1023,9 @@
     "https://explorersweb.com/climbers-detail-new-route-on-karakorams-spantik/",
     "https://explorersweb.com/new-route-on-east-ridge-of-spantik-in-the-karakoram/"
    ],
-   "offen": "Endet am Plateau unter der Gipfelpyramide. Laut eigenem Bericht im AAJ wurde der Gipfel nicht erreicht, Abstieg zum Normalweg.",
+   "offen": "Nach Mueez Ud Din im AAJ 2026. Die Route endet 28 m unter dem Gipfel.",
    "gesucht": [
-    "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "Spantik east ridge 2025 Zindabad Maynadier Mueez M5 A1 bivouacs description"
    ],
    "endet_unter_gipfel": true
   },
@@ -1067,23 +1091,23 @@
    ],
    "abschnitte": [
     {
-     "name": "Gras und Felsrücken zur Schneegrenze",
+     "name": "Gras und fester Felsrücken zur Schneegrenze, Lager 1 (5100 m)",
      "von_z": 4370,
      "bis_z": 5100,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 1,
-     "steil_grad": 20,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.adventurepeaks.com/shop/spantik"
+     "quelle": "https://www.journeyera.com/?p=35305"
     },
     {
-     "name": "Schneerücken mit einzelnen Spalten",
+     "name": "Gewellter Schneegrat mit einzelnen Spalten zum Lager 2 (5650 m), rund 4 km",
      "von_z": 5100,
      "bis_z": 5650,
      "baustein": "Firngrat",
@@ -1096,10 +1120,10 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.adventurepeaks.com/shop/spantik"
+     "quelle": "https://grahamwyllie.blogspot.com/2019/08/spantik-7027m-altitude-style-and.html"
     },
     {
-     "name": "Steilster Hang zum Plateau mit Fixseil",
+     "name": "Steilstes Stück, 30 bis 45 Grad, mit rund 1000 m Fixseil zum Lager 3 (6280 m)",
      "von_z": 5650,
      "bis_z": 6295,
      "baustein": "Firnhang",
@@ -1110,17 +1134,17 @@
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://jagged-globe.co.uk/news/report.php?id=1579"
     },
     {
-     "name": "Weites Plateau und Aufschwung am Südgrat",
+     "name": "Ein paar hundert Meter mit 30 Grad, dann flacher zum Plateau",
      "von_z": 6295,
      "bis_z": 6700,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 2,
+     "eis": 1,
      "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
@@ -1131,15 +1155,15 @@
      "quelle": "https://jagged-globe.co.uk/news/report.php?id=1579"
     },
     {
-     "name": "Breiter Rücken mit Felsen zum Gipfel",
+     "name": "Breiter Rücken mit Felsen und Schneeflecken zum großen flachen Gipfel",
      "von_z": 6700,
      "bis_z": 7027,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 2,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
@@ -1156,10 +1180,9 @@
    ],
    "offen": "Heutiger Normalweg mit drei Lagern.",
    "gesucht": [
+    "Spantik southeast ridge normal route camp 1 camp 2 camp 3 altitude slope angle description",
     "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge"
    ],
    "gleich_wie": "ROUTE_SPANTIK_SOUTHEAST_RIDGE_GOLDEN_PILLAR_NORMAL_ROUTE"
   },
@@ -1298,10 +1321,9 @@
    ],
    "offen": "Fixseile laut Bericht rund 1000 m zwischen Lager 2 und 3.",
    "gesucht": [
+    "Spantik southeast ridge normal route camp 1 camp 2 camp 3 altitude slope angle description",
     "Spantik 7027 routes southeast ridge camps altitude, northwest face Golden Pillar 1987 Fowler Saunders, Korean 2009, new routes",
-    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge",
-    "Spantik east ridge 2025 Mueez Maynadier new route grade bivouac altitude",
-    "Spantik southeast ridge normal route Camp 1 Camp 2 Camp 3 altitude plateau summit slope degrees"
+    "Fowler Saunders 1987 Golden Pillar Spantik grade ED pitches amphitheatre description AAJ; Spantik 1978 Japanese south ridge"
    ]
   }
  ]
