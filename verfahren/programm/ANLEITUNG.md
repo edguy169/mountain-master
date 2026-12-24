@@ -85,7 +85,7 @@ Wie ein Schalter genau aussieht, steht am Anfang der Datei, die ihn liest: `grep
 
 ## Neue Höhenquelle
 
-Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,da)`, Vorlage `spanien.py` (Kartendienst) oder `trentino.py` (Kacheln). Dazu ein Kasten in `GEBIETE` in `quellen/__init__.py`. Nur frei, ohne Anmeldung und mit Erlaubnis zum Verkauf.
+Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,da)`, Vorlage `spanien.py` (Kartendienst) oder `trentino.py` (Kacheln). Dazu ein Kasten in `GEBIETE` in `quellen/__init__.py`. Nur frei, ohne Anmeldung und mit Erlaubnis zum Weitergeben.
 
 ## Gut zu wissen
 

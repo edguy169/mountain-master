@@ -115,3 +115,17 @@ Gilt für alle Karten, die noch fehlen, im Grundspiel und im Rest der Welt. Limi
 # Abnahme Dolomiten, G4, G9 (24.12.2026)
 
 Drei Zinnen, Großglockner und Zillertal, Wildspitze und Stubai, Denali, Deborah und Russell sind angesehen. Alle Fragen in den Berichten gelten wie vorgeschlagen.
+
+# Abnahme BP und Probe mit drei Karten (24.12.2026)
+
+Das gemeinsame Bauprogramm `verfahren/programm/` ist angenommen. Fragen 1, 2, 4 und 5 gelten wie vorgeschlagen. Funde der Prüfregel in fertigen Karten berichtigt später der Chat, der die Karte gebaut hat.
+
+**Frage 3, Lizenzen.** Das Spiel wird nicht verkauft, es ist kostenlos mit freiwilliger Spende (Auftraggeber, 24.12.2026). Höhen der Lombardei und des Piemont dürfen benutzt werden. Freie Quellen ohne Einschränkung bleiben die erste Wahl. Quellen nur für nicht gewerbliche Nutzung sind erlaubt, wenn es nichts Gleichwertiges gibt, und stehen dann eigens in `offen.md`. Verbietet eine Quelle das Weitergeben, wird sie nicht benutzt. Der Hinweis auf die Quelle bleibt Pflicht.
+
+## PROBE, drei Karten zugleich (freigegeben)
+
+Bevor alle Karten starten, zeigt ein Chat, dass Programm und Anleitung reichen: **23.1 Rax** (Kalkalpen, genaue Höhen), **126.1 Mount Adams** (Vulkan, USA), **117.1 Illimani** (nur 30-m-Höhen). Drei Agenten gleichzeitig, jeder eine Karte, nur mit `verfahren/programm/` und der Anleitung. Es sind echte Karten, sie kommen ins Kartenprojekt.
+
+- Geht etwas im Programm nicht oder steht es nicht in der Anleitung: aufschreiben. Kleine Fehler im Programm behebt der Chat selbst (nicht die Agenten), mit Probe am Eiger, und lädt sie sofort hoch.
+- Messen: Zeit je Karte von Anfang bis hochgeladen, Handarbeit und Rechenzeit getrennt, Speicher, Abbrüche.
+- Bericht `verfahren/berichte/PROBE.md`: Ergebnis je Karte, was hakte, was in der Anleitung fehlt, wie viele Karten ein Chat in einer Nacht schafft.
