@@ -307,7 +307,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Torre Central del Paine (2460 m), 6, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_CENTRAL_DEL_PAINE.json`
 - [x] Torre Sur del Paine (2500 m), 4, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_SUR_DEL_PAINE.json`
 - [ ] Paine Grande (2884 m), 3, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_PAINE_GRANDE.json`
-- [ ] Torre Norte del Paine (2260 m), 5, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_NORTE_DEL_PAINE.json`
+- [x] Torre Norte del Paine (2260 m), 5, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_NORTE_DEL_PAINE.json`
 - [ ] Cuerno Principal (2600 m), 3, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_CUERNO_PRINCIPAL.json`
 - [ ] Cerro Fortaleza (2681 m), 2, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_CERRO_FORTALEZA.json`
 - [ ] Cerro Almirante Nieto (2670 m), 2, `recherche/massiv_15/OBJ_PATAGONIA_TORRES_DEL_PAINE_CERRO_ALMIRANTE_NIETO.json`

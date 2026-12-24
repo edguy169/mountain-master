@@ -1,0 +1,991 @@
+{
+ "ziel": "OBJ_PATAGONIA_TORRES_DEL_PAINE_TORRE_NORTE_DEL_PAINE",
+ "name": "Torre Norte del Paine",
+ "hoehe": 2260,
+ "lat": -50.94502,
+ "lon": -72.98503,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Granit (Miozän), die Kappen mancher Gipfel dunkles metamorphes Gestein",
+   "fest": null,
+   "quelle": "https://en.wikipedia.org/wiki/Cordillera_Paine"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+   "lat": -50.94502,
+   "lon": -72.98503,
+   "z": 2260,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Bich (Scharte zwischen Torre Norte und Torre Central)",
+   "lat": -50.9462,
+   "lon": -72.9858,
+   "z": 1800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand",
+   "lat": -50.945,
+   "lon": -72.994,
+   "z": 1760,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12199319401"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Ostwand",
+   "lat": -50.945,
+   "lon": -72.976,
+   "z": 1360,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212277"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte unter der Peineta (Fuß der Nordseite)",
+   "lat": -50.942,
+   "lon": -72.985,
+   "z": 1790,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+  }
+ ],
+ "bemerkung_orte": "Der Gipfel steht mit 2260 m in der Massivliste und bei Andeshandbook (Südgipfel, der höhere der beiden Gipfel). Alle anderen Höhen und Lagen sind aus Routenlängen abgeleitet oder geschätzt. Der Col Bich liegt mit 1800 m wie in der Datei der Torre Central, auf den rund 460 m der Monzino. Der Fuß der Westwand liegt mit 1760 m auf den rund 500 m der Westwandrouten, der Fuß der Ostwand mit 1360 m auf den 900 m der Plate Tectonics, die Scharte unter der Peineta mit 1790 m auf den 450 bis 500 m der Spirito Libero. Die Koordinaten der Massivliste für die drei Türme liegen eng beieinander, die Lagen sind nur grob geschätzt.",
+ "bemerkung_fehlend": "Die Quellen nennen keine Seillängen mit Einzelgraden, deshalb haben die Routen einen einzigen Abschnitt mit dem Gesamtgrad. Der Zustieg zum Wandfuß ist nicht als Abschnitt aufgeführt. Das AAJ 1993 nennt drei neue Routen an der Westwand von 1992 (zwei italienische Seilschaften und eine britisch südafrikanische), nur eine italienische ist mit Datum und Grad beschrieben, die zweite italienische ist nicht benannt und steht nicht in der Datei. Das AAJ 1994 berichtet von einer weiteren neuen Route zum Nordgipfel durch zwei Spanier, deren Name und Daten im gelesenen Auszug fehlen. Die alten Kennungen South Face und South Face Ridge Lines sind Platzhalter, die Quellen kennen keine Südwandroute am Turm. Wikipedia wurde nicht gelesen.",
+ "routen": [
+  {
+   "id": "ROUTE_TORRE_NORTE_DEL_PAINE_MONZINO_ROUTE",
+   "name": "Monzino (Südgrat von Westen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "erstbegeher": "Jean Bich, Pierino Pession, Leonardo Carrel und Camillo Pelissier (Italien) unter Guido Monzino, 17. Januar 1958, erste Besteigung des Turms; erste Wiederholungen unter anderem Andrew Perkins 1993, Schneider 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "650 m, V 5.10 (Alpinist); 400 m, 5.10+ (AAJ 2015); 200 m, 5.10b, sechs Längen 5.10a (Pataclimb, Mountain Project)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Monzino (Südgrat von Westen)",
+     "lat": -50.9462,
+     "lon": -72.9858,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Monzino (Südgrat von Westen)",
+     "lat": -50.94561,
+     "lon": -72.98541,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+     "lat": -50.94502,
+     "lon": -72.98503,
+     "z": 2260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Südgrat vom Col Bich zum Südgipfel (Gesamtgrad)",
+     "von_z": 1800,
+     "bis_z": 2260,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201213195",
+    "https://alpinist.com/?p=55280",
+    "https://www.mountainproject.com/v/106662003",
+    "https://publications.americanalpineclub.org/articles/12196014900",
+    "https://publications.americanalpineclub.org/articles/13201212275",
+    "https://www.thecrag.com/es/escalar/chile/area/6656641737"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213195"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Quellen nennen 200 m, 400 m und 650 m, der Eintrag nimmt den Col Bich als Fuß (460 m). Die Italiener stiegen von Westen zum Südgrat auf, das AAJ 1960 schreibt auch von der Nordwestseite. Es gibt eine Besteigung am Tag, der Südgipfel ist der höhere. Abstieg nach Pataclimb über dieselbe Route durch Abseilen. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TORRES_DEL_PAINE_NORTH_TOWER_SPIRITO_LIBERO",
+   "name": "Spirito Libero (Nordseite zum Nordgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht genannt; Wiederholungen Iñaki Coussirat, Cristóbal und Juan Señoret 2015 (Aufstieg), Seán Villanueva O'Driscoll 2024 (Abstieg)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "450 bis 500 m, 5.11 A1 (Pataclimb, AAJ 2015)",
+   "grad_uiaa": "VIII, A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Spirito Libero (Nordseite zum Nordgipfel)",
+     "lat": -50.942,
+     "lon": -72.985,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Spirito Libero (Nordseite zum Nordgipfel)",
+     "lat": -50.94345,
+     "lon": -72.98501,
+     "z": 2015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Spirito Libero (Nordseite zum Nordgipfel)",
+     "lat": -50.94489,
+     "lon": -72.98503,
+     "z": 2240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Nordseite bis zum Nordgipfel (Gesamtgrad)",
+     "von_z": 1790,
+     "bis_z": 2240,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/mm_en.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201213195",
+    "https://publications.americanalpineclub.org/articles/13201216892"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201213195",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216892"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Quellen nennen kein Jahr und keine Erstbegeher. Die Route führt von Norden zum Nordgipfel, der etwas niedriger ist als der Südgipfel, der Eintrag endet deshalb unter dem Gipfel. Der Ausgangspunkt liegt an der Scharte unter der Peineta. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TORRE_NORTE_DEL_PAINE_EAST_FACE",
+   "name": "Plate Tectonics (Ostwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Amy Ness und Myles Moser (USA), 9. bis 23. Januar 2013, 15 Tage an der Wand, zwei Tage Abstieg über die Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.12 C1-, 21 Längen, 3000 Fuß (AAJ 2013)",
+   "grad_uiaa": "VIII+, C1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Plate Tectonics (Ostwand)",
+     "lat": -50.945,
+     "lon": -72.976,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Plate Tectonics (Ostwand)",
+     "lat": -50.94501,
+     "lon": -72.98051,
+     "z": 1810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+     "lat": -50.94502,
+     "lon": -72.98503,
+     "z": 2260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Ostwand vom Pfeilerfuß zum Gipfel (Gesamtgrad)",
+     "von_z": 1360,
+     "bis_z": 2260,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-tower-east-face-plate-tectonics/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-tower-east-face-plate-tectonics/",
+    "https://publications.americanalpineclub.org/articles/13201212277",
+    "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-tower-east-face-plate-tectonics/"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die alte Kennung heißt East Face. Die Linie ist die einzige in den gelesenen Quellen beschriebene Ostwandroute am Turm. Sie beginnt am Fuß des Pfeilers (30 m über dem Gletscher), führt durch Dikes und Spaltrisse, auf Länge 13 nach rechts zur Steilwand (Länge 14 5.11 C1) und endet über Blöcke an der Südseite des Bugs. Eine abgebrochene Route Hasta Chonchi teilt eine Länge anderthalb. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_MAURY_THE_JEWISH_TAPEWORM",
+   "name": "Maury the Jewish Tapeworm (Südgipfel)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Zack Smith und Steve Schneider (USA), Januar 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV 5.11, rund 1000 Fuß (AAJ 2002)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Maury the Jewish Tapeworm (Südgipfel)",
+     "lat": -50.94501,
+     "lon": -72.99041,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Maury the Jewish Tapeworm (Südgipfel)",
+     "lat": -50.94501,
+     "lon": -72.98772,
+     "z": 2110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+     "lat": -50.94502,
+     "lon": -72.98503,
+     "z": 2260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vier Risslängen zum Südgrat, dann leicht zum Gipfel (Gesamtgrad)",
+     "von_z": 1960,
+     "bis_z": 2260,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/media/documents/328_chile_aaj2002.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.andeshandbook.org/media/documents/328_chile_aaj2002.pdf"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://www.andeshandbook.org/media/documents/328_chile_aaj2002.pdf"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Linie liegt links einer Linie namens Cornwall, vier Längen Breit, Finger und Handrisse führen zum Südgrat, danach meist leichtes Gelände zum Gipfel. Die Seite nennt 3,5 Stunden bis zum Gipfel. Der Fuß der Route ist nicht genannt, der Eintrag nimmt ihn an der Westwand. Die Haken Angabe und die Höhen sind angesetzt.  Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_WESTWAND_ITALIENER_1992",
+   "name": "Westwand zum Nordgipfel (Manica, Zampiccoli, Leoni)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Mario Manica, Danny Zampiccoli und Fabio Leoni (Italien), 21. Februar 1992",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht über VI+ A2 (AAJ 1993), 500 m Wandhöhe",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand zum Nordgipfel (Manica, Zampiccoli, Leoni)",
+     "lat": -50.945,
+     "lon": -72.994,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Westwand zum Nordgipfel (Manica, Zampiccoli, Leoni)",
+     "lat": -50.94501,
+     "lon": -72.98969,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Westwand zum Nordgipfel (Manica, Zampiccoli, Leoni)",
+     "lat": -50.94502,
+     "lon": -72.98539,
+     "z": 2240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Westwand zum Nordgipfel (Gesamtgrad)",
+     "von_z": 1760,
+     "bis_z": 2240,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-argentine-chilean-patagonia-la-catedral-southeast-face-and-torre-norte-del-paine-west-face/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-argentine-chilean-patagonia-la-catedral-southeast-face-and-torre-norte-del-paine-west-face/",
+    "https://publications.americanalpineclub.org/articles/12199319401",
+    "https://publications.americanalpineclub.org/articles/12199418803",
+    "https://publications.americanalpineclub.org/articles/12199827403/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Activity"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-argentine-chilean-patagonia-la-catedral-southeast-face-and-torre-norte-del-paine-west-face/",
+    "Abruf https://publications.americanalpineclub.org/articles/12199418803"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die Seilschaft kletterte die Route an einem Tag und nutzte Fixseile einer anderen Expedition. Die Linie liegt links der neuen britisch südafrikanischen Route und führt zum Nordgipfel. Das Jahr ist aus der Berichtsfolge des AAJ 1993 geschlossen. Mànica wurde beim Abstieg von Steinschlag getroffen und musste vom Hubschrauber geborgen werden, die Quelle sagt nicht, bei welcher Route. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_WESTWAND_BRITISCH_SUEDAFRIKANISCH_1992",
+   "name": "Westwand zum Nordgipfel (britisch südafrikanische Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1992,
+   "erstbegeher": "Britisch südafrikanische Seilschaft, Namen nicht genannt, 1992",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grad nicht genannt, Wandhöhe 500 m (AAJ 1994)",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand zum Nordgipfel (britisch südafrikanische Route)",
+     "lat": -50.945,
+     "lon": -72.994,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Westwand zum Nordgipfel (britisch südafrikanische Route)",
+     "lat": -50.94501,
+     "lon": -72.98969,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Westwand zum Nordgipfel (britisch südafrikanische Route)",
+     "lat": -50.94502,
+     "lon": -72.98539,
+     "z": 2240,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Westwand zum Nordgipfel (Gesamtgrad angenommen)",
+     "von_z": 1760,
+     "bis_z": 2240,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199418803"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199418803",
+    "https://americanalpineclub.org/publications/aaj/south-america-argentine-chilean-patagonia-la-catedral-southeast-face-and-torre-norte-del-paine-west-face/"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12199418803"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ 1994 nennt drei Routen an der 500 m hohen Westwand 1992 (zwei italienische, eine britisch südafrikanische). Namen, Grad und Daten der britisch südafrikanischen Route sind nicht genannt. Fels 7 ist angenommen. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_WESTWAND_BUTLER_HELMUTH",
+   "name": "Westwand frei (Butler und Helmuth)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Paul Butler und Eli Helmuth (USA), um 1996; Steve Schneider stieg die Route 1998 dreimal",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alle frei, Standplätze alle 45 bis 50 m, 500 m Wand (AAJ 1998)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand frei (Butler und Helmuth)",
+     "lat": -50.945,
+     "lon": -72.994,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Westwand frei (Butler und Helmuth)",
+     "lat": -50.94501,
+     "lon": -72.98951,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+     "lat": -50.94502,
+     "lon": -72.98503,
+     "z": 2260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Westwand frei, mit festen Standplätzen (Gesamtgrad angenommen)",
+     "von_z": 1760,
+     "bis_z": 2260,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199827403/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Activity"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199827403/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Activity",
+    "https://publications.americanalpineclub.org/articles/12199827403"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/12199827403/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Activity"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ 1998 schreibt, die Route sei zwei Jahre vorher entstanden und sei die beste Abstiegsroute über die Westwand. Name und Grad sind nicht genannt, Fels 7 ist angenommen, das Jahr geschlossen. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_ATTEMPT_HASTA_CHONCHI",
+   "name": "Hasta Chonchi (abgebrochene Route Ostwand)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Hasta Chonchi (abgebrochene Route Ostwand)",
+     "lat": -50.945,
+     "lon": -72.976,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Hasta Chonchi (abgebrochene Route Ostwand)",
+     "lat": -50.94501,
+     "lon": -72.97871,
+     "z": 1630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Hasta Chonchi (abgebrochene Route Ostwand)",
+     "lat": -50.94501,
+     "lon": -72.98142,
+     "z": 1900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1360,
+     "bis_z": 1900,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-tower-east-face-plate-tectonics/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-tower-east-face-plate-tectonics/"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://americanalpineclub.org/publications/aaj/north-tower-east-face-plate-tectonics/"
+   ],
+   "offen": "Nur der Name ist belegt. Die Plate Tectonics teilt eine Länge anderthalb mit der abgebrochenen Route Hasta Chonchi. Weitere Angaben fehlen. Höhen sind angesetzt. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TORRES_DEL_PAINE_NORTH_TOWER_SOUTH_FACE_RIDGE_LINES",
+   "name": "South Face und Ridge Lines (alter Eintrag, nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg South Face und Ridge Lines (alter Eintrag, nicht belegt)",
+     "lat": -50.9462,
+     "lon": -72.9858,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte South Face und Ridge Lines (alter Eintrag, nicht belegt)",
+     "lat": -50.94594,
+     "lon": -72.98563,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt South Face und Ridge Lines (alter Eintrag, nicht belegt)",
+     "lat": -50.94569,
+     "lon": -72.98547,
+     "z": 2000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1800,
+     "bis_z": 2000,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Route mit diesem Namen fand sich in keiner gelesenen Quelle. Die Monzino folgt dem Südgrat und ist als eigener Eintrag aufgeführt. Der Eintrag zeigt nur angesetzte Höhen. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_TORRE_NORTE_DEL_PAINE_SOUTH_FACE",
+   "name": "South Face (alter Eintrag, nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg South Face (alter Eintrag, nicht belegt)",
+     "lat": -50.9462,
+     "lon": -72.9858,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte South Face (alter Eintrag, nicht belegt)",
+     "lat": -50.94594,
+     "lon": -72.98563,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt South Face (alter Eintrag, nicht belegt)",
+     "lat": -50.94569,
+     "lon": -72.98547,
+     "z": 2000,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1800,
+     "bis_z": 2000,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Südwandroute am Turm fand sich in keiner gelesenen Quelle. Der Eintrag zeigt nur angesetzte Höhen. Das Prüfprogramm meldet gleiche Abschnitte, weil die Quellen keine Aufteilung nennen und deshalb ein einziger Abschnitt mit dem Gesamtgrad steht.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Monzino",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "erstbegeher": "Jean Bich, Pierino Pession, Leonardo Carrel und Camillo Pelissier (Italien) unter Guido Monzino, 17. Januar 1958, erste Besteigung des Turms; erste Wiederholungen unter anderem Andrew Perkins 1993, Schneider 2002",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "650 m, V 5.10 (Alpinist); 400 m, 5.10+ (AAJ 2015); 200 m, 5.10b, sechs Längen 5.10a (Pataclimb, Mountain Project)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Monzino (Südgrat von Westen)",
+     "lat": -50.9462,
+     "lon": -72.9858,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Monzino (Südgrat von Westen)",
+     "lat": -50.94561,
+     "lon": -72.98541,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+     "lat": -50.94502,
+     "lon": -72.98503,
+     "z": 2260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Südgrat vom Col Bich zum Südgipfel (Gesamtgrad)",
+     "von_z": 1800,
+     "bis_z": 2260,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201213195"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html"
+   ],
+   "offen": "Die Monzino ist die Route der ersten Besteigung und die klassische Route des Turms, die anderen Routen sind Wände mit Hakenhilfe oder Grad 5.11 und mehr. Dass sie die leichteste ist, ist ein Vergleich und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Monzino.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TORRE_NORTE_DEL_PAINE_MONZINO_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TORRE_NORTE_DEL_PAINE_ABSTIEG",
+   "name": "Üblicher Abstieg durch Abseilen über die Monzino zum Col Bich",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "erstbegeher": "Italienische Erstbesteiger, 1958, Abstieg nach Pataclimb und AAJ über dieselbe Route",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über die Monzino zum Col Bich (Pataclimb, AAJ 2013)",
+   "grad_uiaa": "Fels",
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col Bich (Scharte zwischen Torre Norte und Torre Central)",
+     "lat": -50.9462,
+     "lon": -72.9858,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Abseilens Monzino",
+     "lat": -50.94561,
+     "lon": -72.98541,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torre Norte (Südgipfel, der höhere)",
+     "lat": -50.94502,
+     "lon": -72.98503,
+     "z": 2260,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen über die unteren Längen zum Col Bich",
+     "von_z": 1800,
+     "bis_z": 2030,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/mm_en.html",
+     "abseilen": true,
+     "hoehe_m": 230
+    },
+    {
+     "name": "Abseilen über die oberen Längen vom Südgipfel",
+     "von_z": 2030,
+     "bis_z": 2260,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/knowledge/mm_en.html",
+     "abseilen": true,
+     "hoehe_m": 230
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://pataclimb.com/knowledge/mm_en.html",
+    "https://publications.americanalpineclub.org/articles/13201212275",
+    "https://publications.americanalpineclub.org/articles/12199827403/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Activity"
+   ],
+   "gesucht": [
+    "Abruf https://andeshandbook.org/en/montanismo/cerro/60/del_Paine_Norte",
+    "Torre Norte del Paine routes Monzino Spirito Libero Plate Tectonics",
+    "Torre Norte Paine west face routes 1992 north summit",
+    "Torre Norte del Paine Maury the Jewish Tapeworm south summit",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://pataclimb.com/knowledge/mm_en.html",
+    "Abruf https://publications.americanalpineclub.org/articles/13201212275"
+   ],
+   "offen": "Die Traversen am Turm steigen über die Monzino zum Col Bich ab (Schneider 2002, Garibotti 2024). Die Westwand ist nach dem AAJ 1998 mit der Route von Butler und Helmuth ebenfalls eine gute Abstiegsroute mit Standplätzen alle 45 bis 50 m. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Aufteilung in zwei Abschnitte ist angesetzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
