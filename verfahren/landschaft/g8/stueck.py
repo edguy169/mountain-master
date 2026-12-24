@@ -207,6 +207,9 @@ def bau_einheit(nr,e,nur_routen=False):
         for a in w['W'].get('ansichten',[{'name':w['name'],'blick_grad':0,'s':[-1e9,1e9]}]):      # Eintrag in der Liste der Waende wie in ausgabe.py, kleine Netze stehen nicht darin
             m=g&(w['sm']>=a['s'][0])&(w['sm']<=a['s'][1])
             if m.any():q['liste'].append(dict(name=a['name'],wand=w['kurz'],mitte=[round(float(w['X'][m].mean())+dx,1),round(float(w['Y'][m].mean())+dy,1),round(float(w['Z'][m].mean()),1)],blick_grad=a['blick_grad'],breite=round(float(a['s'][1]-a['s'][0]) if abs(a['s'][0])<1e8 else w['nu']*w['ds']),hoehe=round(float(w['Z'][m].max()-w['Z'][m].min())),s=a['s']))
+        if w.get('zu'):      # Netz rund um einen Turm: die erste Säule steht am Ende noch einmal, sonst bleibt an der Naht ein Spalt
+            q['nu']=w['nu']+1
+            for k in ('g','lab','X','Y','steil'):q[k]=np.concatenate([q[k],q[k][:,:1]],1)
         q['bild']=M.ansicht_bild(w,baum,aid,ast,ids.astype(np.uint32)) if (q['selbst'] and q['liste']) else None;W.append(q)
     ff=M.felsfarbe;K_=M.K
     E=dict(einheit=e,fen=M.fen,n0=int(M.n0),nf=int(M.nf),F=M.F,P=M.P,Pl=M.Pl,Pdz=M.Pdz,ids=ids,maske_bild=M.maske_bild,z_neu=B.KG().unterbau(M) if K_.get('felsen') else None,W=W,routen=M.routen_out,raus=M.raus,verschoben=M.verschoben,orte=M.orte,dx=dx,dy=dy,felsfarbe=ff,reste=getattr(M,'reste',0),grenzreste=getattr(M,'grenzreste',[]),
@@ -379,7 +382,10 @@ def zusammen(nr,nur=None):
     KA_=AU.KACHEL;ids=np.asarray(G).view(np.uint32);del G;nst=PK.stufen_zahl(nx,ny);img=None;kb=int(K.get('bild_res',res)/res);bis=max(nst-1-int(math.log2(kb)),0) if K.get('felsen') else max(nst-2,0)      # -1 heißt als Zahl ohne Vorzeichen schon kein Feld
     if os.path.exists(A+'bild.npy'):
         b=np.load(A+'bild.npy').astype('f4');zb=z[::kb,::kb][:b.shape[0],:b.shape[1]];gy,gx=np.gradient(zb,res*kb);nz=1/np.sqrt(1+gx*gx+gy*gy);sch=np.clip(-gx*nz*.25-gy*nz*.45+nz*.86,0,1);b/=(.45+.55*ndi.gaussian_filter(sch,2/kb))[...,None];p995=float(np.percentile(b[::7,::7],99.5))
-        b=b/p995*.97;np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
+        b=b/p995*float(K.get('bild_hell',.97))
+        if K.get('felsen') and K.get('fels_im_bild'):      # flache Felsköpfe zeigen das Satellitenbild (10 m), dort bekommt es die Farbe des Felsens. Fels ist, was mehr als 4 m über seine Umgebung aufragt
+            zk=np.asarray(z[:b.shape[0]*kb,:b.shape[1]*kb]).reshape(b.shape[0],kb,b.shape[1],kb).max((1,3));ho=np.clip((zk-ndi.uniform_filter(ndi.minimum_filter(zk,7),5)-4)/4,0,1)[...,None]*float(K['fels_im_bild']);b=b*(1-ho)+(np.array(K['felsfarbe'],'f4')*.8)**1.25*ho;b=b.astype('f4')
+        np.clip(b,0,1,out=b);img=(b**.8*255).astype('u1')[...,::-1];del b,gx,gy,nz,sch
     felsfarbe=None
     if ff:
         c=np.average(np.array([f[0] for f in ff]),axis=0,weights=[f[1] for f in ff]);felsfarbe=[round(float(v),3) for v in np.clip(np.clip(c,0,1)**.92*1.08,0,1)]
