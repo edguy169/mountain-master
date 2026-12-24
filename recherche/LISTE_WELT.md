@@ -1478,7 +1478,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 225.1 Central Volcanic Zone, Monte Pissis (2 Ziele, 5 Einträge)
 
-- [ ] Monte Pissis (6793 m), 3, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS.json`
+- [x] Monte Pissis (6793 m), 3, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS.json`
 - [ ] Cerro Bonete Chico (6759 m), 2, `recherche/massiv_181/OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_CERRO_BONETE_CHICO.json`
 
 ### Stück 223.1 Central Volcanic Zone, Ojos del Salado (5 Ziele, 11 Einträge)

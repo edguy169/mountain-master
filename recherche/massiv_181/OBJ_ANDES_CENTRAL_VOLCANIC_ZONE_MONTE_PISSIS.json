@@ -1,0 +1,1526 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS",
+ "name": "Monte Pissis",
+ "hoehe": 6793,
+ "lat": -27.75438,
+ "lon": -68.79921,
+ "gestein": [
+  {
+   "was": "Vulkankegel aus Andesit und Dazit, viel loser Schutt und Büßerschnee",
+   "gestein": "Andesit und Dazit",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Monte_Pissis"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager Nord",
+   "lat": -27.627,
+   "lon": -68.79,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+  },
+  {
+   "art": "lager",
+   "name": "Hochlager Nord",
+   "lat": -27.7338,
+   "lon": -68.7925,
+   "z": 5725,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+  },
+  {
+   "art": "gipfel",
+   "name": "Monte Pissis",
+   "lat": -27.75438,
+   "lon": -68.79921,
+   "z": 6793,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Monte_Pissis"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pissis Este",
+   "lat": -27.77223,
+   "lon": -68.77339,
+   "z": 6784,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/mountain/rock/154151/pissis-east.html"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_PISSIS_NORTH_GLACIER_ARGENTINE_NORMAL_ROUTE",
+   "name": "Normalweg über das Nordfirnfeld",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fácil (F)",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord am Bach",
+     "lat": -27.627,
+     "lon": -68.79,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenlager am Ende der Rinne",
+     "lat": -27.711,
+     "lon": -68.783,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß des großen Firnfelds",
+     "lat": -27.7338,
+     "lon": -68.7925,
+     "z": 5725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des großen Firnfelds",
+     "lat": -27.741,
+     "lon": -68.797,
+     "z": 6079,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tälchen neben dem Vorgipfel",
+     "lat": -27.7495,
+     "lon": -68.8005,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Rinne bis zum Zwischenlager",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    },
+    {
+     "name": "Geröllhänge zum Hochlager",
+     "von_z": 5100,
+     "bis_z": 5725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-north/164620"
+    },
+    {
+     "name": "Großes Firnfeld gerade hinauf",
+     "von_z": 5725,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    },
+    {
+     "name": "Kurzer felsiger Grat mit steilen Stellen",
+     "von_z": 6500,
+     "bis_z": 6793,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte Normal por nevero norte",
+    "Seite geöffnet https://summitpost.org/normal-route-north/164620 Normal Route north",
+    "Seite geöffnet https://www.montipedia.com/montanas/pissis/historia-ascensiones/ ruta argentina 1998",
+    "Monte Pissis normal route north glacier first ascent 1998 Argentine route"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte",
+    "https://summitpost.org/normal-route-north/164620",
+    "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+   ],
+   "offen": "Route 1998 eröffnet, Namen der Erstbegeher nicht gefunden. Lager nach Höhen belegt, Lage der Punkte aus dem Geländemodell geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_MONTE_PISSIS_POLISH_NORTH_SLOPE_NORTH_RIDGE_ROUTE",
+   "name": "Nordhang und Nordgrat der Polen (1937)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": [
+    "Stefan Osiecki",
+    "Jan Alfred Szczepański"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basis im Nordwesten",
+     "lat": -27.69,
+     "lon": -68.84,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang unter dem Nordgrat",
+     "lat": -27.725,
+     "lon": -68.825,
+     "z": 5709,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Grat der Polen",
+     "lat": -27.7447,
+     "lon": -68.8195,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat unter dem Gipfelkopf",
+     "lat": -27.7468,
+     "lon": -68.8126,
+     "z": 6315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand des Vorgipfels",
+     "lat": -27.75,
+     "lon": -68.805,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutthänge von Nordwesten",
+     "von_z": 5200,
+     "bis_z": 5960,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    },
+    {
+     "name": "Nordgrat aus Schutt und Firn",
+     "von_z": 5960,
+     "bis_z": 6315,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Firnflanke zum oberen Grat",
+     "von_z": 6315,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Letzter Grat zum Gipfel",
+     "von_z": 6550,
+     "bis_z": 6793,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/80/pissis primera ascensión 1937 Osiecki Szczepanski",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf ridge used by the Poles 1937",
+    "Seite geöffnet https://www.montipedia.com/montanas/pissis/historia-ascensiones/ 1936 polacos vertiente norte",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Monte_Pissis first ascent 1937 Second Polish Andean Expedition",
+    "Monte Pissis first ascent 1937 Polish route Osiecki Szczepanski"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/80/pissis",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf",
+    "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+   ],
+   "offen": "Erstbesteigung am 07.02.1937 (eine Quelle nennt 1936). Die Lage des Grats ist über eine Koordinate belegt, die im Geländemodell höher liegt als die genannten 5950 m. Rest der Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_MONTE_PISSIS_SOUTHWEST_FACE",
+   "name": "Südwestwand, erste Winterbesteigung (2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": [
+    "Darío Bracali",
+    "Guillermo Glass",
+    "Rolando Linzing"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager auf der Südwestseite",
+     "lat": -27.795,
+     "lon": -68.845,
+     "z": 5352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": -27.782,
+     "lon": -68.828,
+     "z": 5565,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestwand",
+     "lat": -27.772,
+     "lon": -68.816,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über der Südwestwand",
+     "lat": -27.7665,
+     "lon": -68.8115,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "lat": -27.76,
+     "lon": -68.806,
+     "z": 6706,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Büßerschnee zur Wand",
+     "von_z": 5352,
+     "bis_z": 5565,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200723902"
+    },
+    {
+     "name": "Südwestwand aus Schnee mit 40 bis 45 Grad",
+     "von_z": 5565,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200723902"
+    },
+    {
+     "name": "Grat vom Sattel zum Gipfel",
+     "von_z": 6450,
+     "bis_z": 6793,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12200723902"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Monte Pissis southwest face first ascent 2006 climbers AAJ new route",
+    "Darío Bracali Pissis invierno 2006 pared suroeste primera invernal cumbre compañeros",
+    "Pissis 2006 winter southwest face Bracali Glass Linzing",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Monte_Pissis climbing history",
+    "Pissis pared sur primera ascensión cara sur ruta nueva"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12200723902",
+    "https://en.wikipedia.org/wiki/Monte_Pissis"
+   ],
+   "offen": "Gipfel am 16.09.2006. Schnee mit 40 bis 45 Grad zu einem Sattel und dann Grat sind belegt (Treffer der Suche im AAJ, die Seite selbst ist gesperrt). Lage der Punkte und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_WESTGLETSCHER",
+   "name": "Westgletscher (2009)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": [
+    "Guillermo Almaraz",
+    "Nicolás Pantaleón",
+    "Eduardo Namur"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Westtal",
+     "lat": -27.7179,
+     "lon": -68.9002,
+     "z": 5036,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Büßerschneetal",
+     "lat": -27.727,
+     "lon": -68.88,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 neben dem Gletscher",
+     "lat": -27.7342,
+     "lon": -68.8613,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weiter Westgletscher",
+     "lat": -27.74,
+     "lon": -68.84,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Grat der Polen",
+     "lat": -27.7447,
+     "lon": -68.8195,
+     "z": 5960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat unter dem Gipfelkopf",
+     "lat": -27.7468,
+     "lon": -68.8126,
+     "z": 6315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand des Vorgipfels",
+     "lat": -27.75,
+     "lon": -68.805,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal mit Büßerschnee",
+     "von_z": 5036,
+     "bis_z": 5610,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Sieben Kilometer über den Westgletscher",
+     "von_z": 5610,
+     "bis_z": 5960,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Firnwand zum letzten Teil der Polenroute",
+     "von_z": 5960,
+     "bis_z": 6550,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 6550,
+     "bis_z": 6793,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf west glacier March 2009",
+    "Monte Pissis west glacier Almaraz 2009 first ascent glaciar oeste Pantaleón Namur",
+    "Pissis glaciar oeste 2009 Almaraz Pontín primera integral",
+    "Seite geöffnet https://www.montipedia.com/montanas/pissis/historia-ascensiones/ historia de ascensiones Pissis",
+    "Monte Pissis 1994 Mexican attempt west glacier"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2010-11_files/AJ%202010-11%20311-314%20Argentina%20Notes.pdf",
+    "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+   ],
+   "offen": "Gipfel am 14.03.2009. Basislager und Lager 2 mit Koordinaten belegt. Daniel Pontín gehörte zur Mannschaft. Übrige Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_NORDNORDWESTWAND",
+   "name": "Nordnordwestwand (Bruti 2004)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": [
+    "Francesco Bruti"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord am Bach",
+     "lat": -27.627,
+     "lon": -68.79,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 nach Bruti",
+     "lat": -27.714,
+     "lon": -68.82,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 nach Bruti",
+     "lat": -27.737,
+     "lon": -68.812,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne der Nordnordwestwand",
+     "lat": -27.7455,
+     "lon": -68.806,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte nordwestlich des Gipfels",
+     "lat": -27.7515,
+     "lon": -68.8025,
+     "z": 6620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Grat von Westen",
+     "lat": -27.754,
+     "lon": -68.8015,
+     "z": 6720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll bis Lager 2",
+     "von_z": 4600,
+     "bis_z": 6000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/80/pissis/libro_de_cumbre?sb=2881"
+    },
+    {
+     "name": "Hänge unter der Rinne",
+     "von_z": 6000,
+     "bis_z": 6300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/80/pissis/libro_de_cumbre?sb=2881"
+    },
+    {
+     "name": "Vereiste Rinne zur Scharte",
+     "von_z": 6300,
+     "bis_z": 6620,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/80/pissis/libro_de_cumbre?sb=2881"
+    },
+    {
+     "name": "Gipfelgrat gegenüber dem Normalweg",
+     "von_z": 6620,
+     "bis_z": 6793,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/cerro/80/pissis/libro_de_cumbre?sb=2881"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/80/pissis/libro_de_cumbre?sb=2881 Francesco Bruti north-north west face",
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/cerro/80/pissis rutas publicadas Pissis",
+    "Pissis 2004 Bruti cara nornoroeste",
+    "Francesco Bruti Volcan Pissis north-north west face first ascent",
+    "Pissis 1990 spedizione italiana parete sud prima salita Argentina 6882"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/cerro/80/pissis/libro_de_cumbre?sb=2881",
+    "https://www.andeshandbook.org/montanismo/cerro/80/pissis"
+   ],
+   "offen": "Allein am 25.12.2004, laut eigenem Eintrag wahrscheinlich Erstbegehung. Lagerhöhen und Eisrinne ab 6300 m belegt, Lage geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_WESTGRAT_TXIKON",
+   "name": "Felsgrat der Westflanke (Txikon und Ibarra 2013)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": [
+    "Jabi Txikon",
+    "Arkaitz Ibarra"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westliche Hochfläche",
+     "lat": -27.755,
+     "lon": -68.835,
+     "z": 5880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Felsgrats im Westen",
+     "lat": -27.755,
+     "lon": -68.825,
+     "z": 5999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsgrat der Westflanke",
+     "lat": -27.7552,
+     "lon": -68.815,
+     "z": 6547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Felsgrats",
+     "lat": -27.755,
+     "lon": -68.808,
+     "z": 6635,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über die Hochfläche",
+     "von_z": 5880,
+     "bis_z": 5999,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Gerader Felsgrat",
+     "von_z": 5999,
+     "bis_z": 6635,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6635,
+     "bis_z": 6793,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf new route on Pissis via direct rocky ridge",
+    "Txikon Ibarra Pissis enero 2013 nueva ruta arista rocosa oeste Ojos del Salado travesía",
+    "Ojos del Salado to Pissis traverse 2013 Txikon Ibarra",
+    "AAJ 2013 Scanu Ojos del Salado Pissis traverse Basques",
+    "Monte Pissis west ridge new route 2013"
+   ],
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf",
+    "https://publications.americanalpineclub.org/articles/13201212286"
+   ],
+   "offen": "Im Januar 2013. Belegt ist nur ein direkter felsiger Grat auf der Westseite. Linie, Höhen und Grade sind geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_OSTGIPFEL_SUEDOST",
+   "name": "Ostgipfel von Südosten (1983)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1983,
+   "erstbegeher": [
+    "Vicente Cicchitti"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basis im Südosten",
+     "lat": -27.8,
+     "lon": -68.748,
+     "z": 5668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südosthang unter dem Ostgipfel",
+     "lat": -27.79,
+     "lon": -68.76,
+     "z": 5994,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat zum Ostgipfel",
+     "lat": -27.782,
+     "lon": -68.77,
+     "z": 6293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsaufbau unter dem Ostgipfel",
+     "lat": -27.775,
+     "lon": -68.776,
+     "z": 6656,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Pissis Este)",
+     "lat": -27.77223,
+     "lon": -68.77339,
+     "z": 6784,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt von Südosten",
+     "von_z": 5668,
+     "bis_z": 6293,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    },
+    {
+     "name": "Firn und Fels zum Ostgipfel",
+     "von_z": 6293,
+     "bis_z": 6784,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montipedia.com/montanas/pissis/historia-ascensiones/ enero 1983 cumbre este desde el sudeste",
+    "Monte Pissis 1983 Cicchitti cumbre este nueva ruta sudeste expedición Mendoza",
+    "Pissis East summit first ascent 1983 Cicchitti",
+    "Pissis East summitpost route",
+    "Monte Pissis 1985 Reinhard Glausser second ascent from east route glacier AAJ"
+   ],
+   "quellen": [
+    "https://www.montipedia.com/montanas/pissis/historia-ascensiones/",
+    "https://www.summitpost.org/mountain/rock/154151/pissis-east.html"
+   ],
+   "offen": "Januar 1983, Mendozaexpedition. Belegt sind nur Ostgipfel und Richtung Südost. Linie und Grade geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_SUEDWAND_1990",
+   "name": "Südwand der Italiener (1990)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basis unter der Südwand",
+     "lat": -27.81,
+     "lon": -68.79,
+     "z": 5417,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": -27.795,
+     "lon": -68.78,
+     "z": 5717,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südwand",
+     "lat": -27.783,
+     "lon": -68.782,
+     "z": 6171,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": -27.772,
+     "lon": -68.787,
+     "z": 6696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zur Wand",
+     "von_z": 5417,
+     "bis_z": 5717,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    },
+    {
+     "name": "Südwand aus Schnee und Eis",
+     "von_z": 5717,
+     "bis_z": 6700,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    },
+    {
+     "name": "Grat zum Hauptgipfel",
+     "von_z": 6700,
+     "bis_z": 6793,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montipedia.com/montanas/pissis/historia-ascensiones/ 1990 italianos primera ascensión cara sur",
+    "Pissis 1990 spedizione italiana parete sud prima salita Argentina 6882",
+    "Pissis pared sur primera ascensión italianos 1990",
+    "Monte Pissis south face 1990 Italians first ascent",
+    "Monte Pissis spedizione 1990 parete sud alpinisti italiani"
+   ],
+   "quellen": [
+    "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+   ],
+   "offen": "Belegt ist nur, dass Italiener 1990 erstmals die Südwand durchstiegen. Namen nicht gefunden. Linie, Ausstieg und Grade geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_NORDOST_1988",
+   "name": "Nordostroute der Franzosen zum Nebengipfel Ejército Argentino (1988)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": [
+    "Alain Delclaud"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basis im Nordosten",
+     "lat": -27.72,
+     "lon": -68.75,
+     "z": 5057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tal unter der Nordostflanke",
+     "lat": -27.735,
+     "lon": -68.762,
+     "z": 5305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostflanke",
+     "lat": -27.748,
+     "lon": -68.772,
+     "z": 5718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordostflanke",
+     "lat": -27.76,
+     "lon": -68.778,
+     "z": 6119,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Pissis Este)",
+     "lat": -27.77223,
+     "lon": -68.77339,
+     "z": 6784,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll von Nordosten",
+     "von_z": 5057,
+     "bis_z": 5718,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 5718,
+     "bis_z": 6600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    },
+    {
+     "name": "Blockgipfel",
+     "von_z": 6600,
+     "bis_z": 6784,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://www.montipedia.com/montanas/pissis/historia-ascensiones/ 1988 franceses ruta noreste Ejército Argentino",
+    "Monte Pissis 1988 franceses Delclaud Pissis noreste",
+    "Delclaud Pissis 1988 expedition française Ejercito Argentino",
+    "Pissis cumbre Ejército Argentino primera ascensión ruta noreste",
+    "Monte Pissis 1988 French northeast route"
+   ],
+   "quellen": [
+    "https://www.montipedia.com/montanas/pissis/historia-ascensiones/"
+   ],
+   "offen": "Die Lage des Nebengipfels Ejército Argentino ist nicht gefunden, hier als östlicher Hauptnebengipfel angenommen. Linie und Grade geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordfirnfeld)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fácil (F)",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord am Bach",
+     "lat": -27.627,
+     "lon": -68.79,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenlager am Ende der Rinne",
+     "lat": -27.711,
+     "lon": -68.783,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß des großen Firnfelds",
+     "lat": -27.7338,
+     "lon": -68.7925,
+     "z": 5725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des großen Firnfelds",
+     "lat": -27.741,
+     "lon": -68.797,
+     "z": 6079,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tälchen neben dem Vorgipfel",
+     "lat": -27.7495,
+     "lon": -68.8005,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Rinne bis zum Zwischenlager",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    },
+    {
+     "name": "Geröllhänge zum Hochlager",
+     "von_z": 5100,
+     "bis_z": 5725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-north/164620"
+    },
+    {
+     "name": "Großes Firnfeld gerade hinauf",
+     "von_z": 5725,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    },
+    {
+     "name": "Kurzer felsiger Grat mit steilen Stellen",
+     "von_z": 6500,
+     "bis_z": 6793,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Monte_Pissis easiest route",
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte dificultad Fácil",
+    "Seite geöffnet https://summitpost.org/normal-route-north/164620 most common line",
+    "Monte Pissis easiest route hike normal north"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte",
+    "https://summitpost.org/normal-route-north/164620",
+    "https://en.wikipedia.org/wiki/Monte_Pissis"
+   ],
+   "offen": "Wie der Normalweg. Wikipedia nennt als leichtesten Weg einen Aufstieg von Osten, die Seiten zum Berg beschreiben den Nordweg.",
+   "gleich_wie": "ROUTE_MONTE_PISSIS_NORTH_GLACIER_ARGENTINE_NORMAL_ROUTE",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_MONTE_PISSIS_ABSTIEG",
+   "name": "Abstieg über das Nordfirnfeld",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": [],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Fácil (F)",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord am Bach",
+     "lat": -27.627,
+     "lon": -68.79,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenlager am Ende der Rinne",
+     "lat": -27.711,
+     "lon": -68.783,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Fuß des großen Firnfelds",
+     "lat": -27.7338,
+     "lon": -68.7925,
+     "z": 5725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des großen Firnfelds",
+     "lat": -27.741,
+     "lon": -68.797,
+     "z": 6079,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tälchen neben dem Vorgipfel",
+     "lat": -27.7495,
+     "lon": -68.8005,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Pissis",
+     "lat": -27.75438,
+     "lon": -68.79921,
+     "z": 6793,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Rinne bis zum Zwischenlager",
+     "von_z": 4600,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    },
+    {
+     "name": "Geröllhänge zum Hochlager",
+     "von_z": 5100,
+     "bis_z": 5725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/normal-route-north/164620"
+    },
+    {
+     "name": "Großes Firnfeld gerade hinauf",
+     "von_z": 5725,
+     "bis_z": 6500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    },
+    {
+     "name": "Kurzer felsiger Grat mit steilen Stellen",
+     "von_z": 6500,
+     "bis_z": 6793,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte descenso normal por nevero norte",
+    "Seite geöffnet https://summitpost.org/normal-route-north/164620 descent scree slopes",
+    "Monte Pissis descent normal route",
+    "Pissis bajada ruta normal nevero norte nieve blanda tarde",
+    "Monte Pissis return from summit high camp"
+   ],
+   "quellen": [
+    "https://www.andeshandbook.org/montanismo/ruta/176/normal_por_nevero_norte",
+    "https://summitpost.org/normal-route-north/164620"
+   ],
+   "offen": "Wie der Normalweg, runter auf derselben Linie. Früh starten, weil der Schnee nachmittags weich wird.",
+   "gleich_wie": "ROUTE_MONTE_PISSIS_NORTH_GLACIER_ARGENTINE_NORMAL_ROUTE",
+   "jahr_genau": "wahrscheinlich"
+  }
+ ]
+}
