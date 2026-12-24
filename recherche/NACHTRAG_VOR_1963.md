@@ -81,7 +81,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Westgrat (Tiefmattengrat) vom Rifugio Aosta (`ROUTE_DENT_D_HERENS_WEST_RIDGE`)
 - [ ] Besso, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO.json`
   - Voie des Dames, Südflanke und Südostgrat (`ROUTE_BESSO_VOIE_DES_DAMES_SOUTH_FACE_AND_SOUTHEAST_RIDGE`)
-- [ ] Lenzspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE.json`
+- [x] Lenzspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE.json`
   - Südgrat von der Domhütte (Normalweg) (`ROUTE_LENZSPITZE_SOUTH_RIDGE_FROM_DOMH_TTE`)
 - [x] Alphubel, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL.json`
   - Ostflanke von der Längflue über den Feegletscher (`ROUTE_ALPHUBEL_EAST_SIDE_VIA_FEEGLETSCHER`)
