@@ -9,7 +9,7 @@
    "was": "ganzer Fels",
    "gestein": "Granit",
    "fest": "fest",
-   "quelle": "https://api.camptocamp.org/routes/383180"
+   "quelle": "https://api.camptocamp.org/routes/191005"
   }
  ],
  "orte": [
@@ -38,7 +38,7 @@
   }
  ],
  "bemerkung_orte": "Keine Hütte in der Wand. Zugang von Manzanares el Real oder Canto Cochino.",
- "bemerkung_fehlend": "Laut camptocamp gibt es mehr als 100 Routen auf allen Seiten. Erfasst sind die sechs dort beschriebenen, weitere Quellen waren nicht zu öffnen.",
+ "bemerkung_fehlend": "Laut camptocamp gibt es mehr als 100 Routen auf allen Seiten. Erfasst sind die sechs dort gelesenen. Nicht erfasst sind zum Beispiel Los Higinios, La Vikinga und Calavera.",
  "neue_ziele": [],
  "routen": [
   {
@@ -237,7 +237,7 @@
    "quellen": [
     "https://api.camptocamp.org/routes/191005"
    ],
-   "offen": "Länge laut Quelle etwa 190 m, keine Haken. Lage und Höhen geschätzt.",
+   "offen": "Erstbegangen im März 1913. Höhenunterschied laut Quelle 190 m, keine Haken. Lage und Höhen geschätzt. Die Einzelheiten des Verlaufs wurden bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/191005 Kindelan"
    ],
@@ -339,7 +339,7 @@
    "quellen": [
     "https://api.camptocamp.org/routes/144006"
    ],
-   "offen": "Länge laut Quelle 200 m Schwierigkeiten, eine Begehung 2015 nennt 140 m. Wikipedia führt eine Route La Vikinga y la Valkiria von 1966 bis 1967, ob das dieselbe ist, ist offen.",
+   "offen": "200 m Schwierigkeiten laut Quelle. Die französische Fassung setzt die Route links am großen Felsturm an, die spanische rechts. Lage und Höhen geschätzt. Die Einzelheiten des Verlaufs wurden bei der Nachprüfung nicht vollständig neu gelesen.",
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/144006 Walquiria"
    ],
@@ -421,7 +421,7 @@
      "quelle": "https://api.camptocamp.org/routes/487207"
     },
     {
-     "name": "Rechts aufwärts",
+     "name": "Fünfte Seillänge, Richtung nicht belegt",
      "von_z": 1672,
      "bis_z": 1702,
      "baustein": "Platte",
@@ -457,7 +457,7 @@
    "quellen": [
     "https://api.camptocamp.org/routes/487207"
    ],
-   "offen": "Länge laut Quelle 130 m, 6 Seillängen. 6b frei oder 6a mit Hakenhilfe. Lage in der Südwand geschätzt.",
+   "offen": "130 m Höhe laut Quelle, 5 Seillängen und eine freigestellte leichte zum Gipfel. 6b frei oder 6a mit Hakenhilfe. Lage in der Südwand geschätzt.",
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/487207 Guirles-Campos"
    ],
@@ -591,7 +591,7 @@
    "quellen": [
     "https://api.camptocamp.org/routes/487202"
    ],
-   "offen": "Länge laut Quelle 150 m, erstbegangen am 22. April 1980. Die Richtung in der zweiten Seillänge ist in den Sprachfassungen widersprüchlich. Wandseite nicht genannt, Lage geschätzt.",
+   "offen": "Länge laut Quelle 150 m, erstbegangen am 22. April 1980. Wandseite nicht genannt, Lage geschätzt.",
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/487202 Yan San Po"
    ],
@@ -711,7 +711,7 @@
    "quellen": [
     "https://api.camptocamp.org/routes/498138"
    ],
-   "offen": "1992 eingerichtet, die Genannten sind als Einrichter belegt. Länge laut Quelle 120 m. Höhen geschätzt.",
+   "offen": "1992 eingerichtet, die Genannten sind als Einrichter belegt. Länge laut Quelle 120 m, im Westteil der Südwand. Höhen geschätzt.",
    "gesucht": [
     "Seite geöffnet https://api.camptocamp.org/routes/498138 Via Ignatius"
    ],
@@ -813,7 +813,8 @@
    ],
    "offen": "Lage und Höhen geschätzt.",
    "gesucht": [
-    "Seite geöffnet https://api.camptocamp.org/routes/1816880 Cordel de la Pedriza Gipfelanstieg"
+    "Seite geöffnet https://api.camptocamp.org/routes/1816880 Cordel de la Pedriza Gipfelanstieg",
+    "Seite geöffnet https://api.camptocamp.org/waypoints/144003 El Yelmo"
    ],
    "vor_1963": null
   },
@@ -912,7 +913,7 @@
    ],
    "offen": "Gleiche Linie wie der leichteste Weg. Alternativ über die Valentina abklettern oder abseilen.",
    "gesucht": [
-    "Seite geöffnet https://api.camptocamp.org/routes/1816880 Cordel de la Pedriza Gipfelanstieg"
+    "Seite geöffnet https://api.camptocamp.org/routes/1816880 Cordel de la Pedriza Abstieg"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_EL_YELMO_LEICHTESTER_WEG"
