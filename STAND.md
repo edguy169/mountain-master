@@ -108,7 +108,7 @@ Vier Aufträge. Erstens Form der Felder, zweitens Grat, Wasser, Schlitz und die 
 
 ## Stücke der Welle 1
 
-Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Klammern die Nummer aus der alten Massivliste, so heißen auch die Ordner und Konfigs (`massiv_09`).
+Nummer und Name aus `daten/karten.json` (303 Gebiete, 319 Stücke, P312, im Konzept steht noch 304 und 320, beim nächsten Stand berichtigen). In Klammern die Nummer aus der alten Massivliste, so heißen auch die Ordner und Konfigs (`massiv_09`).
 
 | Stück | Name | Stand | Felder | Routen belegt, teilweise, geschätzt | Offen |
 |---|---|---|---|---|---|
