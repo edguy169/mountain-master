@@ -128,6 +128,7 @@ Eine Datei in `quellen/` mit `NAME`, `LIZENZ` und `hoehen(B,epsg,ziel,form,res,d
 
 ## Gut zu wissen
 
+- **Seen und Meer.** `wasser.py` verbindet die Uferstücke aus OpenStreetMap zu ganzen Seen und nimmt ebene Flächen der Höhen dazu (vorher standen große Seen und Fjorde als grüne Wiese mit blauen Dreiecken in der Karte). Karten am See oder am Meer, die vor dem 24.12.2026, 23 Uhr gebaut sind, in der Übersicht ansehen, dann reicht `karte.py KARTE ab bau`. Abschalten mit `wasser_eben: false`.
 - **Antarktis.** `neu.py` setzt südlich von 60 Grad `eis_antarktis`: Dort ist alles Eis, was kein Fels ist (Felsumrisse aus OpenStreetMap, dazu Bild und Steilheit), denn das Gletscherarchiv kennt das Festland nicht. Südlich von 82,5 Grad gibt es kein Satellitenbild, die Farben sind dann gemalt (`antarktis.py`), das gehört in `offen_punkte`. Bildmonate sind Dezember und Januar.
 - `wandform` nur an wirklich senkrechten Wänden (Türme, Tafelberge). In gewöhnlichem Hochgebirge macht es die groben Höhen schlechter, das ist an vier Bergen nachgemessen.
 - Bei `rechnen` werden Berge, an denen viele Routen eng nebeneinander liegen, besser von Hand gesetzt. Danach immer das Bild ansehen.

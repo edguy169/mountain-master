@@ -157,8 +157,7 @@ def zipfel(nr,E,breit_m=25.,nah_m=30.):
     import cv2
     from pyproj import Transformer
     A=arbeit(nr);K=konfig(nr);res=float(K['res']);gi=json.load(open(A+'gitter.json'));aff=gi['ziel'];T=Transformer.from_crs(4326,K['epsg'],always_xy=True);ny,nx=E.shape;o=json.load(open(A+'osm.json'));dom=np.load(A+'dom.npy')
-    pl=lambda l:np.array([[(X-aff[2])/aff[0]-.5,(Y-aff[5])/aff[4]-.5] for X,Y in (T.transform(lo,la) for la,lo in l)],np.int32).reshape(-1,1,2);W=np.zeros((ny,nx),'u1')
-    for f in o.get('wasser_flaechen',[]):cv2.fillPoly(W,[pl(f)],1)
+    pl=lambda l:np.array([[(X-aff[2])/aff[0]-.5,(Y-aff[5])/aff[4]-.5] for X,Y in (T.transform(lo,la) for la,lo in l)],np.int32).reshape(-1,1,2);import wasser;W=np.array(wasser.raster(K,A),'u1')
     for f in o.get('wasser_linien',[]):
         if f.get('art') in('river',):cv2.polylines(W,[pl(f['linie'])],False,1,3)
     W=W>0;E=E.copy();k=int(breit_m/res);kern=np.ones((k,k),'u1');zahl=0

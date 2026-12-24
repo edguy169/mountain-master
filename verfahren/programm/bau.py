@@ -141,7 +141,9 @@ class Massiv:
         if os.path.exists(s.A+'osm.json'):
             o=json.load(open(s.A+'osm.json'));pl=lambda l:np.array([[x/res,y/res] for x,y in (s.lokal(la,lo) for la,lo in l)],np.int32).reshape(-1,1,2)
             w=np.zeros(z.shape,'u1')
-            for f in o.get('wasser_flaechen',[]):cv2.fillPoly(w,[pl(f)],1)
+            if os.path.exists(s.A+'boden.json'):
+                for f in o.get('wasser_flaechen',[]):cv2.fillPoly(w,[pl(f)],1)
+            else:import wasser;w[:]=s.raster(wasser.raster(K,s.A))
             for f in o.get('wasser_linien',[]):
                 if f.get('art') in('river',):cv2.polylines(w,[pl(f['linie'])],False,1,3 if s.fein else 2)
             wm=(w>0)&(s.steil<20);lw,_=ndi.label(wm,np.ones((3,3)));wm&=np.bincount(lw.ravel())[lw]*res*res>=400;bo[wm]=7;s.hat_wasser=True;w[:]=0      # Wasserflecken unter rund 400 m2 gehoeren zum Feld drumherum
