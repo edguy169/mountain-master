@@ -1,0 +1,2230 @@
+{
+ "ziel": "OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO",
+ "name": "Ojos del Salado",
+ "hoehe": 6893,
+ "lat": -27.10972,
+ "lon": -68.54139,
+ "gestein": [
+  {
+   "was": "Gipfeltürme",
+   "gestein": "vulkanisches Gestein",
+   "fest": "brüchig",
+   "quelle": "https://summitpost.org/mike-dorse-direct-argentina/164614"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Refugio Universidad de Atacama",
+   "lat": -27.0597,
+   "lon": -68.5475,
+   "z": 5250,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio Tejos",
+   "lat": -27.0825,
+   "lon": -68.5458,
+   "z": 5825,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Torreón Este",
+   "lat": -27.10972,
+   "lon": -68.54139,
+   "z": 6893,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Torreón Oeste",
+   "lat": -27.10972,
+   "lon": -68.54194,
+   "z": 6893,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Brecha zwischen den Gipfeltürmen",
+   "lat": -27.1095,
+   "lon": -68.5416,
+   "z": 6870,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_OJOS_DEL_SALADO_NORMAL_ROUTE_REFUGIO_TEJOS",
+   "name": "Normalweg Nord über Refugio Tejos zum Westgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "R. Friedhuber, S. Hohenreiter, E. Saavedra",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, II bis III",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Tejos",
+     "lat": -27.0825,
+     "lon": -68.5458,
+     "z": 5825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand am Nevero Norte",
+     "lat": -27.096,
+     "lon": -68.5427,
+     "z": 6102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Krater",
+     "lat": -27.1045,
+     "lon": -68.5418,
+     "z": 6584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brecha zwischen den Gipfeltürmen",
+     "lat": -27.1095,
+     "lon": -68.5416,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Oeste",
+     "lat": -27.10972,
+     "lon": -68.54194,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrspur und Pfad nach Tejos",
+     "von_z": 5250,
+     "bis_z": 5825,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Geröll zur Nordwand",
+     "von_z": 5825,
+     "bis_z": 6102,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Nordwand neben dem Nevero Norte",
+     "von_z": 6102,
+     "bis_z": 6584,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Krater zur Brecha",
+     "von_z": 6584,
+     "bis_z": 6870,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Kletterstelle II und III zum Westturm",
+     "von_z": 6870,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Ruta Normal",
+    "Ojos del Salado normal route Refugio Tejos first ascent",
+    "Ojos del Salado Chilean route class 3 fixed rope notch",
+    "Ojos del Salado ruta normal Tejos 1979"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://www.andeshandbook.org/en/details/general/8",
+    "https://www.ii.uib.no/~petter/mountains/5000mtn/ojos.html"
+   ],
+   "offen": "Jahr 1979 nach Cultura de Montaña, Andeshandbook führt dagegen die Chilenen von 1956 als Erstbegeher (deren Weg steht als eigene Route). Zwischenpunkte am Berg geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_OJOS_DEL_SALADO_POLISH_ROUTE_NORTHEAST_SIDE",
+   "name": "Ruta Polaca (Südwestseite), Weg der Erstbesteiger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "erstbegeher": "Jan Alfred Szczepański, Justyn Wojsznis",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager 2 der Ruta Polaca am Glaciar Tubular",
+     "lat": -27.142,
+     "lon": -68.592,
+     "z": 5925,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Glaciar Tubular",
+     "lat": -27.135,
+     "lon": -68.585,
+     "z": 6177,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 der Ruta Polaca",
+     "lat": -27.125,
+     "lon": -68.565,
+     "z": 6401,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte südwestlich unter dem Gipfelbau",
+     "lat": -27.118,
+     "lon": -68.552,
+     "z": 6594,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherquerung",
+     "von_z": 5925,
+     "bis_z": 6177,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Umgehung der Picos Polacos",
+     "von_z": 6177,
+     "bis_z": 6401,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Weg an Lager 3 vorbei",
+     "von_z": 6401,
+     "bis_z": 6594,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Letzte 400 Meter",
+     "von_z": 6594,
+     "bis_z": 6893,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Ruta Polaca",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/ojos-del-salado/ Ruta Polaca",
+    "Ojos del Salado 1937 Polish first ascent southwest flank"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://americanalpineclub.org/publications/aaj/ojos-del-salado/",
+    "https://explorersweb.com/second-seven-summits-ojos-del-salado/"
+   ],
+   "offen": "Der alte Name nennt die Nordostseite, die Quellen sagen Südwestseite. Lager 1 (5200 m) und Basislager (4640 m) liegen weit draußen und fehlen. Höhen der Wegpunkte folgen dem Gelände, nicht den Lagerangaben der Quelle. Von Chile gibt es eine Zustiegsvariante über das Basislager der Japaner."
+  },
+  {
+   "id": "ROUTE_OJOS_DEL_SALADO_SOUTH_FACE_CHILEAN_TECHNICAL_LINES",
+   "name": "Ruta Sur, Südseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "G. Almaraz, E. Namur, N. Pantaleón, D. Pontin",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Col Sur al Arenal, Lager 3",
+     "lat": -27.15,
+     "lon": -68.525,
+     "z": 5685,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 am Südgletscher",
+     "lat": -27.1325,
+     "lon": -68.535,
+     "z": 6093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Eisfeld",
+     "lat": -27.125,
+     "lon": -68.535,
+     "z": 6416,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelpyramide von Süden",
+     "lat": -27.1135,
+     "lon": -68.5405,
+     "z": 6668,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher nach Norden",
+     "von_z": 5685,
+     "bis_z": 6093,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gletscher zum Eisfeld",
+     "von_z": 6093,
+     "bis_z": 6416,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Eisfeld und Rinne",
+     "von_z": 6416,
+     "bis_z": 6668,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Pyramide",
+     "von_z": 6668,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Ruta Sur",
+    "Ojos del Salado south face new route technical ice Chileans",
+    "Ojos del Salado ruta sur 2010 Almaraz Namur",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf Südseite Mur Suckling"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_2013_files/AJ%202013%20309-312%20Argentina%20Notes.pdf"
+   ],
+   "offen": "Unter dem alten Namen (chilenische technische Linien in der Südwand) wurde nichts gefunden, belegt ist die Ruta Sur von 2010. Die unteren Lager (4950 bis 5520 m) liegen südlich außerhalb und fehlen. Verlauf geschätzt. Mur und Suckling stiegen 2012 ebenfalls von Süden auf."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_FILO_NORESTE",
+   "name": "Filo Noreste zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1973,
+   "erstbegeher": "M. Kelsey",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Tejos",
+     "lat": -27.0825,
+     "lon": -68.5458,
+     "z": 5825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Filo Noreste",
+     "lat": -27.092,
+     "lon": -68.535,
+     "z": 5932,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Noreste Mitte",
+     "lat": -27.099,
+     "lon": -68.534,
+     "z": 6226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Noreste oben",
+     "lat": -27.104,
+     "lon": -68.537,
+     "z": 6533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrspur nach Tejos",
+     "von_z": 5250,
+     "bis_z": 5825,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Moränen nach Nordosten",
+     "von_z": 5825,
+     "bis_z": 5932,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Schutt auf den Grat",
+     "von_z": 5932,
+     "bis_z": 6226,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gratrücken",
+     "von_z": 6226,
+     "bis_z": 6533,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gratende am Ostturm",
+     "von_z": 6533,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Filo Noreste",
+    "Ojos del Salado Filo Noreste Kelsey 1973",
+    "Ojos del Salado northeast ridge first ascent Kelsey",
+    "Ojos del Salado east face only route northeast ridge",
+    "Kelsey 1973 Ojos del Salado December"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+   ],
+   "offen": "Dezember 1973. Verlauf nach Beschreibung, Punkte geschätzt. Endet laut Quelle nahe dem Ostturm."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_ORIGINAL_CHILENA",
+   "name": "Ruta Original Chilena (Gajardo)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "René Gajardo, Luis Alvarado, Vicente Chiaranda, W. Miller, N. Zamora",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "F, Gipfelturm III",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "C1 am großen Nevero Nordwest",
+     "lat": -27.085,
+     "lon": -68.552,
+     "z": 5963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "C2 am Nevero Noroeste",
+     "lat": -27.095,
+     "lon": -68.555,
+     "z": 6129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Krater",
+     "lat": -27.1,
+     "lon": -68.552,
+     "z": 6178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum oberen Krater",
+     "lat": -27.105,
+     "lon": -68.547,
+     "z": 6582,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brecha zwischen den Gipfeltürmen",
+     "lat": -27.1095,
+     "lon": -68.5416,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Oeste",
+     "lat": -27.10972,
+     "lon": -68.54194,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und Schutt nach C1",
+     "von_z": 5250,
+     "bis_z": 5963,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Querung nach C2",
+     "von_z": 5963,
+     "bis_z": 6129,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Aufstieg zum unteren Krater",
+     "von_z": 6129,
+     "bis_z": 6178,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Zum oberen Krater",
+     "von_z": 6178,
+     "bis_z": 6582,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Krater zur Brecha",
+     "von_z": 6582,
+     "bis_z": 6870,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Westturm",
+     "von_z": 6870,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Original Chilena",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/ojos-del-salado/ Original Chilena",
+    "Ojos del Salado Gajardo 1956 Chilean first route northwest",
+    "Ojos del Salado Chileans 1956 Alvarado Chiaranda glaciers"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://americanalpineclub.org/publications/aaj/ojos-del-salado/",
+    "https://www.andeshandbook.org/en/details/general/8"
+   ],
+   "offen": "4. Februar 1956. Von Nordwesten über Gletscher und ein Lager bei etwa 6400 m. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_FILO_NOROESTE",
+   "name": "Variante Filo Noroeste",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "T. Dowbenka, H. Ziegenhardt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß des Filo Noroeste",
+     "lat": -27.088,
+     "lon": -68.556,
+     "z": 6033,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Noroeste",
+     "lat": -27.097,
+     "lon": -68.551,
+     "z": 6141,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Original Chilena",
+     "lat": -27.1005,
+     "lon": -68.5505,
+     "z": 6235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum oberen Krater",
+     "lat": -27.105,
+     "lon": -68.547,
+     "z": 6582,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brecha zwischen den Gipfeltürmen",
+     "lat": -27.1095,
+     "lon": -68.5416,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Oeste",
+     "lat": -27.10972,
+     "lon": -68.54194,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 5250,
+     "bis_z": 6033,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gratrücken Nordwest",
+     "von_z": 6033,
+     "bis_z": 6141,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gratende",
+     "von_z": 6141,
+     "bis_z": 6235,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Zum oberen Krater",
+     "von_z": 6235,
+     "bis_z": 6582,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Krater zur Brecha",
+     "von_z": 6582,
+     "bis_z": 6870,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Westturm",
+     "von_z": 6870,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Filo Noroeste",
+    "Ojos del Salado Filo Noroeste Dowbenka Ziegenhardt 1979",
+    "Ojos del Salado northwest ridge variant 1979",
+    "Dowbenka Ojos del Salado January 1979",
+    "Ojos del Salado filo noroeste variante"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+   ],
+   "offen": "Januar 1979. Belegt ist nur, dass die Variante bei etwa 6150 m in die Original Chilena mündet. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_VARIANTE_TORREON_ESTE_1956",
+   "name": "Variante zum Ostturm (1956)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1956,
+   "erstbegeher": "J. Soltof, J. Simken, E. Segura, R. Araya",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "C1 am großen Nevero Nordwest",
+     "lat": -27.085,
+     "lon": -68.552,
+     "z": 5963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "C2 am Nevero Noroeste",
+     "lat": -27.095,
+     "lon": -68.555,
+     "z": 6129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Krater",
+     "lat": -27.1,
+     "lon": -68.552,
+     "z": 6178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufstieg zum oberen Krater",
+     "lat": -27.105,
+     "lon": -68.547,
+     "z": 6582,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Ostturm",
+     "lat": -27.1093,
+     "lon": -68.5408,
+     "z": 6860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne und Schutt nach C1",
+     "von_z": 5250,
+     "bis_z": 5963,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Querung nach C2",
+     "von_z": 5963,
+     "bis_z": 6129,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Aufstieg zum unteren Krater",
+     "von_z": 6129,
+     "bis_z": 6178,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Zum oberen Krater",
+     "von_z": 6178,
+     "bis_z": 6582,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Krater zum Ostturm",
+     "von_z": 6582,
+     "bis_z": 6860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Ostturm",
+     "von_z": 6860,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Variante Torreón Este",
+    "Ojos del Salado 1956 Soltof Segura Araya east tower",
+    "Ojos del Salado Torreón Este variante febrero 1956",
+    "Ojos del Salado east summit tower first ascent 1956",
+    "Soltof Ojos del Salado 1956"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+   ],
+   "offen": "Februar 1956. Belegt ist nur, dass es eine Variante zum Ostturm ist. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_JAPONESA",
+   "name": "Ruta Japonesa, Westseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "K. Takeshita, Y. Kanai",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "C1 der Japaner",
+     "lat": -27.11,
+     "lon": -68.585,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rand des unteren Kraters",
+     "lat": -27.112,
+     "lon": -68.568,
+     "z": 6424,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Haupt und Mittelgipfel",
+     "lat": -27.1115,
+     "lon": -68.55,
+     "z": 6501,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Polnischer Grat bei 6700 m",
+     "lat": -27.1122,
+     "lon": -68.5443,
+     "z": 6672,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Büßerschnee",
+     "von_z": 6000,
+     "bis_z": 6424,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Kraterboden",
+     "von_z": 6424,
+     "bis_z": 6501,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Aufschwung nach Südosten",
+     "von_z": 6501,
+     "bis_z": 6672,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gipfelbau",
+     "von_z": 6672,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Ruta Japonesa",
+    "Ojos del Salado Japanese route west 1970 Takeshita Kanai",
+    "Ojos del Salado west side first ascent 1970 Japanese",
+    "Ojos del Salado ruta japonesa oeste",
+    "Takeshita Kanai Ojos del Salado December 1970"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+   ],
+   "offen": "Dezember 1970. Verlauf nach Beschreibung, Punkte geschätzt. Das Gelände kann kurz runter gehen."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_ARGENTINA",
+   "name": "Ruta Argentina (Rebitsch), Südostseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "Mathias Rebitsch",
+   "vor_1963": true,
+   "rang_bis_1962": 5,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Arenal",
+     "lat": -27.14,
+     "lon": -68.497,
+     "z": 5562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "C1 am Nevero Südost",
+     "lat": -27.129,
+     "lon": -68.52,
+     "z": 5788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen zwei Kegeln",
+     "lat": -27.1215,
+     "lon": -68.5285,
+     "z": 6315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gefrorene Lagune",
+     "lat": -27.118,
+     "lon": -68.532,
+     "z": 6477,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hubschrauberwrack",
+     "lat": -27.1115,
+     "lon": -68.5395,
+     "z": 6778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal nach Nordwesten",
+     "von_z": 5562,
+     "bis_z": 5788,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Schutt und Moräne",
+     "von_z": 5788,
+     "bis_z": 6315,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Sattel zur Lagune",
+     "von_z": 6315,
+     "bis_z": 6477,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Steiler Schutthang",
+     "von_z": 6477,
+     "bis_z": 6778,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 6778,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Ruta Argentina",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/ojos-del-salado/ Ruta Argentina",
+    "Ojos del Salado Rebitsch 1956 northeast slope Argentina",
+    "Ojos del Salado normal Argentinian route Cazadero"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://americanalpineclub.org/publications/aaj/ojos-del-salado/",
+    "https://summitpost.org/mike-dorse-direct-argentina/164614"
+   ],
+   "offen": "2. Februar 1956. Rebitsch erreichte das Zeichen der Polen und ging in eine Scharte zum Nachbarturm. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_VARSOVIANA",
+   "name": "Ruta Varsoviana, Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "P. Kłosowicz",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Arenal",
+     "lat": -27.14,
+     "lon": -68.497,
+     "z": 5562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "C1 am großen Nevé der Ostseite",
+     "lat": -27.119,
+     "lon": -68.519,
+     "z": 5979,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dunkler Südrücken",
+     "lat": -27.115,
+     "lon": -68.524,
+     "z": 6359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand unter der Pyramide",
+     "lat": -27.1112,
+     "lon": -68.53,
+     "z": 6372,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in die Ruta Argentina",
+     "lat": -27.1105,
+     "lon": -68.537,
+     "z": 6734,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Umgehung nach Osten",
+     "von_z": 5562,
+     "bis_z": 5979,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-varsoviana-argentina/567034"
+    },
+    {
+     "name": "Unterer Rücken",
+     "von_z": 5979,
+     "bis_z": 6359,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-varsoviana-argentina/567034"
+    },
+    {
+     "name": "Südrücken",
+     "von_z": 6359,
+     "bis_z": 6372,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-varsoviana-argentina/567034"
+    },
+    {
+     "name": "Um den Krater",
+     "von_z": 6372,
+     "bis_z": 6734,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-varsoviana-argentina/567034"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 6734,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/ruta-varsoviana-argentina/567034"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/ruta-varsoviana-argentina/567034 Ruta Varsoviana",
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Ruta Varsoviana",
+    "Ojos del Salado Ruta Varsoviana 2009 southeast ridge"
+   ],
+   "quellen": [
+    "https://summitpost.org/ruta-varsoviana-argentina/567034",
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+   ],
+   "offen": "12. April 2009. Der Begeher schreibt selbst, dass frühere Begehungen möglich sind. Punkte geschätzt.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_MIKE_DORSE_DIRECT",
+   "name": "Mike Dorse Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Mike Dorse",
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, bis 55 Grad",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Arenal",
+     "lat": -27.14,
+     "lon": -68.497,
+     "z": 5562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Lagerplatz am Gletscher",
+     "lat": -27.129,
+     "lon": -68.523,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des steilen Gletschers",
+     "lat": -27.1215,
+     "lon": -68.532,
+     "z": 6356,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacheres Stück über dem Gletscher",
+     "lat": -27.1155,
+     "lon": -68.5375,
+     "z": 6537,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelrücken",
+     "lat": -27.1118,
+     "lon": -68.54,
+     "z": 6766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Haupttal",
+     "von_z": 5562,
+     "bis_z": 5850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mike-dorse-direct-argentina/164614"
+    },
+    {
+     "name": "Geröll zum Gletscher",
+     "von_z": 5850,
+     "bis_z": 6356,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mike-dorse-direct-argentina/164614"
+    },
+    {
+     "name": "Gletscher bis 55 Grad",
+     "von_z": 6356,
+     "bis_z": 6537,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mike-dorse-direct-argentina/164614"
+    },
+    {
+     "name": "Oberer Hang",
+     "von_z": 6537,
+     "bis_z": 6766,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mike-dorse-direct-argentina/164614"
+    },
+    {
+     "name": "Brüchiger Fels",
+     "von_z": 6766,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mike-dorse-direct-argentina/164614"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Seite geöffnet https://summitpost.org/mike-dorse-direct-argentina/164614 Mike Dorse Direct",
+    "Seite geöffnet https://summitpost.org/ruta-varsoviana-argentina/567034 Mike Dorse Direct",
+    "Ojos del Salado Mike Dorse direct first ascent year",
+    "Ojos del Salado cara oeste Mike Dorse direct route new Argentina",
+    "Ojos del Salado climbers log Mike Dorse"
+   ],
+   "quellen": [
+    "https://summitpost.org/mike-dorse-direct-argentina/164614",
+    "https://summitpost.org/ruta-varsoviana-argentina/567034",
+    "https://summitpost.org/ojos-del-salado/climbers-log/150299"
+   ],
+   "offen": "Jahr nicht gefunden. Der Name Mike Dorse stammt aus Fiambalá, ob er der Erstbegeher ist, ist nicht belegt. Gletscher laut Corax bis 55 Grad, letzte 80 bis 100 m brüchiger Fels. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_RUTA_BRASILENA",
+   "name": "Brasilianische Route (Angabe 1998)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1998,
+   "erstbegeher": "brasilianische Mannschaft",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Tejos",
+     "lat": -27.0825,
+     "lon": -68.5458,
+     "z": 5825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke unten",
+     "lat": -27.096,
+     "lon": -68.541,
+     "z": 6099,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke oben",
+     "lat": -27.104,
+     "lon": -68.54,
+     "z": 6557,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 5250,
+     "bis_z": 5825,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199826602/South-America-Argentina-Northern-Andes-Cerro-Ojos-del-Salado-Possible-New-Route-and-Other-Activity"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 5825,
+     "bis_z": 6099,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199826602/South-America-Argentina-Northern-Andes-Cerro-Ojos-del-Salado-Possible-New-Route-and-Other-Activity"
+    },
+    {
+     "name": "Oberer Hang",
+     "von_z": 6099,
+     "bis_z": 6557,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199826602/South-America-Argentina-Northern-Andes-Cerro-Ojos-del-Salado-Possible-New-Route-and-Other-Activity"
+    },
+    {
+     "name": "Ostturm",
+     "von_z": 6557,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199826602/South-America-Argentina-Northern-Andes-Cerro-Ojos-del-Salado-Possible-New-Route-and-Other-Activity"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Ojos del Salado 1998 Brazilian expedition new route north face",
+    "Ojos del Salado Brazilian route claim AAJ",
+    "Ojos del Salado possible new route Scanu 1998",
+    "Ojos del Salado rota brasileira 1998",
+    "Ojos del Salado Brazilian route Brazilians summit"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199826602/South-America-Argentina-Northern-Andes-Cerro-Ojos-del-Salado-Possible-New-Route-and-Other-Activity"
+   ],
+   "offen": "Die AAJ meldet nur, dass eine brasilianische Mannschaft eine neue Route beansprucht (Ausgabe 1998). Namen, Seite und Verlauf fehlen. Die Linie ist vollständig geschätzt, auch das Jahr ist nur das der Meldung.",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Ruta Argentina",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": "",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager El Arenal",
+     "lat": -27.14,
+     "lon": -68.497,
+     "z": 5562,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "C1 am Nevero Südost",
+     "lat": -27.129,
+     "lon": -68.52,
+     "z": 5788,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen zwei Kegeln",
+     "lat": -27.1215,
+     "lon": -68.5285,
+     "z": 6315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gefrorene Lagune",
+     "lat": -27.118,
+     "lon": -68.532,
+     "z": 6477,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hubschrauberwrack",
+     "lat": -27.1115,
+     "lon": -68.5395,
+     "z": 6778,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Este",
+     "lat": -27.10972,
+     "lon": -68.54139,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal nach Nordwesten",
+     "von_z": 5562,
+     "bis_z": 5788,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Schutt und Moräne",
+     "von_z": 5788,
+     "bis_z": 6315,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Sattel zur Lagune",
+     "von_z": 6315,
+     "bis_z": 6477,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Steiler Schutthang",
+     "von_z": 6477,
+     "bis_z": 6778,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 6778,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Ojos del Salado easiest route Argentine side no climbing gear",
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf leichtester Weg",
+    "Seite geöffnet https://summitpost.org/mike-dorse-direct-argentina/164614 leichtester Weg",
+    "Ojos del Salado ruta mas facil lado argentino"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://summitpost.org/mike-dorse-direct-argentina/164614"
+   ],
+   "offen": "Gleiche Linie wie die Ruta Argentina. Punkte geschätzt.",
+   "gleich_wie": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_ARGENTINA"
+  },
+  {
+   "id": "MM_NEU_OBJ_ANDES_CENTRAL_VOLCANIC_ZONE_OJOS_DEL_SALADO_ABSTIEG",
+   "name": "Abstieg über den Normalweg Nord",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Refugio Universidad de Atacama",
+     "lat": -27.0597,
+     "lon": -68.5475,
+     "z": 5250,
+     "genau": "belegt"
+    },
+    {
+     "name": "Refugio Tejos",
+     "lat": -27.0825,
+     "lon": -68.5458,
+     "z": 5825,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand am Nevero Norte",
+     "lat": -27.096,
+     "lon": -68.5427,
+     "z": 6102,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Krater",
+     "lat": -27.1045,
+     "lon": -68.5418,
+     "z": 6584,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brecha zwischen den Gipfeltürmen",
+     "lat": -27.1095,
+     "lon": -68.5416,
+     "z": 6870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Torreón Oeste",
+     "lat": -27.10972,
+     "lon": -68.54194,
+     "z": 6893,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrspur und Pfad nach Tejos",
+     "von_z": 5250,
+     "bis_z": 5825,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Geröll zur Nordwand",
+     "von_z": 5825,
+     "bis_z": 6102,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Nordwand neben dem Nevero Norte",
+     "von_z": 6102,
+     "bis_z": 6584,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Krater zur Brecha",
+     "von_z": 6584,
+     "bis_z": 6870,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    },
+    {
+     "name": "Kletterstelle II und III zum Westturm",
+     "von_z": 6870,
+     "bis_z": 6893,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Ojos del Salado descent route Tejos",
+    "Seite geöffnet https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf Abstieg",
+    "Seite geöffnet https://summitpost.org/ruta-varsoviana-argentina/567034 Abstieg",
+    "Ojos del Salado descenso ruta normal Tejos"
+   ],
+   "quellen": [
+    "https://old.culturademontania.org.ar/Libros/+6500%20Una%20forma%20de%20dimensionar%20los%20Andes%20-%20Ojos%20del%20Salado.pdf",
+    "https://summitpost.org/ruta-varsoviana-argentina/567034"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg Nord. Punkte geschätzt.",
+   "gleich_wie": "ROUTE_OJOS_DEL_SALADO_NORMAL_ROUTE_REFUGIO_TEJOS"
+  }
+ ]
+}
