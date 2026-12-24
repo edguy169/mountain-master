@@ -83,7 +83,8 @@ def bild(d,K,A,xa,yb,h,w,res):
     from rasterio.transform import from_origin
     rb=K.get('bild_res',res);fb=(int(h*res//rb),int(w*res//rb));info={}
     if K.get('bild_tage'):import bilder_wahl;return bilder_wahl.tage(K,A,xa,yb,h*res,w*res)
-    if K.get('bild_aufnahmen'):
+    if K.get('bild_klar'):import bilder_wahl;b,info=bilder_wahl.klar(K,A,xa,yb,h,w,res)
+    elif K.get('bild_aufnahmen'):
         import bilder_wahl;b=bilder_wahl.aufnahmen(K['bild_aufnahmen'],ecken(K,xa,yb-h*res,xa+w*res,yb),K['epsg'],from_origin(xa,yb,rb,rb),fb);info=dict(aufnahmen=K['bild_aufnahmen'],datum=', '.join(sorted(i.split('_')[2] for i in K['bild_aufnahmen'])))
     else:
         b=np.zeros(fb+(3,),'f4');sperre=set();alt=d.requests.post;auf=[];n=int(K.get('bild_teile') or max(1,math.ceil(fb[0]*fb[1]/7e6)))
