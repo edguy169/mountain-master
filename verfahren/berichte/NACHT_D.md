@@ -10,6 +10,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 | 253.1 | massiv_202_northern_patagonian_icefield_monte_san_valentin | 58528 | 8, dazu 2 | 15.6 | ja, ja, 36 von 36 | 0 | Schneegrenze 1200 m (USGS 1050 bis 1350), Baumgrenze 1000 m geschätzt, Gestein Granit angenommen. Nordsporn vom Nordwestgrat an den Nordostgrat verlegt (AAJ 2024, östlichster Arm des Grosse-Gletschers, Grenze zum Exploradores). Start der Südrouten vom Kamm am Cerro Fiero aufs Eisfeld gelegt. Verlauf von Südseite 1969, Südostgrat 1992 und Chilenen 1981 geschätzt, steht in offen_punkte. |
 | 211.1 | massiv_172_cordillera_darwin_monte_sarmiento | 31992 | 9, dazu 2 | 8.8 | ja, ja, 36 von 36 | 0 | Strand im Norden ans Westufer am Magdalena Kanal gelegt, Ufer im Südwesten an die Mündung des Lovisato in den Seno Negri (Bericht 1995), Caleta Escandallo an den Seno Martínez im Osten (Landkarte). Gestein Schiefer angenommen, Baumgrenze 500 m, Schneegrenze 750 m. Westgipfel als Nebengipfel auf 2145 m gehoben. Grenze 172 statt 113 km², weil die drei Ufer dazugehören. |
 | 232.1 | massiv_187_southern_patagonian_icefield_cerro_murallon | 85841 | 18, dazu 2 | 24 | ja, ja, 36 von 36 | 0 (2 PRÜFEN am Murallón angesehen: Lost World liegt am Pfeiler der Nordwestecke, Südwestseite beginnt im Südwesten und geht über den Westgipfel) | Hauptgipfel Murallón am höchsten Punkt des Höhenmodells (Ost), nicht an der Lage der Liste. Wände des Murallón mit formen auf 78 Grad gestellt. Grenze von Hand, 577 km², im Osten rund 2 km über den Kasten. Schneegrenze 1200, Baumgrenze 700, Granit. Linien nach den Punkten der Recherche, nicht mit rechnen gelegt |
+| 247.1 | massiv_199_fenriskjeften | 18553 | 21, dazu 8 | 6 | ja, ja, 36 von 36 | 0, 1 PRÜFEN nicht weiter angesehen | Türme fehlen in REMA und Copernicus (höchster gemessener Punkt 2448 m), fünf Türme mit geschätztem Querschnitt geformt (tuerme mit profil). Gipfel an den Lagen der Recherche, nicht der Kartenliste. Fenriskjeften steht als Gipfel am Fenris mit 2480 m. Grenze als Ring, 147 statt 206 km². Granit, mittelfest. Linien vom Programm gelegt |
 <!--KARTEN-->
 
 ## Alte Karten berichtigt
@@ -24,6 +25,7 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 - 234.1. Seen und Fjorde waren in der Karte grüne Flächen, weil Ufer aus vielen Stücken falsch gefüllt wurden. Behoben für alle (`wasser.py`), Karte danach neu gebaut.
 - 211.1. Zwischenpunkte am Seeufer führen zu Stichen oder zu einer Linie über den See, die Routensuche behandelt Seefelder offenbar als begehbar (Schritt routen). Vorschlag: Wasserfelder für Routen sperren.
 - 232.1. wandform (formen.py Zeile 35) rechnet immer über das ganze Raster und braucht bei 7754 x 7210 Zellen über 5,9 GB, der Schritt bricht mit Fehler -9 ab. Vorschlag: mit nur nur den Ausschnitt um die Kreise rechnen. Umgangen mit formen und linie. Außerdem: nach gelöschtem z.npy startet karte.py ohne ab laden bei gefahren und bricht ab
+- 247.1. wegpunkte.py Zeile 178 bricht ab, wenn eine Route keine Wegpunkte hat (ohne_linie, hier Stetind Westwand). Vorschlag: solche Routen in rechnen überspringen. Umgangen mit /home/claude/nacht/247.1/werk/rechnen.py, das Programm ist unverändert. Die Nordwestwand-Route der Ulvetanna beginnt mitten in der Wand, weil der Wandfuß der Recherche (1800 m) tiefer liegt als das Eis davor
 <!--PROGRAMM-->
 
 ## Fragen mit Vorschlag
@@ -32,4 +34,5 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 - **253.1.** Das Stück hat 232 km² statt 113 km² laut Liste, weil die Routen weit draußen beginnen. Vorschlag: so lassen.
 - **211.1.** Die Route von 1993 quert am Westende des Sees im Osten ein kurzes Stück Wasser (etwa 150 m). Vorschlag: in zwischenpunkte den Punkt Westende des Sees weiter nach Westen rücken und ab routen neu bauen.
 - **232.1.** Soll der Felsstock östlich des Murallón dabeibleiben (Vorschlag ja, sonst läuft die Grenze am Wandfuß der Ostwand über einen Sattel)?
+- **247.1.** OpenStreetMap nennt den Kinntanna der Recherche Stetind und den Holstind der Recherche Kintanna, Ulvetanna liegt dort 450 m östlicher. Vorschlag: einmal nachschlagen lassen, bis dahin gilt die Recherche. Soll die Karte für die Liste (206 km²) größer werden? Vorschlag nein, rundherum ist nur flaches Eis
 <!--FRAGEN-->
