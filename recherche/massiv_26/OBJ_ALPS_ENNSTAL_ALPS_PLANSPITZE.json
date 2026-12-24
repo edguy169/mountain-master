@@ -1,0 +1,1451 @@
+{
+ "ziel": "OBJ_ALPS_ENNSTAL_ALPS_PLANSPITZE",
+ "name": "Planspitze",
+ "hoehe": 2117,
+ "lat": 47.57333,
+ "lon": 14.64,
+ "gestein": [
+  {
+   "was": "Berg",
+   "gestein": "Dachsteinkalk",
+   "fest": null,
+   "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+  },
+  {
+   "was": "Nordwand",
+   "gestein": "Kalk, nicht überall fest",
+   "fest": "brüchig",
+   "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-planspitze-nordwand/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Planspitze",
+   "lat": 47.57333,
+   "lon": 14.64,
+   "z": 2117,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+  },
+  {
+   "art": "huette",
+   "name": "Heßhütte",
+   "lat": 47.558,
+   "lon": 14.648,
+   "z": 1699,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettersteig/josefinensteig-hochtor/"
+  },
+  {
+   "art": "huette",
+   "name": "Haindlkarhütte",
+   "lat": 47.5775,
+   "lon": 14.6227,
+   "z": 1121,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+  }
+ ],
+ "bemerkung_orte": "Zwischenpunkte geschätzt. Das Höhenmodell liest den Gipfel über 100 m zu niedrig.",
+ "bemerkung_fehlend": "Mailenstein und Großvoda Express in der Nordost- und Nordwestwand, Wessely-Keidel-Kamine und weitere neue Routen sind nicht aufgenommen.",
+ "routen": [
+  {
+   "id": "ROUTE_PLANSPITZE_SOUTH_SOUTHWEST_FLANK_FROM_HESSHUETTE_NORMAL_ROUTE",
+   "name": "Normalweg über die Südwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "erstbegeher": "Heinrich Heß, A. Heinzel und E. Gerstenberg (August 1877)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Heßhütte",
+     "lat": 47.558,
+     "lon": 14.648,
+     "z": 1699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seescharte",
+     "lat": 47.5705,
+     "lon": 14.6385,
+     "z": 1991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 47.572,
+     "lon": 14.6392,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Seescharte",
+     "von_z": 1699,
+     "bis_z": 1991,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 1991,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 2060,
+     "bis_z": 2117,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)",
+    "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+   ],
+   "offen": "Erste touristische Besteigung, vorher unbekannte Jäger. Punkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PLANSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von der Heßhütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "erstbegeher": "Heinrich Heß, A. Heinzel und E. Gerstenberg",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Heßhütte",
+     "lat": 47.558,
+     "lon": 14.648,
+     "z": 1699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seescharte",
+     "lat": 47.5705,
+     "lon": 14.6385,
+     "z": 1991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 47.572,
+     "lon": 14.6392,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Seescharte",
+     "von_z": 1699,
+     "bis_z": 1991,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 1991,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 2060,
+     "bis_z": 2117,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)",
+    "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PLANSPITZE_ABSTIEG",
+   "name": "Üblicher Abstieg über den Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Heßhütte",
+     "lat": 47.558,
+     "lon": 14.648,
+     "z": 1699,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seescharte",
+     "lat": 47.5705,
+     "lon": 14.6385,
+     "z": 1991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestflanke",
+     "lat": 47.572,
+     "lon": 14.6392,
+     "z": 2060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Seescharte",
+     "von_z": 1699,
+     "bis_z": 1991,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    },
+    {
+     "name": "Unterer Hang",
+     "von_z": 1991,
+     "bis_z": 2060,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 2060,
+     "bis_z": 2117,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/",
+    "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_PLANSPITZE_LEICHTESTER_WEG"
+  },
+  {
+   "id": "ROUTE_PLANSPITZE_PETERNPFAD",
+   "name": "Peternpfad",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1877,
+   "erstbegeher": "Andreas Rodlauer und Heinrich Heß",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Haindlkarhütte",
+     "lat": 47.5775,
+     "lon": 14.6227,
+     "z": 1121,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang zur Schlucht",
+     "lat": 47.5685,
+     "lon": 14.63,
+     "z": 1623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ennstaler Schritt",
+     "lat": 47.5672,
+     "lon": 14.634,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Peternscharte",
+     "lat": 47.5662,
+     "lon": 14.6355,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Seescharte",
+     "lat": 47.5705,
+     "lon": 14.6385,
+     "z": 1991,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1121,
+     "bis_z": 1623,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    },
+    {
+     "name": "Schlucht und Platten",
+     "von_z": 1623,
+     "bis_z": 1950,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    },
+    {
+     "name": "Stufen zur Scharte",
+     "von_z": 1950,
+     "bis_z": 2040,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    },
+    {
+     "name": "Querung in die Seescharte",
+     "von_z": 2040,
+     "bis_z": 1991,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 1991,
+     "bis_z": 2117,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/peternpfad-gesaeuse/",
+    "https://www.monsieurpeter.at/article/grand-tour-im-gesaeuse-planspitze-2117-m-ueber-den-wasserfallweg/19723/"
+   ],
+   "offen": "Jäger gingen ihn schon um 1860. Als Tag auch 5. Juli 1877 genannt. Vor der Seescharte geht es runter",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PLANSPITZE_INTHALER_CHIMNEY",
+   "name": "Inthaler-Kamin",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1885,
+   "erstbegeher": "Daniel Innthaler mit Eduard Suchanek (Juli 1885)",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "III+",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg östliche Nordwand",
+     "lat": 47.5752,
+     "lon": 14.6425,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Im Kamin",
+     "lat": 47.5742,
+     "lon": 14.6415,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand zum Kamin",
+     "von_z": 1650,
+     "bis_z": 1900,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 1900,
+     "bis_z": 2117,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Planspitze_(Ges%C3%A4use)",
+    "http://schall-verlag.at/images/stories/inhaltsangabe/elesenesges-biografien.pdf"
+   ],
+   "offen": "Lage in der Wand und Höhen geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PLANSPITZE_NORTH_FACE_PICHL_ROUTE",
+   "name": "Nordwand, Pichlweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1900,
+   "erstbegeher": "Eduard Pichl und Fritz Panzer (10. Juni 1900)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III-",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg beim Glatten Riss",
+     "lat": 47.5766,
+     "lon": 14.6392,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Querung",
+     "lat": 47.5754,
+     "lon": 14.6405,
+     "z": 1840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pichlbänder",
+     "lat": 47.5744,
+     "lon": 14.6402,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1600,
+     "bis_z": 1840,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-planspitze-nordwand/"
+    },
+    {
+     "name": "Querung",
+     "von_z": 1840,
+     "bis_z": 2000,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-planspitze-nordwand/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2000,
+     "bis_z": 2117,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/pichlweg-planspitze-nordwand/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/pichlweg-planspitze-nordwand/",
+    "https://www.thecrag.com/de/klettern/austria/planspitze/route/3886340925",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=3574"
+   ],
+   "offen": "Fels nicht überall fest. Zwischenpunkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PLANSPITZE_WESTERN_NORTH_PILLAR_INTEGRAL",
+   "name": "Nordpfeiler (Deyepfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1918,
+   "erstbegeher": "Adolf Deye, Willi Ludwig und Hans Feichtner (18. August 1918)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV+",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 47.5762,
+     "lon": 14.638,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 47.5745,
+     "lon": 14.6392,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1650,
+     "bis_z": 1950,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=5338"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 1950,
+     "bis_z": 2117,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=5338"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=5338",
+    "http://schall-verlag.at/images/stories/inhaltsangabe/elesenesges-biografien.pdf"
+   ],
+   "offen": "Ob mit dem ganzen Pfeiler genau diese Linie gemeint ist, ist unklar. Eine Liste nennt 1919",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PLANSPITZE_NORTHWEST_RIDGE_PILLAR_INTEGRAL",
+   "name": "Gesamter Nordwestgratpfeiler",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Walter Almberger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI-/A2",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Gratpfeilers",
+     "lat": 47.5758,
+     "lon": 14.636,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgratturm",
+     "lat": 47.5748,
+     "lon": 14.6375,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gratpfeiler",
+     "lat": 47.574,
+     "lon": 14.6388,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1500,
+     "bis_z": 1800,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=11150"
+    },
+    {
+     "name": "Mittlerer Pfeiler",
+     "von_z": 1800,
+     "bis_z": 2000,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=11150"
+    },
+    {
+     "name": "Gratausstieg",
+     "von_z": 2000,
+     "bis_z": 2117,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=11150"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=11150",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=37744"
+   ],
+   "offen": "Teile schon früher geklettert, so von Forstenlechner und Willenpart 1952. Mitgänger 1979 nicht genannt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PLANSPITZE_KONKURS",
+   "name": "Konkurs",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Erstbegeher nicht gefunden",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VII-",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Höhle am Einstieg",
+     "lat": 47.575,
+     "lon": 14.6348,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Platten",
+     "lat": 47.5744,
+     "lon": 14.6362,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Platten",
+     "lat": 47.5739,
+     "lon": 14.6378,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Platten",
+     "von_z": 1500,
+     "bis_z": 1700,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/konkurs-planspitze/"
+    },
+    {
+     "name": "Querungen",
+     "von_z": 1700,
+     "bis_z": 1900,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/konkurs-planspitze/"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "von_z": 1900,
+     "bis_z": 2117,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/konkurs-planspitze/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/konkurs-planspitze/",
+    "https://climbing.place/climbing/detail/planspitze/konkurs-planspitze-114078"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Punkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PLANSPITZE_NORDWESTWAND_JILEK_MENZINGER",
+   "name": "Nordwestwand, Jilek-Menzinger",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1923,
+   "erstbegeher": "K. Jilek und H. Menzinger (26. August 1923)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "IV+",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stahlseilstück über dem Höllersteig",
+     "lat": 47.5752,
+     "lon": 14.634,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nischenhöhle",
+     "lat": 47.5749,
+     "lon": 14.6348,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 47.574,
+     "lon": 14.6368,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Wand",
+     "lat": 47.5732,
+     "lon": 14.6385,
+     "z": 2045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurzes Stück zur Höhle",
+     "von_z": 1500,
+     "bis_z": 1540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/18164"
+    },
+    {
+     "name": "Verschneidungen",
+     "von_z": 1540,
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/18164"
+    },
+    {
+     "name": "Risse",
+     "von_z": 1800,
+     "bis_z": 2045,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/18164"
+    },
+    {
+     "name": "Weg zum Gipfel",
+     "von_z": 2045,
+     "bis_z": 2117,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/k/18164"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergwelten.com/t/k/18164",
+    "https://www.thecrag.com/de/klettern/austria/planspitze/route/6256838250",
+    "https://www.gbl-outdoor.com/tour/planspitze-nw-gesaeuse-klettern-1676"
+   ],
+   "offen": "Zwischenpunkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PLANSPITZE_OPTIMA",
+   "name": "Optima",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "K. Hoi und H. Stelzig (2. Juni 1990)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Optima",
+     "lat": 47.5746,
+     "lon": 14.6346,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe",
+     "lat": 47.574,
+     "lon": 14.636,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Optima",
+     "lat": 47.5732,
+     "lon": 14.638,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Platten",
+     "von_z": 1600,
+     "bis_z": 1780,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/planspitze/route/6256838022"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 1780,
+     "bis_z": 2000,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/planspitze/route/6256838022"
+    },
+    {
+     "name": "Weg zum Gipfel",
+     "von_z": 2000,
+     "bis_z": 2117,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/planspitze/route/6256838022"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/planspitze/route/6256838022"
+   ],
+   "offen": "Nur eine Quelle. Punkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PLANSPITZE_PLATTENSPRINT",
+   "name": "Plattensprint",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": "K. Hoi und H. Stelzig",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, VI obligatorisch",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstiegsnische",
+     "lat": 47.575,
+     "lon": 14.6345,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Plattenwand",
+     "lat": 47.5743,
+     "lon": 14.6366,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserrillenplatten",
+     "lat": 47.5737,
+     "lon": 14.638,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Planspitze",
+     "lat": 47.57333,
+     "lon": 14.64,
+     "z": 2117,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Klassischer Vorbau",
+     "von_z": 1500,
+     "bis_z": 1800,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattensprint-planspitze/"
+    },
+    {
+     "name": "Verschneidung und Wulst",
+     "von_z": 1800,
+     "bis_z": 1950,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattensprint-planspitze/"
+    },
+    {
+     "name": "Plattenausstieg",
+     "von_z": 1950,
+     "bis_z": 2117,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/plattensprint-planspitze/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/klettern/plattensprint-planspitze/",
+    "https://www.gbl-outdoor.com/tour/plattensprint-planspitze-nordwestwand-gesaeuse-klettern-2082"
+   ],
+   "offen": "Zwischenpunkte geschätzt",
+   "gesucht": [
+    "Planspitze Nordwand Pichlroute 1900 Peternpfad Erstbegehung Inthalerkamin Nordwestgrat Konkurs Gesäuse",
+    "Planspitze Nordwand Erstbegehung Pichl Panzer 1900 Inthaler Kamin Nordwestpfeiler Erstbegeher Jahr",
+    "Planspitze Erstbesteigung Peternpfad 1877 Peter Peternpfad Normalweg Heßhütte Planspitze Koordinaten",
+    "Planspitze Nordwestgratpfeiler Nordpfeiler Deyepfeiler integral Erstbegehung Gesäuse",
+    "\"Konkurs\" Planspitze Nordwestwand Erstbegeher Kletterroute 7- Gesäuse Höllersteig",
+    "Planspitze Nordwestgrat Pfeiler Erstbegehung 1900er Konkurs Erstbegeher Jahr Xeis Nordwestwand Jilek Menzinger Deyepfeiler",
+    "Planspitze Koordinaten 2117 m Nordwestgratpfeiler Zimmermann 1926 Erstbegehung Lindner Konkurs Planspitze Erstbegeher Jahr Schinko",
+    "Forstenlechner Willenpart 1952 Planspitze Nordwestgratpfeiler Schwierigkeit Zimmermann 1926 Deyepfeiler Gesäuse Kletterei"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
