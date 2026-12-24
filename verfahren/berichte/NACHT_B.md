@@ -10,6 +10,10 @@ Chat Südpol und Abenteuerkarten. Alle Karten nur mit `verfahren/programm/` geba
 
 Bisher nichts.
 
+## Alte Karten (Südpol und Abenteuer)
+
+Alle 21 Karten nachgesehen. Keine Höhenkachel fehlt auf Land, Lücken gibt es nur über dem Meer. In der Tabelle in `BP.md` steht zu diesen Karten kein Fund, die Wegpunkte wurden schon beim Bau geprüft. Es ist nichts zu berichtigen.
+
 ## Funde im Programm
 
 Bisher nichts.
