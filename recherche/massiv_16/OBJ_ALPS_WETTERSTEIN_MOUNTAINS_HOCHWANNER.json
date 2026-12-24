@@ -1,0 +1,1799 @@
+{
+ "ziel": "OBJ_ALPS_WETTERSTEIN_MOUNTAINS_HOCHWANNER",
+ "name": "Hochwanner",
+ "hoehe": 2744,
+ "lat": 47.39594,
+ "lon": 11.05552,
+ "gestein": [
+  {
+   "was": "Berg (Gesteinsart nach allgemeinem Wissen, Brüchigkeit nach der Quelle)",
+   "gestein": "Wettersteinkalk",
+   "fest": "brüchig",
+   "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Hochwanner",
+   "lat": 47.39594,
+   "lon": 11.05552,
+   "z": 2744,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Hochwanner"
+  },
+  {
+   "art": "scharte",
+   "name": "Mitterjöchl",
+   "lat": 47.39038,
+   "lon": 11.04959,
+   "z": 2180,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Sattel zwischen Hochwanner und Predigtstein",
+   "lat": 47.39074,
+   "lon": 11.052,
+   "z": 2234,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Alte Rotmoosalm",
+   "lat": 47.38428,
+   "lon": 11.05261,
+   "z": 1904,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+  }
+ ],
+ "bemerkung_orte": "Gipfellage aus der Massivliste. Alle Wandpunkte geschätzt.",
+ "bemerkung_fehlend": "Frenademetz-Führe (1935) fehlt, weil unklar ist, in welcher Wand sie liegt. Im Fall fehlt, weil die Quelle ein offensichtlich falsches Jahr nennt. Keine Route über den Teufelsgrat, er führt auf den Nachbargipfel.",
+ "routen": [
+  {
+   "id": "ROUTE_HOCHWANNER_SOUTH_ROUTE_VIA_MITTERJOECHL_NORMAL_ROUTE",
+   "name": "Südanstieg über das Mitterjöchl",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1870,
+   "erstbegeher": "Hermann von Barth (summitpost)",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Stellen I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Salzbach im Gaistal",
+     "lat": 47.36333,
+     "lon": 11.07956,
+     "z": 1240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Rotmoosalm",
+     "lat": 47.38428,
+     "lon": 11.05261,
+     "z": 1904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Predigtstein",
+     "lat": 47.39074,
+     "lon": 11.052,
+     "z": 2234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitterjöchl",
+     "lat": 47.39038,
+     "lon": 11.04959,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin am Westrücken",
+     "lat": 47.39346,
+     "lon": 11.0512,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Adlerweg und Ganghoferweg zur Rotmoosalm",
+     "von_z": 1240,
+     "bis_z": 1904,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Weg zum Sattel unter dem Predigtstein",
+     "von_z": 1904,
+     "bis_z": 2234,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Querung durchs Kotbachkar",
+     "von_z": 2234,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Pfadspuren am Rücken mit Felsriegel",
+     "von_z": 2180,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Kamin, Schutt und Gipfelgrat",
+     "von_z": 2450,
+     "bis_z": 2744,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf",
+    "https://de.wikipedia.org/wiki/Hochwanner",
+    "https://www.summitpost.org/view_object.php?object_id=577109"
+   ],
+   "offen": "Jahr nur aus summitpost. Zum Mitterjöchl geht es leicht runter. Heutiger Weg, die Linie von 1870 ist nicht belegt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_HOCHWANNER_NORTH_FACE",
+   "name": "Alte Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1904,
+   "erstbegeher": "L. Heis, L. Distel, A. Schulze und G. Schulze (theCrag)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4, 1600 m (theCrag)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Nordwand über dem Reintal",
+     "lat": 47.4042,
+     "lon": 11.0555,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Plattenzone",
+     "lat": 47.4021,
+     "lon": 11.0555,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des gemeinsamen Teils",
+     "lat": 47.4009,
+     "lon": 11.0555,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand",
+     "lat": 47.3988,
+     "lon": 11.0555,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnen unter dem Gipfel",
+     "lat": 47.3973,
+     "lon": 11.0555,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Aufschwung, 550 m bis 4-",
+     "von_z": 1350,
+     "bis_z": 1900,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Mittlerer Wandteil bis 4-",
+     "von_z": 1900,
+     "bis_z": 2300,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Gestufter Teil im zweiten Grad",
+     "von_z": 2300,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Schlusslänge 3 zum Gipfel",
+     "von_z": 2600,
+     "bis_z": 2744,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.summitpost.org/view_object.php?object_id=577109"
+   ],
+   "offen": "Höhen der Abschnitte geschätzt. Ein Jahrbuch nennt 1904 eine Alleinbegehung durch L. Heis",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_DIREKTE_NORDWAND",
+   "name": "Direkte Nordwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1923,
+   "erstbegeher": "L. Bauer und G. Gruber (theCrag)",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "6-, 2000 m, 18 Seillängen (theCrag)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Direkten",
+     "lat": 47.404,
+     "lon": 11.0555,
+     "z": 1380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trennpunkt von der Alten Nordwand",
+     "lat": 47.4009,
+     "lon": 11.0555,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Direkter Pfeiler in der Wand",
+     "lat": 47.3996,
+     "lon": 11.0548,
+     "z": 2150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwerste Längen",
+     "lat": 47.3986,
+     "lon": 11.0548,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsschrofen",
+     "lat": 47.3972,
+     "lon": 11.0551,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsamer Teil mit der Alten Nordwand",
+     "von_z": 1380,
+     "bis_z": 1900,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Längen bis 5 über dem Trennpunkt",
+     "von_z": 1900,
+     "bis_z": 2150,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Längen 5+ bis 6-",
+     "von_z": 2150,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Längen 3- bis 5-",
+     "von_z": 2350,
+     "bis_z": 2580,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Lange Schrofen zum Gipfel",
+     "von_z": 2580,
+     "bis_z": 2744,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.summitpost.org/view_object.php?object_id=577109"
+   ],
+   "offen": "Lage an der Wand geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_NORDWESTGRAT",
+   "name": "Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1913,
+   "erstbegeher": "Paul Preuß und T. Wetlesen (theCrag)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4-",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordwestgrats",
+     "lat": 47.39732,
+     "lon": 11.04756,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Gratturm im Nordwesten",
+     "lat": 47.3968,
+     "lon": 11.049,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter West",
+     "lat": 47.396,
+     "lon": 11.0515,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Gratteil",
+     "von_z": 2350,
+     "bis_z": 2470,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Gratturm und Scharten",
+     "von_z": 2470,
+     "bis_z": 2600,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "von_z": 2600,
+     "bis_z": 2744,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.summitpost.org/view_object.php?object_id=577109"
+   ],
+   "offen": "Verlauf nur aus dem Namen, Punkte und Abschnitte geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_NORDOSTGRAT",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1919,
+   "erstbegeher": "A. Sattler und L. Sattler (theCrag)",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "3+",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Scharte östlich des Gipfels",
+     "lat": 47.39608,
+     "lon": 11.0662,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratkopf im Nordosten",
+     "lat": 47.3966,
+     "lon": 11.061,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Aufschwung von Nordosten",
+     "lat": 47.39592,
+     "lon": 11.0578,
+     "z": 2670,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat von der Scharte",
+     "von_z": 2500,
+     "bis_z": 2630,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Zackiger Mittelteil",
+     "von_z": 2630,
+     "bis_z": 2670,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Gipfelgrat von Osten",
+     "von_z": 2670,
+     "bis_z": 2744,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+   ],
+   "offen": "Verlauf nur aus dem Namen, Punkte und Abschnitte geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOCHWANNER_SOUTH_FACE_SUEDRISS_1988",
+   "name": "Südriss",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Udo Knittel, I. Blessing und U. Scheide (theCrag, alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+, 350 m, 9 Seillängen",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südriss",
+     "lat": 47.3915,
+     "lon": 11.0535,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Südriss",
+     "lat": 47.393,
+     "lon": 11.0535,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Südriss",
+     "lat": 47.3938,
+     "lon": 11.0535,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risslängen 1 bis 3",
+     "von_z": 2200,
+     "bis_z": 2310,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Längen 4 bis 6, schwerste Stelle 6+",
+     "von_z": 2310,
+     "bis_z": 2430,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Längen 7 bis 9",
+     "von_z": 2430,
+     "bis_z": 2540,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15218"
+   ],
+   "offen": "Lage und Höhen geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_RTR",
+   "name": "RTR",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "R. Kunze, T. Vogg und R. Lahr (theCrag, bergsteigen.com nennt 1987 bis 1989)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+, 320 bis 360 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg RTR",
+     "lat": 47.3915,
+     "lon": 11.0515,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte RTR",
+     "lat": 47.393,
+     "lon": 11.0515,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg RTR",
+     "lat": 47.3938,
+     "lon": 11.0515,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Riss und Verschneidung, Längen 1 bis 3",
+     "von_z": 2200,
+     "bis_z": 2290,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rtr-hochwanner/"
+    },
+    {
+     "name": "Blockiger Überhang und Pfeiler, Längen 4 bis 7",
+     "von_z": 2290,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rtr-hochwanner/"
+    },
+    {
+     "name": "Ausgesetzter Riss und Kamin, Längen 8 bis 10",
+     "von_z": 2440,
+     "bis_z": 2540,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/rtr-hochwanner/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.bergsteigen.com/touren/klettern/rtr-hochwanner/"
+   ],
+   "offen": "Lage geschätzt, Einstieg auf etwa 2200 m belegt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_MUM_VERSCHNEIDUNG",
+   "name": "MUM-Verschneidung",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "M. Andris, U. Knittel und M. Trepte (theCrag, alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+, 350 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg MUM-Verschneidung",
+     "lat": 47.3915,
+     "lon": 11.0548,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte MUM-Verschneidung",
+     "lat": 47.393,
+     "lon": 11.0548,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg MUM-Verschneidung",
+     "lat": 47.3938,
+     "lon": 11.0548,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vorbau der Verschneidung",
+     "von_z": 2200,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Steile Verschneidung mit 6+",
+     "von_z": 2300,
+     "bis_z": 2460,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Ausstiegslängen der Verschneidung",
+     "von_z": 2460,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15218"
+   ],
+   "offen": "Lage und Höhen geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_WEG_IN_DIE_FREIHEIT",
+   "name": "Weg in die Freiheit",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1990,
+   "erstbegeher": "U. Knittel und W. Moosmann (theCrag, alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6, 380 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Weg in die Freiheit",
+     "lat": 47.3915,
+     "lon": 11.056,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Weg in die Freiheit",
+     "lat": 47.393,
+     "lon": 11.056,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Weg in die Freiheit",
+     "lat": 47.3938,
+     "lon": 11.056,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2200,
+     "bis_z": 2330,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Steile Wandzone",
+     "von_z": 2330,
+     "bis_z": 2470,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2470,
+     "bis_z": 2540,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15218"
+   ],
+   "offen": "Lage und Höhen geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_UDO_KLEIN_WEG",
+   "name": "Udo-Klein-Gedächtnis-Weg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1991,
+   "erstbegeher": "P. Dengg, U. Knittel und F. Lantenhammer (theCrag, alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6+, 350 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Udo-Klein-Gedächtnis-Weg",
+     "lat": 47.3915,
+     "lon": 11.0572,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Udo-Klein-Gedächtnis-Weg",
+     "lat": 47.393,
+     "lon": 11.0572,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Udo-Klein-Gedächtnis-Weg",
+     "lat": 47.3938,
+     "lon": 11.0572,
+     "z": 2540,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsrisse",
+     "von_z": 2200,
+     "bis_z": 2320,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Platten mit 6+",
+     "von_z": 2320,
+     "bis_z": 2450,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Abschlussverschneidung",
+     "von_z": 2450,
+     "bis_z": 2540,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15218"
+   ],
+   "offen": "Lage und Höhen geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_DIE_LETZTE_ROSE",
+   "name": "Die letzte Rose",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "A. Neuner (theCrag)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "8+ A1, 320 m",
+   "grad_uiaa": "VIII+ A1",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Die letzte Rose",
+     "lat": 47.3915,
+     "lon": 11.0585,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Die letzte Rose",
+     "lat": 47.393,
+     "lon": 11.0585,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Die letzte Rose",
+     "lat": 47.3938,
+     "lon": 11.0585,
+     "z": 2520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterbau mit 7er Längen",
+     "von_z": 2200,
+     "bis_z": 2290,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Dachzone 8+ mit A1",
+     "von_z": 2290,
+     "bis_z": 2420,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 5,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2420,
+     "bis_z": 2520,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+   ],
+   "offen": "Lage und Höhen geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_SUEDVERSCHNEIDUNG",
+   "name": "Südverschneidung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1946,
+   "erstbegeher": "H. Eberharter und Kuno Rainer (theCrag)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "5-",
+   "grad_uiaa": "V-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Südverschneidung",
+     "lat": 47.3921,
+     "lon": 11.06,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung Süd",
+     "lat": 47.3933,
+     "lon": 11.059,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Südgrat",
+     "lat": 47.3947,
+     "lon": 11.0575,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Verschneidungsteil",
+     "von_z": 2250,
+     "bis_z": 2430,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Steiler Verschneidungsteil",
+     "von_z": 2430,
+     "bis_z": 2620,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    },
+    {
+     "name": "Schrofen zum Gipfel",
+     "von_z": 2620,
+     "bis_z": 2744,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/austria/area/8132271873"
+   ],
+   "offen": "Verlauf nur aus dem Namen, Punkte geschätzt",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Süden über das Mitterjöchl",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1870,
+   "erstbegeher": "wie der Südanstieg",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "Stellen I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Salzbach im Gaistal",
+     "lat": 47.36333,
+     "lon": 11.07956,
+     "z": 1240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Rotmoosalm",
+     "lat": 47.38428,
+     "lon": 11.05261,
+     "z": 1904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Predigtstein",
+     "lat": 47.39074,
+     "lon": 11.052,
+     "z": 2234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitterjöchl",
+     "lat": 47.39038,
+     "lon": 11.04959,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin am Westrücken",
+     "lat": 47.39346,
+     "lon": 11.0512,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Adlerweg und Ganghoferweg zur Rotmoosalm",
+     "von_z": 1240,
+     "bis_z": 1904,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Weg zum Sattel unter dem Predigtstein",
+     "von_z": 1904,
+     "bis_z": 2234,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Querung durchs Kotbachkar",
+     "von_z": 2234,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Pfadspuren am Rücken mit Felsriegel",
+     "von_z": 2180,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Kamin, Schutt und Gipfelgrat",
+     "von_z": 2450,
+     "bis_z": 2744,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf",
+    "https://de.wikipedia.org/wiki/Hochwanner"
+   ],
+   "offen": "Gleiche Linie wie der Südanstieg. Zum Mitterjöchl geht es leicht runter",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_HOCHWANNER_SOUTH_ROUTE_VIA_MITTERJOECHL_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_HOCHWANNER_ABSTIEG",
+   "name": "Üblicher Abstieg wie Aufstieg ins Gaistal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "kein Erstbegeher",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Stellen I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz am Salzbach im Gaistal",
+     "lat": 47.36333,
+     "lon": 11.07956,
+     "z": 1240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte Rotmoosalm",
+     "lat": 47.38428,
+     "lon": 11.05261,
+     "z": 1904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Predigtstein",
+     "lat": 47.39074,
+     "lon": 11.052,
+     "z": 2234,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitterjöchl",
+     "lat": 47.39038,
+     "lon": 11.04959,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin am Westrücken",
+     "lat": 47.39346,
+     "lon": 11.0512,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochwanner",
+     "lat": 47.39594,
+     "lon": 11.05552,
+     "z": 2744,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Adlerweg und Ganghoferweg zur Rotmoosalm",
+     "von_z": 1240,
+     "bis_z": 1904,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Weg zum Sattel unter dem Predigtstein",
+     "von_z": 1904,
+     "bis_z": 2234,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Querung durchs Kotbachkar",
+     "von_z": 2234,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Pfadspuren am Rücken mit Felsriegel",
+     "von_z": 2180,
+     "bis_z": 2450,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    },
+    {
+     "name": "Kamin, Schutt und Gipfelgrat",
+     "von_z": 2450,
+     "bis_z": 2744,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/opyNDMBVhF3a2ybdV0QUvw/hochwanner.pdf",
+    "https://de.wikipedia.org/wiki/Hochwanner"
+   ],
+   "offen": "Von unten nach oben beschrieben. Zum Mitterjöchl geht es leicht runter",
+   "gesucht": [
+    "Hochwanner Nordwand Erstbegehung 1904 Heis, Südriss, Normalweg Mitterjöchl Erstbesteigung Hermann von Barth Steinernes Hüttl",
+    "Hochwanner Nordwand Direkte Nordwand Bauer Gruber 1923 Kletterbericht Verlauf Reintal",
+    "Hochwanner Nordwestgrat Preuß 1913 Nordostgrat Sattler Erstbegehung",
+    "Hochwanner Südwand Südriss MUM-Verschneidung Weg in die Freiheit Kletterroute Zustieg Kotbachkar",
+    "Frenademetz Führe Hochwanner 1935 Südverschneidung Eberharter Rainer 1946"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_HOCHWANNER_SOUTH_ROUTE_VIA_MITTERJOECHL_NORMAL_ROUTE"
+  }
+ ]
+}
