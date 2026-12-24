@@ -1,0 +1,1000 @@
+{
+ "ziel": "NEU_Donautal und Battert_Stuhlfels",
+ "name": "Stuhlfels",
+ "hoehe": 746,
+ "lat": 48.08973,
+ "lon": 9.03894,
+ "gestein": [
+  {
+   "was": "Felsturm über Hausen im Tal",
+   "gestein": "Kalk, stellenweise brüchig",
+   "fest": "mittel",
+   "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfelkreuz Stuhlfels",
+   "lat": 48.08973,
+   "lon": 9.03894,
+   "z": 746,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/111961176/normalweg",
+   "bemerkung": "Höhe aus dem Höhenmodell."
+  },
+  {
+   "art": "markant",
+   "name": "Ebinger Haus, Zustieg",
+   "lat": 48.0888,
+   "lon": 9.0388,
+   "z": 655,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/249499947",
+   "bemerkung": "Lage geschätzt."
+  }
+ ],
+ "bemerkung_orte": "Zustieg unter zehn Minuten von Hausen im Tal über das Ebinger Haus. Zeitweise Sperren zum Vogelschutz.",
+ "bemerkung_fehlend": "Erfasst sind 10 Routen. Nicht erfasst sind zum Beispiel Südostpfeiler (kein Grad belegt), Ostpfeiler, Via Andreas, Rainman und die Routen am Sektor Oswald.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "MM_NEU_STUHL_NORMALWEG",
+   "name": "Normalweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III+ (Längen 2, 3, 3, 3+)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normalweg",
+     "lat": 48.08938,
+     "lon": 9.03892,
+     "z": 695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Normalweg",
+     "lat": 48.08956,
+     "lon": 9.03893,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Normalweg",
+     "lat": 48.08973,
+     "lon": 9.03894,
+     "z": 746,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräger Riss nach rechts",
+     "von_z": 695,
+     "bis_z": 706,
+     "baustein": "Riss",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 5,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Zum Baumstand, dann nach rechts queren",
+     "von_z": 706,
+     "bis_z": 718,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Längste Länge durch den Felstunnel",
+     "von_z": 718,
+     "bis_z": 736,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Gipfelwand zum Kreuz",
+     "von_z": 736,
+     "bis_z": 746,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/111961176/normalweg",
+    "https://www.outdoor-magazin.com/klettern/perfekte-kalkfelsen-zum-klettern"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Vier Längen, 76 m laut Quelle. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Stuhlfels Normalweg III+ 4 Seillängen Hausen im Tal Erstbegehung",
+    "Seite geöffnet https://www.mountainproject.com/route/111961176/normalweg Normalweg"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STUHL_IRISWEG",
+   "name": "Irisweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4 (Mountain Project: V+)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Irisweg",
+     "lat": 48.0894,
+     "lon": 9.03872,
+     "z": 695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Irisweg",
+     "lat": 48.08951,
+     "lon": 9.03873,
+     "z": 715,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Irisweg",
+     "lat": 48.08962,
+     "lon": 9.03874,
+     "z": 735,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grüner Start",
+     "von_z": 695,
+     "bis_z": 711,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    },
+    {
+     "name": "Schöne, etwas brüchige Kletterei",
+     "von_z": 711,
+     "bis_z": 735,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.taeve-supertramp.de/klettern-donautal/",
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/249499947"
+   ],
+   "offen": "Grad je nach Quelle 4 oder V+. Jahr und Erstbegeher nicht belegt. Brüchig. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Stuhlfels Irisweg Südostpfeiler Neue Route Seillängen Beschreibung Erstbegeher",
+    "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Irisweg"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STUHL_GOTZMANNKANTE",
+   "name": "Gotzmannkante (direkter Einstieg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gotzmannkante (direkter Einstieg)",
+     "lat": 48.08941,
+     "lon": 9.03908,
+     "z": 697,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Gotzmannkante (direkter Einstieg)",
+     "lat": 48.08949,
+     "lon": 9.03907,
+     "z": 713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gotzmannkante (direkter Einstieg)",
+     "lat": 48.08958,
+     "lon": 9.03906,
+     "z": 730,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgesetzte Kante mit großen Griffen",
+     "von_z": 697,
+     "bis_z": 730,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.taeve-supertramp.de/klettern-donautal/"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Gotzmannkante direkter Einstieg"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STUHL_MOOSWAENDCHEN",
+   "name": "Mooswändchen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mooswändchen",
+     "lat": 48.08966,
+     "lon": 9.0394,
+     "z": 718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Mooswändchen",
+     "lat": 48.0897,
+     "lon": 9.03933,
+     "z": 730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Mooswändchen",
+     "lat": 48.08974,
+     "lon": 9.03926,
+     "z": 742,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand mit losen Griffen",
+     "von_z": 718,
+     "bis_z": 732,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    },
+    {
+     "name": "Breiter Riss zum Ausstieg",
+     "von_z": 732,
+     "bis_z": 742,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.taeve-supertramp.de/klettern-donautal/"
+   ],
+   "offen": "Schilder vor Ort nennen laut Quelle einen anderen Namen. Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Mooswändchen"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STUHL_LISA",
+   "name": "Lisa (Übungsfels)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3+",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Lisa (Übungsfels)",
+     "lat": 48.0893,
+     "lon": 9.03934,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Lisa (Übungsfels)",
+     "lat": 48.08933,
+     "lon": 9.03933,
+     "z": 695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Lisa (Übungsfels)",
+     "lat": 48.08935,
+     "lon": 9.03932,
+     "z": 700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse am Übungsfels",
+     "von_z": 690,
+     "bis_z": 700,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.taeve-supertramp.de/klettern-donautal/",
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/249499947"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Übungsfels etwa 10 m hoch. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Lisa"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STUHL_RINNE",
+   "name": "Rinne (Übungsfels)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Rinne (Übungsfels)",
+     "lat": 48.08929,
+     "lon": 9.03946,
+     "z": 690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Rinne (Übungsfels)",
+     "lat": 48.08931,
+     "lon": 9.03946,
+     "z": 695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Rinne (Übungsfels)",
+     "lat": 48.08934,
+     "lon": 9.03945,
+     "z": 700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne mit großen Griffen",
+     "von_z": 690,
+     "bis_z": 700,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 5,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.taeve-supertramp.de/klettern-donautal/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.taeve-supertramp.de/klettern-donautal/",
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/area/249499947"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.taeve-supertramp.de/klettern-donautal/ Rinne"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STUHL_VERBINDUNG",
+   "name": "Verbindung",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "riss",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Verbindung",
+     "lat": 48.0895,
+     "lon": 9.03934,
+     "z": 710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Verbindung",
+     "lat": 48.08959,
+     "lon": 9.03929,
+     "z": 726,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Verbindung",
+     "lat": 48.08968,
+     "lon": 9.03924,
+     "z": 742,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hakenfreier Riss quer zum Frühsportweg",
+     "von_z": 710,
+     "bis_z": 742,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/germany/schwaebische-alb/donautal/routes/with-gear-style/trad"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/germany/schwaebische-alb/donautal/routes/with-gear-style/trad"
+   ],
+   "offen": "35 m laut Quelle. Jahr und Erstbegeher nicht belegt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.thecrag.com/es/escalar/germany/schwaebische-alb/donautal/routes/with-gear-style/trad Verbindung"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STUHL_FRUEHSPORTWEG",
+   "name": "Frühsportweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6- / 6",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Frühsportweg",
+     "lat": 48.08955,
+     "lon": 9.03944,
+     "z": 714,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Frühsportweg",
+     "lat": 48.08964,
+     "lon": 9.03938,
+     "z": 728,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Frühsportweg",
+     "lat": 48.08972,
+     "lon": 9.03932,
+     "z": 742,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Ostwand",
+     "von_z": 714,
+     "bis_z": 742,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://rocktopo.org/index.php/de/topos-de/21-topos-germany/schwaebische-alb/donautal/65-stuhlfels?start=3"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://rocktopo.org/index.php/de/topos-de/21-topos-germany/schwaebische-alb/donautal/65-stuhlfels?start=3"
+   ],
+   "offen": "Verlauf nicht belegt, nur Wandseite und Grad bekannt. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Stuhlfels Ostwand Frühsportweg Ostpfeiler 6- Klettern Donautal"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_STUHL_SOCKELWAND",
+   "name": "Sockelwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": [
+    "Arthur Oswald"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6-",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Sockelwand",
+     "lat": 48.08945,
+     "lon": 9.03938,
+     "z": 708,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Sockelwand",
+     "lat": 48.0895,
+     "lon": 9.03936,
+     "z": 718,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Sockelwand",
+     "lat": 48.08955,
+     "lon": 9.03934,
+     "z": 728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze Sockelwand",
+     "von_z": 708,
+     "bis_z": 728,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/germany/schwaebische-alb/donautal/route/249503937"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/climbing/germany/schwaebische-alb/donautal/route/249503937"
+   ],
+   "offen": "Verlauf nicht belegt, nur Wandseite bekannt. 20 m, 4 Haken. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Stuhlfels Ostwand Westkante Verschneidung Route Erstbegehung thecrag Donautal Stuhlfels"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STUHL_STUHLGANG",
+   "name": "Stuhlgang",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1994,
+   "erstbegeher": [
+    "Eppinger"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "9+",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Stuhlgang",
+     "lat": 48.0896,
+     "lon": 9.03945,
+     "z": 716,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Stuhlgang",
+     "lat": 48.08966,
+     "lon": 9.03941,
+     "z": 729,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Stuhlgang",
+     "lat": 48.08973,
+     "lon": 9.03937,
+     "z": 742,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechte Ostwand mit kleinsten Griffen",
+     "von_z": 716,
+     "bis_z": 742,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249504078"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/de/klettern/germany/schwaebische-alb/donautal/route/249504078"
+   ],
+   "offen": "Verlauf nicht belegt, nur Wandseite bekannt. Einstieg über Unser Vetter klettert wieder. Lage der Linie und Höhen sind geschätzt.",
+   "gesucht": [
+    "Stuhlfels Ostwand Westkante Verschneidung Route Erstbegehung thecrag Donautal Stuhlfels"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_STUHL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III+ (Längen 2, 3, 3, 3+)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normalweg",
+     "lat": 48.08938,
+     "lon": 9.03892,
+     "z": 695,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Normalweg",
+     "lat": 48.08956,
+     "lon": 9.03893,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Normalweg",
+     "lat": 48.08973,
+     "lon": 9.03894,
+     "z": 746,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräger Riss nach rechts",
+     "von_z": 695,
+     "bis_z": 706,
+     "baustein": "Riss",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 5,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Zum Baumstand, dann nach rechts queren",
+     "von_z": 706,
+     "bis_z": 718,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Längste Länge durch den Felstunnel",
+     "von_z": 718,
+     "bis_z": 736,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Gipfelwand zum Kreuz",
+     "von_z": 736,
+     "bis_z": 746,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/111961176/normalweg",
+    "https://www.outdoor-magazin.com/klettern/perfekte-kalkfelsen-zum-klettern"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gesucht": [
+    "Stuhlfels Normalweg III+ 4 Seillängen Hausen im Tal Erstbegehung",
+    "Seite geöffnet https://www.mountainproject.com/route/111961176/normalweg Normalweg"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_STUHL_NORMALWEG"
+  },
+  {
+   "id": "MM_NEU_STUHL_ABSTIEG",
+   "name": "Abstieg seitlich vom Gipfel zur Ostseite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Gehen",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ost",
+     "lat": 48.08945,
+     "lon": 9.03965,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flanke Ost",
+     "lat": 48.0897,
+     "lon": 9.03965,
+     "z": 725,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfelkreuz Stuhlfels",
+     "lat": 48.08973,
+     "lon": 9.03894,
+     "z": 746,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad unter der Ostwand",
+     "von_z": 700,
+     "bis_z": 725,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    },
+    {
+     "name": "Felsige Stufen vom Gipfel",
+     "von_z": 725,
+     "bis_z": 746,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/111961176/normalweg"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.mountainproject.com/route/111961176/normalweg"
+   ],
+   "offen": "Verlauf geschätzt.",
+   "gesucht": [],
+   "vor_1963": null
+  }
+ ]
+}
