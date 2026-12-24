@@ -1,0 +1,2230 @@
+{
+ "ziel": "OBJ_SOUTHERN_AFRICA_DAMARALAND_GREAT_SPITZKOPPE",
+ "name": "Great Spitzkoppe",
+ "hoehe": 1728,
+ "lat": -21.82333,
+ "lon": 15.16972,
+ "gestein": [
+  {
+   "was": "Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Great Spitzkoppe",
+   "lat": -21.82333,
+   "lon": 15.16972,
+   "z": 1728,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+  },
+  {
+   "art": "ort",
+   "name": "Tor zwischen Spitzkoppe und Pontoks",
+   "lat": -21.83124,
+   "lon": 15.178,
+   "z": 1093,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/articles/destinations/namibia_-_deserts_mountains_wildlife_and_climbs-14399"
+  },
+  {
+   "art": "lager",
+   "name": "Biwakplatz über dem großen Kamin",
+   "lat": -21.826,
+   "lon": 15.174,
+   "z": 1330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.ukclimbing.com/articles/destinations/namibia_-_deserts_mountains_wildlife_and_climbs-14399"
+  },
+  {
+   "art": "markant",
+   "name": "Gendarm",
+   "lat": -21.82239,
+   "lon": 15.17171,
+   "z": 1690,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/14308455801"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_REGULAR_ROUTE_NORTHEAST_SIDE",
+   "name": "Normalroute (Nordostseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": [
+    "Hans Wong",
+    "Else Wong",
+    "Jannie de Villiers Graaff"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 17 / 5.8, langer Aufstieg und 5 Seillängen",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tor zwischen Spitzkoppe und Pontoks",
+     "lat": -21.83124,
+     "lon": 15.178,
+     "z": 1093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der unteren Rinnen",
+     "lat": -21.829,
+     "lon": 15.1755,
+     "z": 1143,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz über dem großen Kamin",
+     "lat": -21.826,
+     "lon": 15.174,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die obere Schlucht",
+     "lat": -21.8245,
+     "lon": 15.173,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang des Quetschkamins",
+     "lat": -21.8226,
+     "lon": 15.172,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle zur Kletterei",
+     "lat": -21.8223,
+     "lon": 15.1714,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der fünf Seillängen",
+     "lat": -21.8224,
+     "lon": 15.1712,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Kamin unter dem Gipfel",
+     "lat": -21.8229,
+     "lon": 15.1702,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg mit Steinmännern",
+     "von_z": 1093,
+     "bis_z": 1143,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Rinnen und Platten mit Kletterstellen",
+     "von_z": 1143,
+     "bis_z": 1330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Quergang um den Klemmblock in die Schlucht",
+     "von_z": 1330,
+     "bis_z": 1420,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Dreistufiger Kamin und Quetschkamin",
+     "von_z": 1420,
+     "bis_z": 1530,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Kurzes Stück zur Abseilstelle",
+     "von_z": 1530,
+     "bis_z": 1540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Abseilen zum Beginn der Kletterei",
+     "von_z": 1540,
+     "bis_z": 1525,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "abseilen": true,
+     "hoehe_m": 15,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Plattenwand mit drei Haken und Rundgang um die Nordseite",
+     "von_z": 1525,
+     "bis_z": 1660,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Offener Kamin und Reibung zum Gipfel",
+     "von_z": 1660,
+     "bis_z": 1728,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215046.pdf",
+    "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190",
+    "https://www.ukclimbing.com/articles/destinations/namibia_-_deserts_mountains_wildlife_and_climbs-14399",
+    "https://en.wikipedia.org/wiki/Spitzkoppe",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1979_files/AJ%201979%20113-115%20Elliott%20Namibia.pdf"
+   ],
+   "offen": "13. November 1946. Damals von Hand geschlagene Stufen an der glatten Stelle, heute meist über die Variante mit drei Haken. Vor der Kletterei geht es mit einer Abseilstelle kurz runter. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SPITZKOPPE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normalroute)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1946,
+   "erstbegeher": [
+    "Hans Wong",
+    "Else Wong",
+    "Jannie de Villiers Graaff"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "SA 17 / 5.8, langer Aufstieg und 5 Seillängen",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tor zwischen Spitzkoppe und Pontoks",
+     "lat": -21.83124,
+     "lon": 15.178,
+     "z": 1093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der unteren Rinnen",
+     "lat": -21.829,
+     "lon": 15.1755,
+     "z": 1143,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz über dem großen Kamin",
+     "lat": -21.826,
+     "lon": 15.174,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in die obere Schlucht",
+     "lat": -21.8245,
+     "lon": 15.173,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgang des Quetschkamins",
+     "lat": -21.8226,
+     "lon": 15.172,
+     "z": 1530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle zur Kletterei",
+     "lat": -21.8223,
+     "lon": 15.1714,
+     "z": 1540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der fünf Seillängen",
+     "lat": -21.8224,
+     "lon": 15.1712,
+     "z": 1525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Kamin unter dem Gipfel",
+     "lat": -21.8229,
+     "lon": 15.1702,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg mit Steinmännern",
+     "von_z": 1093,
+     "bis_z": 1143,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Rinnen und Platten mit Kletterstellen",
+     "von_z": 1143,
+     "bis_z": 1330,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Quergang um den Klemmblock in die Schlucht",
+     "von_z": 1330,
+     "bis_z": 1420,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Dreistufiger Kamin und Quetschkamin",
+     "von_z": 1420,
+     "bis_z": 1530,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Kurzes Stück zur Abseilstelle",
+     "von_z": 1530,
+     "bis_z": 1540,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Abseilen zum Beginn der Kletterei",
+     "von_z": 1540,
+     "bis_z": 1525,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "abseilen": true,
+     "hoehe_m": 15,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Plattenwand mit drei Haken und Rundgang um die Nordseite",
+     "von_z": 1525,
+     "bis_z": 1660,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Offener Kamin und Reibung zum Gipfel",
+     "von_z": 1660,
+     "bis_z": 1728,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215046.pdf",
+    "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190",
+    "https://www.ukclimbing.com/articles/destinations/namibia_-_deserts_mountains_wildlife_and_climbs-14399",
+    "https://en.wikipedia.org/wiki/Spitzkoppe",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1979_files/AJ%201979%20113-115%20Elliott%20Namibia.pdf"
+   ],
+   "offen": "13. November 1946. Damals von Hand geschlagene Stufen an der glatten Stelle, heute meist über die Variante mit drei Haken. Vor der Kletterei geht es mit einer Abseilstelle kurz runter. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GREAT_SPITZKOPPE_REGULAR_ROUTE_NORTHEAST_SIDE"
+  },
+  {
+   "id": "MM_NEU_SPITZKOPPE_ABSTIEG",
+   "name": "Abstieg mit Abseilstellen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen, dazwischen leichtes Klettern",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tor zwischen Spitzkoppe und Pontoks",
+     "lat": -21.83124,
+     "lon": 15.178,
+     "z": 1093,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der unteren Rinnen",
+     "lat": -21.829,
+     "lon": 15.1755,
+     "z": 1143,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakplatz über dem großen Kamin",
+     "lat": -21.826,
+     "lon": 15.174,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Quetschkamins",
+     "lat": -21.8237,
+     "lon": 15.1726,
+     "z": 1470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz der oberen Abseilstrecke",
+     "lat": -21.8228,
+     "lon": 15.1712,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rückweg zum Tor",
+     "von_z": 1093,
+     "bis_z": 1143,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190"
+    },
+    {
+     "name": "Abklettern und kurze Abseilstellen zum Biwakplatz",
+     "von_z": 1143,
+     "bis_z": 1330,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "abseilen": true,
+     "hoehe_m": 60,
+     "quelle": "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190"
+    },
+    {
+     "name": "Schlucht und kurze Abseilstellen",
+     "von_z": 1330,
+     "bis_z": 1470,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190"
+    },
+    {
+     "name": "Zweite lange Abseilfahrt",
+     "von_z": 1470,
+     "bis_z": 1600,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "abseilen": true,
+     "hoehe_m": 60,
+     "quelle": "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190"
+    },
+    {
+     "name": "Erste lange Abseilfahrt vom Gipfelbereich",
+     "von_z": 1600,
+     "bis_z": 1728,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "abseilen": true,
+     "hoehe_m": 60,
+     "quelle": "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/standard-normal-route-to-spitzkoppe/910190",
+    "https://www.ukclimbing.com/articles/destinations/namibia_-_deserts_mountains_wildlife_and_climbs-14399",
+    "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+   ],
+   "offen": "Wegpunkte und Abschnitte in Aufstiegsrichtung, begangen wird von oben nach unten. Längen der Abseilstellen geschätzt.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_HERERO_ARCH",
+   "name": "Herero Arch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2000,
+   "erstbegeher": [
+    "H. Gargitter",
+    "R. Botte",
+    "M. Thaler",
+    "P. Trenkwalder"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 26 A0 (UKC: 27), 12 Seillängen, 385 m",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Herero Arch",
+     "lat": -21.825860000000002,
+     "lon": 15.166142,
+     "z": 1365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Herero Arch",
+     "lat": -21.82564,
+     "lon": 15.16649,
+     "z": 1449,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Herero Arch",
+     "lat": -21.82541,
+     "lon": 15.16684,
+     "z": 1532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Herero Arch",
+     "lat": -21.82519,
+     "lon": 15.16719,
+     "z": 1616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Herero Arch",
+     "lat": -21.82496,
+     "lon": 15.16754,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsriss",
+     "von_z": 1365,
+     "bis_z": 1449,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Unter dem großen Bogen",
+     "von_z": 1449,
+     "bis_z": 1532,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Ausbruch aus dem Bogen mit Haltepunkt am Haken",
+     "von_z": 1532,
+     "bis_z": 1616,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Glatte Ausstiegsplatten",
+     "von_z": 1616,
+     "bis_z": 1700,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1700,
+     "bis_z": 1728,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face",
+    "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/herero_arch-149610"
+   ],
+   "offen": "November 2000. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_ACTIVE_SIDE_OF_INFINITY",
+   "name": "Active Side of Infinity",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": [
+    "Mark Seuring",
+    "Alard Hüfner",
+    "Voytek Modrzewski",
+    "Dermot Brogan"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 25 A0, 11 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Active Side of Infinity",
+     "lat": -21.826040000000003,
+     "lon": 15.166268,
+     "z": 1359,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Active Side of Infinity",
+     "lat": -21.82574,
+     "lon": 15.16673,
+     "z": 1469,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Active Side of Infinity",
+     "lat": -21.82544,
+     "lon": 15.1672,
+     "z": 1580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Active Side of Infinity",
+     "lat": -21.82514,
+     "lon": 15.16767,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flache offene Verschneidung",
+     "von_z": 1359,
+     "bis_z": 1469,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Dünne Schuppe",
+     "von_z": 1469,
+     "bis_z": 1580,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Plattenkletterei mit Haken",
+     "von_z": 1580,
+     "bis_z": 1690,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1690,
+     "bis_z": 1728,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face",
+    "http://www.alardsbigwallclimbing.com/Namibia%20Routes.htm"
+   ],
+   "offen": "März 2002. Die Quellen nennen als Erstbegeher verschiedene Namen, alle sind hier aufgeführt. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_INXS",
+   "name": "INXS",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1991,
+   "erstbegeher": [
+    "Kevin Smith",
+    "M. Cartwright",
+    "M. Seegers"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 24, 12 Seillängen, 365 m",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg INXS",
+     "lat": -21.8264,
+     "lon": 15.16652,
+     "z": 1361,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 INXS",
+     "lat": -21.82617,
+     "lon": 15.16687,
+     "z": 1441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 INXS",
+     "lat": -21.82595,
+     "lon": 15.16722,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 INXS",
+     "lat": -21.82572,
+     "lon": 15.16757,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg INXS",
+     "lat": -21.8255,
+     "lon": 15.16792,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten am Wasserstreifen",
+     "von_z": 1361,
+     "bis_z": 1441,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/inxs-149611"
+    },
+    {
+     "name": "Technische Wandseillänge",
+     "von_z": 1441,
+     "bis_z": 1520,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/inxs-149611"
+    },
+    {
+     "name": "Kristalltaschen zum großen Band",
+     "von_z": 1520,
+     "bis_z": 1600,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/inxs-149611"
+    },
+    {
+     "name": "Obere Platten",
+     "von_z": 1600,
+     "bis_z": 1680,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/inxs-149611"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1680,
+     "bis_z": 1728,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/inxs-149611"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/spitzkoppe-3395/inxs-149611",
+    "https://en.wikipedia.org/wiki/Spitzkoppe",
+    "http://www.alardsbigwallclimbing.com/Namibia%20Routes.htm",
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+   ],
+   "offen": "30. Dezember 1991. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_SOUTHWEST_WALL_WEST_FACE_DIRECT",
+   "name": "Südwestwand (West Face Direct)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Eckhardt Haber",
+    "C. Ward",
+    "J. Holding",
+    "A. Lombard"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 24 (erst 22), seit 1988 frei",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestwand",
+     "lat": -21.826880000000003,
+     "lon": 15.166856000000001,
+     "z": 1364,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Südwestwand",
+     "lat": -21.82666,
+     "lon": 15.16721,
+     "z": 1448,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Südwestwand",
+     "lat": -21.82643,
+     "lon": 15.16756,
+     "z": 1532,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Südwestwand",
+     "lat": -21.82621,
+     "lon": 15.16791,
+     "z": 1616,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Südwestwand",
+     "lat": -21.82598,
+     "lon": 15.16826,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unteres Risssystem",
+     "von_z": 1364,
+     "bis_z": 1448,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+    },
+    {
+     "name": "Steile Mittelwand",
+     "von_z": 1448,
+     "bis_z": 1532,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 83,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+    },
+    {
+     "name": "Schlüsselplatten",
+     "von_z": 1532,
+     "bis_z": 1616,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 1,
+     "haken": 3,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+    },
+    {
+     "name": "Kamin und Rampe nach oben",
+     "von_z": 1616,
+     "bis_z": 1700,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1700,
+     "bis_z": 1728,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Spitzkoppe"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Spitzkoppe",
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face",
+    "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+   ],
+   "offen": "Juli 1982 nach Versuchen seit 1977, frei im Dezember 1988 durch M. Cartwright und M. Hislop. Wandabschnitte nicht beschrieben, Art der Kletterei geschätzt. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_NOTHING_IN_MODERATION",
+   "name": "Nothing in Moderation",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Mark Seuring",
+    "Alard Hüfner",
+    "Steve Broccardo"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 25 (auch 27), 14 Seillängen",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nothing in Moderation",
+     "lat": -21.827450000000002,
+     "lon": 15.167255,
+     "z": 1355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Nothing in Moderation",
+     "lat": -21.82723,
+     "lon": 15.16761,
+     "z": 1439,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Nothing in Moderation",
+     "lat": -21.827,
+     "lon": 15.16796,
+     "z": 1522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Nothing in Moderation",
+     "lat": -21.82678,
+     "lon": 15.16831,
+     "z": 1606,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Nothing in Moderation",
+     "lat": -21.82655,
+     "lon": 15.16866,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidungssystem",
+     "von_z": 1355,
+     "bis_z": 1439,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/1797326976"
+    },
+    {
+     "name": "Großer Bogen nach rechts",
+     "von_z": 1439,
+     "bis_z": 1522,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/1797326976"
+    },
+    {
+     "name": "Wulst rechts am Bogen",
+     "von_z": 1522,
+     "bis_z": 1606,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/1797326976"
+    },
+    {
+     "name": "Wand und Platten",
+     "von_z": 1606,
+     "bis_z": 1690,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/1797326976"
+    },
+    {
+     "name": "Leichtes Gelände zum Gipfel",
+     "von_z": 1690,
+     "bis_z": 1728,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/1797326976"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/namibia/spitzkop/route/1797326976",
+    "http://www.alardsbigwallclimbing.com/Namibia%20Routes.htm",
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+   ],
+   "offen": "September 2001. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_WATERSPORTS",
+   "name": "Watersports",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2001,
+   "erstbegeher": [
+    "Voytek Modrzewski",
+    "M. Pretorius",
+    "Alard Hüfner"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 20",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Watersports",
+     "lat": -21.827840000000002,
+     "lon": 15.167528,
+     "z": 1362,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Watersports",
+     "lat": -21.82739,
+     "lon": 15.16823,
+     "z": 1441,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Watersports",
+     "lat": -21.82694,
+     "lon": 15.16893,
+     "z": 1520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung am unteren Bogen",
+     "von_z": 1362,
+     "bis_z": 1441,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Am Bogen entlang",
+     "von_z": 1441,
+     "bis_z": 1520,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face",
+    "https://chossclimbers.com/testing/africa/namibia/spitzkoppe/"
+   ],
+   "offen": "2001. Länge nicht belegt, als Route bis unter den Gipfel erfasst. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_ROYALE_FLUSH",
+   "name": "Royale Flush",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": [
+    "Charles Edelstein",
+    "George Mallory"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "SA 21, 7 Seillängen, rund 380 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Royale Flush",
+     "lat": -21.82865,
+     "lon": 15.168095000000001,
+     "z": 1374,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 1 Royale Flush",
+     "lat": -21.82852,
+     "lon": 15.1683,
+     "z": 1415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 2 Royale Flush",
+     "lat": -21.82839,
+     "lon": 15.1685,
+     "z": 1456,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 3 Royale Flush",
+     "lat": -21.82826,
+     "lon": 15.1687,
+     "z": 1497,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 4 Royale Flush",
+     "lat": -21.82814,
+     "lon": 15.1689,
+     "z": 1537,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 5 Royale Flush",
+     "lat": -21.82801,
+     "lon": 15.1691,
+     "z": 1578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand 6 Royale Flush",
+     "lat": -21.82788,
+     "lon": 15.1693,
+     "z": 1619,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg Royale Flush",
+     "lat": -21.82775,
+     "lon": 15.1695,
+     "z": 1660,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss und Piaz-Verschneidung",
+     "von_z": 1374,
+     "bis_z": 1415,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    },
+    {
+     "name": "Kamin mit brüchigem Fels",
+     "von_z": 1415,
+     "bis_z": 1456,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    },
+    {
+     "name": "Dach im Untergriff zum Feigenbaum",
+     "von_z": 1456,
+     "bis_z": 1497,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    },
+    {
+     "name": "Loser Pfeiler und Wasserrinne",
+     "von_z": 1497,
+     "bis_z": 1537,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    },
+    {
+     "name": "Zweite Rinne unter den Überhang",
+     "von_z": 1537,
+     "bis_z": 1578,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    },
+    {
+     "name": "Überhang und breiter Riss in der Kopfwand",
+     "von_z": 1578,
+     "bis_z": 1619,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    },
+    {
+     "name": "Riss und Platten zum Ausstieg",
+     "von_z": 1619,
+     "bis_z": 1660,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.co.za/2010/02/royale-flush/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.climbing.co.za/2010/02/royale-flush/",
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face",
+    "https://en.wikipedia.org/wiki/Spitzkoppe"
+   ],
+   "offen": "Juli 1983, frei im April 2000. Der Abstieg führt ohne Gipfel über die Südwestgrat-Rinne. Lage in der Wand aus der Reihenfolge des Wandfotos, Stände geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SPITZKOPPE_SCHREIBER_WESTWAND",
+   "name": "Schreiber-Route (Westwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1960,
+   "erstbegeher": [
+    "Friedrich Schreiber",
+    "Horst Lachenmann",
+    "Richard Helm"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "SA 19, viele Haken nötig",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand Schreiber",
+     "lat": -21.824,
+     "lon": 15.1662,
+     "z": 1357,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Schreiber",
+     "lat": -21.8237,
+     "lon": 15.1675,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil der Westwand",
+     "lat": -21.8232,
+     "lon": 15.1685,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Gendarm",
+     "lat": -21.8229,
+     "lon": 15.1692,
+     "z": 1690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1357,
+     "bis_z": 1480,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Mittlere Wand",
+     "von_z": 1480,
+     "bis_z": 1610,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Kamine zur Gendarmscharte",
+     "von_z": 1610,
+     "bis_z": 1690,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    },
+    {
+     "name": "Letzte Seillänge zum Gipfel",
+     "von_z": 1690,
+     "bis_z": 1728,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.montblanclines.com/products/grosse-spitzkoppe-southwest-face",
+    "https://www.namibiana.de/namibia-information/the-matterhorn-of-south-west-afr.html",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1979_files/AJ%201979%20113-115%20Elliott%20Namibia.pdf",
+    "https://www.thecrag.com/en/climbing/namibia/spitzkop/area/9919434"
+   ],
+   "offen": "April 1960. Verlauf im Einzelnen nicht beschrieben, Lage über die Gendarmscharte geschätzt. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_MAMBA_NO_5",
+   "name": "Mamba No. 5",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2018,
+   "erstbegeher": [
+    "Robert Powell",
+    "Richard Ford",
+    "Paul Maine",
+    "Lawrence Smoker",
+    "Hugh Thomas",
+    "David Barlow"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12b oder 5.11+ A0, 10 Seillängen, dann 5 der Normalroute",
+   "grad_uiaa": "IX-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Mamba",
+     "lat": -21.821,
+     "lon": 15.1675,
+     "z": 1305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weißer Streifen",
+     "lat": -21.8214,
+     "lon": 15.168,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung",
+     "lat": -21.8218,
+     "lon": 15.1687,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange Platte",
+     "lat": -21.8221,
+     "lon": 15.1695,
+     "z": 1570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Übergang zur Normalroute",
+     "lat": -21.82235,
+     "lon": 15.1708,
+     "z": 1580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offener Kamin unter dem Gipfel",
+     "lat": -21.8229,
+     "lon": 15.1702,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great Spitzkoppe",
+     "lat": -21.82333,
+     "lon": 15.16972,
+     "z": 1728,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsplatte und weißer Streifen",
+     "von_z": 1305,
+     "bis_z": 1420,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Kurze Rinne und Einstiegs-Piaz",
+     "von_z": 1420,
+     "bis_z": 1500,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Verschneidungsrinne",
+     "von_z": 1500,
+     "bis_z": 1570,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Lange Platte und Gehgelände zur Normalroute",
+     "von_z": 1570,
+     "bis_z": 1580,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Seillängen der Normalroute",
+     "von_z": 1580,
+     "bis_z": 1660,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    },
+    {
+     "name": "Offener Kamin zum Gipfel",
+     "von_z": 1660,
+     "bis_z": 1728,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+   ],
+   "offen": "September 2018. Von oben eingerichtet, mit Bohrhaken an den Ständen. Nur eine Quelle beschreibt die Route. Höhen geschätzt: Das Höhenraster zeigt am Gipfel nur 1465 m statt 1728 m.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia",
+    "Great Spitzkoppe summit coordinates 21°49' S 15°10' E 1728 m"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_GREAT_SPITZKOPPE_BEYOND_PLAISIR",
+   "name": "Beyond Plaisir (Pontok 3)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": [
+    "James Garrett",
+    "Timmy O'Neill"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a, 12 Seillängen, rund 360 m",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Pontok 3 Südwand",
+     "lat": -21.8315,
+     "lon": 15.192,
+     "z": 1149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach drei Seillängen",
+     "lat": -21.8306,
+     "lon": 15.192,
+     "z": 1270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Platte",
+     "lat": -21.8299,
+     "lon": 15.192,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Pontok 3",
+     "lat": -21.829,
+     "lon": 15.192,
+     "z": 1430,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Drei lange Plattenseillängen",
+     "von_z": 1149,
+     "bis_z": 1270,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pontok-3-beyond-plaisir/"
+    },
+    {
+     "name": "Gegliederte Platte",
+     "von_z": 1270,
+     "bis_z": 1330,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pontok-3-beyond-plaisir/"
+    },
+    {
+     "name": "Ausstiegsplatten",
+     "von_z": 1330,
+     "bis_z": 1430,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/pontok-3-beyond-plaisir/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/pontok-3-beyond-plaisir/",
+    "https://publications.americanalpineclub.org/articles/13201215046.pdf"
+   ],
+   "offen": "Mai 2016. Liegt laut AAJ an der Südwand von Pontok 3, nicht an der Spitzkoppe selbst. Genaue Lage und Höhen geschätzt.",
+   "gesucht": [
+    "Great Spitzkoppe routes Royale Flush INXS Herero Arch Southwest Wall first ascent grade pitches",
+    "Spitzkoppe normal route description chimney abseil bolts chockstone summit climbing guide Pontok wall",
+    "Spitzkoppe \"Southwest Wall\" 1982 Haber OR \"Herero Arch\" Gargitter 2000 OR \"Watersports\" \"Nothing in Moderation\" \"Active Side of Infinity\" new route AAJ",
+    "\"Beyond Plaisir\" Spitzkoppe Garrett O'Neill 2016 AAJ new route wall pitches",
+    "Spitzkoppe 1960 Schreiber route Helm Lachenmann south west ridge first ascent history 1950s climbing Namibia"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Die Lage in daten/massivliste.json (15.195) zeigt auf die Pontoks, nicht auf den Gipfel. Das Wandfoto von Montblanc Lines führt 41 Linien, weitere durchgehende Wandrouten ab 2002 sind ohne bekannten Verlauf nicht aufgenommen."
+}

@@ -123,7 +123,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 164.1 Damaraland / Spitzkoppe (1 Ziele, 10 Einträge)
 
-- [ ] Great Spitzkoppe (1728 m), 10, `recherche/massiv_130/OBJ_SOUTHERN_AFRICA_DAMARALAND_GREAT_SPITZKOPPE.json`
+- [x] Great Spitzkoppe (1728 m), 10, `recherche/massiv_130/OBJ_SOUTHERN_AFRICA_DAMARALAND_GREAT_SPITZKOPPE.json`
 
 ### Stück 102.1 Cederberg, Sneeuberg (1 Ziele, 0 Einträge)
 
