@@ -1,0 +1,877 @@
+{
+ "nr": 165,
+ "name": "Pamir-Alai",
+ "ordner": "massiv_165_pamir_alai",
+ "stueck": "199.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  165
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32642,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3000,
+ "schneegrenze": 4000,
+ "hauptwind_grad": 252,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Nordwand Ak-Su",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     39.573,
+     70.07,
+     900
+    ]
+   },
+   {
+    "name": "Pik Slesova und Wall of Dykes",
+    "gestein": "Granit",
+    "fest": 0,
+    "umkreis": [
+     39.6095,
+     70.304,
+     750
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Rocky Ak-Su",
+   "lat": 39.57042,
+   "lon": 70.07153,
+   "z": 5217,
+   "id": "OBJ_CENTRAL_ASIA_PAMIR_ALAI_ROCKY_AK_SU",
+   "suche_m": 150
+  },
+  {
+   "name": "Pik Slesova",
+   "lat": 39.6114,
+   "lon": 70.3066,
+   "z": 4240,
+   "id": "OBJ_CENTRAL_ASIA_PAMIR_ALAI_PIK_SLESOVA",
+   "suche_m": 30
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 3700,
+ "grenze_punkte": [
+  {
+   "name": "Laylak, Zusammenfluss Kara-Su",
+   "lat": 39.648,
+   "lon": 70.0415,
+   "art": "tal"
+  },
+  {
+   "name": "Laylak Ak-Su, Lager",
+   "lat": 39.6239,
+   "lon": 70.0612,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Ak-Tjubek",
+   "lat": 39.61614,
+   "lon": 70.11385,
+   "art": "pass"
+  },
+  {
+   "name": "Ak-Tjubek-Tal",
+   "lat": 39.628,
+   "lon": 70.165,
+   "art": "tal"
+  },
+  {
+   "name": "Orta-Tschaschma",
+   "lat": 39.654,
+   "lon": 70.196,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Kosch-Mainok",
+   "lat": 39.66802,
+   "lon": 70.22604,
+   "art": "pass"
+  },
+  {
+   "name": "Tal unter Kosch-Mainok",
+   "lat": 39.661,
+   "lon": 70.237,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Kara-Su",
+   "lat": 39.66176,
+   "lon": 70.25349,
+   "art": "pass"
+  },
+  {
+   "name": "Kara-Su, Karawschin",
+   "lat": 39.66,
+   "lon": 70.283,
+   "art": "tal"
+  },
+  {
+   "name": "Zusammenfluss Karawschin",
+   "lat": 39.669,
+   "lon": 70.303,
+   "art": "tal"
+  },
+  {
+   "name": "Dschaupaja unten",
+   "lat": 39.6475,
+   "lon": 70.3208,
+   "art": "tal"
+  },
+  {
+   "name": "Dschaupaja oben",
+   "lat": 39.595,
+   "lon": 70.335,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Dschaupaja",
+   "lat": 39.56303,
+   "lon": 70.32841,
+   "art": "pass"
+  },
+  {
+   "name": "Ak-Su-Gletscher Karawschin",
+   "lat": 39.544,
+   "lon": 70.3,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Suftair",
+   "lat": 39.55046,
+   "lon": 70.24169,
+   "art": "pass"
+  },
+  {
+   "name": "Südtal der Pyramide",
+   "lat": 39.53,
+   "lon": 70.187,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel südlich Swjosdny",
+   "lat": 39.552,
+   "lon": 70.158,
+   "art": "pass"
+  },
+  {
+   "name": "Samdschon oben",
+   "lat": 39.545,
+   "lon": 70.09,
+   "art": "tal"
+  },
+  {
+   "name": "Sattel südlich Ak-Su",
+   "lat": 39.528,
+   "lon": 70.055,
+   "art": "pass"
+  },
+  {
+   "name": "Sandschan-Tal",
+   "lat": 39.535,
+   "lon": 70.025,
+   "art": "tal"
+  },
+  {
+   "name": "Pass Sandschan",
+   "lat": 39.54157,
+   "lon": 70.01001,
+   "art": "pass"
+  },
+  {
+   "name": "Laylak Kara-Su oben",
+   "lat": 39.58,
+   "lon": 70.013,
+   "art": "tal"
+  },
+  {
+   "name": "Laylak Kara-Su unten",
+   "lat": 39.6155,
+   "lon": 70.0286,
+   "art": "tal"
+  }
+ ],
+ "grob_rand": [
+  0.03,
+  0.03,
+  0.03,
+  0.03
+ ],
+ "tuerme": [
+  {
+   "name": "Pik Slesova",
+   "lat": 39.6114,
+   "lon": 70.3066,
+   "z": 4240,
+   "profil": [
+    [
+     0,
+     [
+      [
+       40,
+       4212
+      ],
+      [
+       70,
+       4170
+      ],
+      [
+       140,
+       4025
+      ],
+      [
+       200,
+       null
+      ]
+     ]
+    ],
+    [
+     45,
+     [
+      [
+       40,
+       4205
+      ],
+      [
+       90,
+       4160
+      ],
+      [
+       150,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       40,
+       4205
+      ],
+      [
+       80,
+       4190
+      ],
+      [
+       125,
+       null
+      ]
+     ]
+    ],
+    [
+     135,
+     [
+      [
+       40,
+       4205
+      ],
+      [
+       80,
+       4185
+      ],
+      [
+       130,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       40,
+       4205
+      ],
+      [
+       90,
+       4130
+      ],
+      [
+       150,
+       null
+      ]
+     ]
+    ],
+    [
+     218,
+     [
+      [
+       40,
+       4205
+      ],
+      [
+       110,
+       4120
+      ],
+      [
+       190,
+       4030
+      ],
+      [
+       245,
+       null
+      ]
+     ]
+    ],
+    [
+     230,
+     [
+      [
+       50,
+       4205
+      ],
+      [
+       110,
+       4150
+      ],
+      [
+       200,
+       4060
+      ],
+      [
+       285,
+       3880
+      ],
+      [
+       318,
+       null
+      ]
+     ]
+    ],
+    [
+     240,
+     [
+      [
+       50,
+       4205
+      ],
+      [
+       120,
+       4150
+      ],
+      [
+       230,
+       4040
+      ],
+      [
+       330,
+       3660
+      ],
+      [
+       362,
+       null
+      ]
+     ]
+    ],
+    [
+     256,
+     [
+      [
+       50,
+       4214
+      ],
+      [
+       210,
+       4100
+      ],
+      [
+       300,
+       3985
+      ],
+      [
+       390,
+       3610
+      ],
+      [
+       430,
+       3470
+      ],
+      [
+       470,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       50,
+       4214
+      ],
+      [
+       200,
+       4110
+      ],
+      [
+       290,
+       4010
+      ],
+      [
+       375,
+       3600
+      ],
+      [
+       415,
+       3480
+      ],
+      [
+       450,
+       null
+      ]
+     ]
+    ],
+    [
+     285,
+     [
+      [
+       50,
+       4214
+      ],
+      [
+       200,
+       4110
+      ],
+      [
+       290,
+       4000
+      ],
+      [
+       375,
+       3580
+      ],
+      [
+       410,
+       3490
+      ],
+      [
+       440,
+       null
+      ]
+     ]
+    ],
+    [
+     303,
+     [
+      [
+       50,
+       4212
+      ],
+      [
+       190,
+       4105
+      ],
+      [
+       315,
+       3985
+      ],
+      [
+       410,
+       3590
+      ],
+      [
+       445,
+       3500
+      ],
+      [
+       480,
+       null
+      ]
+     ]
+    ],
+    [
+     315,
+     [
+      [
+       50,
+       4210
+      ],
+      [
+       180,
+       4105
+      ],
+      [
+       300,
+       3960
+      ],
+      [
+       400,
+       3620
+      ],
+      [
+       455,
+       null
+      ]
+     ]
+    ],
+    [
+     330,
+     [
+      [
+       40,
+       4215
+      ],
+      [
+       120,
+       4140
+      ],
+      [
+       225,
+       3975
+      ],
+      [
+       285,
+       null
+      ]
+     ]
+    ]
+   ]
+  },
+  {
+   "name": "Pik 3850, Wall of Dykes",
+   "lat": 39.6069,
+   "lon": 70.3055,
+   "z": 4025,
+   "profil": [
+    [
+     0,
+     [
+      [
+       60,
+       3995
+      ],
+      [
+       110,
+       null
+      ]
+     ]
+    ],
+    [
+     45,
+     [
+      [
+       50,
+       4005
+      ],
+      [
+       90,
+       null
+      ]
+     ]
+    ],
+    [
+     90,
+     [
+      [
+       50,
+       4008
+      ],
+      [
+       90,
+       null
+      ]
+     ]
+    ],
+    [
+     135,
+     [
+      [
+       50,
+       4005
+      ],
+      [
+       90,
+       null
+      ]
+     ]
+    ],
+    [
+     180,
+     [
+      [
+       60,
+       3985
+      ],
+      [
+       110,
+       3890
+      ],
+      [
+       200,
+       null
+      ]
+     ]
+    ],
+    [
+     215,
+     [
+      [
+       60,
+       3985
+      ],
+      [
+       130,
+       3880
+      ],
+      [
+       210,
+       3720
+      ],
+      [
+       260,
+       null
+      ]
+     ]
+    ],
+    [
+     240,
+     [
+      [
+       85,
+       3980
+      ],
+      [
+       180,
+       3860
+      ],
+      [
+       350,
+       3480
+      ],
+      [
+       395,
+       null
+      ]
+     ]
+    ],
+    [
+     256,
+     [
+      [
+       90,
+       3985
+      ],
+      [
+       205,
+       3865
+      ],
+      [
+       463,
+       3180
+      ],
+      [
+       498,
+       null
+      ]
+     ]
+    ],
+    [
+     270,
+     [
+      [
+       90,
+       3985
+      ],
+      [
+       205,
+       3870
+      ],
+      [
+       460,
+       3170
+      ],
+      [
+       490,
+       null
+      ]
+     ]
+    ],
+    [
+     284,
+     [
+      [
+       90,
+       3985
+      ],
+      [
+       205,
+       3870
+      ],
+      [
+       455,
+       3190
+      ],
+      [
+       490,
+       null
+      ]
+     ]
+    ],
+    [
+     298,
+     [
+      [
+       85,
+       3980
+      ],
+      [
+       195,
+       3870
+      ],
+      [
+       425,
+       3300
+      ],
+      [
+       460,
+       null
+      ]
+     ]
+    ],
+    [
+     312,
+     [
+      [
+       80,
+       3980
+      ],
+      [
+       150,
+       3890
+      ],
+      [
+       240,
+       3740
+      ],
+      [
+       290,
+       null
+      ]
+     ]
+    ],
+    [
+     330,
+     [
+      [
+       80,
+       3980
+      ],
+      [
+       170,
+       null
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_PIK_SLESOVA_DYKES_KANTE",
+   "abschnitt": "Oberer Grat",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Im groben Gelände ist die obere Kante ein breiter Rücken, mit Felsgrat springt die Linie auf Gratfelder daneben."
+  }
+ ],
+ "namen": {
+  "Pyramid": "Pik Piramidalny",
+  "Kara-suu": "Kara-Su",
+  "1000 years": "Pik Kyrktschilta",
+  "Одесса": "Pik 4810",
+  "Блока": "Pik Alexander Blok"
+ },
+ "namen_umschrift": {
+  "Ак-Суу": "Ak-Su Hauptgipfel",
+  "Петроградец": "Pik Petrogradez",
+  "Искандер": "Pik Iskander",
+  "Звёздный": "Pik Swjosdny",
+  "Усен": "Usen",
+  "Асан": "Asan",
+  "Котин": "Kotin"
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Ak-Su Hauptgipfel",
+   "lat": 39.56395,
+   "lon": 70.06802,
+   "z": 5355,
+   "suche_m": 100
+  },
+  {
+   "name": "Pik Piramidalny",
+   "lat": 39.56546,
+   "lon": 70.21953,
+   "z": 5509,
+   "suche_m": 100
+  },
+  {
+   "name": "Pik Alexander Blok",
+   "lat": 39.59022,
+   "lon": 70.11722,
+   "z": 5229,
+   "suche_m": 100
+  },
+  {
+   "name": "Kara-Su",
+   "lat": 39.59724,
+   "lon": 70.20322,
+   "z": 5309,
+   "suche_m": 100
+  },
+  {
+   "name": "Asan",
+   "lat": 39.60937,
+   "lon": 70.25958,
+   "z": 4230,
+   "suche_m": 100
+  }
+ ],
+ "turm_muster": 0.5,
+ "offen_punkte": [
+  "Lage Pik Slesova: Kartenliste und Recherche nannten 39.63306, 69.92361. Das ist das Aschat-Tal, 33 km zu weit westlich. Richtig ist 39.6114, 70.3066 im Ak-Su-Tal von Karawschin (Landkarte: Слесова 4240, dazu https://www.mountainproject.com/area/108515342/peak-slesova und https://www.thecrag.com/en/climbing/kyrgyzstan/area/4539589647).",
+  "Lage Rocky Ak-Su: Die Recherche stimmt (39.57042, 70.07153, im Höhenmodell 5164 m, knapp 800 m nördlich des Ak-Su Hauptgipfels 5355 m). Der alte Punkt der Kartenliste lag auf einem anderen Gipfel mit rund 5115 m.",
+  "Pik Slesova und Pik 3850 (Wall of Dykes) sind im 30-m-Höhenmodell verschliffen. Beide Wände sind nach Satellitenbild und den Angaben der Recherche nachgeformt (Schalter tuerme). Umriss, Steilheit und Absätze sind geschätzt.",
+  "Ausgangspunkte an Pik Slesova liegen im Gelände 100 bis 300 m höher als in der Recherche (3400 bis 3500 m), am meisten an der Süd- und Südwestseite. Deshalb sind die Routen dort kürzer als in Wirklichkeit.",
+  "Routen in der Nordwand des Ak-Su und am Pik Slesova: Die Reihenfolge von links nach rechts ist die der Recherche, der genaue Verlauf in der Wand bleibt geschätzt.",
+  "Wall of Dykes: Die Wand schaut nach Westen, links ist also Norden. Die Recherche hatte die Seiten vertauscht, die Reihenfolge ist umgedreht.",
+  "Wall of Dykes: Einstiege, Endpunkt und Reihenfolge am Wandfuß stimmen. Die gebauten Linien von The Last Laugh, Vivere la Vita und The Philosopher's Stone weichen in Wandmitte bis rund 100 m seitlich aus und kreuzen sich, weil die Felder zwischen den steilen Streifen flacher sind.",
+  "Südwestwand (5B) am Pik Slesova: Nur der Name ist bekannt. Die Linie rechts neben Perestroika Crack ist angenommen.",
+  "Grat 1990 am Ak-Su: West oder Südost ist strittig. Gelegt ist er auf den Rücken östlich des Gipfels, auf dieser Seite gibt es im Höhenmodell keinen anderen.",
+  "Ostgrat am Ak-Su: Verläuft vom Pass Aksu Westlich über den Hauptkamm, der Grat zieht erst nach Nordosten und dann nach Osten. Die Lageprüfung misst deshalb 26 statt 90 Grad.",
+  "Gestein: überall Granit, meist fest, an den beiden Kletterwänden fest. Zwischen den Granitstöcken liegen auch Schiefer und andere Sedimente (https://www.cambridge.org/core/product/A682D85B9649C58ACA08DD82466A171E/core-reader), dafür gibt es keine genügend genaue freie Karte.",
+  "Schneegrenze 4000 m nach derselben Quelle (Gleichgewichtslinie 3800 bis 4000 m auf der Nordseite). Auf der Südseite liegt sie wohl höher.",
+  "Baumgrenze 3000 m: Wacholder wächst dort nach derselben Quelle bis rund 3000 m. Wiese bis 3700 m ist nach dem Satellitenbild geschätzt.",
+  "Grenze von Hand über Täler und Pässe gelegt, weil zwischen beiden Zielen 20 km mit Pik Alexander Blok und Pik Piramidalny liegen."
+ ]
+}

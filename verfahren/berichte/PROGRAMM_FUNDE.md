@@ -29,3 +29,5 @@
 - **Turmprogramm bricht ab, wenn die Schneide neben dem Grat liegt (Liste H, 24.12.2026, nicht geändert).** `nadel.py`, Vorgabe `rinne_m` 4 ist zu klein. Vorschlag: leere Säulen abfangen. Umgehung: `rinne_m` 25, `fuss_sprung` 2.5, `fuss_grad` 50.
 
 - **Namen wie „Punkt 2.466“ (Liste H, 24.12.2026, nicht geändert).** Ein so gesetzter Name über `namen` gilt in `pruefen.py` als namenlos und braucht dann 100 m Schartenhöhe. Umgehung: anderer Name.
+- **Alte Landkarte nach geänderter Grenze (Liste O, 24.12.2026, behoben).** `laden.py` hob die Landkarte nur unter der Kartennummer auf. Wurde die Grenze verschoben, fehlten im neuen Teil Wege, Namen und Gewässer. Jetzt steht der Kasten im Dateinamen. Wer heute Nacht die Grenze geändert hat: `osm.json` im Arbeitsordner löschen, `ab laden`.
+- **Ring bei zwei fernen Zielen (Liste O, 24.12.2026, behoben).** `neu.py` legte auch um zwei Berge in 20 km Abstand enge Ringe. Jetzt nur noch unter 6 km.

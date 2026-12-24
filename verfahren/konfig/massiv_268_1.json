@@ -1,0 +1,1864 @@
+{
+ "nr": 217,
+ "name": "Yazgulem Range",
+ "ordner": "massiv_217_yazgulem_range",
+ "stueck": "268.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  217
+ ],
+ "landschaft": "himalaya",
+ "grenzen": null,
+ "epsg": 32643,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 13,
+ "halbkugel": "N",
+ "baumgrenze": 3200,
+ "schneegrenze": 4900,
+ "hauptwind_grad": 259,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "text": "Granit geschätzt. Die Kette besteht laut Wikipedia aus Schiefer, Sandstein, Kalk und Granit, eine geologische Karte wurde nicht gefunden"
+ },
+ "gipfel": [
+  {
+   "name": "Independence Peak",
+   "lat": 38.510273,
+   "lon": 72.352697,
+   "z": 6940,
+   "id": "OBJ_PAMIR_YAZGULEM_RANGE_INDEPENDENCE_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der Höhen (Copernicus) gerückt, 155 m neben der Recherche, passt zu OpenStreetMap"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "grob_rand": [
+  0.13,
+  0.12,
+  0.06,
+  0.17
+ ],
+ "orte_korrektur": {
+  "Lager 1954 am unteren Gletscher": {
+   "lat": 38.54,
+   "lon": 72.49,
+   "z": 4892
+  },
+  "Lager 1954 auf 5500": {
+   "lat": 38.525,
+   "lon": 72.425,
+   "z": 5365
+  },
+  "Lager 1954 auf 6000": {
+   "lat": 38.5128,
+   "lon": 72.378,
+   "z": 5945
+  },
+  "Sattel 6420": {
+   "lat": 38.515,
+   "lon": 72.3683,
+   "z": 6397
+  },
+  "Biwak unter dem Gipfelpfeiler": {
+   "lat": 38.5119,
+   "lon": 72.3619,
+   "z": 6681
+  },
+  "Sattel zwischen den Gipfeln": {
+   "lat": 38.5105,
+   "lon": 72.3585,
+   "z": 6797
+  },
+  "Gipfel": {
+   "lat": 38.510273,
+   "lon": 72.352697,
+   "z": 6940
+  },
+  "Lager am oberen Grum-Gletscher": {
+   "lat": 38.5035,
+   "lon": 72.3905,
+   "z": 5898
+  },
+  "Pik Tumanny": {
+   "lat": 38.494471,
+   "lon": 72.371161,
+   "z": 6459
+  },
+  "Sattel zum Tumanny": {
+   "lat": 38.498,
+   "lon": 72.3703,
+   "z": 6420
+  },
+  "Südostschulter": {
+   "lat": 38.5008,
+   "lon": 72.3642,
+   "z": 6569
+  },
+  "Südgipfel": {
+   "lat": 38.501032,
+   "lon": 72.358425,
+   "z": 6917
+  },
+  "Lager am Fedtschenko-Gletscher": {
+   "lat": 38.535,
+   "lon": 72.32972,
+   "z": 5275
+  },
+  "Myschljajew: Wandfuß": {
+   "lat": 38.521326,
+   "lon": 72.345481,
+   "z": 5453
+  },
+  "Myschljajew: Felsgürtel": {
+   "lat": 38.51681,
+   "lon": 72.349704,
+   "z": 6039
+  },
+  "Myschljajew: Kante zur Nordostwand": {
+   "lat": 38.513183,
+   "lon": 72.3521,
+   "z": 6507
+  },
+  "Sturmlager um 5300 unter der Nordwand": {
+   "lat": 38.52806,
+   "lon": 72.33611,
+   "z": 5305
+  },
+  "Tschunowkin: Bergschrund": {
+   "lat": 38.518869,
+   "lon": 72.342965,
+   "z": 5498
+  },
+  "Tschunowkin: Ende der Mittelwand": {
+   "lat": 38.514119,
+   "lon": 72.34596,
+   "z": 6230
+  },
+  "Tschunowkin: Ausstieg auf den Kamm": {
+   "lat": 38.510375,
+   "lon": 72.347757,
+   "z": 6680
+  },
+  "Lager am Abdukagor-Gletscher": {
+   "lat": 38.54361,
+   "lon": 72.31083,
+   "z": 5226
+  },
+  "Putinzew: Wandfuß": {
+   "lat": 38.517746,
+   "lon": 72.33967,
+   "z": 5485
+  },
+  "Putinzew: Wandmitte": {
+   "lat": 38.514002,
+   "lon": 72.342666,
+   "z": 6004
+  },
+  "Putinzew: Pfeilerkopf": {
+   "lat": 38.510726,
+   "lon": 72.344912,
+   "z": 6518
+  },
+  "Lager unter der Nordwestwand": {
+   "lat": 38.529,
+   "lon": 72.325,
+   "z": 5274
+  },
+  "Tscherewko: Wandfuß": {
+   "lat": 38.515991,
+   "lon": 72.336376,
+   "z": 5524
+  },
+  "Tscherewko: Dreieck": {
+   "lat": 38.513183,
+   "lon": 72.339072,
+   "z": 5872
+  },
+  "Tscherewko: Kamin": {
+   "lat": 38.511077,
+   "lon": 72.341318,
+   "z": 6199
+  },
+  "Tscherewko: Firngrat": {
+   "lat": 38.50979,
+   "lon": 72.34596,
+   "z": 6673
+  },
+  "Kondakow: Lager": {
+   "lat": 38.52972,
+   "lon": 72.30417,
+   "z": 5224
+  },
+  "Kondakow: Wandfuß": {
+   "lat": 38.515289,
+   "lon": 72.332183,
+   "z": 5613
+  },
+  "Kondakow: Wandmitte": {
+   "lat": 38.511077,
+   "lon": 72.335178,
+   "z": 6056
+  },
+  "Kondakow: oben": {
+   "lat": 38.508971,
+   "lon": 72.337874,
+   "z": 6266
+  },
+  "Firnmulde des Fedtschenko": {
+   "lat": 38.531,
+   "lon": 72.36,
+   "z": 5451
+  },
+  "Biwak 1990 auf 6005": {
+   "lat": 38.5262,
+   "lon": 72.368,
+   "z": 5996
+  },
+  "Plateau am Revolutionspass": {
+   "lat": 38.5255,
+   "lon": 72.3708,
+   "z": 6100
+  },
+  "Nordgipfel": {
+   "lat": 38.512567,
+   "lon": 72.35836,
+   "z": 6835
+  },
+  "Senke unter dem Hauptgipfel": {
+   "lat": 38.5116,
+   "lon": 72.357,
+   "z": 6821
+  },
+  "Vorgeschobenes Lager 5800": {
+   "lat": 38.5232,
+   "lon": 72.389,
+   "z": 5678
+  },
+  "Eisstufe 6000": {
+   "lat": 38.52597,
+   "lon": 72.37753,
+   "z": 5992
+  },
+  "Plateau am Vertikalpass": {
+   "lat": 38.5205,
+   "lon": 72.3695,
+   "z": 6227
+  },
+  "Oberer Nordosthang": {
+   "lat": 38.5165,
+   "lon": 72.3612,
+   "z": 6585
+  },
+  "Basislager 3700 an der Jasgulemdara": {
+   "lat": 38.3983,
+   "lon": 72.3275,
+   "z": 3671
+  },
+  "Sattel 5150 vor dem Schipka": {
+   "lat": 38.458094,
+   "lon": 72.3522,
+   "z": 5327
+  },
+  "Pik Schipka": {
+   "lat": 38.475016,
+   "lon": 72.351467,
+   "z": 6223
+  },
+  "Sattel 5700": {
+   "lat": 38.484171,
+   "lon": 72.353882,
+   "z": 5704
+  },
+  "Lager 6500 am Südgrat": {
+   "lat": 38.49444,
+   "lon": 72.35611,
+   "z": 6496
+  },
+  "Sturmlager am Ende der Mittelmoräne": {
+   "lat": 38.4893,
+   "lon": 72.331,
+   "z": 4692
+  },
+  "Nekrassow: erste schwarze Wand": {
+   "lat": 38.491902,
+   "lon": 72.343874,
+   "z": 5219
+  },
+  "Nekrassow: zweite schwarze Wand": {
+   "lat": 38.495406,
+   "lon": 72.349565,
+   "z": 5873
+  },
+  "Biwak um 6300": {
+   "lat": 38.497048,
+   "lon": 72.352737,
+   "z": 6310
+  },
+  "Oberes Chabarwiw-Plateau 5200": {
+   "lat": 38.4842,
+   "lon": 72.3769,
+   "z": 5231
+  },
+  "Iwanowa: Eishang": {
+   "lat": 38.4861,
+   "lon": 72.359,
+   "z": 5671
+  },
+  "Iwanowa: Pfeiler": {
+   "lat": 38.4915,
+   "lon": 72.3588,
+   "z": 6034
+  },
+  "Lager 6400 am Südgrat": {
+   "lat": 38.4949,
+   "lon": 72.3581,
+   "z": 6409
+  },
+  "Saidler: Lager am Chabarwiw-Gletscher": {
+   "lat": 38.4735,
+   "lon": 72.3807,
+   "z": 4839
+  },
+  "Saidler: Wandfuß": {
+   "lat": 38.4859,
+   "lon": 72.367,
+   "z": 5549
+  },
+  "Saidler: Schulter": {
+   "lat": 38.5008,
+   "lon": 72.3638,
+   "z": 6598
+  },
+  "Staroselz: Lager": {
+   "lat": 38.4872,
+   "lon": 72.3345,
+   "z": 4721
+  },
+  "Staroselz: Pfeilerfuß": {
+   "lat": 38.486757,
+   "lon": 72.347139,
+   "z": 5283
+  },
+  "Staroselz: Pfeilerkopf": {
+   "lat": 38.488595,
+   "lon": 72.352115,
+   "z": 5868
+  },
+  "Staroselz: Südgrat": {
+   "lat": 38.494965,
+   "lon": 72.355381,
+   "z": 6485
+  },
+  "Studenin: Lager": {
+   "lat": 38.49,
+   "lon": 72.3325,
+   "z": 4705
+  },
+  "Studenin: Wandfuß": {
+   "lat": 38.490065,
+   "lon": 72.343718,
+   "z": 5080
+  },
+  "Studenin: Wandmitte": {
+   "lat": 38.493323,
+   "lon": 72.35056,
+   "z": 5831
+  },
+  "Studenin: oben": {
+   "lat": 38.49619,
+   "lon": 72.354914,
+   "z": 6495
+  },
+  "Chazkewitsch: Lager": {
+   "lat": 38.4915,
+   "lon": 72.331,
+   "z": 4714
+  },
+  "Chazkewitsch: Wandfuß": {
+   "lat": 38.497471,
+   "lon": 72.33678,
+   "z": 5140
+  },
+  "Chazkewitsch: Wandmitte": {
+   "lat": 38.503029,
+   "lon": 72.34014,
+   "z": 5943
+  },
+  "Chazkewitsch: oben": {
+   "lat": 38.5081,
+   "lon": 72.3433,
+   "z": 6571
+  },
+  "Independence Peak": {
+   "lat": 38.510273,
+   "lon": 72.352697,
+   "z": 6940
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_INDEPENDENCE_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Lager 1954 am unteren Gletscher",
+     38.54,
+     72.49,
+     4892
+    ],
+    [
+     "Lager 1954 auf 5500",
+     38.525,
+     72.425,
+     5365
+    ],
+    [
+     "Gletscher unter dem Sporn",
+     38.5165,
+     72.395,
+     5807
+    ],
+    [
+     "Oberes Becken",
+     38.5135,
+     72.384,
+     5892
+    ],
+    [
+     "Lager 1954 auf 6000",
+     38.5128,
+     72.378,
+     5945
+    ],
+    [
+     "Eiswand oben",
+     38.51606,
+     72.37198,
+     6323
+    ],
+    [
+     "Sattel 6420",
+     38.515,
+     72.3683,
+     6397
+    ],
+    [
+     "Hang über dem Sattel",
+     38.5133,
+     72.3645,
+     6607
+    ],
+    [
+     "Biwak unter dem Gipfelpfeiler",
+     38.5119,
+     72.3619,
+     6681
+    ],
+    [
+     "Sattel zwischen den Gipfeln",
+     38.5105,
+     72.3585,
+     6797
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5365,
+    5945,
+    6397,
+    6681,
+    6797
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SUEDOSTSCHULTER_1960": {
+   "punkte": [
+    [
+     "Lager am oberen Grum-Gletscher",
+     38.5035,
+     72.3905,
+     5898
+    ],
+    [
+     "Firnhang zum Tumanny",
+     38.4993,
+     72.3765,
+     6341
+    ],
+    [
+     "Pik Tumanny",
+     38.494471,
+     72.371161,
+     6459
+    ],
+    [
+     "Sattel zum Tumanny",
+     38.498,
+     72.3703,
+     6420
+    ],
+    [
+     "Schulterkopf",
+     38.500835,
+     72.369668,
+     6540
+    ],
+    [
+     "Südostschulter",
+     38.5008,
+     72.3642,
+     6569
+    ],
+    [
+     "Südgipfel",
+     38.501032,
+     72.358425,
+     6917
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    6459,
+    6569,
+    6917
+   ]
+  },
+  "ROUTE_INDEPENDENCE_PEAK_NORTHWEST_FACE_FEDCHENKO_SIDE": {
+   "punkte": [
+    [
+     "Lager am Fedtschenko-Gletscher",
+     38.535,
+     72.32972,
+     5275
+    ],
+    [
+     "Myschljajew: Wandfuß",
+     38.521326,
+     72.345481,
+     5453
+    ],
+    [
+     "Myschljajew: Felsgürtel",
+     38.51681,
+     72.349704,
+     6039
+    ],
+    [
+     "Myschljajew: Kante zur Nordostwand",
+     38.513183,
+     72.3521,
+     6507
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5453,
+    6039,
+    6507
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_NNW_TSCHUNOWKIN_1979": {
+   "punkte": [
+    [
+     "Sturmlager um 5300 unter der Nordwand",
+     38.52806,
+     72.33611,
+     5305
+    ],
+    [
+     "Tschunowkin: Bergschrund",
+     38.518869,
+     72.342965,
+     5498
+    ],
+    [
+     "Tschunowkin: Ende der Mittelwand",
+     38.514119,
+     72.34596,
+     6230
+    ],
+    [
+     "Tschunowkin: Ausstieg auf den Kamm",
+     38.510375,
+     72.347757,
+     6680
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5498,
+    6230,
+    6680
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_NNW_PUTINZEW_1979": {
+   "punkte": [
+    [
+     "Lager am Abdukagor-Gletscher",
+     38.54361,
+     72.31083,
+     5226
+    ],
+    [
+     "Putinzew: Wandfuß",
+     38.517746,
+     72.33967,
+     5485
+    ],
+    [
+     "Putinzew: Wandmitte",
+     38.514002,
+     72.342666,
+     6004
+    ],
+    [
+     "Putinzew: Pfeilerkopf",
+     38.510726,
+     72.344912,
+     6518
+    ],
+    [
+     "Westgrat",
+     38.50979,
+     72.34596,
+     6673
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5485,
+    6004,
+    6673
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_NW_TSCHEREWKO": {
+   "punkte": [
+    [
+     "Lager unter der Nordwestwand",
+     38.529,
+     72.325,
+     5274
+    ],
+    [
+     "Tscherewko: Wandfuß",
+     38.515991,
+     72.336376,
+     5524
+    ],
+    [
+     "Tscherewko: Dreieck",
+     38.513183,
+     72.339072,
+     5872
+    ],
+    [
+     "Tscherewko: Kamin",
+     38.511077,
+     72.341318,
+     6199
+    ],
+    [
+     "Westgrat unten",
+     38.509322,
+     72.342666,
+     6474
+    ],
+    [
+     "Tscherewko: Firngrat",
+     38.50979,
+     72.34596,
+     6673
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5524,
+    5872,
+    6199,
+    6673
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_NW_KONDAKOW_1980": {
+   "punkte": [
+    [
+     "Kondakow: Lager",
+     38.52972,
+     72.30417,
+     5224
+    ],
+    [
+     "Kondakow: Wandfuß",
+     38.515289,
+     72.332183,
+     5613
+    ],
+    [
+     "Kondakow: Wandmitte",
+     38.511077,
+     72.335178,
+     6056
+    ],
+    [
+     "Kondakow: oben",
+     38.508971,
+     72.337874,
+     6266
+    ],
+    [
+     "Westgrat unten",
+     38.509088,
+     72.342666,
+     6497
+    ],
+    [
+     "Westgrat",
+     38.50979,
+     72.34596,
+     6673
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5613,
+    6056,
+    6266
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_NORDHANG_LEBEDEW_1990": {
+   "punkte": [
+    [
+     "Firnmulde des Fedtschenko",
+     38.531,
+     72.36,
+     5451
+    ],
+    [
+     "Eisgrat neben dem Bruch",
+     38.5285,
+     72.365,
+     5611
+    ],
+    [
+     "Biwak 1990 auf 6005",
+     38.5262,
+     72.368,
+     5996
+    ],
+    [
+     "Plateau am Revolutionspass",
+     38.5255,
+     72.3708,
+     6100
+    ],
+    [
+     "Revolutionspass",
+     38.5224,
+     72.372,
+     6290
+    ],
+    [
+     "Firnplateau",
+     38.518,
+     72.367,
+     6357
+    ],
+    [
+     "Nordgipfel",
+     38.512567,
+     72.35836,
+     6835
+    ],
+    [
+     "Senke unter dem Hauptgipfel",
+     38.5116,
+     72.357,
+     6821
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5996,
+    6100,
+    6835,
+    6821
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_NO_HANG_1999": {
+   "punkte": [
+    [
+     "Vorgeschobenes Lager 5800",
+     38.5232,
+     72.389,
+     5678
+    ],
+    [
+     "Eisstufe 6000",
+     38.52597,
+     72.37753,
+     5992
+    ],
+    [
+     "Revolutionspass",
+     38.5224,
+     72.372,
+     6290
+    ],
+    [
+     "Plateau am Vertikalpass",
+     38.5205,
+     72.3695,
+     6227
+    ],
+    [
+     "Oberer Nordosthang",
+     38.5165,
+     72.3612,
+     6585
+    ],
+    [
+     "Senke unter dem Hauptgipfel",
+     38.5116,
+     72.357,
+     6821
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5992,
+    6227,
+    6585
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SUEDGRAT_ARTJUCHIN_1968": {
+   "punkte": [
+    [
+     "Basislager 3700 an der Jasgulemdara",
+     38.3983,
+     72.3275,
+     3671
+    ],
+    [
+     "Moränenhang",
+     38.41982,
+     72.321303,
+     4173
+    ],
+    [
+     "Moräne",
+     38.430722,
+     72.325252,
+     4481
+    ],
+    [
+     "Moräne oben",
+     38.436264,
+     72.331234,
+     4540
+    ],
+    [
+     "Seitental",
+     38.441775,
+     72.335842,
+     4527
+    ],
+    [
+     "Seitental oben",
+     38.447333,
+     72.342512,
+     4652
+    ],
+    [
+     "Hang unter dem Sattel",
+     38.452885,
+     72.348954,
+     4892
+    ],
+    [
+     "Sattel 5150 vor dem Schipka",
+     38.458094,
+     72.3522,
+     5327
+    ],
+    [
+     "Grat zum Schipka",
+     38.460853,
+     72.346714,
+     5654
+    ],
+    [
+     "Firngrat zum Schipka",
+     38.465321,
+     72.34506,
+     5923
+    ],
+    [
+     "Vorkopf",
+     38.472104,
+     72.346187,
+     6111
+    ],
+    [
+     "Pik Schipka",
+     38.475016,
+     72.351467,
+     6223
+    ],
+    [
+     "Nordgrat des Schipka",
+     38.478934,
+     72.353386,
+     5932
+    ],
+    [
+     "Sattel 5700",
+     38.484171,
+     72.353882,
+     5704
+    ],
+    [
+     "Südgrat",
+     38.49003,
+     72.354012,
+     6049
+    ],
+    [
+     "Lager 6500 am Südgrat",
+     38.49444,
+     72.35611,
+     6496
+    ],
+    [
+     "Südgipfel",
+     38.501032,
+     72.358425,
+     6917
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5327,
+    6223,
+    5704,
+    6496,
+    6917
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SW_NEKRASSOW_1968": {
+   "punkte": [
+    [
+     "Sturmlager am Ende der Mittelmoräne",
+     38.4893,
+     72.331,
+     4692
+    ],
+    [
+     "Nekrassow: erste schwarze Wand",
+     38.491902,
+     72.343874,
+     5219
+    ],
+    [
+     "Nekrassow: zweite schwarze Wand",
+     38.495406,
+     72.349565,
+     5873
+    ],
+    [
+     "Biwak um 6300",
+     38.497048,
+     72.352737,
+     6310
+    ],
+    [
+     "Südgipfel",
+     38.501032,
+     72.358425,
+     6917
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5219,
+    5873,
+    6310,
+    6917
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SUEDWAND_IWANOWA_1979": {
+   "punkte": [
+    [
+     "Oberes Chabarwiw-Plateau 5200",
+     38.4842,
+     72.3769,
+     5231
+    ],
+    [
+     "Iwanowa: Eishang",
+     38.4861,
+     72.359,
+     5671
+    ],
+    [
+     "Iwanowa: Pfeiler",
+     38.4915,
+     72.3588,
+     6034
+    ],
+    [
+     "Lager 6400 am Südgrat",
+     38.4949,
+     72.3581,
+     6409
+    ],
+    [
+     "Südgipfel",
+     38.501032,
+     72.358425,
+     6917
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5671,
+    6034,
+    6409,
+    6917
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SO_WAND_SAIDLER_1979": {
+   "punkte": [
+    [
+     "Saidler: Lager am Chabarwiw-Gletscher",
+     38.4735,
+     72.3807,
+     4839
+    ],
+    [
+     "Saidler: Wandfuß",
+     38.4859,
+     72.367,
+     5549
+    ],
+    [
+     "Südostwand Mitte",
+     38.4918,
+     72.3649,
+     5933
+    ],
+    [
+     "Sattel zum Tumanny",
+     38.498,
+     72.3703,
+     6420
+    ],
+    [
+     "Schulterkopf",
+     38.500835,
+     72.369668,
+     6540
+    ],
+    [
+     "Saidler: Schulter",
+     38.5008,
+     72.3638,
+     6598
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5549,
+    6420,
+    6598
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_GEGENPFEILER_STAROSELZ_1969": {
+   "punkte": [
+    [
+     "Staroselz: Lager",
+     38.4872,
+     72.3345,
+     4721
+    ],
+    [
+     "Staroselz: Pfeilerfuß",
+     38.486757,
+     72.347139,
+     5283
+    ],
+    [
+     "Staroselz: Pfeilerkopf",
+     38.488595,
+     72.352115,
+     5868
+    ],
+    [
+     "Staroselz: Südgrat",
+     38.494965,
+     72.355381,
+     6485
+    ],
+    [
+     "Südgipfel",
+     38.501032,
+     72.358425,
+     6917
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5283,
+    5868,
+    6485
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SW_STUDENIN_1979": {
+   "punkte": [
+    [
+     "Studenin: Lager",
+     38.49,
+     72.3325,
+     4705
+    ],
+    [
+     "Studenin: Wandfuß",
+     38.490065,
+     72.343718,
+     5080
+    ],
+    [
+     "Studenin: Wandmitte",
+     38.493323,
+     72.35056,
+     5831
+    ],
+    [
+     "Studenin: oben",
+     38.49619,
+     72.354914,
+     6495
+    ],
+    [
+     "Südgipfel",
+     38.501032,
+     72.358425,
+     6917
+    ],
+    [
+     "Firnfeld zwischen Südgipfel und Hauptgipfel",
+     38.505,
+     72.3565,
+     6719
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5080,
+    5831,
+    6495
+   ]
+  },
+  "MM_NEU_INDEPENDENCE_PEAK_SW_CHAZKEWITSCH_1977": {
+   "punkte": [
+    [
+     "Chazkewitsch: Lager",
+     38.4915,
+     72.331,
+     4714
+    ],
+    [
+     "Chazkewitsch: Wandfuß",
+     38.497471,
+     72.33678,
+     5140
+    ],
+    [
+     "Chazkewitsch: Wandmitte",
+     38.503029,
+     72.34014,
+     5943
+    ],
+    [
+     "Ausstieg aus der Wand",
+     38.505855,
+     72.3411,
+     6295
+    ],
+    [
+     "Chazkewitsch: oben",
+     38.5081,
+     72.3433,
+     6571
+    ],
+    [
+     "Westgrat",
+     38.50979,
+     72.34596,
+     6673
+    ],
+    [
+     "Gipfel",
+     38.510273,
+     72.352697,
+     6940
+    ]
+   ],
+   "enden": [
+    5140,
+    5943,
+    6571
+   ]
+  }
+ },
+ "wegpunkte_grund": "Recherche geschätzt, nach Höhen (Copernicus), Satellitenbild und Namen der Landkarte von Hand gesetzt",
+ "namen": {
+  "Independence Peak": "Independence Peak, Mittelgipfel",
+  "Independence North": "Independence Peak, Nordgipfel"
+ },
+ "namen_umschrift": {
+  "пик Революции Южный": "Independence Peak, Südgipfel",
+  "Парижской Коммуны": "Pik Pariser Kommune",
+  "26 Бакинских Комиссаров": "Pik der 26 Kommissare von Baku",
+  "Парижской Коммуны Западный": "Pik Pariser Kommune West",
+  "Истиклол": "Independence Peak",
+  "Передовой": "Pik Peredowoi",
+  "Удачный": "Pik Udatschny",
+  "пик Лавочкина": "Pik Lawotschkin",
+  "Новичок": "Pik Nowitschok",
+  "Армейцев": "Pik Armeizew",
+  "Туманный": "Pik Tumanny",
+  "Советских Альпинистов": "Pik der Sowjetischen Alpinisten",
+  "Снежный": "Pik Sneschny",
+  "Вспомогателей": "Pik Wspomogatelei",
+  "Шипка": "Pik Schipka",
+  "Чехословакия": "Pik Tschechoslowakei",
+  "50 лет Советской Армии": "Pik 50 Jahre Sowjetarmee",
+  "Болгария": "Pik Bulgarien",
+  "пик Малыш": "Pik Malysch",
+  "Златоуст": "Pik Slatoust",
+  "пик Ковшовых": "Pik Kowschowych",
+  "Химик": "Pik Chimik",
+  "Фиккера": "Pik Ficker",
+  "Советских Космонавтов": "Pik der Sowjetischen Kosmonauten",
+  "СКАН": "Pik SKAN",
+  "Рокоссовского": "Pik Rokossowski",
+  "пик Крыленко Западный": "Pik Krylenko West",
+  "Паустовского": "Pik Paustowski",
+  "Омара Хайяма": "Pik Omar Chajjam",
+  "Молодых Высотников": "Pik der Jungen Höhenbergsteiger",
+  "Крыленко": "Pik Krylenko",
+  "Королева": "Pik Koroljow",
+  "Докучаева": "Pik Dokutschajew",
+  "Грина": "Pik Grin",
+  "Скворцова": "Pik Skworzow",
+  "Носова": "Pik Nossow",
+  "Геппа": "Pik Gepp",
+  "Аносова": "Pik Anossow",
+  "пик Шверника": "Pik Schwernik",
+  "Ховраздара": "Pik Chowrasdara",
+  "Рига": "Pik Riga",
+  "Советских Профсоюзов": "Pik der Sowjetischen Gewerkschaften",
+  "Полосатый": "Pik Polossaty",
+  "Шварценгорн": "Schwarzenhorn",
+  "Юбилейная": "Pik Jubileinaja",
+  "Малый Шварценгорн": "Kleines Schwarzenhorn",
+  "Ослиные Уши": "Pik Oslinyje Uschi"
+ },
+ "gipfel_dazu": [
+  {
+   "name": "Pik der 26 Kommissare von Baku",
+   "lat": 38.50577,
+   "lon": 72.321101,
+   "z": 6842,
+   "suche_m": 100
+  }
+ ],
+ "gras_bis": 4200,
+ "offen_punkte": [
+  "Höhen nur aus Copernicus mit 30 m, die 8-m-Messung der NASA hat hier nichts gemessen. Die Wände sind dadurch zu glatt, die echten Überhänge fehlen.",
+  "Gestein ist überall Granit, geschätzt. Eine geologische Karte wurde nicht gefunden.",
+  "Schneegrenze 4.900 m nach der Gleichgewichtslinie des Fedtschenko-Gletschers (rund 4.800 m), Baumgrenze 3.200 m geschätzt.",
+  "Alle Linien sind nach Beschreibung, Gelände und Satellitenbild von Hand gelegt. Von den Routen Kondakow, Staroselz, Studenin und Chazkewitsch ist nur die Seite des Bergs belegt.",
+  "Die Lager am Südwestkessel liegen auf dem heutigen Gletscher bei rund 4.700 m, die Berichte nennen 4.850 bis 4.900 m.",
+  "Der Sattel vor dem Pik Schipka liegt im Gelände auf 5.330 m, der Bericht nennt 5.150 m. Der Zustieg dorthin durch das westliche Seitental ist geschätzt.",
+  "Die Firnmulde der Route von 1990 liegt im Becken westlich des Revolutionspasses, auf der beschriebenen Höhe von 5.450 m. Der genaue Platz ist geschätzt.",
+  "Pik der 26 Kommissare von Baku ist auf 6.842 m (OpenStreetMap) angehoben, im Gelände fehlten rund 80 m."
+ ],
+ "folgt_route": {
+  "ROUTE_REVOLUTION_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE": "ROUTE_INDEPENDENCE_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE",
+  "ROUTE_REVOLUTION_PEAK_YAZGULEM_RIDGE_TRAVERSE_ROUTE": "ROUTE_INDEPENDENCE_PEAK_NORTHWEST_FACE_FEDCHENKO_SIDE"
+ },
+ "routen_korrektur": [
+  {
+   "route": "ROUTE_REVOLUTION_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE",
+   "setze": {
+    "wegpunkte": [
+     {
+      "name": "Gipfel",
+      "lat": 38.510273,
+      "lon": 72.352697,
+      "z": 6940,
+      "genau": "belegt"
+     }
+    ]
+   },
+   "grund": "Verweis auf dieselbe Route unter dem heutigen Namen, in der Recherche ohne Wegpunkte"
+  },
+  {
+   "route": "ROUTE_REVOLUTION_PEAK_YAZGULEM_RIDGE_TRAVERSE_ROUTE",
+   "setze": {
+    "wegpunkte": [
+     {
+      "name": "Gipfel",
+      "lat": 38.510273,
+      "lon": 72.352697,
+      "z": 6940,
+      "genau": "belegt"
+     }
+    ]
+   },
+   "grund": "Verweis auf dieselbe Route unter dem heutigen Namen, in der Recherche ohne Wegpunkte"
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "grenze_punkte": [
+  {
+   "name": "P1",
+   "lat": 38.56407,
+   "lon": 72.30976
+  },
+  {
+   "name": "P2",
+   "lat": 38.55793,
+   "lon": 72.30103
+  },
+  {
+   "name": "P3",
+   "lat": 38.55025,
+   "lon": 72.29616
+  },
+  {
+   "name": "P4",
+   "lat": 38.54258,
+   "lon": 72.29197
+  },
+  {
+   "name": "P5",
+   "lat": 38.53493,
+   "lon": 72.28847
+  },
+  {
+   "name": "P6",
+   "lat": 38.52734,
+   "lon": 72.28738
+  },
+  {
+   "name": "P7",
+   "lat": 38.51988,
+   "lon": 72.29214
+  },
+  {
+   "name": "P8",
+   "lat": 38.51234,
+   "lon": 72.29345
+  },
+  {
+   "name": "P9",
+   "lat": 38.50483,
+   "lon": 72.2958
+  },
+  {
+   "name": "P10",
+   "lat": 38.49729,
+   "lon": 72.29711
+  },
+  {
+   "name": "P11",
+   "lat": 38.4898,
+   "lon": 72.30048
+  },
+  {
+   "name": "P12",
+   "lat": 38.48233,
+   "lon": 72.30489
+  },
+  {
+   "name": "P13",
+   "lat": 38.47474,
+   "lon": 72.3038
+  },
+  {
+   "name": "P14",
+   "lat": 38.46707,
+   "lon": 72.29961
+  },
+  {
+   "name": "P15",
+   "lat": 38.45947,
+   "lon": 72.29818
+  },
+  {
+   "name": "P16",
+   "lat": 38.45195,
+   "lon": 72.30018
+  },
+  {
+   "name": "P17",
+   "lat": 38.44437,
+   "lon": 72.29943
+  },
+  {
+   "name": "P18",
+   "lat": 38.43669,
+   "lon": 72.2949
+  },
+  {
+   "name": "P19",
+   "lat": 38.42917,
+   "lon": 72.2969
+  },
+  {
+   "name": "P20",
+   "lat": 38.42177,
+   "lon": 72.30405
+  },
+  {
+   "name": "P21",
+   "lat": 38.4142,
+   "lon": 72.30433
+  },
+  {
+   "name": "P22",
+   "lat": 38.40663,
+   "lon": 72.30393
+  },
+  {
+   "name": "P23",
+   "lat": 38.39916,
+   "lon": 72.30833
+  },
+  {
+   "name": "P24",
+   "lat": 38.39169,
+   "lon": 72.31273
+  },
+  {
+   "name": "P25",
+   "lat": 38.38594,
+   "lon": 72.32118
+  },
+  {
+   "name": "P26",
+   "lat": 38.38508,
+   "lon": 72.33083
+  },
+  {
+   "name": "P27",
+   "lat": 38.3853,
+   "lon": 72.34044
+  },
+  {
+   "name": "P28",
+   "lat": 38.39087,
+   "lon": 72.34779
+  },
+  {
+   "name": "P29",
+   "lat": 38.3983,
+   "lon": 72.3537
+  },
+  {
+   "name": "P30",
+   "lat": 38.40604,
+   "lon": 72.36132
+  },
+  {
+   "name": "P31",
+   "lat": 38.40869,
+   "lon": 72.37084
+  },
+  {
+   "name": "P32",
+   "lat": 38.41609,
+   "lon": 72.37538
+  },
+  {
+   "name": "P33",
+   "lat": 38.42358,
+   "lon": 72.38404
+  },
+  {
+   "name": "P34",
+   "lat": 38.43119,
+   "lon": 72.38583
+  },
+  {
+   "name": "P35",
+   "lat": 38.43653,
+   "lon": 72.39492
+  },
+  {
+   "name": "P36",
+   "lat": 38.4389,
+   "lon": 72.40445
+  },
+  {
+   "name": "P37",
+   "lat": 38.44652,
+   "lon": 72.40659
+  },
+  {
+   "name": "P38",
+   "lat": 38.45403,
+   "lon": 72.40391
+  },
+  {
+   "name": "P39",
+   "lat": 38.46163,
+   "lon": 72.40536
+  },
+  {
+   "name": "P40",
+   "lat": 38.46778,
+   "lon": 72.41476
+  },
+  {
+   "name": "P41",
+   "lat": 38.46637,
+   "lon": 72.42444
+  },
+  {
+   "name": "P42",
+   "lat": 38.47004,
+   "lon": 72.43153
+  },
+  {
+   "name": "P43",
+   "lat": 38.47761,
+   "lon": 72.43126
+  },
+  {
+   "name": "P44",
+   "lat": 38.48524,
+   "lon": 72.43443
+  },
+  {
+   "name": "P45",
+   "lat": 38.48788,
+   "lon": 72.44362
+  },
+  {
+   "name": "P46",
+   "lat": 38.4916,
+   "lon": 72.45312
+  },
+  {
+   "name": "P47",
+   "lat": 38.49913,
+   "lon": 72.45148
+  },
+  {
+   "name": "P48",
+   "lat": 38.50671,
+   "lon": 72.4519
+  },
+  {
+   "name": "P49",
+   "lat": 38.51414,
+   "lon": 72.45783
+  },
+  {
+   "name": "P50",
+   "lat": 38.52177,
+   "lon": 72.461
+  },
+  {
+   "name": "P51",
+   "lat": 38.5289,
+   "lon": 72.46557
+  },
+  {
+   "name": "P52",
+   "lat": 38.52965,
+   "lon": 72.47518
+  },
+  {
+   "name": "P53",
+   "lat": 38.52688,
+   "lon": 72.48491
+  },
+  {
+   "name": "P54",
+   "lat": 38.52709,
+   "lon": 72.49454
+  },
+  {
+   "name": "P55",
+   "lat": 38.53242,
+   "lon": 72.50364
+  },
+  {
+   "name": "P56",
+   "lat": 38.54007,
+   "lon": 72.50716
+  },
+  {
+   "name": "P57",
+   "lat": 38.54764,
+   "lon": 72.50725
+  },
+  {
+   "name": "P58",
+   "lat": 38.5518,
+   "lon": 72.49953
+  },
+  {
+   "name": "P59",
+   "lat": 38.55321,
+   "lon": 72.48984
+  },
+  {
+   "name": "P60",
+   "lat": 38.55084,
+   "lon": 72.48029
+  },
+  {
+   "name": "P61",
+   "lat": 38.54739,
+   "lon": 72.47077
+  },
+  {
+   "name": "P62",
+   "lat": 38.54206,
+   "lon": 72.46166
+  },
+  {
+   "name": "P63",
+   "lat": 38.53835,
+   "lon": 72.4525
+  },
+  {
+   "name": "P64",
+   "lat": 38.53706,
+   "lon": 72.44291
+  },
+  {
+   "name": "P65",
+   "lat": 38.53685,
+   "lon": 72.43328
+  },
+  {
+   "name": "P66",
+   "lat": 38.54293,
+   "lon": 72.42722
+  },
+  {
+   "name": "P67",
+   "lat": 38.55037,
+   "lon": 72.42144
+  },
+  {
+   "name": "P68",
+   "lat": 38.55178,
+   "lon": 72.41176
+  },
+  {
+   "name": "P69",
+   "lat": 38.55184,
+   "lon": 72.40212
+  },
+  {
+   "name": "P70",
+   "lat": 38.55459,
+   "lon": 72.39238
+  },
+  {
+   "name": "P71",
+   "lat": 38.55438,
+   "lon": 72.38275
+  },
+  {
+   "name": "P72",
+   "lat": 38.54852,
+   "lon": 72.3747
+  },
+  {
+   "name": "P73",
+   "lat": 38.54536,
+   "lon": 72.36655
+  },
+  {
+   "name": "P74",
+   "lat": 38.54596,
+   "lon": 72.3569
+  },
+  {
+   "name": "P75",
+   "lat": 38.5452,
+   "lon": 72.34729
+  },
+  {
+   "name": "P76",
+   "lat": 38.54714,
+   "lon": 72.33758
+  },
+  {
+   "name": "P77",
+   "lat": 38.55209,
+   "lon": 72.32948
+  },
+  {
+   "name": "P78",
+   "lat": 38.55978,
+   "lon": 72.3347
+  },
+  {
+   "name": "P79",
+   "lat": 38.56452,
+   "lon": 72.32902
+  },
+  {
+   "name": "P80",
+   "lat": 38.56429,
+   "lon": 72.31939
+  }
+ ],
+ "grenze_regel": "Tallinie in einem Ring um alle Routen und Lager, ohne die schmalen Zipfel auf den Gletschern im Norden und Osten. Über die Kämme im Westen, Norden und Osten von Hand geführt, weil sie dort weiterlaufen",
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_INDEPENDENCE_PEAK_SUEDGRAT_ARTJUCHIN_1968",
+   "abschnitt": "Gletscher",
+   "setze": {
+    "baustein": "Weg und Geröll",
+    "name": "Moräne und Gletscher",
+    "fels": 1,
+    "eis": 1
+   },
+   "grund": "Der Zustieg von 3.680 bis 5.330 m führt im Satellitenbild fast nur über Moräne und Geröll"
+  }
+ ]
+}

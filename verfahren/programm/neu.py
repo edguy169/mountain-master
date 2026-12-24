@@ -40,7 +40,8 @@ def anlegen(st,land=None,zu={}):
     if vulkan and land in('sierra','grob','alpen'):      # Gestein laut Recherche: Vulkan dazu. Dessen Vorgaben gelten für die Tropen, weiter weg vom Äquator gibt es eine Schattenseite und gemessenes Eis
         K['landschaft']=[land,'vulkan'];K['res']=K.get('res',L['res']);K['bild_res']=L.get('bild_res',2*K['res']);L=dict(L,gestein=laden.LS['landschaften']['vulkan']['gestein']);print('Vulkan laut Recherche, Landschaft',K['landschaft'])
         if abs(la)>23.5:K['schattenseite']='Nord' if la>0 else 'Süd';K['spalten_geschaetzt']=None
-    if len(zi)<=2 and not L.get('grenze_ring'):K['grenze_ring']=dict(kern_m=1500,schliessen_m=3000,weit_m=3000)      # ein einzelner Berg: Tallinie in einem Ring um Gipfel, Routen und Hütten, sonst läuft die Grenze bis ins ferne Vorland
+    fern_=max((float(np.hypot((Z[p]['lat']-Z[q]['lat'])*111.3,(Z[p]['lon']-Z[q]['lon'])*111.3*np.cos(np.radians(la)))) for p in zi for q in zi if p in Z and q in Z),default=0)      # zwei Ziele weit auseinander brauchen auch das Gelände dazwischen
+    if len(zi)<=2 and fern_<6 and not L.get('grenze_ring'):K['grenze_ring']=dict(kern_m=1500,schliessen_m=3000,weit_m=3000)      # ein einzelner Berg: Tallinie in einem Ring um Gipfel, Routen und Hütten, sonst läuft die Grenze bis ins ferne Vorland
     K['gestein']=dict(L.get('gestein') or dict(standard='Gneis',fest=1,flaechen=[]))
     K['gipfel']=[dict(name=Z[i]['name'],lat=Z[i]['lat'],lon=Z[i]['lon'],z=int(round(float(Z[i]['hoehe']))),id=i,suche_m=150) for i in zi if i in Z];fehlt=[i for i in zi if i not in Z];K['waende']=[];K['leichteste_frei']={}
     for g in K['gipfel']:      # Kartenliste gegen Recherche. Am Illimani lag die Liste 2,5 km daneben, das Heben des Gipfels hätte dort den falschen Berg verformt
