@@ -116,3 +116,5 @@ S3a und S3b sind geprüft und angenommen, 190 Prüfungen und alle 13 Proben in O
 4. Angst, Trauer und Schreck (P54, P129) kommen erst mit S4.1.
 
 Für beide Nachträge gelten die Regeln von oben: eigene Prüfungen, feste Lagen, Tempo, Bericht ergänzen, hochladen, dann warten.
+
+S3.8 ist am 24.12.2026 geprüft und angenommen (195 Prüfungen, alle Proben in Ordnung). Frage 9 (Trocknen ohne Sonne wie im Zelt) gilt wie vorgeschlagen.
