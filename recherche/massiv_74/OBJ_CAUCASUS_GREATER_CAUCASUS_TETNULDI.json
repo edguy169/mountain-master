@@ -1,0 +1,1566 @@
+{
+ "ziel": "OBJ_CAUCASUS_GREATER_CAUCASUS_TETNULDI",
+ "name": "Tetnuldi",
+ "hoehe": 4858,
+ "lat": 43.03067,
+ "lon": 42.99329,
+ "gestein": [
+  {
+   "was": "Südpfeiler",
+   "gestein": "Granit",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216883"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Tetnuldi",
+   "lat": 43.03067,
+   "lon": 42.99329,
+   "z": 4858,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.03067&mlon=42.99329"
+  },
+  {
+   "art": "scharte",
+   "name": "Dobrowolski Sattel",
+   "lat": 43.03246,
+   "lon": 43.00545,
+   "z": 4220,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.03067&mlon=42.99329"
+  },
+  {
+   "art": "scharte",
+   "name": "Nageb Pass",
+   "lat": 43.02445,
+   "lon": 42.96672,
+   "z": 3732,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.03067&mlon=42.99329"
+  },
+  {
+   "art": "huette",
+   "name": "Amaranten Nest",
+   "lat": 43.01955,
+   "lon": 42.96531,
+   "z": 3400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": true,
+   "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+  },
+  {
+   "art": "ort",
+   "name": "Adischi",
+   "lat": 42.99676,
+   "lon": 42.9135,
+   "z": 2100,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/?mlat=43.03067&mlon=42.99329"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_TETNULDI_SOUTHWEST_RIDGE_FIRST_ASCENT_CLASSIC_ROUTE",
+   "name": "Südwestgrat (Freshfield)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "erstbegeher": "Douglas Freshfield, François Devouassoud, Michel Devouassoud, Joseph Désailloud",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lagerwiese unter der Moräne",
+     "lat": 43.01485,
+     "lon": 42.94734,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amaranten Nest",
+     "lat": 43.01955,
+     "lon": 42.96531,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager",
+     "lat": 43.02395,
+     "lon": 42.97122,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Westwand",
+     "lat": 43.026,
+     "lon": 42.981,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Südwestgrat",
+     "lat": 43.0273,
+     "lon": 42.9865,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schneehang",
+     "von_z": 2930,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Steile Schneehänge zum Gletscher",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Querung unter der Westwand",
+     "von_z": 3750,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Steilstück zum Grat",
+     "von_z": 4100,
+     "bis_z": 4350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 4350,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411",
+    "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/",
+    "https://publications.americanalpineclub.org/articles/13201213955"
+   ],
+   "offen": "Erstbesteigung des Berges 1887 (AAJ). Grad 2B (summitpost, AAJ). Höhe der Lager nach summitpost, Koordinaten nach OSM, obere Punkte geschätzt.",
+   "gesucht": [
+    "Тетнульд по юго-западному гребню 3А описание маршрута ночевки перевал Тетнульд",
+    "Freshfield 1887 Tetnuld first ascent southwest ridge Devouassoud Powell",
+    "Tetnuldi southwest ridge normal route 2B from Adishi description"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TETNULDI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "erstbegeher": "Douglas Freshfield, François Devouassoud, Michel Devouassoud, Joseph Désailloud",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lagerwiese unter der Moräne",
+     "lat": 43.01485,
+     "lon": 42.94734,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amaranten Nest",
+     "lat": 43.01955,
+     "lon": 42.96531,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager",
+     "lat": 43.02395,
+     "lon": 42.97122,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Westwand",
+     "lat": 43.026,
+     "lon": 42.981,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Südwestgrat",
+     "lat": 43.0273,
+     "lon": 42.9865,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schneehang",
+     "von_z": 2930,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Steile Schneehänge zum Gletscher",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Querung unter der Westwand",
+     "von_z": 3750,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Steilstück zum Grat",
+     "von_z": 4100,
+     "bis_z": 4350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 4350,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411",
+    "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/",
+    "https://publications.americanalpineclub.org/articles/13201213955"
+   ],
+   "offen": "Erstbesteigung des Berges 1887 (AAJ). Grad 2B (summitpost, AAJ). Höhe der Lager nach summitpost, Koordinaten nach OSM, obere Punkte geschätzt.",
+   "gesucht": [
+    "Тетнульд по юго-западному гребню 3А описание маршрута ночевки перевал Тетнульд",
+    "Freshfield 1887 Tetnuld first ascent southwest ridge Devouassoud Powell",
+    "Tetnuldi southwest ridge normal route 2B from Adishi description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TETNULDI_SOUTHWEST_RIDGE_FIRST_ASCENT_CLASSIC_ROUTE"
+  },
+  {
+   "id": "MM_NEU_TETNULDI_ABSTIEG",
+   "name": "Abstieg über den Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "erstbegeher": "Douglas Freshfield, François Devouassoud, Michel Devouassoud, Joseph Désailloud",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "2B (russisch)",
+   "grad_uiaa": "II+",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lagerwiese unter der Moräne",
+     "lat": 43.01485,
+     "lon": 42.94734,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Amaranten Nest",
+     "lat": 43.01955,
+     "lon": 42.96531,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherlager",
+     "lat": 43.02395,
+     "lon": 42.97122,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Westwand",
+     "lat": 43.026,
+     "lon": 42.981,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Südwestgrat",
+     "lat": 43.0273,
+     "lon": 42.9865,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Schneehang",
+     "von_z": 2930,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Steile Schneehänge zum Gletscher",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Querung unter der Westwand",
+     "von_z": 3750,
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Steilstück zum Grat",
+     "von_z": 4100,
+     "bis_z": 4350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 4350,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/tetnuldi-south-west-ridge/1005411",
+    "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/",
+    "https://publications.americanalpineclub.org/articles/13201213955"
+   ],
+   "offen": "Erstbesteigung des Berges 1887 (AAJ). Grad 2B (summitpost, AAJ). Höhe der Lager nach summitpost, Koordinaten nach OSM, obere Punkte geschätzt.",
+   "gesucht": [
+    "Тетнульд по юго-западному гребню 3А описание маршрута ночевки перевал Тетнульд",
+    "Freshfield 1887 Tetnuld first ascent southwest ridge Devouassoud Powell",
+    "Tetnuldi southwest ridge normal route 2B from Adishi description"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TETNULDI_SOUTHWEST_RIDGE_FIRST_ASCENT_CLASSIC_ROUTE"
+  },
+  {
+   "id": "ROUTE_TETNULDI_NORTH_FACE_TAYLORJENKINS",
+   "name": "Nordwand links (Taylor und Jenkins)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "erstbegeher": "Michael S. Taylor, John R. Jenkins",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordwand links",
+     "lat": 43.0405,
+     "lon": 42.9975,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Wandmitte",
+     "lat": 43.0362,
+     "lon": 42.9968,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwand links",
+     "lat": 43.0332,
+     "lon": 42.995,
+     "z": 4520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bergschrund und Einstieg",
+     "von_z": 3650,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    },
+    {
+     "name": "Eisflanke",
+     "von_z": 4150,
+     "bis_z": 4520,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4520,
+     "bis_z": 4858,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213955",
+    "https://publications.americanalpineclub.org/articles/12193822501"
+   ],
+   "offen": "Grad nicht gefunden. Eine sehr ähnliche Linie (Tschechen 1966, Bužek) wird 5B bewertet. 1937 Abstieg über die Ostseite. Linie und Werte geschätzt.",
+   "gesucht": [
+    "Тетнульд по северной стене первопрохождение 1937 Тейлор Дженкинс маршрут",
+    "Jenkins Taylor 1937 Tetnuld north face Oxford Caucasus expedition",
+    "Тетнульд маршрут англичан по левой части северной стены 5Б чехи 1966",
+    "Michael Taylor John Jenkins Tetnuld 1937 north face first ascent climbers",
+    "Beaumont Hodgkin Jenkins 1937 Caucasus Tetnuld north face descent east"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TETNULDI_NORTHEAST_RIDGE_SHINTLMEYSTER",
+   "name": "Nordostgrat (Schintlmeister)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Schintlmeister",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "4A (russisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Oberes Zanner Plateau",
+     "lat": 43.042,
+     "lon": 43.01,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dobrowolski Sattel",
+     "lat": 43.03246,
+     "lon": 43.00545,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": 43.032,
+     "lon": 42.9998,
+     "z": 4470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Plateau in den Sattel",
+     "von_z": 3900,
+     "bis_z": 4220,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/objects/peaks/12652941/materials"
+    },
+    {
+     "name": "Gratstufen",
+     "von_z": 4220,
+     "bis_z": 4470,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    },
+    {
+     "name": "Oberer Nordostgrat",
+     "von_z": 4470,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213955",
+    "https://summitx.info/en/objects/peaks/12652941/materials"
+   ],
+   "offen": "Begehung 1931 nach AAJ. summitx nennt eine Überschreitung Ljalwer bis Tetnuld nach I. Schintlmeister mit 4B. Vornamen der Gruppe nicht belegt. Linie geschätzt.",
+   "gesucht": [
+    "Тетнульд по северо-восточному гребню Шинтльмейстер 1931 маршрут категория",
+    "Schintlmeister 1931 Tetnuld Nordostgrat Erstbegehung Kaukasus",
+    "Tetnuldi northeast ridge 4A Shintlmeister first ascent",
+    "Тетнульд 4А северо-восточный гребень с плато Цаннер восхождение",
+    "Tetnuld northeast ridge climb from Tsanner plateau report"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TETNULDI_TULPANOV_ROUTE_NORTH_FACE",
+   "name": "Nordwand Mitte (Tulpanow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "S. Tulpanow, N. Iwanow, W. Lasarew, W. Andrienko, M. Muchortow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 8,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Mitte",
+     "lat": 43.044,
+     "lon": 42.9935,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsinsel",
+     "lat": 43.0395,
+     "lon": 42.9932,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisnische",
+     "lat": 43.0355,
+     "lon": 42.993,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängendes Eisdach",
+     "lat": 43.0325,
+     "lon": 42.9933,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegshänge",
+     "von_z": 3200,
+     "bis_z": 3850,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751038"
+    },
+    {
+     "name": "Eisrinne",
+     "von_z": 3850,
+     "bis_z": 4300,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751038"
+    },
+    {
+     "name": "Obere Eisflanke",
+     "von_z": 4300,
+     "bis_z": 4650,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751038"
+    },
+    {
+     "name": "Eisdach",
+     "von_z": 4650,
+     "bis_z": 4750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 8,
+     "steil_grad": 100,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751038"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4750,
+     "bis_z": 4858,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64751038"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64751038",
+    "https://publications.americanalpineclub.org/articles/13201213955"
+   ],
+   "offen": "11. bis 13. August 1982, 1780 m Höhe, 2190 m Länge. Laut AAJ heute wegen Eisbrüchen wohl nicht machbar. Höhen der Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Тетнульд маршрут Тюльпанова по центру северной стены 1982 категория",
+    "Тульпанов 1982 Тетнульд школа инструкторов первопрохождение северная стена Безенги",
+    "Tulpanov route Tetnuldi north face 1982 repeat"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TETNULDI_NORTH_FACE_PODDUBNOVKURALIESOV",
+   "name": "Nordwand rechts (Poddubnow und Kuraliesow)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2016,
+   "erstbegeher": "Michailo Poddubnow, Maxim Kuraliesow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "TD-, WI3",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Nordseitenlager",
+     "lat": 43.041,
+     "lon": 42.9895,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kulouar rechts",
+     "lat": 43.0368,
+     "lon": 42.9892,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spaltenbiwak",
+     "lat": 43.0345,
+     "lon": 42.9895,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordwestsporn",
+     "lat": 43.0325,
+     "lon": 42.9912,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnrinne",
+     "von_z": 3570,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    },
+    {
+     "name": "Vereiste Rinne",
+     "von_z": 4100,
+     "bis_z": 4420,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    },
+    {
+     "name": "Zum Sporn",
+     "von_z": 4420,
+     "bis_z": 4650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    },
+    {
+     "name": "Oberer Nordwestsporn",
+     "von_z": 4650,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201213955"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201213955"
+   ],
+   "offen": "27. und 28. Juli 2016, 1100 m. Abstieg über den Südwestgrat. Lagerhöhen belegt, Koordinaten geschätzt.",
+   "gesucht": [
+    "Поддубнов Куралесов 2016 Тетнульд северная стена новый маршрут",
+    "Poddubnov Kuraliesov 2016 Tetnuldi north face Ukrainian route WI3",
+    "Піддубнов Куралєсов Тетнульді північна стіна 2016 новий маршрут",
+    "Mykhailo Poddubnov Tetnuldi 2016 new route right side north face couloir",
+    "Куралесов Тетнульд 2016 кулуар северной стены восхождение украинцы отчет"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TETNULDI_WEST_FACE_2011_GEORGIAN_ROUTE",
+   "name": "Westwand rechts des Felssporns (Georgier 2011)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "große georgische Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "3B (russisch)",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand rechts",
+     "lat": 43.0283,
+     "lon": 42.9845,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechts neben dem Felssporn",
+     "lat": 43.029,
+     "lon": 42.9878,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Südgrat",
+     "lat": 43.0293,
+     "lon": 42.9908,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang unten",
+     "von_z": 4150,
+     "bis_z": 4450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    },
+    {
+     "name": "Eishang oben",
+     "von_z": 4450,
+     "bis_z": 4680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    },
+    {
+     "name": "Gratausstieg",
+     "von_z": 4680,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/",
+    "https://publications.americanalpineclub.org/articles/13201216066"
+   ],
+   "offen": "Namen der Gruppe nicht gefunden. Verlauf rechts des Sporns nach AAJ, Höhen geschätzt.",
+   "gesucht": [
+    "Тетнульд по западной стене грузинские альпинисты 2011 новый маршрут",
+    "Tetnuldi west face 2011 Georgian team first ascent 3B right of rock buttress",
+    "თეთნულდი დასავლეთ კედელი 2011 ქართველი ალპინისტები პირველად",
+    "Грузинские альпинисты 2011 Тетнульди западная стена 3Б первое прохождение",
+    "Tetnuldi first ascent of west face 2011 large Georgian team names"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TETNULDI_WEST_FACE_HORSKYNOVOSAD",
+   "name": "Westwand links des Felssporns (Horsky und Novosad)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2013,
+   "erstbegeher": "Tomas Horsky, Petr Novosad",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "4A (russisch)",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sattellager",
+     "lat": 43.02445,
+     "lon": 42.96645,
+     "z": 3732,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 43.0308,
+     "lon": 42.9842,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Entlang der Felsen",
+     "lat": 43.0312,
+     "lon": 42.9885,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Grat",
+     "lat": 43.0303,
+     "lon": 42.9915,
+     "z": 4710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch über den Gletscher",
+     "von_z": 3732,
+     "bis_z": 4150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/859170"
+    },
+    {
+     "name": "Zwischen Eisbruch und Felsen",
+     "von_z": 4150,
+     "bis_z": 4500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/859170"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 4500,
+     "bis_z": 4710,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/859170"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4710,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/859170"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/west-face/859170",
+    "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/",
+    "https://publications.americanalpineclub.org/articles/13201216066"
+   ],
+   "offen": "30. Juni 2013. Höchstens etwa 70 Grad. Sattellager auf der Höhe des Nagebpasses angesetzt, Wandpunkte geschätzt.",
+   "gesucht": [
+    "Horský Novosad Tetnuldi 2013 západní stěna nová cesta",
+    "Tetnuldi west face Czech route 4A Horsky repeat",
+    "Тетнульд западная стена чешский маршрут 4А Горски Новосад"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TETNULDI_QURDIANI_ROUTE_WEST_FACE",
+   "name": "Westwand direkt (Kurdiani, solo)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": "Temur Kurdiani",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "5A/M5+",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hochlager",
+     "lat": 43.029,
+     "lon": 42.9762,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft",
+     "lat": 43.0297,
+     "lon": 42.983,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granitwand",
+     "lat": 43.0298,
+     "lon": 42.9875,
+     "z": 4420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat oben",
+     "lat": 43.0296,
+     "lon": 42.9912,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zur Randkluft",
+     "von_z": 3600,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    },
+    {
+     "name": "Eis und gemischtes Gelände",
+     "von_z": 4000,
+     "bis_z": 4420,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/mount-tetnuldi-georgia-temur-kurdiani-solos-new-route-west-face.html"
+    },
+    {
+     "name": "Granitwand",
+     "von_z": 4420,
+     "bis_z": 4620,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    },
+    {
+     "name": "Schneehang zum Grat",
+     "von_z": 4620,
+     "bis_z": 4700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4700,
+     "bis_z": 4858,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/tetnuldi-west-face-new-route/",
+    "https://www.planetmountain.com/en/news/alpinism/mount-tetnuldi-georgia-temur-kurdiani-solos-new-route-west-face.html"
+   ],
+   "offen": "16. Oktober 2020, etwa vier Stunden ohne Seil. Lager 3600 m laut AAJ, 4000 m laut planetmountain. Fels aus M5+ geschätzt.",
+   "gesucht": [
+    "Temur Kurdiani 2020 Tetnuldi west face solo new route line description",
+    "Курдиани соло по западной стене Тетнульди 2020 5А M5",
+    "თემურ ყურდიანი თეთნულდი 2020 სოლო ახალი მარშრუტი"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TETNULDI_SUEDWAND_2023",
+   "name": "Südwand (Badriaschwili und Kurdiani)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2023,
+   "erstbegeher": "Artschil Badriaschwili, Temo Kurdiani",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "4A/4B",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Südwand",
+     "lat": 43.012,
+     "lon": 42.99,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Links des Südpfeilers",
+     "lat": 43.019,
+     "lon": 42.9925,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": 43.0228,
+     "lon": 42.9928,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnschneide",
+     "lat": 43.027,
+     "lon": 42.9934,
+     "z": 4480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Tetnuldi",
+     "lat": 43.03067,
+     "lon": 42.99329,
+     "z": 4858,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil links vom Pfeiler",
+     "von_z": 3100,
+     "bis_z": 3650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216883"
+    },
+    {
+     "name": "Westseite des Pfeilers",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216883"
+    },
+    {
+     "name": "Firnschneide",
+     "von_z": 4000,
+     "bis_z": 4480,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216883"
+    },
+    {
+     "name": "Felsbänder zum Gipfel",
+     "von_z": 4480,
+     "bis_z": 4858,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216883"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216883"
+   ],
+   "offen": "1700 m, Abstieg über den Südwestgrat. Höhen und Koordinaten bis auf Lager und Pfeilerkopf geschätzt.",
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  }
+ ]
+}
