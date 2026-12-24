@@ -1375,11 +1375,11 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 270.1 Ellesmere Island, Barbeau Peak (1 Ziele, 2 Einträge)
 
-- [ ] Barbeau Peak (2616 m), 2, `recherche/massiv_219/OBJ_ARCTIC_ELLESMERE_ISLAND_BARBEAU_PEAK.json`
+- [x] Barbeau Peak (2616 m), 2, `recherche/massiv_219/OBJ_ARCTIC_ELLESMERE_ISLAND_BARBEAU_PEAK.json`
 
 ### Stück 271.1 Ellesmere Island, Commonwealth Mountain (1 Ziele, 1 Einträge)
 
-- [ ] Commonwealth Mountain (2225 m), 1, `recherche/massiv_219/OBJ_ARCTIC_ELLESMERE_ISLAND_COMMONWEALTH_MOUNTAIN.json`
+- [x] Commonwealth Mountain (2225 m), 1, `recherche/massiv_219/OBJ_ARCTIC_ELLESMERE_ISLAND_COMMONWEALTH_MOUNTAIN.json`
 
 ### Stück 209.1 Baffin Island, Auyuittuq (4 Ziele, 15 Einträge)
 

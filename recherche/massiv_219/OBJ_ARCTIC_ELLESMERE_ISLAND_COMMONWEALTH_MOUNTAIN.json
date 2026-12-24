@@ -1,0 +1,373 @@
+{
+ "ziel": "OBJ_ARCTIC_ELLESMERE_ISLAND_COMMONWEALTH_MOUNTAIN",
+ "name": "Commonwealth Mountain",
+ "hoehe": 2225,
+ "lat": 82.40111,
+ "lon": -76.75833,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "unter Eis, Gesteinsart nicht belegt",
+   "fest": "brüchig",
+   "quelle": "https://en.wikipedia.org/wiki/Challenger_Mountains"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 82.40111,
+   "lon": -76.75833,
+   "z": 2225,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.peakbagger.com/peak.aspx?pid=662"
+  },
+  {
+   "art": "sattel",
+   "name": "Rücken im Südwesten",
+   "lat": 82.39539,
+   "lon": -76.80161,
+   "z": 1911,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.peakbagger.com/peak.aspx?pid=662"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE",
+   "name": "Gletscher und Südwestrücken",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichte Gletschertour",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld im Südwesten",
+     "lat": 82.38585,
+     "lon": -76.87374,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Rücken unter dem Gipfelhang",
+     "lat": 82.39539,
+     "lon": -76.80161,
+     "z": 1911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schlusshangs",
+     "lat": 82.39908,
+     "lon": -76.77372,
+     "z": 2048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 82.40111,
+     "lon": -76.75833,
+     "z": 2225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Anstieg über Firn",
+     "von_z": 1815,
+     "bis_z": 1911,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Challenger_Mountains"
+    },
+    {
+     "name": "Rücken",
+     "von_z": 1911,
+     "bis_z": 2048,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Commonwealth_Mountain"
+    },
+    {
+     "name": "Steiler Gipfelhang",
+     "von_z": 2048,
+     "bis_z": 2225,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.peakbagger.com/peak.aspx?pid=662"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Commonwealth_Mountain",
+    "https://www.peakbagger.com/peak.aspx?pid=662",
+    "https://en.wikipedia.org/wiki/Challenger_Mountains"
+   ],
+   "offen": "Keine Besteigung mit Weg belegt, Peakbagger kennt keine. Die alte Liste nannte 1967 ohne Beleg. Ganze Linie nach Geländemodell geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.peakbagger.com/peak.aspx?pid=662 (Ascent Info)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Commonwealth_Mountain (Geography)",
+    "Commonwealth Mountain Ellesmere Island first ascent Hattersley-Smith British Empire Range",
+    "\"Commonwealth Mountain\" Ellesmere ascent expedition Challenger Mountains climbed 1967 OR 1972 American Alpine Journal",
+    "peakbagger Commonwealth Mountain Nunavut 2225 first ascent"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_COMMONWEALTH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südwestrücken",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichte Gletschertour",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld im Südwesten",
+     "lat": 82.38585,
+     "lon": -76.87374,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Rücken unter dem Gipfelhang",
+     "lat": 82.39539,
+     "lon": -76.80161,
+     "z": 1911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schlusshangs",
+     "lat": 82.39908,
+     "lon": -76.77372,
+     "z": 2048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 82.40111,
+     "lon": -76.75833,
+     "z": 2225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Anstieg über Firn",
+     "von_z": 1815,
+     "bis_z": 1911,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Challenger_Mountains"
+    },
+    {
+     "name": "Rücken",
+     "von_z": 1911,
+     "bis_z": 2048,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Commonwealth_Mountain"
+    },
+    {
+     "name": "Steiler Gipfelhang",
+     "von_z": 2048,
+     "bis_z": 2225,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.peakbagger.com/peak.aspx?pid=662"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Commonwealth_Mountain",
+    "https://www.peakbagger.com/peak.aspx?pid=662",
+    "https://en.wikipedia.org/wiki/Challenger_Mountains"
+   ],
+   "offen": "Nach dem Gelände der flachste Weg, geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.peakbagger.com/peak.aspx?pid=662 (elevation)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Challenger_Mountains (range)"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_COMMONWEALTH_ABSTIEG",
+   "name": "Abstieg über den Südwestrücken",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichte Gletschertour",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Firnfeld im Südwesten",
+     "lat": 82.38585,
+     "lon": -76.87374,
+     "z": 1815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Rücken unter dem Gipfelhang",
+     "lat": 82.39539,
+     "lon": -76.80161,
+     "z": 1911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Schlusshangs",
+     "lat": 82.39908,
+     "lon": -76.77372,
+     "z": 2048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 82.40111,
+     "lon": -76.75833,
+     "z": 2225,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Anstieg über Firn",
+     "von_z": 1815,
+     "bis_z": 1911,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Challenger_Mountains"
+    },
+    {
+     "name": "Rücken",
+     "von_z": 1911,
+     "bis_z": 2048,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Commonwealth_Mountain"
+    },
+    {
+     "name": "Steiler Gipfelhang",
+     "von_z": 2048,
+     "bis_z": 2225,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.peakbagger.com/peak.aspx?pid=662"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Commonwealth_Mountain",
+    "https://www.peakbagger.com/peak.aspx?pid=662",
+    "https://en.wikipedia.org/wiki/Challenger_Mountains"
+   ],
+   "offen": "Geschätzt, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Commonwealth_Mountain (location)",
+    "Seite geöffnet: https://www.peakbagger.com/peak.aspx?pid=662 (map)"
+   ],
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_COMMONWEALTH_MOUNTAIN_FIRST_ASCENT_GLACIER_RIDGE_ROUTE"
+  }
+ ]
+}
