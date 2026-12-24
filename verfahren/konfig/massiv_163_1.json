@@ -1,0 +1,551 @@
+{
+ "nr": 129,
+ "name": "Tasman Peninsula",
+ "ordner": "massiv_129_tasman_peninsula",
+ "stueck": "163.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32755,
+ "halbkugel": "S",
+ "scan_quellen": [
+  "copernicus"
+ ],
+ "hoehen_name": "Copernicus DEM GLO-30 (30 m)",
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 285,
+ "baumgrenze": 2400,
+ "gestein": {
+  "standard": "Dolerit",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.6,
+  0.54,
+  0.47
+ ],
+ "bild_monate": [
+  11,
+  12,
+  1,
+  2
+ ],
+ "gipfel": [
+  {
+   "id": "OBJ_EAST_ASIA_OCEANIA_TASMANIA_TOTEM_POLE",
+   "name": "Totem Pole",
+   "lat": -43.1394262,
+   "lon": 148.0058397,
+   "z": 65
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "totem_pole",
+   "name": "Totem Pole",
+   "nullpunkt": [
+    581799,
+    5223211
+   ],
+   "umkreis_m": 130,
+   "recherche": "OBJ_EAST_ASIA_OCEANIA_TASMANIA_TOTEM_POLE",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 9,
+   "hoehe_m": 16,
+   "tiefe": 5,
+   "absatz_m": 2,
+   "glatt": 1.5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     6.3,
+     0.0
+    ],
+    [
+     6.26,
+     1.43
+    ],
+    [
+     6.03,
+     2.91
+    ],
+    [
+     5.41,
+     4.32
+    ],
+    [
+     4.32,
+     5.41
+    ],
+    [
+     2.91,
+     6.03
+    ],
+    [
+     1.43,
+     6.26
+    ],
+    [
+     0.0,
+     6.3
+    ],
+    [
+     -1.43,
+     6.26
+    ],
+    [
+     -2.91,
+     6.03
+    ],
+    [
+     -4.32,
+     5.41
+    ],
+    [
+     -5.41,
+     4.32
+    ],
+    [
+     -6.03,
+     2.91
+    ],
+    [
+     -6.26,
+     1.43
+    ],
+    [
+     -6.3,
+     0.0
+    ],
+    [
+     -6.26,
+     -1.43
+    ],
+    [
+     -6.03,
+     -2.91
+    ],
+    [
+     -5.41,
+     -4.32
+    ],
+    [
+     -4.32,
+     -5.41
+    ],
+    [
+     -2.91,
+     -6.03
+    ],
+    [
+     -1.43,
+     -6.26
+    ],
+    [
+     -0.0,
+     -6.3
+    ],
+    [
+     1.43,
+     -6.26
+    ],
+    [
+     2.91,
+     -6.03
+    ],
+    [
+     4.32,
+     -5.41
+    ],
+    [
+     5.41,
+     -4.32
+    ],
+    [
+     6.03,
+     -2.91
+    ],
+    [
+     6.26,
+     -1.43
+    ]
+   ],
+   "oben": [
+    [
+     2.38,
+     0.0
+    ],
+    [
+     2.37,
+     0.54
+    ],
+    [
+     2.28,
+     1.1
+    ],
+    [
+     2.05,
+     1.63
+    ],
+    [
+     1.63,
+     2.05
+    ],
+    [
+     1.1,
+     2.28
+    ],
+    [
+     0.54,
+     2.37
+    ],
+    [
+     0.0,
+     2.38
+    ],
+    [
+     -0.54,
+     2.37
+    ],
+    [
+     -1.1,
+     2.28
+    ],
+    [
+     -1.63,
+     2.05
+    ],
+    [
+     -2.05,
+     1.63
+    ],
+    [
+     -2.28,
+     1.1
+    ],
+    [
+     -2.37,
+     0.54
+    ],
+    [
+     -2.38,
+     0.0
+    ],
+    [
+     -2.37,
+     -0.54
+    ],
+    [
+     -2.28,
+     -1.1
+    ],
+    [
+     -2.05,
+     -1.63
+    ],
+    [
+     -1.63,
+     -2.05
+    ],
+    [
+     -1.1,
+     -2.28
+    ],
+    [
+     -0.54,
+     -2.37
+    ],
+    [
+     -0.0,
+     -2.38
+    ],
+    [
+     0.54,
+     -2.37
+    ],
+    [
+     1.1,
+     -2.28
+    ],
+    [
+     1.63,
+     -2.05
+    ],
+    [
+     2.05,
+     -1.63
+    ],
+    [
+     2.28,
+     -1.1
+    ],
+    [
+     2.37,
+     -0.54
+    ]
+   ],
+   "rund": true,
+   "umriss": "von Hand",
+   "streifen": [
+    {
+     "name": "Nordseite, FreeD Route",
+     "bei": [
+      0,
+      5.3
+     ]
+    },
+    {
+     "name": "Westseite, Deep Play und Sorcerer",
+     "bei": [
+      -5.3,
+      0
+     ]
+    },
+    {
+     "name": "Südseite, Free Route",
+     "bei": [
+      0,
+      -5.3
+     ]
+    },
+    {
+     "name": "Ostseite, Gallegos",
+     "bei": [
+      5.3,
+      0
+     ]
+    }
+   ],
+   "weich": 0.5,
+   "suche": 3000,
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5
+  }
+ ],
+ "linien": {
+  "ROUTE_TOTEM_POLE_ORIGINAL_AID_ROUTE": "folgt:ROUTE_TOTEM_POLE_THE_FREED_ROUTE",
+  "ROUTE_TOTEM_POLE_THE_FREE_ROUTE": {
+   "wand": "totem_pole",
+   "bei": [
+    [
+     0,
+     -5.3
+    ]
+   ]
+  },
+  "ROUTE_TOTEM_POLE_DEEP_PLAY": {
+   "wand": "totem_pole",
+   "bei": [
+    [
+     -5.3,
+     -1
+    ],
+    [
+     -5.3,
+     -1
+    ],
+    [
+     0,
+     -5.3
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.2,
+    0.38
+   ]
+  },
+  "ROUTE_TOTEM_POLE_THE_FREED_ROUTE": {
+   "wand": "totem_pole",
+   "bei": [
+    [
+     0,
+     5.3
+    ]
+   ]
+  },
+  "ROUTE_TOTEM_POLE_THE_SORCERER": {
+   "wand": "totem_pole",
+   "bei": [
+    [
+     -5.3,
+     0
+    ],
+    [
+     -5.3,
+     0
+    ],
+    [
+     -5.3,
+     0
+    ],
+    [
+     -1,
+     -5.3
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.18,
+    0.7,
+    1
+   ]
+  },
+  "MM_NEU_TOTEM_POLE_GALLEGOS": {
+   "wand": "totem_pole",
+   "bei": [
+    [
+     5.3,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_TOTEM_POLE_LEICHTESTER_WEG": "folgt:ROUTE_TOTEM_POLE_THE_FREE_ROUTE",
+  "MM_NEU_TOTEM_POLE_ABSTIEG": "folgt:ROUTE_TOTEM_POLE_THE_FREE_ROUTE"
+ },
+ "nachbau": [
+  {
+   "name": "Totem Pole",
+   "kurz": "totem_pole",
+   "umriss": [
+    [
+     -43.1394256,
+     148.0059049
+    ],
+    [
+     -43.1394148,
+     148.0059043
+    ],
+    [
+     -43.1394036,
+     148.0059017
+    ],
+    [
+     -43.139393,
+     148.0058951
+    ],
+    [
+     -43.1393848,
+     148.0058837
+    ],
+    [
+     -43.1393802,
+     148.005869
+    ],
+    [
+     -43.1393786,
+     148.0058537
+    ],
+    [
+     -43.1393784,
+     148.0058389
+    ],
+    [
+     -43.1393788,
+     148.0058242
+    ],
+    [
+     -43.1393808,
+     148.005809
+    ],
+    [
+     -43.1393856,
+     148.0057944
+    ],
+    [
+     -43.139394,
+     148.0057832
+    ],
+    [
+     -43.1394047,
+     148.005777
+    ],
+    [
+     -43.1394159,
+     148.0057747
+    ],
+    [
+     -43.1394267,
+     148.0057745
+    ],
+    [
+     -43.1394375,
+     148.0057751
+    ],
+    [
+     -43.1394487,
+     148.0057777
+    ],
+    [
+     -43.1394593,
+     148.0057843
+    ],
+    [
+     -43.1394675,
+     148.0057957
+    ],
+    [
+     -43.1394721,
+     148.0058105
+    ],
+    [
+     -43.1394737,
+     148.0058257
+    ],
+    [
+     -43.1394739,
+     148.0058405
+    ],
+    [
+     -43.1394735,
+     148.0058552
+    ],
+    [
+     -43.1394715,
+     148.0058705
+    ],
+    [
+     -43.1394667,
+     148.005885
+    ],
+    [
+     -43.1394583,
+     148.0058962
+    ],
+    [
+     -43.1394476,
+     148.0059024
+    ],
+    [
+     -43.1394364,
+     148.0059047
+    ]
+   ],
+   "z_oben": 65.5,
+   "steil_grad": 89.3,
+   "rau_m": 0.4,
+   "oben_m": 1.2,
+   "kuppe_m": 0.4,
+   "boden_m": 8
+  }
+ ],
+ "offen_punkte": [
+  "Der Totem Pole ist nachgebaut, weil es keine feinen Höhen gibt. Die Höhe von 65 m stammt aus der Recherche. Mit rund 11 m Durchmesser ist er breiter als in Wirklichkeit, weil ein Feld eine Mindestbreite braucht.",
+  "Auf welcher Seite des Turms welche Route verläuft, ist geschätzt. Sicher ist nur, dass die FreeD Route und die alte technische Route dieselbe Linie haben und Deep Play auf dem Band der Free Route endet.",
+  "Die Küste am Cape Hauy stammt aus groben Höhen mit 30 m. Der Nachbarturm Candlestick fehlt darin und ist nicht nachgebaut.",
+  "Der Abstieg mit der Seilbrücke zum Festland hat keine eigene Linie und verweist auf die Free Route."
+ ],
+ "orte_lage": {
+  "Abseilstelle am Festland": {
+   "lat": -43.1397038,
+   "lon": 148.0049835
+  }
+ },
+ "meer_bis_m": 5,
+ "fels_im_bild": 0.9
+}

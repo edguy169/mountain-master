@@ -309,7 +309,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 170.1 Mount Piddington, Felsen, Gipfel weit weg: Mount Piddington climbing area 2,8 km
 - [ ] 176.1 Arapiles und Grampians, Mount Arapiles, Felsen
 - [x] 177.1 Arapiles und Grampians, Taipan Wall, Felsen
-- [ ] 163.1 Tasman Peninsula, Felsen
+- [x] 163.1 Tasman Peninsula, Felsen
 
 ## Liste L, Marmolada, Kalkalpen, Japan, Huangshan
 
