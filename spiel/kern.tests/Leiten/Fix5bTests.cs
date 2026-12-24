@@ -80,6 +80,17 @@ public static class Fix5bTests
         string text = JsonSerializer.Serialize(k.Speicherstand()); using var b = KletterHilfe.Neu(1); b.Uebernehme(JsonSerializer.Deserialize<Spielstand>(text)!); Ist.Wahr(b.Expedition!.Neuland && b.Expedition.Rekord && b.Expedition.RivaleDa!(b.Expedition), "nach dem Laden auch");
         static MountainMaster.Kern.AndereTeams.Zielart Zielart_() => MountainMaster.Kern.AndereTeams.Zielart.AlsErster;
     }
+    /// <summary>Nach einer Expedition, bei der keiner oben war, sind Unsichere vorsichtiger, bis wieder etwas klappt (P297).</summary>
+    [Pruefung]
+    public static void Eine_gescheiterte_Expedition_wirkt_nach()
+    {
+        int nein = 0, ja = 0; for (int nr = 1; nr <= 8; nr++) foreach (var (tage, gipfel) in new[] { (6, 8850.0), (60, 7200.0) })
+        {
+            var e = ExpeditionTests.Neu(nr, 8, 0, koennen: 8, tage: tage, basis: gipfel > 8000 ? 5300 : 4500, gipfel: gipfel); while (e.Stand == Expeditionsstand.Laeuft) e.Tag(); if (e.Stand == Expeditionsstand.KleineresZiel) continue; bool oben = e.Gipfel.Count > 0; if (oben) ja++; else nein++;
+            Ist.Wahr(e.Leute.Where(x => x.M.Lebt).All(x => x.M.NachScheitern == !oben), "wer mit war, merkt es sich"); Ist.Wahr(!oben || !e.Neuland && !e.Rekord, "danach ist nichts mehr neu");
+        }
+        Console.WriteLine($"       {ja} mal oben, {nein} mal nicht"); Ist.Wahr(ja > 0 && nein > 0, "beides kommt vor"); var en = KletterHilfe.Kern.Entscheidung; var p = new Person(Enumerable.Repeat(5.0, 10).ToArray()) { Wesen = Wesen.Unsicher }; Ist.Wahr(en.Grenze(p, new Zielumstand(Zielgewicht.Normal, NachScheitern: true)) < en.Grenze(p, new Zielumstand(Zielgewicht.Normal)), "Unsichere nehmen dann weniger in Kauf");
+    }
     private static Mitglied[] Leute(Spielkern k, string route, int zahl, DateOnly tag, int spieler = -1) => k.Zufallsteam(route, zahl, tag.Year, Vorlagenstufe.SehrGut).Select((kl, i) =>
     {
         k.Koerperregeln.BeginneTour(k.Koerper(kl.Nummer), k.Wuerfel, tag, 2300); var a = Ausstattung.Neueste(k.Welt!.Jahr, Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, "biwaksack", "schlafsack"); var m = Mitglied.Von(k.Geher(kl.Nummer, a, 6), k.Eigenschaften, k.Welt);

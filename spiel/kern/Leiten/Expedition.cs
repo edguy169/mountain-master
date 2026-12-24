@@ -320,6 +320,6 @@ public sealed partial class Expedition
         foreach (var gr in heute.Values.Where(a => Von(a.Wer).Da).GroupBy(a => (a.Was, a.Von, a.Nach, a.Gruppe, a.Leicht)).OrderBy(g => g.Key.Was == Tagwerk.Hinunter ? 0 : 1).ThenByDescending(g => g.Key.Von).ThenBy(g => g.Key.Gruppe).ToArray()) Mach(gr.Select(a => Von(a.Wer)).Where(t => t.Da).ToList(), gr.First());
         AufEigeneFaust(heute); Abend(heute); Zelte(morgens); NachtDraussen(); Melden(morgens); _sturmAntwort = null;
         if (!pause) _arbeitstage++; else if (P.Aufbau.Gemeinsam(Jahr, Leute.Count).Nach10 > 0) _arbeitstage++;
-        Heute = Heute.AddDays(1); Morgen();
+        Heute = Heute.AddDays(1); Morgen(); MerkeAusgang();
     }
 }

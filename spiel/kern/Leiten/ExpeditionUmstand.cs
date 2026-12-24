@@ -5,10 +5,11 @@ namespace MountainMaster.Kern.Leiten;
 // Wovon außer dem Ziel abhängt, wie viel Gefahr einer in Kauf nimmt (P170, P297): neue Route, Rekord, Rivalen, Leute, die zusehen
 public sealed partial class Expedition
 {
-    /// <summary>Ist es eine neue Route oder eine Erstbesteigung? Abenteuerlustige nehmen dann mehr in Kauf.</summary>
-    public bool Neuland { get; internal set; }
+    private bool _neuland, _rekord;
+    /// <summary>Ist es eine neue Route oder eine Erstbesteigung? Abenteuerlustige nehmen dann mehr in Kauf. ANNAHME: Neu ist sie nur, bis die Ersten aus dem eigenen Team oben waren, dasselbe gilt für den Rekord.</summary>
+    public bool Neuland { get => _neuland && Gipfel.Count == 0; internal set => _neuland = value; }
     /// <summary>Wäre der Gipfel ein Rekord, also der erste überhaupt, auf dieser Route, ohne Flasche oder im Winter (P127)?</summary>
-    public bool Rekord { get; internal set; }
+    public bool Rekord { get => _rekord && Gipfel.Count == 0; internal set => _rekord = value; }
     /// <summary>Ist ein Team am selben Berg, das dasselbe will und es nur einer bekommen kann (P285)?</summary>
     public Func<Expedition, bool>? RivaleDa { get; set; }
     /// <summary>Ist gerade einer von ihnen weiter oben, als unser letztes Lager steht?</summary>
@@ -25,11 +26,14 @@ public sealed partial class Expedition
     /// <summary>Glaubt er, dass man so auf den Gipfel kommt, oder vertraut er wenigstens dem Leiter genug, der daran glaubt?</summary>
     public bool HaeltFuerMoeglich(Expeditionsteilnehmer x) => GiltAlsUnmoeglich?.Invoke(this, !Plan.Flaschen) != true || Visionaer(x) || x != Chef && Visionaer(Chef) && Jetzt(x).Vertrauen(Jetzt(Chef)) >= GlaubeVertrauenAb;
 
-    /// <summary>Ein Rivale am selben Berg oder ein Rekord spornt Wetteifernde an. ANNAHME: Neu ist die Route und offen der Rekord nur, bis die Ersten aus dem eigenen Team oben waren.</summary>
+    /// <summary>Wer unsicher ist, traut sich nach einer gescheiterten Expedition weniger, bis wieder eine Tour klappt (P297). ANNAHME: Geklappt hat sie für alle, wenn einer aus dem Team oben war. Geht es noch zu einem kleineren Ziel, entscheidet erst das.</summary>
+    private void MerkeAusgang() { if (Stand is Expeditionsstand.Laeuft or Expeditionsstand.KleineresZiel) return; foreach (var x in Leute) if (x.M.Lebt && !x.Hochtraeger) x.M.Koerper.NachScheitern = Gipfel.Count == 0; }
+
+    /// <summary>Ein Rivale am selben Berg oder ein Rekord spornt Wetteifernde an.</summary>
     /// <param name="von">Um die Etappe ab diesem Lager geht es.</param>
     private Zielumstand Umstand(Expeditionsteilnehmer x, int von, bool mehrAlsHalb = false)
     {
-        var w = x.M.Wesen; bool offen = Gipfel.Count == 0;
-        return new Zielumstand(x.M.Ziel, Neuland && offen, mehrAlsHalb, w.Hat(Wesen.Wetteifernd) && (Rekord && offen || RivaleDa?.Invoke(this) == true), w.Hat(Wesen.Stolz | Wesen.Bescheiden) && ZuschauerBei?.Invoke(this, Math.Clamp(von, 0, Letztes)) == true, x.M.Familie, x.M.NachScheitern);
+        var w = x.M.Wesen; 
+        return new Zielumstand(x.M.Ziel, Neuland, mehrAlsHalb, w.Hat(Wesen.Wetteifernd) && (Rekord || RivaleDa?.Invoke(this) == true), w.Hat(Wesen.Stolz | Wesen.Bescheiden) && ZuschauerBei?.Invoke(this, Math.Clamp(von, 0, Letztes)) == true, x.M.Familie, x.M.NachScheitern);
     }
 }

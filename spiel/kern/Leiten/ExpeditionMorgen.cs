@@ -9,7 +9,7 @@ namespace MountainMaster.Kern.Leiten;
 public sealed partial class Expedition
 {
     private Vorrat Uebrig => new(TageUebrig, Da.Count(x => !x.Hochtraeger && !x.BleibtUnten && Koerperregeln.Schlimmste(x.M.Koerper) <= Stufe.Leicht), Da.Count(x => x.Hochtraeger && !x.BleibtUnten), Lager.Sum(l => l.Flaschen), double.MaxValue / 4);
-    private void Schluss(Expeditionsstand s) { if (Stand != Expeditionsstand.Laeuft) return; Stand = s; Angriff = null; if (Da.Any()) Melde("berg.abbruch", 8, 0, new[] { Leiter }); }
+    private void Schluss(Expeditionsstand s) { if (Stand != Expeditionsstand.Laeuft) return; Stand = s; Angriff = null; MerkeAusgang(); if (Da.Any()) Melde("berg.abbruch", 8, 0, new[] { Leiter }); }
 
     private void Morgen()
     {
@@ -228,7 +228,7 @@ public sealed partial class Expedition
         ["angriff"] = Angriff is not { } a ? null : new JsonObject { ["leute"] = JsonSerializer.SerializeToNode(a.Leute), ["helfer"] = JsonSerializer.SerializeToNode(a.Helfer), ["weg"] = JsonSerializer.SerializeToNode(a.Weg), ["gewartet"] = a.Gewartet, ["oben"] = a.ObenGewartet, ["zurueck"] = a.Zurueck, ["geschafft"] = a.Geschafft },
         ["oben"] = new JsonArray(Gipfel.Select(g => (JsonNode?)new JsonObject { ["tag"] = g.Tag.DayNumber, ["wer"] = JsonSerializer.SerializeToNode(g.Leute) }).ToArray()), ["lagerfrage"] = LagerFrage?.Lager, ["wege"] = LagerFrage is null ? null : JsonSerializer.SerializeToNode(LagerFrage.Value.Wege), ["folgen"] = JsonSerializer.SerializeToNode(Folgen),
         ["gefragt"] = new JsonArray(_gefragt.OrderBy(g => g.Key).Select(g => (JsonNode?)new JsonArray(g.Key.Item1, g.Key.Item2, g.Value.Lage, g.Value.Ja ? 1 : 0, (int)g.Value.Grund)).ToArray()),
-        ["spaehen"] = SpeichereSpaehen(), ["not"] = SpeichereNot(), ["rollen"] = SpeichereRollen(), ["funk"] = Funk, ["neuland"] = Neuland, ["rekord"] = Rekord, ["zusammenhalt"] = Zusammenhalt.Speichern(), ["geredet"] = new JsonArray(_geredet.Where(s => TagNr - s.Value < Basislager.AlleTage).OrderBy(s => s.Key).Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()),
+        ["spaehen"] = SpeichereSpaehen(), ["not"] = SpeichereNot(), ["rollen"] = SpeichereRollen(), ["funk"] = Funk, ["neuland"] = _neuland, ["rekord"] = _rekord, ["zusammenhalt"] = Zusammenhalt.Speichern(), ["geredet"] = new JsonArray(_geredet.Where(s => TagNr - s.Value < Basislager.AlleTage).OrderBy(s => s.Key).Select(s => (JsonNode?)new JsonArray(s.Key.Item1, s.Key.Item2, s.Value)).ToArray()),
     };
     private sealed record PlanStand(int Zahl, Geplant[] Lager, double Basis, double[] Hoehen, int Gross, Lagerbedarf[] Bedarf, int Reserve, bool Flaschen, int Gipfelgruppe, int Gipfelgruppen, double Mitte, double Von_, double Bis, double RundenTage, double Tage, Eingeteilt[] Leute, int[] ZuWenig)
     {
