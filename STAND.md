@@ -31,7 +31,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | S3a | Programmieren, Bewegen und Gefahren: S3.1, S3.2, S3.5, Nachtrag S3.7. Auftrag `spiel/AUFTRAG_S3.md` | Fertig, geprüft und angenommen samt Nachträgen (24.12.2026). Entscheidungen in `spiel/AUFTRAG_S3.md` |
 | S3b | Programmieren, Körper und Lager: S3.3, S3.4, S3.6 und Nachtrag S3.8. Auftrag `spiel/AUFTRAG_S3.md` | Fertig, geprüft und angenommen samt Nachträgen (24.12.2026). Entscheidungen in `spiel/AUFTRAG_S3.md` |
 | S4a | Programmieren, Entscheiden und Leiten: S4.1, S4.2. Auftrag `spiel/AUFTRAG_S4.md` | Fertig, geprüft und angenommen (24.12.2026). Alle Fragen entschieden |
-| S4c | Notfall (S4.4). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
+| S4c | Notfall (S4.4). Auftrag `spiel/AUFTRAG_S4_2.md` | Fertig, unter Linux geprüft (24.12.2026). Bericht `spiel/BERICHT_S4c.md` mit fünf Fragen. Offen für andere: S4e ruft `RechneTagMitNotfall` und `GehtAlleinHeim` auf, S6 zeigt die Frage im Notfall. Wartet auf die Abnahme |
 | S4d | Andere Teams (S4.6). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
 | S4e | Expedition, Anmarsch, Basislager, Hochträger, Modi, Abnutzung (S4.7, S4.8). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
 | S5a | Szenen (S5.1). Auftrag `spiel/AUFTRAG_S4_2.md` | Freigegeben am 24.12.2026 |
