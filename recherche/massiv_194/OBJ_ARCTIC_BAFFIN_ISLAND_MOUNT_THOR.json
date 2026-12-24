@@ -1,0 +1,1371 @@
+{
+ "ziel": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_THOR",
+ "name": "Mount Thor",
+ "hoehe": 1675,
+ "lat": 66.53833,
+ "lon": -65.30778,
+ "gestein": [
+  {
+   "was": "Westwand und Grate",
+   "gestein": "Gneis und Granit",
+   "fest": "brüchig",
+   "quelle": "https://americanalpineclub.org/publications/aaj/project-mayhem/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Höchster Punkt",
+   "lat": 66.53833,
+   "lon": -65.30778,
+   "z": 1675,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Thor"
+  },
+  {
+   "art": "lager",
+   "name": "Talboden unter der Westwand",
+   "lat": 66.5383,
+   "lon": -65.3365,
+   "z": 200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_THOR_NORDOSTFLANKE",
+   "name": "Nordostflanke (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Donald C. Morton, Lyman Spitzer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichtes Kraxeln, drei steile Seillängen",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscherrest im Nordosten",
+     "lat": 66.54787,
+     "lon": -65.28382,
+     "z": 795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllflanke",
+     "lat": 66.54342,
+     "lon": -65.295,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den drei steilen Seillängen",
+     "lat": 66.53973,
+     "lon": -65.30427,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 795,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thor-peak/152337"
+    },
+    {
+     "name": "Flanke zum Aufschwung",
+     "von_z": 900,
+     "bis_z": 1560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+    },
+    {
+     "name": "Drei senkrechte Stellen",
+     "von_z": 1560,
+     "bis_z": 1675,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/",
+    "https://en.wikipedia.org/wiki/Mount_Thor",
+    "https://core.ac.uk/download/322486073.pdf"
+   ],
+   "offen": "Grad der drei steilen Stellen geschätzt. Punkte geschätzt, das Höhenmodell kappt den Gipfel (dort nur etwa 1470 m).",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/ (northeast face)",
+    "Seite geöffnet: https://www.summitpost.org/thor-peak/152337 (backside scramble)",
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (descended northeast side)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THOR_SUEDGRAT",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weaseltal im Südwesten",
+     "lat": 66.52286,
+     "lon": -65.33499,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Südgrat",
+     "lat": 66.52903,
+     "lon": -65.31628,
+     "z": 1005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine im oberen Grat",
+     "lat": 66.53486,
+     "lon": -65.31012,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 930,
+     "bis_z": 1005,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Grat neben dem Abbruch",
+     "von_z": 1005,
+     "bis_z": 1450,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Kamine zum höchsten Punkt",
+     "von_z": 1450,
+     "bis_z": 1675,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://core.ac.uk/download/322486073.pdf",
+    "https://www.mountainproject.com/area/107712660/mount-thor",
+    "https://www.ukclimbing.com/news/item.php?id=72047"
+   ],
+   "offen": "Erstbegehung nicht belegt. Heute meist gewählte Kletterroute. 2019 in 21 Stunden hin und zurück. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (South Ridge)",
+    "Seite geöffnet: https://www.mountainproject.com/area/107712660/mount-thor (South Ridge 5.8)",
+    "Mount Thor South Ridge 5.8 first ascent who climbed south ridge Thor Baffin 1970s"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_THOR_WESTWAND_NORDGRAT_1984",
+   "name": "Westwand und Nordgrat der Japaner",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "japanische Gruppe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden unter der Westwand",
+     "lat": 66.54182,
+     "lon": -65.34051,
+     "z": 250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites Band auf 270 m Höhe",
+     "lat": 66.54019,
+     "lon": -65.32523,
+     "z": 620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Nordgrat",
+     "lat": 66.54171,
+     "lon": -65.31087,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Schneefeld",
+     "von_z": 250,
+     "bis_z": 620,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    },
+    {
+     "name": "Wand links der Überhänge",
+     "von_z": 620,
+     "bis_z": 1300,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 1300,
+     "bis_z": 1675,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+   ],
+   "offen": "Weg umging den überhängenden Teil. Ab dem Band ganz geschätzt, Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face (Japanese ascent 1984)",
+    "Mount Thor Baffin 1997 Spanish expedition new route west face bolts"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_THOR_WEST_FACE_FIRST_ASCENT_ROUTE",
+   "name": "Direkte Westwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "John Bagley, Tom Bepler, Eric Brand, Earl Redfern",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10 A4, 36 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden unter der Wandmitte",
+     "lat": 66.53833,
+     "lon": -65.34166,
+     "z": 241,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Pfeilerkopf",
+     "lat": 66.53833,
+     "lon": -65.32698,
+     "z": 520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites Geröllband",
+     "lat": 66.53833,
+     "lon": -65.32178,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak Das Herz",
+     "lat": 66.53833,
+     "lon": -65.31569,
+     "z": 1250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Schneefeld",
+     "von_z": 241,
+     "bis_z": 520,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    },
+    {
+     "name": "Große Verschneidung zum Band",
+     "von_z": 520,
+     "bis_z": 720,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    },
+    {
+     "name": "Senkrechte Wand zum Herz",
+     "von_z": 720,
+     "bis_z": 1250,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    },
+    {
+     "name": "Überhängende Schlusswand mit großen Dächern",
+     "von_z": 1250,
+     "bis_z": 1675,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face",
+    "https://en.wikipedia.org/wiki/Mount_Thor"
+   ],
+   "offen": "19.05. bis 21.06.1985. Die alte Liste nannte 1998. Technisch A4. Erste Alleinbegehung 1988 Yasushi Yamanoi. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12198603900/mount-thor-direct-west-face (Direct West Face)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Thor (west face first ascent)",
+    "Seite geöffnet: https://www.summitpost.org/thor-peak/152337 (West face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_THOR_MIDGARD_SERPENT",
+   "name": "Westwand, Midgard Serpent",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Brad Jarrett, John Rzeczycki",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.9 A5, 1050 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden links der Wandmitte",
+     "lat": 66.53372,
+     "lon": -65.33962,
+     "z": 272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß links",
+     "lat": 66.53635,
+     "lon": -65.32633,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte links",
+     "lat": 66.53717,
+     "lon": -65.31869,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zur Wand",
+     "von_z": 272,
+     "bis_z": 500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor"
+    },
+    {
+     "name": "Schwach gegliederter Fels",
+     "von_z": 500,
+     "bis_z": 950,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor"
+    },
+    {
+     "name": "Überhängende Ausstiegswand",
+     "von_z": 950,
+     "bis_z": 1675,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "10. bis 25.08.1995, erste A5 auf Baffin. 1998 von Jason Smith allein wiederholt. Linie links der Direkten geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor (Midgard Serpent)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Midgard Serpent)",
+    "Midgard Serpent Mount Thor 1995 Jarrett Rzeczycki A5 west face line"
+   ]
+  },
+  {
+   "id": "MM_NEU_THOR_AROME_DE_MONTSERRAT",
+   "name": "Westwand, Aroma de Montserrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1997,
+   "erstbegeher": "Cristobal Diaz, Juan Espany",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI A4+",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden rechts der Wandmitte",
+     "lat": 66.54403,
+     "lon": -65.33849,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": 66.54132,
+     "lon": -65.32545,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte rechts",
+     "lat": 66.53981,
+     "lon": -65.31797,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zur Wand",
+     "von_z": 245,
+     "bis_z": 480,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor"
+    },
+    {
+     "name": "Gebohrte Platten",
+     "von_z": 480,
+     "bis_z": 1000,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor"
+    },
+    {
+     "name": "Obere rechte Wand",
+     "von_z": 1000,
+     "bis_z": 1675,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor",
+    "https://publications.americanalpineclub.org/articles/12200325300/North-America-Canada-Baffin-Island-Mt-Thor-Absolute-End",
+    "https://theboldandcold.com/f/the-1998-mount-thor-tragedy-baffin-island"
+   ],
+   "offen": "Über einen Monat in der Wand, viele Bohrlöcher. Schwierigkeit nur technisch belegt, Wert für Haken gesetzt. Jahr laut AAJ 1997. Linie rechts in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12199904200/Alone-on-Mt-Thor (Spanish 1997)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12200325300/North-America-Canada-Baffin-Island-Mt-Thor-Absolute-End (Aromes de Monoserat)",
+    "Mount Thor Baffin 1997 Spanish expedition new route west face bolts"
+   ]
+  },
+  {
+   "id": "MM_NEU_THOR_PROJECT_MAYHEM",
+   "name": "Westwand, Project Mayhem",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2001,
+   "erstbegeher": "Jim Beyer, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10c A5",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden unter dem Hrungnir Band",
+     "lat": 66.53645,
+     "lon": -65.34133,
+     "z": 248,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Brüchiger Sockel",
+     "lat": 66.5374,
+     "lon": -65.32684,
+     "z": 450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hrungnir Band",
+     "lat": 66.53784,
+     "lon": -65.31946,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zur Wand",
+     "von_z": 248,
+     "bis_z": 450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/project-mayhem/"
+    },
+    {
+     "name": "Brüchiger Gneis",
+     "von_z": 450,
+     "bis_z": 900,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/project-mayhem/"
+    },
+    {
+     "name": "Überhängende Schlusswand",
+     "von_z": 900,
+     "bis_z": 1675,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 108,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/project-mayhem/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/project-mayhem/",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-mt-thor-project-mayhem/"
+   ],
+   "offen": "Über zwei Sommer (2000 und 2001), oben am 28.07.2001. Fünf Seillängen A5. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/project-mayhem/ (headwall)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-mt-thor-project-mayhem/ (July 28)",
+    "Midgard Serpent Mount Thor 1995 Jarrett Rzeczycki A5 west face line"
+   ]
+  },
+  {
+   "id": "MM_NEU_THOR_ABSOLUTE_END",
+   "name": "Nordflanke, Absolute End",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2002,
+   "erstbegeher": "Marcin Tomaszewski, Chris Belczynski, Michal Bulik",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11 A4, 1370 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden im Nordwesten",
+     "lat": 66.54938,
+     "lon": -65.32721,
+     "z": 253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordflanke",
+     "lat": 66.54456,
+     "lon": -65.31681,
+     "z": 600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat nach 1070 m",
+     "lat": 66.54094,
+     "lon": -65.30953,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 253,
+     "bis_z": 600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58030"
+    },
+    {
+     "name": "Risse und Verschneidungen mit Dächern",
+     "von_z": 600,
+     "bis_z": 1420,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 86,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58030"
+    },
+    {
+     "name": "Leichter Grat",
+     "von_z": 1420,
+     "bis_z": 1675,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=58030"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinist.com/?p=58030",
+    "https://publications.americanalpineclub.org/articles/12200325300/North-America-Canada-Baffin-Island-Mt-Thor-Absolute-End"
+   ],
+   "offen": "Kapselstil mit drei Lagern, oben am 01.08. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://alpinist.com/?p=58030 (north-facing flank)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12200325300/North-America-Canada-Baffin-Island-Mt-Thor-Absolute-End (Absolute End)",
+    "Mount Thor Baffin 1997 Spanish expedition new route west face bolts"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_THOR_SOUTHWEST_BUTTRESS",
+   "name": "Südwestwand und Gipfelgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Claude Berubé, François-Guy Thivierge, Ben Webster",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 A2, 40 Seillängen",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden im Südwesten",
+     "lat": 66.52677,
+     "lon": -65.34239,
+     "z": 388,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 66.53335,
+     "lon": -65.3238,
+     "z": 700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Gipfelgrat",
+     "lat": 66.53567,
+     "lon": -65.30896,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 388,
+     "bis_z": 700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-nunavut-mount-thor-southwest-face-and-ridge/"
+    },
+    {
+     "name": "Fester Fels der Südwestwand",
+     "von_z": 700,
+     "bis_z": 1450,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-nunavut-mount-thor-southwest-face-and-ridge/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 1450,
+     "bis_z": 1675,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-nunavut-mount-thor-southwest-face-and-ridge/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-nunavut-mount-thor-southwest-face-and-ridge/",
+    "https://publications.americanalpineclub.org/articles/13201212148.pdf"
+   ],
+   "offen": "Am 02.08., Jahr aus dem Bericht im AAJ 1995 erschlossen. Die alte Liste nannte 1967 ohne Beleg. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-nunavut-mount-thor-southwest-face-and-ridge/ (southwest face)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201212148.pdf (Berube-Thivierge-Webster)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Thor (climbing history)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_THOR_GREAT_ESCAPE",
+   "name": "The Great Escape",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Bill Borger Jr., John Furneaux",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Talboden unter dem rechten Wandteil",
+     "lat": 66.5236,
+     "lon": -65.33369,
+     "z": 911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaches Band in der Südwestwand",
+     "lat": 66.53351,
+     "lon": -65.31794,
+     "z": 950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Südgrat",
+     "lat": 66.53508,
+     "lon": -65.31043,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linksaufwärts zum Band",
+     "von_z": 911,
+     "bis_z": 950,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212148.pdf"
+    },
+    {
+     "name": "Querung nach rechts und gerade hoch",
+     "von_z": 950,
+     "bis_z": 1420,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212148.pdf"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 1420,
+     "bis_z": 1675,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212148.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212148.pdf",
+    "https://suburbanmountaineer.com/2012/08/10/patagonia-north-baffin-island/"
+   ],
+   "offen": "17. bis 19.07.2012, freie Variante. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/13201212148.pdf (Great Escape)",
+    "Mount Thor South Ridge 5.8 first ascent who climbed south ridge Thor Baffin 1970s"
+   ]
+  },
+  {
+   "id": "MM_NEU_THOR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Donald C. Morton, Lyman Spitzer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichtes Kraxeln, drei steile Seillängen",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscherrest im Nordosten",
+     "lat": 66.54787,
+     "lon": -65.28382,
+     "z": 795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllflanke",
+     "lat": 66.54342,
+     "lon": -65.295,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den drei steilen Seillängen",
+     "lat": 66.53973,
+     "lon": -65.30427,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 795,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thor-peak/152337"
+    },
+    {
+     "name": "Flanke zum Aufschwung",
+     "von_z": 900,
+     "bis_z": 1560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+    },
+    {
+     "name": "Drei senkrechte Stellen",
+     "von_z": 1560,
+     "bis_z": 1675,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/",
+    "https://en.wikipedia.org/wiki/Mount_Thor",
+    "https://core.ac.uk/download/322486073.pdf"
+   ],
+   "offen": "Nach dem Bericht von 1966 leichtes Gelände bis auf drei kurze steile Stellen.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/ (easy scramble)",
+    "Seite geöffnet: https://www.summitpost.org/thor-peak/152337 (East side)",
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (northeast side)"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_THOR_NORDOSTFLANKE"
+  },
+  {
+   "id": "MM_NEU_THOR_ABSTIEG",
+   "name": "Abstieg über die Nordostseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1965,
+   "erstbegeher": "Donald C. Morton, Lyman Spitzer",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichtes Kraxeln, drei steile Seillängen",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscherrest im Nordosten",
+     "lat": 66.54787,
+     "lon": -65.28382,
+     "z": 795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Geröllflanke",
+     "lat": 66.54342,
+     "lon": -65.295,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter den drei steilen Seillängen",
+     "lat": 66.53973,
+     "lon": -65.30427,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt",
+     "lat": 66.53833,
+     "lon": -65.30778,
+     "z": 1675,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 795,
+     "bis_z": 900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/thor-peak/152337"
+    },
+    {
+     "name": "Flanke zum Aufschwung",
+     "von_z": 900,
+     "bis_z": 1560,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 2,
+     "haken": null,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+    },
+    {
+     "name": "Drei senkrechte Stellen",
+     "von_z": 1560,
+     "bis_z": 1675,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/",
+    "https://en.wikipedia.org/wiki/Mount_Thor",
+    "https://core.ac.uk/download/322486073.pdf"
+   ],
+   "offen": "Abstieg mit ein paar Abseilstellen, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (rappels)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-arctic-cumberland-peninsula-baffin-island-2/ (first ascent)",
+    "Seite geöffnet: https://www.summitpost.org/thor-peak/152337 (backside)"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_THOR_NORDOSTFLANKE"
+  }
+ ]
+}
