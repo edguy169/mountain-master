@@ -90,6 +90,7 @@ public sealed partial class Spielkern : IDisposable
     {
         var stand = new System.Text.Json.Nodes.JsonObject();
         SpeichereKletterer(stand);
+        SpeichereKoerper(stand);
         SpeichereWelt(stand);
         SpeichereSeiten(stand);
         return Spielstand.Von(Wuerfel, stand);
@@ -100,6 +101,7 @@ public sealed partial class Spielkern : IDisposable
         var wuerfel = s.WuerfelWiederherstellen();
         LadeWelt(s.Stand);
         LadeKletterer(s.Stand);
+        LadeKoerper(s.Stand);
         LadeSeiten(s.Stand);
         Wuerfel = wuerfel;
     }

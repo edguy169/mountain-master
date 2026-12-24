@@ -1,14 +1,60 @@
+using System.Globalization;
+using System.Text.Json.Nodes;
+
 namespace MountainMaster.Kern;
 
-/// <summary>Was der Rechenkern über die Körper hält (S3b).</summary>
+/// <summary>Was der Rechenkern über die Körper hält (S3b). Im Spielstand steht je Kletterer nur, was vom gesunden Körper abweicht.</summary>
 public sealed partial class Spielkern
 {
+    public const string KoerperImStand = "koerper";
+
     private readonly Dictionary<int, Koerper> _koerper = new();
+    private Koerperregeln? _koerperregeln;
+    private Datenbestand? _koerperregelnAus;
+
+    /// <summary>Alle Regeln für den Körper, einmal aus den geladenen Daten gebaut.</summary>
+    public Koerperregeln Koerperregeln
+    {
+        get
+        {
+            var daten = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet");
+            if (_koerperregeln is null || !ReferenceEquals(daten, _koerperregelnAus)) (_koerperregeln, _koerperregelnAus) = (new Koerperregeln(daten, Eigenschaften), daten);
+            return _koerperregeln;
+        }
+    }
 
     /// <summary>Der Körper eines Kletterers aus der Kartei. Wer noch keinen hat, ist gesund und ausgeruht.</summary>
     public Koerper Koerper(int nummer)
     {
-        if (!_koerper.TryGetValue(nummer, out var k)) _koerper[nummer] = k = new Koerper(Kartei[nummer]);
+        if (!_koerper.TryGetValue(nummer, out var k)) _koerper[nummer] = k = new Koerper(Kartei[nummer], Koerperregeln);
         return k;
+    }
+
+    private void SpeichereKoerper(JsonObject stand)
+    {
+        var o = new JsonObject();
+        foreach (var (nr, k) in _koerper.OrderBy(p => p.Key))
+            if (k.Speichern() is { Count: > 0 } x) o[nr.ToString(CultureInfo.InvariantCulture)] = x;
+        if (o.Count > 0) stand[KoerperImStand] = o;
+    }
+
+    /// <summary>Nach den Kletterern laden. Ältere Spielstände haben den Eintrag nicht, dann sind alle gesund.</summary>
+    private void LadeKoerper(JsonObject stand)
+    {
+        var neu = new Dictionary<int, Koerper>();
+        if (stand[KoerperImStand] is JsonObject o)
+        {
+            try
+            {
+                foreach (var (nr, x) in o)
+                {
+                    int n = int.Parse(nr, CultureInfo.InvariantCulture);
+                    neu[n] = MountainMaster.Kern.Koerper.Laden(x!.AsObject(), Kartei.Finde(n) ?? throw new FormatException("koerper " + nr), Koerperregeln);
+                }
+            }
+            catch (Exception e) when (e is FormatException or InvalidOperationException or NullReferenceException or ArgumentException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+        }
+        _koerper.Clear();
+        foreach (var (n, k) in neu) _koerper[n] = k;
     }
 }

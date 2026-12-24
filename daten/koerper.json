@@ -1,0 +1,213 @@
+{
+ "stand": "v448, P60, P61, P63, P64, P65, P121, P322 und Kapitel 'Was Ausdauer ausmacht'. Alles Startwerte. Was unter annahme steht, hat keine Zahl im Konzept und ist im Bericht zu S3b als Frage genannt",
+ "energie": {
+  "boden_je_stunde": {"Fest": 4, "Schutt": 5, "Bruchharsch": 6, "Blankeis": 6},
+  "klettern_je_stunde": 6,
+  "gesichert_je_stunde": 4.5,
+  "mit_haken_mal": 0.5,
+  "abseilen_je_stunde": 4.5,
+  "spuren_je_stunde": {"_": "Je Schneestufe von knöcheltief bis brusttief: Erster, Zweiter, Dritter, ab dem Vierten", "knoecheltief": [5, 4.5, 4, 4], "knietief": [9, 6, 4.5, 4.5], "huefttief": [10, 7, 5.5, 5], "brusttief": [11, 8, 6.5, 5.5]},
+  "fertige_spur_je_stunde": [4, 4.5, 5, 5.5],
+  "ausdauer_klettern_je_stunde": {"_": "Energie je Stunde Klettern bei dieser Ausdauer, geteilt durch den Grundwert 6", "1": 10, "2": 8.8, "4": 6.7, "6": 5.4, "8": 4.5, "10": 3.8},
+  "gehen_oben": {"ab_m": 6400, "mal": 0.72},
+  "hoehe_ohne_flasche": {"3000": 1, "6000": 1.3, "7000": 1.7, "8000": 2.3, "8850": 2.9},
+  "hoehe_mit_flasche": {"3000": 1, "6000": 1.3, "7000": 1.2, "8000": 1.4, "8850": 1.5},
+  "mehrverbrauch_nach_koennen": {"1": 1.25, "5": 1, "8": 0.8, "10": 0.68},
+  "zusatz_je_stunde": {"7000": 0, "8000": 0.4, "8850": 1.1},
+  "zusatz_im_sitzen_mal": 0.8,
+  "last": {"0": 1, "0.25": 1.02, "0.5": 1.05, "0.75": 1.17, "1": 1.35, "1.3333": 2.2},
+  "schnell_mal": {"4": 1.5, "10": 1.2},
+  "schnell_anteil_der_zeit": {"4": 1, "5": 0.92, "6": 0.85, "7": 0.75, "8": 0.65, "9": 0.55, "10": 0.45},
+  "vorsichtig": {"energie": 1.1, "zeit": 1.5},
+  "fehlversuch": 3,
+  "ziehen": 4,
+  "wird_gezogen": 2,
+  "voellig_erschoepft_unter": 30
+ },
+ "tempo_mischung": {
+  "weg": {"Ausdauer": 0.62, "Orientierung": 0.38},
+  "schnee": {"Ausdauer": 0.58, "Eis": 0.22, "Orientierung": 0.2},
+  "fels": {"Fels": 0.72, "Ausdauer": 0.28}
+ },
+ "erholung": {
+  "pause": [8, 4, 4, 2],
+  "nacht_stunden": 8,
+  "platz": {"ImSeil": 10, "OhneSchutz": 25, "Biwaksack": 25, "Windmauer": 30, "Haengematte": 30, "Schneehoehle": 40, "Zelt": 40, "Portaledge": 40, "PortaledgeSturm": 40, "Huette": 60},
+  "nacht_ohne_flasche": {"6000": 40, "7300": 12, "7900": 4, "8400": 0},
+  "nacht_mit_flasche": {"6000": 40, "7300": 22, "7900": 17, "8400": 10},
+  "ohne_schlafsack_mal": 0.5,
+  "schlafsack_angeschlagen_mal": 0.7692,
+  "ohne_essen_mal": 0.5,
+  "alter": {"35": 1, "45": 0.92, "55": 0.83, "65": 0.74, "70": 0.7, "75": 0.66, "80": 0.62},
+  "schnell_langsam": 0.12,
+  "schlaf_gestoert": 0.15
+ },
+ "alter_hoechstens": {
+  "Kraft": {"35": 10, "45": 9.9, "55": 9.5, "65": 8.9, "70": 8.5, "75": 8, "80": 7.6},
+  "Ausdauer": {"45": 10, "55": 9.8, "65": 9.6, "70": 9.2, "75": 8.8, "80": 8.4}
+ },
+ "auszehrung": {
+  "je_woche_ab_m": {"5500": 2, "6000": 5, "6500": 10, "7000": 20, "7500": 35, "8000": 70},
+  "nach_koennen": {"1": 2, "2": 1.75, "3": 1.5, "4": 1.25, "5": 1, "6": 0.8, "7": 0.6, "8": 0.4, "9": 0.25, "10": 0.1},
+  "mit_flasche_mal": 0.5,
+  "appetit": 0.12,
+  "zurueck_je_woche": {"0": 25, "4500": 10},
+  "nie_unter": 30,
+  "festsitzen_je_tag_ab_m": {"7000": 5, "7500": 19, "8000": 38, "8500": 60},
+  "festsitzen_schneehoehle_ohne_schlafsack_mal": 2
+ },
+ "kaelte": {
+  "stufen_unter_grad": [-10, -20, -30, -45],
+  "frost_je_stunde": {"_": "Je Zeile der Tabelle von warm bis kalt", "bewegung": [0, 0, 0.5, 1.5, 5], "im_freien": [0, 3, 6, 9, 15], "zelt": [0, 0, 0, 0, 0.5]},
+  "frost_mal": {"ueber_7500_ohne_flasche": 1.5, "erschoepft": 1.5, "nass": 2, "handschuh_weg": 4, "resistent": 0.88, "empfindlich": 1.12, "kunststoffschuhe": 0.7, "haende": 0.5},
+  "frost_ueber_m": 7500,
+  "kunststoffschuhe_ab_jahr": 1980,
+  "frost_glueck": [0.7, 1.3],
+  "frost_ab": {"taub": 20, "leicht": 40, "mittel": 70, "schwer": 100},
+  "frost_heilt_tage": [14, 42, 120],
+  "warm_werden_je_stunde": 5,
+  "kuehlt_je_stunde": {"unterwegs": [-1, -0.7, 0, 0.6, 2.8], "biwaksack": [-1, 0.1, 0.6, 1.2, 3.4], "im_freien": [-1, 0.3, 1.9, 3.5, 10.2], "zelt": [-1, -0.2, 0.1, 0.2, 0.8]},
+  "kuehlt_mal": {"erschoepft": 1.2, "nass": 2, "resistent": 0.88, "empfindlich": 1.12},
+  "warmes_lager_je_stunde": -1.4,
+  "unterkuehlt_ab": [34, 60, 82],
+  "tod_nach_stunden_bei_100": 3
+ },
+ "hoehe": {
+  "beginn_m": 2500,
+  "luecke_je_woche": {"1": 0.6, "3": 0.66, "5": 0.71, "8": 0.8, "10": 0.85},
+  "grenze_m": {"1": 6600, "3": 6800, "5": 7000},
+  "nur_am_tag_oben_mal": 0.45,
+  "unten_verloren": {"unter_m": 3000, "anteil_je_woche": 0.33333333333333331},
+  "vertraegt_m": {"1": 850, "3": 1150, "5": 1450, "8": 1900, "10": 2200},
+  "glueck": {"von": 0.75, "bis": 1.35, "meistens": 1, "voll_bis_koennen": 5, "null_ab_koennen": 10},
+  "krank_je_1000_m": 45,
+  "gesund_hoechstens_je_tag": 40,
+  "krank_ab": [24, 46, 72],
+  "krank_kostet": [{"Hoehe": 0.5, "Ausdauer": 0.5}, {"Hoehe": 1.5, "Ausdauer": 1, "Nerven": 0.5}, {"Hoehe": 2.5, "Ausdauer": 2, "Nerven": 1}],
+  "oedem_je_tag": {"72": 0.15, "100": 0.3},
+  "oedem_tod_je_tag": 0.5,
+  "oedem_gerettet_tiefer_m": 1000,
+  "kleiner_rest": {"ueber_m": 4500, "mindestens": 2, "je_tag": 0.002, "luecke_m": 1500, "energie_unter": 20},
+  "flasche_halbiert_luecke_ueber_m": 6000,
+  "abzug_klettern": {
+   "ab_m": 6000,
+   "je_koennen": {"1": [0.9, 2.7, 4.5], "3": [0.7, 2.1, 3.5], "5": [0.5, 1.5, 2.5], "7": [0.4, 1.1, 1.9], "8": [0.3, 0.9, 1.5], "10": [0.2, 0.6, 1]},
+   "bei_m": [7000, 8000, 8800],
+   "mit_flasche_mal": 0.5,
+   "je_1000_m_nicht_angepasst": 1,
+   "angepasst_hoechstens_m": 7000
+  }
+ },
+ "energie_abzug_klettern": {"0": 2.5, "10": 2, "20": 1, "30": 0.5, "40": 0},
+ "reserven": 0.18,
+ "verfassung": {"zoegert_unter": 40, "zoegert_zeit": 1.25, "klettert_schlechter_unter": 20, "klettert_schlechter": 1, "nur_noch_runter_unter": 10},
+ "hunger": {
+  "stufen_ab": [0.5, 3, 10],
+  "tod_ab": 20,
+  "kostet_ab": {"1.5": {"Ausdauer": 0.5}, "3": {"Ausdauer": 0.5, "Kraft": 0.5, "Nerven": 0.5}, "5": {"Ausdauer": 1, "Kraft": 1, "Nerven": 0.5}, "10": {"Ausdauer": 2, "Kraft": 2, "Nerven": 0.5}},
+  "satt_macht_gut_je_tag": 1,
+  "essen_finden": {"bis_m": 4000, "je_punkt_ueberleben_ueber_2": 0.1}
+ },
+ "durst": {"stufen_ab_tagen": [1, 2, 3], "tod_ab_tagen": 5, "heiss_ab_grad": 35, "heiss_mal": 2, "trinken_macht_gut_je_tag": 1},
+ "hitze": {"ab_grad": 35, "stark_ab_grad": 40, "ganzer_tag_stunden": 8, "leicht_nach_tagen": 1, "hitzschlag_nach_tagen": 3, "resistent": 0.88, "empfindlich": 1.12},
+ "schneeblind": {"leicht_nach_stunden": 5, "schwer_nach_stunden": 10, "tage": [1, 3]},
+ "krankheiten": {
+  "durchfall": {"anmarsch_je_woche": 0.08, "basislager_je_woche": 0.02, "tage": [3, 5], "erholung_mal": 0.5, "starker_magen": 0.75, "schwacher_magen": 1.3},
+  "husten": {"ueber_m": 5000, "ab_woche": 3, "je_woche": {"3": 0.15, "5": 0.1, "8": 0.04, "10": 0.01}, "nacht_mal": 0.75, "rippe_je_woche": 0.03, "weg_unter_m": 4500, "weg_nach_tagen": 7},
+  "lungenentzuendung": {"chance": 0.05, "ausdauer": 3, "tage": [14, 28], "oben_ab_m": 4500, "tod_ab_tag": 7, "tod_je_tag": 0.1},
+  "wunde_entzuendet_sich": {"schlimmer_nach_tagen": 7},
+  "herzinfarkt": {"je_jahr": {"40": 0, "45": 0.00015, "55": 0.00055, "65": 0.0018}, "beim_klettern_mal": 2.25, "ueber_8000_mal": 3, "schlaganfall_mal": 0.5}
+ },
+ "tabletten": {"aufputsch_fuehlt_sich_an": [0, 20, 28, 30, 0], "schmerz_kostet_weniger": [0, 0.3, 0.48, 0.58, 0], "vergiftung": ["Keine", "Keine", "Leicht", "Schwer", "SehrSchwer"]},
+ "zustaende": {
+  "_": "Punkte je Stufe von leicht bis sehr schwer, null heißt gibt es nicht",
+  "Knoechel": [{"Ausdauer": 0.5}, {"Ausdauer": 1, "Fels": 0.5}, {"Ausdauer": 2, "Fels": 1}, null],
+  "Beinbruch": [null, {"Ausdauer": 2, "Fels": 1, "Eis": 1}, {"Ausdauer": 4, "Fels": 2, "Eis": 2}, {"Ausdauer": 6, "Fels": 3, "Eis": 3}],
+  "Knie": [{"Ausdauer": 0.5}, {"Ausdauer": 1.5, "Fels": 0.5, "Eis": 0.5}, {"Ausdauer": 3, "Fels": 1.5, "Eis": 1.5}, null],
+  "Handgelenk": [null, {"Fels": 2, "Eis": 1.5, "Kraft": 1}, {"Fels": 3.5, "Eis": 3, "Kraft": 2}, null],
+  "Hand": [{"Fels": 0.5, "Eis": 0.5}, {"Fels": 1.5, "Eis": 1.5, "Kraft": 0.5}, {"Fels": 3, "Eis": 3, "Kraft": 1.5}, null],
+  "Schulter": [{"Fels": 1, "Eis": 1, "Kraft": 1}, {"Fels": 2.5, "Eis": 2.5, "Kraft": 2}, {"Fels": 4, "Eis": 4, "Kraft": 3}, null],
+  "Rippen": [{"Ausdauer": 0.5, "Kraft": 0.5}, {"Ausdauer": 1.5, "Kraft": 1}, {"Ausdauer": 2.5, "Kraft": 2}, null],
+  "Ruecken": [{"Kraft": 0.5, "Ausdauer": 0.5}, {"Kraft": 2, "Ausdauer": 2, "Fels": 1}, {"Kraft": 4, "Ausdauer": 4, "Fels": 3, "Eis": 3}, {"Kraft": 7, "Ausdauer": 7, "Fels": 7, "Eis": 7}],
+  "Gehirnerschuetterung": [{"Orientierung": 0.5, "Risiko": 0.5, "Nerven": 0.5}, {"Orientierung": 1.5, "Risiko": 1.5, "Nerven": 1}, {"Orientierung": 3, "Risiko": 3, "Nerven": 2}, null],
+  "Gesicht": [{"Nerven": 0.25}, {"Orientierung": 1, "Risiko": 0.5, "Nerven": 0.5}, {"Orientierung": 2.5, "Risiko": 1.5, "Nerven": 1}, null],
+  "InnereVerletzung": [null, {"Ausdauer": 2, "Kraft": 1}, {"Ausdauer": 4, "Kraft": 2.5}, {"Ausdauer": 7, "Kraft": 5}],
+  "Quetschung": [null, {"Ausdauer": 2, "Kraft": 1.5}, {"Ausdauer": 4, "Kraft": 3, "Fels": 2, "Eis": 2}, {"Ausdauer": 6, "Kraft": 5, "Fels": 4, "Eis": 4}],
+  "OffeneWunde": [{"Ausdauer": 0.25}, {"Ausdauer": 1, "Kraft": 0.5}, {"Ausdauer": 2.5, "Kraft": 1.5}, null],
+  "Prellung": [{"Ausdauer": 0.25}, {"Ausdauer": 0.75, "Kraft": 0.5}, {"Ausdauer": 1.5, "Kraft": 1}, null],
+  "Blitz": [{"Ausdauer": 1, "Nerven": 0.5}, {"Ausdauer": 2, "Kraft": 1.5}, {"Ausdauer": 4, "Kraft": 3, "Nerven": 2}, {"Ausdauer": 7, "Kraft": 5, "Nerven": 4}],
+  "ErfroreneFinger": [{"Fels": 0.5, "Eis": 0.5}, {"Fels": 1.5, "Eis": 1.5}, {"Fels": 3, "Eis": 2.5}, null],
+  "ErfroreneZehen": [{"Eis": 0.5, "Ausdauer": 0.5, "Fels": 0.25}, {"Fels": 1, "Eis": 1, "Ausdauer": 1}, {"Fels": 2, "Eis": 2, "Ausdauer": 2}, null],
+  "Unterkuehlung": [{"Ausdauer": 0.5, "Nerven": 0.5}, {"Ausdauer": 1.5, "Nerven": 1.5, "Risiko": 1}, {"Ausdauer": 3, "Nerven": 3, "Risiko": 2}, null],
+  "Durst": [{"Ausdauer": 0.5}, {"Ausdauer": 1.5, "Nerven": 0.5}, {"Ausdauer": 3, "Nerven": 1.5}, null],
+  "Hitze": [{"Ausdauer": 1, "Nerven": 0.5}, {"Ausdauer": 2.5, "Nerven": 1.5, "Kraft": 1}, {"Ausdauer": 5, "Nerven": 4, "Kraft": 3}, null],
+  "Schneeblindheit": [{"Orientierung": 0.5, "Fels": 0.25, "Eis": 0.25}, {"Orientierung": 2, "Fels": 1.5, "Eis": 1.5}, {"Orientierung": 4, "Fels": 3, "Eis": 3}, null],
+  "Lungenoedem": [null, null, {"Hoehe": 4, "Ausdauer": 4, "Kraft": 1.5}, {"Hoehe": 6, "Ausdauer": 6, "Kraft": 3}],
+  "Hirnoedem": [null, null, {"Hoehe": 4, "Orientierung": 3, "Risiko": 3, "Nerven": 3}, {"Hoehe": 6, "Orientierung": 5, "Risiko": 5, "Nerven": 5}],
+  "Panik": [{"Nerven": 1, "Risiko": 0.5}, {"Nerven": 2, "Risiko": 1, "Orientierung": 0.5}, {"Nerven": 4, "Risiko": 2, "Orientierung": 1.5}, null],
+  "Vergiftung": [{"Nerven": 0.5, "Risiko": 0.5}, {"Nerven": 1.5, "Risiko": 1.5, "Ausdauer": 0.5}, {"Nerven": 3, "Risiko": 2.5, "Ausdauer": 2, "Kraft": 1}, {"Nerven": 6, "Risiko": 5, "Ausdauer": 5, "Kraft": 3}]
+ },
+ "benommen_ab": {"Gehirnerschuetterung": "Schwer", "Blitz": "Schwer", "Unterkuehlung": "Schwer", "Hirnoedem": "Schwer", "Vergiftung": "Schwer", "Schlaganfall": "Schwer", "Herzinfarkt": "Schwer"},
+ "kaum_ansprechbar_ab": {"Quetschung": "SehrSchwer", "Ruecken": "SehrSchwer", "InnereVerletzung": "SehrSchwer", "Blitz": "SehrSchwer", "Hirnoedem": "SehrSchwer", "Vergiftung": "SehrSchwer", "Hitze": "Schwer"},
+ "fortkommen": {
+  "_": "Je Stufe von leicht bis sehr schwer. Eine Zahl ist wievielmal so lang, gestuetzt und nein wie im Konzept (P322)",
+  "gehen": {
+   "Knoechel": [1.2, 1.6, "gestuetzt", "gestuetzt"], "Beinbruch": ["gestuetzt", "gestuetzt", "nein", "nein"], "Knie": [1.2, 1.8, "gestuetzt", "gestuetzt"],
+   "ErfroreneZehen": [1.1, 1.4, 2, 2], "Ruecken": [1.2, 1.6, "gestuetzt", "nein"]
+  },
+  "klettern": {
+   "Knoechel": [1.2, 1.5, "nein", "nein"], "Beinbruch": ["nein", "nein", "nein", "nein"], "Knie": [1.2, 1.6, "nein", "nein"],
+   "Handgelenk": [1.5, "nein", "nein", "nein"], "Schulter": [1.5, "nein", "nein", "nein"], "Hand": [1.2, 1.8, "nein", "nein"], "ErfroreneFinger": [1.2, 1.8, "nein", "nein"],
+   "ErfroreneZehen": [1.1, 1.4, 2, 2], "Ruecken": [1.2, 2, "nein", "nein"]
+  },
+  "abseilen_nein_wegen": ["Handgelenk", "Schulter", "Hand", "ErfroreneFinger"],
+  "schienen": ["Beinbruch", "Knie", "Handgelenk", "Schulter"]
+ },
+ "unfall": {
+  "_": "Welche Verletzung es wird, in Prozent, in der Reihenfolge Sturz, Steinschlag, Eisschlag, Lawine, Spalte",
+  "art": {
+   "Beinbruch": [22, 14, 20, 20, 20], "Gehirnerschuetterung": [18, 24, 15, 18, 15], "Rippen": [15, 18, 10, 15, 10], "Schulter": [12, 8, 0, 12, 15], "Ruecken": [10, 0, 10, 8, 10],
+   "InnereVerletzung": [10, 8, 20, 8, 0], "Handgelenk": [8, 10, 0, 0, 10], "Knoechel": [5, 0, 0, 0, 20], "OffeneWunde": [0, 18, 0, 0, 0], "Quetschung": [0, 0, 25, 12, 0], "Unterkuehlung": [0, 0, 0, 7, 0]
+  },
+  "kleine": {"arten": ["Prellung", "Knie", "Hand", "Gesicht"], "je": 12.5, "rest_mal": 0.5, "bis_stufe": "Mittel"},
+  "anzahl": [[1, 1], [1, 2], [1, 3], [2, 4]],
+  "leicht_ist_leicht": 0.5,
+  "schwer_ist_schwer": 0.66666666666666663,
+  "helm_neu_ziehen": 0.5,
+  "helm_angeschlagen_neu_ziehen": 0.25
+ },
+ "heilen": {
+  "tage": [10, 35, 90, 180],
+  "bruch_schwer_tage": 115,
+  "brueche": ["Beinbruch", "Handgelenk", "Rippen"],
+  "krankenhaus_tage": [0, 0, 5, 10],
+  "rueckfall_anteil": 0.1,
+  "robust": 0.88,
+  "anfaellig": 1.15,
+  "pflege_schneller_je_punkt": 0.05
+ },
+ "dauerschaden": {
+  "chance": [0, 0.025, 0.16, 0.42],
+  "schwer_erfroren": 0.24,
+  "bein_knie_hand_ab_schwer": 0.08,
+  "ohne_krankenhaus": 0.18,
+  "krankenhaus_ganz_auskuriert": -0.06,
+  "je_punkt_ueberleben_des_helfers": -0.022,
+  "je_jahr_ueber_45": 0.004,
+  "hoechstens": 0.95,
+  "bleiben_kann": ["ErfroreneZehen", "ErfroreneFinger", "Hand", "Handgelenk", "Beinbruch", "Knie", "Gehirnerschuetterung", "Ruecken"],
+  "arm_und_bein": ["Beinbruch", "Knie", "Handgelenk", "Hand"],
+  "koerperteil": {"ErfroreneZehen": "zehen", "ErfroreneFinger": "hand", "Hand": "hand", "Handgelenk": "hand", "Beinbruch": "bein", "Knie": "bein", "Gehirnerschuetterung": "kopf", "Ruecken": "ruecken"},
+  "fels_und_eis_zaehlen_ab_wert": 5,
+  "herzschaden_anteil": 0.33333333333333331,
+  "herz_ausdauer_hoechstens": 7.5
+ },
+ "sauerstoff": {"teile": 16, "gehen_je_stunde": 3, "schlaf_je_stunde": 1, "geraet_kaputt_je_tag": {"1963": 0.02, "1980": 0.01}, "flicken_je_punkt_ueberleben": 0.1},
+ "arzt_zaehlt_wie": 9,
+ "merkt_je_punkt_und_tag": 0.1,
+ "annahme": [
+  "energie.abseilen_je_stunde", "energie.hoehe unter 6.000 m", "energie.mehrverbrauch_nach_koennen für 8 und 10 aus den Worten", "erholung.platz.Biwaksack", "erholung.ohne_essen_mal", "erholung.schlaf_gestoert wirkt auf das, was eine Nacht weniger bringt",
+  "kaelte Schuhe aus Kunststoff zählen nur für die Füße", "hunger.satt_macht_gut_je_tag", "durst.trinken_macht_gut_je_tag", "hitze.ganzer_tag_stunden", "hitze.hitzschlag_nach_tagen", "schneeblind.schwer_nach_stunden",
+  "krankheiten.lungenentzuendung.oben_ab_m", "fortkommen Beinbruch leicht, Handgelenk leicht und sehr schwer, wo es die Stufe nicht gibt", "heilen.brueche"
+ ]
+}
