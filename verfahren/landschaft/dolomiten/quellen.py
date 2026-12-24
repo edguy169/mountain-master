@@ -72,7 +72,8 @@ def venetien(B):
         h={l.split()[0].lower():float(l.split()[1]) for l in t[:6]};a=np.array(t[6].split(),'f4').reshape(int(h['nrows']),int(h['ncols']));a[(a<50)|(a>3400)]=np.nan;T.append((h['xllcenter']-2.5,h['yllcenter']-2.5+5*a.shape[0],a))
     x0=min(t[0] for t in T);y1=max(t[1] for t in T);w=int((max(t[0]+5*t[2].shape[1] for t in T)-x0)/5);h=int((y1-min(t[1]-5*t[2].shape[0] for t in T))/5);M=np.full((h,w),np.nan,'f4')
     for x,y,a in T:r,c=round((y1-y)/5),round((x-x0)/5);q=M[r:r+a.shape[0],c:c+a.shape[1]];m=np.isfinite(a);q[m]=a[m]
-    med=ndi.median_filter(np.nan_to_num(M),5);M[np.abs(M-med)>250]=np.nan      # einzelne Messfehler
+    leer=np.isnan(M);v=M[tuple(ndi.distance_transform_edt(leer,return_distances=False,return_indices=True))]      # Messfehler: einzelne Punkte und schmale Streifen an Kachelrändern, die über 100 m zu tief liegen
+    M[(np.abs(v-ndi.median_filter(v,5))>250)|(ndi.grey_closing(v,(9,9))-v>140)]=np.nan
     with rasterio.open(f,'w',driver='GTiff',width=w,height=h,count=1,dtype='float32',crs='EPSG:6876',transform=from_origin(x0,y1,5,5),nodata=np.nan,compress='deflate',predictor=3,tiled=True) as o:o.write(M,1)
     return f
 def italien5(B):
