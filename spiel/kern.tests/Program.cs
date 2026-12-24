@@ -20,6 +20,7 @@ try
         case "blick": foreach (var t in MountainMaster.Tests.Bewegung.Probetouren.Alle) if (args.Length > 1 && t.Name.Contains(args[1])) MountainMaster.Tests.Bewegung.Probetouren.Blick(t, Console.Out); return 0;
         case "touren": MountainMaster.Tests.Bewegung.Probetouren.Tabelle(int.Parse(Option("--zahl") ?? "1000"), !args.Contains("--ruhig"), Console.Out, Option("--stufe") is string st ? (Vorlagenstufe)int.Parse(st) : null, Option("--nur") ?? "", !args.Contains("--leer")); return 0;   // Vergleich aus dem Auftrag S3
         case "linien": MountainMaster.Tests.Linien.Linienversuch.Zeige(args[1], Console.Out); return 0;   // zum Ansehen, S4.3
+        case "wert": MountainMaster.Tests.Wert.TourwertungTests.Tabelle(args[1], int.Parse(args[2]), Console.Out); return 0;   // zum Ansehen, S4.5
         case "blindprobe": MountainMaster.Tests.Linien.Blindprobe.Lauf(Console.Out); return 0;   // P136, Auftrag S4
         case "bruecke-liste": Console.Write(new Spielkern(Ort.Wurzel(Option("--repo")), 1).Bruecke.Beschreibung()); return 0;
         default:

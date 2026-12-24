@@ -33,10 +33,17 @@ public static class Direttissima
             double dx = g.X[felder[i]] - g.X[gipfel], dy = g.Y[felder[i]] - g.Y[gipfel];
             weit = Math.Max(weit, Math.Abs(dx * -sy + dy * sx) / lang);                                                    // quer zur Blickrichtung
         }
-        return new(netz, hoch, weit, netz >= 0 && hoch >= r.DirektWandAbM && felder.Contains(gipfel) && weit <= r.DirektAbweichung * hoch);
+        return new(netz, hoch, weit, netz >= 0 && hoch >= r.DirektWandAbM && Oben(g, felder, gipfel, r) && weit <= r.DirektAbweichung * hoch);
+    }
+
+    private static bool Oben(Gelaende g, IReadOnlyList<int> felder, int gipfel, Linienregeln r)
+    {
+        if (felder.Contains(gipfel)) return true;
+        int e = felder[^1]; double dx = g.X[e] - g.X[gipfel], dy = g.Y[e] - g.Y[gipfel];
+        return dx * dx + dy * dy <= r.GipfelNahM * r.GipfelNahM && g.Z[gipfel] - g.Z[e] <= r.GipfelNahTiefer;
     }
 
     /// <summary>Hat diese Wand in dem Jahr schon jemand gerade durchstiegen? Es zählt, was die Karte an bekannten Routen hat.</summary>
     public static bool SchonGemacht(WeltAmBerg welt, int wand, int gipfel, Linienregeln r) =>
-        welt.Gelaende.Routen.Any(x => x.Felder.Length > 1 && !x.Versuch && welt.Jahr.Kennt(x.Nr) && x.Felder.Contains(gipfel) && Miss(welt.Gelaende, x.Felder, gipfel, r) is { Gerade: true } m && m.Wand == wand);
+        welt.Gelaende.Routen.Any(x => x.Felder.Length > 1 && !x.Versuch && welt.Jahr.Kennt(x.Nr) && Miss(welt.Gelaende, x.Felder, gipfel, r) is { Gerade: true } m && m.Wand == wand);
 }

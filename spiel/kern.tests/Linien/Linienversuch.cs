@@ -14,6 +14,8 @@ public static class Linienversuch
         var kern = new Spielkern(Ort.Wurzel(), 1); kern.Starte(gegend); var welt = kern.BaueWelt(1966, 1); var g = welt.Gelaende;
         var p = kern.Linienplaner;
         var uhr = Stopwatch.StartNew();
+        int spitze = g.Orte.First(o => o.Art == "gipfel" && o.Name == (gegend == Ort.Eiger ? "Eiger" : "El Capitan")).Feld;
+        foreach (var r in g.Routen.Where(r => r.Felder.Length > 1 && r.Ziel.EndsWith(gegend == Ort.Eiger ? "_EIGER" : "EL_CAPITAN"))) { var d = Direttissima.Miss(g, r.Felder, spitze, p.Regeln); if (d.Wand >= 0 && d.WandhoeheM >= 300) aus.WriteLine($"  Gerade? {r.Name,-46} {r.Jahr} Wand {d.WandhoeheM:0} m, weicht {d.AbweichungM:0} m ab, {(d.Gerade ? "Direttissima" : "nein")}"); }
         void Zeit(string was) { aus.WriteLine($"  [{was} {uhr.Elapsed.TotalMilliseconds:0} ms]"); uhr.Restart(); }
         var wer = new Plankopf(new Blick(7, 7, 6, 6), 7, true);
         var karte = new EigeneKarte(g.Berg, "versuch", welt.Szene);

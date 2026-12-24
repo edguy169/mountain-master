@@ -145,16 +145,16 @@ public sealed class Linienplaner
     }
 
     /// <summary>Wo man in eine Wand einsteigt und oben wieder herauskommt: Felder der Wand mit einem Nachbarn außerhalb, unten tiefer, oben höher.</summary>
-    public (int[] Unten, int[] Oben) Rand(int netz)
+    public (int[] Unten, int[] Oben) Rand(int netz) => Rand(_g, netz, Regeln.WandAnteil);
+    public static (int[] Unten, int[] Oben) Rand(Gelaende g, int netz, double anteil)
     {
-        var w = _g.Wandnetze[netz];
-        var f = w.FeldJePunkt.Where(x => x >= 0 && _g.Wand[x] == netz + 1).Distinct().OrderBy(x => x).ToArray();
+        var f = g.Wandnetze[netz].FeldJePunkt.Where(x => x >= 0 && g.Wand[x] == netz + 1).Distinct().OrderBy(x => x).ToArray();
         if (f.Length == 0) return (f, f);
-        double tief = f.Min(x => _g.ZMin[x]), hoch = f.Max(x => _g.ZMax[x]), t = Regeln.WandAnteil * (hoch - tief);
-        var unten = f.Where(x => _g.Z[x] <= tief + t && Aussen(x, y => _g.Z[y] < _g.Z[x])).ToArray();
-        var oben = f.Where(x => _g.Z[x] >= hoch - t && Aussen(x, y => _g.Z[y] > _g.Z[x])).ToArray();
+        double tief = f.Min(x => g.ZMin[x]), hoch = f.Max(x => g.ZMax[x]), t = anteil * (hoch - tief);
+        var unten = f.Where(x => g.Z[x] <= tief + t && Aussen(x, y => g.Z[y] < g.Z[x])).ToArray();
+        var oben = f.Where(x => g.Z[x] >= hoch - t && Aussen(x, y => g.Z[y] > g.Z[x])).ToArray();
         return (unten, oben);
-        bool Aussen(int x, Func<int, bool> so) { foreach (int y in _g.Nachbarn(x)) if (_g.Wand[y] != netz + 1 && so(y)) return true; return false; }
+        bool Aussen(int x, Func<int, bool> so) { foreach (int y in g.Nachbarn(x)) if (g.Wand[y] != netz + 1 && so(y)) return true; return false; }
     }
 
     private List<int[]> Finde(int[] starts, int[] ziele, int wieviele, Func<int, bool>? darf)

@@ -1,0 +1,45 @@
+{
+ "stand": "S4.5, Zahlen aus P126, P127, P189 bis P191, P193, P212, P316 bis P318. Bergwerte und Ansehen je Bergwert stehen in startansehen_1963.json, der Zuschlag für wenig bestiegene Achttausender in achttausender_zuschlag.json, Überschreitungen in ueberschreitungen_1963.json, der Winter in jahreszeiten.json, die Direttissima in linien.json. Alles mit ANNAHME steht nicht im Konzept",
+ "stufe_mal": {"bis_4": 0.2, "ab_5": [0.5, 1, 2, 3, 5, 7, 10, 15, 23], "jede_weitere": 1.5},
+ "umstaende": {
+  "hoehe": [{"ab_m": 7000, "stufen": 1}, {"ab_m": 8000, "stufen": 2, "nur_ohne_flasche": true}, {"ab_m": 8500, "stufen": 3, "nur_ohne_flasche": true}],
+  "gefahr": [{"ab": 0.01, "stufen": 1}, {"ab": 0.03, "stufen": 2}, {"ab": 0.06, "stufen": 3}],
+  "winter": 1, "winter_ab_8000": 2, "gescheitert": 1, "gescheitert_ab_versuchen": 2, "_gescheitert_ab_versuchen": "Schon mehrere heißt mindestens zwei", "fremdes_fixseil": -1
+ },
+ "rekorde": {
+  "_": "Erster, erste Wiederholung, danach",
+  "berg": [5, 2, 1], "route": [3, 1.5, 1], "ohne_sauerstoff": [2, 1.75, 1.5], "winter": [2, 1.5, 1.1], "winter_route": [1.5, 1.1, 1.1], "rang_berg": [2, 1.5, 1], "rang_route": [1.5, 1.1, 1], "zeit": 1.25, "zeit_hoechstens": 0.9,
+  "direttissima": 1.5, "drama": 2,
+  "frei_route": {"erster": [1.25, 2], "wiederholung": [1.1, 1.5]}, "frei_je_begehung": 0.05, "frei_berg_mehr": 0.25,
+  "erste_frau": {"ruhm": 5, "szene_gipfel": 2, "szene_wand": 1.5}, "erster_aus_dem_land_ruhm": 5
+ },
+ "rang": {"_": "Belagerung, unterstützt, selbstständig, Alpinstil, allein, allein ohne Seil (P126)", "zuschlag": [1, 1.05, 1.1, 1.25, 1.5, 1.5], "zuschlag_bis_rang_4_erst_ab_m": 6000, "rekord_ab": 3, "belagerung_ab_hochtraegern": 13},
+ "anteil": {"_": "P189", "leiter_und_chef": 1, "chef": 0.8, "oben": 0.4, "leiter_unten": 0.25, "unten": 0.1, "ohne_chef_oben": 1},
+ "hoechster_punkt": {"_": "P190", "letztes_zehntel": 0.25, "letztes_drittel": 0.1, "darunter": 0.03},
+ "weitere_mal": 0.95,
+ "ruhm": {"preise_anteil": 0.1, "nur_schlagzeile": 0.1},
+ "bergwert": {
+  "_": "ANNAHME, bis alle Ziele eingeordnet sind (A28): Wer nicht in startansehen_1963.json steht, bekommt den Wert nach der Wichtigkeit in der Massivliste. B heißt bekannt, C regional. Nebengipfel 5, ab 7.000 m 25 (P215)",
+  "nach_wichtig": {"A": 25, "B": 25, "C": 10}, "sonst": 5, "ab_7000": 25, "hauptgipfel_8000": 50, "ansehen_nebengipfel_8000": 70
+ },
+ "gebirge": {"_": "ANNAHME: Abgelegen sind diese Gebirge (Anfang der Kennung), alle anderen waren 1963 gut erschlossen. Dort sind alle Gipfel bestiegen und Verbindungen zwischen Nachbarn bis Wert 6 gemacht (P215, P316)", "abgelegen": ["OBJ_HIMALAYA", "OBJ_KARAKORAM", "OBJ_HINDU_KUSH", "OBJ_CENTRAL_ASIA", "OBJ_ANDES", "OBJ_PATAGONIA", "OBJ_ALASKA_YUKON", "OBJ_ANTARCTICA", "OBJ_GREENLAND"], "verbindung_gemacht_bis": 6},
+ "geschichte": {
+  "_": "ANNAHME: Was nach 1962 geschah, steht in den Karten nur als Jahr der ersten Begehung. Wie oft eine Route seitdem gemacht wurde, schätzt haken.json. Ab viele Seilschaften gilt sie auch als schon allein und im Winter gemacht. Ab der ersten Wiederholung gilt sie als im Alpinstil gemacht, davor als selbstständig. Ob sie schon jemand frei gemacht hat, weiß die Karte nur bis 1962",
+  "viele": 50, "rang_neu": 3, "rang_wiederholt": 4, "freie_begehungen_je_jahr": 1, "_freie_begehungen_je_jahr": "ANNAHME: Weltweit eine erste freie Begehung ab Grad 7 im Jahr, 1978 ist der Zuschlag dann bei mal 2",
+  "menschen_auf_dem_everest": [[1962, 9], [1973, 38], [1980, 110], [1990, 395], [2000, 1400], [2010, 3100], [2020, 5800]], "_menschen_auf_dem_everest": "ANNAHME, grob. Die anderen Achttausender wachsen ab ihrer Zahl von 1962 im selben Verhältnis"
+ },
+ "preise": {
+  "_": "P127, P212, P317. in_echt ist das Jahr, in dem es wirklich jemand schaffte, aus bekannter Geschichte und nicht einzeln nachgelesen. Ab dem Jahr danach ist der Preis weg",
+  "erster_achttausender_ohne_flasche_everest_k2": {"preis": 25000, "in_echt": 1978},
+  "everest_ohne_flasche": {"preis": 15000, "in_echt": 1978}, "k2_ohne_flasche": {"preis": 5000, "in_echt": 1978},
+  "everest_allein": {"preis": 15000, "in_echt": 1980}, "achttausender_allein": {"preis": 5000, "in_echt": 1978}, "achttausender_alpinstil": {"preis": 5000, "in_echt": 1975},
+  "erstbesteigung_achttausender": {"preis": 5000}, "ueberschreitung_achttausender": {"preis": 5000, "in_echt": 1963},
+  "letzter_achttausender_winter": {"preis": 15000}, "achttausender_winter": {"preis": 1500, "in_echt": {"Mount Everest": 1980, "Manaslu": 1984, "Dhaulagiri I": 1985, "Cho Oyu": 1985, "Kangchenjunga": 1986, "Annapurna I": 1987, "Lhotse": 1988, "Shishapangma": 2005, "Makalu": 2009, "Gasherbrum II": 2011, "Gasherbrum I": 2012, "Broad Peak": 2013, "Nanga Parbat": 2016, "K2": 2021}},
+  "achttausender_ohne_flasche": {"preis": 1500, "in_echt": {"Kangchenjunga": 1979, "Lhotse": 1977, "Makalu": 1975, "Manaslu": 1972, "Gasherbrum I": 1975, "Shishapangma": 1964}},
+  "wand_ohne_seil_erste": {"preis": 25000, "in_echt": 2017}, "wand_ohne_seil_weltberuehmt": {"preis": 5000}, "wand_ohne_seil": {"preis": 1500}, "wand_ohne_seil_in_echt": {"El Capitan": 2017, "Half Dome": 2008}, "wand_ohne_seil_ab_m": 300, "wand_ohne_seil_ab_wert": 8,
+  "weltgrenze": {"preis": 1500, "bergwert_ab": 25, "ab": 8, "unter_m": 7000, "stand": {"_": "Jahr und Stufe, die es ab dann schon gab. Allein 1955 steht im Konzept (Petit Dru). ANNAHME: der Rest", "allein": [[1955, 8], [2017, 9]], "allein_winter": [[1965, 8]], "frei": [[1970, 8], [1991, 9]]}}
+ },
+ "erste_frau": {"_": "Weltberühmte Gipfel und die sechs großen Nordwände (P191). Jahr aus bekannter Geschichte. ANNAHME: Auf jedem anderen weltberühmten Gipfel eines erschlossenen Gebirges war 1963 schon eine Frau", "waende": {"OBJ_ALPS_BERNESE_ALPS_EIGER": {"route": "ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", "in_echt": 1964}}, "gipfel": {"Mount Everest": 1975}},
+ "planen": {"_": "ANNAHME: Beim Planen kennt er die echte Gefahr nicht. Ab dieser Schätzung an der schlimmsten Stelle (0 bis 10) rechnet er 1, 2 oder 3 Stufen dazu", "gefahr_ab": [5, 7, 9]},
+ "gefahr_probe": {"_": "Wie gefährlich eine Linie für gute Leute ist (P127). ANNAHME: Zwei Leute mit Können 8, an einem guten Tag im Sommer, los um 3 Uhr, 12 Stunden am Tag. Stürze zählen nur ohne Seil", "koennen": 8, "monat_nord": 7, "monat_sued": 1, "start_uhr": 3, "stunden_am_tag": 12}
+}

@@ -193,8 +193,8 @@ public static class LinienplanerTests
         var l = Am(Ort.Eiger); var r = l.Plan.Regeln;
         Geradheit M(string n) => Direttissima.Miss(l.G, Route(l.G, n).Felder, l.Gipfel, r);
         Ist.Wahr(!M("Heckmair").Gerade, "die Route von 1938 weicht weit aus"); Ist.Wahr(!M("Westflanke").Gerade, "die Westflanke auch");
-        Ist.Wahr(M("Heckmair").AbweichungM > M("Harlin").AbweichungM, "die Direttissima von 1966 ist gerader");
-        Ist.Wahr(!Direttissima.SchonGemacht(l.Welt, M("Heckmair").Wand, l.Gipfel, r), "Anfang 1966 gab es in der Nordwand noch keine");
+        Ist.Wahr(M("Heckmair").AbweichungM > M("Harlin").AbweichungM, "die Direttissima von 1966 ist gerader"); Ist.Wahr(M("Japaner").Gerade, "die Japaner von 1969 gingen gerade hinauf");
+        Ist.Wahr(!Direttissima.SchonGemacht(l.Welt, M("Heckmair").Wand, l.Gipfel, r), "Anfang 1966 gab es in der Nordwand noch keine"); Ist.Wahr(Direttissima.SchonGemacht(BewegungHilfe.Welt(Ort.Eiger, 1970, 1), M("Heckmair").Wand, l.Gipfel, r), "1970 schon");
     }
 
     [Pruefung]
