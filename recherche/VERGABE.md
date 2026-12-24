@@ -8,7 +8,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M1 Europa | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026, 20 Ziele mit 196 Einträgen, 142 neu gefundene Routen (darin 40 Einträge für leichtesten Weg und Abstieg) |
 | M2 Klettergärten weltweit | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M3 Afrika und Nahost | `recherche/LISTE_WELT.md` | ohne 162.1 Wadi Rum, macht der Chat Muster | fertig 24.12.2026 ohne Wadi Rum: 12 Ziele, 112 Einträge, 51 neu gefundene Routen |
-| M4 Asien 1 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026: 24 Ziele, 186 Einträge, 45 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg) |
+| M4 Asien 1 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026: 24 Ziele, 187 Einträge, 46 neu gefundene Routen (ohne die Zeilen leichtester Weg und Abstieg) |
 | M5 Asien 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 29 Ziele, 219 Einträge, 98 neu gefundene Routen |
 | M6 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026 mit Nacharbeit Verlauf, 13 Ziele mit 96 Einträgen, 48 neu gefundene Routen (dazu je Ziel leichtester Weg und Abstieg) |
 | M7 Europa 1 | `recherche/LISTE_WELT.md` |  | frei |
