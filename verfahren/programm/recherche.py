@@ -60,6 +60,7 @@ def steinschlag(K,R):
     for D in R:
         for r in D['routen']:
             for a in r['abschnitte']:
+                g=str(a.get('gefahr') or '').lower();a['gefahr']='stein' if 'steinschlag' in g else 'spalten' if 'spalte' in g else 'serac' if g=='eisschlag' else 'wechte' if g=='wechte' else a.get('gefahr')      # die Recherche schreibt dieselbe Gefahr verschieden
                 if a.get('gefahr') in ('serac','wechte','spalten') and K.get('eisgefahr_recherche') is False:a['gefahr']=None      # in manchen Recherchen steht „Eisschlag“ an trockenen Felsrissen
                 if a.get('gefahr')=='lawine' and K.get('stein_nur_beschrieben') and not a.get('gefahr_stufe'):a['gefahr_stufe']=3 if 'Lawinenkegel' in a['name'] else 2
                 if a.get('gefahr')=='serac' and K.get('stein_nur_beschrieben') and not a.get('gefahr_stufe'):a['gefahr_stufe']=2
