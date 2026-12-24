@@ -1372,9 +1372,9 @@
    "name": "South of Heaven",
    "art": "ROUTE",
    "wichtig": "C",
-   "jahr": null,
-   "jahr_genau": null,
-   "vor_1963": null,
+   "jahr": 2003,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
    "erstbegeher": [
     "Brian McCray",
     "Kurt Arend",
@@ -1382,7 +1382,7 @@
    ],
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "VI",
+   "grad_original": "V, 5.8 A4+",
    "grad_uiaa": "8",
    "wert_fels": 7,
    "wert_eis": 0,
@@ -1470,14 +1470,15 @@
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/route/106822406/south-of-heaven"
+    "https://www.mountainproject.com/route/106822406/south-of-heaven",
+    "https://alpinist.com/features/mountain-profile-zion-national-park-a-photo-essay/"
    ],
    "gesucht": [
     "\"Lucifer's Ladder\" OR \"Mostly American\" OR \"South of Heaven\" OR \"Days of No Future\" Angels Landing Zion new route AAJ 1998 2001",
     "Seite geöffnet https://www.mountainproject.com/route/106822406/south-of-heaven (South of Heaven)",
     "Angels Landing Zion big wall \"Swiss American\" \"Days of No Future\" \"Archangel\" \"Ball and Chain\" \"Empty Pages\" first ascent line"
    ],
-   "offen": "Belegt sind Erstbegeher, VI, 6 Seillängen und die Lage etwa 60 m rechts von Days of No Future an einer großen Schuppe. Jahr unbekannt, Verlauf geschätzt. Fehlt in der Spielliste."
+   "offen": "Belegt sind 2003, Erstbegeher, V 5.8 A4+ (Alpinist) bzw. VI (Mountain Project), 6 Seillängen und die Lage etwa 60 m rechts von Days of No Future an einer großen Schuppe. Verlauf geschätzt. Fehlt in der Spielliste."
   },
   {
    "id": "MM_NEU_ANGELS_LANDING_EMPTY_PAGES",

@@ -1,0 +1,696 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_GREAT_WHITE_THRONE",
+ "name": "Great White Throne",
+ "hoehe": 2063,
+ "lat": 37.26109,
+ "lon": -112.94105,
+ "gestein": [
+  "Sandstein"
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Angels Landing",
+   "lat": 37.26931,
+   "lon": -112.94799,
+   "z": 1765,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "scharte",
+   "name": "Südsattel des Great White Throne",
+   "lat": 37.2595,
+   "lon": -112.9406,
+   "z": 1790,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bigwallgear.com/p/zion-climbing-in-the-1930s"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GREAT_WHITE_THRONE_NORTHWEST_FACE",
+   "name": "Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Fred Beckey",
+    "Galen Rowell",
+    "Pat Callis"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.10 A2",
+   "grad_uiaa": "7",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 37.2633,
+     "lon": -112.9433,
+     "z": 1460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin links in der Nordwestwand",
+     "lat": 37.2629,
+     "lon": -112.9429,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Buschbänder in Wandmitte",
+     "lat": 37.2623,
+     "lon": -112.9423,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Last Chance Ledge",
+     "lat": 37.2619,
+     "lon": -112.9419,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great White Throne",
+     "lat": 37.26109,
+     "lon": -112.94105,
+     "z": 2063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auffälliger Kamin",
+     "von_z": 1460,
+     "bis_z": 1560,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107408953/northwest-face"
+    },
+    {
+     "name": "Nach rechts hinauf zu den Buschbändern",
+     "von_z": 1560,
+     "bis_z": 1730,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107408953/northwest-face"
+    },
+    {
+     "name": "Risse links zum Last Chance Ledge",
+     "von_z": 1730,
+     "bis_z": 1850,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107408953/northwest-face"
+    },
+    {
+     "name": "Lange Techno-Länge und Risssystem zum Gipfel",
+     "von_z": 1850,
+     "bis_z": 2063,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107408953/northwest-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/107408953/northwest-face",
+    "https://bigwalls.net/climb/Zionhis.html",
+    "https://www.summitpost.org/great-white-throne/343458"
+   ],
+   "gesucht": [
+    "Great White Throne Zion climbing first ascent 1927 Evans 1949 1967 routes history",
+    "Great White Throne north face new route 1990s OR 2000s Zion AAJ VI A4 wall first ascent Jones Gagner Middendorf",
+    "Seite geöffnet https://www.mountainproject.com/route/107408953/northwest-face (Northwest Face)",
+    "Seite geöffnet https://bigwalls.net/climb/Zionhis.html (Zion-Geschichte)",
+    "Seite geöffnet https://www.summitpost.org/great-white-throne/343458 (Great White Throne)"
+   ],
+   "offen": "Belegt: 5. bis 7. Mai 1967, Kamin links, schräg rechts zu den Buschbändern, drei Längen links zum Last Chance Ledge, dann Techno zum Risssystem; 17 Seillängen, etwa 600 m, V 5.10 A2. Höhen der Zwischenpunkte geschätzt. SummitPost nennt eine Nordwandroute mit 25 Längen ohne Namen; sie ist nicht eigens aufgenommen."
+  },
+  {
+   "id": "MM_NEU_GREAT_WHITE_THRONE_OLD_SOUTH_FACE",
+   "name": "Alte Südwand (Weg von 1927)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "William H. Evans"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, 5.7",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 37.2592,
+     "lon": -112.9405,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 37.2595,
+     "lon": -112.9406,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Seite der Südwand",
+     "lat": 37.2599,
+     "lon": -112.941,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Büsche und Bäume in den Platten",
+     "lat": 37.2605,
+     "lon": -112.9411,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great White Throne",
+     "lat": 37.26109,
+     "lon": -112.94105,
+     "z": 2063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 1760,
+     "bis_z": 1790,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    },
+    {
+     "name": "Platten links an Büschen entlang",
+     "von_z": 1790,
+     "bis_z": 1880,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    },
+    {
+     "name": "Lange ungesicherte Reibung",
+     "von_z": 1880,
+     "bis_z": 1980,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1980,
+     "bis_z": 2063,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109801216/old-south-face-left-side",
+    "https://www.bigwallgear.com/p/zion-climbing-in-the-1930s",
+    "https://bigwalls.net/climb/Zionhis.html"
+   ],
+   "gesucht": [
+    "Great White Throne Zion climbing first ascent 1927 Evans 1949 1967 routes history",
+    "Seite geöffnet https://www.mountainproject.com/route/109801216/old-south-face-left-side (Old South Face)",
+    "Seite geöffnet https://www.bigwallgear.com/p/zion-climbing-in-the-1930s (1930er)",
+    "Seite geöffnet https://bigwalls.net/climb/Zionhis.html (Zion-Geschichte)",
+    "Great White Throne South Face Diagonal Smoot 2003 first ascent AAJ Zion"
+   ],
+   "offen": "Belegt: 27. Juni 1927, Alleingang über den Südsattel und Platten; 1931 wiederholt von Don Orcutt, 1937 Glen Dawson und Gefährten, 1949 Herb und Jan Conn. Etwa 300 m, 7 Seillängen, 5.7, schlecht zu sichern. Die genaue Linie in den Platten ist geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GREAT_WHITE_THRONE_SOUTH_FACE_DIAGONAL",
+   "name": "South Face Diagonal",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2003,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jonathan Smoot",
+    "Brian Smoot"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8, A0",
+   "grad_uiaa": "6",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 37.2592,
+     "lon": -112.9405,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Rippe",
+     "lat": 37.2595,
+     "lon": -112.9399,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampen",
+     "lat": 37.26,
+     "lon": -112.9403,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Rand der Südwand",
+     "lat": 37.2606,
+     "lon": -112.9408,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great White Throne",
+     "lat": 37.26109,
+     "lon": -112.94105,
+     "z": 2063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräger Einstieg an Bohrhaken",
+     "von_z": 1760,
+     "bis_z": 1830,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107414650/south-face-diagonal"
+    },
+    {
+     "name": "Schräge Rippen und Rampen",
+     "von_z": 1830,
+     "bis_z": 1930,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107414650/south-face-diagonal"
+    },
+    {
+     "name": "Platten zum Rand der Wand",
+     "von_z": 1930,
+     "bis_z": 2030,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107414650/south-face-diagonal"
+    },
+    {
+     "name": "Flacher Gipfel",
+     "von_z": 2030,
+     "bis_z": 2063,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107414650/south-face-diagonal"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/107414650/south-face-diagonal",
+    "https://summitpost.org/south-face-diagonal-iii-5-8-a0/515132",
+    "https://www.summitpost.org/great-white-throne/343458"
+   ],
+   "gesucht": [
+    "Great White Throne South Face Diagonal Smoot 2003 first ascent AAJ Zion",
+    "Seite geöffnet https://www.mountainproject.com/route/107414650/south-face-diagonal (South Face Diagonal)",
+    "Seite geöffnet https://summitpost.org/south-face-diagonal-iii-5-8-a0/515132 (South Face Diagonal)",
+    "Great White Throne Zion climbing first ascent 1927 Evans 1949 1967 routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/107408798 (Routenliste)"
+   ],
+   "offen": "Belegt: 2003, schräg über die Südostseite an Rippen und Rampen, 6 bis 7 Seillängen, etwa 300 m, III 5.8 A0 (Mountain Project 5.9), brüchig und weit gesichert. Höhen geschätzt. Fehlt in der Spielliste."
+  },
+  {
+   "id": "MM_NEU_GREAT_WHITE_THRONE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Alte Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1927,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "William H. Evans"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, 5.7",
+   "grad_uiaa": "5",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 37.2592,
+     "lon": -112.9405,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südsattel",
+     "lat": 37.2595,
+     "lon": -112.9406,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Seite der Südwand",
+     "lat": 37.2599,
+     "lon": -112.941,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Büsche und Bäume in den Platten",
+     "lat": 37.2605,
+     "lon": -112.9411,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great White Throne",
+     "lat": 37.26109,
+     "lon": -112.94105,
+     "z": 2063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne zum Sattel",
+     "von_z": 1760,
+     "bis_z": 1790,
+     "baustein": "Weg und Geröll",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    },
+    {
+     "name": "Platten links an Büschen entlang",
+     "von_z": 1790,
+     "bis_z": 1880,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    },
+    {
+     "name": "Lange ungesicherte Reibung",
+     "von_z": 1880,
+     "bis_z": 1980,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1980,
+     "bis_z": 2063,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/109801216/old-south-face-left-side"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/109801216/old-south-face-left-side",
+    "https://www.bigwallgear.com/p/zion-climbing-in-the-1930s",
+    "https://bigwalls.net/climb/Zionhis.html"
+   ],
+   "gesucht": [
+    "Great White Throne Zion climbing first ascent 1927 Evans 1949 1967 routes history",
+    "Seite geöffnet https://www.mountainproject.com/route/109801216/old-south-face-left-side (Old South Face)",
+    "Seite geöffnet https://www.bigwallgear.com/p/zion-climbing-in-the-1930s (1930er)",
+    "Seite geöffnet https://bigwalls.net/climb/Zionhis.html (Zion-Geschichte)",
+    "Great White Throne South Face Diagonal Smoot 2003 first ascent AAJ Zion"
+   ],
+   "offen": "Der Weg von 1927 ist mit 5.7 die leichteste der drei Linien. Kurze Risse am Wandfuß (etwa Box Elder Jam, Free Bird, Rain von 1979) führen nicht auf den Gipfel und sind nicht aufgenommen.",
+   "gleich_wie": "MM_NEU_GREAT_WHITE_THRONE_OLD_SOUTH_FACE"
+  },
+  {
+   "id": "MM_NEU_GREAT_WHITE_THRONE_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen über die Südostseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Jonathan Smoot",
+    "Brian Smoot"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8, A0",
+   "grad_uiaa": "6",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand",
+     "lat": 37.2592,
+     "lon": -112.9405,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Rippe",
+     "lat": 37.2595,
+     "lon": -112.9399,
+     "z": 1830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Rampen",
+     "lat": 37.26,
+     "lon": -112.9403,
+     "z": 1930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Rand der Südwand",
+     "lat": 37.2606,
+     "lon": -112.9408,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Great White Throne",
+     "lat": 37.26109,
+     "lon": -112.94105,
+     "z": 2063,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs Abseilstellen über die Südostseite",
+     "von_z": 1760,
+     "bis_z": 2030,
+     "baustein": "Platte",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/south-face-diagonal-iii-5-8-a0/515132",
+     "abseilen": true,
+     "hoehe_m": 270
+    },
+    {
+     "name": "Flacher Gipfel",
+     "von_z": 2030,
+     "bis_z": 2063,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/107414650/south-face-diagonal"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/107414650/south-face-diagonal",
+    "https://summitpost.org/south-face-diagonal-iii-5-8-a0/515132",
+    "https://www.summitpost.org/great-white-throne/343458"
+   ],
+   "gesucht": [
+    "Great White Throne South Face Diagonal Smoot 2003 first ascent AAJ Zion",
+    "Seite geöffnet https://www.mountainproject.com/route/107414650/south-face-diagonal (South Face Diagonal)",
+    "Seite geöffnet https://summitpost.org/south-face-diagonal-iii-5-8-a0/515132 (South Face Diagonal)",
+    "Great White Throne Zion climbing first ascent 1927 Evans 1949 1967 routes history",
+    "Seite geöffnet https://www.mountainproject.com/area/107408798 (Routenliste)"
+   ],
+   "offen": "Belegt: sechs Abseilstellen über die South Face Diagonal mit zwei 50 m Seilen; danach Fußweg über Hidden Canyon mit weiteren Abseilstellen, die hier nicht gezeichnet sind. Höhen geschätzt."
+  }
+ ]
+}
