@@ -203,9 +203,9 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 34.1 High Sierra, Mount Whitney (3 Ziele, 11 Einträge)
 
-- [ ] Mount Whitney (4421 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WHITNEY.json`
-- [ ] Mount Russell (4296 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RUSSELL.json`
-- [ ] Mount Williamson (4383 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WILLIAMSON.json`
+- [x] Mount Whitney (4421 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WHITNEY.json`
+- [x] Mount Russell (4296 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_RUSSELL.json`
+- [x] Mount Williamson (4383 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_WILLIAMSON.json`
 
 ## Stück 77.1 Front Range (2 Ziele, 10 Einträge)
 
