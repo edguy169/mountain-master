@@ -1,0 +1,153 @@
+{
+ "ziel": "ADV_ASIA_TAKLAMAKAN_TAKLAMAKAN_DESERT_CROSSING",
+ "name": "Taklamakan Desert Crossing",
+ "start": {
+  "name": "Merket, Westrand",
+  "lat": 38.91,
+  "lon": 77.65
+ },
+ "ende": {
+  "name": "Luobuzhuang, Ostrand",
+  "lat": 39.4,
+  "lon": 88.2
+ },
+ "laenge_km": 1255.0,
+ "wegpunkte": [
+  {
+   "name": "Merket, Westrand",
+   "lat": 38.91,
+   "lon": 77.65,
+   "z": 1180,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Mazar Tagh am Hotan-Fluss",
+   "lat": 38.45,
+   "lon": 80.87,
+   "z": 1200,
+   "km": 420.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Tal des Keriya-Flusses",
+   "lat": 38.6,
+   "lon": 81.9,
+   "z": 1150,
+   "km": 560.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Mitte der Wüste bei Tazhong",
+   "lat": 39.0,
+   "lon": 83.65,
+   "z": 1100,
+   "km": 780.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Östliches Dünenmeer",
+   "lat": 39.2,
+   "lon": 86.0,
+   "z": 950,
+   "km": 1030.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Luobuzhuang, Ostrand",
+   "lat": 39.4,
+   "lon": 88.2,
+   "z": 850,
+   "km": 1255.0,
+   "genau": "geschätzt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Westlicher Dünengürtel",
+   "von_km": 0.0,
+   "bis_km": 420.0,
+   "boden": "Dünen",
+   "hoehe_von": 1180,
+   "hoehe_bis": 1200,
+   "gefahren": [
+    "Sandsturm",
+    "Wassermangel",
+    "Hitze"
+   ]
+  },
+  {
+   "name": "Zwischen Hotan und Keriya",
+   "von_km": 420.0,
+   "bis_km": 560.0,
+   "boden": "Sand",
+   "hoehe_von": 1200,
+   "hoehe_bis": 1150,
+   "gefahren": [
+    "Wassermangel",
+    "weicher Sand"
+   ]
+  },
+  {
+   "name": "Zentrales Dünenmeer",
+   "von_km": 560.0,
+   "bis_km": 1030.0,
+   "boden": "Dünen",
+   "hoehe_von": 1150,
+   "hoehe_bis": 950,
+   "gefahren": [
+    "hohe Dünen",
+    "kein Wasser",
+    "Sandsturm",
+    "Verirren"
+   ]
+  },
+  {
+   "name": "Östlicher Teil",
+   "von_km": 1030.0,
+   "bis_km": 1255.0,
+   "boden": "Sand",
+   "hoehe_von": 950,
+   "hoehe_bis": 850,
+   "gefahren": [
+    "Sandsturm",
+    "Kälte nachts",
+    "Wassermangel"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "September bis November (1993)",
+  "temperatur": "geschätzt, tags bis 35 Grad, nachts bis minus 15 Grad",
+  "wind": "Sandstürme, vor allem im Frühjahr, Nordostwind (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1993,
+   "wer": "Charles Blackmore mit Briten, Chinesen und Uiguren und 30 Kamelen, West nach Ost, rund 1.255 km in 59 Tagen",
+   "quelle": "https://www.amazon.com/Worst-Desert-Earth-Crossing-Thetaklamakan/dp/0719554365"
+  },
+  {
+   "art": "schnellster",
+   "jahr": 1993,
+   "wer": "Blackmores Gruppe, 59 Tage",
+   "quelle": "https://www.amazon.com/Worst-Desert-Earth-Crossing-Thetaklamakan/dp/0719554365"
+  }
+ ],
+ "stand_1963": "Nie von Ende zu Ende gemacht. Sven Hedin (1895) und Aurel Stein durchzogen Teile (Allgemeinwissen).",
+ "anreise": {
+  "wie": "Über Kashgar, 1963 für Westler praktisch nicht möglich (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Genehmigung der chinesischen Behörden, 1963 gesperrt, Atomtestgebiet Lop Nor seit 1964 im Osten (Allgemeinwissen)"
+ },
+ "stationen": [],
+ "varianten": "Versuch allein mit Handkarren (Rob Lilwall 2016, rund 1.000 km). Messner 1992.",
+ "quellen": [
+  "https://www.amazon.com/Worst-Desert-Earth-Crossing-Thetaklamakan/dp/0719554365",
+  "https://en.wikipedia.org/wiki/Rob_Lilwall",
+  "https://en.wikipedia.org/wiki/Reinhold_Messner",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Länge und Dauer belegt. Start und Ziel sowie Zwischenpunkte angenommen, Koordinaten, Höhen, Klima geschätzt. Kein Winter oder Alleinrekord. Keine Stationen gefunden."
+}
