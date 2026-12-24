@@ -1,0 +1,220 @@
+{
+ "nr": 219,
+ "name": "Ellesmere Island, Barbeau Peak",
+ "ordner": "massiv_219_ellesmere_island_barbeau_peak",
+ "stueck": "270.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  219
+ ],
+ "landschaft": "alaska",
+ "grenzen": null,
+ "epsg": 32618,
+ "hoehen": [
+  "arktis",
+  "copernicus"
+ ],
+ "rgi": 3,
+ "halbkugel": "N",
+ "baumgrenze": 0,
+ "schneegrenze": 900,
+ "hauptwind_grad": 77,
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Barbeau Peak",
+   "lat": 81.914949,
+   "lon": -75.009872,
+   "z": 2616,
+   "id": "OBJ_ARCTIC_ELLESMERE_ISLAND_BARBEAU_PEAK",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 31 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "res": 10,
+ "bild_res": 10,
+ "bild_monate": [
+  6,
+  7,
+  8
+ ],
+ "gras_bis": 0,
+ "grenze_ring": {
+  "kern_m": 2500,
+  "schliessen_m": 3000,
+  "weit_m": 3500
+ },
+ "bild_anzahl": 14,
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "orte_korrektur": {
+  "Sattel zum Griper": {
+   "lat": 81.92144,
+   "lon": -74.99809,
+   "z": 2349
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_BARBEAU_PEAK_NORTH_RIDGE_GLACIER_VARIANT": {
+   "punkte": [
+    [
+     "Lagermulde östlich des Berges",
+     81.91783,
+     -74.97483,
+     2231
+    ],
+    [
+     "Punkt auf 2277 m",
+     81.92,
+     -74.987,
+     2277
+    ],
+    [
+     "Sattel zum Griper",
+     81.92144,
+     -74.99809,
+     2349
+    ],
+    [
+     "Punkt auf 2394 m",
+     81.91929,
+     -75.0051,
+     2394
+    ],
+    [
+     "Punkt auf 2433 m",
+     81.91822,
+     -75.00701,
+     2433
+    ],
+    [
+     "Schmaler Firngrat",
+     81.91714,
+     -75.01274,
+     2507
+    ],
+    [
+     "Punkt auf 2544 m",
+     81.91607,
+     -75.01274,
+     2544
+    ],
+    [
+     "Höchster Punkt",
+     81.91499,
+     -75.01019,
+     2586
+    ]
+   ],
+   "enden": [
+    2349,
+    2507
+   ]
+  },
+  "MM_NEU_BARBEAU_NORDWAND": {
+   "punkte": [
+    [
+     "Fuß der Nordflanke",
+     81.92237,
+     -74.97304,
+     2224
+    ],
+    [
+     "Mitte der Wand",
+     81.9186,
+     -74.9915,
+     2295
+    ],
+    [
+     "Ausstieg unter dem höchsten Punkt",
+     81.916,
+     -75.005,
+     2494
+    ],
+    [
+     "Höchster Punkt",
+     81.91499,
+     -75.01019,
+     2586
+    ]
+   ],
+   "enden": [
+    2295,
+    2494
+   ]
+  },
+  "MM_NEU_BARBEAU_NORDWESTFLANKE_QUERUNG": {
+   "punkte": [
+    [
+     "Gletscher im Nordwesten",
+     81.9215,
+     -75.07572,
+     2136
+    ],
+    [
+     "Querung in der Nordwestflanke",
+     81.92,
+     -75.04,
+     2367
+    ],
+    [
+     "Einstieg in den Nordgrat",
+     81.91822,
+     -75.00701,
+     2433
+    ],
+    [
+     "Schmaler Firngrat",
+     81.91714,
+     -75.01274,
+     2507
+    ],
+    [
+     "Punkt auf 2544 m",
+     81.91607,
+     -75.01274,
+     2544
+    ],
+    [
+     "Höchster Punkt",
+     81.91499,
+     -75.01019,
+     2586
+    ]
+   ],
+   "enden": [
+    2367,
+    2433
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nordgrat und Sattel am Höhenmodell gesetzt, die gerechnete Linie lag auf der Ostseite",
+ "grob_rand": [
+  0.08,
+  0.6,
+  0.08,
+  0.6
+ ],
+ "namen": {
+  "Barbeau Peak": ""
+ },
+ "offen_punkte": [
+  "Höhen ganz aus ArcticDEM (2 m, auf 10 m gerechnet). Der Gipfel liegt im Modell auf 2586 m, amtlich sind es 2616 m. Nicht angehoben.",
+  "Die Landkarte (OpenStreetMap) zeigt den Barbeau Peak 1,4 km zu weit nordöstlich auf einem Nachbargipfel von 2507 m. Der Name dort ist ausgeblendet, der Gipfel der Karte liegt auf dem höchsten Punkt.",
+  "Nordgrat, Nordwand und Querung der Nordwestflanke von Hand gesetzt, die gerechnete Linie des Nordgrats lag auf der Ostseite. Der Sattel zum Griper liegt im Modell auf 2349 m (Recherche 2375 m). Südgrat und Westgrat hat das Programm gelegt, im Mittel 638 m verschoben, geschätzt.",
+  "Die Grenze läuft als Ring über das Eisfeld, weil es rund um den Berg keine Täler gibt. Im Süden ist sie deshalb eckig. Die Karte hat 82 km² (Liste 113).",
+  "Gestein überall Schiefer und Sandstein, brüchig, geschätzt. Kein Wald, keine Wiese, Firnlinie 900 m geschätzt.",
+  "Satellitenbild aus Juni bis August, 14 Aufnahmen, weil sonst eine Ecke leer blieb."
+ ]
+}
