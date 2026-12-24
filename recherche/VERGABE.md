@@ -24,7 +24,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M17 Südamerika 1 | `recherche/LISTE_WELT.md` | ohne 110.1 Cotopaxi, ist fertig | fertig und geprüft 24.12.2026: 30 Ziele, 277 Routen, 186 neu. Kolumbien dünn, dort gibt es wenig Quellen |
 | M18 Südamerika 2 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M19 Afrika und Nahost | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
-| M20 Antarktis | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M20 Antarktis | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 21 Ziele, 96 Routen, 62 neu (dazu je Ziel leichtester Weg und Abstieg), 20 ohne Linie |
 | M21 Asien 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M22 Asien 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 10 Ziele, 84 Einträge, davon 28 neu gefundene Routen und 20 für leichtesten Weg und Abstieg |
 | M23 Asien 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
