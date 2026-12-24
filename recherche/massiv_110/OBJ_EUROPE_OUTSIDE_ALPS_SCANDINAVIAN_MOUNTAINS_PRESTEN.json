@@ -1,0 +1,1747 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_SCANDINAVIAN_MOUNTAINS_PRESTEN",
+ "name": "Presten",
+ "hoehe": 520,
+ "lat": 68.18106,
+ "lon": 14.2201,
+ "gestein": [
+  {
+   "was": "Untere und mittlere Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+  },
+  {
+   "was": "Schwarze Gänge in der Wand",
+   "gestein": "Basalt",
+   "fest": "brüchig",
+   "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Presten",
+   "lat": 68.1808,
+   "lon": 14.2255,
+   "z": 520,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.camptocamp.org/routes/print?w=226784"
+  },
+  {
+   "art": "markant",
+   "name": "Storhylla (großes Grasband)",
+   "lat": 68.181,
+   "lon": 14.2207,
+   "z": 240,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel hinter dem Presten",
+   "lat": 68.18,
+   "lon": 14.2286,
+   "z": 480,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+  },
+  {
+   "art": "ort",
+   "name": "Parkplatz unter dem Presten",
+   "lat": 68.181,
+   "lon": 14.2145,
+   "z": 10,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PRESTEN_VESTPILLAREN",
+   "name": "Vestpillaren (ursprüngliche Linie)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1978,
+   "erstbegeher": "Arild Meyer, Brynjar Tollefsen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (27crags.com), N7 Originalausstieg (thecrag.com)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1806,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Grasrinne",
+     "lat": 68.1807,
+     "lon": 14.219,
+     "z": 135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fester Stand auf Storhylla",
+     "lat": 68.1807,
+     "lon": 14.2205,
+     "z": 220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der schiefen Verschneidung",
+     "lat": 68.1808,
+     "lon": 14.223,
+     "z": 390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Originalausstiegs",
+     "lat": 68.1807,
+     "lon": 14.2243,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/print?w=226784"
+    },
+    {
+     "name": "Rinne mit Gras und losen Blöcken",
+     "von_z": 80,
+     "bis_z": 135,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://thetopo.com/crags/presten/routes/vestpillaren"
+    },
+    {
+     "name": "Originaleinstieg bis Storhylla",
+     "von_z": 135,
+     "bis_z": 220,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=335288"
+    },
+    {
+     "name": "Verschneidungen und Risse rechts der Nase",
+     "von_z": 220,
+     "bis_z": 390,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/print?w=226784"
+    },
+    {
+     "name": "Originalausstieg links aus der schiefen Verschneidung",
+     "von_z": 390,
+     "bis_z": 480,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    },
+    {
+     "name": "Ausstiegsrinne",
+     "von_z": 480,
+     "bis_z": 520,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thetopo.com/crags/presten/routes/vestpillaren",
+    "https://www.ukclimbing.com/logbook/c.php?i=335288",
+    "https://summitpost.org/vestpillaren-direct-start/718325",
+    "https://www.camptocamp.org/routes/print?w=226784"
+   ],
+   "offen": "18. Juni 1978 (ukclimbing.com), eine andere Seite nennt 10. Juni. Erstbegehung teils mit technischen Hilfen, frei 1979 (Doseth, Nesheim). Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Vestpillaren Presten Lofoten 1978 førstebestigning Jarle Fanghol rute taulengder",
+    "Vestpillaren Presten route description pitches start finish grade n6",
+    "Vestpillaren original Presten Meyer Tollefsen 1978 historie Klatring i Lofoten leaning corner"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PRESTEN_KORSTOGET",
+   "name": "Korstoget",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1992,
+   "erstbegeher": "Bengt Flygel Nilsfors, Odd-Roar Wiik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7 PROT:R (thecrag.com), 6c+ (27crags.com)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1813,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storhylla links",
+     "lat": 68.1813,
+     "lon": 14.2205,
+     "z": 225,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Riss im Überhang",
+     "lat": 68.1813,
+     "lon": 14.2215,
+     "z": 295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Ausstiegsverschneidung",
+     "lat": 68.1812,
+     "lon": 14.2228,
+     "z": 370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127244"
+    },
+    {
+     "name": "Verschneidungen bis Storhylla",
+     "von_z": 80,
+     "bis_z": 225,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127244"
+    },
+    {
+     "name": "Schlecht gesicherte Platte links hinauf",
+     "von_z": 225,
+     "bis_z": 260,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127244"
+    },
+    {
+     "name": "Gebohrte Schlüssellänge mit Riss im Überhang",
+     "von_z": 260,
+     "bis_z": 300,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127244"
+    },
+    {
+     "name": "Wand, Risse und Ausstiegsverschneidung",
+     "von_z": 300,
+     "bis_z": 370,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127244"
+    },
+    {
+     "name": "Lose lange Verschneidung mit Gras",
+     "von_z": 370,
+     "bis_z": 520,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127244"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=127244",
+    "https://27crags.com/crags/presten/routes/korstoget-129904",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "August 1992 erstmals ganz und frei. Teile 1979 bis 1981 (To krigere). Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Korstoget Presten Lofoten route 1992 first ascent pitches description",
+    "Korstoget Presten crack groove left of the nose Storhylla pitches Nilsfors Wiik bolts crux slab",
+    "Presten Henningsvær Korstoget klatring førstebestigning Nesheim Julin To krigere rute"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PRESTEN_REISEN",
+   "name": "Reisen",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Tom Cosgriff, Sjur Nesheim",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7a (27crags.com), 7+ (thecrag.com)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1811,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über dem großen Dach",
+     "lat": 68.1812,
+     "lon": 14.22,
+     "z": 235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storhylla Mitte",
+     "lat": 68.1812,
+     "lon": 14.2207,
+     "z": 265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Fingerriss-Rinne",
+     "lat": 68.1811,
+     "lon": 14.222,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung am Vestpillaren",
+     "lat": 68.1809,
+     "lon": 14.2236,
+     "z": 450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    },
+    {
+     "name": "Ecke, Dach und geschwungener Fingerriss",
+     "von_z": 80,
+     "bis_z": 150,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    },
+    {
+     "name": "Kaminschlitz und ernster Quergang",
+     "von_z": 150,
+     "bis_z": 235,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    },
+    {
+     "name": "Rille und Block im großen Dach",
+     "von_z": 235,
+     "bis_z": 265,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    },
+    {
+     "name": "Platte und Quergang zum Bogen",
+     "von_z": 265,
+     "bis_z": 355,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    },
+    {
+     "name": "Fingerriss und lange Rille",
+     "von_z": 355,
+     "bis_z": 450,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    },
+    {
+     "name": "Anhaltende Verschneidung zum Ausstieg",
+     "von_z": 450,
+     "bis_z": 520,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127248"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=127248",
+    "https://27crags.com/crags/presten/topos/presten",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "9. Juli 1993 in 11 Stunden, nur mit Klemmkeilen. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Reisen Presten Lofoten 1993 route first ascent n6+ pitches",
+    "\"Reisen\" Presten Cosgriff Sjur Nesheim 1993 klatrerute beskrivelse Storhylla",
+    "Presten The Journey climb central wall beside Ypperstepresten descent path saddle"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PRESTEN_HIMMEL_OG_HELVETE",
+   "name": "Himmel og Helvete",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Ed Webster, Odd-Roar Wiik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "N7 (ukclimbing.com), 6c (27crags.com)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1817,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yosemite-Verschneidung",
+     "lat": 68.1816,
+     "lon": 14.2196,
+     "z": 180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flake am Ende vom Himmel",
+     "lat": 68.1816,
+     "lon": 14.2206,
+     "z": 260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasband zur oberen Ecke",
+     "lat": 68.1818,
+     "lon": 14.2212,
+     "z": 275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dreiecksdach in der V-Rinne",
+     "lat": 68.1814,
+     "lon": 14.2232,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "Rille und Yosemite-Verschneidung",
+     "von_z": 80,
+     "bis_z": 180,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "Schwerer Fingerriss mit Quergang",
+     "von_z": 180,
+     "bis_z": 215,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "Fingerrisse auf hellem Granit",
+     "von_z": 215,
+     "bis_z": 260,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "Querung in die Hölle",
+     "von_z": 260,
+     "bis_z": 275,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "Schwarzer Basaltgang mit Gras und Moos",
+     "von_z": 275,
+     "bis_z": 390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "V-Rinne unter dem Dreiecksdach, nass und moosig",
+     "von_z": 390,
+     "bis_z": 440,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    },
+    {
+     "name": "Rillen, Flakes und Kante zum Ausstieg",
+     "von_z": 440,
+     "bis_z": 520,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/presten-1938/himmel_og_helvete-127243",
+    "https://27crags.com/crags/presten/routes/himmel-og-helvete-305981"
+   ],
+   "offen": "12. Juli 1993, erste vollständige Begehung. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Himmel og Helvete Presten Henningsvær 1993 rute førstebestigning taulengder",
+    "Himmel og Helvete Ed Webster Odd-Roar Wiik Presten first ascent American Alpine Journal Lofoten",
+    "Heaven and Hell route Presten Norwegian grade 7 560 m description dyke roof"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PRESTEN_VESTPILLAREN_DIRECT",
+   "name": "Vestpillaren Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "Arild Meyer, Finn Tore Bjørnstad",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6b (27crags.com), Norwegisch 6 (summitpost.org)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1808,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Storhylla rechte Kante",
+     "lat": 68.1808,
+     "lon": 14.2204,
+     "z": 215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Slanting Corner",
+     "lat": 68.1808,
+     "lon": 14.2231,
+     "z": 390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der Slanting Corner",
+     "lat": 68.1808,
+     "lon": 14.2236,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasige Ausstiegsrinne",
+     "lat": 68.1808,
+     "lon": 14.2248,
+     "z": 495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Rillen, Flake und Fingerriss",
+     "von_z": 80,
+     "bis_z": 215,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Querung und Risse am großen Block",
+     "von_z": 215,
+     "bis_z": 260,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Dünne Risse und flache Rille",
+     "von_z": 260,
+     "bis_z": 390,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Slanting Corner",
+     "von_z": 390,
+     "bis_z": 430,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Bänder und Kaminrinne",
+     "von_z": 430,
+     "bis_z": 470,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Offene Rille und Querung",
+     "von_z": 470,
+     "bis_z": 495,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    },
+    {
+     "name": "Grasrinne zum Gipfel",
+     "von_z": 495,
+     "bis_z": 520,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=32200"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=32200",
+    "https://summitpost.org/vestpillaren-direct-start/718325",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "Jahr wahrscheinlich 1980, der direkte Einstieg stammt aus den 1980ern, die Slanting Corner wurde 1982 erstmals geklettert. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_PRESTEN_CODFATHER",
+   "name": "The Codfather",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": "Mark Garthwaite, Mick Fowler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7 PROT:R (thecrag.com), 6c+ (camptocamp.org)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.181,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Basaltgang unter dem großen Dach",
+     "lat": 68.181,
+     "lon": 14.2196,
+     "z": 170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Winkel unter dem großen Dach",
+     "lat": 68.181,
+     "lon": 14.2204,
+     "z": 270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Block auf Storhylla",
+     "lat": 68.181,
+     "lon": 14.2212,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Gang oben",
+     "lat": 68.1809,
+     "lon": 14.2234,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/print?w=226784"
+    },
+    {
+     "name": "Risse und Basaltgang",
+     "von_z": 80,
+     "bis_z": 170,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127246"
+    },
+    {
+     "name": "Riss mit Querung durch den orangen Streifen",
+     "von_z": 170,
+     "bis_z": 270,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127246"
+    },
+    {
+     "name": "Glatte Rille nach links",
+     "von_z": 270,
+     "bis_z": 320,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127246"
+    },
+    {
+     "name": "Rille, Überlappung und Risse",
+     "von_z": 320,
+     "bis_z": 420,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127246"
+    },
+    {
+     "name": "Platten und Rillen zum schwarzen Gang",
+     "von_z": 420,
+     "bis_z": 470,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127246"
+    },
+    {
+     "name": "Ausstieg über den Vestpillaren",
+     "von_z": 470,
+     "bis_z": 520,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=127246"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=127246",
+    "https://www.camptocamp.org/routes/print?w=226784",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "5. Juli 1999. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PRESTEN_TO_KRIGERE",
+   "name": "To krigere",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Sjur Nesheim, Yngvar Julin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "7 A3 (thecrag.com)",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1814,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der steilen Grasrinne",
+     "lat": 68.1814,
+     "lon": 14.2188,
+     "z": 110,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil gemeinsam mit Korstoget",
+     "lat": 68.1813,
+     "lon": 14.2215,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/to_krigere-335287"
+    },
+    {
+     "name": "Steile Grasrinne",
+     "von_z": 80,
+     "bis_z": 110,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/to_krigere-335287"
+    },
+    {
+     "name": "Anstrengende freie und technische Kletterei",
+     "von_z": 110,
+     "bis_z": 290,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/presten-1938/to_krigere-335287"
+    },
+    {
+     "name": "Oberer Teil wie Korstoget",
+     "von_z": 290,
+     "bis_z": 520,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://27crags.com/crags/presten/routes/to-krigere"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/crags/presten-1938/to_krigere-335287",
+    "https://27crags.com/crags/presten/routes/to-krigere"
+   ],
+   "offen": "Winterbegehung 25. November bis 1. Dezember 1981 mit technischer Kletterei. Verlauf nur grob beschrieben. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PRESTEN_HOLY_DIVER",
+   "name": "Holy Diver",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "Jo Arve Repp, Bror Morten Raum, Steinar Grynning",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7+ (thecrag.com)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz unter dem Presten",
+     "lat": 68.181,
+     "lon": 14.2145,
+     "z": 10,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß",
+     "lat": 68.1803,
+     "lon": 14.218,
+     "z": 80,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band rechts der großen Schlucht",
+     "lat": 68.1803,
+     "lon": 14.2192,
+     "z": 150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand an der Platte mit schwarzem Streifen",
+     "lat": 68.1803,
+     "lon": 14.2208,
+     "z": 260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Slanting Corner",
+     "lat": 68.1807,
+     "lon": 14.2236,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad von der Straße zum Wandfuß",
+     "von_z": 10,
+     "bis_z": 80,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=449885"
+    },
+    {
+     "name": "Zustieg über den unteren Vestpillaren",
+     "von_z": 80,
+     "bis_z": 150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=449885"
+    },
+    {
+     "name": "Rampen und steile Rille",
+     "von_z": 150,
+     "bis_z": 260,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=449885"
+    },
+    {
+     "name": "Schwere Platte am schwarzen Streifen",
+     "von_z": 260,
+     "bis_z": 300,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 5,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=449885"
+    },
+    {
+     "name": "Rechtsziehende Rille zum Vestpillaren",
+     "von_z": 300,
+     "bis_z": 430,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=449885"
+    },
+    {
+     "name": "Ausstieg wie Vestpillaren Direct",
+     "von_z": 430,
+     "bis_z": 520,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/c.php?i=449885"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ukclimbing.com/logbook/c.php?i=449885",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "Juli 2011. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PRESTEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von hinten über Festvåg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Festvåg",
+     "lat": 68.17,
+     "lon": 14.222,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockhalde unter dem Grat",
+     "lat": 68.176,
+     "lon": 14.227,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Festvågtind",
+     "lat": 68.178,
+     "lon": 14.2265,
+     "z": 515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter dem Presten",
+     "lat": 68.18,
+     "lon": 14.2286,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Blockhalde vom Festvåg-Parkplatz",
+     "von_z": 5,
+     "bis_z": 330,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    },
+    {
+     "name": "Wanderweg zum Grat",
+     "von_z": 330,
+     "bis_z": 515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    },
+    {
+     "name": "Hinunter in den Sattel und ausgesetzte Kraxelei zum Presten",
+     "von_z": 515,
+     "bis_z": 520,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "Aus der Abstiegsbeschreibung umgekehrt. Vom Grat geht es erst runter in den Sattel. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "Presten The Journey climb central wall beside Ypperstepresten descent path saddle"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_PRESTEN_ABSTIEG",
+   "name": "Abstieg nach Festvåg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Parkplatz Festvåg",
+     "lat": 68.17,
+     "lon": 14.222,
+     "z": 5,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Blockhalde unter dem Grat",
+     "lat": 68.176,
+     "lon": 14.227,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Festvågtind",
+     "lat": 68.178,
+     "lon": 14.2265,
+     "z": 515,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel hinter dem Presten",
+     "lat": 68.18,
+     "lon": 14.2286,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Presten",
+     "lat": 68.1808,
+     "lon": 14.2255,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Blockhalde vom Festvåg-Parkplatz",
+     "von_z": 5,
+     "bis_z": 330,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    },
+    {
+     "name": "Wanderweg zum Grat",
+     "von_z": 330,
+     "bis_z": 515,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    },
+    {
+     "name": "Hinunter in den Sattel und ausgesetzte Kraxelei zum Presten",
+     "von_z": 515,
+     "bis_z": 520,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/norway/lofoten/area/953185590/nodes",
+    "https://www.thecrag.com/it/arrampicata/norway/lofoten/area/953185590/guide"
+   ],
+   "offen": "Abstieg nach Osten in den Sattel, über den Grat zum Wanderweg, 1 bis 2 Stunden. Im Aufstiegssinn geht es vom Grat runter in den Sattel. Gipfelhöhe 520 m nach camptocamp.org und Höhenmodell (Liste nennt 590 m). Linie und Höhen geschätzt.",
+   "gesucht": [],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_PRESTEN_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "Gipfelhöhe 520 m statt 590 m der Liste (camptocamp.org, Höhenmodell). Nicht aufgenommen: Himmelen kan vente (kein Jahr), Ypperstepresten, Klokkeren und Biskopen (nur Wandteile), Joika Ekspressen (Verbindung bestehender Wege), Bendelormen, Stålormsrisset, Thunder in Paradise (ohne Verlauf)."
+}
