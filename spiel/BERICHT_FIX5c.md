@@ -20,7 +20,23 @@ Alle sieben Funde sind behoben. Eine Expedition erzählt nur noch, was der eigen
 
 ## Vorher und nachher, derselbe Stand
 
-ERGEBNISTABELLE
+Verglichen wurde derselbe Stand (`0b787fe`, vor den neuen Wetterwerten aus FIX-W) einmal mit und einmal ohne diese Korrekturen, mit denselben Startzahlen, zu zweit bis zu viert.
+
+| Lauf | Ergebnis der Touren | Alte Reden | Falscher Ort im Kopf | Falsche Zahl der Leute |
+|---|---|---|---|---|
+| The Nose, 1.000 | gleich (6 Tote, im Schnitt 38,3 Stunden) | 512 von 8.966, jetzt 0 | 3.172 von 3.296, jetzt 0 von 2.583 | 1.430, jetzt höchstens 1 |
+| Eiger-Nordwand, 1.000 | gleich (98 Mal oben, 126 Tote) | 1.543 von 7.053, jetzt 0 | 874 von 1.304, jetzt 0 von 511 | 999, jetzt höchstens 1 |
+| Westflanke, 1.000 | gleich (664 Mal oben, 23 Tote) | 453 von 3.736, jetzt 0 | 5 von 5, jetzt 0 | 777, jetzt 0 |
+
+| 30 Expeditionen am Everest | Vorher | Nachher |
+|---|---|---|
+| Leute oben, Tote, Tage | 2, 10, 1.825 | 2, 10, 1.825 |
+| Erzählte Ankünfte, davon ohne ihn | 1.301, davon 1.196 | 150, davon 0 |
+| Alle Sätze ohne ihn | 1.833 von 4.523 | 0 von 1.155 |
+| Nachrichten über andere | keine | 70 |
+| Tage mit einer Szene | 1.675 | 727 |
+
+Am Everest gibt es dadurch deutlich weniger zu lesen, denn übrig ist nur, was er selbst erlebt.
 
 ## Was sich an den Bergen ändert
 
@@ -34,10 +50,16 @@ ERGEBNISTABELLE
 |---|---|---|
 | 1 | Welche Neuigkeiten von anderen sind eine Nachricht wert? | Gipfel, Umkehr, neues Lager, verlorenes Lager, schwer verletzt, vermisst, gefunden, tot. Kleinigkeiten wie Lasten oder ein geflicktes Zelt nicht |
 | 2 | Der Funk kommt tagelang nicht durch. Was erfährt er dann? | Gipfel, Unglück und ein verlorenes Lager warten, bis ihn jemand oder der Funk erreicht. Umkehr und neues Lager sind am nächsten Tag keine Nachricht mehr |
-| 3 | Ein Nebengipfel in einem abgelegenen Gebirge steht noch in keiner Liste | Er gilt als frei, so wie die Listen es bei allen anderen halten (P215). Das trifft gerade 112 Gipfel am Kangchendzönga, bis D1 sie nachträgt |
+| 3 | Ein Nebengipfel in einem abgelegenen Gebirge steht noch in keiner Liste | Er gilt als frei, so wie die Listen es bei allen anderen halten (P215). Das trifft gerade rund 150 Gipfel im Himalaya, deren Karten erst nach den Listen fertig wurden |
 | 4 | Ein Berg war vor 1963 bestiegen, aber niemand kennt das Jahr | Er zählt wie oft gemacht. Mit bekanntem Jahr und ohne weitere Routen zählt er als einmal gemacht |
 
 ## Übergabe
 
 - **An S6:** `kern/Seiten/Spiel/SpielwerteExpedition.cs` nimmt vor `Lagerszenen.Tag()` alles weg, was der Spieler nicht miterlebt hat (`Bekommtmit`). Das macht jetzt `Lagerszenen` selbst und genauer. Solange die Zeile mit `RemoveAll` dort steht, kommen im Spiel keine Nachrichten über andere an. Sie kann ersatzlos weg.
 - **An den Kartenbau:** Beschreibungen von Orten übersetzt das Spiel selbst. Nur wer einen schöneren englischen Namen will, trägt ihn in `daten/namen_am_berg.json` ein.
+- **An FIX-W:** Im Gesamtlauf auf dem neuesten Stand sind neun Prüfungen rot, die auf meinem Stand vor den neuen Wetterwerten alle grün waren. Sie warten auf ein bestimmtes Wetter oder zählen genau mit und brauchen neue Startzahlen oder einen Blick: `N59_Bruechiger_Fels…`, `Luecke_Unterwegs_einzeln_queren_hilft`, `Fixseile_altern_und_reissen`, `Die_genannten_Routen`, `Gespeichert_und_geladen…` (andere Teams), `Mit_dem_Fernglas_gefunden`, `Das_Packeis_treibt_vor_und_zurueck`, `Am_Suedpol_ist_man_nach_sieben_bis_neun_Wochen`, `Jedes_Ereignis_bekommt_einen_Satz`. Beim Packeis lohnt der genaue Blick: Dort treibt es in der ganzen Prüfung kein einziges Mal.
+- **An WM-E:** Seit `1affe45` ist die Prüfung der Textschlüssel rot. Sie hält die Dateinamen `felder.mmf` und `nachbarn.mmn` für Schlüssel ohne Text.
+
+## Prüfungen
+
+Ein Gesamtlauf auf dem neuesten Stand. Er brach einmal ab, weil der Speicher hier nicht reichte, der Rest lief danach Gruppe für Gruppe weiter. 602 Prüfungen, 593 in Ordnung, 9 rot, keine davon durch diese Korrekturen.

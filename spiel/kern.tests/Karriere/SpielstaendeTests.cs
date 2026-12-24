@@ -10,7 +10,7 @@ public static class SpielstaendeTests
 {
     private static Karrierewelt Karriere(Spielkern kern, int tage)
     {
-        Ist.Wahr(kern.NeuerSpielstand(), "neuer Spielstand"); var ich = Weltprobe.Spieler(kern); var k = kern.BeginneKarriere(new Karriereangaben(160, ich.Nummer, 3, Themenwahl.Nur())); k.Weiter(tage); return k;
+        Ist.Wahr(kern.NeuerSpielstand(), "neuer Spielstand"); var ich = Weltprobe.Spieler(kern); var k = kern.BeginneKarriere(new Karriereangaben(160, ich.Nummer, 3)); k.Weiter(tage); return k;
     }
     private static string Tour(Spielkern k) => k.Speicherstand().Stand.ToJsonString();
 
@@ -51,7 +51,7 @@ public static class SpielstaendeTests
             o.Remove("art"); o.Remove("angaben"); File.WriteAllText(pfad, o.ToJsonString());      // so sah er vorher aus
             using var n = new SeitenTests.Spieler(ordner, 8); var kern = n.Kern; Ist.Wahr(kern.Spielstaende.Single() is { Kennung: SpielstandDatei.Erste, Art: Spielart.Tour, Lesbar: true, Angaben: null }, "ein alter gilt als Tour");
             Ist.Wahr(kern.LadeStand(SpielstandDatei.Erste) && kern.Werte.TourLaeuft && kern.Art == Spielart.Tour, "und lädt weiter");
-            Ist.Wirft<InvalidOperationException>(() => kern.BeginneKarriere(new Karriereangaben(160, Themen: Themenwahl.Nur())), "mitten in einer Tour beginnt keine Karriere"); Karriere(kern, 1);
+            Ist.Wirft<InvalidOperationException>(() => kern.BeginneKarriere(new Karriereangaben(160)), "mitten in einer Tour beginnt keine Karriere"); Karriere(kern, 1);
             var falsch = kern.Speicherstand(); falsch.Art = Spielart.Tour; Ist.Wirft<SpielstandException>(() => kern.Uebernehme(falsch), "eine Tour mit einer Karriere darin gibt es nicht"); Ist.Wahr(kern.Karrierewelt is not null, "das laufende Spiel bleibt");
             falsch = kern.Speicherstand(); falsch.Stand.Remove("karriere"); falsch.Stand.Remove(Spielkern.TeileListe); Ist.Wirft<SpielstandException>(() => kern.Uebernehme(falsch), "und keine Karriere ohne ihre Welt"); Ist.Wahr(kern.SpeichereStand(), "gespeichert");
             // Eine kaputte Datei bleibt in der Liste stehen, sagt es und stört die anderen nicht
