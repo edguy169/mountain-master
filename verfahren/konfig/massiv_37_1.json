@@ -1,0 +1,195 @@
+{
+ "nr": 45,
+ "name": "Totes Gebirge",
+ "ordner": "massiv_45_totes_gebirge",
+ "stueck": "37.1",
+ "art": "Massiv",
+ "welle": 2,
+ "recherche": [
+  45
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32633,
+ "hoehen": [
+  "oesterreich",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1650,
+ "schneegrenze": 2750,
+ "hauptwind_grad": 286,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "name": "Dolomit am Sockel",
+    "gestein": "Dolomit",
+    "fest": 2,
+    "z": [
+     0,
+     1200
+    ],
+    "umriss": [
+     [
+      47.655,
+      13.96
+     ],
+     [
+      47.8,
+      13.96
+     ],
+     [
+      47.8,
+      14.2
+     ],
+     [
+      47.655,
+      14.2
+     ]
+    ],
+    "quelle": "Recherche (Wikipedia Großer Priel): Unterbau aus brüchigem Dolomit, Gipfelaufbau aus Kalk. Obergrenze 1200 m geschätzt"
+   },
+   {
+    "name": "Schermberg Nordwand",
+    "gestein": "Kalk",
+    "fest": 2,
+    "z": [
+     1000,
+     2400
+    ],
+    "umriss": [
+     [
+      47.7255,
+      14.026
+     ],
+     [
+      47.7255,
+      14.044
+     ],
+     [
+      47.719,
+      14.044
+     ],
+     [
+      47.716,
+      14.037
+     ],
+     [
+      47.716,
+      14.031
+     ],
+     [
+      47.7195,
+      14.026
+     ]
+    ],
+    "quelle": "Recherche (bergsteigen.com, Schlossgespenst und Direkter Nordgrat): Fels der Nordwand brüchig"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Großer Priel",
+   "lat": 47.71694,
+   "lon": 14.06333,
+   "z": 2515,
+   "id": "OBJ_ALPS_TOTES_GEBIRGE_GROSSER_PRIEL",
+   "suche_m": 150
+  },
+  {
+   "name": "Schermberg",
+   "lat": 47.7153,
+   "lon": 14.0353,
+   "z": 2396,
+   "id": "OBJ_ALPS_TOTES_GEBIRGE_SCHERMBERG",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a133": 3,
+  "Schermberg, Nordwestwand 24": 5
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "wegpunkte_berichtigt": {
+  "Prielschutzhaus": [
+   47.704892,
+   14.081998,
+   1420
+  ],
+  "Welser Hütte": [
+   47.72357,
+   14.049296,
+   1726
+  ],
+  "Almtaler Haus": [
+   47.754881,
+   14.01795,
+   714
+  ],
+  "Arzlochscharte": [
+   47.723816,
+   14.061486,
+   1985
+  ],
+  "Brotfallscharte": [
+   47.711831,
+   14.057355,
+   2300
+  ],
+  "Almtaler Köpfl": [
+   47.718551,
+   14.039374,
+   2204
+  ]
+ },
+ "orte_korrektur": {
+  "Prielschutzhaus": {
+   "lat": 47.704892,
+   "lon": 14.081998,
+   "z": 1419
+  },
+  "Welser Hütte": {
+   "lat": 47.72357,
+   "lon": 14.049296,
+   "z": 1725
+  },
+  "Almtaler Haus": {
+   "lat": 47.754881,
+   "lon": 14.01795,
+   "z": 713
+  }
+ },
+ "wegpunkte_grund": "Lage nach OpenStreetMap",
+ "grenze_regel": "Tallinie in einem Ring um Gipfel, Routen und Hütten: Hetzau im Westen, Stodertal und Dietlhölle im Osten und Süden. Über die Hochfläche nur das kurze Stück zwischen Hetzau und Dietlhölle, in den Senken westlich des Temlbergs",
+ "leichteste_frei_grund": {
+  "e01a133": "Die Route „Nordwestgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Schermberg, Nordwestwand 24": "Die Route „Schlossgespenst und Direkter Nordgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a133": 3,
+  "e01a309": 5
+ },
+ "offen_punkte": [
+  "Die Routen in der Schermberg Nordwand und die Westwand, Nordwand und der Südgrat am Großen Priel liegen an den Stellen der Recherche, auf die Höhen im Gelände gesetzt. Ein Führerbild der Linien lag nicht vor.",
+  "Der Dolomit am Sockel reicht nach Schätzung bis 1200 m, die Recherche nennt nur Unterbau.",
+  "Die Grenze quert die Hochfläche auf rund 4 km zwischen Hetzau und Dietlhölle, anders wäre das ganze Plateau im Stück."
+ ]
+}
