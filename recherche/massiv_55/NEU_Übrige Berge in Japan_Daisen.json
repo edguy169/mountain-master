@@ -1,0 +1,636 @@
+{
+ "ziel": "NEU|Übrige Berge in Japan|Daisen",
+ "name": "Daisen",
+ "hoehe": 1729,
+ "lat": 35.37111,
+ "lon": 133.54639,
+ "gestein": [
+  {
+   "was": "ganzer Berg und Nordwand",
+   "gestein": "Hornblende Andesit, weich und brüchig",
+   "fest": "sehr brüchig",
+   "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4669"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Misen",
+   "lat": 35.37105,
+   "lon": 133.54,
+   "z": 1709,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+  },
+  {
+   "art": "huette",
+   "name": "Schutzhütte an der 6. Station",
+   "lat": 35.37566,
+   "lon": 133.53737,
+   "z": 1352,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+  },
+  {
+   "art": "huette",
+   "name": "Schutzhütte Motodani",
+   "lat": 35.3793,
+   "lon": 133.5405,
+   "z": 1108,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+  },
+  {
+   "art": "huette",
+   "name": "Gipfelhütte am Misen",
+   "lat": 35.3712,
+   "lon": 133.5396,
+   "z": 1700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.yamakei-online.com/yama-ya/detail.php?id=4669"
+  },
+  {
+   "art": "ort",
+   "name": "Daisen Tempeldorf",
+   "lat": 35.3885,
+   "lon": 133.535,
+   "z": 897,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_DAISEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Sommerweg Natsuyama)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Daisen Tempeldorf",
+     "lat": 35.3885,
+     "lon": 133.535,
+     "z": 897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sommerweg unterer Hang",
+     "lat": 35.38235,
+     "lon": 133.5344,
+     "z": 1111,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutzhütte an der 6. Station",
+     "lat": 35.37566,
+     "lon": 133.53737,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang mit Eibengebüsch",
+     "lat": 35.37263,
+     "lon": 133.53928,
+     "z": 1572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Misen",
+     "lat": 35.37105,
+     "lon": 133.54,
+     "z": 1709,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Stufen durch den Buchenwald",
+     "von_z": 897,
+     "bis_z": 1352,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    },
+    {
+     "name": "Steiler Weg zur 8. Station",
+     "von_z": 1352,
+     "bis_z": 1572,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    },
+    {
+     "name": "Holzsteg am Rand der Nordwand",
+     "von_z": 1572,
+     "bis_z": 1709,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/",
+    "https://www.yamakei-online.com/yama-ya/detail.php?id=4669"
+   ],
+   "offen": "Endet am Misen (1709 m), der höchste Punkt Kengamine (1729 m) ist wegen Einstürzen gesperrt. Baujahr des Wegs nicht gefunden, der Berg ist seit alters heilig. vor_1963 ist angenommen. Lage der Punkte geschätzt.",
+   "gesucht": [
+    "大山 夏山登山道 弥山 歴史 開設 大山寺 六合目避難小屋 標高 行者谷コース"
+   ],
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DAISEN_ABSTIEG",
+   "name": "Abstieg über Gyojadani",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Daisen Tempeldorf",
+     "lat": 35.3885,
+     "lon": 133.535,
+     "z": 897,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrein Ogamiyama Okunomiya",
+     "lat": 35.38847,
+     "lon": 133.53503,
+     "z": 909,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talboden Motodani",
+     "lat": 35.3793,
+     "lon": 133.53983,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutzhütte an der 6. Station",
+     "lat": 35.37566,
+     "lon": 133.53737,
+     "z": 1352,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Hang mit Eibengebüsch",
+     "lat": 35.37263,
+     "lon": 133.53928,
+     "z": 1572,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Misen",
+     "lat": 35.37105,
+     "lon": 133.54,
+     "z": 1709,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steinweg vom Tempeldorf zum Schrein",
+     "von_z": 897,
+     "bis_z": 909,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    },
+    {
+     "name": "Gyojadani Weg zum Talboden",
+     "von_z": 909,
+     "bis_z": 1108,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    },
+    {
+     "name": "Steiler Waldweg zur 6. Station",
+     "von_z": 1108,
+     "bis_z": 1352,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    },
+    {
+     "name": "Sommerweg zur 8. Station",
+     "von_z": 1352,
+     "bis_z": 1572,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    },
+    {
+     "name": "Holzsteg zum Misen",
+     "von_z": 1572,
+     "bis_z": 1709,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.env.go.jp/nature/nationalparks/list/daisen-oki/course/01/"
+   ],
+   "offen": "Lage geschätzt, Alter des Wegs nicht gefunden.",
+   "gesucht": [],
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DAISEN_BESSAN_MITTELRIPPE",
+   "name": "Bessan Buttress, Mittelrippe (別山バットレス中央稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen (Winterroute)",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Talboden Motodani unter der Nordwand",
+     "lat": 35.37895,
+     "lon": 133.54181,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rippe am Bessan",
+     "lat": 35.37597,
+     "lon": 133.54362,
+     "z": 1256,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg in den Fels der Mittelrippe",
+     "lat": 35.37458,
+     "lon": 133.54409,
+     "z": 1353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel Bessan",
+     "lat": 35.37319,
+     "lon": 133.54401,
+     "z": 1547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg zum Hauptgrat",
+     "lat": 35.3718,
+     "lon": 133.542,
+     "z": 1623,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Misen",
+     "lat": 35.37105,
+     "lon": 133.54,
+     "z": 1709,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch tiefen Schnee zum Rippenfuß",
+     "von_z": 1100,
+     "bis_z": 1256,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/46680019/article"
+    },
+    {
+     "name": "Rippe mit Wald, leichten Graten und Schneekanten",
+     "von_z": 1256,
+     "bis_z": 1353,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/46680019/article"
+    },
+    {
+     "name": "Felsige Mittelrippe mit kurzer Schlüsselstelle von rund 10 m",
+     "von_z": 1353,
+     "bis_z": 1547,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/3147478/article"
+    },
+    {
+     "name": "Quergang zur Scharte und messerscharfer Schneegrat",
+     "von_z": 1547,
+     "bis_z": 1623,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/3147478/article"
+    },
+    {
+     "name": "Steiler vereister Aufschwung von rund 30 m zum Hauptgrat",
+     "von_z": 1623,
+     "bis_z": 1709,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/46680019/images/634972769"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://yamap.com/activities/46680019/article",
+    "https://yamap.com/activities/46680019/images/634972769",
+    "https://yamap.com/activities/3147478/article"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden, deshalb vor_1963 offen. Grad nicht genannt, Feldwerte geschätzt. Verlauf aus zwei Tourenberichten, der letzte 30 m Aufschwung stammt aus nur einem Bericht (im Dunkeln direkt geklettert). Linie und Höhen geschätzt.",
+   "gesucht": [
+    "大山北壁 弥山尾根 別山 バットレス 登攀ルート 初登攀 冬季",
+    "大山 別山バットレス中央稜 ピッチ 取付き 末端壁 グレード 弥山沢",
+    "大山北壁 別山 初登攀 昭和初期 冬季 鳥取 登攀の歴史"
+   ],
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_DAISEN_MISEN_WESTGRAT",
+   "name": "Misen Grat, Westrippe (弥山尾根西稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "keine Angabe in den Quellen (Winterroute)",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Talboden Motodani an der Schutzhütte",
+     "lat": 35.37931,
+     "lon": 133.54119,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Fuß des Misen Grats",
+     "lat": 35.37551,
+     "lon": 133.54097,
+     "z": 1253,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Gratteil",
+     "lat": 35.3743,
+     "lon": 133.54081,
+     "z": 1368,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat auf Höhe des Bessan",
+     "lat": 35.37319,
+     "lon": 133.54062,
+     "z": 1528,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschneide unter dem Hauptgrat",
+     "lat": 35.3718,
+     "lon": 133.54026,
+     "z": 1666,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Misen",
+     "lat": 35.37105,
+     "lon": 133.54,
+     "z": 1709,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spur vom Talboden zum Einstieg",
+     "von_z": 1108,
+     "bis_z": 1253,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/22747409/article"
+    },
+    {
+     "name": "Erste Seillängen mit tiefem Schnee",
+     "von_z": 1253,
+     "bis_z": 1368,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/9695388"
+    },
+    {
+     "name": "Harter Schnee und Gebüsch, je nach Lage gleichzeitig oder gesichert",
+     "von_z": 1368,
+     "bis_z": 1666,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/9695388"
+    },
+    {
+     "name": "Gratschneide mit Spurarbeit zum Hauptgrat",
+     "von_z": 1666,
+     "bis_z": 1709,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/22747409/article"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://yamap.com/activities/22747409/article",
+    "https://yamap.com/activities/9695388"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden. Grad nicht genannt, Feldwerte, Linie und Höhen geschätzt, die Berichte nennen keine Längen.",
+   "gesucht": [
+    "大山北壁 弥山尾根 別山 バットレス 登攀ルート 初登攀 冬季",
+    "大山北壁 弥山尾根西稜 ピッチ 取付き 元谷 グレード ルート概要",
+    "伯耆大山 北壁 弥山尾根 初登攀 昭和 山岳会 開拓史"
+   ],
+   "endet_unter_gipfel": true
+  }
+ ],
+ "bemerkung_fehlend": "Noch nicht vollständig. Nicht einzeln gesucht sind Misen Grat Ostrippe (弥山尾根東稜), Bessan Grat (別山尾根), 7. Stationsgrat (七合尾根), die Platten Takizawa und Nakanosawa sowie die Wände Obyobu und Kobyobu."
+}

@@ -423,7 +423,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 44.1 Fuji (1 Ziele, 4 Einträge)
 
-- [ ] Mount Fuji (3776 m), 4, `recherche/massiv_54/OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_FUJI.json`
+- [x] Mount Fuji (3776 m), 4, `recherche/massiv_54/OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_FUJI.json`
 
 ### Stück 45.1 Übrige Berge in Japan, Daisen (1 Ziele, 0 Einträge)
 

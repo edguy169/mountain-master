@@ -1,0 +1,1284 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_FUJI",
+ "name": "Mount Fuji",
+ "hoehe": 3776,
+ "lat": 35.3606,
+ "lon": 138.72725,
+ "gestein": [
+  {
+   "was": "Vulkankegel und Gipfel",
+   "gestein": "Basalt bis basaltischer Andesit, Lava und Schlacke",
+   "fest": "brüchig",
+   "quelle": "https://www2.jpgu.org/meeting/2003/pdf/v055/v055-p011.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kengamine",
+   "lat": 35.3606,
+   "lon": 138.72725,
+   "z": 3776,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.fujisan-climb.jp/wp-content/uploads/2026/07/Yoshida_guidemap_JP_2026.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Satogoya an der 5. Station",
+   "lat": 35.391,
+   "lon": 138.7386,
+   "z": 2304,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.fujisan-climb.jp/wp-content/uploads/2026/07/Yoshida_guidemap_JP_2026.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Hanagoya an der 7. Station",
+   "lat": 35.384,
+   "lon": 138.7357,
+   "z": 2700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course1.html"
+  },
+  {
+   "art": "huette",
+   "name": "Hütte mit rotem Torii an der oberen 7. Station",
+   "lat": 35.3805,
+   "lon": 138.7353,
+   "z": 2900,
+   "genau": "geschätzt",
+   "baujahr": 1869,
+   "lager": 3,
+   "quelle": "https://travelroad.co.jp/fujisan-yamagoya/yamagoya_interest/nanagouome/"
+  },
+  {
+   "art": "huette",
+   "name": "Hütte an der Station 8 und ein halb",
+   "lat": 35.3697,
+   "lon": 138.73403,
+   "z": 3450,
+   "genau": "geschätzt",
+   "baujahr": 1926,
+   "lager": 3,
+   "quelle": "https://travelroad.co.jp/fujisan-yamagoya/yamagoya_route/yoshida-route"
+  },
+  {
+   "art": "huette",
+   "name": "Ikedakan an der 8. Station",
+   "lat": 35.35213,
+   "lon": 138.73219,
+   "z": 3250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://fujisan-climb.jp/kjhqgg0000005n42-att/2023mtfuji_fujinomiya.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Gipfelhütte Fujikan",
+   "lat": 35.3589,
+   "lon": 138.7307,
+   "z": 3720,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://fujisan-climb.jp/kjhqgg0000005n42-att/2023mtfuji_fujinomiya.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Osada Hütte",
+   "lat": 35.36764,
+   "lon": 138.76261,
+   "z": 2400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://livejapan.com/ja/article-a0004113"
+  },
+  {
+   "art": "huette",
+   "name": "Oishi Teehaus",
+   "lat": 35.3345,
+   "lon": 138.7895,
+   "z": 1520,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.fujisan-climb.jp/kjhqgg0000005no4-att/2023mtfuji_gotemba.pdf"
+  },
+  {
+   "art": "huette",
+   "name": "Akaiwa Hachigokan",
+   "lat": 35.35645,
+   "lon": 138.73954,
+   "z": 3300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://www.fujisan-climb.jp/kjhqgg0000005no4-att/2023mtfuji_gotemba.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_FUJI_YOSHIDA_ROUTE",
+   "name": "Yoshida Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Umagaeshi, alter Beginn des Bergwalds",
+     "lat": 35.41371,
+     "lon": 138.75942,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 1. Station Suzuhara Schrein",
+     "lat": 35.40994,
+     "lon": 138.75596,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 2. Station Omuro Sengen Schrein",
+     "lat": 35.404,
+     "lon": 138.7511,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 4. Station",
+     "lat": 35.39573,
+     "lon": 138.74402,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 5. Station am alten Weg",
+     "lat": 35.39096,
+     "lon": 138.73861,
+     "z": 2304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 6. Station Sicherheitszentrum",
+     "lat": 35.38986,
+     "lon": 138.73714,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 7. Station Hütte Hanagoya",
+     "lat": 35.384,
+     "lon": 138.7357,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 8. Station",
+     "lat": 35.3768,
+     "lon": 138.73498,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte 8. Station, hier treffen sich Yoshida und Subashiri Weg",
+     "lat": 35.37153,
+     "lon": 138.7344,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Station 8 und ein halb Goraikokan",
+     "lat": 35.3697,
+     "lon": 138.73403,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 9. Station",
+     "lat": 35.36762,
+     "lon": 138.7336,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand oben am Yoshida und Subashiri Weg",
+     "lat": 35.3657,
+     "lon": 138.7332,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kengamine",
+     "lat": 35.3606,
+     "lon": 138.72725,
+     "z": 3776,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alter Waldweg über die Schreine von der ersten bis zur vierten Station",
+     "von_z": 1450,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/fuji-yoshidaroute/"
+    },
+    {
+     "name": "Waldweg zur fünften und sechsten Station",
+     "von_z": 2010,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/uploads/2026/07/Yoshida_guidemap_JP_2026.pdf"
+    },
+    {
+     "name": "Zickzack in lockerem Lavasand bis Hanagoya",
+     "von_z": 2390,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course1.html"
+    },
+    {
+     "name": "Felsrippen mit Ketten an der Hüttenreihe",
+     "von_z": 2700,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course1.html"
+    },
+    {
+     "name": "Geröll und Felsstufen bis zum Treffpunkt",
+     "von_z": 3100,
+     "bis_z": 3370,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Enger steiler Felsweg unter dem Kraterrand",
+     "von_z": 3370,
+     "bis_z": 3710,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt Kengamine",
+     "von_z": 3710,
+     "bis_z": 3776,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.fujisan-climb.jp/wp-content/uploads/2026/07/Yoshida_guidemap_JP_2026.pdf",
+    "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf",
+    "https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course1.html",
+    "https://tabi-mag.jp/fuji-yoshidaroute/"
+   ],
+   "offen": "Alter Pilgerweg, Jahr und Erstbegeher unbekannt (in den alten Daten stand 1934, kein Beleg gefunden). Beginn bei Umagaeshi, weil die Bergstraße Subaru Line erst 1964 kam. Höhen der Stationen belegt, Lage der Punkte geschätzt. Grad und Feldwerte für den Sommer geschätzt, im Winter Eis und Sturm.",
+   "gesucht": [
+    "富士山 吉田ルート 登山道 合目 標高 山小屋",
+    "吉田口登山道 歴史 開かれた年 富士講 馬返し 御室浅間神社",
+    "富士山吉田ルート 七合目2,700m 本八合目3,370m 花小屋 元祖室 白雲荘 山小屋の標高"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_FUJI_FUJINOMIYA_ROUTE",
+   "name": "Fujinomiya Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fujinomiya 5. Station",
+     "lat": 35.33737,
+     "lon": 138.73369,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujinomiya 6. Station",
+     "lat": 35.33907,
+     "lon": 138.73365,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujinomiya neue 7. Station",
+     "lat": 35.34432,
+     "lon": 138.73355,
+     "z": 2780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujinomiya alte 7. Station",
+     "lat": 35.34794,
+     "lon": 138.73326,
+     "z": 3010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujinomiya 8. Station",
+     "lat": 35.35213,
+     "lon": 138.73219,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujinomiya 9. Station",
+     "lat": 35.35514,
+     "lon": 138.73143,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fujinomiya Station 9 und ein halb",
+     "lat": 35.35738,
+     "lon": 138.73086,
+     "z": 3590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand am Fujinomiya Weg mit Schrein",
+     "lat": 35.3588,
+     "lon": 138.7305,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kengamine",
+     "lat": 35.3606,
+     "lon": 138.72725,
+     "z": 3776,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Beginn mit den Hütten der sechsten Station",
+     "von_z": 2400,
+     "bis_z": 2490,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/fujinomiya_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Lavageröll bis zur neuen siebten Station",
+     "von_z": 2490,
+     "bis_z": 2780,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/fujinomiya_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Felsiger Weg über die alte siebte zur achten Station",
+     "von_z": 2780,
+     "bis_z": 3250,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/fujinomiya_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Steile Felsstufen und Geröll bis zum Kraterrand",
+     "von_z": 3250,
+     "bis_z": 3720,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/fujinomiya_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Steiler Rücken Umanose zum Kengamine",
+     "von_z": 3720,
+     "bis_z": 3776,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livejapan.com/ja/article-a0004115/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/fujinomiya_routes_pdf_ver0321.pdf",
+    "https://www.pref.shizuoka.jp/kankosports/bunkageijutsu/bunkazai/1002825/1041003/1041889/1004987/1021573.html",
+    "https://fujisan-climb.jp/kjhqgg0000005n42-att/2023mtfuji_fujinomiya.pdf",
+    "https://livejapan.com/ja/article-a0004115/"
+   ],
+   "offen": "Oberer Teil gehört zum alten Weg von Omiya und Murayama (Beginn der Besteigungen im 12. Jahrhundert, 1906 neuer Weg bis zur heutigen 6. Station). Ein einzelnes Jahr gibt es nicht. 1963 begann man tiefer, die Straße bis 2400 m ist vermutlich jünger (nicht nachgeprüft). Höhen belegt, Lage geschätzt.",
+   "gesucht": [
+    "富士宮口登山道 歴史 大宮村山口 開通 昭和 五合目 表富士周遊道路",
+    "富士宮ルート 五合目2400m 新七合目 元祖七合目 八合目 九合目 九合五勺 標高一覧",
+    "富士宮ルート 御来光山荘 池田館 万年雪山荘 胸突山荘 創業 山小屋の歴史"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_FUJI_SUBASHIRI_ROUTE",
+   "name": "Subashiri Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Subashiri 5. Station",
+     "lat": 35.3657,
+     "lon": 138.77656,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Subashiri 6. Station Osada Hütte",
+     "lat": 35.36764,
+     "lon": 138.76261,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Subashiri Station 6 oben Seto Hütte",
+     "lat": 35.36834,
+     "lon": 138.7543,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Subashiri 7. Station Taiyokan",
+     "lat": 35.36886,
+     "lon": 138.74538,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Subashiri Station 7 oben Miharashikan",
+     "lat": 35.36913,
+     "lon": 138.74262,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Subashiri 8. Station",
+     "lat": 35.36956,
+     "lon": 138.73747,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte 8. Station, hier treffen sich Yoshida und Subashiri Weg",
+     "lat": 35.36947,
+     "lon": 138.73736,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 9. Station",
+     "lat": 35.36762,
+     "lon": 138.7336,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand oben am Yoshida und Subashiri Weg",
+     "lat": 35.3657,
+     "lon": 138.7332,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kengamine",
+     "lat": 35.3606,
+     "lon": 138.72725,
+     "z": 3776,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schattiger Waldweg bis zur oberen sechsten Station",
+     "von_z": 2000,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://livejapan.com/ja/article-a0004113"
+    },
+    {
+     "name": "Lavageröll und loser Sand über die siebte Station",
+     "von_z": 2700,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Geröll und Fels bis zum Treffpunkt",
+     "von_z": 3200,
+     "bis_z": 3370,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Enger steiler Felsweg unter dem Kraterrand",
+     "von_z": 3370,
+     "bis_z": 3710,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt Kengamine",
+     "von_z": 3710,
+     "bis_z": 3776,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf",
+    "https://www.yamanashi-kankou.jp/kankou/spot/wh_1-4.html",
+    "https://tabi-mag.jp/sz624/",
+    "https://livejapan.com/ja/article-a0004113"
+   ],
+   "offen": "Ursprung unklar, Funde an der 7. Station von 1384. 1963 begann der Weg tiefer (Umagaeshi am Berg unter der heutigen 5. Station, die früher als 2. Station zählte), Baujahr der Straße nicht gefunden. Höhen belegt, Lage geschätzt.",
+   "gesucht": [
+    "須走口登山道 歴史 冨士浅間神社 開かれた 古御岳神社 本八合目 標高3370m",
+    "須走ルート 長田山荘 瀬戸館 大陽館 見晴館 本七合目3200m 下山道 砂払五合目",
+    "富士山 須走口五合目 ふじあざみライン 開通年 昭和 須走口登山道 1963年以前 出発点 馬返し"
+   ],
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MOUNT_FUJI_GOTEMBA_ROUTE",
+   "name": "Gotemba Route",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1883,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Gotemba neue 5. Station, früher Tarobo",
+     "lat": 35.3337,
+     "lon": 138.793,
+     "z": 1440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba Station 5 und ein halb",
+     "lat": 35.34146,
+     "lon": 138.7715,
+     "z": 1920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba neue 6. Station",
+     "lat": 35.35045,
+     "lon": 138.75479,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba 6. Station",
+     "lat": 35.35277,
+     "lon": 138.74983,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba 7. Station",
+     "lat": 35.35455,
+     "lon": 138.74486,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba Station 7 und ein halb",
+     "lat": 35.35515,
+     "lon": 138.74318,
+     "z": 3120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba Station 7 und neun Zehntel",
+     "lat": 35.35645,
+     "lon": 138.73954,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gotemba 8. Station",
+     "lat": 35.35709,
+     "lon": 138.73784,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand am Gotemba Weg",
+     "lat": 35.3595,
+     "lon": 138.7335,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kengamine",
+     "lat": 35.3606,
+     "lon": 138.72725,
+     "z": 3776,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weites Feld aus Lavasand ohne Schatten",
+     "von_z": 1440,
+     "bis_z": 2590,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/kjhqgg0000005no4-att/2023mtfuji_gotemba.pdf"
+    },
+    {
+     "name": "Geröllweg an der Flanke beim Hoei Krater",
+     "von_z": 2590,
+     "bis_z": 3040,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/gotemba_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Lavafels ab der siebten Station",
+     "von_z": 3040,
+     "bis_z": 3400,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/kjhqgg0000005no4-att/2023mtfuji_gotemba.pdf"
+    },
+    {
+     "name": "Letzter steiler Felsanstieg zum Kraterrand",
+     "von_z": 3400,
+     "bis_z": 3710,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/kjhqgg0000005no4-att/2023mtfuji_gotemba.pdf"
+    },
+    {
+     "name": "Am Kraterrand zum höchsten Punkt Kengamine",
+     "von_z": 3710,
+     "bis_z": 3776,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/gotemba_routes_pdf_ver0321.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yamanashi-kankou.jp/kankou/spot/wh_1-3.html",
+    "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/gotemba_routes_pdf_ver0321.pdf",
+    "https://www.fujisan-climb.jp/kjhqgg0000005no4-att/2023mtfuji_gotemba.pdf"
+   ],
+   "offen": "1883 wurde der Weg von Gotemba eröffnet, er mündet bei rund 2050 m in den älteren Weg von Suyama (schon im 15. Jahrhundert erwähnt). Höhen belegt, Lage geschätzt, Grad für den Sommer geschätzt.",
+   "gesucht": [
+    "御殿場口登山道 開削 明治16年 歴史 須山口 大石茶屋",
+    "富士山御殿場ルート 七合目3,040m 七合五勺 七合九勺 赤岩八合館 砂走館 わらじ館 山小屋 標高",
+    "御殿場口 太郎坊 新五合目 昭和 道路開通 大砂走り 御殿場ルート 昔の登山口 二合目"
+   ],
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_FUJI_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Yoshida Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Umagaeshi, alter Beginn des Bergwalds",
+     "lat": 35.41371,
+     "lon": 138.75942,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 1. Station Suzuhara Schrein",
+     "lat": 35.40994,
+     "lon": 138.75596,
+     "z": 1520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 2. Station Omuro Sengen Schrein",
+     "lat": 35.404,
+     "lon": 138.7511,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 4. Station",
+     "lat": 35.39573,
+     "lon": 138.74402,
+     "z": 2010,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 5. Station am alten Weg",
+     "lat": 35.39096,
+     "lon": 138.73861,
+     "z": 2304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 6. Station Sicherheitszentrum",
+     "lat": 35.38986,
+     "lon": 138.73714,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 7. Station Hütte Hanagoya",
+     "lat": 35.384,
+     "lon": 138.7357,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 8. Station",
+     "lat": 35.3768,
+     "lon": 138.73498,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alte 8. Station, hier treffen sich Yoshida und Subashiri Weg",
+     "lat": 35.37153,
+     "lon": 138.7344,
+     "z": 3370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Station 8 und ein halb Goraikokan",
+     "lat": 35.3697,
+     "lon": 138.73403,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 9. Station",
+     "lat": 35.36762,
+     "lon": 138.7336,
+     "z": 3580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand oben am Yoshida und Subashiri Weg",
+     "lat": 35.3657,
+     "lon": 138.7332,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kengamine",
+     "lat": 35.3606,
+     "lon": 138.72725,
+     "z": 3776,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Alter Waldweg über die Schreine von der ersten bis zur vierten Station",
+     "von_z": 1450,
+     "bis_z": 2010,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tabi-mag.jp/fuji-yoshidaroute/"
+    },
+    {
+     "name": "Waldweg zur fünften und sechsten Station",
+     "von_z": 2010,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/uploads/2026/07/Yoshida_guidemap_JP_2026.pdf"
+    },
+    {
+     "name": "Zickzack in lockerem Lavasand bis Hanagoya",
+     "von_z": 2390,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course1.html"
+    },
+    {
+     "name": "Felsrippen mit Ketten an der Hüttenreihe",
+     "von_z": 2700,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.yamanashi-kankou.jp/kokuritsukoen/jp/miryoku/hiking/course1.html"
+    },
+    {
+     "name": "Geröll und Felsstufen bis zum Treffpunkt",
+     "von_z": 3100,
+     "bis_z": 3370,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Enger steiler Felsweg unter dem Kraterrand",
+     "von_z": 3370,
+     "bis_z": 3710,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/subashiri_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt Kengamine",
+     "von_z": 3710,
+     "bis_z": 3776,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.fujisan-climb.jp/wp-content/uploads/2026/07/Yoshida_guidemap_JP_2026.pdf",
+    "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+   ],
+   "offen": "Gleiche Linie wie die Yoshida Route, dem meistbegangenen Weg. Wahl als leichtester Weg ist eine Einschätzung.",
+   "gesucht": [],
+   "gleich_wie": "ROUTE_MOUNT_FUJI_YOSHIDA_ROUTE",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MOUNT_FUJI_ABSTIEG",
+   "name": "Abstieg auf dem Yoshida Abstiegsweg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergweg mit felsigen Stufen (ohne Gradangabe in der Quelle)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Yoshida 5. Station am alten Weg",
+     "lat": 35.39096,
+     "lon": 138.73861,
+     "z": 2304,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yoshida 6. Station Sicherheitszentrum",
+     "lat": 35.38986,
+     "lon": 138.73714,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstiegsweg an der Nothütte",
+     "lat": 35.3805,
+     "lon": 138.7372,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig bei der Hütte Shimoedoya",
+     "lat": 35.3722,
+     "lon": 138.736,
+     "z": 3270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand oben am Yoshida und Subashiri Weg",
+     "lat": 35.3657,
+     "lon": 138.7332,
+     "z": 3710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kengamine",
+     "lat": 35.3606,
+     "lon": 138.72725,
+     "z": 3776,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Rückweg zur fünften Station",
+     "von_z": 2304,
+     "bis_z": 2390,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Zickzack im Lavasand des eigenen Abstiegswegs",
+     "von_z": 2390,
+     "bis_z": 3270,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Felsiges und geröllbedecktes Stück unter dem Kraterrand",
+     "von_z": 3270,
+     "bis_z": 3710,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    },
+    {
+     "name": "Am Kraterrand entlang zum höchsten Punkt Kengamine",
+     "von_z": 3710,
+     "bis_z": 3776,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.fujisan-climb.jp/wp-content/themes/mtfuji-climbing-official-web/assets/pdf/yoshida_routes_pdf_ver0321.pdf",
+    "https://www.pref.yamanashi.jp/documents/33768/r8_yoshidaroot_kiseikaijo.pdf"
+   ],
+   "offen": "Heutiger getrennter Abstiegsweg, ob es ihn 1963 schon so gab, ist nicht geklärt. Lage geschätzt.",
+   "gesucht": [],
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_fehlend": "Baujahre der meisten Hütten nicht gefunden. Die zwei Baujahre (1869, 1926) stammen von einer Reiseseite, die Zuordnung zum Hüttennamen ist unsicher. Die alten Pilgerwege von Suyama und Murayama unter den heutigen Stationen sind nicht als eigene Routen erfasst. Winterrouten nicht gesucht."
+}
