@@ -133,7 +133,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
 - [x] 234.1 Southern Patagonian Icefield, Cerro Mayo, 113 km²
 - [x] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
-- [ ] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
+- [x] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
 - [ ] 211.1 Cordillera Darwin, Monte Sarmiento, 113 km²
 - [ ] 212.1 Cordillera Darwin, Monte Darwin, 113 km², Gipfel weit weg: Monte Darwin 15,6 km
 - [ ] 213.1 Cordillera Darwin, Monte Italia, 113 km²

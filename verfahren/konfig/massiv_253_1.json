@@ -1,0 +1,214 @@
+{
+ "nr": 202,
+ "name": "Northern Patagonian Icefield, Monte San Valentín",
+ "ordner": "massiv_202_northern_patagonian_icefield_monte_san_valentin",
+ "stueck": "253.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  202
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1000,
+ "schneegrenze": 1200,
+ "hauptwind_grad": 271,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Monte San Valentín",
+   "lat": -46.595738,
+   "lon": -73.344605,
+   "z": 4058,
+   "id": "OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_VALENTIN",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 123 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "wegpunkte_berichtigt": {
+  "Lager am Grosse-Gletscher": [
+   -46.548,
+   -73.34,
+   812
+  ],
+  "Bergschrund": [
+   -46.5578,
+   -73.314,
+   1077
+  ],
+  "Collado del Mezzogiorno": [
+   -46.569,
+   -73.305,
+   2171
+  ],
+  "Biwak am Grat": [
+   -46.57679,
+   -73.310466,
+   2500
+  ],
+  "Oberer Sporn": [
+   -46.582181,
+   -73.315976,
+   2960
+  ],
+  "Eisfall am Sporn": [
+   -46.584853,
+   -73.320201,
+   3300
+  ],
+  "Ausstieg auf das Plateau": [
+   -46.58626,
+   -73.321071,
+   3560
+  ],
+  "Nordgipfel": [
+   -46.586814,
+   -73.322033,
+   3743
+  ],
+  "Lager 5 unter dem Hängegletscher": [
+   -46.6175,
+   -73.36,
+   2856
+  ],
+  "Lager 5 (1952)": [
+   -46.6175,
+   -73.36,
+   2850
+  ],
+  "Senke südlich des Gipfels": [
+   -46.6115,
+   -73.357,
+   3000
+  ],
+  "Unterer Südwestgrat": [
+   -46.6045,
+   -73.352,
+   3236
+  ],
+  "Oberer Südwestgrat": [
+   -46.5995,
+   -73.3508,
+   3600
+  ],
+  "Waagrechte Querung zum Südostgrat": [
+   -46.5986,
+   -73.34,
+   3800
+  ],
+  "Eisfeld im Süden": [
+   -46.661,
+   -73.355,
+   2400
+  ],
+  "Unterer Südostgrat": [
+   -46.625,
+   -73.345,
+   2800
+  ],
+  "Sattel zum Cuerno de Plata": [
+   -46.611,
+   -73.331,
+   3062
+  ],
+  "Südostgrat": [
+   -46.6035,
+   -73.338,
+   3200
+  ],
+  "Oberer Südostgrat": [
+   -46.600801,
+   -73.340011,
+   3600
+  ],
+  "Südflanke": [
+   -46.602,
+   -73.3305,
+   3200
+  ],
+  "Obere Südflanke": [
+   -46.59355,
+   -73.330311,
+   3600
+  ],
+  "Sattel vor der Nordschulter": [
+   -46.5937,
+   -73.3395,
+   3850
+  ],
+  "Kopf des Reichert-Gletschers": [
+   -46.585,
+   -73.365,
+   3300
+  ],
+  "Gratschulter": [
+   -46.5805,
+   -73.3655,
+   3000
+  ]
+ },
+ "orte_korrektur": {
+  "Collado del Mezzogiorno": {
+   "lat": -46.569,
+   "lon": -73.305,
+   "z": 2181
+  },
+  "Nordgipfel": {
+   "lat": -46.58681,
+   "lon": -73.32203,
+   "z": 3743
+  },
+  "Lager 5 (1952)": {
+   "lat": -46.6175,
+   "lon": -73.36,
+   "z": 2856
+  }
+ },
+ "wegpunkte_grund": "Nach den Berichten (AAJ 2024, AAJ 1970, Alpine Journal 1954), der Landkarte (Glaciar Grosse, Glaciar Exploradores) und dem Höhenmodell",
+ "grob_rand": [
+  0.12,
+  0.12,
+  0.1,
+  0.12
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Höhen nur aus Copernicus 30 m, der Gipfel ist auf 4.058 m gehoben. Feine Formen wie Eispilze und Wechten fehlen.",
+  "Schneegrenze 1.200 m (gemessen 1.050 bis 1.350 m am Inlandeis, USGS), Baumgrenze 1.000 m geschätzt.",
+  "Gestein Granit angenommen (Patagonischer Batholith). Die Berichte nennen fast nur Eis, das Gestein am Gipfel ist nicht belegt. Die braunen Felsflecken in der Westwand kommen aus dem Satellitenbild, in Wahrheit ist dort meist Raureif.",
+  "Nordsporn 2023: In der Recherche lag er am Nordwestgrat über dem westlichen Arm des Grosse-Gletschers. Laut Bericht (AAJ 2024) trennt der Sporn den östlichsten Arm des Grosse-Gletschers vom Exploradores-Gletscher und führt zum Nordostgipfel. Deshalb liegt er jetzt am Nordostgrat. Lager, Bergschrund, Collado und Biwak sind dort nach Höhe gesetzt, also geschätzt.",
+  "Nordgipfel: auf die höchste Stelle am Nordostrand der Hochfläche gesetzt (3.743 m im Höhenmodell, Recherche 3.769 m).",
+  "Normalweg 1952: Belegt sind Lager 5 auf rund 2.850 m unter einer Senke in der Flanke und der Anmarsch vom San-Rafael-Gletscher. Lager, Senke, Südwestgrat und Querung sind nach dem Gelände gesetzt.",
+  "Südseite 1969: Der Start lag in der Recherche auf dem Kamm beim Cerro Fiero, jetzt liegt er auf dem Eisfeld südlich des Bergs. Der Weg führt laut Bericht von Süden in einen Sattel zwischen Nordschulter und Gipfel, gelegt ist er durch den Kessel östlich des Gipfels auf die Hochfläche. Das ist geschätzt.",
+  "Südostgrat 1992: Nur der Name ist belegt. Gelegt ist er über den Sporn, der vom Gipfel nach Südsüdost abfällt. Der Punkt Unterer Südostgrat lag in der Recherche auf der Ostseite des Cerro Cuerno de Plata, jetzt auf dem Gletscher südlich des Gipfels.",
+  "Chilenen 1981 und Westwand 1989: Verlauf nur grob belegt, Punkte der Recherche behalten und zwei auf den Kamm gerückt. Die Namen Reichert-Gletscher und San-Rafael-Gletscher stammen aus den Berichten, auf der Landkarte heißt das Eis westlich des Bergs Glaciar Gualas.",
+  "Das Stück ist mit 232 km² doppelt so groß wie in der Liste (113 km²), weil die Routen im Norden am Grosse-Gletscher und im Süden auf dem Eisfeld beginnen."
+ ]
+}
