@@ -1,0 +1,315 @@
+{
+ "nr": 96,
+ "name": "Ecuadorian Andes, El Altar - El Obispo",
+ "ordner": "massiv_96_ecuadorian_andes_el_altar_el_obispo",
+ "stueck": "113.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  96
+ ],
+ "landschaft": [
+  "grob",
+  "vulkan"
+ ],
+ "grenzen": null,
+ "epsg": 32717,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 3600,
+ "schneegrenze": 4850,
+ "hauptwind_grad": 88,
+ "res": 5,
+ "bild_res": 10,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Andesit",
+  "fest": 2,
+  "flaechen": [
+   {
+    "name": "Asche und Schutt",
+    "gestein": "Vulkanasche und Schutt",
+    "fest": 3,
+    "boden": [
+     "Geröll",
+     "Moräne"
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "El Altar - El Obispo",
+   "lat": -1.684766,
+   "lon": -78.423154,
+   "z": 5319,
+   "id": "OBJ_ANDES_ECUADORIAN_ANDES_EL_ALTAR_EL_OBISPO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 44 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "bild_aufnahmen": [
+  "S2A_17MQU_20200211_0_L2A",
+  "S2B_17MQU_20240126_0_L2A",
+  "S2C_17MQU_20260729_0_L2A"
+ ],
+ "bild_grund": "Am El Altar liegt fast immer Neuschnee bis weit unter die Gletscher. Gewählt sind von Hand die drei Aufnahmen mit dem wenigsten Schnee und ohne Wolken am Berg, damit nur das Eis weiß bleibt.",
+ "wegpunkte_neu": {
+  "ROUTE_EL_ALTAR_EL_OBISPO_ITALIAN_ROUTE_OBISPO_NORMAL_ROUTE": {
+   "punkte": [
+    [
+     "Campamento Italiano",
+     -1.69566,
+     -78.43634,
+     4593
+    ],
+    [
+     "Rücken über dem Lager",
+     -1.6934,
+     -78.436,
+     4643
+    ],
+    [
+     "Kopf des Grabens",
+     -1.6913,
+     -78.4352,
+     4659
+    ],
+    [
+     "Moränenrücken",
+     -1.6907,
+     -78.433,
+     4659
+    ],
+    [
+     "Unter dem Gletscher",
+     -1.6905,
+     -78.4306,
+     4694
+    ],
+    [
+     "Gletscherrand",
+     -1.6903,
+     -78.4275,
+     4740
+    ],
+    [
+     "Fuß des alten Couloirs",
+     -1.68712,
+     -78.42445,
+     4938
+    ],
+    [
+     "Ausstieg aus dem Couloir",
+     -1.68595,
+     -78.42385,
+     5155
+    ],
+    [
+     "Gipfel El Obispo",
+     -1.684766,
+     -78.423154,
+     5319
+    ]
+   ],
+   "enden": [
+    4740,
+    4938,
+    5155
+   ]
+  },
+  "ROUTE_EL_ALTAR_EL_OBISPO_SOUTH_FACE_TECHNICAL_ROUTE": {
+   "punkte": [
+    [
+     "Campamento Italiano",
+     -1.69566,
+     -78.43634,
+     4593
+    ],
+    [
+     "Rücken über dem Lager",
+     -1.6934,
+     -78.436,
+     4643
+    ],
+    [
+     "Kopf des Grabens",
+     -1.6913,
+     -78.4352,
+     4659
+    ],
+    [
+     "Moränenrücken",
+     -1.6907,
+     -78.433,
+     4659
+    ],
+    [
+     "Unter dem Gletscher",
+     -1.6905,
+     -78.4306,
+     4694
+    ],
+    [
+     "Gletscher unter der Südwand",
+     -1.6903,
+     -78.4275,
+     4740
+    ],
+    [
+     "Gletschermitte",
+     -1.68932,
+     -78.4245,
+     4804
+    ],
+    [
+     "Einstieg der heutigen Variante",
+     -1.68735,
+     -78.42297,
+     4948
+    ],
+    [
+     "Gemischte Rinnen",
+     -1.68612,
+     -78.423,
+     5161
+    ],
+    [
+     "Gipfel El Obispo",
+     -1.684766,
+     -78.423154,
+     5319
+    ]
+   ],
+   "enden": [
+    4740,
+    4948,
+    5161
+   ]
+  },
+  "MM_NEU_EL_ALTAR_EL_OBISPO_ABSTIEG": {
+   "punkte": [
+    [
+     "Campamento Italiano",
+     -1.69566,
+     -78.43634,
+     4593
+    ],
+    [
+     "Rücken über dem Lager",
+     -1.6934,
+     -78.436,
+     4643
+    ],
+    [
+     "Kopf des Grabens",
+     -1.6913,
+     -78.4352,
+     4659
+    ],
+    [
+     "Moränenrücken",
+     -1.6907,
+     -78.433,
+     4659
+    ],
+    [
+     "Unter dem Gletscher",
+     -1.6905,
+     -78.4306,
+     4694
+    ],
+    [
+     "Gletscherrand",
+     -1.6903,
+     -78.4275,
+     4740
+    ],
+    [
+     "Gletschermitte",
+     -1.68932,
+     -78.4245,
+     4804
+    ],
+    [
+     "Abseilstand unten",
+     -1.68735,
+     -78.42297,
+     4948
+    ],
+    [
+     "Gipfel El Obispo",
+     -1.684766,
+     -78.423154,
+     5319
+    ]
+   ],
+   "enden": [
+    4740,
+    4948
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lager und Gipfel nach OpenStreetMap, dazwischen nach Höhenlinien und Satellitenbild auf die Südseite gelegt. Der Gletscher beginnt heute bei rund 4740 m, der Wandfuß liegt bei rund 4940 m. Die genaue Linie in der Wand ist geschätzt. Vom Lager geht es zuerst über den Rücken nach Norden um den Kopf des Grabens herum, weil die gerade Linie 150 m in den Graben abfiele.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_EL_ALTAR_EL_OBISPO_ITALIAN_ROUTE_OBISPO_NORMAL_ROUTE",
+   "abschnitt": "Großes Couloir",
+   "setze": {
+    "gefahr_stufe": 3
+   },
+   "grund": "Rinne in brüchigem Vulkangestein, laut Recherche heute stark ausgeapert. Deshalb hoher Steinschlag."
+  },
+  {
+   "route": "ROUTE_EL_ALTAR_EL_OBISPO_ITALIAN_ROUTE_OBISPO_NORMAL_ROUTE",
+   "abschnitt": "Gipfelfels",
+   "setze": {
+    "fest": 2
+   },
+   "grund": "Die Recherche nennt das Gestein am Gipfelaufbau brüchig (SummitPost), beim Abschnitt stand nur der Vorgabewert normal."
+  },
+  {
+   "route": "ROUTE_EL_ALTAR_EL_OBISPO_SOUTH_FACE_TECHNICAL_ROUTE",
+   "abschnitt": "Senkrechte Schlussseillänge",
+   "setze": {
+    "fest": 2
+   },
+   "grund": "Die Recherche nennt das Gestein am Gipfelaufbau brüchig (SummitPost), beim Abschnitt stand nur der Vorgabewert normal."
+  }
+ ],
+ "gras_bis": 4400,
+ "annahmen": [
+  "Gras bis 4400 m, weil das Páramo (Grasland) in Ecuador so hoch reicht. Wert geschätzt.",
+  "Schneegrenze 4850 m und Baumgrenze 3600 m geschätzt nach dem Satellitenbild (Gletscherenden bei rund 4700 m, Wald nur am Osthang)."
+ ],
+ "offen_punkte": [
+  "**Lage des Gipfels.** Die Kartenliste lag 2,6 km daneben, in der Mitte des Kraters. Der Obispo steht nach OpenStreetMap am Südrand, die Liste ist berichtigt.",
+  "**Gipfelform.** Die 30-m-Höhen zeigen den Obispo 133 m zu niedrig. Er ist auf 5319 m gehoben und sieht deshalb wie ein runder Kegel aus, nicht wie der echte zackige Felsgipfel. Die Nebengipfel (Canónigo, Fraile Grande, Monja Grande, Tabernáculo) bleiben 20 bis 100 m zu niedrig.",
+  "**Gletscher.** Das Gletscherarchiv nennt 23,6 km², das ist viel zu viel, denn am El Altar liegt fast immer Neuschnee. Aus den drei schneeärmsten Satellitenbildern (2020, 2024, 2026) bleiben 8,9 km². Geschätzt.",
+  "**Routen.** Lager und Gipfel stimmen mit der Landkarte. Die Linien in der Südwand sind nach Höhenlinien und Satellitenbild geschätzt. Ein Bericht von 1991 nennt die Nordwand, die übrigen Quellen die Südseite, gebaut ist die Südseite.",
+  "**Steinschlag.** Hoch nur im großen Couloir (Rinne in brüchigem Gestein, ausgeapert). Die Moräne ist ohne Steinschlag gerechnet.",
+  "**Gras.** Bis 4400 m angenommen (Páramo). Braunes Büschelgras erkennt das Programm im Bild nur zum Teil, dort steht Geröll oder Fels."
+ ]
+}
