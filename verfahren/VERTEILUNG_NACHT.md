@@ -247,7 +247,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 ## Liste J, Pyrenäen, Spanien, Korsika, Provence, Atlas, Großbritannien, Skandinavien
 
 - [x] 64.1 Pyrenäen, Pic du Midi d'Ossau, 643 km²
-- [ ] 65.1 Pyrenäen, Aneto, 317 km²
+- [x] 65.1 Pyrenäen, Aneto, 317 km²
 - [x] 66.1 Pyrenäen, Mallos de Riglos, 113 km²
 - [ ] 67.1 Katalonische Berge, Pedraforca, 113 km²
 - [ ] 68.1 Katalonische Berge, Montserrat, 113 km²

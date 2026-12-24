@@ -1,0 +1,1963 @@
+{
+ "nr": 71,
+ "name": "Pyrenäen, Aneto",
+ "ordner": "massiv_71_pyrenaeen_aneto",
+ "stueck": "65.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  71
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32631,
+ "hoehen": [
+  "spanien",
+  "frankreich",
+  "frankreich_alt",
+  "copernicus"
+ ],
+ "rgi": 11,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 2300,
+ "schneegrenze": 3000,
+ "hauptwind_grad": 297,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 1,
+  "flaechen": [],
+  "hand": [
+   {
+    "umriss": [
+     [
+      42.56,
+      0.34
+     ],
+     [
+      42.56,
+      0.535
+     ],
+     [
+      42.72,
+      0.535
+     ],
+     [
+      42.72,
+      0.34
+     ]
+    ],
+    "gestein": "Schiefer",
+    "fest": 2,
+    "quelle": "Recherche Posets: Schiefer und Granit, teils lose"
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Aneto",
+   "lat": 42.63106,
+   "lon": 0.65665,
+   "z": 3404,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_ANETO",
+   "suche_m": 150
+  },
+  {
+   "name": "Posets",
+   "lat": 42.654631,
+   "lon": 0.435237,
+   "z": 3375,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POSETS",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 15 m neben der Kartenliste"
+  },
+  {
+   "name": "Maladeta",
+   "lat": 42.646389,
+   "lon": 0.640319,
+   "z": 3308,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALADETA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 118 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte_entwurf": [
+  {
+   "name": "Cinqueta unter Viadós",
+   "lat": 42.657,
+   "lon": 0.368,
+   "art": "tal"
+  },
+  {
+   "name": "Hang über Viadós West",
+   "lat": 42.665,
+   "lon": 0.373,
+   "art": "tal"
+  },
+  {
+   "name": "Hang über Viadós",
+   "lat": 42.667,
+   "lon": 0.379,
+   "art": "tal"
+  },
+  {
+   "name": "Hang über Viadós Ost",
+   "lat": 42.668,
+   "lon": 0.386,
+   "art": "tal"
+  },
+  {
+   "name": "Añes Cruces",
+   "lat": 42.68,
+   "lon": 0.408,
+   "art": "tal"
+  },
+  {
+   "name": "Puerto de Chistau",
+   "lat": 42.67931,
+   "lon": 0.43626,
+   "art": "pass"
+  },
+  {
+   "name": "Estós-Tal oben",
+   "lat": 42.679,
+   "lon": 0.462,
+   "art": "tal"
+  },
+  {
+   "name": "Estós-Tal vor der Hütte",
+   "lat": 42.676,
+   "lon": 0.473,
+   "art": "tal"
+  },
+  {
+   "name": "Hang über der Estós-Hütte West",
+   "lat": 42.6805,
+   "lon": 0.479,
+   "art": "tal"
+  },
+  {
+   "name": "Hang über der Estós-Hütte",
+   "lat": 42.6822,
+   "lon": 0.4855,
+   "art": "tal"
+  },
+  {
+   "name": "Hang über der Estós-Hütte Ost",
+   "lat": 42.68,
+   "lon": 0.4915,
+   "art": "tal"
+  },
+  {
+   "name": "Estós-Tal nach der Hütte",
+   "lat": 42.6715,
+   "lon": 0.496,
+   "art": "tal"
+  },
+  {
+   "name": "Estós-Tal unten",
+   "lat": 42.662,
+   "lon": 0.515,
+   "art": "tal"
+  },
+  {
+   "name": "Collada Perdigueret",
+   "lat": 42.67392,
+   "lon": 0.53685,
+   "art": "pass"
+  },
+  {
+   "name": "Lliterola-Tal",
+   "lat": 42.6695,
+   "lon": 0.556,
+   "art": "tal"
+  },
+  {
+   "name": "Ésera bei Lliterola",
+   "lat": 42.668,
+   "lon": 0.585,
+   "art": "tal"
+  },
+  {
+   "name": "Hospital de Benasque",
+   "lat": 42.684,
+   "lon": 0.607,
+   "art": "tal"
+  },
+  {
+   "name": "La Besurta",
+   "lat": 42.681,
+   "lon": 0.644,
+   "art": "tal"
+  },
+  {
+   "name": "Aigualluts",
+   "lat": 42.668,
+   "lon": 0.67,
+   "art": "tal"
+  },
+  {
+   "name": "Escaleta-Tal",
+   "lat": 42.648,
+   "lon": 0.692,
+   "art": "tal"
+  },
+  {
+   "name": "Coret de Molières",
+   "lat": 42.63165,
+   "lon": 0.69988,
+   "art": "pass"
+  },
+  {
+   "name": "Val de Molières",
+   "lat": 42.628,
+   "lon": 0.722,
+   "art": "tal"
+  },
+  {
+   "name": "Espitau de Vielha",
+   "lat": 42.626,
+   "lon": 0.762,
+   "art": "tal"
+  },
+  {
+   "name": "Noguera bei Salenques",
+   "lat": 42.6,
+   "lon": 0.728,
+   "art": "tal"
+  },
+  {
+   "name": "Collado de Anglios",
+   "lat": 42.58644,
+   "lon": 0.69831,
+   "art": "pass"
+  },
+  {
+   "name": "Llauset",
+   "lat": 42.588,
+   "lon": 0.683,
+   "art": "tal"
+  },
+  {
+   "name": "Collado de Vallibierna",
+   "lat": 42.60277,
+   "lon": 0.67504,
+   "art": "pass"
+  },
+  {
+   "name": "Vallibierna oben",
+   "lat": 42.603,
+   "lon": 0.65,
+   "art": "tal"
+  },
+  {
+   "name": "Vallibierna Mitte",
+   "lat": 42.612,
+   "lon": 0.605,
+   "art": "tal"
+  },
+  {
+   "name": "Plan de Senarta",
+   "lat": 42.648,
+   "lon": 0.578,
+   "art": "tal"
+  },
+  {
+   "name": "Puente de San Jaime",
+   "lat": 42.638,
+   "lon": 0.541,
+   "art": "tal"
+  },
+  {
+   "name": "Benasque",
+   "lat": 42.604,
+   "lon": 0.523,
+   "art": "tal"
+  },
+  {
+   "name": "Eriste",
+   "lat": 42.588,
+   "lon": 0.497,
+   "art": "tal"
+  },
+  {
+   "name": "Sahún",
+   "lat": 42.577,
+   "lon": 0.47,
+   "art": "tal"
+  },
+  {
+   "name": "Puerto de Saúnc",
+   "lat": 42.572,
+   "lon": 0.40003,
+   "art": "pass"
+  },
+  {
+   "name": "Plan",
+   "lat": 42.582,
+   "lon": 0.345,
+   "art": "tal"
+  },
+  {
+   "name": "Cinqueta Mitte",
+   "lat": 42.625,
+   "lon": 0.352,
+   "art": "tal"
+  }
+ ],
+ "grenze_linie": [
+  [
+   42.56721,
+   0.45731
+  ],
+  [
+   42.56861,
+   0.45342
+  ],
+  [
+   42.57098,
+   0.45076
+  ],
+  [
+   42.57266,
+   0.44722
+  ],
+  [
+   42.57204,
+   0.44359
+  ],
+  [
+   42.5722,
+   0.43883
+  ],
+  [
+   42.57224,
+   0.43463
+  ],
+  [
+   42.5735,
+   0.43056
+  ],
+  [
+   42.57396,
+   0.42688
+  ],
+  [
+   42.57592,
+   0.42369
+  ],
+  [
+   42.5769,
+   0.41927
+  ],
+  [
+   42.5768,
+   0.41488
+  ],
+  [
+   42.5767,
+   0.4105
+  ],
+  [
+   42.57526,
+   0.40654
+  ],
+  [
+   42.57329,
+   0.40333
+  ],
+  [
+   42.5732,
+   0.39895
+  ],
+  [
+   42.57283,
+   0.39495
+  ],
+  [
+   42.57273,
+   0.39056
+  ],
+  [
+   42.57441,
+   0.38702
+  ],
+  [
+   42.57608,
+   0.38348
+  ],
+  [
+   42.57654,
+   0.3798
+  ],
+  [
+   42.57618,
+   0.3758
+  ],
+  [
+   42.57608,
+   0.37142
+  ],
+  [
+   42.57516,
+   0.3667
+  ],
+  [
+   42.57385,
+   0.36256
+  ],
+  [
+   42.57428,
+   0.35779
+  ],
+  [
+   42.57554,
+   0.35371
+  ],
+  [
+   42.57721,
+   0.35017
+  ],
+  [
+   42.57874,
+   0.34645
+  ],
+  [
+   42.57972,
+   0.34202
+  ],
+  [
+   42.58256,
+   0.34208
+  ],
+  [
+   42.58531,
+   0.34416
+  ],
+  [
+   42.5878,
+   0.34661
+  ],
+  [
+   42.59104,
+   0.34647
+  ],
+  [
+   42.59438,
+   0.34505
+  ],
+  [
+   42.59709,
+   0.3453
+  ],
+  [
+   42.60075,
+   0.34606
+  ],
+  [
+   42.60343,
+   0.34522
+  ],
+  [
+   42.60612,
+   0.34437
+  ],
+  [
+   42.60909,
+   0.34461
+  ],
+  [
+   42.61237,
+   0.34593
+  ],
+  [
+   42.61533,
+   0.34544
+  ],
+  [
+   42.61825,
+   0.34349
+  ],
+  [
+   42.62166,
+   0.34463
+  ],
+  [
+   42.62504,
+   0.34503
+  ],
+  [
+   42.6284,
+   0.34434
+  ],
+  [
+   42.6315,
+   0.34402
+  ],
+  [
+   42.63422,
+   0.34464
+  ],
+  [
+   42.6373,
+   0.34359
+  ],
+  [
+   42.64014,
+   0.34366
+  ],
+  [
+   42.64328,
+   0.34517
+  ],
+  [
+   42.646,
+   0.34579
+  ],
+  [
+   42.64822,
+   0.34862
+  ],
+  [
+   42.64953,
+   0.35277
+  ],
+  [
+   42.65085,
+   0.35692
+  ],
+  [
+   42.65242,
+   0.3607
+  ],
+  [
+   42.65438,
+   0.36391
+  ],
+  [
+   42.65663,
+   0.36672
+  ],
+  [
+   42.65999,
+   0.36793
+  ],
+  [
+   42.66109,
+   0.37115
+  ],
+  [
+   42.66389,
+   0.37396
+  ],
+  [
+   42.66356,
+   0.37912
+  ],
+  [
+   42.66207,
+   0.38422
+  ],
+  [
+   42.66323,
+   0.38665
+  ],
+  [
+   42.66477,
+   0.3901
+  ],
+  [
+   42.66519,
+   0.39467
+  ],
+  [
+   42.66668,
+   0.39831
+  ],
+  [
+   42.66862,
+   0.40156
+  ],
+  [
+   42.67071,
+   0.40459
+  ],
+  [
+   42.67372,
+   0.40629
+  ],
+  [
+   42.67644,
+   0.40691
+  ],
+  [
+   42.67892,
+   0.40937
+  ],
+  [
+   42.68128,
+   0.41202
+  ],
+  [
+   42.68138,
+   0.41641
+  ],
+  [
+   42.68148,
+   0.4208
+  ],
+  [
+   42.6813,
+   0.42483
+  ],
+  [
+   42.68126,
+   0.42905
+  ],
+  [
+   42.6793,
+   0.43224
+  ],
+  [
+   42.6794,
+   0.43663
+  ],
+  [
+   42.6787,
+   0.44142
+  ],
+  [
+   42.6788,
+   0.44581
+  ],
+  [
+   42.67862,
+   0.44984
+  ],
+  [
+   42.67871,
+   0.45423
+  ],
+  [
+   42.67907,
+   0.45824
+  ],
+  [
+   42.67889,
+   0.46228
+  ],
+  [
+   42.67791,
+   0.46671
+  ],
+  [
+   42.67708,
+   0.47132
+  ],
+  [
+   42.67619,
+   0.47502
+  ],
+  [
+   42.67609,
+   0.47923
+  ],
+  [
+   42.67746,
+   0.48284
+  ],
+  [
+   42.67835,
+   0.4872
+  ],
+  [
+   42.67445,
+   0.49083
+  ],
+  [
+   42.67313,
+   0.49454
+  ],
+  [
+   42.67186,
+   0.49881
+  ],
+  [
+   42.67088,
+   0.50324
+  ],
+  [
+   42.6699,
+   0.50767
+  ],
+  [
+   42.6678,
+   0.51068
+  ],
+  [
+   42.66472,
+   0.51172
+  ],
+  [
+   42.66262,
+   0.51473
+  ],
+  [
+   42.66052,
+   0.51775
+  ],
+  [
+   42.65857,
+   0.52094
+  ],
+  [
+   42.65675,
+   0.5243
+  ],
+  [
+   42.65657,
+   0.52833
+  ],
+  [
+   42.6584,
+   0.53174
+  ],
+  [
+   42.66062,
+   0.53458
+  ],
+  [
+   42.66192,
+   0.53874
+  ],
+  [
+   42.66202,
+   0.54313
+  ],
+  [
+   42.66411,
+   0.54615
+  ],
+  [
+   42.66633,
+   0.549
+  ],
+  [
+   42.66855,
+   0.55184
+  ],
+  [
+   42.66904,
+   0.55566
+  ],
+  [
+   42.66858,
+   0.55934
+  ],
+  [
+   42.66717,
+   0.56324
+  ],
+  [
+   42.6666,
+   0.5682
+  ],
+  [
+   42.66752,
+   0.57293
+  ],
+  [
+   42.66705,
+   0.57661
+  ],
+  [
+   42.66579,
+   0.58068
+  ],
+  [
+   42.66721,
+   0.58392
+  ],
+  [
+   42.66917,
+   0.58714
+  ],
+  [
+   42.67113,
+   0.59036
+  ],
+  [
+   42.67348,
+   0.59301
+  ],
+  [
+   42.67583,
+   0.59567
+  ],
+  [
+   42.67766,
+   0.59908
+  ],
+  [
+   42.67962,
+   0.6023
+  ],
+  [
+   42.68184,
+   0.60514
+  ],
+  [
+   42.68379,
+   0.60836
+  ],
+  [
+   42.68549,
+   0.61196
+  ],
+  [
+   42.68571,
+   0.61616
+  ],
+  [
+   42.68417,
+   0.61988
+  ],
+  [
+   42.68398,
+   0.62391
+  ],
+  [
+   42.68216,
+   0.62728
+  ],
+  [
+   42.6817,
+   0.63096
+  ],
+  [
+   42.68123,
+   0.63464
+  ],
+  [
+   42.68267,
+   0.63861
+  ],
+  [
+   42.68071,
+   0.6418
+  ],
+  [
+   42.6793,
+   0.64569
+  ],
+  [
+   42.67803,
+   0.64977
+  ],
+  [
+   42.67649,
+   0.65349
+  ],
+  [
+   42.6763,
+   0.65752
+  ],
+  [
+   42.67434,
+   0.66071
+  ],
+  [
+   42.6721,
+   0.66354
+  ],
+  [
+   42.66903,
+   0.6653
+  ],
+  [
+   42.6661,
+   0.66724
+  ],
+  [
+   42.66317,
+   0.66918
+  ],
+  [
+   42.66148,
+   0.67272
+  ],
+  [
+   42.66021,
+   0.6768
+  ],
+  [
+   42.65895,
+   0.68087
+  ],
+  [
+   42.65699,
+   0.68405
+  ],
+  [
+   42.65405,
+   0.68599
+  ],
+  [
+   42.65154,
+   0.68846
+  ],
+  [
+   42.65107,
+   0.69214
+  ],
+  [
+   42.648,
+   0.6939
+  ],
+  [
+   42.64518,
+   0.69455
+  ],
+  [
+   42.6428,
+   0.6972
+  ],
+  [
+   42.6407,
+   0.70021
+  ],
+  [
+   42.6386,
+   0.70321
+  ],
+  [
+   42.6358,
+   0.70533
+  ],
+  [
+   42.63342,
+   0.70798
+  ],
+  [
+   42.63046,
+   0.70845
+  ],
+  [
+   42.62736,
+   0.70875
+  ],
+  [
+   42.62665,
+   0.71353
+  ],
+  [
+   42.62673,
+   0.71792
+  ],
+  [
+   42.62735,
+   0.72155
+  ],
+  [
+   42.6277,
+   0.72556
+  ],
+  [
+   42.62778,
+   0.72995
+  ],
+  [
+   42.62665,
+   0.7342
+  ],
+  [
+   42.6266,
+   0.73841
+  ],
+  [
+   42.62816,
+   0.74219
+  ],
+  [
+   42.62998,
+   0.7456
+  ],
+  [
+   42.63059,
+   0.74924
+  ],
+  [
+   42.6296,
+   0.75366
+  ],
+  [
+   42.62861,
+   0.75809
+  ],
+  [
+   42.62692,
+   0.76163
+  ],
+  [
+   42.6244,
+   0.76409
+  ],
+  [
+   42.62158,
+   0.76474
+  ],
+  [
+   42.61862,
+   0.76522
+  ],
+  [
+   42.61593,
+   0.76604
+  ],
+  [
+   42.61324,
+   0.76687
+  ],
+  [
+   42.61028,
+   0.76734
+  ],
+  [
+   42.60717,
+   0.76727
+  ],
+  [
+   42.60446,
+   0.76664
+  ],
+  [
+   42.60185,
+   0.76435
+  ],
+  [
+   42.59914,
+   0.76372
+  ],
+  [
+   42.59613,
+   0.762
+  ],
+  [
+   42.59713,
+   0.75794
+  ],
+  [
+   42.59854,
+   0.75405
+  ],
+  [
+   42.59845,
+   0.74967
+  ],
+  [
+   42.59811,
+   0.74566
+  ],
+  [
+   42.59749,
+   0.74202
+  ],
+  [
+   42.59659,
+   0.7373
+  ],
+  [
+   42.59678,
+   0.73327
+  ],
+  [
+   42.59483,
+   0.73005
+  ],
+  [
+   42.59366,
+   0.72571
+  ],
+  [
+   42.59357,
+   0.72132
+  ],
+  [
+   42.59348,
+   0.71694
+  ],
+  [
+   42.59232,
+   0.71259
+  ],
+  [
+   42.5917,
+   0.70896
+  ],
+  [
+   42.58962,
+   0.70593
+  ],
+  [
+   42.58806,
+   0.70215
+  ],
+  [
+   42.58623,
+   0.69874
+  ],
+  [
+   42.58401,
+   0.6959
+  ],
+  [
+   42.58406,
+   0.69133
+  ],
+  [
+   42.58424,
+   0.6873
+  ],
+  [
+   42.58524,
+   0.68287
+  ],
+  [
+   42.58803,
+   0.68076
+  ],
+  [
+   42.59127,
+   0.68064
+  ],
+  [
+   42.59454,
+   0.68198
+  ],
+  [
+   42.59751,
+   0.68224
+  ],
+  [
+   42.59975,
+   0.67941
+  ],
+  [
+   42.60172,
+   0.67623
+  ],
+  [
+   42.60382,
+   0.67322
+  ],
+  [
+   42.60522,
+   0.66933
+  ],
+  [
+   42.60541,
+   0.6653
+  ],
+  [
+   42.60424,
+   0.66096
+  ],
+  [
+   42.60471,
+   0.65728
+  ],
+  [
+   42.60462,
+   0.6529
+  ],
+  [
+   42.60616,
+   0.64918
+  ],
+  [
+   42.60635,
+   0.64515
+  ],
+  [
+   42.60626,
+   0.64077
+  ],
+  [
+   42.60631,
+   0.63656
+  ],
+  [
+   42.60713,
+   0.63196
+  ],
+  [
+   42.60811,
+   0.62808
+  ],
+  [
+   42.60745,
+   0.62372
+  ],
+  [
+   42.60825,
+   0.61948
+  ],
+  [
+   42.61098,
+   0.61499
+  ],
+  [
+   42.61191,
+   0.61111
+  ],
+  [
+   42.6134,
+   0.60722
+  ],
+  [
+   42.61522,
+   0.60385
+  ],
+  [
+   42.61745,
+   0.60103
+  ],
+  [
+   42.61914,
+   0.59749
+  ],
+  [
+   42.61946,
+   0.59363
+  ],
+  [
+   42.621,
+   0.58992
+  ],
+  [
+   42.62282,
+   0.58655
+  ],
+  [
+   42.62464,
+   0.58319
+  ],
+  [
+   42.62577,
+   0.57894
+  ],
+  [
+   42.62801,
+   0.57611
+  ],
+  [
+   42.63024,
+   0.57328
+  ],
+  [
+   42.63276,
+   0.5708
+  ],
+  [
+   42.63499,
+   0.56797
+  ],
+  [
+   42.63695,
+   0.56479
+  ],
+  [
+   42.63991,
+   0.5643
+  ],
+  [
+   42.63848,
+   0.5607
+  ],
+  [
+   42.63548,
+   0.55899
+  ],
+  [
+   42.63299,
+   0.55652
+  ],
+  [
+   42.6313,
+   0.55293
+  ],
+  [
+   42.62986,
+   0.54896
+  ],
+  [
+   42.62751,
+   0.54631
+  ],
+  [
+   42.62755,
+   0.5421
+  ],
+  [
+   42.62457,
+   0.54149
+  ],
+  [
+   42.62221,
+   0.53884
+  ],
+  [
+   42.61934,
+   0.53694
+  ],
+  [
+   42.61698,
+   0.53429
+  ],
+  [
+   42.61476,
+   0.53145
+  ],
+  [
+   42.61332,
+   0.52749
+  ],
+  [
+   42.61097,
+   0.52484
+  ],
+  [
+   42.60822,
+   0.52275
+  ],
+  [
+   42.60469,
+   0.52179
+  ],
+  [
+   42.60198,
+   0.52117
+  ],
+  [
+   42.59988,
+   0.51814
+  ],
+  [
+   42.59766,
+   0.51531
+  ],
+  [
+   42.59622,
+   0.51134
+  ],
+  [
+   42.59426,
+   0.50813
+  ],
+  [
+   42.59243,
+   0.50473
+  ],
+  [
+   42.59126,
+   0.50039
+  ],
+  [
+   42.58956,
+   0.4968
+  ],
+  [
+   42.58825,
+   0.49265
+  ],
+  [
+   42.58537,
+   0.49075
+  ],
+  [
+   42.58328,
+   0.48773
+  ],
+  [
+   42.58319,
+   0.48335
+  ],
+  [
+   42.58283,
+   0.47934
+  ],
+  [
+   42.58165,
+   0.475
+  ],
+  [
+   42.57956,
+   0.47198
+  ],
+  [
+   42.57629,
+   0.47065
+  ],
+  [
+   42.57333,
+   0.47113
+  ],
+  [
+   42.57097,
+   0.46849
+  ],
+  [
+   42.56966,
+   0.46434
+  ],
+  [
+   42.56809,
+   0.46056
+  ]
+ ],
+ "grenze_regel": "Tallinie von Hand: Cinqueta, Puerto de Chistau, Estós-Tal, Lliterola, Ésera, Aigualluts, Escaleta, Molières, Noguera Ribagorzana, Llauset, Collado de Vallibierna, Vallibierna, Ésera, Puerto de Saúnc. An drei Hütten und am Weg von Viadós im Talgrund ein Stück den Gegenhang hinauf",
+ "wegpunkte_neu": {
+  "ROUTE_ANETO_SALENQUES_TEMPESTADES_RIDGE": {
+   "punkte": [
+    [
+     "Coll de Salenques",
+     42.62759,
+     0.67682,
+     2810
+    ],
+    [
+     "Forca d'Estasen",
+     42.625506,
+     0.671533,
+     3041
+    ],
+    [
+     "Torre de Salenques",
+     42.62556,
+     0.669763,
+     3055
+    ],
+    [
+     "Agulla d'Ixalenques",
+     42.625339,
+     0.667759,
+     3132
+    ],
+    [
+     "Zweiter Aufschwung",
+     42.625093,
+     0.666732,
+     3212
+    ],
+    [
+     "Margalida",
+     42.624491,
+     0.665901,
+     3240
+    ],
+    [
+     "Pico de Tempestades",
+     42.626092,
+     0.662731,
+     3285
+    ],
+    [
+     "Punta der Brecha de Tempestades",
+     42.626752,
+     0.661975,
+     3257
+    ],
+    [
+     "Brecha de Tempestades",
+     42.62771,
+     0.66121,
+     3205
+    ],
+    [
+     "Espalda del Aneto",
+     42.629362,
+     0.659682,
+     3344
+    ],
+    [
+     "Aneto",
+     42.63115,
+     0.65665,
+     3402
+    ]
+   ],
+   "enden": [
+    3055,
+    3240,
+    3285,
+    3257,
+    3205,
+    3344
+   ]
+  },
+  "ROUTE_ANETO_LLOSAS_RIDGE": {
+   "punkte": [
+    [
+     "Brecha Inferior de Llosás",
+     42.621486,
+     0.642297,
+     2841
+    ],
+    [
+     "Tuqueta de la Crencha",
+     42.623742,
+     0.644712,
+     3029
+    ],
+    [
+     "Agulla de Tchihatcheff",
+     42.624331,
+     0.644872,
+     3006
+    ],
+    [
+     "Kleine Scharte nach dem Abseilen",
+     42.6249,
+     0.6458,
+     2999
+    ],
+    [
+     "Agulla de Franqueville",
+     42.625137,
+     0.646854,
+     3019
+    ],
+    [
+     "Punta Sur der oberen Brecha",
+     42.627709,
+     0.649318,
+     3070
+    ],
+    [
+     "Brecha Superior de Llosás",
+     42.6284,
+     0.6513,
+     3048
+    ],
+    [
+     "Aguja Escudier",
+     42.630356,
+     0.655438,
+     3350
+    ],
+    [
+     "Aguja Daviu",
+     42.63041,
+     0.65562,
+     3356
+    ],
+    [
+     "Aneto",
+     42.63115,
+     0.65665,
+     3402
+    ]
+   ],
+   "enden": [
+    3006,
+    2999,
+    3070,
+    3048,
+    3356
+   ]
+  },
+  "ROUTE_ANETO_ESTASEN_COULOIR": {
+   "punkte": [
+    [
+     "Oberer Coronas-See",
+     42.6295,
+     0.6455,
+     2845
+    ],
+    [
+     "Coronas-Gletscher",
+     42.6312,
+     0.651,
+     3020
+    ],
+    [
+     "Fuß der Rinne",
+     42.63164,
+     0.65396,
+     3169
+    ],
+    [
+     "Mitte der Rinne",
+     42.63103,
+     0.65483,
+     3262
+    ],
+    [
+     "Ausstiegsscharte bei der Aguja Daviu",
+     42.63048,
+     0.65571,
+     3348
+    ],
+    [
+     "Aneto",
+     42.63115,
+     0.65665,
+     3402
+    ]
+   ],
+   "enden": [
+    3169,
+    3348
+   ]
+  },
+  "ROUTE_MALADETA_CRESTA_DE_LOS_PORTILLONES": {
+   "punkte": [
+    [
+     "Portillón Superior",
+     42.65444,
+     0.64666,
+     2892
+    ],
+    [
+     "Grat",
+     42.652483,
+     0.645457,
+     2993
+    ],
+    [
+     "Grat",
+     42.651444,
+     0.645252,
+     3034
+    ],
+    [
+     "Grat über dem Gletscher",
+     42.649763,
+     0.644522,
+     3097
+    ],
+    [
+     "Grat",
+     42.648934,
+     0.643639,
+     3123
+    ],
+    [
+     "Grat",
+     42.648012,
+     0.642576,
+     3189
+    ],
+    [
+     "Maladeta Nordost",
+     42.647367,
+     0.641868,
+     3233
+    ],
+    [
+     "Grat",
+     42.646572,
+     0.640435,
+     3298
+    ],
+    [
+     "Maladeta",
+     42.64643,
+     0.64028,
+     3308
+    ]
+   ],
+   "enden": [
+    3097
+   ]
+  },
+  "MM_NEU_MALADETA_SUEDGRAT_ABADIAS": {
+   "punkte": [
+    [
+     "Ibón de Cregüeña Ostufer",
+     42.6377,
+     0.6302,
+     2647
+    ],
+    [
+     "Hang unter der Roca de Cregüeña",
+     42.64143,
+     0.63586,
+     2936
+    ],
+    [
+     "Rinne zur Tuqueta Roya",
+     42.64211,
+     0.63743,
+     3111
+    ],
+    [
+     "Tuqueta Roya",
+     42.64302,
+     0.638495,
+     3263
+    ],
+    [
+     "Pico Abadías",
+     42.643153,
+     0.638429,
+     3274
+    ],
+    [
+     "Scharte nach dem Abadías",
+     42.64472,
+     0.63875,
+     3252
+    ],
+    [
+     "Verbindungsgrat",
+     42.64559,
+     0.63977,
+     3285
+    ],
+    [
+     "Maladeta",
+     42.64643,
+     0.64028,
+     3308
+    ]
+   ],
+   "enden": [
+    3274,
+    3252
+   ]
+  },
+  "ROUTE_POSETS_ESPADASPOSETS_RIDGE_TRAVERSE": {
+   "punkte": [
+    [
+     "Collado de Eriste",
+     42.63376,
+     0.42759,
+     2860
+    ],
+    [
+     "Diente Royo",
+     42.636058,
+     0.428195,
+     2944
+    ],
+    [
+     "Tucón Royo (Pavots)",
+     42.640869,
+     0.423911,
+     3122
+    ],
+    [
+     "Paso Tucón Royo",
+     42.64167,
+     0.4241,
+     3097
+    ],
+    [
+     "Tuca del Forau de la Neu",
+     42.644022,
+     0.427989,
+     3075
+    ],
+    [
+     "Pico Espadas",
+     42.649799,
+     0.426592,
+     3328
+    ],
+    [
+     "Seiltänzer-Schritt",
+     42.6513,
+     0.42775,
+     3292
+    ],
+    [
+     "Tuca de Llardaneta",
+     42.652548,
+     0.430687,
+     3294
+    ],
+    [
+     "Tuqueta Roya",
+     42.653645,
+     0.433448,
+     3272
+    ],
+    [
+     "Posets",
+     42.65463,
+     0.43523,
+     3367
+    ]
+   ],
+   "enden": [
+    3122,
+    3328,
+    3292,
+    3294,
+    3272
+   ]
+  },
+  "ROUTE_POSETS_NORTH_RIDGE": {
+   "punkte": [
+    [
+     "Auslauf des Nordgrats",
+     42.66353,
+     0.43701,
+     3087
+    ],
+    [
+     "Punta de las Mardaneras",
+     42.661427,
+     0.43514,
+     3168
+    ],
+    [
+     "Brecha Carrive",
+     42.66099,
+     0.43495,
+     3123
+    ],
+    [
+     "Grat nördlich des Gipfels",
+     42.656486,
+     0.435649,
+     3338
+    ],
+    [
+     "Posets",
+     42.65463,
+     0.43523,
+     3367
+    ]
+   ],
+   "enden": [
+    3338
+   ]
+  },
+  "MM_NEU_POSETS_JEAN_ARLAUD": {
+   "punkte": [
+    [
+     "Fuß des Gletschers",
+     42.6556,
+     0.4235,
+     2876
+    ],
+    [
+     "Einstieg der Rinne",
+     42.655,
+     0.429,
+     2926
+    ],
+    [
+     "Mitte der Rinne",
+     42.65413,
+     0.43258,
+     3159
+    ],
+    [
+     "Ausstieg am Grat",
+     42.6537,
+     0.434,
+     3285
+    ],
+    [
+     "Posets",
+     42.65463,
+     0.43523,
+     3367
+    ]
+   ],
+   "enden": [
+    2926,
+    3285
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lage nach OpenStreetMap, der Paso de Mahoma liegt nordwestlich vor dem Gipfel",
+ "wegpunkte_berichtigt": {
+  "ROUTE_MALADETA_VIA_DIRECTA|Ibón de Cregüeña": [
+   42.638,
+   0.63,
+   2660
+  ],
+  "ROUTE_MALADETA_VIA_DIRECTA|Einstieg am Südwandfuß": [
+   42.64245,
+   0.635448,
+   2990
+  ],
+  "ROUTE_MALADETA_VIA_DIRECTA|Pfeiler neben dem Merlin-Diedro": [
+   42.644229,
+   0.637647,
+   3150
+  ],
+  "MM_NEU_MALADETA_MERLIN_DIEDER|Einstieg zum Diedro": [
+   42.642703,
+   0.634889,
+   2990
+  ],
+  "MM_NEU_MALADETA_MERLIN_DIEDER|Fuß des Diedros": [
+   42.643921,
+   0.636684,
+   3080
+  ],
+  "MM_NEU_MALADETA_MERLIN_DIEDER|Ausstieg aus dem Diedro": [
+   42.645308,
+   0.638726,
+   3240
+  ]
+ },
+ "orte_korrektur": {
+  "Paso de Mahoma": {
+   "lat": 42.63148,
+   "lon": 0.65644,
+   "z": 3389
+  }
+ },
+ "routen_korrektur": [
+  {
+   "route": "ROUTE_POSETS_LLARDANA_WALL_RAVIERSOUVERAIN_ROUTE",
+   "setze": {
+    "endet_unter_gipfel": true
+   }
+  }
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "abschnitt_korrektur": [
+  {
+   "route": "ROUTE_ANETO_LLOSAS_RIDGE",
+   "abschnitt": "Rinnen und erste Nadeln (III)",
+   "setze": {
+    "baustein": "Leichter Fels"
+   },
+   "grund": "Der Abschnitt führt laut Beschreibung durch Rinnen, als Gratfeld sprang die Linie im Zickzack."
+  }
+ ],
+ "offen_punkte": [
+  "Annahme. Die Grenze ist von Hand durch die Täler gelegt (Cinqueta, Puerto de Chistau, Estós, Lliterola, Ésera, Aigualluts, Escaleta, Molières, Noguera Ribagorzana, Llauset, Collado de Vallibierna, Vallibierna, Ésera, Puerto de Saúnc). Das Stück hat 262 km² statt 317 km² in der Liste. Die Rechnung von selbst ergab 994 km² bis weit nach Frankreich.",
+  "Annahme. An den Hütten Estós und Viadós und an der Coronas-Brücke läuft die Grenze ein Stück den Gegenhang hinauf, weil Hütte und Weg sonst genau auf der Grenze im Talgrund lägen.",
+  "Annahme. Die Südwand der Maladeta mit Vía Directa und Merlin-Diedro liegt jetzt über dem Cregüeña-See auf der Südwestseite. Dort passt die Wandhöhe von 300 m und der Zustieg vom See. Die Recherche hatte den Einstieg auf der Gletscherseite, wo die Wand nur 150 m hoch ist. Welche der beiden Linien links liegt, ist geschätzt. Vorschlag, so lassen, bis ein Wandfoto vorliegt.",
+  "Annahme. Estós-Weg auf den Posets. Das Paúl-Tal liegt laut Landkarte 1,3 km weiter westlich als in der Recherche, die Linie folgt jetzt diesem Tal.",
+  "Annahme. Der Weg von Viadós beginnt an der Hütte von Viadós, die Recherche hatte den Start 1,5 km weiter östlich im Wald.",
+  "Annahme. Estasen-Rinne nach der Linie der Landkarte auf der Nordwestseite des Llosás-Grats, die Recherche lag 250 m daneben. Der Paso de Mahoma liegt nordwestlich vor dem Gipfel, nicht östlich.",
+  "Annahme. Nordgrat des Posets beginnt an der Brecha de los Gemelos und folgt dem Kamm über die Punta de las Mardaneras.",
+  "Annahme. Gestein. Aneto und Maladeta Granit, die ganze Posets-Gruppe westlich des Ésera als brüchiger Schiefer. Eine geologische Karte wurde nicht benutzt.",
+  "Die Llardana-Wand am Posets (Weg Ravier und Souverain) hat in der Recherche keine Linie und steht deshalb nicht in der Karte. Vorschlag, bei Gelegenheit Wandseite und Verlauf nachtragen.",
+  "Die Randspalte unter der Rimaya-Rinne der Maladeta ist nicht als eigene Gefahr eingetragen, weil das Gletscherarchiv dort kein Eis mehr zeigt. Die Spalten auf dem Gletscher darunter sind eingetragen.",
+  "Paúl-Gletscher und Posets-Gletscher fehlen im Gletscherarchiv fast ganz, die Abschnitte dort sind Geröll und Firn ohne Spalten. Vorschlag, für die Zeit bis 1962 so lassen oder das Eis von Hand nachtragen.",
+  "Die Hütte von Viadós steht nicht in der Recherche und ist deshalb kein Ort der Karte. Vorschlag, in der Recherche nachtragen.",
+  "Bergseite. Die Prüfung meldet die Route durch das Coronas-Tal als falsch (Nordwest statt Südwest). Das ist richtig so. Der Weg kommt von Südwesten durch das Tal und erreicht den Gipfel über den Collado de Coronas, der nordwestlich des Gipfels liegt.",
+  "Höhen. Spanische Landeshöhen mit 5 m Raster (MDT05, Instituto Geográfico Nacional, CC BY 4.0) für das ganze Stück."
+ ]
+}
