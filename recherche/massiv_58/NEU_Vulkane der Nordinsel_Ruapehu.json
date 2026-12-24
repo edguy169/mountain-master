@@ -772,7 +772,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Eis und Fels zum Gipfel",
@@ -788,12 +788,12 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc",
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc",
     "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/tahurangi"
    ],
    "offen": "Auf fallendes Eis achten. Vulkangefahr am Kratersee.",
@@ -860,7 +860,7 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Zum Verbindungsgrat",
@@ -876,7 +876,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Grat zum Gipfel",
@@ -892,12 +892,12 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc",
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc",
     "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/girdlestone-pk"
    ],
    "offen": "Name und Grad belegt, Verlauf angenommen.",
@@ -1002,7 +1002,7 @@
    "stufe": "B",
    "quellen": [
     "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu",
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
    ],
    "offen": "Üblicher Zugang zum Plateau und Kratersee, endet unter dem Gipfel.",
    "vor_1963": false,
@@ -1109,7 +1109,7 @@
    "stufe": "C",
    "quellen": [
     "https://www.wildernessmag.co.nz/trip/paretetaitonga-tongariro-national-park/",
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
    ],
    "offen": "Endet am Paretetaitonga.",
    "vor_1963": false,
@@ -1176,7 +1176,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Zum Col",
@@ -1192,7 +1192,7 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Kurz runter auf das Plateau",
@@ -1208,12 +1208,12 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
    ],
    "offen": "Endet auf dem Plateau, zuletzt kurz runter.",
    "vor_1963": false,
@@ -1273,7 +1273,7 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Oberer Gletscher",
@@ -1289,12 +1289,12 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
    ],
    "offen": "Nur Name belegt. Endet am Kraterrand. Vulkangefahr.",
    "vor_1963": false,
@@ -1354,7 +1354,7 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     },
     {
      "name": "Steilhang aufs Plateau",
@@ -1370,12 +1370,12 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+     "quelle": "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
    ],
    "offen": "Nur Name belegt. Endet am Plateaurand.",
    "vor_1963": false,
@@ -1480,7 +1480,7 @@
    "stufe": "A",
    "quellen": [
     "https://climbnz.org.nz/nz/ni/tongariro/mt-ruapehu/nga-tohu-pinnacle-ridge/pinnacle-ridge-traverse",
-    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&order=field_climbnz_route_type_calc&sort=asc"
+    "https://climbnz.org.nz/routes/alpine?search=&f%5B0%5D=contained_by:39&f%5B1%5D=ewbank:(min:0,max:1)&f%5B2%5D=mtcook:(min:0,max:2)&f%5B3%5D=technical:(min:0,max:6)&order=field_climbnz_route_type_calc&sort=asc"
    ],
    "offen": "Erste Winterbegehung Juli 1949 durch Margaret Fyfe und Graham McCallum. Zwischen den Türmen immer wieder runter. Endet unter dem Gipfelkamm.",
    "vor_1963": true,
