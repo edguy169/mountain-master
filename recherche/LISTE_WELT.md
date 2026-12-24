@@ -646,7 +646,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 165.1 Squamish / Sea-to-Sky (1 Ziele, 10 Einträge)
 
-- [ ] Stawamus Chief (702 m), 10, `recherche/massiv_131/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_COAST_MOUNTAINS_STAWAMUS_CHIEF.json`
+- [x] Stawamus Chief (702 m), 10, `recherche/massiv_131/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_COAST_MOUNTAINS_STAWAMUS_CHIEF.json`
 
 ### Stück 172.1 Navajo Volcanic Field (1 Ziele, 4 Einträge)
 

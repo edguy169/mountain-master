@@ -1,0 +1,2258 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_COAST_MOUNTAINS_STAWAMUS_CHIEF",
+ "name": "Stawamus Chief",
+ "hoehe": 702,
+ "lat": 49.68583,
+ "lon": -123.13517,
+ "gestein": [
+  {
+   "was": "alle Wände",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://mountainproject.com/area/105805895/stawamus-chief?print=1"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Dritter Gipfel",
+   "lat": 49.68583,
+   "lon": -123.13517,
+   "z": 702,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Erster Gipfel",
+   "lat": 49.68279,
+   "lon": -123.14412,
+   "z": 610,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Split Pillar",
+   "lat": 49.68245,
+   "lon": -123.1472,
+   "z": 358,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105806397/the-grand-wall"
+  },
+  {
+   "art": "biwak",
+   "name": "Astro Ledge am Zodiac Wall",
+   "lat": 49.6873,
+   "lon": -123.1363,
+   "z": 605,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "biwak",
+   "quelle": "https://publications.americanalpineclub.org/articles/12196818002"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_CENTRAL_WEST_BUTTRESS_FIRST_DIRECT_SUMMIT_ROUTE",
+   "name": "Squamish Buttress (South Arete)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Hank Mather, Fred Beckey, Don Claunch",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5.10c frei (Erstbegehung mit Haken)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Apron",
+     "lat": 49.68698,
+     "lon": -123.14705,
+     "z": 104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Apron",
+     "lat": 49.6863,
+     "lon": -123.1464,
+     "z": 200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baumterrassen über dem Apron",
+     "lat": 49.6855,
+     "lon": -123.1455,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Squamish Buttress",
+     "lat": 49.68459,
+     "lon": -123.14454,
+     "z": 413,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse unter der Kopfwand",
+     "lat": 49.6843,
+     "lon": -123.1441,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordverschneidung der Kopfwand",
+     "lat": 49.6841,
+     "lon": -123.1438,
+     "z": 530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Südrand",
+     "lat": 49.68385,
+     "lon": -123.1433,
+     "z": 590,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Apron, untere Platten",
+     "von_z": 104,
+     "bis_z": 200,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106072248/the-squamish-buttress"
+    },
+    {
+     "name": "Apron, obere Platten",
+     "von_z": 200,
+     "bis_z": 330,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106072248/the-squamish-buttress"
+    },
+    {
+     "name": "Weg durch die Bäume",
+     "von_z": 330,
+     "bis_z": 413,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106072248/the-squamish-buttress"
+    },
+    {
+     "name": "Platten und Verschneidungen, 5.8",
+     "von_z": 413,
+     "bis_z": 480,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106072248/the-squamish-buttress"
+    },
+    {
+     "name": "Kurzer steiler Riss, 5.9",
+     "von_z": 480,
+     "bis_z": 530,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106072248/the-squamish-buttress"
+    },
+    {
+     "name": "Nordverschneidung, die Schlüsselseillänge, 5.10c",
+     "von_z": 530,
+     "bis_z": 590,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106072248/the-squamish-buttress",
+     "schluessel": true
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106072248/the-squamish-buttress",
+    "https://www.thecrag.com/de/klettern/canada/squamish/the-chief/route/17555797",
+    "https://www.summitjournal.com/blogs/scree/from-the-archive-northwest-passage-on-the-squamish-chief"
+   ],
+   "gesucht": [
+    "Squamish Buttress route 1959 first ascent Chief first summit route Mather Beckey Claunch",
+    "Seite geöffnet: https://www.mountainproject.com/route/106072248/the-squamish-buttress (Squamish Buttress)",
+    "Seite geöffnet: https://www.summitjournal.com/blogs/scree/from-the-archive-northwest-passage-on-the-squamish-chief (Northwest Passage)"
+   ],
+   "offen": "Mai 1959. Endet oben am Wandrand. Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_GRAND_WALL",
+   "name": "Grand Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Jim Baldwin, Ed Cooper",
+   "vor_1963": true,
+   "rang_bis_1962": 1,
+   "frei_bis_1962": false,
+   "grad_original": "5.6 A1 bei der Erstbegehung, heute 5.11a A0",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Grand Wall",
+     "lat": 49.68252,
+     "lon": -123.14771,
+     "z": 264,
+     "genau": "belegt"
+    },
+    {
+     "name": "Flake Ledge",
+     "lat": 49.6825,
+     "lon": -123.1475,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Split Pillar",
+     "lat": 49.68246,
+     "lon": -123.14725,
+     "z": 358,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Split Pillar",
+     "lat": 49.68244,
+     "lon": -123.1471,
+     "z": 390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Sword",
+     "lat": 49.6824,
+     "lon": -123.1469,
+     "z": 430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Flats",
+     "lat": 49.68232,
+     "lon": -123.1467,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellygood Ledge",
+     "lat": 49.68225,
+     "lon": -123.14645,
+     "z": 535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg rechts vom Band",
+     "lat": 49.6818,
+     "lon": -123.1461,
+     "z": 545,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten mit Bohrhaken",
+     "von_z": 264,
+     "bis_z": 300,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief"
+    },
+    {
+     "name": "Quergang unter der Wand",
+     "von_z": 300,
+     "bis_z": 358,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief"
+    },
+    {
+     "name": "Split Pillar, Riss 5.10b",
+     "von_z": 358,
+     "bis_z": 390,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief"
+    },
+    {
+     "name": "The Sword, 5.11a",
+     "von_z": 390,
+     "bis_z": 430,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief",
+     "schluessel": true
+    },
+    {
+     "name": "Perry’s Layback und The Flats",
+     "von_z": 430,
+     "bis_z": 480,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief"
+    },
+    {
+     "name": "Sail Flake",
+     "von_z": 480,
+     "bis_z": 535,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief"
+    },
+    {
+     "name": "Bellygood Ledge nach rechts",
+     "von_z": 535,
+     "bis_z": 545,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196206100/The-Squamish-Chief",
+    "https://www.mountainproject.com/route/105806397/the-grand-wall",
+    "https://en.wikipedia.org/wiki/Stawamus_Chief"
+   ],
+   "gesucht": [
+    "Stawamus Chief Grand Wall route description Split Pillar Sword pitch 1961 Baldwin Cooper",
+    "Seite geöffnet: https://www.mountainproject.com/route/105806397/the-grand-wall (Grand Wall)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Stawamus_Chief (Übersicht, Grand Wall)"
+   ],
+   "offen": "16. Mai bis 18. Juni 1961. Verlässt die Wand rund 60 m unter dem Rand. Feldwert ist der freie Grad. Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_ANGELS_CREST",
+   "name": "Angel’s Crest",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Les McDonald, Hank Mather, Fred Beckey",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "5.10b frei (Erstbegehung mit Haken)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zustieg Angel’s Crest",
+     "lat": 49.6896,
+     "lon": -123.1366,
+     "z": 150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Grat",
+     "lat": 49.68903,
+     "lon": -123.13631,
+     "z": 185,
+     "genau": "belegt"
+    },
+    {
+     "name": "Angel’s Crack",
+     "lat": 49.6884,
+     "lon": -123.1367,
+     "z": 280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Acrophobes",
+     "lat": 49.6876,
+     "lon": -123.137,
+     "z": 420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Oberteil",
+     "lat": 49.687,
+     "lon": -123.1372,
+     "z": 470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Whaleback Arete",
+     "lat": 49.6864,
+     "lon": -123.1372,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante am Nordgrat",
+     "lat": 49.686,
+     "lon": -123.137,
+     "z": 645,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dritter Gipfel",
+     "lat": 49.68583,
+     "lon": -123.13517,
+     "z": 702,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch die North Gully",
+     "von_z": 150,
+     "bis_z": 185,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest"
+    },
+    {
+     "name": "Angel’s Crack, 5.10a",
+     "von_z": 185,
+     "bis_z": 280,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest"
+    },
+    {
+     "name": "Kante mit Platten und Verschneidungen, 5.10",
+     "von_z": 280,
+     "bis_z": 420,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest",
+     "schluessel": true
+    },
+    {
+     "name": "Acrophobes, Abseilstelle und Querung in die Scharte",
+     "von_z": 420,
+     "bis_z": 470,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest"
+    },
+    {
+     "name": "Whaleback Arete, 5.10",
+     "von_z": 470,
+     "bis_z": 560,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest"
+    },
+    {
+     "name": "Steiler Riss und Kamin zum Rand, 5.10a",
+     "von_z": 560,
+     "bis_z": 645,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest"
+    },
+    {
+     "name": "Weg zum Dritten Gipfel",
+     "von_z": 645,
+     "bis_z": 702,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105847203/angels-crest"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105847203/angels-crest",
+    "https://gripped.com/?p=17679",
+    "https://summitpost.org/angel-s-crest/346858"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://mountainproject.com/route/105847203/angels-crest (Angel's Crest)",
+    "Angel's Crest Squamish first ascent 1962 McDonald Mather Beckey route Sheriff's Badge edge",
+    "Seite geöffnet: https://mountainproject.com/area/105805895/stawamus-chief?print=1 (Lage der Wände)"
+   ],
+   "offen": "Juni 1962. Punkte geschätzt. runter bei der Abseilstelle an den Acrophobes",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_NORTHWEST_PASSAGE",
+   "name": "Northwest Passage (Direct West Face)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Fred Beckey, Hank Mather, Leif Patterson, Alex Bertulis",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Grade VI, technisch",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß nördlich der Grand Wall",
+     "lat": 49.6836,
+     "lon": -123.1469,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Risssystem",
+     "lat": 49.6834,
+     "lon": -123.1465,
+     "z": 360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängendes Band",
+     "lat": 49.6833,
+     "lon": -123.1461,
+     "z": 440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopfwand auf halber Höhe",
+     "lat": 49.6832,
+     "lon": -123.1457,
+     "z": 510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letzter Biwakabsatz",
+     "lat": 49.68325,
+     "lon": -123.1454,
+     "z": 545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe nach links unter dem Rand",
+     "lat": 49.68355,
+     "lon": -123.1452,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platten am Wandrand",
+     "lat": 49.6837,
+     "lon": -123.1448,
+     "z": 590,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Risse in der hohlen Wand, technisch",
+     "von_z": 300,
+     "bis_z": 360,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196615500"
+    },
+    {
+     "name": "Hakenquergang und Blindwand mit 16 Bohrhaken",
+     "von_z": 360,
+     "bis_z": 440,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196615500"
+    },
+    {
+     "name": "Großes überhängendes Band",
+     "von_z": 440,
+     "bis_z": 510,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196615500",
+     "schluessel": true
+    },
+    {
+     "name": "Glatte obere Wände",
+     "von_z": 510,
+     "bis_z": 545,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196615500"
+    },
+    {
+     "name": "Ausgesetzte Rampe nach links",
+     "von_z": 545,
+     "bis_z": 560,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196615500"
+    },
+    {
+     "name": "Letzte feine Risse zum Rand",
+     "von_z": 560,
+     "bis_z": 590,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196615500"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196615500",
+    "https://www.summitjournal.com/blogs/scree/from-the-archive-northwest-passage-on-the-squamish-chief",
+    "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/"
+   ],
+   "gesucht": [
+    "Northwest Passage Squamish Chief 1965 first ascent line description north wall Summit Journal archive",
+    "Seite geöffnet: https://www.summitjournal.com/blogs/scree/from-the-archive-northwest-passage-on-the-squamish-chief (Northwest Passage)",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12196615500 (Direct West Face, Northwest Passage)"
+   ],
+   "offen": "9. bis 11. Mai 1965. Freier Grad unbekannt, Feldwert für technisches Klettern. Verlauf geschätzt, belegt sind Wandseite und Abstand zur Grand Wall. Endet am Wandrand",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_UNIVERSITY_WALL",
+   "name": "University Wall",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Tim Auger, Glenn Woodsworth, Hamish Mutch, Dan Tate",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12 frei, Erstbegehung technisch",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Buschrampe links der Grand Wall",
+     "lat": 49.6833,
+     "lon": -123.1472,
+     "z": 280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg University Wall",
+     "lat": 49.6832,
+     "lon": -123.14669,
+     "z": 323,
+     "genau": "belegt"
+    },
+    {
+     "name": "Erste Verschneidungen",
+     "lat": 49.68318,
+     "lon": -123.1464,
+     "z": 365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Baum als Stand",
+     "lat": 49.68315,
+     "lon": -123.1462,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dance Platform",
+     "lat": 49.6831,
+     "lon": -123.1458,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Roman Chimneys",
+     "lat": 49.68305,
+     "lon": -123.1453,
+     "z": 555,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg oben",
+     "lat": 49.683,
+     "lon": -123.1448,
+     "z": 585,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fixseile die Rampe hinauf",
+     "von_z": 280,
+     "bis_z": 323,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/"
+    },
+    {
+     "name": "Nasse Verschneidung und Schlitz, 5.12",
+     "von_z": 323,
+     "bis_z": 365,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/"
+    },
+    {
+     "name": "Überhängende Verschneidungen",
+     "von_z": 365,
+     "bis_z": 400,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/"
+    },
+    {
+     "name": "Verschneidungen und Kopfwand, 5.11",
+     "von_z": 400,
+     "bis_z": 500,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/",
+     "schluessel": true
+    },
+    {
+     "name": "Roman Chimneys mit Klemmblock",
+     "von_z": 500,
+     "bis_z": 555,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/"
+    },
+    {
+     "name": "Letzte Verschneidung zum Rand",
+     "von_z": 555,
+     "bis_z": 585,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://gripped.com/profiles/the-story-of-university-wall-in-squamish/",
+    "https://www.mountainproject.com/route/106509963/university-wall",
+    "https://www.pressreader.com/canada/gripped/20201001/282269552823888"
+   ],
+   "gesucht": [
+    "Squamish Chief big wall routes University Wall, Uncle Ben's, The Sheriff's Badge first ascent line description",
+    "Seite geöffnet: https://mountainproject.com/route/106509963/university-wall (University Wall)",
+    "Seite geöffnet: https://gripped.com/profiles/the-story-of-university-wall-in-squamish/ (University Wall)"
+   ],
+   "offen": "Mai 1966. Punkte geschätzt. Endet am Wandrand",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_TANTALUS_WALL",
+   "name": "Tantalus Wall",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11c C0 (heutiger Stand)",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tantalus Wall",
+     "lat": 49.67942,
+     "lon": -123.15106,
+     "z": 201,
+     "genau": "belegt"
+    },
+    {
+     "name": "Yosemite Crack",
+     "lat": 49.67955,
+     "lon": -123.1507,
+     "z": 230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Offwidth Risse",
+     "lat": 49.6797,
+     "lon": -123.1503,
+     "z": 270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Headwall",
+     "lat": 49.6799,
+     "lon": -123.1498,
+     "z": 320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Headwall Risse",
+     "lat": 49.6801,
+     "lon": -123.1493,
+     "z": 365,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Linker Riss, 5.11c",
+     "von_z": 201,
+     "bis_z": 230,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105880812/tantalus-wall"
+    },
+    {
+     "name": "Breite Risse, 5.10a",
+     "von_z": 230,
+     "bis_z": 270,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105880812/tantalus-wall"
+    },
+    {
+     "name": "Risssystem mit Bohrhaken Leiter",
+     "von_z": 270,
+     "bis_z": 320,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105880812/tantalus-wall",
+     "schluessel": true
+    },
+    {
+     "name": "Headwall Risse, 5.11",
+     "von_z": 320,
+     "bis_z": 365,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105880812/tantalus-wall"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105880812/tantalus-wall",
+    "https://www.Wikipedia.com/wiki/Stawamus_Chief"
+   ],
+   "gesucht": [
+    "Stawamus Chief Tantalus Wall route 1966 Zodiac Wall 1967 first ascent description dihedrals",
+    "Squamish \"Tantalus Wall\" first ascent 1966 aid route Chief",
+    "Seite geöffnet: https://mountainproject.com/route/105880812/tantalus-wall (Tantalus Wall)"
+   ],
+   "offen": "Jahr aus der Spielliste, der Bericht dazu ließ sich nicht öffnen. Erstbegeher unbekannt, Croft und Thomson 1982 gelten als erste freie Seilschaft laut Seite. Verlauf geschätzt, endet oben an der Wand",
+   "jahr_genau": "wahrscheinlich",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_ZODIAC_WALL",
+   "name": "Zodiac Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "erstbegeher": "Leif Patterson, Eric Bjornstad, Alex Bertulis, Fred Beckey",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NCCS VI, F8, A4",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Zodiac Wall",
+     "lat": 49.6879,
+     "lon": -123.1366,
+     "z": 330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vierte Seillänge",
+     "lat": 49.68765,
+     "lon": -123.13645,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Astro Ledge",
+     "lat": 49.6873,
+     "lon": -123.1363,
+     "z": 480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große V Verschneidung",
+     "lat": 49.68695,
+     "lon": -123.1362,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Krone aus Überhängen",
+     "lat": 49.6867,
+     "lon": -123.1361,
+     "z": 620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante am Zodiac Wall",
+     "lat": 49.68645,
+     "lon": -123.1358,
+     "z": 660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Dritter Gipfel",
+     "lat": 49.68583,
+     "lon": -123.13517,
+     "z": 702,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Risse, technisch",
+     "von_z": 330,
+     "bis_z": 400,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818002"
+    },
+    {
+     "name": "Glatte Wand mit Bohrhaken",
+     "von_z": 400,
+     "bis_z": 480,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818002"
+    },
+    {
+     "name": "Große V Verschneidung",
+     "von_z": 480,
+     "bis_z": 560,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818002"
+    },
+    {
+     "name": "Überhängende Blöcke oben",
+     "von_z": 560,
+     "bis_z": 620,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 105,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818002",
+     "schluessel": true
+    },
+    {
+     "name": "Quergang auf einem Holzpfahl und letzte Stufe",
+     "von_z": 620,
+     "bis_z": 660,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818002"
+    },
+    {
+     "name": "Weg zum Dritten Gipfel",
+     "von_z": 660,
+     "bis_z": 702,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818002"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196818002",
+    "https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_180b.pdf"
+   ],
+   "gesucht": [
+    "Stawamus Chief Tantalus Wall route 1966 Zodiac Wall 1967 first ascent description dihedrals",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12196818002/North-America-Canada-Canadian-Coast-Ranges-Squamish-Chief-Zodiac-Wall (Zodiac Wall)",
+    "Seite geöffnet: https://aac-publications.s3.amazonaws.com/documents/aaj/1968/PDF/AAJ_1968_16_1_180b.pdf (Zodiac Wall)"
+   ],
+   "offen": "7. bis 10. Juni, Jahr aus dem Erscheinen 1968 geschlossen. Feldwert für A4. Punkte geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_UNFINISHED_SYMPHONY",
+   "name": "Unfinished Symphony",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1967,
+   "erstbegeher": "Fred Beckey, Jim Sinclair",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NCCS IV, F8, A4, heute frei 5.11b",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Apron",
+     "lat": 49.68698,
+     "lon": -123.14705,
+     "z": 104,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg unter der Verschneidung",
+     "lat": 49.68753,
+     "lon": -123.14656,
+     "z": 105,
+     "genau": "belegt"
+    },
+    {
+     "name": "Dach in der Verschneidung",
+     "lat": 49.687,
+     "lon": -123.1464,
+     "z": 150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Verschneidung",
+     "lat": 49.6865,
+     "lon": -123.14625,
+     "z": 210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenstand",
+     "lat": 49.6862,
+     "lon": -123.14615,
+     "z": 240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Broadway Ledge",
+     "lat": 49.68592,
+     "lon": -123.14608,
+     "z": 270,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg am Wandfuß",
+     "von_z": 104,
+     "bis_z": 105,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818100"
+    },
+    {
+     "name": "Verschneidung bis unter das große Dach",
+     "von_z": 105,
+     "bis_z": 150,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818100"
+    },
+    {
+     "name": "Verschneidung, 5.10",
+     "von_z": 150,
+     "bis_z": 210,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818100"
+    },
+    {
+     "name": "Platte mit Bohrhaken, 5.11b",
+     "von_z": 210,
+     "bis_z": 240,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 62,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818100",
+     "schluessel": true
+    },
+    {
+     "name": "Querung zum Broadway Ledge, 5.7",
+     "von_z": 240,
+     "bis_z": 270,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196818100"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196818100",
+    "https://www.mountainproject.com/route/106123259/unfinished-symphony"
+   ],
+   "gesucht": [
+    "\"Unfinished Symphony\" Squamish Chief 1967 first ascent route apron",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-canadian-coast-ranges-squamish-chief-unfinished-symphony-route/ (Unfinished Symphony)",
+    "Seite geöffnet: https://www.mountainproject.com/route/106123259/unfinished-symphony?print=1 (Unfinished Symphony)"
+   ],
+   "offen": "4. November. Die ersten drei Seillängen schon 1962 von Jim Baldwin und Hamish Mutch. Endet am Broadway Ledge. Punkte geschätzt",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_BLACK_DYKE",
+   "name": "Black Dyke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Al Givler, Mead Hargis",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "NCCS VI, F8, A4",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der schwarzen Basaltader",
+     "lat": 49.6816,
+     "lon": -123.1488,
+     "z": 268,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Seillänge",
+     "lat": 49.68165,
+     "lon": -123.1483,
+     "z": 340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängematten Biwak",
+     "lat": 49.6817,
+     "lon": -123.1477,
+     "z": 465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bellygood Ledge",
+     "lat": 49.68175,
+     "lon": -123.1468,
+     "z": 535,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Platten an der Ader",
+     "lat": 49.6818,
+     "lon": -123.1461,
+     "z": 560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante über der schwarzen Ader",
+     "lat": 49.68185,
+     "lon": -123.1454,
+     "z": 590,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil der Ader, A4",
+     "von_z": 268,
+     "bis_z": 340,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197139302"
+    },
+    {
+     "name": "Steilster Teil der Ader, A4",
+     "von_z": 340,
+     "bis_z": 465,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197139302",
+     "schluessel": true
+    },
+    {
+     "name": "Ader bis zum Band",
+     "von_z": 465,
+     "bis_z": 535,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197139302"
+    },
+    {
+     "name": "Obere Ader, 5.10",
+     "von_z": 535,
+     "bis_z": 560,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197139302"
+    },
+    {
+     "name": "Letzte Seillängen zum Rand",
+     "von_z": 560,
+     "bis_z": 590,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197139302"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197139302",
+    "https://gripped.com/?p=41344"
+   ],
+   "gesucht": [
+    "Squamish Chief Black Dyke route 1970 first ascent and Freeway route 1979 first ascent description",
+    "Seite geöffnet: https://publications.americanalpineclub.org/articles/12197139302/North-America-Canada-Coast-Range-Squamish-Chief-Black-Dike (Black Dyke)",
+    "Seite geöffnet: https://gripped.com/?p=41344 (Black Dyke)"
+   ],
+   "offen": "An drei Wochenenden im Februar. Feldwert für A4. Verlauf geschätzt, belegt ist die schwarze Ader südlich der Grand Wall. Felssturz hat später Seillängen weggerissen. Endet am Wandrand",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_STAWAMUS_CHIEF_FREEWAY",
+   "name": "Freeway",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Tom Gibson, Rob Rohn",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11c, 11 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg unter den Dihedrals",
+     "lat": 49.68023,
+     "lon": -123.15003,
+     "z": 231,
+     "genau": "belegt"
+    },
+    {
+     "name": "Daylight Crack",
+     "lat": 49.68035,
+     "lon": -123.1497,
+     "z": 290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Truck Stop unter dem großen Dach",
+     "lat": 49.68045,
+     "lon": -123.1493,
+     "z": 380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Belay unter dem zweiten Dach",
+     "lat": 49.6806,
+     "lon": -123.1488,
+     "z": 450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Offwidth Verschneidung",
+     "lat": 49.6807,
+     "lon": -123.1483,
+     "z": 500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante am oberen Ende",
+     "lat": 49.6808,
+     "lon": -123.1476,
+     "z": 555,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte und steile Verschneidung, 5.11b",
+     "von_z": 231,
+     "bis_z": 290,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105805906/freeway?print=1"
+    },
+    {
+     "name": "Lange Verschneidungen, 5.11c",
+     "von_z": 290,
+     "bis_z": 380,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105805906/freeway?print=1"
+    },
+    {
+     "name": "Durch das Dach, 5.11c",
+     "von_z": 380,
+     "bis_z": 450,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105805906/freeway?print=1",
+     "schluessel": true
+    },
+    {
+     "name": "Dünne Risse und Verschneidung, 5.11a",
+     "von_z": 450,
+     "bis_z": 500,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105805906/freeway?print=1"
+    },
+    {
+     "name": "Offwidth und steile Kante, 5.10",
+     "von_z": 500,
+     "bis_z": 555,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105805906/freeway?print=1"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/105805906/freeway?print=1",
+    "https://summitpost.org/freeway-5-11d-10-pitches/549116",
+    "https://www.redrocksguidebook.com/forum/viewtopic.php?p=17"
+   ],
+   "gesucht": [
+    "Squamish Chief Black Dyke route 1970 first ascent and Freeway route 1979 first ascent description",
+    "Seite geöffnet: https://www.mountainproject.com/route/105805906/freeway?print=1 (Freeway)",
+    "Seite geöffnet: https://summitpost.org/freeway-5-11d-10-pitches/549116 (Freeway)"
+   ],
+   "offen": "Punkte geschätzt. Endet oben an der Wand",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STAWAMUS_CHIEF_SHERIFFS_BADGE",
+   "name": "Sheriff’s Badge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "erstbegeher": "Paul Prio, Greg Shannan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "A4",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Steig zum Wandfuß",
+     "lat": 49.6893,
+     "lon": -123.1382,
+     "z": 180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Sheriff’s Badge",
+     "lat": 49.68845,
+     "lon": -123.1381,
+     "z": 215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere helle Wand",
+     "lat": 49.688,
+     "lon": -123.138,
+     "z": 300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem großen Dach",
+     "lat": 49.68765,
+     "lon": -123.1379,
+     "z": 400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Dach",
+     "lat": 49.68745,
+     "lon": -123.13785,
+     "z": 460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sasquatch Ledge",
+     "lat": 49.6871,
+     "lon": -123.1377,
+     "z": 520,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch den Wald",
+     "von_z": 180,
+     "bis_z": 215,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=31732"
+    },
+    {
+     "name": "Brüchiger weißer Fels, A4",
+     "von_z": 215,
+     "bis_z": 300,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=31732"
+    },
+    {
+     "name": "Steile Wand bis unters Dach",
+     "von_z": 300,
+     "bis_z": 400,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=31732"
+    },
+    {
+     "name": "Das große Dach",
+     "von_z": 400,
+     "bis_z": 460,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 120,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=31732",
+     "schluessel": true
+    },
+    {
+     "name": "Ausstieg links zum Band",
+     "von_z": 460,
+     "bis_z": 520,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/?p=31732"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gripped.com/?p=31732",
+    "https://squamishchief.com/local-arts/navigating-the-brittle-and-spooky-rock-3344211"
+   ],
+   "gesucht": [
+    "Squamish Chief big wall routes University Wall, Uncle Ben's, The Sheriff's Badge first ascent line description",
+    "Squamish Sheriff's Badge aid route 1976 first ascent line roof description",
+    "Seite geöffnet: https://squamishchief.com/local-arts/navigating-the-brittle-and-spooky-rock-3344211 (Sheriff's Badge)"
+   ],
+   "offen": "Feldwert für A4. Verlauf geschätzt, belegt sind Dach und Ausstieg auf Sasquatch Ledge. Endet am Band",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_STAWAMUS_CHIEF_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Wanderweg auf der Rückseite)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz am Wandfuß",
+     "lat": 49.67723,
+     "lon": -123.14756,
+     "z": 291,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig zum Dritten Gipfel",
+     "lat": 49.68103,
+     "lon": -123.14175,
+     "z": 431,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldhang",
+     "lat": 49.68316,
+     "lon": -123.14018,
+     "z": 572,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel beim Zweiten Gipfel",
+     "lat": 49.6854,
+     "lon": -123.13828,
+     "z": 631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat zum Dritten Gipfel",
+     "lat": 49.68604,
+     "lon": -123.13645,
+     "z": 660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Dritter Gipfel",
+     "lat": 49.68583,
+     "lon": -123.13517,
+     "z": 702,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg durch den Wald",
+     "von_z": 291,
+     "bis_z": 431,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Steiler Weg mit Stufen",
+     "von_z": 431,
+     "bis_z": 572,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 572,
+     "bis_z": 631,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Blockiger Rücken",
+     "von_z": 631,
+     "bis_z": 660,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Letzte Felsplatten",
+     "von_z": 660,
+     "bis_z": 702,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://bcparks.ca/explore/parkpgs/stawamus/",
+    "https://exploresquamish.com/trails-routes/stawamus-chief"
+   ],
+   "gesucht": [
+    "Stawamus Chief hiking trail Third Peak backside trail route description BC Parks"
+   ],
+   "offen": "Verlauf aus OpenStreetMap"
+  },
+  {
+   "id": "MM_NEU_STAWAMUS_CHIEF_ABSTIEG",
+   "name": "Üblicher Abstieg (Wanderweg auf der Rückseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Zeltplatz am Wandfuß",
+     "lat": 49.67723,
+     "lon": -123.14756,
+     "z": 291,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig zum Dritten Gipfel",
+     "lat": 49.68103,
+     "lon": -123.14175,
+     "z": 431,
+     "genau": "belegt"
+    },
+    {
+     "name": "Waldhang",
+     "lat": 49.68316,
+     "lon": -123.14018,
+     "z": 572,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel beim Zweiten Gipfel",
+     "lat": 49.6854,
+     "lon": -123.13828,
+     "z": 631,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat zum Dritten Gipfel",
+     "lat": 49.68604,
+     "lon": -123.13645,
+     "z": 660,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gipfel Dritter Gipfel",
+     "lat": 49.68583,
+     "lon": -123.13517,
+     "z": 702,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg durch den Wald",
+     "von_z": 291,
+     "bis_z": 431,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Steiler Weg mit Stufen",
+     "von_z": 431,
+     "bis_z": 572,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Steiler Weg",
+     "von_z": 572,
+     "bis_z": 631,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Blockiger Rücken",
+     "von_z": 631,
+     "bis_z": 660,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    },
+    {
+     "name": "Letzte Felsplatten",
+     "von_z": 660,
+     "bis_z": 702,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bcparks.ca/explore/parkpgs/stawamus/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://bcparks.ca/explore/parkpgs/stawamus/",
+    "https://exploresquamish.com/trails-routes/stawamus-chief"
+   ],
+   "gesucht": [],
+   "offen": "Zurück über denselben Wanderweg",
+   "gleich_wie": "MM_NEU_STAWAMUS_CHIEF_LEICHTESTER_WEG"
+  }
+ ]
+}
