@@ -12,18 +12,27 @@
  "grenzen": null,
  "epsg": 32648,
  "hoehen": [
-  "nasa_hma",
   "copernicus"
  ],
  "rgi": 15,
  "halbkugel": "N",
- "baumgrenze": 3700,
- "schneegrenze": 5100,
+ "baumgrenze": 4000,
+ "schneegrenze": 5200,
  "hauptwind_grad": 272,
  "gestein": {
-  "standard": "Gneis",
-  "fest": 1,
-  "flaechen": []
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": [
+   {
+    "gestein": "Schiefer",
+    "fest": 2,
+    "umkreis": [
+     31.068,
+     102.908,
+     2600
+    ]
+   }
+  ]
  },
  "gipfel": [
   {
@@ -36,19 +45,21 @@
   },
   {
    "name": "Seerdengpu",
-   "lat": 31.20972,
-   "lon": 102.79528,
+   "lat": 31.209953,
+   "lon": 102.795307,
    "z": 5592,
    "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SEERDENGPU",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 30 m neben der Kartenliste"
   },
   {
    "name": "Pomiu",
-   "lat": 31.11355,
-   "lon": 102.8438,
+   "lat": 31.113536,
+   "lon": 102.843563,
    "z": 5413,
    "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_POMIU",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
   },
   {
    "name": "Siguniang Shan - San Feng",
@@ -68,11 +79,12 @@
   },
   {
    "name": "Siguniang Shan - Da Feng",
-   "lat": 31.05556,
-   "lon": 102.90583,
+   "lat": 31.055751,
+   "lon": 102.905848,
    "z": 5025,
    "id": "OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_SIGUNIANG_SHAN_DA_FENG",
-   "suche_m": 150
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 20 m neben der Kartenliste"
   }
  ],
  "waende": [],
@@ -81,13 +93,524 @@
  "hinweise_hoehen": [
   "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
  ],
- "zu_pruefen": [
-  "gestein",
-  "baumgrenze",
-  "schneegrenze"
+ "gras_bis": 4700,
+ "wegpunkte_berichtigt": {
+  "Basislager Da Feng": [
+   31.043,
+   102.9085,
+   4380
+  ],
+  "Sattel unter dem Da Feng": [
+   31.0547,
+   102.9017,
+   4839
+  ],
+  "Basislager Er Feng": [
+   31.0487,
+   102.9205,
+   4288
+  ],
+  "Er Feng Sattel": [
+   31.0664,
+   102.9072,
+   5042
+  ],
+  "Gipfel Er Feng": [
+   31.068784,
+   102.908497,
+   5276
+  ],
+  "Er Feng, höchster Punkt": [
+   31.068784,
+   102.908497,
+   5276
+  ],
+  "Basislager San Feng": [
+   31.0608,
+   102.8943,
+   4458
+  ],
+  "San Feng Sattel": [
+   31.0757,
+   102.9066,
+   5005
+  ],
+  "Gipfel San Feng": [
+   31.080756,
+   102.906977,
+   5355
+  ],
+  "U Scharte am Fuß der Rinne": [
+   31.06,
+   102.9056,
+   4839
+  ],
+  "Siguniang Shan, Yaomei Feng (幺妹峰)|Basislager unter der Südwand": [
+   31.0944,
+   102.8985,
+   4800
+  ],
+  "Basislager im Changping-Tal": [
+   31.0875,
+   102.8718,
+   3546
+  ],
+  "Basislager auf den Wiesen unter der Nordwestwand": [
+   31.1129,
+   102.8769,
+   4000
+  ],
+  "Basislager Nordseite 2024": [
+   31.1139,
+   102.8845,
+   4400
+  ],
+  "Basislager der Amerikaner 1981": [
+   31.1097,
+   102.8683,
+   3660
+  ],
+  "Hochlager der Amerikaner 1981": [
+   31.1146,
+   102.888,
+   4570
+  ],
+  "Basislager Chen Hui unter der Nordwand": [
+   31.1144,
+   102.889,
+   4608
+  ],
+  "Fuß der rechten Südwand": [
+   31.098404,
+   102.905017,
+   5150
+  ],
+  "Ausgeprägte Schulter über der rechten Südwand": [
+   31.104578,
+   102.907502,
+   5700
+  ],
+  "Lager 1 am Pfeiler 1992": [
+   31.096,
+   102.8988,
+   4900
+  ],
+  "Lager 2 am Pfeiler 1992": [
+   31.0999,
+   102.8996,
+   5200
+  ],
+  "Lager 3 am Pfeiler 1992": [
+   31.1016,
+   102.8999,
+   5500
+  ],
+  "Ausstieg auf den Südwestgrat 1992": [
+   31.1044,
+   102.9004,
+   6013
+  ],
+  "Biwak am Fuß der Südwand, Fowler": [
+   31.0975,
+   102.9035,
+   5053
+  ],
+  "Schulter im Ostgrat": [
+   31.105095,
+   102.906023,
+   5900
+  ],
+  "Fuß der Granitwand": [
+   31.0903,
+   102.8888,
+   4330
+  ],
+  "Biwak unter der Gratkante": [
+   31.095912,
+   102.890502,
+   4790
+  ],
+  "Gratbeginn über der Wand": [
+   31.097651,
+   102.892036,
+   4940
+  ],
+  "Sechstes Biwak am Grat": [
+   31.099858,
+   102.894608,
+   5250
+  ],
+  "Grathöhe über den Eisabbrüchen": [
+   31.1045,
+   102.9002,
+   6018
+  ],
+  "Fuß der Nordwestwand": [
+   31.111903,
+   102.892035,
+   4750
+  ],
+  "Erstes Biwak am Felspfeiler unter der Rinne": [
+   31.110289,
+   102.898152,
+   5200
+  ],
+  "Umgehung der Eisabbrüche": [
+   31.1076,
+   102.901,
+   6027
+  ],
+  "Fuß des Nordwestpfeilers": [
+   31.110272,
+   102.897104,
+   5100
+  ],
+  "Querung in die Rinne nach 14 Seillängen": [
+   31.108598,
+   102.899552,
+   5600
+  ],
+  "Beginn der Eisfelder": [
+   31.108316,
+   102.898824,
+   5450
+  ],
+  "Biwakleiste unter dem Gipfeleisbruch": [
+   31.1072,
+   102.9012,
+   6127
+  ],
+  "Biwak im verschneiten Felssporn, Free Spirits": [
+   31.10304,
+   102.901666,
+   5700
+  ],
+  "Felsstufe in der oberen Südwand": [
+   31.104297,
+   102.901324,
+   5950
+  ],
+  "Mittlere Rinne bei 5500 m": [
+   31.102053,
+   102.902002,
+   5500
+  ],
+  "Hängegletscher unter dem Südwestgrat": [
+   31.1044,
+   102.9004,
+   6013
+  ],
+  "Ausstieg auf den Südwestgrat": [
+   31.1041,
+   102.9008,
+   5953
+  ],
+  "Drittes Lager am Grat": [
+   31.1046,
+   102.901,
+   6026
+  ],
+  "Einstieg in den Fels, Wu": [
+   31.113966,
+   102.891361,
+   4700
+  ],
+  "Fuß der Felswand über dem Schutt": [
+   31.111954,
+   102.895179,
+   5100
+  ],
+  "Scharte im Nordgrat": [
+   31.11,
+   102.9027,
+   5820
+  ],
+  "Biwak unter der Wechte, Wu": [
+   31.1078,
+   102.902,
+   6020
+  ],
+  "Höchster Punkt am Pfeiler": [
+   31.109495,
+   102.899217,
+   5400
+  ],
+  "Französisches Wandlager": [
+   31.09822,
+   102.899256,
+   5000
+  ],
+  "Gratkante des Südwestgrats": [
+   31.1044,
+   102.9002,
+   6009
+  ],
+  "Erstes Biwak Chen Hui": [
+   31.111087,
+   102.897295,
+   5200
+  ],
+  "Zweites Biwak Chen Hui": [
+   31.109403,
+   102.899115,
+   5384
+  ],
+  "Untere Hauptrinne der Ostwand": [
+   31.102744,
+   102.911212,
+   5250
+  ],
+  "Lager 2 am linken Wandrand": [
+   31.107567,
+   102.84265,
+   4724
+  ],
+  "Höhle mit den Quarzkristallen": [
+   31.109109,
+   102.843139,
+   4850
+  ],
+  "Fuß des Wächterturms": [
+   31.1124,
+   102.8436,
+   5309
+  ],
+  "Oberer Südsüdwestgrat": [
+   31.1119,
+   102.843,
+   5218
+  ],
+  "Übergang zum Westrand der Südwand": [
+   31.1121,
+   102.8431,
+   5246
+  ],
+  "Schmale Stelle mit Scharte im Grat": [
+   31.1109,
+   102.8425,
+   5050
+  ],
+  "Wasserrinne am Einstieg": [
+   31.105129,
+   102.842495,
+   4500
+  ],
+  "Mitte der Ostwand": [
+   31.11405,
+   102.847326,
+   4850
+  ],
+  "Tal unter dem Nordostgrat": [
+   31.1278,
+   102.8584,
+   3990
+  ],
+  "Wandfuß mit den verschneiten Platten": [
+   31.111222,
+   102.850849,
+   4550
+  ],
+  "Ende des Westwand Nebengrats": [
+   31.111397,
+   102.839733,
+   4750
+  ],
+  "Lager 1 unter der Südwestwand": [
+   31.10676,
+   102.837531,
+   4442
+  ],
+  "Basislager südwestlich des Bergs": [
+   31.104451,
+   102.834334,
+   4100
+  ],
+  "Abstiegspunkt am Grat": [
+   31.11143,
+   102.847071,
+   4900
+  ],
+  "Geröllrinne vier Seillängen unter dem Gipfel": [
+   31.1128,
+   102.8448,
+   5248
+  ],
+  "Pomiu, Celestial Peak (婆缪峰)|Basislager unter der Südwand": [
+   31.105,
+   102.8437,
+   4467
+  ],
+  "Hochlager unter der Ostwand": [
+   31.208415,
+   102.800275,
+   4900
+  ],
+  "Ende der ersten Granitlängen": [
+   31.2099,
+   102.8,
+   5050
+  ],
+  "Kleiner Sattel am Ende der Rinne": [
+   31.2106,
+   102.7991,
+   5200
+  ],
+  "Hinter den Gendarmen": [
+   31.2104,
+   102.7979,
+   5300
+  ],
+  "Beginn des Gipfelgrats": [
+   31.2102,
+   102.7962,
+   5500
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Basislager im Shuangqiao Tal": [
+   31.211648,
+   102.78731,
+   4500
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Wandfuß der Westwand": [
+   31.211227,
+   102.789297,
+   4700
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Beginn der Rinne nach 170 m": [
+   31.210957,
+   102.79057,
+   4850
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Lager 1 am Ende der Rinne": [
+   31.210612,
+   102.7922,
+   5100
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Lager 2": [
+   31.210504,
+   102.792709,
+   5250
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Höhepunkt vom 25. August": [
+   31.210385,
+   102.79327,
+   5390
+  ],
+  "MM_NEU_SEERDENGPU_WILD_CHILD|Oberes Wandende": [
+   31.210104,
+   102.794594,
+   5540
+  ],
+  "MM_NEU_SEERDENGPU_NORDNASE_VERSUCH|Lager im Shuangqiao Tal": [
+   31.215967,
+   102.792601,
+   4460
+  ],
+  "MM_NEU_SEERDENGPU_NORDNASE_VERSUCH|Fuß der Nordnase": [
+   31.214977,
+   102.793615,
+   4600
+  ],
+  "MM_NEU_SEERDENGPU_NORDNASE_VERSUCH|Umkehrbereich": [
+   31.212335,
+   102.794505,
+   5100
+  ]
+ },
+ "orte_korrektur": {
+  "Lager 2 von 1983 am linken Wandrand": {
+   "lat": 31.107567,
+   "lon": 102.84265,
+   "z": 4730
+  },
+  "Basislager im Changping-Tal 2008": {
+   "lat": 31.0875,
+   "lon": 102.8718,
+   "z": 3546
+  },
+  "Dreieckiges Schneefeld in der Südwand": {
+   "lat": 31.1037,
+   "lon": 102.9022,
+   "z": 5789
+  },
+  "Vorgeschobenes Lager unter der Ostwand": {
+   "lat": 31.207477,
+   "lon": 102.806107,
+   "z": 4721
+  },
+  "Hochlager unter der Ostwand": {
+   "lat": 31.208448,
+   "lon": 102.800141,
+   "z": 4919
+  },
+  "Basislager im Shuangqiao Tal": {
+   "lat": 31.211569,
+   "lon": 102.788259,
+   "z": 4599
+  },
+  "Wandlager 1 am Ende der Rinne": {
+   "lat": 31.210674,
+   "lon": 102.792163,
+   "z": 5083
+  },
+  "Wandlager 2": {
+   "lat": 31.210546,
+   "lon": 102.792721,
+   "z": 5238
+  }
+ },
+ "wegpunkte_grund": "Seerdengpu ist der Gipfel 野人峰 (5592 m) bei 31.2097, 102.7953 über den Köpfen von Shuangqiao- und Changping-Tal. Nordostgrat mit Lagern auf der Changping-Seite (Südosten), West- und Nordwand auf der Shuangqiao-Seite, gesetzt nach Gelände und dem Bericht im American Alpine Journal.",
+ "zwischenpunkte": [
+  {
+   "route": "MM_NEU_YAOMEI_FENG_OSTWAND_2026",
+   "von": "Basislager im Changping-Tal",
+   "nach": "Scharte Liuerconggou",
+   "punkte": [
+    [
+     "Zustieg auf dem Südwandweg",
+     31.0877,
+     102.883,
+     3998
+    ],
+    [
+     "Lagerplatz am Südwandweg",
+     31.0892,
+     102.8951,
+     4518
+    ],
+    [
+     "Becken unter der Südwand",
+     31.0944,
+     102.8985,
+     4814
+    ],
+    [
+     "Gletscherbecken unter der Scharte",
+     31.0984,
+     102.905,
+     5153
+    ]
+   ]
+  },
+  {
+   "route": "ROUTE_SIGUNIANG_SHAN_YAOMEI_FENG_SOUTHWEST_RIDGE",
+   "von": "Basislager im Changping-Tal",
+   "nach": "Fuß der Granitwand",
+   "punkte": [
+    [
+     "Zustieg auf dem Südwandweg",
+     31.0877,
+     102.883,
+     3998
+    ]
+   ]
+  }
  ],
- "hma_kacheln": [
-  527
- ],
- "luecke_glatt": []
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "grenze_dazu": [
+  [
+   31.083,
+   102.826
+  ]
+ ]
 }

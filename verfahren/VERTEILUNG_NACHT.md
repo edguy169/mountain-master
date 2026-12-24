@@ -346,7 +346,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 292.1 Namcha Barwa Himal, 113 km²
 - [ ] 272.1 Gangdise / Kailash Range, 113 km²
 - [ ] 135.1 Daxue Mountains, 723 km²
-- [ ] 136.1 Qionglai Mountains, 352 km²
+- [x] 136.1 Qionglai Mountains, 352 km²
 - [ ] 263.1 Meili Snow Mountains, 263 km², Gipfel weit weg: Cogar Lakpa 17,7 km
 - [ ] 238.1 Ganesh und Sringi, 668 km²
 - [ ] 261.1 Gurans Himal, Api, 113 km²

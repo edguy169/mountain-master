@@ -17,6 +17,7 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 | Karte | Höhen | Fläche | Felder | Routen, Verweise | MB | `pruefen.py`, `widerspruch.py` | Falsche Lagen, berichtigt |
 |---|---|---|---|---|---|---|---|
 | 297.1 Yulong Snow Mountains | Copernicus 30 m | 123 km² | 31.682 | 3, 2 | 4,8 | ja, ja | 8 Punkte gesetzt, größter Fehler 530 m (Lager), keiner auf der falschen Seite |
+| 136.1 Qionglai Mountains | Copernicus 30 m | 327 km² | 116.788 | 35, 12 | 14,9 | ja, ja | rund 85 Punkte gesetzt. Seerdengpu 9,5 km falsch, Basislager an Da, Er und San Feng 1,5 bis 3,5 km falsch, zwei davon auf der falschen Seite |
 
 ## Gipfellagen, vor dem Bau geprüft
 
@@ -41,6 +42,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 
 - 107.1: Lagen fertig, wartet auf die NASA-Höhen. 8 von rund 20 Punkten gesetzt (Lager 1 Meola lag 340 m daneben, Zustieg lief über einen Bergsporn). Fuß des Westsporns nur aus den Höhen abgelesen.
 - 297.1: Kalk, Baumgrenze 4.000, Schneegrenze 4.900. Grenze von Hand, sie quert den Kamm an zwei Scharten, weil die Kette weiterläuft. Die Ostwand ist in den 30-m-Höhen zu sanft, der Gipfel ist 153 m gehoben. Kleine Zacken von rund 100 m auf dem flachen Gletscher.
+- 136.1: Granit, am Da, Er und San Feng brüchiger Schiefer. Baumgrenze 4.000, Schneegrenze 5.200. Yaomei Feng und Pomiu sind rund 210 m gehoben und oben glatte Kegel. Am Seerdengpu sind die 1.500-m-Wände in den 30-m-Höhen viel zu flach, seine Himmelsrichtungen sind nach Gelände und dem Bericht der Erstbegeher gesetzt. Kleine Zacken an Nordnase, Wild Child und dem Pfeiler von 1992.
 
 ## Fehler im Programm, behoben
 
