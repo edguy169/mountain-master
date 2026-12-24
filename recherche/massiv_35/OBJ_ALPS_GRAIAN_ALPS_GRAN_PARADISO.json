@@ -1028,7 +1028,7 @@
    "grad_original": "D+",
    "grad_uiaa": 4,
    "wert_fels": 4,
-   "wert_eis": 4,
+   "wert_eis": 3,
    "mixed": true,
    "linie_art": "pfeiler",
    "vor_1963": true,
@@ -1048,31 +1048,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg Rippe",
-     "lat": 45.5225,
-     "lon": 7.2605,
-     "z": 3400,
+     "name": "Fuss des Westrückens",
+     "lat": 45.5222,
+     "lon": 7.2585,
+     "z": 3405,
      "genau": "belegt"
     },
     {
-     "name": "Beginn der Felsrippe",
-     "lat": 45.5215,
-     "lon": 7.2625,
-     "z": 3600,
+     "name": "Unterer Buckel",
+     "lat": 45.5225,
+     "lon": 7.261,
+     "z": 3550,
      "genau": "geschätzt"
     },
     {
-     "name": "Ende der Felsen",
+     "name": "Beginn der Felsrippe",
+     "lat": 45.5213,
+     "lon": 7.2628,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Buckel",
      "lat": 45.52,
      "lon": 7.265,
-     "z": 3900,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Nordostgrat",
-     "lat": 45.5195,
-     "lon": 7.267,
-     "z": 4020,
+     "z": 3970,
      "genau": "geschätzt"
     },
     {
@@ -1101,9 +1101,9 @@
      "quelle": "https://www.gulliver.it/?p=311975"
     },
     {
-     "name": "Abstieg und Querung auf den Laveciau zum Rippenfuss",
+     "name": "Auf den Laveciau bis unter den grossen Westrücken",
      "von_z": 3200,
-     "bis_z": 3400,
+     "bis_z": 3405,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
@@ -1114,12 +1114,12 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=311975"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Grosse Randkluft",
-     "von_z": 3400,
-     "bis_z": 3420,
+     "name": "Erste Randkluft",
+     "von_z": 3405,
+     "bis_z": 3425,
      "baustein": "Randkluft",
      "fels": 0,
      "eis": 3,
@@ -1130,29 +1130,44 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=311975"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "200 m Hang links der Rippe",
-     "von_z": 3420,
-     "bis_z": 3600,
-     "baustein": "Eiswand",
+     "name": "Schräg nach rechts über den unteren Buckel",
+     "von_z": 3425,
+     "bis_z": 3550,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 48,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=311975",
-     "laenge_m": 200
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Felsrippe mit Stellen III und einer IV",
-     "von_z": 3600,
-     "bis_z": 3900,
+     "name": "Zweite Randkluft und steiler Hang",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Felsrippe fast in Wandmitte, Stellen III und eine IV",
+     "von_z": 3650,
+     "bis_z": 3880,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
      "eis": 3,
@@ -1166,8 +1181,8 @@
      "quelle": "https://www.gulliver.it/?p=311975"
     },
     {
-     "name": "Schmaler steiler Schneegrat",
-     "von_z": 3900,
+     "name": "Scharfer Schneegrat zum oberen Buckel, heikelste Stelle",
+     "von_z": 3880,
      "bis_z": 3970,
      "baustein": "Firngrat",
      "fels": 0,
@@ -1179,26 +1194,26 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=311975"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Steilhang zum Nordostgrat",
+     "name": "Flacher werdend zum Nordostgrat",
      "von_z": 3970,
      "bis_z": 4020,
      "baustein": "Eiswand",
      "fels": 0,
-     "eis": 4,
-     "steil_grad": 58,
+     "eis": 3,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=311975"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Luftiger Grat nach rechts zum Gipfel",
+     "name": "Luftiger Grat zum Gipfel",
      "von_z": 4020,
      "bis_z": 4061,
      "baustein": "Firngrat",
@@ -1214,19 +1229,20 @@
      "quelle": "https://www.gulliver.it/?p=311975"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf",
     "https://www.gulliver.it/?p=311975",
     "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
     "https://www.summitpost.org/gran-paradiso-north-west-wall/160124",
     "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso parete nord-ovest via Crétier Bon Chabod 1930 costola relazione",
+    "Grand Paradis face nord-ouest voie Crétier Chabod Bon 1930 arête rocheuse récit mixte",
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884"
    ],
-   "offen": "11. Juni oder 11. Juli 1930, Quellen uneinig. Höhen zwischen Einstieg und Gipfel geschätzt."
+   "offen": "11. Juni oder 11. Juli 1930, Quellen uneinig. Höhen an der Rippe geschätzt."
   },
   {
    "id": "ROUTE_GRAN_PARADISO_NW_FACE_BERTOLONE_CAPPA_GIORDA_1958",
@@ -1447,31 +1463,45 @@
    "frei_bis_1962": true,
    "grad_original": "D (geschätzt)",
    "grad_uiaa": 4,
-   "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "pfeiler",
    "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Rifugio Chabod",
-     "lat": 45.535,
-     "lon": 7.23,
+     "lat": 45.5325,
+     "lon": 7.2335,
      "z": 2750,
      "genau": "geschätzt"
     },
     {
-     "name": "Randkluft Westsporn",
-     "lat": 45.534,
-     "lon": 7.2616,
+     "name": "Randkluft rechts",
+     "lat": 45.5215,
+     "lon": 7.2595,
      "z": 3400,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Westsporn",
-     "lat": 45.5338,
-     "lon": 7.2638,
+     "name": "Fuss der Rippe",
+     "lat": 45.5208,
+     "lon": 7.261,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Rippe",
+     "lat": 45.52,
+     "lon": 7.262,
      "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat auf 3882 m",
+     "lat": 45.5195,
+     "lon": 7.264,
+     "z": 3882,
      "genau": "geschätzt"
     },
     {
@@ -1479,32 +1509,80 @@
      "lat": 45.5185,
      "lon": 7.26716,
      "z": 4061,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Wandfuss",
+     "name": "Zustieg über den spaltigen Laveciau",
      "von_z": 2750,
      "bis_z": 3400,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/gran-paradiso-nordwestwand/"
     },
     {
-     "name": "Sporn unten",
+     "name": "Randkluft ganz rechts, oft schwierig",
      "von_z": 3400,
+     "bis_z": 3430,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Schräg nach links zum Fuss einer Rippe",
+     "von_z": 3430,
+     "bis_z": 3600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Um die Rippe herum, sehr steil nach links",
+     "von_z": 3600,
      "bis_z": 3750,
-     "baustein": "Felsgrat",
-     "fels": 4,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Fels einer kleinen Rippe bis zum Westgrat",
+     "von_z": 3750,
+     "bis_z": 3882,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
      "eis": 3,
      "steil_grad": 55,
      "griffe": 2,
@@ -1513,36 +1591,36 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Sporn oben",
-     "von_z": 3750,
+     "name": "Über den Grat zum Gipfel",
+     "von_z": 3882,
      "bis_z": 4061,
-     "baustein": "Leichter Fels",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 50,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     }
    ],
-   "stufe": "C",
+   "stufe": "B",
    "quellen": [
-    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
-    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf",
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso sperone ovest parete nord Adami Ceresa 1935 relazione",
+    "Grand Paradis éperon ouest Adami Ceresa 1935 face nord-ouest itinéraire",
+    "Gran Paradiso Western Spur Adami Ceresa NW face 1935 climbers"
    ],
-   "offen": "15. Juli 1935, E. Adami und P. Ceresa. Grad geschätzt."
+   "offen": "15. Juli 1935, E. Adami und P. Ceresa. Gut 7 Stunden ab der Randkluft. Grad und Höhen geschätzt."
   },
   {
    "id": "ROUTE_GRAN_PARADISO_NW_FACE_SUPERDIRECT_MANERA_ROSSETTI_1978",
@@ -1704,9 +1782,9 @@
     "https://www.gulliver.it/?p=752413"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso parete nord-ovest superdiretta dei seracchi Manera Rossetti 1978 relazione",
+    "Gran Paradiso Manera 1978 superdiretta seracchi parete nord scalata piolet traction",
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884"
    ],
    "offen": "25. Juni 1978. Die zwei Eisstufen sind heute nur noch Buckel. Höhen der Stufen geschätzt."
   },
@@ -1869,8 +1947,8 @@
    "frei_bis_1962": true,
    "grad_original": "D-",
    "grad_uiaa": 4,
-   "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -1883,31 +1961,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg bei 3397 m",
-     "lat": 45.521,
-     "lon": 7.2575,
-     "z": 3397,
+     "name": "Fuss des Westrückens",
+     "lat": 45.5222,
+     "lon": 7.2585,
+     "z": 3405,
      "genau": "belegt"
     },
     {
-     "name": "Fuss des Granitdreiecks",
-     "lat": 45.5205,
-     "lon": 7.2595,
-     "z": 3550,
-     "genau": "geschätzt"
+     "name": "Einstieg auf 3649 m",
+     "lat": 45.5208,
+     "lon": 7.261,
+     "z": 3649,
+     "genau": "belegt"
     },
     {
-     "name": "Erste Schulter",
-     "lat": 45.52,
-     "lon": 7.262,
-     "z": 3750,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Felskopf auf 3887 m",
+     "name": "Zweite Schulter",
      "lat": 45.5195,
      "lon": 7.264,
-     "z": 3887,
+     "z": 3882,
      "genau": "belegt"
     },
     {
@@ -1920,9 +1991,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über Moräne und Gletscher",
+     "name": "Zustieg über den Laveciau zum Fuss des Westrückens",
      "von_z": 2750,
-     "bis_z": 3397,
+     "bis_z": 3405,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
@@ -1933,46 +2004,30 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-002.pdf"
     },
     {
-     "name": "Randkluft rechts überschreiten",
-     "von_z": 3397,
-     "bis_z": 3420,
-     "baustein": "Randkluft",
+     "name": "Am Rücken entlang bis zum Einstieg auf 3649 m",
+     "von_z": 3405,
+     "bis_z": 3649,
+     "baustein": "Firnhang",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
-    },
-    {
-     "name": "Leichter Fels",
-     "von_z": 3420,
-     "bis_z": 3550,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
+     "eis": 2,
      "steil_grad": 35,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-002.pdf"
     },
     {
-     "name": "Granitdreieck mit Stellen III+ und IV minus",
-     "von_z": 3550,
-     "bis_z": 3750,
+     "name": "Fels hinauf auf den Grat, Stellen III+",
+     "von_z": 3649,
+     "bis_z": 3800,
      "baustein": "Felsgrat",
-     "fels": 4,
+     "fels": 3,
      "eis": 0,
      "steil_grad": 55,
      "griffe": 2,
@@ -1984,25 +2039,9 @@
      "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
     },
     {
-     "name": "Erste Schneeschulter",
-     "von_z": 3750,
-     "bis_z": 3800,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
-    },
-    {
-     "name": "Zweite Schulter mit Felskopf, an der Kante oder rechts",
+     "name": "Grat zur zweiten Schulter",
      "von_z": 3800,
-     "bis_z": 3887,
+     "bis_z": 3882,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 2,
@@ -2013,36 +2052,37 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-002.pdf"
     },
     {
-     "name": "Eis bis in die Nordwestwand und zum Gipfel",
-     "von_z": 3887,
+     "name": "Schneegrat zum Gipfel",
+     "von_z": 3882,
      "bis_z": 4061,
-     "baustein": "Eiswand",
+     "baustein": "Firngrat",
      "fels": 0,
-     "eis": 3,
+     "eis": 2,
      "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-002.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-002.pdf",
     "https://summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
     "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso cresta ovest-nord-ovest 1884 Abbate Zoppi crestone quota 3887 relazione",
+    "Gran Paradiso W-NW great ridge 1884 route III+ granite shoulder 3887 description",
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884"
    ],
-   "offen": "22. August 1884."
+   "offen": "22. August 1884. Einstiegshöhe nach der Zeitschrift von 1937. Eine andere Quelle beginnt schon bei 3397 m."
   },
   {
    "id": "ROUTE_GRAN_PARADISO_WSW_CANNE_D_ORGANO_1967",
@@ -2143,13 +2183,14 @@
    ],
    "stufe": "C",
    "quellen": [
+    "https://www.summitpost.org/mountain/rock/150350/gran-paradiso.html",
     "https://www.summitpost.org/gran-paradiso/150350",
     "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_089_009_1968.pdf"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso parete ovest-sud-ovest \"canne d'organo\" via Bertotti Tardito 1967 lunghezze",
+    "Gran Paradiso Bertotti Tardito 1967 canne d'organo nuova via parete sud-ovest",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE"
    ],
    "offen": "Nur der Name ist belegt. Keine Quelle nennt den Verlauf."
   },
@@ -2179,7 +2220,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Unter der Punta Ceresole",
+     "name": "Obere Gletscherebene",
      "lat": 45.5215,
      "lon": 7.278,
      "z": 3450,
@@ -2193,15 +2234,15 @@
      "genau": "belegt"
     },
     {
-     "name": "Wandmitte",
-     "lat": 45.5188,
-     "lon": 7.2698,
-     "z": 3880,
+     "name": "Rand des Hangs",
+     "lat": 45.518,
+     "lon": 7.27,
+     "z": 3850,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg zum Grat",
-     "lat": 45.5188,
+     "lat": 45.5178,
      "lon": 7.268,
      "z": 4000,
      "genau": "geschätzt"
@@ -2216,7 +2257,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher unter der Ceresole, links um die Séracs",
+     "name": "Gletscher unter den Séracs hinauf zur oberen Ebene",
      "von_z": 3179,
      "bis_z": 3450,
      "baustein": "Flacher Gletscher",
@@ -2229,10 +2270,10 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=106893"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Nach rechts zur Wand",
+     "name": "Zur Wand unter dem Gipfel",
      "von_z": 3450,
      "bis_z": 3650,
      "baustein": "Flacher Gletscher",
@@ -2245,7 +2286,7 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=106893"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
      "name": "Randkluft",
@@ -2264,9 +2305,9 @@
      "quelle": "https://summitpost.org/east-wall/160102"
     },
     {
-     "name": "Firnhang in der Mitte, etwa 40 Grad",
+     "name": "Firnhang nach links, etwa 40 Grad",
      "von_z": 3670,
-     "bis_z": 3880,
+     "bis_z": 3850,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -2277,26 +2318,26 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://summitpost.org/east-wall/160102"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Steiler oben, links an den Wechten vorbei",
-     "von_z": 3880,
+     "name": "Felsen am Rand des Hangs, oben bis 50 Grad",
+     "von_z": 3850,
      "bis_z": 4000,
-     "baustein": "Eiswand",
-     "fels": 0,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
      "eis": 3,
      "steil_grad": 50,
-     "griffe": 0,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=106893"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Grat mit Schnee und leichtem Fels",
+     "name": "Schlussgrat, bei der Felsspitze nach rechts",
      "von_z": 4000,
      "bis_z": 4061,
      "baustein": "Firngrat",
@@ -2309,11 +2350,12 @@
      "markant": true,
      "gefahr": "wechte",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=106893"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf",
     "https://www.gulliver.it/?p=106893",
     "https://summitpost.org/east-wall/160102",
     "https://summitpost.org/the-e-face-of-gran-paradiso/44164",
@@ -2322,11 +2364,11 @@
     "https://gulliver.it/itinerario/3702"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Grand Paradis face est 1869 Frassy Jeantet itinéraire pente glacier de la Tribulation",
+    "Grand Paradis versant est Frassy 1869 rimaye couloir pente 50 récit ski Tribulation",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE"
    ],
-   "offen": "15. September 1869. Beschrieben ist der heutige Weg durch die Wand, etwa 400 m ab der Randkluft."
+   "offen": "15. September 1869. Etwa 400 m ab der Randkluft."
   },
   {
    "id": "ROUTE_GRAN_PARADISO_EAST_FACE_MILLS_ZURBRIGGEN_TRUFFER_1889",
@@ -2340,7 +2382,7 @@
    "frei_bis_1962": true,
    "grad_original": "D-",
    "grad_uiaa": 3,
-   "wert_fels": 2,
+   "wert_fels": 0,
    "wert_eis": 4,
    "mixed": true,
    "linie_art": "wand",
@@ -2348,23 +2390,37 @@
    "wegpunkte": [
     {
      "name": "Bivacco Carlo Pol",
-     "lat": 45.545,
+     "lat": 45.529,
      "lon": 7.29,
-     "z": 3173,
+     "z": 3179,
      "genau": "geschätzt"
     },
     {
-     "name": "Randkluft Mills",
-     "lat": 45.5295,
-     "lon": 7.274,
-     "z": 3600,
+     "name": "Obere Gletscherebene",
+     "lat": 45.5215,
+     "lon": 7.278,
+     "z": 3450,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Mills",
-     "lat": 45.53,
-     "lon": 7.2705,
-     "z": 3850,
+     "name": "Randkluft Ostwand",
+     "lat": 45.519,
+     "lon": 7.2715,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem grossen Sérac",
+     "lat": 45.5187,
+     "lon": 7.2695,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Sérac",
+     "lat": 45.5186,
+     "lon": 7.2682,
+     "z": 3980,
      "genau": "geschätzt"
     },
     {
@@ -2372,31 +2428,47 @@
      "lat": 45.5185,
      "lon": 7.26716,
      "z": 4061,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Ghiacciaio della Tribolazione",
-     "von_z": 3173,
-     "bis_z": 3600,
+     "name": "Gletscher unter den Séracs hinauf",
+     "von_z": 3179,
+     "bis_z": 3450,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://gulliver.it/itinerario/3702"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Grosser Firnhang",
-     "von_z": 3600,
-     "bis_z": 3850,
-     "baustein": "Firnhang",
+     "name": "Zur Wand, kurz wie die Route von 1869",
+     "von_z": 3450,
+     "bis_z": 3650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Randkluft",
+     "von_z": 3650,
+     "bis_z": 3670,
+     "baustein": "Randkluft",
      "fels": 0,
      "eis": 3,
      "steil_grad": 50,
@@ -2404,38 +2476,71 @@
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://gulliver.it/itinerario/3702"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Eiskante oben",
-     "von_z": 3850,
-     "bis_z": 4061,
-     "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
+     "name": "Gerade den Firnhang hinauf",
+     "von_z": 3670,
+     "bis_z": 3880,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://gulliver.it/itinerario/3702"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Grossen Sérac links umgehen",
+     "von_z": 3880,
+     "bis_z": 3980,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+    },
+    {
+     "name": "Wieder etwas rechts zum Gipfel",
+     "von_z": 3980,
+     "bis_z": 4061,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     }
    ],
-   "stufe": "C",
+   "stufe": "B",
    "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf",
     "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
     "https://www.camptocamp.org/waypoints/37527/fr/grand-paradis"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso east face Mills Zurbriggen Truffer 1889 route description",
+    "Gran Paradiso parete est 1889 Mills Zurbriggen Truffer via di destra relazione",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE"
    ],
-   "offen": "9. August 1889. Keine Quelle nennt den Verlauf."
+   "offen": "9. August 1889. Laut Quelle nie wiederholt, Steinschlag. Höhen geschätzt."
   },
   {
    "id": "ROUTE_GRAN_PARADISO_EAST_FACE_TRUC_TRUC_SARTORI_1976",
@@ -2540,9 +2645,9 @@
     "https://it.wikipedia.org/wiki/Massiccio_del_Gran_Paradiso"
    ],
    "gesucht": [
-    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
-    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
-    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+    "Gran Paradiso parete est sperone Truc Truc Sartori 1976 via nuova relazione gendarme",
+    "Gran Paradiso east face spur Truc Sartori 1976 climb description gendarme",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE"
    ],
    "offen": "Nur Name und Grad belegt. Etwa 300 m Kletterei. Keine Quelle nennt den Verlauf."
   },
@@ -2572,25 +2677,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Am Gletscher unter der Wand",
+     "name": "Unter der Ostwand",
      "lat": 45.518,
-     "lon": 7.274,
-     "z": 3600,
+     "lon": 7.2725,
+     "z": 3650,
      "genau": "geschätzt"
     },
     {
      "name": "Fuss der Rinne",
-     "lat": 45.5165,
+     "lat": 45.516,
      "lon": 7.2705,
-     "z": 3873,
+     "z": 3820,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg der Rinne",
-     "lat": 45.5172,
-     "lon": 7.268,
-     "z": 4040,
-     "genau": "geschätzt"
+     "name": "Finestra del Roc",
+     "lat": 45.5165,
+     "lon": 7.2672,
+     "z": 3998,
+     "genau": "belegt"
     },
     {
      "name": "Gipfel Gran Paradiso",
@@ -2604,7 +2709,7 @@
     {
      "name": "Ghiacciaio della Tribolazione",
      "von_z": 3179,
-     "bis_z": 3600,
+     "bis_z": 3650,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
@@ -2615,12 +2720,12 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/?p=106893"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Gletscher bis unter den Colle dell Abeille",
-     "von_z": 3600,
-     "bis_z": 3873,
+     "name": "Richtung Colle dell Ape, kurz davor nach rechts",
+     "von_z": 3650,
+     "bis_z": 3820,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
@@ -2631,12 +2736,12 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20281-291%20Yeld%20Graians.pdf"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Grosse Rinne nördlich der Felsnadel, oft blankes Eis",
-     "von_z": 3873,
-     "bis_z": 3990,
+     "name": "Hang, der sich zur Rinne verengt, oft blankes Eis",
+     "von_z": 3820,
+     "bis_z": 3970,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 3,
@@ -2647,43 +2752,44 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20281-291%20Yeld%20Graians.pdf"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Obere Felsen, der Wechte nach rechts ausweichen",
-     "von_z": 3990,
-     "bis_z": 4040,
-     "baustein": "Fels mit Schnee und Eis",
+     "name": "Steile Felsmeter zur Finestra del Roc",
+     "von_z": 3970,
+     "bis_z": 3998,
+     "baustein": "Leichter Fels",
      "fels": 2,
-     "eis": 3,
-     "steil_grad": 48,
+     "eis": 0,
+     "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20281-291%20Yeld%20Graians.pdf"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     },
     {
-     "name": "Grat vom Ausstieg nordwestlich zum Gipfel",
-     "von_z": 4040,
+     "name": "Drüben etwas hinunter und auf dem Normalweg zum Gipfel",
+     "von_z": 3998,
      "bis_z": 4061,
-     "baustein": "Firngrat",
-     "fels": 0,
+     "baustein": "Firnhang",
+     "fels": 2,
      "eis": 2,
-     "steil_grad": 30,
-     "griffe": 0,
+     "steil_grad": 38,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20281-291%20Yeld%20Graians.pdf"
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf",
     "https://alpinejournal.org.uk/Contents/Contents_1889_files/AJ%201889%20Vol%2014%20281-291%20Yeld%20Graians.pdf",
     "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
     "https://www.camptocamp.org/waypoints/37527/fr/grand-paradis"
@@ -2691,7 +2797,7 @@
    "gesucht": [
     "Gran Paradiso east face Mills Zurbriggen Truffer 1889 route description"
    ],
-   "offen": "12. August 1888 im Abstieg, 6. September 1888 erstmals im Aufstieg. Höhen geschätzt."
+   "offen": "12. August 1888 im Abstieg, 6. September 1888 erstmals im Aufstieg. Höhen der Zwischenpunkte geschätzt. Nach der Scharte kurz runter."
   }
  ],
  "bemerkung_orte": "Lage geschätzt.",
