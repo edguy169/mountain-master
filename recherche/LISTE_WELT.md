@@ -967,7 +967,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 289.1 Meru Massif (1 Ziele, 2 Einträge)
 
-- [ ] Mount Meru (4566 m), 2, `recherche/massiv_235/OBJ_AFRICA_EAST_AFRICA_MOUNT_MERU.json`
+- [x] Mount Meru (4566 m), 2, `recherche/massiv_235/OBJ_AFRICA_EAST_AFRICA_MOUNT_MERU.json`
 
 ### Stück 210.1 Kilimanjaro (2 Ziele, 10 Einträge)
 
