@@ -202,7 +202,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 - [ ] 173.1 Castleton Tower, Felsen
 - [ ] 173.2 Fisher Towers, The Titan, 113 km²
 - [x] 172.1 Navajo Volcanic Field, 113 km²
-- [ ] 161.1 Devils Tower, 113 km²
+- [x] 161.1 Devils Tower, 113 km²
 - [ ] 256.1 Black Canyon of the Gunnison, 113 km², Gipfel weit weg: North Chasm View Wall 1,7 km
 - [ ] 171.1 Smith Rock State Park, Felsen
 - [ ] 164.1 Damaraland / Spitzkoppe, 113 km²

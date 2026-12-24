@@ -199,7 +199,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 173.1 Castleton Tower | 1 | Felsen | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 173.2 Fisher Towers, The Titan | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [x] | 172.1 Navajo Volcanic Field | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
-| [ ] | 161.1 Devils Tower | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
+| [x] | 161.1 Devils Tower | 1 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 256.1 Black Canyon of the Gunnison | 2 | 113 | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 171.1 Smith Rock State Park | 2 | Felsen | USGS 3DEP 10 m, oft 1 m |
 | [ ] | 164.1 Damaraland / Spitzkoppe | 1 | 113 | Copernicus 30 m |
