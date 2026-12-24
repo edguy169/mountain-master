@@ -42,7 +42,7 @@ Am Namcha Barwa (292.1) stimmt die Lage, aber Copernicus ist am Gipfel über 1.0
 ## Fehler im Programm, behoben
 
 - `neu.py` trug im Himalaya weder NASA-Höhen noch Kacheln ein, die Karten wären still mit groben Höhen gebaut worden.
-- `werkzeug/daten.py`: Laden drei Karten zugleich dieselbe Datei, brach eine ab. Jetzt lädt eine, die anderen warten.
+- Laden drei Karten zugleich dieselbe Datei, brach eine ab. Das hatte ein anderer Chat um 22:44 Uhr schon in `werkzeug/daten.py` behoben (die Meldung „behoben“ beim Hochladen von Liste N um 22:52 Uhr stimmt nicht, dort kamen nur die Lagen dazu).
 
 ## Hängt
 
