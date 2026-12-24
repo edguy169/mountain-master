@@ -181,7 +181,9 @@ Zu zweit, frei, als neue Route.
 
 ## Fragen mit Vorschlag
 
-| Nr. | Worum es im Spiel geht | Jetzt gebaut | Vorschlag |
+Alle drei sind am 24.12.2026 wie vorgeschlagen entschieden. Nr. 1 steht im Konzept, Nr. 2 und 3 sind mit S4.5c eingebaut.
+
+| Nr. | Worum es im Spiel geht | Damals gebaut | Vorschlag |
 |---|---|---|---|
 | 1 | **Beispiele aus Wadi Rum.** Die Tabelle im Konzept nennt 16, 42 und 116, das Spiel rechnet 26, 67 und 186 | Mit 40 fürs Ansehen, wie bei jedem Berg mit Bergwert 25 | Die drei Zahlen im Konzept ändern, das Spiel bleibt so |
 | 2 | **Verlängern kann weniger bringen als aufhören.** Wer eine 300 m hohe Route wiederholt und 20 m neu dranhängt, bekommt nur die 20 m. Hätte er am alten Ende aufgehört, wäre es mehr gewesen | Nur die neuen Meter, wie im Konzept. Auch die schwerste Stelle und die Gefahr zählen nur dort, sonst wären 20 leichte Meter über einer schweren Route viel wert | Er bekommt mindestens so viel wie für die Wiederholung der kurzen Route |
@@ -199,7 +201,7 @@ Zu zweit, frei, als neue Route.
 
 ## Was die anderen Chats noch anschließen müssen
 
-Ihre Ordner waren gesperrt. Bis dahin merkt man im Spiel nur die Länge.
+Der Teil „Touren am Berg und andere Kletterer“ ist mit S4.5c erledigt, siehe unten. Der Teil S6 ist noch offen.
 
 **Touren am Berg und andere Kletterer** (S4a ist abgenommen, die Vorschläge für andere Kletterer passen zu S4d, der Rest braucht einen kleinen Nachtrag)
 
@@ -217,3 +219,61 @@ Ihre Ordner waren gesperrt. Bis dahin merkt man im Spiel nur die Länge.
 
 - Wadi Rum liegt nur im Kartenprojekt. Die Prüfung findet die Karte, wenn `mountain-master-maps` neben diesem Projekt liegt oder `MM_KARTEN` dorthin zeigt. Fehlt sie, steht dort „fällt aus“, und sie zählt weder als grün noch als rot. Die Regeln selbst sind auch an El Capitan und Eiger geprüft.
 - Nur diese Prüfungen: `--filter LaengeTests` und `--filter KurzeRouten`. Zum Ansehen: `kern.tests enden ORDNER` und `kern.tests kurze ORDNER ROUTE JAHR`.
+
+# Zweiter Nachtrag S4.5c, Anschluss an die Touren
+
+Stand 24.12.2026. Fertig, unter Linux geprüft und hochgeladen. Der eine Gesamtlauf hatte 404 Prüfungen ohne Fehler, alle Proben sind gleich, zusammen gut 4 Minuten. Danach kamen neue Stände von S4c, S4d und S6 dazu, damit sind nur die betroffenen Prüfungen noch einmal gelaufen, alle grün. Unter Windows ist nichts gelaufen.
+
+## Was jetzt gilt
+
+| Punkt | So gebaut | Prüfung in |
+|---|---|---|
+| Verlängern | Bringt mindestens so viel wie die Wiederholung der kurzen Route, bei Ansehen und Ruhm | `LaengeTests` |
+| Großer Preis für den schwersten Grad | Nur für Routen bis oben | `LaengeTests` |
+| Geplantes Ende | Steht fest, sobald die erste Gruppe losgeht. Eine eigene Linie kommt dabei ins `Linienbuch`. Umplanen am Berg ändert beides nicht | `WandendeTourTests` |
+| Ende in der Wand | Alle seilen denselben Weg ab, bis sie unten sind. Das klappt auch nach Speichern und Laden mitten beim Abseilen | `WandendeTourTests` |
+| Umweg auf dem Weg zum Ende | Abgeseilt wird dann über den wirklich gekletterten Weg. Das geplante Ende zählt trotzdem | Nicht eigens geprüft |
+| Andere Kletterer | `Spielkern.KurzeRoutenFuer(...)`, siehe unten | `KurzeRoutenTests` |
+| Geländehöhen | Gröbste Stufe mit 20 m oder feiner, bei Klettergärten die feinste | `HoehenTests` |
+
+## Ganze Touren
+
+- **Goldfinger zu zweit, 1985, Können 6.** 1,4 Stunden, davon 0,6 hinauf. Frei, Stufe 6, Wert 26 wie im Konzept. Beide sind wieder unten, hinunter ging es nur am Seil.
+- **Central Pillar of Frenzy.** Läuft ebenfalls ganz durch, mit Speichern und Laden beim Abseilen.
+
+## Höhenstufen je Karte
+
+| Karte | Vorher | Jetzt |
+|---|---|---|
+| Eiger, Everest | 20 m | 20 m |
+| Cotopaxi | nicht verglichen | 20 m |
+| Whitney | nicht verglichen | 16 m |
+| Yosemite | 8 m | 16 m |
+| Wadi Rum | 5 m | 20 m |
+| Fränkische Schweiz | 16 m | 2 m |
+
+- In der Fränkischen Schweiz dauert das Laden der Höhen 0,1 Sekunden und braucht 106 MB. Feine Höhen gibt es dort nur um die Felsen, dazwischen nimmt das Spiel die nächste gröbere Stufe.
+- Yosemite und Wadi Rum sind nach der Regel gröber als vorher. Das betrifft nur, was man von wo sieht.
+
+## Was S4d aufruft
+
+- `KurzeRoutenFuer(wer, wand, nurEinTag)` gibt kurze Routen für einen Kletterer, die höchste bekannte zuerst. Die Wand liefert `Linienplaner.WandVon(ziel)`. Bekannte kurze Routen kommen immer, neue nur, wenn ihm die ganze Wand zu schwer ist oder er nur einen Tag hat. Gemessen 0,01 bis 0,1 Sekunden.
+- Los geht es mit `vorschlag.Linie.Weg(...)`.
+- **Noch offen in `kern/Teams`.** Die Touren der anderen Teams entstehen in `SpielkernTeams.cs` an zwei Stellen, beim Losgehen und beim Laden. Dort fehlen `InDerWand = InDerWand, Eintragen = TrageLinieEin`. Ohne das seilen andere Teams am Ende einer kurzen Route nicht ab. Der Ordner gehört S4d, deshalb habe ich ihn nicht angefasst.
+
+## Was S6 wissen muss
+
+- `Bergansicht.Plane` nimmt eine Linie, die in der Wand endet, weiterhin nicht an, und `SchlageVor` fragt noch nicht nach kurzen Routen. Das steht oben im ersten Nachtrag und bleibt offen.
+- Neu ist das Ereignis `berg.route_zu_ende` (Nr. 456) mit fünf englischen Sätzen. Es kommt am Ende einer Route in der Wand statt der Gipfelmeldung.
+
+## Annahmen
+
+- **Kleine Änderung im Ordner von S4e.** `Tourverlauf.Ziellinie` lässt sich jetzt auch nach dem Anlegen setzen, eine Zeile in `kern/Leiten`.
+- **Das Ziel der ersten Gruppe gilt für die ganze Tour.** Gehen mehrere Gruppen verschiedene Linien, zählt nur bei der ersten ein Ende in der Wand als geplant.
+- **El Capitan an einem Tag.** Am niedrigen Rand der Wand kommt ein Könner auch an einem Tag ganz durch. Er bekommt dort deshalb keine kurzen Routen, erst wer schwächer klettert.
+
+Fragen gibt es keine.
+
+## Für die Prüfungen
+
+Nur diese: `--filter WandendeTour`, `--filter KurzeRouten`, `--filter LaengeTests` und `--filter HoehenTests`. Goldfinger braucht wie bisher das Kartenprojekt daneben.
