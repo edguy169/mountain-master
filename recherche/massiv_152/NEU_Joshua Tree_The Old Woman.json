@@ -1,0 +1,806 @@
+{
+ "ziel": "NEU|Joshua Tree|The Old Woman",
+ "name": "The Old Woman",
+ "hoehe": 1317,
+ "lat": 34.01662,
+ "lon": -116.16375,
+ "gestein": [
+  {
+   "was": "Fels",
+   "gestein": "Quarzmonzonit (granitartig), rau",
+   "fest": "fest",
+   "quelle": "https://www.outdoorproject.com/node/6087"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Kopf der Old Woman",
+   "lat": 34.01662,
+   "lon": -116.16375,
+   "z": 1317,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/105721609/toe-jam",
+   "bemerkung": "Höhe aus dem Höhenraster, geschätzt."
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_OLD_WOMAN_TOE_JAM",
+   "name": "Toe Jam",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "erstbegeher": "Jerry Gallwas, George Scheiff, Gary Hemming",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 34.01662,
+     "lon": -116.16335,
+     "z": 1285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Risses",
+     "lat": 34.01664,
+     "lon": -116.16345,
+     "z": 1296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Standhaken über Toe Jam",
+     "lat": 34.01664,
+     "lon": -116.16358,
+     "z": 1303,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zehenriss unten",
+     "von_z": 1285,
+     "bis_z": 1296,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721609/toe-jam"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 1296,
+     "bis_z": 1303,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721609/toe-jam"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105721609/toe-jam",
+    "https://npshistory.com/publications/jotr/hrs-rec-rock-climbing.pdf"
+   ],
+   "offen": "Endet am Standhaken unter dem höchsten Punkt. Ob schon damals ohne Hilfsmittel geklettert wurde, ist nicht belegt. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_DOUBLE_CROSS",
+   "name": "Double Cross",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Woody Stark, Bill Briggs, Dick Webster",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 34.01662,
+     "lon": -116.16398,
+     "z": 1283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zum Hauptriss",
+     "lat": 34.0166,
+     "lon": -116.16392,
+     "z": 1291,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Standhaken über Double Cross",
+     "lat": 34.0166,
+     "lon": -116.16385,
+     "z": 1312,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg und Quergang nach links",
+     "von_z": 1283,
+     "bis_z": 1291,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721615/double-cross"
+    },
+    {
+     "name": "Hand- und Faustriss",
+     "von_z": 1291,
+     "bis_z": 1312,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721615/double-cross"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105721615/double-cross"
+   ],
+   "offen": "1967 ist die erste freie Begehung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_DOGLEG",
+   "name": "Dogleg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1965,
+   "erstbegeher": "John Wolfe, Rich Wolfe",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8+",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 34.01662,
+     "lon": -116.16398,
+     "z": 1283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Startrisses",
+     "lat": 34.01666,
+     "lon": -116.16392,
+     "z": 1289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Knick",
+     "lat": 34.01666,
+     "lon": -116.16384,
+     "z": 1309,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Old Woman",
+     "lat": 34.01662,
+     "lon": -116.16375,
+     "z": 1317,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Heikler Start",
+     "von_z": 1283,
+     "bis_z": 1289,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105722170/dogleg"
+    },
+    {
+     "name": "Anhaltender Riss",
+     "von_z": 1289,
+     "bis_z": 1309,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105722170/dogleg"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1309,
+     "bis_z": 1317,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105722170/dogleg"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105722170/dogleg"
+   ],
+   "offen": "Erste Begehung Dezember 1965, erste freie Begehung 1967 durch Dick Webster, Bill Briggs und Woody Stark. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_GERONIMO",
+   "name": "Geronimo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1970,
+   "erstbegeher": "Phil Haney, John Mokri, Bob Dominick",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Stand unter dem Kopf auf der Ostseite",
+     "lat": 34.01662,
+     "lon": -116.16362,
+     "z": 1306,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante über dem Riss",
+     "lat": 34.01662,
+     "lon": -116.16368,
+     "z": 1314,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Old Woman",
+     "lat": 34.01662,
+     "lon": -116.16375,
+     "z": 1317,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Überhängender Riss",
+     "von_z": 1306,
+     "bis_z": 1314,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105721639/geronimo"
+    },
+    {
+     "name": "Letzte Stufe",
+     "von_z": 1314,
+     "bis_z": 1317,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/105721639/geronimo"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainproject.com/route/105721639/geronimo"
+   ],
+   "offen": "Kurzer Riss dicht unter dem höchsten Punkt, der Stand wird von oben durch eine Rinne abkletternd erreicht. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_ORPHAN",
+   "name": "Orphan",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1955,
+   "erstbegeher": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 34.01662,
+     "lon": -116.16398,
+     "z": 1283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der kurzen Verschneidung",
+     "lat": 34.01656,
+     "lon": -116.16392,
+     "z": 1293,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eingang zum Kamin",
+     "lat": 34.01657,
+     "lon": -116.16386,
+     "z": 1305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Old Woman",
+     "lat": 34.01662,
+     "lon": -116.16375,
+     "z": 1317,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kurze Verschneidung",
+     "von_z": 1283,
+     "bis_z": 1293,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/orphan-5-9/741029"
+    },
+    {
+     "name": "Handriss",
+     "von_z": 1293,
+     "bis_z": 1305,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/orphan-5-9/741029"
+    },
+    {
+     "name": "Kamin zum Kopf",
+     "von_z": 1305,
+     "bis_z": 1317,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/orphan-5-9/741029"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/orphan-5-9/741029"
+   ],
+   "offen": "Laut Quelle Mitte der 1950er Jahre eingerichtet, Jahr 1955 daher geschätzt. Erstbegeher waren auf keiner gelesenen Seite zu finden. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_SEXY_GRANDMA",
+   "name": "Sexy Grandma",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1998,
+   "erstbegeher": "Todd Gordon, Bob Gaines, Andrea Tomaszewski, Bill Russell",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 34.01662,
+     "lon": -116.16398,
+     "z": 1283,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem kleinen Dach",
+     "lat": 34.01658,
+     "lon": -116.1639,
+     "z": 1301,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Standhaken über Sexy Grandma",
+     "lat": 34.01659,
+     "lon": -116.16384,
+     "z": 1307,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kante mit Bohrhaken",
+     "von_z": 1283,
+     "bis_z": 1301,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105723454/sexy-grandma"
+    },
+    {
+     "name": "Dach mit guten Griffen",
+     "von_z": 1301,
+     "bis_z": 1307,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105723454/sexy-grandma"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105723454/sexy-grandma"
+   ],
+   "offen": "Kurze Sportkletterroute mit Bohrhaken. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_LEICHTESTER_WEG",
+   "name": "Toe Jam",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 34.01662,
+     "lon": -116.16335,
+     "z": 1285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Risses",
+     "lat": 34.01664,
+     "lon": -116.16345,
+     "z": 1296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Standhaken über Toe Jam",
+     "lat": 34.01664,
+     "lon": -116.16358,
+     "z": 1303,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zehenriss unten",
+     "von_z": 1285,
+     "bis_z": 1296,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721609/toe-jam"
+    },
+    {
+     "name": "Riss oben",
+     "von_z": 1296,
+     "bis_z": 1303,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105721609/toe-jam"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105721609/toe-jam",
+    "https://npshistory.com/publications/jotr/hrs-rec-rock-climbing.pdf"
+   ],
+   "offen": "Leichtester bekannter Weg, gleiche Linie wie Toe Jam. Vom Stand weiter zum höchsten Punkt nicht belegt. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": null,
+   "endet_unter_gipfel": true,
+   "gleich_wie": "MM_NEU_OLD_WOMAN_TOE_JAM"
+  },
+  {
+   "id": "MM_NEU_OLD_WOMAN_ABSTIEG",
+   "name": "Abseilen auf der Ostseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.3",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 34.01662,
+     "lon": -116.16335,
+     "z": 1285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilhaken über Deviate",
+     "lat": 34.01662,
+     "lon": -116.16355,
+     "z": 1308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Old Woman",
+     "lat": 34.01662,
+     "lon": -116.16375,
+     "z": 1317,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilstelle",
+     "von_z": 1285,
+     "bis_z": 1308,
+     "baustein": "Steile Wand",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105722170/dogleg",
+     "abseilen": true,
+     "hoehe_m": 25
+    },
+    {
+     "name": "Vom höchsten Punkt nach Osten",
+     "von_z": 1308,
+     "bis_z": 1317,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105722170/dogleg"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105722170/dogleg"
+   ],
+   "offen": "Weg runter: zur Ostseite gehen und über der Route Deviate abseilen. Wegpunkte stehen in Aufstiegsrichtung. Wegpunkte auf dem Höhenraster gesucht und geschätzt.",
+   "gesucht": [
+    "Joshua Tree Intersection Rock classic routes first ascent North Overhang South Face; The Flake; Upper Right Ski Track history",
+    "Joshua Tree Saddle Rocks Walk on the Wild Side first ascent; Right On; Harvest Moon Saddle Rock",
+    "Joshua Tree Old Woman Double Cross first ascent; Toe Jam; Sexy Grandma; Chimney Rock Howard's Horror; Sail Away; Mike's Books",
+    "mountainproject Double Cross FA; Sail Away FA; Toe Jam FA; The Eye FA Joshua Tree Old Woman",
+    "mountainproject The Flake Intersection Rock FA; Upper Right Ski Track FA; Mike's Books FA; Overhang Bypass FA Joshua Tree",
+    "mountainproject Double Cross 5.7+ FA Old Woman; Orphan; Dogleg first ascent; Sail Away Hidden Tower FA; The Eye Cyclops FA",
+    "\"Sexy Grandma\" OR \"Orphan\" Old Woman Joshua Tree FA 1970s; Geronimo; Dogleg first ascent",
+    "\"Sail Away\" Hidden Tower Joshua Tree 5.8 first ascent year"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nur die bekanntesten Routen. Spider Line, Bearded Cabbage, Dandelion, Band Saw und weitere fehlen."
+}
