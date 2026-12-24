@@ -95,7 +95,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Hochfeiler (3509 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_HOCHFEILER.json`
 - [x] Großer Möseler (3480 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_GROSSER_MOSELER.json`
 - [x] Olperer (3476 m), 2, `recherche/massiv_22/OBJ_ALPS_ZILLERTAL_ALPS_OLPERER.json`
-- [ ] Hochgall (3436 m), 2, `recherche/massiv_44/OBJ_ALPS_RIESERFERNER_GROUP_HOCHGALL.json`
+- [x] Hochgall (3436 m), 2, `recherche/massiv_44/OBJ_ALPS_RIESERFERNER_GROUP_HOCHGALL.json`
 
 ## Stück 20.1 Dachstein (4 Ziele, 14 Einträge)
 
