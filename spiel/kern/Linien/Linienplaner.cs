@@ -134,13 +134,7 @@ public sealed class Linienplaner
         bool einTag = kurz == Kurz.NurEinTag;
         if (einTag) ganz = ganz.Where(v => v.Meinung.Stunden <= Regeln.StundenAmTag).ToArray();
         if (netz < 0) return ganz;
-        var (unten, oben) = Rand(netz);
-        var durch = unten.Length == 0 || oben.Length == 0 ? null : Finde(unten, oben, 1, f => _g.Wand[f] == netz + 1).FirstOrDefault();
-        if (durch is not null && ganz.Count > 0)
-        {
-            var m = Meinung(Linie.Neu(_g, "", Linienart.Gesucht, durch));
-            if (m.Zutrauen != Zutrauen.ZuSchwer && !(einTag && m.Stunden > Regeln.StundenAmTag)) return ganz;
-        }
+        if (ganz.Count > 0 && GehtGanz(netz, einTag)) return ganz;
         var dazu = Kurze(netz, starts, von, Math.Max(1, wieviele - ganz.Count), einTag);
         if (dazu.Count == 0 || wieviele < 2 && ganz.Count > 0) return ganz;
         return ganz.Take(wieviele - Math.Min(dazu.Count, Math.Max(1, wieviele - ganz.Count))).Concat(dazu).Take(wieviele).ToArray();
@@ -148,22 +142,39 @@ public sealed class Linienplaner
 
     /// <summary>
     /// Bis zu drei verschiedene kurze Routen durch den unteren Teil einer Wand, die höchste zuerst (P340). Sie enden dort, wo er nach seiner Meinung abseilen kann, und gehen nur über Felder, die er kennt.
-    /// Es sind neue Linien, Verlängerungen oder bekannte Routen, die selbst in der Wand enden. Ein Stück einer bekannten langen Route schlägt er nicht vor, das bringt nichts.
+    /// Bekannte Routen, die selbst in der Wand enden, kommen zuerst, höchstens die Hälfte der Plätze. Dahinter stehen neue Linien und Verlängerungen. Ein Stück einer bekannten langen Route schlägt er nicht vor, das bringt nichts.
     /// </summary>
     /// <param name="starts">Wo es losgeht. Liegt es nicht am Fuß der Wand, kommt der Weg dorthin dazu.</param>
     /// <param name="nurEinTag">Hinauf und wieder abgeseilt an einem Tag.</param>
     public IReadOnlyList<Vorschlag> KurzeRouten(EigeneKarte karte, in Plankopf wer, int netz, IReadOnlyList<int> starts, int von = -1, int wieviele = 3, int tag = 0, bool nurEinTag = false) { _bild.Lies(karte, wer, tag); return Kurze(netz, starts, von, wieviele, nurEinTag); }
 
-    private List<Vorschlag> Kurze(int netz, IReadOnlyList<int> starts, int von, int wieviele, bool nurEinTag)
+    /// <summary>Kurze Routen für andere Kletterer: bekannte immer, neue nur, wenn ihm die ganze Wand zu schwer ist oder nicht in den einen Tag passt.</summary>
+    public IReadOnlyList<Vorschlag> KurzeFuerAndere(EigeneKarte karte, in Plankopf wer, int netz, IReadOnlyList<int> starts, int von = -1, int wieviele = 3, int tag = 0, bool nurEinTag = false) { _bild.Lies(karte, wer, tag); return Kurze(netz, starts, von, wieviele, nurEinTag, !GehtGanz(netz, nurEinTag)); }
+
+    /// <summary>Traut er sich durch die ganze Wand, vom Fuß bis zum oberen Rand, und passt das in einen Tag, wenn er nur einen hat?</summary>
+    private bool GehtGanz(int netz, bool einTag)
+    {
+        var (unten, oben) = Rand(netz); if (unten.Length == 0 || oben.Length == 0 || Finde(unten, oben, 1, f => _g.Wand[f] == netz + 1).FirstOrDefault() is not { } durch) return false;
+        var m = Meinung(Linie.Neu(_g, "", Linienart.Gesucht, durch)); return m.Zutrauen != Zutrauen.ZuSchwer && !(einTag && m.Stunden > Regeln.StundenAmTag);
+    }
+
+    private List<Vorschlag> Kurze(int netz, IReadOnlyList<int> starts, int von, int wieviele, bool nurEinTag, bool neue = true)
     {
         var aus = new List<Vorschlag>(); var gesehen = new List<HashSet<int>>();
         var enden = _g.Wandnetze[netz].FeldJePunkt.Where(f => f >= 0 && _g.Wand[f] == netz + 1 && !_bild.Grau[f] && !_bild.ZuSchwer[f] && SeiltAb(f)).Distinct().Where(f => Wandende.Von(_g, f, Regeln) == Linienende.InDerWand).OrderByDescending(f => _g.Z[f]).ThenBy(f => f).ToArray();
         var unten = Rand(netz).Unten.Where(f => !_bild.Grau[f] && !_bild.ZuSchwer[f]).ToArray();
-        if (enden.Length == 0 || unten.Length == 0) return aus;
         var art = new Bergbild.Suchart { NurBekanntes = true, Darf = f => _g.Wand[f] == netz + 1 };
         _bild.OhneAufschlag();
-        for (int versuch = 0; versuch < wieviele * 2 && aus.Count < wieviele; versuch++)
+        foreach (var r in BekannteKurze(netz).OrderByDescending(r => r.Hoehenmeter).ThenBy(r => r.Nr))
         {
+            if (aus.Count >= (neue ? (wieviele + 1) / 2 : wieviele)) break;
+            var l = Linie.Aus(r); var m = Meinung(l); if (m.Zutrauen == Zutrauen.ZuSchwer || !m.TrautSich || nurEinTag && m.Stunden + AbseilStunden(r.Hoehenmeter) > Regeln.StundenAmTag) continue;
+            if (gesehen.Any(o => r.Felder.Count(o.Contains) > (1 - Regeln.NeuAb) * r.Felder.Length)) continue;
+            gesehen.Add(r.Felder.ToHashSet()); aus.Add(new Vorschlag(l, r, false, m));
+        }
+        for (int versuch = 0; neue && versuch < wieviele * 2 && aus.Count < wieviele; versuch++)
+        {
+            if (enden.Length == 0 || unten.Length == 0) break;
             _bild.SucheAlles(unten, art);
             int[]? beste = null;
             foreach (int f in enden)
@@ -182,6 +193,18 @@ public sealed class Linienplaner
         _bild.OhneAufschlag();
         return aus.Select(v => MitZustieg(v, starts, von)).ToList();
     }
+
+    /// <summary>Was in dieser Wand schon jemand gemacht hat und mitten darin aufhört.</summary>
+    private IEnumerable<Route> BekannteKurze(int netz) => _g.Routen.Where(r => !r.Versuch && r.GleichWie is null && r.Folgt is null && r.Felder.Length > 1 && _g.Wand[r.Felder[^1]] == netz + 1 && _welt.Jahr.Kennt(r.Nr) && Wandende.Von(_g, r.Felder[^1], Regeln) == Linienende.InDerWand);
+
+    /// <summary>Die Wand, durch die der größte Teil dieser Route geht, -1 wenn sie mehr als die Hälfte außerhalb verläuft.</summary>
+    public int WandDer(Route r)
+    {
+        var w = r.Felder.Where(f => _g.Wand[f] > 0).GroupBy(f => _g.Wand[f] - 1).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).FirstOrDefault(); return w is not null && w.Count() * 2 > r.Felder.Length ? w.Key : -1;
+    }
+
+    /// <summary>Die Wand, durch die die meisten bekannten Routen auf diesen Berg gehen, -1 wenn keine.</summary>
+    public int WandVon(string ziel) => _g.RoutenAmZiel(ziel).Where(_welt.Jahr.Kennt).Select(nr => WandDer(_g.Routen[nr])).Where(w => w >= 0).GroupBy(w => w).OrderByDescending(x => x.Count()).ThenBy(x => x.Key).Select(x => (int?)x.Key).FirstOrDefault() ?? -1;
 
     /// <summary>Der Weg vom Ausgangspunkt zum Einstieg kommt davor, wenn er nicht schon am Fuß der Wand steht und einen kennt.</summary>
     private Vorschlag MitZustieg(Vorschlag v, IReadOnlyList<int> starts, int von)

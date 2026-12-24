@@ -73,4 +73,23 @@ public static class KurzeRoutenTests
             { l.Plan.Bild.Lies(l.Karte, kopf); long vorher = Dateizugriff.Gelesen; var uhr = Stopwatch.StartNew(); var v = l.Plan.Vorschlaege(l.Karte, kopf, l.Fuss, l.Oben, kurz: kurz); laengste = Math.Max(laengste, uhr.Elapsed.TotalSeconds); Ist.Gleich(vorher, Dateizugriff.Gelesen, "keine Datei"); var k = v.Where(x => x.Meinung.Ende == Linienende.InDerWand).ToArray(); zahl += k.Length; Passt(l, k); }
         Ist.Wahr(zahl > 0, "auch in der Eiger-Nordwand findet er welche"); Ist.Wahr(laengste <= 1, $"höchstens eine Sekunde ({laengste:0.00})");
     }
+
+    [Pruefung]
+    public static void Andere_Kletterer_bekommen_kurze_Routen_mit_derselben_Suche()
+    {
+        using var k = KletterHilfe.Neu(4); Ist.Wahr(k.Betrete(Ort.Yosemite).Ok, "Gegend"); k.BaueWelt(1975, 4); var g = k.Gelaende!; var plan = k.Linienplaner;
+        int cap = plan.WandVon(g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!.Ziel), mitte = plan.WandVon(g.Route("ROUTE_MIDDLE_CATHEDRAL_ROCK_CENTRAL_PILLAR_OF_FRENZY")!.Ziel);
+        Ist.Gleich(plan.WandDer(g.Route("ROUTE_EL_CAPITAN_THE_NOSE")!), cap, "die Wand der Nose"); Ist.Gleich(plan.WandDer(g.Route("ROUTE_MIDDLE_CATHEDRAL_ROCK_CENTRAL_PILLAR_OF_FRENZY")!), mitte, "die Wand von Central Pillar of Frenzy");
+        MountainMaster.Kern.Entscheiden.Mitglied Wer(int fels, int wand)
+        {
+            var p = k.NeuerKletterer(new Vorlage(Schwerpunkt.FelsBigWall, Vorlagenstufe.SehrGut), 1975).Fertig(k.Kartei, k.Wuerfel); p[Faehigkeit.Fels] = fels; p.Eigenschaften.Clear();
+            var m = k.Mitglied(p.Nummer, Ausstattung.Neueste(k.Welt!.Jahr, Teil.Seil, Teil.Felssicherung), 5); m.Karte!.Lerne(g.Wandnetze[wand].FeldJePunkt.Where(f => f >= 0).Distinct(), 3); return m;
+        }
+        var schwach = Wer(4, cap); var uhr = Stopwatch.StartNew(); var neue = k.KurzeRoutenFuer(schwach, cap); double s = uhr.Elapsed.TotalSeconds; Ist.Wahr(s <= 1, $"höchstens eine Sekunde ({s:0.00})");
+        Ist.Wahr(neue.Count > 0 && neue.All(v => v.Neu), "wem El Capitan zu schwer ist, der sucht sich etwas Neues darin"); Ist.Wahr(k.KurzeRoutenFuer(Wer(5, cap), cap, true).Count > 0, "wer nur einen Tag hat, auch"); Ist.Gleich(0, k.KurzeRoutenFuer(Wer(9, cap), cap).Count, "wer die Wand schafft und Zeit hat, sucht nichts Kurzes");
+        var bekannt = k.KurzeRoutenFuer(Wer(9, mitte), mitte); Ist.Wahr(bekannt.Any(v => v.Route?.Id == "ROUTE_MIDDLE_CATHEDRAL_ROCK_CENTRAL_PILLAR_OF_FRENZY") && bekannt.All(v => v.Route is not null && !v.Neu), "bekannte kurze Routen kommen für jeden infrage");
+        foreach (var v in neue.Concat(bekannt)) Ist.Wahr(v.Meinung.Ende == Linienende.InDerWand && v.Meinung.Zutrauen != Zutrauen.ZuSchwer && v.Meinung.Saetze.Any(x => x.Schluessel == "linie.kein_gipfel"), "endet in der Wand, ist nicht zu schwer, und er weiß, dass es keinen Gipfel gibt");
+        Ist.Wahr(k.KurzeRoutenFuer(schwach, cap).Select(v => string.Join(',', v.Linie.Felder)).SequenceEqual(neue.Select(v => string.Join(',', v.Linie.Felder))), "zweimal gefragt, dieselbe Antwort");
+        k.BaueWelt(1970, 4); Ist.Wahr(k.KurzeRoutenFuer(Wer(9, mitte), mitte).All(v => v.Route is null), "vor 1973 kennt sie noch keiner");
+    }
 }

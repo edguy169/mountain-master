@@ -36,6 +36,20 @@ public sealed partial class Spielkern
         }
     }
 
+    /// <summary>
+    /// Kurze Routen für jemanden, den nicht der Spieler führt: Sie enden in dieser Wand, und er seilt ab (P136, P340). Dieselbe Suche wie beim Spieler, mit seiner Karte und seinem Können. Bekannte kurze Routen, die er sich zutraut, sind immer dabei,
+    /// neue sucht er sich nur, wenn ihm die ganze Wand zu schwer ist oder er nur einen Tag hat. Mit <see cref="Linien.Linie.Weg"/> geht es los, das Abseilen am Ende macht die Tour von selbst. Leer heißt, für ihn gibt es dort keine.
+    /// </summary>
+    /// <param name="wand">Die Wand, etwa aus <see cref="Linienplaner.WandVon"/>.</param>
+    /// <param name="start">Wo sie losgehen, ohne Angabe am Fuß der Wand.</param>
+    /// <param name="haken">Wollen sie Haken zum Hochziehen nehmen, wenn sie Trittleitern dabeihaben?</param>
+    public IReadOnlyList<Vorschlag> KurzeRoutenFuer(Entscheiden.Mitglied wer, int wand, bool nurEinTag = false, int start = -1, bool haken = true, int wieviele = 3, int tag = 0)
+    {
+        if (wer.Karte is not { } karte) throw new ArgumentException("Er braucht eine eigene Karte", nameof(wer));
+        var kopf = Plankopf.Von(wer.Wer, Eigenschaften, haken && wer.Geher.Ausstattung.Hat(Bewegung.Teil.Trittleitern));
+        return Linienplaner.KurzeFuerAndere(karte, kopf, wand, start >= 0 ? new[] { start } : Linienplaner.Rand(wand).Unten, wer.Nummer, wieviele, tag, nurEinTag);
+    }
+
     private void SpeichereLinien(JsonObject stand)
     {
         if (Welt is not null && _linienbuch is { Leer: false } && ReferenceEquals(_linienbuchWelt, Welt)) stand[LinienImStand] = _linienbuch.Speichern();
