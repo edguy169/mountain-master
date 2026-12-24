@@ -1,0 +1,771 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MATTHES_CREST",
+ "name": "Matthes Crest",
+ "hoehe": 3323,
+ "lat": 37.82384,
+ "lon": -119.39718,
+ "gestein": [
+  {
+   "was": "Ganzer Grat",
+   "gestein": "Granit mit großen Kristallen, im Nordteil brüchiger",
+   "fest": "fest",
+   "quelle": "https://www.mountainproject.com/route/106831303/anduril"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel",
+   "lat": 37.82384,
+   "lon": -119.39718,
+   "z": 3323,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest",
+   "bemerkung": "Höchster Punkt. Mountain Project nennt 3318 m, SummitPost 3328 m, der Führer von 1954 über 3322 m. Die Massivliste nennt 3201 m, das ist falsch."
+  },
+  {
+   "art": "gipfel",
+   "name": "Südgipfel",
+   "lat": 37.822,
+   "lon": -119.3979,
+   "z": 3303,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/south-to-north-traverse/155724"
+  },
+  {
+   "art": "scharte",
+   "name": "Scharte zwischen den Gipfeln",
+   "lat": 37.8225,
+   "lon": -119.3977,
+   "z": 3287,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/south-to-north-traverse/155724"
+  },
+  {
+   "art": "markant",
+   "name": "Kieferngruppe am Südeinstieg",
+   "lat": 37.81863,
+   "lon": -119.39939,
+   "z": 3175,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+  },
+  {
+   "art": "markant",
+   "name": "Nordende des Grats",
+   "lat": 37.8333,
+   "lon": -119.3945,
+   "z": 3273,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest"
+  },
+  {
+   "art": "lager",
+   "name": "Matthes Lake",
+   "lat": 37.809,
+   "lon": -119.393,
+   "z": 2990,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/384",
+   "bemerkung": "Lagerplatz mit Wasser südlich des Grats. Lage und Höhe geschätzt."
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MATTHES_CREST_SOUTH_TO_NORTH_CREST_TRAVERSE",
+   "name": "South-to-North Crest Traverse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": [
+    "Charles Wilts",
+    "Ellen Wilts"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.7, Grade IV",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg über der Kieferngruppe",
+     "lat": 37.81863,
+     "lon": -119.39939,
+     "z": 3175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 37.8192,
+     "lon": -119.3987,
+     "z": 3267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Messerschneide",
+     "lat": 37.8205,
+     "lon": -119.3981,
+     "z": 3285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand unter dem Südgipfel",
+     "lat": 37.8215,
+     "lon": -119.3979,
+     "z": 3296,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 37.822,
+     "lon": -119.3979,
+     "z": 3303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte zwischen den Gipfeln",
+     "lat": 37.8225,
+     "lon": -119.3977,
+     "z": 3287,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 37.82384,
+     "lon": -119.39718,
+     "z": 3323,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Knubbelige Südwand links der Mitte",
+     "von_z": 3175,
+     "bis_z": 3235,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    },
+    {
+     "name": "Breiter Riss schräg zum Grat",
+     "von_z": 3235,
+     "bis_z": 3267,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    },
+    {
+     "name": "Messerscharfer Grat, meist gehend geklettert",
+     "von_z": 3267,
+     "bis_z": 3290,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    },
+    {
+     "name": "Riss auf der Westseite zum Südgipfel, Schlüsselstelle",
+     "von_z": 3290,
+     "bis_z": 3303,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    },
+    {
+     "name": "Bänder auf der Ostseite in die Scharte",
+     "von_z": 3303,
+     "bis_z": 3305,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    },
+    {
+     "name": "Luftige Wand aus der Scharte zum Nordgipfel",
+     "von_z": 3305,
+     "bis_z": 3323,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north",
+    "https://summitpost.org/south-to-north-traverse/155724",
+    "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/384"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Der Grat ist rund 800 m lang und wird überwiegend waagrecht geklettert, das bilden die nach Höhe geordneten Abschnitte nicht ab. Vom Südgipfel geht es kurz runter in die Scharte. Die erste Begehung des Berges 1931 nennt keinen Weg, die Südkante wurde im Juni 1947 von Charles und Ellen Wilts erstmals geklettert.",
+   "gesucht": [
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
+    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
+    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MATTHES_CREST_NORTH_RIDGE",
+   "name": "North Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.6 bis 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Platten westlich unter dem Nordende",
+     "lat": 37.8333,
+     "lon": -119.3959,
+     "z": 3269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordende des Grats",
+     "lat": 37.8333,
+     "lon": -119.3945,
+     "z": 3273,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei kleine Türme",
+     "lat": 37.8315,
+     "lon": -119.3949,
+     "z": 3271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langes waagrechtes Gratstück",
+     "lat": 37.829,
+     "lon": -119.3955,
+     "z": 3242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstufen mit Hangelquerung",
+     "lat": 37.8265,
+     "lon": -119.3959,
+     "z": 3269,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gipfelschneide",
+     "lat": 37.8245,
+     "lon": -119.3969,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 37.82384,
+     "lon": -119.39718,
+     "z": 3323,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattenhänge zum Nordende",
+     "von_z": 3269,
+     "bis_z": 3273,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest"
+    },
+    {
+     "name": "Kleine Türme, umgehbar",
+     "von_z": 3273,
+     "bis_z": 3282,
+     "baustein": "Leichter Fels",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest"
+    },
+    {
+     "name": "Schmale Schneide mit kurzen Stufen",
+     "von_z": 3282,
+     "bis_z": 3296,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest"
+    },
+    {
+     "name": "Überhängende Hangelquerung, umgehbar",
+     "von_z": 3296,
+     "bis_z": 3305,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest"
+    },
+    {
+     "name": "Kante zum Nordgipfel mit Spreizschritt über die Lücke",
+     "von_z": 3305,
+     "bis_z": 3323,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest",
+    "https://summitpost.org/north-ridge/158626"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Jahr und Erstbegeher unbekannt. SummitPost bewertet mit 5.6, Mountain Project nennt 5.7 bis 5.8 an den schwersten Stellen. Der Grat geht mehrfach runter und wieder rauf, die Höhen der Abschnitte sind nur ungefähr.",
+   "gesucht": [
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
+    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
+    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MATTHES_CREST_ANDURIL",
+   "name": "Anduril",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2007,
+   "erstbegeher": [
+    "Greg Barnes",
+    "Karin Wuhrmann",
+    "Florence Scholl",
+    "Maki Grossnick"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.10-",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Band rechts unter der Startscharte",
+     "lat": 37.8186,
+     "lon": -119.3992,
+     "z": 3135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Stand in der Ostwand",
+     "lat": 37.8187,
+     "lon": -119.39905,
+     "z": 3175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Stand",
+     "lat": 37.8188,
+     "lon": -119.39895,
+     "z": 3215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Grat",
+     "lat": 37.819,
+     "lon": -119.3988,
+     "z": 3255,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandkletterei an großen Kristallen",
+     "von_z": 3135,
+     "bis_z": 3175,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106831303/anduril"
+    },
+    {
+     "name": "Knubbelige Wand",
+     "von_z": 3175,
+     "bis_z": 3215,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106831303/anduril"
+    },
+    {
+     "name": "Obere Wand zum Grat",
+     "von_z": 3215,
+     "bis_z": 3255,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106831303/anduril"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106831303/anduril",
+    "https://www.mountainproject.com/area/106008975/matthes-crest",
+    "https://summitpost.org/south-to-north-traverse/climbers-log/155724/d-111929"
+   ],
+   "offen": "Vier Seillängen mit etwa 140 m, als anderer Start der Überschreitung gedacht. Lage der schwersten Stelle, Art der Sicherung und alle Höhen sind geschätzt. Die Route endet auf dem Grat, nicht auf dem Gipfel.",
+   "gesucht": [
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
+    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
+    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MATTHES_CREST_LEICHTESTER_WEG",
+   "name": "Ostwand unter dem Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Klasse 4",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Geröllhang östlich unter dem Grat",
+     "lat": 37.82384,
+     "lon": -119.3952,
+     "z": 3149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Nordgipfel",
+     "lat": 37.82384,
+     "lon": -119.3962,
+     "z": 3194,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": 37.82384,
+     "lon": -119.3967,
+     "z": 3244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 37.82384,
+     "lon": -119.39718,
+     "z": 3323,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll und Sand zum Wandfuß",
+     "von_z": 3149,
+     "bis_z": 3194,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Unterer Teil der Ostwand",
+     "von_z": 3194,
+     "bis_z": 3260,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Oberer Teil der Ostwand",
+     "von_z": 3260,
+     "bis_z": 3323,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 58,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/384"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Route 1 des Führers von 1954, er beschreibt sie nur in einem Satz. Jahr und Erstbegeher des Wegs unbekannt, die ersten auf dem Grat waren 1931 Eichorn, Dawson und Brem.",
+   "gesucht": [
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
+    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
+    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MATTHES_CREST_ABSTIEG",
+   "name": "Abseilen nach Westen vom Nordgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.7 (als Abseilstrecke)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wiesen westlich unter dem Grat",
+     "lat": 37.82384,
+     "lon": -119.3983,
+     "z": 3202,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 37.82384,
+     "lon": -119.3978,
+     "z": 3230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischenstand in der Westwand",
+     "lat": 37.82384,
+     "lon": -119.39745,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 37.82384,
+     "lon": -119.39718,
+     "z": 3323,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll am Wandfuß",
+     "von_z": 3202,
+     "bis_z": 3230,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north"
+    },
+    {
+     "name": "Zweites Abseilen an doppeltem Seil",
+     "von_z": 3230,
+     "bis_z": 3275,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north",
+     "abseilen": true,
+     "hoehe_m": 45
+    },
+    {
+     "name": "Erstes Abseilen vom Gipfel",
+     "von_z": 3275,
+     "bis_z": 3323,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north",
+     "abseilen": true,
+     "hoehe_m": 48
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/106008982/matthes-crest-traverse-south-to-north",
+    "https://www.mountainproject.com/route/108343012/north-ridge-of-matthes-crest",
+    "https://summitpost.org/north-ridge/158626"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Viele seilen zweimal mit doppeltem Seil nach Westen ab, andere drei bis vier Mal mit einem 60 m Seil. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Matthes Crest traverse 5.7 first ascent 1947 Charles Wilts south to north description",
+    "Matthes Crest east face class 4 route to north summit descent Echo Ridge scramble",
+    "Matthes Crest first ascent 1931 Eichorn Dawson Brem north ridge traverse history"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nicht eingetragen: The Matthes Crest Sphinx (nur Name ohne Verlauf gefunden) und die Fortsetzung der Überschreitung nördlich des Gipfels, sie ist der North Ridge in Gegenrichtung."
+}
