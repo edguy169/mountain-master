@@ -1,0 +1,1228 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES",
+ "name": "Weissmies",
+ "hoehe": 4013,
+ "lat": 46.12778,
+ "lon": 8.01194,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gneis (de.wikipedia), vergletscherte Nordwestseite, Felsflanken im Osten und Süden",
+   "fest": "normal",
+   "quelle": "https://de.wikipedia.org/wiki/Weissmies"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Weissmies",
+   "lat": 46.12778,
+   "lon": 8.01194,
+   "z": 4017,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Weissmies"
+  },
+  {
+   "art": "huette",
+   "name": "Weissmieshütte",
+   "lat": 46.14385,
+   "lon": 7.97785,
+   "z": 2726,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_WEISSMIES",
+   "quelle": "https://www.refuges.info/point/2381/refuge-garde/weissmieshtten/en/"
+  },
+  {
+   "art": "huette",
+   "name": "Hohsaas (Bergrestaurant)",
+   "lat": 46.13925,
+   "lon": 7.99173,
+   "z": 3098,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2382/gite-d-etape/hohsaashtte/en/geo:46.1392498,7.9917316"
+  },
+  {
+   "art": "huette",
+   "name": "Almagellerhütte",
+   "lat": 46.10762,
+   "lon": 8.00776,
+   "z": 2894,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/1572/refuge-garde/almagellerhtte/en/geo:46.10762,8.00776"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4013 m, 46.12778 / 8.01194), SAC und Alpenverein nennen 4017 m, ältere Karten 4023 m. Weissmieshütte 2726 m, Lage 46.14385 / 7.97785 (refuges.info, Luftbild), Hohsaas 3098 m 46.13925 / 7.99173 (refuges.info, SAC nennt 3101 m für die Bahnstation), Almagellerhütte 2894 m 46.10762 / 8.00776 (refuges.info, Luftbild). Lagginjoch, Zwischbergenpass und alle Zwischenpunkte sind geschätzt (Höhen teils belegt).",
+ "bemerkung_fehlend": "Fehlt: Linien der Nordwestwandrouten (Vanis, HaJa) und ihr Zugang, Partner von Vanis 1971, Jahr und Begleiter der Nordgrat-Erstbesteigung von 1884, Beschreibung des Südwestgrats (Triftgrat) und der Ostwand, Neigungen in Zahlen, belegte Route der Erstbesteigung von 1855. Die SAC-Seiten zu mehreren Routen waren nur als Liste im Archiv lesbar.",
+ "routen": [
+  {
+   "id": "ROUTE_WEISSMIES_NORMAL_ROUTE_VIA_HOHSAAS",
+   "name": "Normalweg von Hohsaas über Triftgletscher und Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1855,
+   "erstbegeher": "Jakob Christian Heusser und Peter Josef Zurbriggen, 1855 (SAC-Portal)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC), WS (SAC Walliser Alpen 2009)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordrand des Triftgletschers",
+     "lat": 46.1381,
+     "lon": 7.99375,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triftgletscher, Wende nach Südosten",
+     "lat": 46.13581,
+     "lon": 7.99779,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triftgletscher, Querung durch große Spalten",
+     "lat": 46.13409,
+     "lon": 8.00082,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel der Firnschulter",
+     "lat": 46.13065,
+     "lon": 8.00689,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnrücken, Beginn des Steilstücks",
+     "lat": 46.12927,
+     "lon": 8.00931,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg, fast eine Fahrstraße, vom Gipfel der Bahn zum Nordrand des Triftgletschers",
+     "von_z": 3101,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Triftgletscher, zwischen den Spalten nach Süden, dann nach Osten und Südosten, lose Blöcke auf dem Firn",
+     "von_z": 3080,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Bei etwa 3280 m nach Südosten, bei etwa 3400 m nach Westen durch weitere große Spalten, teils mit Leitern und Brücken der Führer",
+     "von_z": 3280,
+     "bis_z": 3400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162"
+    },
+    {
+     "name": "Firnschulter unter der Westflanke bis zum Sattel, Eisschlag und Serac von der Westflanke oberhalb",
+     "von_z": 3400,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Firnrücken mit Wechten Richtung Gipfel",
+     "von_z": 3780,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162"
+    },
+    {
+     "name": "Steileres Stück, bei Eis heikel, dann Gipfelflanke nach Osten",
+     "von_z": 3900,
+     "bis_z": 4017,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421",
+    "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162",
+    "https://summitpost.org/weissmies/150231",
+    "https://www.bergwelten.com/t/s/26164",
+    "https://www.tourentipp.com/portal/touren/324/pdf/get",
+    "https://www.alpenverein.de/244-3",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://en.wikipedia.org/wiki/Weissmies",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/weissmies",
+    "https://www.gulliver.it/?p=114785",
+    "https://www.refuges.info/point/2382/gite-d-etape/hohsaashtte/en/geo:46.1392498,7.9917316"
+   ],
+   "offen": "Normalweg von Hohsaas über die Nordwestflanke (SAC-Portal: PD, 3:30 h, 917 m Aufstieg, nur 20 m Abstieg; von der Hohsaas-Station (3101 m) am Rand des Triftgletschers bei etwa 3100 m aufs Eis, zwischen den Spalten nach Süden, dann nach Osten und Südosten, bei etwa 3280 m nach Südosten, bei etwa 3400 m durch weitere Spalten nach Westen, dann zur Firnschulter westnordwestlich von P. 3814, links zum Sattel bei etwa 3780 m, über den Firnrücken zu einem Steilstück, das bei Eis heikel sein kann, und die letzte Firnflanke nach Osten zum Gipfel; SAC nennt Spalten und Eisschlag aus der Westflanke, in der zweiten Sommerhälfte oft kaum begehbar; SummitPost: PD, Schnee und Eis bis 40 Grad, rund 1050 m ab Hohsaas, 3 bis 4 h, Wechten am Gipfelgrat; Bergwelten: WNW-Flanke bis zum Sattel auf 3780 m, dann zum Gipfel). Jahr 1855, laut SAC-Portal Geschichte Jakob Christian Heusser mit Peter Josef Zurbriggen, Ende August 1855 (Wikipedia und Saas-Fee nennen ebenfalls 1855, Bergwelten 1856). Auf welcher Linie die Erstbesteigung verlief, geben die Quellen unterschiedlich an (Wikipedia über den Triftgrat, SummitPost und Bergwelten über die Südostseite bzw. den Südostgrat, de.wikipedia mit Ausgangspunkt Almageller Alp, das SAC-Portal ordnet den Eintrag der Nordwestflanke zu). Hier steht der Eintrag des SAC-Portals. Rang 4 und frei true sind Annahmen (kleine Partie, keine Belagerung). Höhe 4017 m (SAC, SummitPost, Alpenverein), die Massivliste hat 4013 m, ältere Karten 4023 m (Eiskappe 6 m niedriger geworden laut Alpenverein). Hohsaas 3101 m nach SAC, refuges.info 3098 m. Der Südwestgrat (Triftgrat) wird hier nicht als eigene Route geführt (SAC-Archiv: Triftgrat PD, SummitPost PD+ III). Die Höhen 3080, 3280, 3400, 3780 stehen im SAC-Text, 3900 ist geschätzt, die Neigungen nennt SAC nicht (SummitPost: bis 40 Grad). Der Weg geht zuerst etwa 20 m runter (3101 auf 3080 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Weissmies Normalweg Hohsaas Erstbesteigung 1855 Schwierigkeit Trifthorn Südgrat",
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421",
+    "Abruf https://summitpost.org/trift-glacier-to-triftgrat-normal/164162",
+    "Abruf https://www.bergwelten.com/t/s/26164"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WEISSMIES_SOUTH_RIDGE",
+   "name": "Südsüdostgrat von der Almagellerhütte über den Zwischbergenpass",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WS+/2a (SAC 2009), PD (SummitPost)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Almagellerhütte",
+     "lat": 46.10762,
+     "lon": 8.00776,
+     "z": 2894,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zwischbergenpass",
+     "lat": 46.11871,
+     "lon": 8.01006,
+     "z": 3260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Dreieckshangs",
+     "lat": 46.12234,
+     "lon": 8.01081,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des Firnhangs",
+     "lat": 46.12551,
+     "lon": 8.01147,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsvorgipfel (Beginn)",
+     "lat": 46.12687,
+     "lon": 8.01175,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsvorgipfel (Ende)",
+     "lat": 46.12733,
+     "lon": 8.01185,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Treppen hinab, dann Steinmänner und rot-weiße Markierungen zum Zwischbergenpass (T3)",
+     "von_z": 2894,
+     "bis_z": 3260,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690"
+    },
+    {
+     "name": "Südsüdostgrat, überwiegend fester Fels, meist I bis I+",
+     "von_z": 3260,
+     "bis_z": 3500,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/244-3"
+    },
+    {
+     "name": "Durchgehender dreieckiger Schneehang, Seil nur für Unsichere nötig",
+     "von_z": 3500,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690"
+    },
+    {
+     "name": "Schneegrat bis zum felsigen Vorgipfel",
+     "von_z": 3850,
+     "bis_z": 3960,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690"
+    },
+    {
+     "name": "Felsiger Vorgipfel, Schlingen nützlich",
+     "von_z": 3960,
+     "bis_z": 4000,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690"
+    },
+    {
+     "name": "Etwa 60 m langer Schneegrat zum Gipfel",
+     "von_z": 4000,
+     "bis_z": 4017,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/244-3",
+    "https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690",
+    "https://summitpost.org/weissmies/150231",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://www.bergwelten.com/a/bergportrait-weissmies-4-023-m",
+    "https://en.wikipedia.org/wiki/Weissmies",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/weissmies",
+    "https://www.refuges.info/point/1572/refuge-garde/almagellerhtte/en/geo:46.10762,8.00776"
+   ],
+   "offen": "Südsüdostgrat von der Almagellerhütte (Alpenverein: Hütte bis Zwischbergenpass 1 h, 350 Hm, T3, dann Pass bis Gipfel WS+, UIAA II, 3 h, 780 Hm, ein Schritt I im Firngrat, fester Fels; SummitPost: PD, 1123 m ab Hütte, etwa 3,5 h, nach dem Pass links auf den Grat, dreieckiger Schneehang ab etwa 3500 m, Schneegrat zum felsigen Vorgipfel, danach etwa 60 m Schneegrat zum Gipfel; SAC-Archiv: SSE-Grat WS+/2a (2009), PD+/2 (2017), PD- (1991)). Die Platzhalter-ID heißt 'South Ridge' mit dem Jahr 1884, diese Jahreszahl gehört laut SummitPost zum Nordgrat (Johan Peter Zurbriggen, 25. August 1884), nicht zum Südgrat, deshalb ist hier Jahr und Person leer. Bergwelten und SummitPost nennen den Südostgrat als Weg der Erstbesteigung von 1855 (Bergwelten: 1856), das SAC-Portal ordnet die Erstbesteigung der Nordwestflanke zu, das ist nicht aufgelöst. Der Zwischbergenpass hat 3260 m laut Wikipedia des Berges, der Alpenverein rechnet 2894 plus 350 Hm. Die Höhen 3500 (SummitPost), 3260, 4017 sind belegt, 3850, 3960, 4000 sind geschätzt, die Neigungen nennt SummitPost nur für den Abstieg (35 Grad).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Weissmies Normalweg Hohsaas Erstbesteigung 1855 Schwierigkeit Trifthorn Südgrat",
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://www.alpenverein.de/244-3",
+    "Abruf https://Summitpost.org/weissmies-traverse-from-nw-flank-to-sse-ridge/158690",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_WEISSMIES_NORDGRAT_VOM_LAGGINJOCH",
+   "name": "Nordgrat vom Lagginjoch",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1884,
+   "erstbegeher": "Johan Peter Zurbriggen, 1884 (SummitPost)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS+/4a (SAC), AD+ (SummitPost)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hohlaubgletscher",
+     "lat": 46.14005,
+     "lon": 7.99902,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagginjoch",
+     "lat": 46.14103,
+     "lon": 8.00794,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Platte am Grat (IV)",
+     "lat": 46.1397,
+     "lon": 8.00834,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 46.13242,
+     "lon": 8.01054,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg am Geissrücken ostwärts, ab etwa 3200 m im Geröll bis zum Gletscher",
+     "von_z": 3101,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    },
+    {
+     "name": "Über den Hohlaubgletscher zum Lagginjoch, die letzten Meter über lockeren Fels",
+     "von_z": 3300,
+     "bis_z": 3499,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    },
+    {
+     "name": "Erste Platte direkt am Grat, IV, mit Haken und Bohrhaken",
+     "von_z": 3499,
+     "bis_z": 3560,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    },
+    {
+     "name": "Steiler Grat, viele Stellen III bis III+ an kleinen ausgesetzten Platten, Türme umgehbar",
+     "von_z": 3560,
+     "bis_z": 3880,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    },
+    {
+     "name": "Nach dem Vorgipfel verschneiter Grat zum Gipfel ohne Schwierigkeit",
+     "von_z": 3880,
+     "bis_z": 4017,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainpassion.blogspot.com/2024",
+    "https://summitpost.org/weissmies/150231",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/weissmies"
+   ],
+   "offen": "Nordgrat vom Lagginjoch (Mountainpassion-Bericht vom 12.09.2022: von der Bergstation Hohsaas (3140 m dort genannt) auf dem markierten Weg am Geissrücken nach Osten, ab etwa 3200 m im Geröll, auf den Gletscher bei etwa 3300 m, über den Hohlaubgletscher zum Lagginjoch (3499 m, letzte Meter lockerer Fels), etwa 1 h; Grat 3 bis 5 h, erste Platte IV mit Haken und Bohrhaken, viele Stellen III bis III+, Vorgipfel, Grat wird schmal, verschneiter Grat zum Gipfel; SAC-Archiv: Von Hohsaas (N-Grat) ZS+/4a (Walliser Alpen 2009 und 2015), AD+/4a (2017); SummitPost: AD+ (UIAA IV), Erstbesteigung am 25. August 1884 durch Johan Peter Zurbriggen). Der Mountainpassion-Bericht nennt Hohsaas 3140 m, hier 3101 m nach SAC. Ob Johan Peter Zurbriggen 1884 allein ging oder mit Begleitern, steht nicht in der gelesenen Quelle, deshalb Rang und frei leer. Die Höhen 3300, 3499 sind belegt (Bericht), 3560, 3880 sind geschätzt, ebenso die Neigungen. Das SAC-Archiv nennt viele Zugangsvarianten zum Nordgrat (obere Geissrück, P. 3830, P. 3965), sie sind hier nicht einzeln geführt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Weissmies Normalweg Hohsaas Erstbesteigung 1855 Schwierigkeit Trifthorn Südgrat",
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "Abruf https://mountainpassion.blogspot.com/2024",
+    "Abruf https://summitpost.org/weissmies/150231"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WEISSMIES_DIRECT_NORTHWEST_FACE_VANIS_1971",
+   "name": "Direkte Nordwestwand (Vanis-Route)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "Erich Vanis mit Partner (Name nicht belegt), 1971 (Alpinwiki)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (SAC-Archiv), TD- (Gulliver)",
+   "grad_uiaa": "V",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triftgletscher unter der Wand",
+     "lat": 46.13524,
+     "lon": 7.9988,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": 46.13122,
+     "lon": 8.00588,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über den Triftgletscher zum Wandfuß",
+     "von_z": 3101,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Klassische Firn- und Eishänge im unteren Teil der Wand",
+     "von_z": 3400,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/weissmies-diretta-nord-ovest-via-vanis"
+    },
+    {
+     "name": "Obere Wand mit Serac, Eiswand zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 4017,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/weissmies-diretta-nord-ovest-via-vanis"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=13428",
+    "https://www.dav-eifel.de/verein/berichte&page=8&page=14&page=3&page=3&page=1&page=5&page=4&page=7&page=14&page=12&page=19&page=2&page=17&page=7&page=14&page=15&page=13&page=17?id=609",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://www.gulliver.it/?p=114785",
+    "https://mono.gulliver.it/itinerari/weissmies-diretta-nord-ovest-via-vanis",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+   ],
+   "offen": "Nur Name, Jahr und Grad sind belegt. Alpinwiki führt die Weißmies Direkte Nordwestwand bei Erich Vanis als Neuroute von 1971, ein Bericht des Alpenvereins Eifel nennt sie 1971 von Vanis und Partner erstbegangen, Partner nicht genannt, und sagt, die Wand existiere als Eiswand nicht mehr. Das SAC-Archiv führt die Zentralroute (voie Vanis) mit TD, Gulliver führt die Direkte Nordwest, via Vanis, mit TD-, 923 m Aufstieg, Nordwest-Exposition, und beschreibt klassische Hänge am Anfang und eine Seraczone am Ende. Die Einteilung in Hänge und Eiswand folgt nur dieser Kurzbeschreibung, Neigungen und Höhen der Abschnitte sind geschätzt. Als Zugang ist die Bergstation Hohsaas angenommen (923 m passen dazu). Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "Abruf https://alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=13428",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "Abruf https://www.gulliver.it/?p=114785"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_WEISSMIES_NORTHWEST_FACE_HAJA_DIAGONAL_1993",
+   "name": "Nordwestwand, HaJa-Diagonale",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "erstbegeher": "Haroen Schijf (Mitbegeher nicht belegt), 1993 (SAC, Die Alpen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD (SAC-Archiv, Zuordnung nicht belegt)",
+   "grad_uiaa": "V",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Triftgletscher unter der Wand",
+     "lat": 46.13524,
+     "lon": 7.9988,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Mitteleises",
+     "lat": 46.13294,
+     "lon": 8.00285,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 46.12984,
+     "lon": 8.0083,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zugang über den Triftgletscher zum Wandfuß",
+     "von_z": 3101,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Untere Wand, Firn und Eis",
+     "von_z": 3400,
+     "bis_z": 3650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/ein-hollaender-auf-abwegen-24284"
+    },
+    {
+     "name": "Eis des Mittelteils der Nordwestwand",
+     "von_z": 3650,
+     "bis_z": 3900,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/ein-hollaender-auf-abwegen-24284"
+    },
+    {
+     "name": "Obere Wand bis zum Gipfel",
+     "von_z": 3900,
+     "bis_z": 4017,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/de/die-alpen/ein-hollaender-auf-abwegen-24284"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.sac-cas.ch/de/die-alpen/ein-hollaender-auf-abwegen-24284",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+   ],
+   "offen": "Nur Name, Jahr und ein Beteiligter sind belegt. Das SAC-Magazin Die Alpen zeigt Haroen Schijf 1993 vor der Durchsteigung der HaJa-Diagonalen in der Weissmies-Nordwestwand und im Eis des Mittelteils bei der Erstbegehung, ein weiteres Foto zeigt Jan Schellekens und Haroen Schijf am Wandfuß (ob beide zusammen kletterten, steht dort nicht). Grad, Länge, Linie und Zugang stehen in der Seite nicht. Das SAC-Archiv führt eine 'voie diagonale (Via diagonale)' in der Nordwestwand mit TD, die Gleichsetzung mit der HaJa-Diagonalen ist nicht belegt. Hohsaas als Zugang ist angenommen. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "Abruf https://www.sac-cas.ch/de/die-alpen/ein-hollaender-auf-abwegen-24284",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_WEISSMIES_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg von Hohsaas über den Triftgletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1855,
+   "erstbegeher": "Jakob Christian Heusser und Peter Josef Zurbriggen, 1855 (SAC-Portal)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC), WS (SAC Walliser Alpen 2009)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordrand des Triftgletschers",
+     "lat": 46.1381,
+     "lon": 7.99375,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triftgletscher, Wende nach Südosten",
+     "lat": 46.13581,
+     "lon": 7.99779,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triftgletscher, Querung durch große Spalten",
+     "lat": 46.13409,
+     "lon": 8.00082,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel der Firnschulter",
+     "lat": 46.13065,
+     "lon": 8.00689,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnrücken, Beginn des Steilstücks",
+     "lat": 46.12927,
+     "lon": 8.00931,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg, fast eine Fahrstraße, vom Gipfel der Bahn zum Nordrand des Triftgletschers",
+     "von_z": 3101,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Triftgletscher, zwischen den Spalten nach Süden, dann nach Osten und Südosten, lose Blöcke auf dem Firn",
+     "von_z": 3080,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Bei etwa 3280 m nach Südosten, bei etwa 3400 m nach Westen durch weitere große Spalten, teils mit Leitern und Brücken der Führer",
+     "von_z": 3280,
+     "bis_z": 3400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162"
+    },
+    {
+     "name": "Firnschulter unter der Westflanke bis zum Sattel, Eisschlag und Serac von der Westflanke oberhalb",
+     "von_z": 3400,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Firnrücken mit Wechten Richtung Gipfel",
+     "von_z": 3780,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162"
+    },
+    {
+     "name": "Steileres Stück, bei Eis heikel, dann Gipfelflanke nach Osten",
+     "von_z": 3900,
+     "bis_z": 4017,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421",
+    "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162",
+    "https://summitpost.org/weissmies/150231",
+    "https://www.bergwelten.com/t/s/26164",
+    "https://www.tourentipp.com/portal/touren/324/pdf/get",
+    "https://www.alpenverein.de/244-3",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://en.wikipedia.org/wiki/Weissmies",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/weissmies",
+    "https://www.gulliver.it/?p=114785",
+    "https://www.refuges.info/point/2382/gite-d-etape/hohsaashtte/en/geo:46.1392498,7.9917316"
+   ],
+   "offen": "Wikipedia: leichteste Route PD, einfache Schneetour, Alpenverein: auf dem Normalweg einer der leichtesten Viertausender der Alpen. Das SAC-Archiv von 1991 gibt für den Südostgrat PD- an, hier gilt der Normalweg als leichtester Weg. Gleiche Linie wie ROUTE_WEISSMIES_NORMAL_ROUTE_VIA_HOHSAAS, der Weg geht zuerst etwa 20 m runter.",
+   "gesucht": [
+    "Weissmies Normalweg Hohsaas Erstbesteigung 1855 Schwierigkeit Trifthorn Südgrat",
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421",
+    "Abruf https://summitpost.org/trift-glacier-to-triftgrat-normal/164162",
+    "Abruf https://www.bergwelten.com/t/s/26164"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WEISSMIES_NORMAL_ROUTE_VIA_HOHSAAS"
+  },
+  {
+   "id": "MM_NEU_WEISSMIES_ABSTIEG",
+   "name": "Üblicher Abstieg: Normalweg über den Triftgletscher nach Hohsaas",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1855,
+   "erstbegeher": "Jakob Christian Heusser und Peter Josef Zurbriggen, 1855 (SAC-Portal)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD (SAC), WS (SAC Walliser Alpen 2009)",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordrand des Triftgletschers",
+     "lat": 46.1381,
+     "lon": 7.99375,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triftgletscher, Wende nach Südosten",
+     "lat": 46.13581,
+     "lon": 7.99779,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Triftgletscher, Querung durch große Spalten",
+     "lat": 46.13409,
+     "lon": 8.00082,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel der Firnschulter",
+     "lat": 46.13065,
+     "lon": 8.00689,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnrücken, Beginn des Steilstücks",
+     "lat": 46.12927,
+     "lon": 8.00931,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Weissmies",
+     "lat": 46.12778,
+     "lon": 8.01194,
+     "z": 4017,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Weg, fast eine Fahrstraße, vom Gipfel der Bahn zum Nordrand des Triftgletschers",
+     "von_z": 3101,
+     "bis_z": 3080,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Triftgletscher, zwischen den Spalten nach Süden, dann nach Osten und Südosten, lose Blöcke auf dem Firn",
+     "von_z": 3080,
+     "bis_z": 3280,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Bei etwa 3280 m nach Südosten, bei etwa 3400 m nach Westen durch weitere große Spalten, teils mit Leitern und Brücken der Führer",
+     "von_z": 3280,
+     "bis_z": 3400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162"
+    },
+    {
+     "name": "Firnschulter unter der Westflanke bis zum Sattel, Eisschlag und Serac von der Westflanke oberhalb",
+     "von_z": 3400,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    },
+    {
+     "name": "Firnrücken mit Wechten Richtung Gipfel",
+     "von_z": 3780,
+     "bis_z": 3900,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162"
+    },
+    {
+     "name": "Steileres Stück, bei Eis heikel, dann Gipfelflanke nach Osten",
+     "von_z": 3900,
+     "bis_z": 4017,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421",
+    "https://summitpost.org/trift-glacier-to-triftgrat-normal/164162",
+    "https://summitpost.org/weissmies/150231",
+    "https://www.bergwelten.com/t/s/26164",
+    "https://www.tourentipp.com/portal/touren/324/pdf/get",
+    "https://www.alpenverein.de/244-3",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/2192/archive",
+    "https://en.wikipedia.org/wiki/Weissmies",
+    "https://www.saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/weissmies",
+    "https://www.gulliver.it/?p=114785",
+    "https://www.refuges.info/point/2382/gite-d-etape/hohsaashtte/en/geo:46.1392498,7.9917316"
+   ],
+   "offen": "SAC-Portal: Abstieg über die Aufstiegsroute, Alpenverein: im Abstieg von Weissmies zur Weissmieshütte WS, Eis bis 40 Grad, Spaltenzonen angeseilt. Gleiche Linie wie ROUTE_WEISSMIES_NORMAL_ROUTE_VIA_HOHSAAS, der Weg geht zuerst etwa 20 m runter.",
+   "gesucht": [
+    "Weissmies Normalweg Hohsaas Erstbesteigung 1855 Schwierigkeit Trifthorn Südgrat",
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/weissmies-2192/alpinism/from-hohsaas-via-the-northwest-flank-421",
+    "Abruf https://summitpost.org/trift-glacier-to-triftgrat-normal/164162",
+    "Abruf https://www.bergwelten.com/t/s/26164"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_WEISSMIES_NORMAL_ROUTE_VIA_HOHSAAS"
+  }
+ ]
+}

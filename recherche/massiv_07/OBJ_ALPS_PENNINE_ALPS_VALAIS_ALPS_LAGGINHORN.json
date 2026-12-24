@@ -1,0 +1,1007 @@
+{
+ "ziel": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LAGGINHORN",
+ "name": "Lagginhorn",
+ "hoehe": 4010,
+ "lat": 46.15722,
+ "lon": 8.00306,
+ "gestein": [
+  {
+   "was": "Gesamter Berg",
+   "gestein": "Gesteinsart nicht belegt, felsiger Westgrat mit Platten, Schutt und brüchigen Gipfelfelsen (SAC)",
+   "fest": "brüchig",
+   "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lagginhorn",
+   "lat": 46.15722,
+   "lon": 8.00306,
+   "z": 4010,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Lagginhorn"
+  },
+  {
+   "art": "huette",
+   "name": "Weissmieshütte",
+   "lat": 46.14385,
+   "lon": 7.97785,
+   "z": 2726,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": "CAMP_ALPS_WEISSMIES",
+   "quelle": "https://www.refuges.info/point/2381/refuge-garde/weissmieshtten/en/"
+  },
+  {
+   "art": "huette",
+   "name": "Hohsaas (Bergrestaurant)",
+   "lat": 46.13925,
+   "lon": 7.99173,
+   "z": 3098,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.refuges.info/point/2382/gite-d-etape/hohsaashtte/en/geo:46.1392498,7.9917316"
+  }
+ ],
+ "bemerkung_orte": "Gipfel und Koordinaten nach der Massivliste (4010 m, 46.15722 / 8.00306). Weissmieshütte 2726 m, Lage 46.14385 / 7.97785 (refuges.info, Luftbild), Hohsaas 3098 m 46.13925 / 7.99173 (refuges.info, SAC 3101 m). Das Laggin-Biwak (2425 m laut SummitPost), das Lagginjoch, das Fletschjoch und alle Zwischenpunkte sind geschätzt oder fehlen.",
+ "bemerkung_fehlend": "Fehlt: Linie und Zeiten des Südgrats (die SAC-Seite war nur mit Anmeldung lesbar), Beschreibung von Nordgrat (nur als Teil der Überschreitung gelesen), Ostsporn (AD+, III laut SummitPost) und der Gletschervariante des Normalwegs, Jahr der ersten Überschreitung des Südgrats, Lage des Laggin-Biwaks. Die SAC-Seite zur Überschreitung war nur mit Anmeldung lesbar.",
+ "routen": [
+  {
+   "id": "ROUTE_LAGGINHORN_WSW_RIDGE_NORMAL_ROUTE",
+   "name": "Normalweg über den WSW-Grat von der Weissmieshütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1856,
+   "erstbegeher": "E. L. Ames mit drei Engländern, J. J. Imseng, F. Andenmatten und drei Saaser Führern, 1856",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a (SAC), WS (Saas-Fee)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weissmieshütte",
+     "lat": 46.14385,
+     "lon": 7.97785,
+     "z": 2726,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 2926",
+     "lat": 46.14652,
+     "lon": 7.98289,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat kurz vor P. 3231",
+     "lat": 46.14987,
+     "lon": 7.98919,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3539",
+     "lat": 46.15254,
+     "lon": 7.99424,
+     "z": 3539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke im Grat östlich davon",
+     "lat": 46.15481,
+     "lon": 7.99852,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lagginhorn",
+     "lat": 46.15722,
+     "lon": 8.00306,
+     "z": 4010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Fletschhorn bis P. 2926, dann rechts nach Osten auf Spuren und Steinmännern",
+     "von_z": 2726,
+     "bis_z": 2926,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Auf dem Grat mit leichtem Klettern bis kurz vor P. 3231 (etwa 1:30 h ab Hütte)",
+     "von_z": 2926,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Oberer WSW-Grat, rechts (südlich) um Schwierigkeiten und um P. 3539, Felsplatten",
+     "von_z": 3200,
+     "bis_z": 3539,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Zu einer Lücke weiter östlich, lange Schutthalde, das Firnfeld links ist oft vereist",
+     "von_z": 3539,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Letzte brüchige Felsen, bei Vereisung heikel, ein Schritt II, ausgesetzter Gipfelblock",
+     "von_z": 3800,
+     "bis_z": 4010,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=156412"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967",
+    "https://www.summitpost.org/view_object.php?object_id=156412",
+    "https://summitpost.org/mountain/150308",
+    "https://www.bergwelten.com/a/bergportrait-lagginhorn-4-010-m",
+    "https://en.wikipedia.org/wiki/Lagginhorn",
+    "https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
+    "https://www.bergzeit.de/magazin/tourenbericht-lagginhorn/",
+    "https://www.refuges.info/point/2381/refuge-garde/weissmieshtten/en/"
+   ],
+   "offen": "Normalweg über den WSW-Grat (SAC-Portal: PD, 2a, 4 bis 5 h, 1280 m Aufstieg, Abstieg etwa 2,5 h; von der Hütte dem Pfad Richtung Fletschhorn folgen, bei P. 2926 rechts nach Osten auf Spuren und Steinmännern, auf dem Grat mit leichtem Klettern bis kurz vor P. 3231 (etwa 1:30 h), dort stößt die Gletschervariante dazu, dann oberer WSW-Grat, rechts um Schwierigkeiten und P. 3539 zu einer Lücke weiter östlich, Felsplatten und eine lange Schutthalde, das Firnfeld links ist oft vereist, letzte brüchige Felsen können vereist sein; SAC warnt vor Steinschlag am Gipfelgrat und davor, das Lagginhorn zu unterschätzen; SummitPost: PD, ein Schritt II, Gipfelblock überraschend luftig; Saas-Fee: WS). Die alte Gletschervariante über den Lagginhorngletscher ist laut SAC wegen Steinschlag nur eingeschränkt empfohlen und hier nicht geführt. Erstbesteigung am 26. August 1856 durch E. L. Ames und drei weitere Engländer mit Pfarrer Johann Josef Imseng, Franz Andenmatten und drei weiteren Saaser Führern über den WSW-Grat (SAC-Portal, Wikipedia, SummitPost, Bergwelten; Bergzeit: Ames wählte schon damals den heutigen Normalweg). Rang 4 und frei true sind Annahmen (große Führerpartie ohne Belagerung). Höhen 2726, 2926, 3231 (hier 3200 gesetzt), 3539 und 4010 stehen im SAC-Text, die Lücke bei 3800 m und alle Neigungen sind geschätzt. Hohsaas als Ausgangspunkt (Variante 2 des SAC, 1 h zum Gletscher) ist hier nicht geführt.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Lagginhorn Westgrat Normalweg Erstbesteigung 1856 Hohsaas Weissmieshütte",
+    "Fletschhorn Nordwestgrat Westflanke Erstbesteigung 1854 Simplon Fletschhorn Lagginhorn Überschreitung",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=156412",
+    "Abruf https://www.bergwelten.com/a/bergportrait-lagginhorn-4-010-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LAGGINHORN_FLETSCHHORN_LAGGINHORN_TRAVERSE",
+   "name": "Überschreitung Fletschhorn und Lagginhorn von der Weissmieshütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1887,
+   "erstbegeher": "W. A. B. Coolidge mit Christian und Ulrich Almer, 1887 (de.wikipedia)",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "WS+ (Saas-Fee), WS (PD)/II (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weissmieshütte",
+     "lat": 46.14385,
+     "lon": 7.97785,
+     "z": 2726,
+     "genau": "belegt"
+    },
+    {
+     "name": "Tälligletscher",
+     "lat": 46.14505,
+     "lon": 7.97911,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordrand des Tälligletschers",
+     "lat": 46.14983,
+     "lon": 7.98415,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3263 (links daran vorbei)",
+     "lat": 46.15342,
+     "lon": 7.98793,
+     "z": 3263,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Frühstücksplatz",
+     "lat": 46.15821,
+     "lon": 7.99298,
+     "z": 3530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grüebugletscher",
+     "lat": 46.1606,
+     "lon": 7.9955,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel unter dem Gipfelrücken",
+     "lat": 46.16539,
+     "lon": 8.00054,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fletschhorn (Gipfelpunkt)",
+     "lat": 46.16778,
+     "lon": 8.00306,
+     "z": 3985,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ostgrat, Übergang von Schnee zu Fels",
+     "lat": 46.16458,
+     "lon": 8.00306,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat, Fels",
+     "lat": 46.16284,
+     "lon": 8.00306,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fletschjoch",
+     "lat": 46.16197,
+     "lon": 8.00306,
+     "z": 3694,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat des Lagginhorns",
+     "lat": 46.15959,
+     "lon": 8.00306,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lagginhorn",
+     "lat": 46.15722,
+     "lon": 8.00306,
+     "z": 4010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad auf die östliche Moräne des Tälligletschers, kurz hinab zum Gletscher",
+     "von_z": 2726,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Gletscher nach Norden queren, auf der Westseite bleiben wegen Eisschlag vom Fletschhorngletscher",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Schutt im Zickzack, links an P. 3263 vorbei, Steinschlag unter dem Frühstücksplatz",
+     "von_z": 2900,
+     "bis_z": 3263,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Steiles Firn- oder Eisfeld, gute Steigeisentechnik nötig, bei Unsicherheit Eisschrauben, höher links durch Felsen zum Grat",
+     "von_z": 3263,
+     "bis_z": 3530,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Firnrücken nach Osten auf den Grüebugletscher",
+     "von_z": 3530,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Grüebugletscher diagonal nach Norden, dann nach Osten zum Sattel, große Spalten",
+     "von_z": 3600,
+     "bis_z": 3840,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": true,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Einfacher breiter Rücken zum Gipfel",
+     "von_z": 3840,
+     "bis_z": 3985,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/fletschhorn-7781/alpinism/from-the-weissmieshuette-via-the-west-flank-and-the-nw-ridge-688/"
+    },
+    {
+     "name": "Ostgrat abwärts, zuerst Schnee",
+     "von_z": 3985,
+     "bis_z": 3820,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=612105"
+    },
+    {
+     "name": "Dann Fels, bis zum breiten flachen Firnfeld nahe dem Joch",
+     "von_z": 3820,
+     "bis_z": 3720,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=612105"
+    },
+    {
+     "name": "Breites flaches Firnfeld des Fletschjochs, einzelne Spalten",
+     "von_z": 3720,
+     "bis_z": 3694,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-ridge-traverse-fletschh-lagginh/162902"
+    },
+    {
+     "name": "Nordgrat des Lagginhorns, UIAA II bis III, schön und ausgesetzt",
+     "von_z": 3694,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lagginhorn-4010m/413751"
+    },
+    {
+     "name": "Oberer Nordgrat zum Gipfel",
+     "von_z": 3850,
+     "bis_z": 4010,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/lagginhorn-4010m/413751"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/lagginhorn-4010m/413751",
+    "https://summitpost.org/north-ridge-traverse-fletschh-lagginh/162902",
+    "https://www.gulliver.it/?p=612105",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/traverse-fletschhorn-lagginhorn-6609/",
+    "https://www.dewiki.de/Lexikon/Fletschhorn",
+    "https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
+    "https://summitpost.org/mountain/150308",
+    "https://www.refuges.info/point/2381/refuge-garde/weissmieshtten/en/"
+   ],
+   "offen": "Überschreitung von der Weissmieshütte über das Fletschhorn zum Lagginhorn (SummitPost: WS (PD)/II, Route 558, Hütte, P. 3263 neben dem Jegihorn, Grüebugletscher mit großen Spalten, Nordwestgrat des Fletschhorns, Abstieg zum Fletschjoch 3694 m, Nordgrat zum Lagginhorn UIAA II bis III, schön; Zeiten Hütte bis Fletschhorn 5 h, Fletschhorn bis Fletschjoch 0,5 h, Joch bis Lagginhorn 1,5 h, Lagginhorn bis Hütte 2,5 h, zusammen 9,5 h; Saas-Fee: Überschreitung WS+; Gulliver: Ostgrat vom Fletschhorn zuerst Schnee, dann Fels zum flachen Firnfeld nahe dem Joch). Die erste Überschreitung machte laut de.wikipedia am 27. Juli 1887 W. A. B. Coolidge mit den Führern Christian und Ulrich Almer über das Fletschjoch (3688 m dort, SummitPost 3694 m, hier 3694 m), die Platzhalter-ID nennt 1930. Rang 4 und frei true sind Annahmen (Führerpartie). Die SAC-Seite zur Überschreitung war nur mit Anmeldung lesbar, ihr Inhalt fließt nicht ein. Der Abstieg vom Lagginhorn (Westgrat) ist in der Linie nicht enthalten. Der Aufstieg zum Fletschhorn entspricht dem Normalweg (Westflanke und Nordwestgrat), er ist hier mit seinen Höhen und Neigungen noch einmal angesetzt. Die Höhen 3820 und 3720 sowie die Lage des Fletschjochs sind geschätzt. Vom Fletschhorn zum Fletschjoch und zum Gipfel geht es zuerst etwa 290 m runter (3985 auf 3694 m).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Der Eintrag ist dieselbe Linie wie beim Fletschhorn.",
+   "gesucht": [
+    "Fletschhorn Nordwestgrat Westflanke Erstbesteigung 1854 Simplon Fletschhorn Lagginhorn Überschreitung",
+    "Lagginhorn Westgrat Normalweg Erstbesteigung 1856 Hohsaas Weissmieshütte",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://summitpost.org/lagginhorn-4010m/413751",
+    "Abruf https://summitpost.org/north-ridge-traverse-fletschh-lagginh/162902",
+    "Abruf https://www.dewiki.de/Lexikon/Fletschhorn"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_LAGGINHORN_SOUTH_NORTH_TRAVERSE_FROM_LAGGINJOCH",
+   "name": "Süd-Nord-Überschreitung vom Lagginjoch (Südgrat)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS (Saas-Fee), AD, II/III (SummitPost)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Hohsaas (Bergstation)",
+     "lat": 46.13925,
+     "lon": 7.99173,
+     "z": 3101,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hohlaubgletscher",
+     "lat": 46.14005,
+     "lon": 7.99902,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lagginjoch",
+     "lat": 46.14103,
+     "lon": 8.00794,
+     "z": 3499,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgrat, mittlerer Teil",
+     "lat": 46.14912,
+     "lon": 8.0055,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lagginhorn",
+     "lat": 46.15722,
+     "lon": 8.00306,
+     "z": 4010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg am Geissrücken, dann Geröll bis zum Gletscher",
+     "von_z": 3101,
+     "bis_z": 3300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    },
+    {
+     "name": "Über den Hohlaubgletscher zum Lagginjoch, letzte Meter lockerer Fels",
+     "von_z": 3300,
+     "bis_z": 3499,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountainpassion.blogspot.com/2024"
+    },
+    {
+     "name": "Südgrat vom Lagginjoch, UIAA II bis III",
+     "von_z": 3499,
+     "bis_z": 3800,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150308"
+    },
+    {
+     "name": "Oberer Südgrat zum Gipfel",
+     "von_z": 3800,
+     "bis_z": 4010,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150308"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
+    "https://summitpost.org/mountain/150308",
+    "https://www.sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-hohsaas-weissmies-hut-s-n-traverse-from-lagginjoch-1232/",
+    "https://mountainpassion.blogspot.com/2024"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost führt den Südgrat mit AD, II/III (ein Kommentar von 2002 nennt AD, III/IV als Variante von Hohsaas in etwa 7 h), Saas-Fee die Süd-Nord-Überschreitung vom Lagginjoch mit ZS, das SAC-Portal hat eine Seite 'S-N-Traverse from Lagginjoch', die nur mit Anmeldung lesbar war. Der Zustieg von Hohsaas zum Lagginjoch (3499 m, etwa 1 h über den Hohlaubgletscher) stammt aus dem Mountainpassion-Bericht zum Weissmies-Nordgrat. Wie die Überschreitung nach dem Gipfel weitergeht, steht in keiner gelesenen Quelle. Die Platzhalter-ID nennt 1930, das ist nicht bestätigt. Die Linie unten ist nur eine Skizze, Lagen, Höhen und Neigungen sind geschätzt. Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "gesucht": [
+    "Lagginhorn Westgrat Normalweg Erstbesteigung 1856 Hohsaas Weissmieshütte",
+    "Weissmies Nordwestwand Vanis 1971 Haja Diagonale 1993",
+    "Abruf https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
+    "Abruf https://summitpost.org/mountain/150308"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_LAGGINHORN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normalweg über den WSW-Grat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1856,
+   "erstbegeher": "E. L. Ames mit drei Engländern, J. J. Imseng, F. Andenmatten und drei Saaser Führern, 1856",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a (SAC), WS (Saas-Fee)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weissmieshütte",
+     "lat": 46.14385,
+     "lon": 7.97785,
+     "z": 2726,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 2926",
+     "lat": 46.14652,
+     "lon": 7.98289,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat kurz vor P. 3231",
+     "lat": 46.14987,
+     "lon": 7.98919,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3539",
+     "lat": 46.15254,
+     "lon": 7.99424,
+     "z": 3539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke im Grat östlich davon",
+     "lat": 46.15481,
+     "lon": 7.99852,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lagginhorn",
+     "lat": 46.15722,
+     "lon": 8.00306,
+     "z": 4010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Fletschhorn bis P. 2926, dann rechts nach Osten auf Spuren und Steinmännern",
+     "von_z": 2726,
+     "bis_z": 2926,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Auf dem Grat mit leichtem Klettern bis kurz vor P. 3231 (etwa 1:30 h ab Hütte)",
+     "von_z": 2926,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Oberer WSW-Grat, rechts (südlich) um Schwierigkeiten und um P. 3539, Felsplatten",
+     "von_z": 3200,
+     "bis_z": 3539,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Zu einer Lücke weiter östlich, lange Schutthalde, das Firnfeld links ist oft vereist",
+     "von_z": 3539,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Letzte brüchige Felsen, bei Vereisung heikel, ein Schritt II, ausgesetzter Gipfelblock",
+     "von_z": 3800,
+     "bis_z": 4010,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=156412"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967",
+    "https://www.summitpost.org/view_object.php?object_id=156412",
+    "https://summitpost.org/mountain/150308",
+    "https://www.bergwelten.com/a/bergportrait-lagginhorn-4-010-m",
+    "https://en.wikipedia.org/wiki/Lagginhorn",
+    "https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
+    "https://www.bergzeit.de/magazin/tourenbericht-lagginhorn/",
+    "https://www.refuges.info/point/2381/refuge-garde/weissmieshtten/en/"
+   ],
+   "offen": "Wikipedia: einfachste Route der Westgrat (PD), SAC-Portal: Normalweg vom Saastal, SummitPost: PD. Gleiche Linie wie ROUTE_LAGGINHORN_WSW_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Lagginhorn Westgrat Normalweg Erstbesteigung 1856 Hohsaas Weissmieshütte",
+    "Fletschhorn Nordwestgrat Westflanke Erstbesteigung 1854 Simplon Fletschhorn Lagginhorn Überschreitung",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=156412",
+    "Abruf https://www.bergwelten.com/a/bergportrait-lagginhorn-4-010-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LAGGINHORN_WSW_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_LAGGINHORN_ABSTIEG",
+   "name": "Üblicher Abstieg: über den WSW-Grat zur Weissmieshütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1856,
+   "erstbegeher": "E. L. Ames mit drei Engländern, J. J. Imseng, F. Andenmatten und drei Saaser Führern, 1856",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 2a (SAC), WS (Saas-Fee)",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Weissmieshütte",
+     "lat": 46.14385,
+     "lon": 7.97785,
+     "z": 2726,
+     "genau": "belegt"
+    },
+    {
+     "name": "P. 2926",
+     "lat": 46.14652,
+     "lon": 7.98289,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat kurz vor P. 3231",
+     "lat": 46.14987,
+     "lon": 7.98919,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "P. 3539",
+     "lat": 46.15254,
+     "lon": 7.99424,
+     "z": 3539,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke im Grat östlich davon",
+     "lat": 46.15481,
+     "lon": 7.99852,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lagginhorn",
+     "lat": 46.15722,
+     "lon": 8.00306,
+     "z": 4010,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Fletschhorn bis P. 2926, dann rechts nach Osten auf Spuren und Steinmännern",
+     "von_z": 2726,
+     "bis_z": 2926,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Auf dem Grat mit leichtem Klettern bis kurz vor P. 3231 (etwa 1:30 h ab Hütte)",
+     "von_z": 2926,
+     "bis_z": 3200,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Oberer WSW-Grat, rechts (südlich) um Schwierigkeiten und um P. 3539, Felsplatten",
+     "von_z": 3200,
+     "bis_z": 3539,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Zu einer Lücke weiter östlich, lange Schutthalde, das Firnfeld links ist oft vereist",
+     "von_z": 3539,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967"
+    },
+    {
+     "name": "Letzte brüchige Felsen, bei Vereisung heikel, ein Schritt II, ausgesetzter Gipfelblock",
+     "von_z": 3800,
+     "bis_z": 4010,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/view_object.php?object_id=156412"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967",
+    "https://www.summitpost.org/view_object.php?object_id=156412",
+    "https://summitpost.org/mountain/150308",
+    "https://www.bergwelten.com/a/bergportrait-lagginhorn-4-010-m",
+    "https://en.wikipedia.org/wiki/Lagginhorn",
+    "https://saas-fee.ch/en/about-the-holiday-region/mountains-in-the-saas-valley/lagginhorn",
+    "https://www.bergzeit.de/magazin/tourenbericht-lagginhorn/",
+    "https://www.refuges.info/point/2381/refuge-garde/weissmieshtten/en/"
+   ],
+   "offen": "SAC-Portal: Abstieg über die Aufstiegsroute, 1280 m, etwa 2,5 h, SummitPost: bei der Überschreitung vom Fletschhorn Abstieg über den Westgrat. Gleiche Linie wie ROUTE_LAGGINHORN_WSW_RIDGE_NORMAL_ROUTE.",
+   "gesucht": [
+    "Lagginhorn Westgrat Normalweg Erstbesteigung 1856 Hohsaas Weissmieshütte",
+    "Fletschhorn Nordwestgrat Westflanke Erstbesteigung 1854 Simplon Fletschhorn Lagginhorn Überschreitung",
+    "refuges.info Weissmieshütte 2726 Saas Grund coordonnées Lon Lat",
+    "Abruf https://sac-cas.ch/en/huts-and-tours/sac-route-portal/lagginhorn-1000/alpinism/from-the-weissmieshuette-or-from-hohsaas-via-the-wsw-ridge-967",
+    "Abruf https://www.summitpost.org/view_object.php?object_id=156412",
+    "Abruf https://www.bergwelten.com/a/bergportrait-lagginhorn-4-010-m"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_LAGGINHORN_WSW_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}

@@ -200,9 +200,9 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 3.5 Walliser Alpen, Weissmies (3 Ziele, 11 Einträge)
 
-- [ ] Weissmies (4013 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES.json`
-- [ ] Fletschhorn (3985 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_FLETSCHHORN.json`
-- [ ] Lagginhorn (4010 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LAGGINHORN.json`
+- [x] Weissmies (4013 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES.json`
+- [x] Fletschhorn (3985 m), 4, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_FLETSCHHORN.json`
+- [x] Lagginhorn (4010 m), 3, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LAGGINHORN.json`
 
 ## Stück 4.1 Dolomiten, Marmolada (13 Ziele, 62 Einträge)
 
