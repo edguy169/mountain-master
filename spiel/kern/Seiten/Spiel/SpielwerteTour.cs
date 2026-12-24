@@ -65,7 +65,7 @@ public sealed partial class Spielwerte
     private string Beende()
     {
         if (!_t.Expedition && !_t.Unterwegs && !_t.Erkundet) _kern.BeginneSzenen(_t.Ich);                    // noch vor dem Losgehen zu Ende, der Bericht braucht trotzdem seine Zeilen
-        var ort = Tourort; _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = Tourlinie, Glied = ort?.Glied ?? 0 }; _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
+        if (_t.Expedition) _kern.SchliesseExpedition(); var ort = Tourort; _t.Bericht = new Tourbericht { Tag = Tourtag, Linie = Tourlinie, Glied = ort?.Glied ?? 0 }; _t.Laeuft = false; _t.Unterwegs = false; _t.Frage = ""; _kern.BeendeMitAnderen(); return Seitennamen.Bericht;
     }
 
     public string TourSeite => _t.Unterwegs ? Seitennamen.AmBerg : Seitennamen.Expedition;

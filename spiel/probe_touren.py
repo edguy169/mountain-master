@@ -1,7 +1,7 @@
 """Ein Programm spielt ganze Touren über die Oberfläche (S6.4): Es drückt zufällig auf das, was gerade zu sehen ist, vom Start bis zum Bericht, und macht mittendrin das Spiel zu und wieder auf.
 200 Touren in vier Teilen zu 50, jeder Teil für sich:  python3 spiel/probe_oberflaeche.py --nur touren_1   (bis touren_4)
 Berg und Köpfe werden dabei nicht gemalt, hier gibt es keine Grafikkarte. Alles andere läuft wie im Spiel."""
-import time,random,re
+import os,time,random,re
 
 # Läuft in der Seite. Wählt einen Knopf, drückt ihn, wartet bis wieder etwas steht, und gibt zurück, was danach zu sehen ist.
 SPIELER='''(()=>{
@@ -9,9 +9,11 @@ SPIELER='''(()=>{
  const zu=e=>e&&!e.disabled&&e.getClientRects().length>0;
  function warte(ms){return new Promise((f,r)=>{if(S())return f();const o=new MutationObserver(()=>{if(S()){o.disconnect();clearTimeout(t);f()}}),t=setTimeout(()=>{o.disconnect();r(new Error('nach dem Klick kommt keine Seite'))},ms);o.observe(document.body,{attributes:true})})}
  window.__finde=w=>[...W().querySelectorAll(w)].filter(zu).length;
- window.__klick=async(w,z)=>{const l=[...W().querySelectorAll(w)].filter(zu);if(!l.length)return null;const e=l[Math.floor(z*l.length)];const text=(e.getAttribute('data-merk')||e.className)+' '+e.textContent.trim().slice(0,30);document.body.removeAttribute('data-steht');const a=performance.now();e.click();await warte(60000);return {text,ms:performance.now()-a}};
+ // Der Kern antwortet der Reihe nach. Kommt die Antwort auf diese Frage, ist alles davor erledigt und nichts mehr unterwegs
+ let nr=0;const ruhe=()=>new Promise(f=>{const k='ruhe'+(++nr),h=e=>{if(e.data&&e.data.seite==='gesicht'&&e.data.daten.schluessel===k){window.__h.splice(window.__h.indexOf(h),1);f()}};window.__h.push(h);Bruecke.senden('gesicht','holen',{schluessel:k})});
+ window.__klick=async(w,z)=>{await ruhe();const l=[...W().querySelectorAll(w)].filter(zu);if(!l.length)return null;const e=l[Math.floor(z*l.length)];const text=(e.getAttribute('data-merk')||e.className)+' '+e.textContent.trim().slice(0,30);document.body.removeAttribute('data-steht');const a=performance.now();e.click();await warte(60000);return {text,ms:performance.now()-a}};
  window.__sieh=()=>{const t=W().innerText;return {seite:S(),ueber:!U().hidden,luecke:(t.match(/.{0,30}(\\{[a-z_]+\\}|\\[[a-z0-9]+\\.[a-z_0-9.]+\\]|undefined|NaN).{0,30}/)||[''])[0]}};
- window.__text=()=>document.getElementById('seite').innerText;
+ window.__text=()=>{const b=[...document.querySelectorAll('#seite .berg3d, #seite .berg3d-wartet')];b.forEach(e=>e.style.display='none');const t=document.getElementById('seite').innerText;b.forEach(e=>e.style.display='');return t};
 })()'''
 OHNE_MALEN='''(async()=>{while(!window.Berg3D||!window.__zeichner)await new Promise(f=>setTimeout(f,50));Berg3D.ansicht.R.render=()=>{}})()'''
 VORAB='''(()=>{let k;Object.defineProperty(window,'Koepfe',{get:()=>k,set:v=>{const f=v.setzeZeichner;v.setzeZeichner=()=>{window.__zeichner=true;f(()=>Promise.resolve({bild:'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/2wBDAP//////////////////////////////////////////////////////////////////////////////////////wgALCAABAAEBAREA/8QAFBABAAAAAAAAAAAAAAAAAAAAAP/aAAgBAQABPxA=',ms:1}))};k=v}})})()'''
@@ -43,7 +45,7 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
         await klick(M('laden'));x=await sieh()
         while x['ueber']:await klick('.kreuz, button');x=await sieh()
         jetzt=await g.evaluate('window.__text()');weg.append('NEU GELADEN');geladen+=1
-        if x['seite']!=wo or re.sub(r'The map is loading','',jetzt)!=re.sub(r'The map is loading','',vorher):
+        if x['seite']!=wo or jetzt!=vorher:
             i=next((i for i,(a,b) in enumerate(zip(vorher,jetzt)) if a!=b),min(len(vorher),len(jetzt)));raise Exception(f'nach dem Laden steht auf {wo} etwas anderes: {vorher[max(0,i-60):i+60]!r} statt {jetzt[max(0,i-60):i+60]!r} ({x["seite"]})')
     try:
         await klick('.start .haupt')
@@ -121,11 +123,12 @@ def teil(nr,zahl=50):
         kern=neu.args[0];s=await neu(1600,900);zeiten=[];schritte=geladen=0;rot=0;a=time.time()
         async def bereit():await s.g.add_init_script(VORAB);await s.g.reload();await s.steht('start');await s.g.evaluate(SPIELER);await s.g.evaluate(OHNE_MALEN)
         await bereit()
-        for i in range((nr-1)*zahl,nr*zahl):
+        nur=os.environ.get('TOUR')      # TOUR=57 spielt nur diese eine
+        for i in range(int(nur.split('-')[0]),int(nur.split('-')[-1])+1) if nur else range((nr-1)*zahl,nr*zahl):
             r=random.Random(i);log=[];b=time.time()
             try:n,l=await eine_tour(s,r,i,kern,ordner,zeiten,log);schritte+=n;geladen+=l;print(f'     Tour {i}: {log[-1]}, {n} Schritte, {l} mal neu geladen, {time.time()-b:.0f} s',flush=True)
             except Exception as e:
-                rot+=1;ok(False,f'Tour {i} {log[-1:]}: {str(e)[:1600]}');import os,shutil
+                rot+=1;ok(False,f'Tour {i} {log[-1:]}: {str(e)[:1600]}');import shutil
                 if rot>5:break
                 await kern.ende();shutil.rmtree(ordner,ignore_errors=True);await kern.start(ordner);await s.g.close();s=await neu(1600,900);await bereit()
         z=sorted(zeiten,reverse=True);ok(rot==0,f'{zahl} ganze Touren, {schritte} Schritte, {geladen} mal zugemacht und wieder geladen, {time.time()-a:.0f} s, kein Abbruch und keine Sackgasse');print('     längste Schritte: '+', '.join(f'{t:.2f} s {w} {k}' for t,w,k in z[:8])+f'. Mitte {z[len(z)//2][0]*1000:.0f} ms')

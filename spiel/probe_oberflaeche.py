@@ -27,7 +27,9 @@ class Kern:
                 try:await g.evaluate('n=>window.__vomKern(n)',json.loads(z))
                 except Exception as e:
                     if 'closed' not in str(e):print('!!',e)
-    def an(s,n):s.p.stdin.write((n+'\n').encode())
+    def an(s,n):
+        if os.environ.get('POST'):print('AN',n[:200])
+        s.p.stdin.write((n+'\n').encode())
     async def ende(s):s.p.stdin.close();await s.p.wait();s.lauf.cancel()
 
 PRUEF='''()=>{

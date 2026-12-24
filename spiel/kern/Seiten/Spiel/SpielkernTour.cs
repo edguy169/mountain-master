@@ -12,8 +12,11 @@ public sealed partial class Spielkern
     /// <summary>Alles weg, was zur letzten Tour gehört. Die Gegend bleibt geladen, die Welt entsteht für die nächste Tour neu.</summary>
     internal void RaeumeTourAb()
     {
-        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); VergissKoerper(); Welt = null; Ansicht.Vergiss();
+        Gemeinschaft?.Schluss(); Gemeinschaft = null; if (Expedition is not null) BeendeExpedition(); BeendeMarsch(); BeendeTour(); AlleinHeim.Clear(); VergissKoerper(); Welt = null; Ansicht.Vergiss();
     }
+
+    /// <summary>Die Expedition ist vorbei. Wer noch draußen liegt, kommt jetzt allein heim oder nicht, das gehört in den Bericht (P191).</summary>
+    internal void SchliesseExpedition() { if (Expedition is { } x) WerNochDraussenIst(x, x.Lager[0].Rationen); }
 
     /// <summary>Der Weg hinauf und der hinunter. Endet die Linie in der Wand, wird abgeseilt (P340), sonst geht es auf dem leichtesten Weg hinunter, notfalls auf dem eigenen.</summary>
     internal (Weg Auf, Weg Ab) Wege(Linie linie, string ziel, int wer)

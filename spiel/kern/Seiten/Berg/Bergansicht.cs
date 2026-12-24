@@ -49,6 +49,8 @@ public sealed partial class Bergansicht
         {
             var b = _kern.Betrete(q.Gegend);
             if (!b.Ok || _kern.Gelaende is null) { Kaputt = true; return false; }
+            // Die alte Karte und die Zwischenstände des Ladens belegen sonst noch lange gut ein halbes Gigabyte. Aufgeräumt wird, wenn die Seite längst steht
+            _ = Task.Delay(4000).ContinueWith(_ => GC.Collect(2, GCCollectionMode.Forced, blocking: false));
         }
         if (!Passt(q)) _kern.BaueWelt(q.Jahr, q.Saat);
         if (!ReferenceEquals(_welt, _kern.Welt)) { _welt = _kern.Welt; _bilder.Clear(); VergissLinie(); }

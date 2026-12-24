@@ -46,8 +46,8 @@
 
   // ---- Expedition ----
   function bergzeichnung(b) {
-    var teile = [svg('path', { d: pfad(b.offen), class: 'berglinie offen' }), svg('path', { d: pfad(b.begangen), class: 'berglinie' })];
-    b.lager.forEach(function (l) { teile.push(svg('path', { d: 'M' + (l.x - 10) + ',' + l.y + 'L' + l.x + ',' + (l.y - 17) + 'L' + (l.x + 10) + ',' + l.y + 'Z', class: l.steht ? 'zelt' : 'zelt geplant' })); });
+    var teile = [svg('path', { d: pfad(b.offen), class: 'berglinie-offen' }), svg('path', { d: pfad(b.begangen), class: 'berglinie' })];
+    b.lager.forEach(function (l) { teile.push(svg('path', { d: 'M' + (l.x - 10) + ',' + l.y + 'L' + l.x + ',' + (l.y - 17) + 'L' + (l.x + 10) + ',' + l.y + 'Z', class: l.steht ? 'zelt' : 'zelt-geplant' })); });
     var hier = b.hier.hoehe ? b.hier : null;
     if (hier) teile.push(svg('circle', { cx: hier.x, cy: hier.y, r: 7, class: 'hier' }));
     // Schilder stehen links über der Linie, dort ist Himmel
