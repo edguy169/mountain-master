@@ -1,0 +1,696 @@
+{
+ "ziel": "OBJ_ALPS_MONT_BLANC_MASSIF_PIC_LUIGI_AMEDEO",
+ "name": "Pic Luigi Amedeo",
+ "hoehe": 4469,
+ "lat": 45.82191,
+ "lon": 6.86513,
+ "gestein": [
+  {
+   "was": "ganzer Berg",
+   "gestein": "nicht belegt (SummitPost zur Roten Säule nennt losen Fels, bei der Picco besser)",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/brouillard-pillar-red-bonatti-oggioni/862319"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Pic Luigi Amedeo",
+   "lat": 45.82375,
+   "lon": 6.86681,
+   "z": 4469,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Pic_Luigi_Amedeo"
+  },
+  {
+   "art": "markant",
+   "name": "Standort der Quintino-Sella-Hütte",
+   "lat": 45.81764,
+   "lon": 6.85597,
+   "z": 3363,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/route/160072/tournette-spur.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Col Emile Rey",
+   "lat": 45.82375,
+   "lon": 6.86236,
+   "z": 4007,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+  }
+ ],
+ "bemerkung_orte": "Gipfelhöhe 4.469 m aus daten/massivliste.json und Wikipedia. Die Koordinate der Massivliste und von Wikipedia (45,82191 N, 6,86513 E) liegt im Höhengitter bei 4.328 m, deshalb steht der Gipfel auf dem Gitterpunkt 4.465 m bei 45,82375 N, 6,86681 E. Der Col Emile Rey (4.007 m, Alpine Journal 1921) steht auf einem Gitterpunkt dieser Höhe. Die Höhe der Quintino-Sella-Hütte (3.363 m) stammt von SummitPost zur Tournette. Ob die Hütte von 1911 an derselben Stelle stand, steht in keiner gelesenen Quelle, ebenso das Baujahr. Der Fuß der Rinne (3.600 m) und das Schneefeld sind geschätzt.",
+ "bemerkung_fehlend": "Fehlt oder war nicht lesbar: Verlauf, Länge und Schwierigkeit der Erstbesteigung von 1901 (nur die Westseite und zwei Nächte), Gesteinsart, genauer Verlauf zwischen Col Emile Rey und Gipfel, Erstbegeher im Wortlaut der Daten (Bianchi und Gallo passen nicht zu den Quellen), Zeit und Zustieg der Hütte. Nicht aufgenommen: die Rote Säule von Bonatti und Oggioni, die Brouillard-Route Innominata und die Fortsetzung zum Mont Blanc (gehören zu anderen Zielen).",
+ "routen": [
+  {
+   "id": "ROUTE_PIC_LUIGI_AMEDEO_COMPLETE_BROUILLARD_RIDGE_1911",
+   "name": "Brouillard-Grat ab dem Col Emile Rey, bis zum Gipfel (1911)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Karl Blodig, Humphrey Owen Jones und Geoffrey Winthrop Young mit Josef Knubel, 9. August 1911",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost, Brouillard-Grat)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach Hüttenangabe in SummitPost zur Tournette, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne zum Col Emile Rey (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.82208,
+     "lon": 6.85625,
+     "z": 3615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Emile Rey (Höhe nach Alpine Journal 1921, Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86236,
+     "z": 4007,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter dem Grat (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.86375,
+     "z": 4265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel (Lage geschätzt)",
+     "lat": 45.82355,
+     "lon": 6.86637,
+     "z": 4440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic Luigi Amedeo (Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86681,
+     "z": 4469,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Fuß der Rinne, rund eine Stunde, Spalten (Höhen geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Randkluft am Fuß der Rinne (Höhe geschätzt)",
+     "von_z": 3600,
+     "bis_z": 3620,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Rinne zum Col Emile Rey, über 400 m, rund 47 Grad, 1911 guter Schnee, Steinschlag möglich, gut zwei Stunden",
+     "von_z": 3620,
+     "bis_z": 4007,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 47,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schlucht über dem Col, meist an der rechten Wand, eine Ecke im Gleichgewicht und eine Platte von etwa 10 m mit kleinen Griffen, wenig Eis (Höhen geschätzt, Werte geschätzt)",
+     "von_z": 4007,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schneefeld (Teilhöhen geschätzt)",
+     "von_z": 4250,
+     "bis_z": 4330,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Niedriger Felsrücken auf der Ostseite des Schneefelds bis zum Hauptgrat, dann leichterer Fels bis zum Gipfel (Teilhöhen und Werte geschätzt)",
+     "von_z": 4330,
+     "bis_z": 4469,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "https://en.wikipedia.org/wiki/Pic_Luigi_Amedeo",
+    "https://summitpost.org/the-main-routes-of-aiguilles-des-glaciers-aiguille-j-croux-and-other/970720",
+    "https://www.summitpost.org/brouillard-pillar-red-bonatti-oggioni/862319"
+   ],
+   "gesucht": [
+    "Pic Luigi Amedeo Brouillard ridge south-west ridge 1901 first ascent Brouillard ridge integral 1911 Eccles grade",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+   ],
+   "offen": "Alpine Journal 1912 (Jones) beschreibt die Besteigung vom 9. August 1911 durch Karl Blodig, Humphrey Owen Jones und Geoffrey Winthrop Young mit dem Führer Josef Knubel. Aufbruch an der Quintino-Sella-Hütte um 1.10 Uhr, Randkluft 2.20 Uhr, Col Emile Rey 4.22 Uhr, die Rinne ist über 400 m lang und rund 47 Grad steil. Am Seil ab 5.15 Uhr durch die Schlucht (Ecke und Platte von etwa 30 Fuß), Schneefeld 6.40 Uhr, Hauptgrat 7.50 Uhr, Gipfel der Picco Luigi Amedeo gegen 8.05 Uhr. Der Eintrag endet am Gipfel der Picco, die Fortsetzung zum Mont Blanc de Courmayeur (11.25 Uhr) und zum Mont Blanc (kurz nach Mittag), die Bewältigung des Abstiegs über Vallot und Dôme-Route und die zweite Besteigung des Brouillard-Grats sind nicht aufgenommen. Das Alpine Journal 1914 nennt die Fahrt die erste vollständige Besteigung von Col Emile Rey aus (eine Abwandlung der Fahrt von 1901). SummitPost nennt den Brouillard-Grat Normalweg der Picco AD. Der Name in daten/routen.json (Giuseppe Gallo) stimmt mit keiner gelesenen Quelle überein und steht nicht als Erstbegeher. Alle Teilhöhen zwischen Col und Gipfel sowie die Höhe der Hütte (3.363 m, von der Tournette-Recherche) sind geschätzt, die Gesteinsart steht nirgends."
+  },
+  {
+   "id": "ROUTE_PIC_LUIGI_AMEDEO_SOUTHWEST_RIDGE_FIRST_ASCENT_1901",
+   "name": "Erstbesteigung 1901 über die Westseite zum Brouillard-Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1901,
+   "jahr_genau": "belegt",
+   "erstbegeher": "G. B. und G. F. Gugliermina mit Joseph Brocherel, 20. Juli 1901",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "nicht belegt",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach Hüttenangabe in SummitPost zur Tournette, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand (Lage geschätzt)",
+     "lat": 45.82061,
+     "lon": 6.86123,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand (Lage geschätzt)",
+     "lat": 45.82226,
+     "lon": 6.86417,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel (Lage geschätzt)",
+     "lat": 45.82353,
+     "lon": 6.86643,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic Luigi Amedeo (Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86681,
+     "z": 4469,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zur Westseite des Berges (Verlauf nicht belegt, Höhen geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schwieriger Fels der Westwand mit Schnee ab etwa 3.900 m, zwei Nächte unterwegs (Verlauf nicht belegt, Werte geschätzt)",
+     "von_z": 3900,
+     "bis_z": 4420,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Leichter Fels zum Gipfel, rund 15 Minuten vom Grat (Teilhöhe geschätzt)",
+     "von_z": 4420,
+     "bis_z": 4469,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "https://en.wikipedia.org/wiki/Pic_Luigi_Amedeo",
+    "https://summitpost.org/the-main-routes-of-aiguilles-des-glaciers-aiguille-j-croux-and-other/970720"
+   ],
+   "gesucht": [
+    "Pic Luigi Amedeo Brouillard ridge south-west ridge 1901 first ascent Brouillard ridge integral 1911 Eccles grade",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+   ],
+   "offen": "Nur der Name ist belegt. Wikipedia und das Alpine Journal nennen die Erstbesteigung am 20. Juli 1901 durch G. B. und G. F. Gugliermina mit Joseph Brocherel (nach dem Alpine Journal 1914 damals Träger). Das Alpine Journal 1912 sagt, sie gingen von der Quintino-Sella-Hütte über schwierigen Fels der Westwand, zwei Nächte auf der Wand, am dritten Tag um 21 Uhr auf dem Mont Blanc, und erreichten den Grat zwischen Col Emile Rey und dem Punkt 4.472 m (nach dem Alpine Journal 1914 rund 15 Minuten unter dem Gipfel der Picco, die Schneelage von etwa 3.900 m an). Die Bezeichnung Südwestgrat in daten/routen.json passt nicht zu dieser Beschreibung, der Name Carlo Bianchi als Erstbegeher stimmt mit keiner gelesenen Quelle überein. Ein Verlauf, Längen oder Schwierigkeiten stehen nicht in den gelesenen Quellen, die Teilhöhen und Werte sind geschätzt. Der Eintrag endet am Gipfel der Picco."
+  },
+  {
+   "id": "MM_NEU_PIC_LUIGI_AMEDEO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg, Brouillard-Grat vom Col Emile Rey",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1911,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Karl Blodig, Humphrey Owen Jones und Geoffrey Winthrop Young mit Josef Knubel, 9. August 1911",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost, Brouillard-Grat)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach Hüttenangabe in SummitPost zur Tournette, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne zum Col Emile Rey (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.82208,
+     "lon": 6.85625,
+     "z": 3615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Emile Rey (Höhe nach Alpine Journal 1921, Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86236,
+     "z": 4007,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter dem Grat (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.86375,
+     "z": 4265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel (Lage geschätzt)",
+     "lat": 45.82355,
+     "lon": 6.86637,
+     "z": 4440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic Luigi Amedeo (Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86681,
+     "z": 4469,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Fuß der Rinne, rund eine Stunde, Spalten (Höhen geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Randkluft am Fuß der Rinne (Höhe geschätzt)",
+     "von_z": 3600,
+     "bis_z": 3620,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Rinne zum Col Emile Rey, über 400 m, rund 47 Grad, 1911 guter Schnee, Steinschlag möglich, gut zwei Stunden",
+     "von_z": 3620,
+     "bis_z": 4007,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 47,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schlucht über dem Col, meist an der rechten Wand, eine Ecke im Gleichgewicht und eine Platte von etwa 10 m mit kleinen Griffen, wenig Eis (Höhen geschätzt, Werte geschätzt)",
+     "von_z": 4007,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schneefeld (Teilhöhen geschätzt)",
+     "von_z": 4250,
+     "bis_z": 4330,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Niedriger Felsrücken auf der Ostseite des Schneefelds bis zum Hauptgrat, dann leichterer Fels bis zum Gipfel (Teilhöhen und Werte geschätzt)",
+     "von_z": 4330,
+     "bis_z": 4469,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "https://en.wikipedia.org/wiki/Pic_Luigi_Amedeo",
+    "https://summitpost.org/the-main-routes-of-aiguilles-des-glaciers-aiguille-j-croux-and-other/970720",
+    "https://www.summitpost.org/brouillard-pillar-red-bonatti-oggioni/862319"
+   ],
+   "gesucht": [
+    "Pic Luigi Amedeo Brouillard ridge south-west ridge 1901 first ascent Brouillard ridge integral 1911 Eccles grade",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+   ],
+   "offen": "Alpine Journal 1912 (Jones) beschreibt die Besteigung vom 9. August 1911 durch Karl Blodig, Humphrey Owen Jones und Geoffrey Winthrop Young mit dem Führer Josef Knubel. Aufbruch an der Quintino-Sella-Hütte um 1.10 Uhr, Randkluft 2.20 Uhr, Col Emile Rey 4.22 Uhr, die Rinne ist über 400 m lang und rund 47 Grad steil. Am Seil ab 5.15 Uhr durch die Schlucht (Ecke und Platte von etwa 30 Fuß), Schneefeld 6.40 Uhr, Hauptgrat 7.50 Uhr, Gipfel der Picco Luigi Amedeo gegen 8.05 Uhr. Der Eintrag endet am Gipfel der Picco, die Fortsetzung zum Mont Blanc de Courmayeur (11.25 Uhr) und zum Mont Blanc (kurz nach Mittag), die Bewältigung des Abstiegs über Vallot und Dôme-Route und die zweite Besteigung des Brouillard-Grats sind nicht aufgenommen. Das Alpine Journal 1914 nennt die Fahrt die erste vollständige Besteigung von Col Emile Rey aus (eine Abwandlung der Fahrt von 1901). SummitPost nennt den Brouillard-Grat Normalweg der Picco AD. Der Name in daten/routen.json (Giuseppe Gallo) stimmt mit keiner gelesenen Quelle überein und steht nicht als Erstbegeher. Alle Teilhöhen zwischen Col und Gipfel sowie die Höhe der Hütte (3.363 m, von der Tournette-Recherche) sind geschätzt, die Gesteinsart steht nirgends.",
+   "gleich_wie": "ROUTE_PIC_LUIGI_AMEDEO_COMPLETE_BROUILLARD_RIDGE_1911"
+  },
+  {
+   "id": "MM_NEU_PIC_LUIGI_AMEDEO_ABSTIEG",
+   "name": "Üblicher Abstieg, über den Brouillard-Grat und die Dôme-Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "belegt",
+   "erstbegeher": "wie Normalweg",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "AD (SummitPost, Brouillard-Grat)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Standort der Quintino-Sella-Hütte (Höhe nach Hüttenangabe in SummitPost zur Tournette, Lage aus dem Gitter)",
+     "lat": 45.81764,
+     "lon": 6.85597,
+     "z": 3363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Rinne zum Col Emile Rey (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.82208,
+     "lon": 6.85625,
+     "z": 3615,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Col Emile Rey (Höhe nach Alpine Journal 1921, Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86236,
+     "z": 4007,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter dem Grat (Höhe geschätzt, Lage aus dem Gitter)",
+     "lat": 45.82236,
+     "lon": 6.86375,
+     "z": 4265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat unter dem Gipfel (Lage geschätzt)",
+     "lat": 45.82355,
+     "lon": 6.86637,
+     "z": 4440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pic Luigi Amedeo (Lage aus dem Gitter)",
+     "lat": 45.82375,
+     "lon": 6.86681,
+     "z": 4469,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Hütte über den Gletscher zum Fuß der Rinne, rund eine Stunde, Spalten (Höhen geschätzt)",
+     "von_z": 3363,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Randkluft am Fuß der Rinne (Höhe geschätzt)",
+     "von_z": 3600,
+     "bis_z": 3620,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Rinne zum Col Emile Rey, über 400 m, rund 47 Grad, 1911 guter Schnee, Steinschlag möglich, gut zwei Stunden",
+     "von_z": 3620,
+     "bis_z": 4007,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 47,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schlucht über dem Col, meist an der rechten Wand, eine Ecke im Gleichgewicht und eine Platte von etwa 10 m mit kleinen Griffen, wenig Eis (Höhen geschätzt, Werte geschätzt)",
+     "von_z": 4007,
+     "bis_z": 4250,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Schneefeld (Teilhöhen geschätzt)",
+     "von_z": 4250,
+     "bis_z": 4330,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    },
+    {
+     "name": "Niedriger Felsrücken auf der Ostseite des Schneefelds bis zum Hauptgrat, dann leichterer Fels bis zum Gipfel (Teilhöhen und Werte geschätzt)",
+     "von_z": 4330,
+     "bis_z": 4469,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "https://en.wikipedia.org/wiki/Pic_Luigi_Amedeo",
+    "https://summitpost.org/the-main-routes-of-aiguilles-des-glaciers-aiguille-j-croux-and-other/970720",
+    "https://www.summitpost.org/brouillard-pillar-red-bonatti-oggioni/862319"
+   ],
+   "gesucht": [
+    "Pic Luigi Amedeo Brouillard ridge south-west ridge 1901 first ascent Brouillard ridge integral 1911 Eccles grade",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1914_files/AJ%201914%20Vol%2028%20199-201%20Brouillard%20Ridge.pdf",
+    "Abruf https://www.alpinejournal.org.uk/Contents/Contents_1912_files/AJ%201912%20Vol%2026%20250-264%20Jones%20Mt%20Blanc%20Grepon.pdf"
+   ],
+   "offen": "Die Picco liegt auf dem Brouillard-Grat und ist nach Wikipedia nur über diesen Grat erreichbar. Die Gruppe von 1911 stieg nach dem Mont Blanc über Vallot und die Dôme-Route zur Hütte ab (Alpine Journal 1912), die Linie wiederholt den Aufstieg. Alpine Journal 1912 (Jones) beschreibt die Besteigung vom 9. August 1911 durch Karl Blodig, Humphrey Owen Jones und Geoffrey Winthrop Young mit dem Führer Josef Knubel. Aufbruch an der Quintino-Sella-Hütte um 1.10 Uhr, Randkluft 2.20 Uhr, Col Emile Rey 4.22 Uhr, die Rinne ist über 400 m lang und rund 47 Grad steil. Am Seil ab 5.15 Uhr durch die Schlucht (Ecke und Platte von etwa 30 Fuß), Schneefeld 6.40 Uhr, Hauptgrat 7.50 Uhr, Gipfel der Picco Luigi Amedeo gegen 8.05 Uhr. Der Eintrag endet am Gipfel der Picco, die Fortsetzung zum Mont Blanc de Courmayeur (11.25 Uhr) und zum Mont Blanc (kurz nach Mittag), die Bewältigung des Abstiegs über Vallot und Dôme-Route und die zweite Besteigung des Brouillard-Grats sind nicht aufgenommen. Das Alpine Journal 1914 nennt die Fahrt die erste vollständige Besteigung von Col Emile Rey aus (eine Abwandlung der Fahrt von 1901). SummitPost nennt den Brouillard-Grat Normalweg der Picco AD. Der Name in daten/routen.json (Giuseppe Gallo) stimmt mit keiner gelesenen Quelle überein und steht nicht als Erstbegeher. Alle Teilhöhen zwischen Col und Gipfel sowie die Höhe der Hütte (3.363 m, von der Tournette-Recherche) sind geschätzt, die Gesteinsart steht nirgends.",
+   "gleich_wie": "ROUTE_PIC_LUIGI_AMEDEO_COMPLETE_BROUILLARD_RIDGE_1911"
+  }
+ ]
+}
