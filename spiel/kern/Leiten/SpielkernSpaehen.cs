@@ -61,7 +61,7 @@ public sealed partial class Spielkern
     public Func<Bergort, bool>? DarfAuch { get; set; }
 
     /// <summary>
-    /// Der Gipfel geht sich nicht mehr aus. Gesucht wird ein anderer Gipfel, der vom Basislager aus auf Wegen, die der Leiter kennt und sich zutraut, in den Tagen geht, die noch da sind, der höchste zuerst.
+    /// Der Gipfel geht sich nicht mehr aus. Gesucht wird ein anderer Gipfel, der vom Basislager aus auf Wegen, die der Leiter sich zutraut, in den Tagen geht, die noch da sind, der höchste zuerst.
     /// Mindestens zwei müssen wollen und noch genug Kraft haben (Obergrenze ab 70).
     /// </summary>
     private Zweitesziel? SucheKleineresZiel(Expedition x)
@@ -74,8 +74,8 @@ public sealed partial class Spielkern
         var moeglich = new List<Anderesziel>();
         for (int i = 0; i < gipfel.Length; i++)
         {
-            if (wege[i] is not { Length: > 1 } w) continue; double std = bild.Stunden(w, Welt!.Jahr.Jahr); if (g.Z[gipfel[i].Feld] <= bisM && std > bisStunden && DarfAuch?.Invoke(gipfel[i]) != true || (double)w.Count(f => bild.Grau[f]) / w.Length > Welt.Regeln.GrauHoechstens(kopf.Blick)) continue;
-            moeglich.Add(new Anderesziel(i, Zielgewicht.Normal, Math.Ceiling(2 * std / Linienplaner.Regeln.StundenAmTag), 0, true, 0, Zielschritt.EigenesInDerNaehe));
+            if (wege[i] is not { Length: > 1 } w) continue; double std = bild.Stunden(w, Welt!.Jahr.Jahr); if (g.Z[gipfel[i].Feld] <= bisM && std > bisStunden && DarfAuch?.Invoke(gipfel[i]) != true) continue; bool erst = (double)w.Count(f => bild.Grau[f]) / w.Length > Welt.Regeln.GrauHoechstens(kopf.Blick);      // zu viel unbekannt: erst erkunden, das kostet drei Tage mehr (P171)
+            moeglich.Add(new Anderesziel(i, Zielgewicht.Normal, Math.Ceiling(2 * std / Linienplaner.Regeln.StundenAmTag) + (erst ? Linienplaner.Regeln.ErkundenTage : 0), 0, true, 0, Zielschritt.EigenesInDerNaehe));
         }
         // Innerhalb eines Schritts nähme er sonst den kürzesten Weg. Hier ist einer so wichtig wie der andere, also der höchste
         foreach (var m in moeglich) if (Umplanen.WasJetzt(chef, new Leiten.Vorrat(x.TageUebrig, mit.Length, 0, 0, double.MaxValue / 4), new[] { m }).Nr >= 0) return new Zweitesziel(gipfel[m.Nr].Name, gipfel[m.Nr].Feld, wege[m.Nr]!, m.Tage, mit.Select(l => l.Nummer).ToArray());
