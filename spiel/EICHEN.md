@@ -19,6 +19,10 @@ Was nach dem Programmieren an Zahlen eingestellt werden muss. Jeder Chat ergänz
 | A8 | Im Yosemite-Tal haben 55 von 71 Routen die Bekanntheit A, auch selten gekletterte. Sie gelten dadurch alle als etwa gleich gut besucht, und überall stecken ähnlich viele Haken | Bekanntheit in der Recherche feiner vergeben | S3.7 |
 | E1 | Wie lange Haken und Bohrhaken im Fels wirklich halten, ist nicht nachgeschlagen. Gerechnet wird mit 28 und 56 Jahren wie bei der Felssicherung, alt halten sie 0,6-mal so oft | Echte Zahlen suchen und vergleichen | Betreuer, S3.7 |
 | E2 | Am K2 gibt es im Oktober mehr gute Tage als im Juli (57 gegen 44 %), das wirkt zu gut | Beim Wetter prüfen | Betreuer, S1.5 |
+| L1 | Die Eiger-Nordwand ist für gute Leute zu ungefährlich (1,7 % je Begehung). Sie kommt damit auf Stufe 6 und Wert 70, das Konzept nennt Stufe 8 und Wert 210 | Nach dem neuen Bau der Eiger-Karte noch einmal messen (Schritt 4c, zusammen mit A1 und A3). Stufe 8 wären es ab 6 % | S4.5 |
+| L2 | The Nose mit Haken kommt auf Stufe 8 statt 6, weil an einer Stelle kaum Risse sind. Das gilt für viele Routen am El Capitan | Beim nächsten Bau prüfen, ob dort wirklich kaum Risse sind. Eine Route mit A2 dürfte nur dünne Risse haben (Hakenwert 6) | S4.5 |
+| L3 | Am Eiger sagt der Kletterer fast bei jeder Linie, dass oft etwas herunterkommt, auch an der Westflanke. Das kommt von den Lawinenhängen in der Karte (A6) | Nach Schritt 4c noch einmal ansehen, erst dann die Grenze in `daten/linien.json` ändern (`gefahr_gross_ab`) | S4.3 |
+| L4 | Die Suche nach Linien trifft keine echte Route genau, 13 von 43 liegen höchstens ein Feld daneben | Risse, Rinnen und Grate beim Suchen etwas bevorzugen, siehe Frage 5 in `spiel/BERICHT_S4b.md` | S4.3 |
 
 Erledigt:
 
