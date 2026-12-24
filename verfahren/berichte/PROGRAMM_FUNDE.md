@@ -56,3 +56,11 @@
 - **Dunkler Schotter wird Wald (Liste E, 25.12.2026, nicht geändert).** Breite Kiesbetten in Neuseeland (Rakaia) erscheinen teils als Wald (`bau.py`, um Zeile 108). Vorschlag: sehr flacher Boden neben Flüssen ist Schotter.
 - **`grenze_punkte` rückt bis 360 m (Liste E, nicht geändert)**, und ohne Schalter lief `grenze.py` am Mount Cook über 1.568 km² bis zur Küste. Umgehung: Punkte dichter setzen.
 - **Zwischenpunkt ohne Namen (Liste E, behoben).** `recherche.py` brach bei neuen Punkten mit leerem Namen ab. Sie heißen jetzt Zwischenpunkt.
+
+## Zacken am oberen Rand eines Wandnetzes (Betreuer, 25.12.2026)
+
+Spitzkoppe (164.1), Südwestwand: Bei 1.472 m springt die Linie rund 50 m zur Seite bis (6678, 7420, 1500) und gleich wieder zurück. Beide Wegpunkte liegen richtig, dazwischen ist keine Querung beschrieben. INXS läuft über denselben Punkt.
+
+Ursache in `bau.py`, `punkt()` in `routen_felder`: Dort endet das Wandnetz auf 1.500 m. Die gerade Linie läuft darüber hinaus, und weil die Höhe dreifach zählt, ist der nächste Wandpunkt eine Säule weiter drüben, die höher reicht. So kommen auch zwei bis drei falsche Felder in die Route.
+
+Vorschlag nach der Nacht: Liegt der gefundene Wandpunkt am oberen Rand des Netzes und seitlich über 15 m daneben, gilt das Gelände. Danach in allen Karten solche Zacken suchen und nur die Routen neu rechnen (`karte.py KARTE routen`), die Felder bleiben. Echte Querungen und Pendel nicht glätten, die stehen als Wegpunkt oder Abschnitt in der Recherche.
