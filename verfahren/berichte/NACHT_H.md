@@ -17,4 +17,4 @@ Kommt nach der Liste.
 
 ## Fragen mit Vorschlag
 
-Bisher keine.
+1. Great White Throne (Zion): neben der Südseite (5.7) bleibt ein Weg mit Fels 4 offen, das Programm sperrt neben Routen erst ab 50 Grad Steilheit. Beide Prüfungen sagen trotzdem ja. Vorschlag: so lassen und erst ändern, wenn die Sperre im gemeinsamen Programm einmal überarbeitet wird.
