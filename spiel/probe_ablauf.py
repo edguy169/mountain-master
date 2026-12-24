@@ -205,7 +205,7 @@ async def zum_start(s):
         if n=='start':return
         if n=='berg':await s.irgendwohin(merk='spiel2')
         elif n in('expedition','rucksaecke'):await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage');await s.irgendwohin(merk='antwort0')
-        elif n=='planung':await s.klick(merk='zurueck') if await s.g.locator('[data-merk="absagen"]').count()==0 else await s.klick(merk='absagen',nach='frage')
+        elif n=='planung':await s.irgendwohin(merk='zurueck') if await s.g.locator('[data-merk="absagen"]').count()==0 else await s.klick(merk='absagen',nach='frage')
         elif n=='frage':await s.irgendwohin(merk='antwort0')
         elif n=='bericht':await s.klick(css=F,nach='ziel')
         elif n=='ziel':await s.klick(css='.fuss .gross >> nth=1',nach='start')
@@ -248,7 +248,7 @@ async def auf_tour(s,ok,wie,foto):
             await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_wand');await s.klick(merk='navberg',nach='berg');await s.klick(merk='navplanung',nach='planung');await seite('planung');await s.klick(merk='zurueck',nach='berg')
         elif i%5==0:await s.pruefe(f'{wie} berg, Szene {i}')
         await s.irgendwohin(css='.antworten .moeglich:not([disabled]) >> nth=0')
-    ok(bilder and await wo(s)=='bericht',f'{wie}, die Tour am El Capitan geht bis zum Bericht');await seite('bericht');await s.klick('Read' if wie[:2]=='en' else 'nachlesen',css='.fuss .gross >> nth=1',nach='blatt');await s.pruefe(f'{wie} Tagebuch');await s.klick(css='.kreuz',nach='bericht');await zum_start(s)
+    ok(bilder and await wo(s)=='bericht',f'{wie}, die Tour am El Capitan geht bis zum Bericht');await seite('bericht');await s.klick(css='.fuss .gross >> nth=0',nach='blatt');await s.pruefe(f'{wie} Tagebuch');await s.klick(css='.kreuz',nach='bericht');await zum_start(s)
     # Everest
     await losgehen(s,2,5,9,frei=True);await seite('expedition')
     await s.klick(merk='gruppe0',nach='morgen');await seite('morgen');await s.klick(merk='ruhig');await s.pruefe(f'{wie} morgen gewählt');await s.klick(css='.ende .haupt',nach='expedition')

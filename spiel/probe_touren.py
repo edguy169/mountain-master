@@ -38,7 +38,9 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
         nonlocal geladen
         if (await sieh())['ueber']:return
         if frei:
-            await klick(M('menue'));await klick(M('speichern'));await klick('.kreuz')
+            await klick(M('menue'));await klick(M('speichern'))
+            if (await sieh())['seite']=='rueckfrage':await klick(M('antwort0'))       # eine andere Tour war noch gespeichert
+            while (await sieh())['ueber']:await klick('.kreuz')
         vorher=await g.evaluate('window.__text()');wo=(await sieh())['seite']
         if not frei:kern.an('{"seite":"menue","art":"beenden","daten":{}}')      # mit endgültigem Tod speichert Beenden von selbst
         await kern.ende();await kern.start(ordner);kern.seiten=[g];await g.reload();await s.steht('start');await g.evaluate(SPIELER);await g.evaluate(OHNE_MALEN)
@@ -79,7 +81,7 @@ async def eine_tour(s,r,nr,kern,ordner,zeiten,log):
         while True:
             x=await sieh();w=x['seite'];n+=1
             if n>4000:raise Exception('hört nicht auf')
-            if n==lade:await neustart(frei);continue
+            if 0<lade<=n and w in('berg','expedition','planung') and not x['ueber']:lade=-1;await neustart(frei);continue
             z=r.random()
             if w=='bericht':break
             elif w=='rueckfrage':await klick(M('antwort0'))
@@ -132,7 +134,9 @@ def teil(nr,zahl=50):
                 rot+=1;ok(False,f'Tour {i} {log[-1:]}: {str(e)[:1600]}');import shutil
                 if rot>5:break
                 await kern.ende();shutil.rmtree(ordner,ignore_errors=True);await kern.start(ordner);await s.g.close();s=await neu(1600,900);await bereit()
-        z=sorted(zeiten,reverse=True);ok(rot==0,f'{zahl} ganze Touren, {schritte} Schritte, {geladen} mal zugemacht und wieder geladen, {time.time()-a:.0f} s, kein Abbruch und keine Sackgasse');print('     längste Schritte: '+', '.join(f'{t:.2f} s {w} {k}' for t,w,k in z[:8])+f'. Mitte {z[len(z)//2][0]*1000:.0f} ms. Am Berg und im Lager {sum(w in("berg","expedition") for t,w,k in z)} Schritte, davon über 1 s {sum(w in("berg","expedition") and t>1 for t,w,k in z)}. Sonst {sum(w not in("berg","expedition") for t,w,k in z)}, davon über 0,2 s {sum(w not in("berg","expedition") and t>.2 for t,w,k in z)}')
+        z=sorted(zeiten,reverse=True);ok(rot==0,f'{zahl} ganze Touren, {schritte} Schritte, {geladen} mal zugemacht und wieder geladen, {time.time()-a:.0f} s, kein Abbruch und keine Sackgasse');ist_szene=lambda w,k:w in('berg','expedition','frage') or 'Start climb' in k;rest=[x for x in z if not ist_szene(x[1],x[2]) and 'laden' not in x[2]];sz=[x for x in z if ist_szene(x[1],x[2])]
+        zeig=lambda l:', '.join(f'{t:.2f} s {w} {k}' for t,w,k in l[:6])
+        print(f'     Am Berg und im Lager {len(sz)} Schritte, Mitte {sz[len(sz)//2][0]*1000:.0f} ms, über 1 s {sum(x[0]>1 for x in sz)}: {zeig(sz)}');print(f'     Alle anderen Seiten {len(rest)} Schritte, Mitte {rest[len(rest)//2][0]*1000:.0f} ms, über 0,2 s {sum(x[0]>.2 for x in rest)}: {zeig(rest)}')
         ok(time.time()-a<1200,'unter 20 Minuten')
     return touren
 TOUREN=[(f'touren_{i}',teil(i)) for i in(1,2,3,4)]
