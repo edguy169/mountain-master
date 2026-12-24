@@ -1161,7 +1161,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 268.1 Yazgulem Range (1 Ziele, 4 Einträge)
 
-- [ ] Independence Peak (6940 m), 4, `recherche/massiv_217/OBJ_PAMIR_YAZGULEM_RANGE_INDEPENDENCE_PEAK.json`
+- [x] Independence Peak (6940 m), 4, `recherche/massiv_217/OBJ_PAMIR_YAZGULEM_RANGE_INDEPENDENCE_PEAK.json`
 
 ### Stück 250.1 Kongur Tagh (2 Ziele, 4 Einträge)
 

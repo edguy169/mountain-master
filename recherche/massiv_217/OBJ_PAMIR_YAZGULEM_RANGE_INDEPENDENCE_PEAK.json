@@ -1,0 +1,3505 @@
+{
+ "ziel": "OBJ_PAMIR_YAZGULEM_RANGE_INDEPENDENCE_PEAK",
+ "name": "Independence Peak",
+ "hoehe": 6940,
+ "lat": 38.51111,
+ "lon": 72.35417,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Independence Peak",
+   "lat": 38.51111,
+   "lon": 72.35417,
+   "z": 6940,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 38.51111,
+   "lon": 72.35417,
+   "z": 6940,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südgipfel",
+   "lat": 38.50111,
+   "lon": 72.35806,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1954 am unteren Gletscher",
+   "lat": 38.54,
+   "lon": 72.49,
+   "z": 4892,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770380"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1954 auf 5500",
+   "lat": 38.525,
+   "lon": 72.425,
+   "z": 5370,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770380"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1954 auf 6000",
+   "lat": 38.51972,
+   "lon": 72.385,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770380"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel 6420",
+   "lat": 38.515,
+   "lon": 72.36833,
+   "z": 6420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770380"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak unter dem Gipfelpfeiler",
+   "lat": 38.51194,
+   "lon": 72.36194,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770380"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel zwischen den Gipfeln",
+   "lat": 38.50861,
+   "lon": 72.35694,
+   "z": 6800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770380"
+  },
+  {
+   "art": "lager",
+   "name": "Lager am oberen Grum-Gletscher",
+   "lat": 38.49306,
+   "lon": 72.40722,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770484"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Tumanny",
+   "lat": 38.49889,
+   "lon": 72.37611,
+   "z": 6369,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770484"
+  },
+  {
+   "art": "markant",
+   "name": "Südostschulter",
+   "lat": 38.50083,
+   "lon": 72.36417,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Fedtschenko-Gletscher",
+   "lat": 38.535,
+   "lon": 72.32972,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770440"
+  },
+  {
+   "art": "markant",
+   "name": "Myschljajew: Wandfuß",
+   "lat": 38.52194,
+   "lon": 72.34556,
+   "z": 5420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Myschljajew: Felsgürtel",
+   "lat": 38.51778,
+   "lon": 72.34972,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Myschljajew: Kante zur Nordostwand",
+   "lat": 38.51389,
+   "lon": 72.3525,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Sturmlager um 5300 unter der Nordwand",
+   "lat": 38.52806,
+   "lon": 72.33611,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770537"
+  },
+  {
+   "art": "markant",
+   "name": "Tschunowkin: Bergschrund",
+   "lat": 38.51917,
+   "lon": 72.34,
+   "z": 5420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tschunowkin: Ende der Mittelwand",
+   "lat": 38.51472,
+   "lon": 72.34611,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tschunowkin: Ausstieg auf den Kamm",
+   "lat": 38.51139,
+   "lon": 72.35083,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager am Abdukagor-Gletscher",
+   "lat": 38.54361,
+   "lon": 72.31083,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/routes/58833243/materials"
+  },
+  {
+   "art": "markant",
+   "name": "Putinzew: Wandfuß",
+   "lat": 38.51806,
+   "lon": 72.33194,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Putinzew: Wandmitte",
+   "lat": 38.51444,
+   "lon": 72.34278,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Putinzew: Pfeilerkopf",
+   "lat": 38.51194,
+   "lon": 72.34694,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Nordwestwand",
+   "lat": 38.52694,
+   "lon": 72.31806,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770510"
+  },
+  {
+   "art": "markant",
+   "name": "Tscherewko: Wandfuß",
+   "lat": 38.51667,
+   "lon": 72.32889,
+   "z": 5520,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tscherewko: Dreieck",
+   "lat": 38.51278,
+   "lon": 72.33222,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tscherewko: Kamin",
+   "lat": 38.51194,
+   "lon": 72.34222,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Tscherewko: Firngrat",
+   "lat": 38.51056,
+   "lon": 72.34694,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Kondakow: Lager",
+   "lat": 38.52972,
+   "lon": 72.30417,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kondakow: Wandfuß",
+   "lat": 38.51583,
+   "lon": 72.32306,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kondakow: Wandmitte",
+   "lat": 38.51111,
+   "lon": 72.33,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Kondakow: oben",
+   "lat": 38.50972,
+   "lon": 72.34472,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Firnmulde des Fedtschenko",
+   "lat": 38.54528,
+   "lon": 72.34194,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770421"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak 1990 auf 6005",
+   "lat": 38.52972,
+   "lon": 72.37389,
+   "z": 6005,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770421"
+  },
+  {
+   "art": "pass",
+   "name": "Plateau am Revolutionspass",
+   "lat": 38.52583,
+   "lon": 72.37083,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770421"
+  },
+  {
+   "art": "gipfel",
+   "name": "Nordgipfel",
+   "lat": 38.51306,
+   "lon": 72.35861,
+   "z": 6920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770421"
+  },
+  {
+   "art": "markant",
+   "name": "Senke unter dem Hauptgipfel",
+   "lat": 38.51111,
+   "lon": 72.35583,
+   "z": 6900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager 5800",
+   "lat": 38.52111,
+   "lon": 72.39,
+   "z": 5800,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770408"
+  },
+  {
+   "art": "markant",
+   "name": "Eisstufe 6000",
+   "lat": 38.52528,
+   "lon": 72.37806,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Plateau am Vertikalpass",
+   "lat": 38.52361,
+   "lon": 72.37139,
+   "z": 6303,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770408"
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Nordosthang",
+   "lat": 38.51694,
+   "lon": 72.35972,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager 3700 an der Jasgulemdara",
+   "lat": 38.39833,
+   "lon": 72.3275,
+   "z": 3700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769796"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel 5150 vor dem Schipka",
+   "lat": 38.46167,
+   "lon": 72.35222,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769796"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pik Schipka",
+   "lat": 38.475,
+   "lon": 72.35139,
+   "z": 6229,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769796"
+  },
+  {
+   "art": "pass",
+   "name": "Sattel 5700",
+   "lat": 38.48694,
+   "lon": 72.35389,
+   "z": 5750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769796"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 6500 am Südgrat",
+   "lat": 38.49444,
+   "lon": 72.35611,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64769796"
+  },
+  {
+   "art": "lager",
+   "name": "Sturmlager am Ende der Mittelmoräne",
+   "lat": 38.4775,
+   "lon": 72.32861,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770495"
+  },
+  {
+   "art": "markant",
+   "name": "Nekrassow: erste schwarze Wand",
+   "lat": 38.49194,
+   "lon": 72.34361,
+   "z": 5220,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770495"
+  },
+  {
+   "art": "markant",
+   "name": "Nekrassow: zweite schwarze Wand",
+   "lat": 38.49583,
+   "lon": 72.35,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770495"
+  },
+  {
+   "art": "lager",
+   "name": "Biwak um 6300",
+   "lat": 38.49722,
+   "lon": 72.3525,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770495"
+  },
+  {
+   "art": "lager",
+   "name": "Oberes Chabarwiw-Plateau 5200",
+   "lat": 38.48417,
+   "lon": 72.37694,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770484"
+  },
+  {
+   "art": "markant",
+   "name": "Iwanowa: Eishang",
+   "lat": 38.48806,
+   "lon": 72.36944,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Iwanowa: Pfeiler",
+   "lat": 38.49333,
+   "lon": 72.36194,
+   "z": 6050,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager 6400 am Südgrat",
+   "lat": 38.495,
+   "lon": 72.35806,
+   "z": 6400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770484"
+  },
+  {
+   "art": "lager",
+   "name": "Saidler: Lager am Chabarwiw-Gletscher",
+   "lat": 38.47833,
+   "lon": 72.38889,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770464"
+  },
+  {
+   "art": "markant",
+   "name": "Saidler: Wandfuß",
+   "lat": 38.48806,
+   "lon": 72.38028,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "pass",
+   "name": "Sattel zum Tumanny",
+   "lat": 38.49833,
+   "lon": 72.36889,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitx.info/en/articles/64770484"
+  },
+  {
+   "art": "markant",
+   "name": "Saidler: Schulter",
+   "lat": 38.50083,
+   "lon": 72.36333,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Staroselz: Lager",
+   "lat": 38.48222,
+   "lon": 72.33222,
+   "z": 4850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Staroselz: Pfeilerfuß",
+   "lat": 38.48694,
+   "lon": 72.34722,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Staroselz: Pfeilerkopf",
+   "lat": 38.48889,
+   "lon": 72.35222,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Staroselz: Südgrat",
+   "lat": 38.49556,
+   "lon": 72.35583,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Studenin: Lager",
+   "lat": 38.48444,
+   "lon": 72.31778,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Studenin: Wandfuß",
+   "lat": 38.4925,
+   "lon": 72.33944,
+   "z": 5130,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Studenin: Wandmitte",
+   "lat": 38.49833,
+   "lon": 72.34556,
+   "z": 5950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Studenin: oben",
+   "lat": 38.5,
+   "lon": 72.3525,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Chazkewitsch: Lager",
+   "lat": 38.48417,
+   "lon": 72.30833,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Chazkewitsch: Wandfuß",
+   "lat": 38.49778,
+   "lon": 72.32472,
+   "z": 5450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Chazkewitsch: Wandmitte",
+   "lat": 38.50528,
+   "lon": 72.33444,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Chazkewitsch: oben",
+   "lat": 38.50806,
+   "lon": 72.34333,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_INDEPENDENCE_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE",
+   "name": "Von Osten über den Grum-Grschimailo-Gletscher (1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "A. Ugarow und Mannschaft",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Lager 1954 am unteren Gletscher",
+     "lat": 38.54,
+     "lon": 72.49,
+     "z": 4892,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1954 auf 5500",
+     "lat": 38.525,
+     "lon": 72.425,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1954 auf 6000",
+     "lat": 38.51972,
+     "lon": 72.385,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 6420",
+     "lat": 38.515,
+     "lon": 72.36833,
+     "z": 6420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfelpfeiler",
+     "lat": 38.51194,
+     "lon": 72.36194,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 38.50861,
+     "lon": 72.35694,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4892,
+     "bis_z": 5370,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 5370,
+     "bis_z": 5950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Eiswand zum Sattel",
+     "von_z": 5950,
+     "bis_z": 6420,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Rinne und Hang",
+     "von_z": 6420,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 6700,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6800,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64770380",
+    "https://summitx.info/en/articles/64770484",
+    "https://publications.americanalpineclub.org/articles/12195518300/Asia-USSR"
+   ],
+   "offen": "Belegt: A. Ugarow, Weg von Kusmin 1952 erkundet, Höhen der Lager, Eiswand mit drei Randklüften zum Sattel 6420, Pfeiler, Gipfel 17.8.1954, Kategorie 5A. Geschätzt: Lage und Höhe der Punkte auf der Karte. Das Basislager lag auf rund 4050 weit im Tanymas-Tal und ist nicht eingezeichnet.",
+   "gesucht": [
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "wiki.risk.ru Пик Революции маршруты В гребню 5Б Саввон СВ склону Лебедев 1999",
+    "Seite geöffnet https://summitx.info/en/articles/64770380 (Unabhängigkeit 1954)",
+    "Seite geöffnet https://summitx.info/en/articles/64770484 (Unabhängigkeit Übersicht)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SUEDOSTSCHULTER_1960",
+   "name": "Südostschulter über den Pik Tumanny (Sawwon 1960)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "erstbegeher": "S. Sawwon und Mannschaft",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am oberen Grum-Gletscher",
+     "lat": 38.49306,
+     "lon": 72.40722,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Tumanny",
+     "lat": 38.49889,
+     "lon": 72.37611,
+     "z": 6369,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostschulter",
+     "lat": 38.50083,
+     "lon": 72.36417,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 38.50111,
+     "lon": 72.35806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnflanke",
+     "von_z": 5900,
+     "bis_z": 6369,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Grat zur Schulter",
+     "von_z": 6369,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Schulteraufschwung",
+     "von_z": 6600,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770484",
+    "https://summitx.info/en/articles/64769711"
+   ],
+   "offen": "Belegt: Leningrader unter S. Sawwon 1960 vom Grum-Grschimailo-Gletscher über die Südostschulter (Pik Tumanny). Geschätzt: Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "пик Революции юго-восточное плечо Савон 1960 с ледника Грумм-Гржимайло через пик Туманный",
+    "Seite geöffnet https://summitx.info/en/articles/64770484 (Unabhängigkeit 1960)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_INDEPENDENCE_PEAK_NORTHWEST_FACE_FEDCHENKO_SIDE",
+   "name": "Nordwestwand, linker Teil (Myschljajew 1962)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "L. Myschljajew und Mannschaft",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "6B",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager am Fedtschenko-Gletscher",
+     "lat": 38.535,
+     "lon": 72.32972,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myschljajew: Wandfuß",
+     "lat": 38.52194,
+     "lon": 72.34556,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myschljajew: Felsgürtel",
+     "lat": 38.51778,
+     "lon": 72.34972,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Myschljajew: Kante zur Nordostwand",
+     "lat": 38.51389,
+     "lon": 72.3525,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5250,
+     "bis_z": 5420,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770440"
+    },
+    {
+     "name": "Unterer Fels",
+     "von_z": 5420,
+     "bis_z": 5950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770440"
+    },
+    {
+     "name": "Steiler Gürtel",
+     "von_z": 5950,
+     "bis_z": 6450,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 4,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770440"
+    },
+    {
+     "name": "Ausstiegsfelsen",
+     "von_z": 6450,
+     "bis_z": 6940,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770453"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770440",
+    "https://summitx.info/en/articles/64770453",
+    "https://summitx.info/en/routes/58833243/materials"
+   ],
+   "offen": "Belegt: Burewestnik unter L. Myschljajew, August 1962, linker und steilster Teil der rund 1700 m hohen Wand, stellenweise 90 Grad, 6B. 1988 wurde die Route am Übergang von Nordost- und Nordwand wiederholt. In der Spieldatenbank steht 1960, belegt ist 1962. Geschätzt: Punkte, Bausteine.",
+   "gesucht": [
+    "Мышляев 1962 пик Революции по северной стене с ледника Федченко Буревестник чемпионат СССР",
+    "Independence Peak Revolution Peak Pamir 6940 first ascent 1954 northwest face Fedchenko 1960",
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "пик Революции СЗ стена маршрут Черевко первопрохождение год",
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "Seite geöffnet https://summitx.info/en/articles/64770440 (Unabhängigkeit 1962)",
+    "Seite geöffnet https://summitx.info/en/articles/64770453 (Unabhängigkeit 1988)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_NNW_TSCHUNOWKIN_1979",
+   "name": "Nordwand, Route Tschunowkin 1979",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "G. Tschunowkin, Ju. Borsow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager um 5300 unter der Nordwand",
+     "lat": 38.52806,
+     "lon": 72.33611,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschunowkin: Bergschrund",
+     "lat": 38.51917,
+     "lon": 72.34,
+     "z": 5420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschunowkin: Ende der Mittelwand",
+     "lat": 38.51472,
+     "lon": 72.34611,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tschunowkin: Ausstieg auf den Kamm",
+     "lat": 38.51139,
+     "lon": 72.35083,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang unten",
+     "von_z": 5300,
+     "bis_z": 5420,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770537"
+    },
+    {
+     "name": "Mittlere Felswand",
+     "von_z": 5420,
+     "bis_z": 6200,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770537"
+    },
+    {
+     "name": "Oberer Felsbastion",
+     "von_z": 6200,
+     "bis_z": 6650,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770537"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 6650,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770537"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770537",
+    "https://summitx.info/en/routes/58833279/materials"
+   ],
+   "offen": "Belegt: Leningrader unter G. Tschunowkin 1979, Basislager 3600, Sturmlager um 5300, unten 400 m Eis, mittlere Wand meist sechster Grad, 2110 m Länge, 1450 m Höhe, 70 bis 75 Grad, Gipfelgrat 650 m, Gipfel 4.8. Geschätzt: Lage der Linie.",
+   "gesucht": [
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "пик Революции СЗ стена маршрут Черевко первопрохождение год",
+    "Seite geöffnet https://summitx.info/en/articles/64770537 (Unabhängigkeit Tschunowkin)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_NNW_PUTINZEW_1979",
+   "name": "Mitte der Nordnordwestwand (Putinzew 1979)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "A. Putinzew und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager am Abdukagor-Gletscher",
+     "lat": 38.54361,
+     "lon": 72.31083,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Putinzew: Wandfuß",
+     "lat": 38.51806,
+     "lon": 72.33194,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Putinzew: Wandmitte",
+     "lat": 38.51444,
+     "lon": 72.34278,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Putinzew: Pfeilerkopf",
+     "lat": 38.51194,
+     "lon": 72.34694,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5200,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58833243/materials"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5450,
+     "bis_z": 6000,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58833243/materials"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 6000,
+     "bis_z": 6550,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58833243/materials"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6550,
+     "bis_z": 6940,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58833243/materials"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/routes/58833243/materials",
+    "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+   ],
+   "offen": "Belegt: Mannschaft aus Usbekistan unter A. Putinzew 1979 durch die Mitte der Nordnordwestwand, sechste Kategorie, Meisterschaftsroute. Geschätzt: Punkte, Bausteine und Grade.",
+   "gesucht": [
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "пик Революции СЗ стена маршрут Черевко первопрохождение год",
+    "Seite geöffnet https://summitx.info/en/routes/58833243/materials (Unabhängigkeit Putinzew)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_NW_TSCHEREWKO",
+   "name": "Nordwestwand, Route Tscherewko",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 9,
+   "wert_fels": 9,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager unter der Nordwestwand",
+     "lat": 38.52694,
+     "lon": 72.31806,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tscherewko: Wandfuß",
+     "lat": 38.51667,
+     "lon": 72.32889,
+     "z": 5520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tscherewko: Dreieck",
+     "lat": 38.51278,
+     "lon": 72.33222,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tscherewko: Kamin",
+     "lat": 38.51194,
+     "lon": 72.34222,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tscherewko: Firngrat",
+     "lat": 38.51056,
+     "lon": 72.34694,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee und Eis",
+     "von_z": 5150,
+     "bis_z": 5520,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770510"
+    },
+    {
+     "name": "Brüchiges Dreieck",
+     "von_z": 5520,
+     "bis_z": 5900,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770510"
+    },
+    {
+     "name": "Überhang und Platten",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 4,
+     "steil_grad": 93,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770510"
+    },
+    {
+     "name": "Blockfels",
+     "von_z": 6200,
+     "bis_z": 6700,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770510"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6700,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770510"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770510",
+    "https://summitx.info/en/routes/58833231/materials"
+   ],
+   "offen": "Belegt: 6B, Höhe 1530 m, Länge 3800 m, rund 450 m hohes brüchiges Dreieck, 90 bis 95 Grad, 1989 zum zweiten Mal begangen. Jahr und Mannschaft der Erstbegehung habe ich nicht gefunden. Geschätzt: Lage der Linie.",
+   "gesucht": [
+    "пик Революции СЗ стена маршрут Черевко первопрохождение год",
+    "Seite geöffnet https://summitx.info/en/articles/64770510 (Unabhängigkeit Tscherewko)",
+    "Seite geöffnet https://summitx.info/en/routes/58833243/materials (Unabhängigkeit Nordwestwand)"
+   ],
+   "vor_1963": null,
+   "jahr_genau": null
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_NW_KONDAKOW_1980",
+   "name": "Nordwestwand, Route Kondakow 1980",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1980,
+   "erstbegeher": "E. Kondakow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kondakow: Lager",
+     "lat": 38.52972,
+     "lon": 72.30417,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kondakow: Wandfuß",
+     "lat": 38.51583,
+     "lon": 72.32306,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kondakow: Wandmitte",
+     "lat": 38.51111,
+     "lon": 72.33,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kondakow: oben",
+     "lat": 38.50972,
+     "lon": 72.34472,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5600,
+     "bis_z": 6100,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 6100,
+     "bis_z": 6600,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 6600,
+     "bis_z": 6940,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198229502/Asia-USSR-Soviet-Climbing-in-the-Pamir-Mountains-and-the-Tien-Shan-1980"
+   ],
+   "offen": "Belegt: neue Route 1980 in der Nordwestwand unter E. Kondakow, zwei Drittel fünfter und sechster Grad. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_NORDHANG_LEBEDEW_1990",
+   "name": "Nordosthang über den Revolutionspass (Lebedew 1990)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "A. Lebedew und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B vorgeschlagen",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Firnmulde des Fedtschenko",
+     "lat": 38.54528,
+     "lon": 72.34194,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 1990 auf 6005",
+     "lat": 38.52972,
+     "lon": 72.37389,
+     "z": 6005,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Revolutionspass",
+     "lat": 38.52583,
+     "lon": 72.37083,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgipfel",
+     "lat": 38.51306,
+     "lon": 72.35861,
+     "z": 6920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke unter dem Hauptgipfel",
+     "lat": 38.51111,
+     "lon": 72.35583,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisgrat neben dem Bruch",
+     "von_z": 5450,
+     "bis_z": 6005,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770421"
+    },
+    {
+     "name": "Querung",
+     "von_z": 6005,
+     "bis_z": 6100,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770421"
+    },
+    {
+     "name": "Nordosthang",
+     "von_z": 6100,
+     "bis_z": 6920,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770421"
+    },
+    {
+     "name": "runter in die Senke",
+     "von_z": 6920,
+     "bis_z": 6900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770421"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6900,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770421"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770421",
+    "https://summitx.info/en/articles/64770408"
+   ],
+   "offen": "Belegt: 6. bis 9.8.1990 unter A. Lebedew von der Firnmulde (5450) über den Eisgrat zum Plateau (6100), Nordosthang, Nordgipfel, Senke, Hauptgipfel. Der Weg geht kurz runter und wieder rauf. Geschätzt: Lage der Punkte, Grade.",
+   "gesucht": [
+    "wiki.risk.ru Пик Революции маршруты В гребню 5Б Саввон СВ склону Лебедев 1999",
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "Seite geöffnet https://summitx.info/en/articles/64770421 (Unabhängigkeit 1990)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_NO_HANG_1999",
+   "name": "Nordosthang vom Grum-Grschimailo-Gletscher (Lebedew 1999)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "A. Lebedew und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A vorgeschlagen",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager 5800",
+     "lat": 38.52111,
+     "lon": 72.39,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisstufe 6000",
+     "lat": 38.52528,
+     "lon": 72.37806,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau am Vertikalpass",
+     "lat": 38.52361,
+     "lon": 72.37139,
+     "z": 6303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordosthang",
+     "lat": 38.51694,
+     "lon": 72.35972,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishänge",
+     "von_z": 5800,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770408"
+    },
+    {
+     "name": "Schneeplateaus",
+     "von_z": 6000,
+     "bis_z": 6303,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770408"
+    },
+    {
+     "name": "Kurze Eisstufe und Hang",
+     "von_z": 6303,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770408"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6700,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770408"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770408",
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Belegt: 6. bis 8.8.1999 unter A. Lebedew über den Vertikalpass und den Nordosthang, 3047 m Länge, 1174 m Höhe, vorgeschlagen 5A. Geschätzt: Lage der Punkte.",
+   "gesucht": [
+    "wiki.risk.ru Пик Революции маршруты В гребню 5Б Саввон СВ склону Лебедев 1999",
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "Seite geöffnet https://summitx.info/en/articles/64770408 (Unabhängigkeit 1999)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SUEDGRAT_ARTJUCHIN_1968",
+   "name": "Südgrat über den Pik Schipka (Artjuchin 1968)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "S. I. Artjuchin, A. A. Michailow, W. N. Owsjannikow, A. N. Putinzew, A. S. Tschmychow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager 3700 an der Jasgulemdara",
+     "lat": 38.39833,
+     "lon": 72.3275,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 5150 vor dem Schipka",
+     "lat": 38.46167,
+     "lon": 72.35222,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pik Schipka",
+     "lat": 38.475,
+     "lon": 72.35139,
+     "z": 6229,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 5700",
+     "lat": 38.48694,
+     "lon": 72.35389,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6500 am Südgrat",
+     "lat": 38.49444,
+     "lon": 72.35611,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 38.50111,
+     "lon": 72.35806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 3700,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769796"
+    },
+    {
+     "name": "Grat zum Schipka",
+     "von_z": 5150,
+     "bis_z": 6229,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769796"
+    },
+    {
+     "name": "runter zum Sattel",
+     "von_z": 6229,
+     "bis_z": 5750,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769796"
+    },
+    {
+     "name": "Südgrat unten",
+     "von_z": 5750,
+     "bis_z": 6500,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769796"
+    },
+    {
+     "name": "Südgrat oben",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769796"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 6900,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64769796"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64769796",
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Belegt: Armeemannschaft unter S. I. Artjuchin, Basis 3700, Sattel 5150, Pik 6254, Sattel 5700, Lager 6500 und 6800, Hauptgipfel 19.8.1968. Der Weg geht rauf, runter und wieder rauf. Geschätzt: Punkte auf der Karte, Bausteine und Grade.",
+   "gesucht": [
+    "пик Революции южный гребень Артюхин 1968 через пик 6254 ледник Язгулемдара",
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "Seite geöffnet https://summitx.info/en/articles/64769796 (Unabhängigkeit Südgrat)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SW_NEKRASSOW_1968",
+   "name": "Südwestwand (Nekrassow 1968)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "Nekrassow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B",
+   "grad_uiaa": 8,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sturmlager am Ende der Mittelmoräne",
+     "lat": 38.4775,
+     "lon": 72.32861,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nekrassow: erste schwarze Wand",
+     "lat": 38.49194,
+     "lon": 72.34361,
+     "z": 5220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nekrassow: zweite schwarze Wand",
+     "lat": 38.49583,
+     "lon": 72.35,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak um 6300",
+     "lat": 38.49722,
+     "lon": 72.3525,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 38.50111,
+     "lon": 72.35806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfeiler und Rinne",
+     "von_z": 4850,
+     "bis_z": 5220,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770495"
+    },
+    {
+     "name": "Erste schwarze Wand",
+     "von_z": 5220,
+     "bis_z": 5950,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770495"
+    },
+    {
+     "name": "Zweite schwarze Wand",
+     "von_z": 5950,
+     "bis_z": 6300,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770495"
+    },
+    {
+     "name": "Ausstieg zum Südgrat",
+     "von_z": 6300,
+     "bis_z": 6900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770495"
+    },
+    {
+     "name": "Gipfelkamm",
+     "von_z": 6900,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770495"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770495",
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Belegt: Armeemannschaft unter Nekrassow 1968 über Pfeiler, Hauptrinne und zwei schwarze Wände zum Südgrat, rund 2000 m, Südgipfel 16.8., Hauptgipfel 17.8. Geschätzt: Lage der Linie, Höhen.",
+   "gesucht": [
+    "пик Революции юго-западная стена Некрасов 1968 команда Вооруженных Сил Язгулемдара",
+    "пик Революции южный гребень Артюхин 1968 через пик 6254 ледник Язгулемдара",
+    "Seite geöffnet https://summitx.info/en/articles/64770495 (Unabhängigkeit Südwestwand)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SUEDWAND_IWANOWA_1979",
+   "name": "Pfeiler der Südwand vom Chabarwiw-Gletscher (Iwanowa 1979)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "T. Iwanowa, W. Iwanow, B. Kostin, R. Smirnow",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Oberes Chabarwiw-Plateau 5200",
+     "lat": 38.48417,
+     "lon": 72.37694,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwanowa: Eishang",
+     "lat": 38.48806,
+     "lon": 72.36944,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Iwanowa: Pfeiler",
+     "lat": 38.49333,
+     "lon": 72.36194,
+     "z": 6050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 6400 am Südgrat",
+     "lat": 38.495,
+     "lon": 72.35806,
+     "z": 6400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgipfel",
+     "lat": 38.50111,
+     "lon": 72.35806,
+     "z": 6900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eishang",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Pfeiler unten",
+     "von_z": 5600,
+     "bis_z": 6050,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Pfeiler oben",
+     "von_z": 6050,
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Felsbastion und Kamin",
+     "von_z": 6400,
+     "bis_z": 6900,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Firnfeld zum Gipfel",
+     "von_z": 6900,
+     "bis_z": 6940,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Belegt: T. Iwanowa 28.7. bis 2.8.1979, 50 Grad Eishang zum mittleren Pfeiler der Südwand, Südgrat bei 6400, Bastion, Kamin, Südschulter, Gipfel 1.8., 1700 m, 5B. Geschätzt: Punkte auf der Karte.",
+   "gesucht": [
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "пик Революции южный гребень Артюхин 1968 через пик 6254 ледник Язгулемдара",
+    "Seite geöffnet https://summitx.info/en/articles/64770484 (Unabhängigkeit Iwanowa)",
+    "Seite geöffnet https://summitx.info/en/articles/64769796 (Unabhängigkeit Südseite)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SO_WAND_SAIDLER_1979",
+   "name": "Rechter Teil der Südostwand (Saidler 1979)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "A. M. Saidler, W. M. Petschenin, A. M. Ljaschenko, E. L. Akselrod, E. W. Schtscherbak, W. E. Kotljarewski",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Saidler: Lager am Chabarwiw-Gletscher",
+     "lat": 38.47833,
+     "lon": 72.38889,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Saidler: Wandfuß",
+     "lat": 38.48806,
+     "lon": 72.38028,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zum Tumanny",
+     "lat": 38.49833,
+     "lon": 72.36889,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Saidler: Schulter",
+     "lat": 38.50083,
+     "lon": 72.36333,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4900,
+     "bis_z": 5450,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770464"
+    },
+    {
+     "name": "Südostwand",
+     "von_z": 5450,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770464"
+    },
+    {
+     "name": "Sattel zur Schulter",
+     "von_z": 6300,
+     "bis_z": 6650,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770464"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6650,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770464"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/articles/64770464",
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Belegt: A. M. Saidler, 26.7. bis 2.8.1979, rechter Teil der Südostwand, 2400 m, 5B, über den Sattel zum Pik Tumanny und weiter auf der Linie von 1960. Geschätzt: Punkte, Bausteine.",
+   "gesucht": [
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "пик Революции юго-восточное плечо Савон 1960 с ледника Грумм-Гржимайло через пик Туманный",
+    "Seite geöffnet https://summitx.info/en/articles/64770484 (Unabhängigkeit Saidler)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_GEGENPFEILER_STAROSELZ_1969",
+   "name": "Gegenpfeiler am Südgrat (Staroselz 1969)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1969,
+   "erstbegeher": "E. Staroselz und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Staroselz: Lager",
+     "lat": 38.48222,
+     "lon": 72.33222,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Staroselz: Pfeilerfuß",
+     "lat": 38.48694,
+     "lon": 72.34722,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Staroselz: Pfeilerkopf",
+     "lat": 38.48889,
+     "lon": 72.35222,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Staroselz: Südgrat",
+     "lat": 38.49556,
+     "lon": 72.35583,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4850,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 5300,
+     "bis_z": 5900,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Pfeilerausstieg",
+     "von_z": 5900,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Südgrat",
+     "von_z": 6500,
+     "bis_z": 6940,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Nur der Name ist belegt. Armeemannschaft unter E. Staroselz 1969, Gegenpfeiler zwischen Pik Revolution und Pik Schipka am Südgrat. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SW_STUDENIN_1979",
+   "name": "Südwestwand, Route Studenin 1979",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "B. Studenin, E. Myslowski, Neumann, Orolin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Studenin: Lager",
+     "lat": 38.48444,
+     "lon": 72.31778,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studenin: Wandfuß",
+     "lat": 38.4925,
+     "lon": 72.33944,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studenin: Wandmitte",
+     "lat": 38.49833,
+     "lon": 72.34556,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Studenin: oben",
+     "lat": 38.5,
+     "lon": 72.3525,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4900,
+     "bis_z": 5130,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5130,
+     "bis_z": 5950,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Wand Mitte",
+     "von_z": 5950,
+     "bis_z": 6500,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6500,
+     "bis_z": 6940,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Nur der Name ist belegt. B. Studenin mit sowjetisch tschechoslowakischer Gruppe (Myslowski, Neumann, Orolin) 1979, Südwestwand zwischen den Routen Nekrassow und Staroselz. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_SW_CHAZKEWITSCH_1977",
+   "name": "Linker Teil der Südwestwand (Chazkewitsch 1977)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1977,
+   "erstbegeher": "I. Chazkewitsch und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Chazkewitsch: Lager",
+     "lat": 38.48417,
+     "lon": 72.30833,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazkewitsch: Wandfuß",
+     "lat": 38.49778,
+     "lon": 72.32472,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazkewitsch: Wandmitte",
+     "lat": 38.50528,
+     "lon": 72.33444,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chazkewitsch: oben",
+     "lat": 38.50806,
+     "lon": 72.34333,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 4900,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Wand unten",
+     "von_z": 5450,
+     "bis_z": 6000,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Wand oben",
+     "von_z": 6000,
+     "bis_z": 6550,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6550,
+     "bis_z": 6940,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770484"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Nur der Name ist belegt. I. Chazkewitsch 1977 mit der Gruppe Ullu-Tau, linker Teil der Südwestwand. Alle Punkte, Bausteine und Grade geschätzt.",
+   "gesucht": [],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_REVOLUTION_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE",
+   "name": "Erstbesteigung 1954 (alter Name Pik Revolution)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1954,
+   "erstbegeher": "A. Ugarow und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64770484",
+    "https://publications.americanalpineclub.org/articles/12195518300/Asia-USSR"
+   ],
+   "offen": "Doppelt in der Spieldatenbank: derselbe Berg unter seinem alten Namen (Pik Revolution) und dieselbe Route wie ROUTE_INDEPENDENCE_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE. Wird nicht ein zweites Mal gebaut.",
+   "gesucht": [
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "Independence Peak Revolution Peak Pamir 6940 first ascent 1954 northwest face Fedchenko 1960",
+    "wiki.risk.ru Пик Революции маршруты В гребню 5Б Саввон СВ склону Лебедев 1999"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "ROUTE_REVOLUTION_PEAK_YAZGULEM_RIDGE_TRAVERSE_ROUTE",
+   "name": "Nordwand 1962 (alter Name Pik Revolution)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1962,
+   "erstbegeher": "L. Myschljajew und Mannschaft",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": null,
+   "wert_eis": null,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64770440",
+    "https://summitx.info/en/articles/64770484"
+   ],
+   "offen": "Doppelt in der Spieldatenbank: derselbe Berg unter seinem alten Namen (Pik Revolution) und dieselbe Route wie ROUTE_INDEPENDENCE_PEAK_NORTHWEST_FACE_FEDCHENKO_SIDE. Wird nicht ein zweites Mal gebaut.",
+   "gesucht": [
+    "Мышляев 1962 пик Революции по северной стене с ледника Федченко Буревестник чемпионат СССР",
+    "Independence Peak Revolution Peak Pamir 6940 first ascent 1954 northwest face Fedchenko 1960",
+    "пик Революции СВ стена Хусаенов 1988 СЗ стена Путинцев 1979 контрфорс южной стены Иванова",
+    "пик Революции СЗ стена маршрут Черевко первопрохождение год",
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "ohne_linie": true
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Von Osten über den Grum-Grschimailo-Gletscher (1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "A. Ugarow und Mannschaft",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Lager 1954 am unteren Gletscher",
+     "lat": 38.54,
+     "lon": 72.49,
+     "z": 4892,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1954 auf 5500",
+     "lat": 38.525,
+     "lon": 72.425,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1954 auf 6000",
+     "lat": 38.51972,
+     "lon": 72.385,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 6420",
+     "lat": 38.515,
+     "lon": 72.36833,
+     "z": 6420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfelpfeiler",
+     "lat": 38.51194,
+     "lon": 72.36194,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 38.50861,
+     "lon": 72.35694,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4892,
+     "bis_z": 5370,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 5370,
+     "bis_z": 5950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Eiswand zum Sattel",
+     "von_z": 5950,
+     "bis_z": 6420,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Rinne und Hang",
+     "von_z": 6420,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 6700,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6800,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64770380",
+    "https://summitx.info/en/articles/64770484",
+    "https://publications.americanalpineclub.org/articles/12195518300/Asia-USSR"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: A. Ugarow, Weg von Kusmin 1952 erkundet, Höhen der Lager, Eiswand mit drei Randklüften zum Sattel 6420, Pfeiler, Gipfel 17.8.1954, Kategorie 5A. Geschätzt: Lage und Höhe der Punkte auf der Karte. Das Basislager lag auf rund 4050 weit im Tanymas-Tal und ist nicht eingezeichnet.",
+   "gesucht": [
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "wiki.risk.ru Пик Революции маршруты В гребню 5Б Саввон СВ склону Лебедев 1999",
+    "Seite geöffnet https://summitx.info/en/articles/64770380 (Unabhängigkeit 1954)",
+    "Seite geöffnet https://summitx.info/en/articles/64770484 (Unabhängigkeit Übersicht)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_INDEPENDENCE_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_INDEPENDENCE_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg: Von Osten über den Grum-Grschimailo-Gletscher (1954)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "A. Ugarow und Mannschaft",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "5A",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Lager 1954 am unteren Gletscher",
+     "lat": 38.54,
+     "lon": 72.49,
+     "z": 4892,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1954 auf 5500",
+     "lat": 38.525,
+     "lon": 72.425,
+     "z": 5370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1954 auf 6000",
+     "lat": 38.51972,
+     "lon": 72.385,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel 6420",
+     "lat": 38.515,
+     "lon": 72.36833,
+     "z": 6420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Gipfelpfeiler",
+     "lat": 38.51194,
+     "lon": 72.36194,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Gipfeln",
+     "lat": 38.50861,
+     "lon": 72.35694,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 38.51111,
+     "lon": 72.35417,
+     "z": 6940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4892,
+     "bis_z": 5370,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 12,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "von_z": 5370,
+     "bis_z": 5950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 18,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Eiswand zum Sattel",
+     "von_z": 5950,
+     "bis_z": 6420,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Rinne und Hang",
+     "von_z": 6420,
+     "bis_z": 6700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Gipfelpfeiler",
+     "von_z": 6700,
+     "bis_z": 6800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    },
+    {
+     "name": "Gipfelfirn",
+     "von_z": 6800,
+     "bis_z": 6940,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64770380"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitx.info/en/articles/64770380",
+    "https://summitx.info/en/articles/64770484",
+    "https://publications.americanalpineclub.org/articles/12195518300/Asia-USSR"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: A. Ugarow, Weg von Kusmin 1952 erkundet, Höhen der Lager, Eiswand mit drei Randklüften zum Sattel 6420, Pfeiler, Gipfel 17.8.1954, Kategorie 5A. Geschätzt: Lage und Höhe der Punkte auf der Karte. Das Basislager lag auf rund 4050 weit im Tanymas-Tal und ist nicht eingezeichnet.",
+   "gesucht": [
+    "Пик Революции 6940 маршруты первовосхождение 1954 Угаров СВ гребню Савон 1960",
+    "wiki.risk.ru Пик Революции маршруты В гребню 5Б Саввон СВ склону Лебедев 1999",
+    "Seite geöffnet https://summitx.info/en/articles/64770380 (Unabhängigkeit 1954)",
+    "Seite geöffnet https://summitx.info/en/articles/64770484 (Unabhängigkeit Übersicht)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_INDEPENDENCE_PEAK_1954_SOVIET_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
