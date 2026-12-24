@@ -727,7 +727,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 160.1 Tasmanien, Frenchmans Cap (1 Ziele, 0 Einträge)
 
-- [ ] Frenchmans Cap (1446 m), 0, `recherche/massiv_126/NEU_Tasmanien_Frenchmans Cap.json`
+- [x] Frenchmans Cap (1446 m), 0, `recherche/massiv_126/NEU_Tasmanien_Frenchmans Cap.json`
 
 ### Stück 159.1 Tasmanien, Cradle Mountain (1 Ziele, 0 Einträge)
 

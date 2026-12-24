@@ -266,7 +266,7 @@
     "https://www.thecrag.com/es/escalar/australia/frenchmans-cap/area/12357955",
     "https://rockclimbing.com/Articles/Trip_Report/Fear_and_loathing_in_South-West_Tasmania_302.html"
    ],
-   "offen": "Seillängen aus dem Führer, Werte je Abschnitt und alle Lagen und Höhen geschätzt. 380 m, am 7. Januar 1965. thecrag nennt 1964 als Jahr, ein Bericht Grad 17. Noch nicht eingetragen sind Valerie, Natimuk, Melbourne Variant, Brisbane Line, Plum Line, Great Flake, Lorax, Waterloo Road (mit Direktvariante), North East Passage (1962) und Pillar Face (1962); dafür fehlt die eigene Suche.",
+   "offen": "Seillängen aus dem Führer, Werte je Abschnitt und alle Lagen und Höhen geschätzt. 380 m, am 7. Januar 1965. thecrag nennt 1964 als Jahr, ein Bericht Grad 17. Nicht eingetragen sind kurze Wege unter 250 m und reine Einstiegsvarianten.",
    "vor_1963": false,
    "gesucht": [
     "thesarvo Frenchmans Cap south-east face routes Sydney Route Tasmanian Route pitches",
@@ -1038,6 +1038,1760 @@
    "gesucht": [],
    "verlauf": "gelaende",
    "gleich_wie": "MM_NEU_FRENCHMANS_CAP_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_VALERIE",
+   "name": "Valerie",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "Chris Dewhirst, John Ewbank, J. Moore, P. Stranger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 16 mit M4, 390 m, 14 Seillängen",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg in bewachsene Verschneidungen links der Sydney Route",
+     "lat": -42.2715,
+     "lon": 145.8316,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand auf großem Block",
+     "lat": -42.2712,
+     "lon": 145.8312,
+     "z": 1175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wasserfall",
+     "lat": -42.271,
+     "lon": 145.8309,
+     "z": 1235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Dach",
+     "lat": -42.2708,
+     "lon": 145.8307,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "V Kamin unter großem Überhang",
+     "lat": -42.2705,
+     "lon": 145.8305,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin zum Ausstieg",
+     "lat": -42.2701,
+     "lon": 145.8301,
+     "z": 1415,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillängen 1 und 2, bewachsene Verschneidungen und Quergang unter einen Überhang, 57 m",
+     "von_z": 1070,
+     "bis_z": 1122,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 3, links ab auf eine Wand zum großen Block, 36 m",
+     "von_z": 1122,
+     "bis_z": 1155,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 4 bis 6, Quergänge um den Wasserfall",
+     "von_z": 1155,
+     "bis_z": 1235,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 7, Wasserfall frei und mit Haken, 36 m",
+     "von_z": 1235,
+     "bis_z": 1268,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 8, Haken und glitschiger Ausstieg unter das Dach, 24 m",
+     "von_z": 1268,
+     "bis_z": 1290,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 9 und 10, nach rechts zum V Kamin unter dem großen Überhang",
+     "von_z": 1290,
+     "bis_z": 1340,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 11 und 12, schräg hoch, dann Verschneidungen und Wände",
+     "von_z": 1340,
+     "bis_z": 1400,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 13 und 14, Kamin und Haken zum Geröllstand",
+     "von_z": 1400,
+     "bis_z": 1446,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen aus dem Führer, der den Verlauf selbst als unsicher bezeichnet. Die Längen ergeben zusammen 417 m statt 390 m. Werte je Abschnitt, Lagen und Höhen geschätzt. Hakenstellen M1 bis M4. 16. Februar 1968.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (Valerie)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_NATIMUK",
+   "name": "The Natimuk Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Simon Mentz, Steve Monks",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 22, 340 m, 8 Seillängen",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kurzer steiler Riss 40 m oberhalb von Valerie",
+     "lat": -42.2714,
+     "lon": 145.8316,
+     "z": 1100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse",
+     "lat": -42.2711,
+     "lon": 145.8313,
+     "z": 1190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasband am dünnen Riss",
+     "lat": -42.2709,
+     "lon": 145.831,
+     "z": 1238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dachriss",
+     "lat": -42.2707,
+     "lon": 145.8307,
+     "z": 1295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band an den Rissen nahe der Kante",
+     "lat": -42.2705,
+     "lon": 145.8305,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand vor dem Gipfelriss",
+     "lat": -42.2702,
+     "lon": 145.8302,
+     "z": 1405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, kurzer Riss und Rampe nach rechts, 50 m",
+     "von_z": 1100,
+     "bis_z": 1145,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 2, rechts um die Kante zur Terrasse, 40 m",
+     "von_z": 1145,
+     "bis_z": 1190,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 3, Risssystem und Wand zum Grasband, 50 m",
+     "von_z": 1190,
+     "bis_z": 1238,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 4 und 5, Riss, Verschneidung und kühner Zug zum Dachriss, 60 m",
+     "von_z": 1238,
+     "bis_z": 1295,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 6, Risse nahe der Kante zum Band, 45 m",
+     "von_z": 1295,
+     "bis_z": 1340,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 7, rechter Riss, dann leichteres Gelände, 60 m",
+     "von_z": 1340,
+     "bis_z": 1405,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 8, steiler Riss zum Gipfel, 40 m",
+     "von_z": 1405,
+     "bis_z": 1446,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen und Grade aus dem Führer, Werte, Lagen und Höhen geschätzt. 6. März 1995.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (The Natimuk Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_MELBOURNE_VARIANT",
+   "name": "The Melbourne Variant",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "erstbegeher": "Chris Baxter, Chris Dewhirst",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 16, 370 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg wie Sydney Route",
+     "lat": -42.2712,
+     "lon": 145.8317,
+     "z": 1075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand am abgelösten Felszacken",
+     "lat": -42.2708,
+     "lon": 145.8312,
+     "z": 1197,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig von der Sydney Route bei Seillänge 8",
+     "lat": -42.2705,
+     "lon": 145.8308,
+     "z": 1278,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eigener Wandteil links oder rechts der Sydney Route",
+     "lat": -42.2702,
+     "lon": 145.8308,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wieder auf der Sydney Route bei Seillänge 11",
+     "lat": -42.2701,
+     "lon": 145.8304,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sydney Route, Seillängen 1 bis 7",
+     "von_z": 1075,
+     "bis_z": 1278,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Eigene Seillängen zwischen Seillänge 8 und 11",
+     "von_z": 1278,
+     "bis_z": 1345,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Sydney Route, Ausstiegskamin und Gipfelschrofen",
+     "von_z": 1345,
+     "bis_z": 1446,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Belegt ist nur, dass sie bei Seillänge 8 die Sydney Route verlässt und bei Seillänge 11 zurückkommt. Der eigene Teil ist geschätzt. 19. Februar 1968.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_BRISBANE_LINE",
+   "name": "Brisbane Line",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": "Dayle Gilliatt, Phil Dolan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 18+, über 300 m, 13 Seillängen",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Direkteinstieg der Sydney Route, nach links",
+     "lat": -42.2712,
+     "lon": 145.8318,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand hinter abgelöstem Pfeiler",
+     "lat": -42.271,
+     "lon": 145.8313,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Sydney Route bei Seillänge 6",
+     "lat": -42.2708,
+     "lon": 145.8311,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des gemeinsamen Teils",
+     "lat": -42.2705,
+     "lon": 145.8308,
+     "z": 1285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamine links zum großen Stand",
+     "lat": -42.2703,
+     "lon": 145.8308,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schrofen und Rinne",
+     "lat": -42.2701,
+     "lon": 145.8305,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillängen 1 bis 3, Direkteinstieg, Rampe hinter einem Block, bewachsene Rampe",
+     "von_z": 1080,
+     "bis_z": 1135,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 4 und 5, Quergang zum Riss hinter einem Pfeiler, Kamin über Blöcken",
+     "von_z": 1135,
+     "bis_z": 1200,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 6 bis 9 auf der Sydney Route",
+     "von_z": 1200,
+     "bis_z": 1285,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 10 und 11, links in Kamine zum großen Stand",
+     "von_z": 1285,
+     "bis_z": 1350,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 12 und 13, linke Wand und Rinne zum Gipfel",
+     "von_z": 1350,
+     "bis_z": 1446,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen aus dem Führer, Werte, Lagen und Höhen geschätzt. 14. Februar 1989.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (Brisbane Line)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_GREAT_FLAKE",
+   "name": "The Great Flake",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1982,
+   "erstbegeher": "Kim Carrigan, Evelyn Lees",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 22, 370 m, 9 Seillängen",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Langer Vorbau",
+     "lat": -42.2696,
+     "lon": 145.832,
+     "z": 1080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung unter dem großen Schuppen",
+     "lat": -42.2696,
+     "lon": 145.8315,
+     "z": 1170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loser Schuppen und Rampe",
+     "lat": -42.2696,
+     "lon": 145.8312,
+     "z": 1270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dach und breiter Riss",
+     "lat": -42.2696,
+     "lon": 145.8309,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung über Seillänge 7",
+     "lat": -42.2696,
+     "lon": 145.8306,
+     "z": 1375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, langer Anstieg zum Fuß der Verschneidung, 90 m",
+     "von_z": 1080,
+     "bis_z": 1170,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 2, Verschneidung zum Band links, 25 m",
+     "von_z": 1170,
+     "bis_z": 1195,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 3 und 4, flache Verschneidung, loser Schuppen und Rampe, 80 m",
+     "von_z": 1195,
+     "bis_z": 1270,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 5 und 6, Verschneidung zum Dach, breiter Kamin und Wulst, 80 m",
+     "von_z": 1270,
+     "bis_z": 1355,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 93,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 7, Verschneidung und Wechsel nach links, 21 m",
+     "von_z": 1355,
+     "bis_z": 1376,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 8 und 9, Platte, Wand, Dach und Verschneidung, 70 m",
+     "von_z": 1376,
+     "bis_z": 1446,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen und Grade aus dem Führer, Werte, Lagen und Höhen geschätzt. 29. Januar 1982, von unten ohne Stürze.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (The Great Flake)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_LORAX",
+   "name": "The Lorax",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1988,
+   "erstbegeher": "Peter Steane, Garn Cooper",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 20, 385 m",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Leichte Rampen am Einstieg",
+     "lat": -42.2698,
+     "lon": 145.832,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand am Felszacken",
+     "lat": -42.2698,
+     "lon": 145.8316,
+     "z": 1125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fingerriss bei der schwarzen Höhle",
+     "lat": -42.2698,
+     "lon": 145.8312,
+     "z": 1235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Verschneidung",
+     "lat": -42.2698,
+     "lon": 145.831,
+     "z": 1275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante mit griffiger Wand und Handriss",
+     "lat": -42.2697,
+     "lon": 145.8309,
+     "z": 1330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, leichte Rampen und Bewuchs, 60 m",
+     "von_z": 1070,
+     "bis_z": 1125,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 2 und 3, schräge Rampen, Wand mit versteckten Sicherungen, Quergang",
+     "von_z": 1125,
+     "bis_z": 1235,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 4, überhängender Fingerriss, rund 35 m",
+     "von_z": 1235,
+     "bis_z": 1275,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 5 bis 7, Band nach links, um die Kante, Verschneidungen",
+     "von_z": 1275,
+     "bis_z": 1390,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Letzte Seillänge, Quergang auf einen kleinen Kamin",
+     "von_z": 1390,
+     "bis_z": 1446,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Verlauf aus dem Führer, dessen Zählung der Seillängen nicht ganz stimmt. Werte, Lagen und Höhen geschätzt. Februar 1988.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (The Lorax)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_PLUM_LINE",
+   "name": "The Plum Line",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2020,
+   "erstbegeher": "Adam Donoghue, Hamish Jackson, Gareth Llewellin",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 26, 390 m, 11 Seillängen",
+   "grad_uiaa": "IX",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Pfeilspitzen Pfeiler 50 m links unter De Gaulles Nose",
+     "lat": -42.2695,
+     "lon": 145.8319,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bewachsenes Band",
+     "lat": -42.2695,
+     "lon": 145.8315,
+     "z": 1145,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand am Sockel nach der Boulderstelle",
+     "lat": -42.2694,
+     "lon": 145.8312,
+     "z": 1192,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand an der Kante",
+     "lat": -42.2694,
+     "lon": 145.831,
+     "z": 1262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse",
+     "lat": -42.2694,
+     "lon": 145.8308,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breites Band",
+     "lat": -42.2693,
+     "lon": 145.8306,
+     "z": 1390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillängen 1 und 2, Pfeiler, ansteigender Riss, Dach und Rampe zum Band",
+     "von_z": 1070,
+     "bis_z": 1145,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 3 und 4, Rillen mit Boulderstelle, dann vom Sockel abwärts nach rechts",
+     "von_z": 1145,
+     "bis_z": 1192,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 5 und 6, flache Verschneidungen, Dächer und hängende Wand zur Kante",
+     "von_z": 1192,
+     "bis_z": 1262,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 97,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 7 und 8, links am Dach vorbei, hängende Verschneidung, Riss und Platte",
+     "von_z": 1262,
+     "bis_z": 1345,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 9 bis 11, plattige Kante, Rille und Platten zum Ausstieg",
+     "von_z": 1345,
+     "bis_z": 1446,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen aus dem Führer, Werte, Lagen und Höhen geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (The Plum Line)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_WATERLOO_ROAD",
+   "name": "Waterloo Road",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "Chris Baxter, Chris Dewhirst, P. Stranger, J. Veasey",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 16, 310 m, 10 Seillängen",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rinne zwischen Terrays Turm und Ostwand",
+     "lat": -42.2689,
+     "lon": 145.8313,
+     "z": 1135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle",
+     "lat": -42.269,
+     "lon": 145.8311,
+     "z": 1183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasser Kamin",
+     "lat": -42.2691,
+     "lon": 145.8309,
+     "z": 1260,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang in der Verschneidung",
+     "lat": -42.2692,
+     "lon": 145.8307,
+     "z": 1320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band nach der Rampe",
+     "lat": -42.2694,
+     "lon": 145.8304,
+     "z": 1376,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, Rinne, bemooster Überhang und Kamin zur Höhle, 48 m",
+     "von_z": 1135,
+     "bis_z": 1183,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 2 und 3, an einem Bauch vorbei spreizen, Überhang und Klemmblock, 60 m",
+     "von_z": 1183,
+     "bis_z": 1238,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 4 und 5, ausgesetzter Zug nach rechts, Quergang und Kamin, 57 m",
+     "von_z": 1238,
+     "bis_z": 1290,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 6 und 7, Verschneidung und Überhang zur Scharte, enger Kamin und Dach",
+     "von_z": 1290,
+     "bis_z": 1340,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 8, Rampe und Quergang zum Band, 26 m",
+     "von_z": 1340,
+     "bis_z": 1376,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 9, gerade hoch mit heikler Schlüsselstelle, 36 m",
+     "von_z": 1376,
+     "bis_z": 1410,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 10, gerade hoch, nach rechts und Kraxeln zum Ausstieg, 36 m",
+     "von_z": 1410,
+     "bis_z": 1446,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen und Grade aus dem Führer, Werte, Lagen und Höhen geschätzt. 12. Februar 1968.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (Waterloo Road)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_WATERLOO_ROAD_DIRECT",
+   "name": "Waterloo Road Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "R. Pauligk, P. Canning",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 16, 300 m",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg wie Waterloo Road",
+     "lat": -42.2689,
+     "lon": 145.8313,
+     "z": 1135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nasser Kamin, noch auf der Waterloo Road",
+     "lat": -42.2691,
+     "lon": 145.8309,
+     "z": 1262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig nach Seillänge 5",
+     "lat": -42.2692,
+     "lon": 145.8306,
+     "z": 1290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zacken über dem breiten Riss",
+     "lat": -42.2693,
+     "lon": 145.8305,
+     "z": 1345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band am gebogenen Riss",
+     "lat": -42.2695,
+     "lon": 145.8303,
+     "z": 1395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillängen 1 bis 5 wie Waterloo Road",
+     "von_z": 1135,
+     "bis_z": 1290,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 6, breiter Riss in der linken Verschneidung zu einem Zacken",
+     "von_z": 1290,
+     "bis_z": 1345,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 7 und 8, gerade hoch zum Grasband und links zum gebogenen Riss",
+     "von_z": 1345,
+     "bis_z": 1395,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 9, gebogener Riss zum Band, dann die Wand hoch",
+     "von_z": 1395,
+     "bis_z": 1446,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen aus dem Führer, Werte, Lagen und Höhen geschätzt. 30. Januar 1972.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (Waterloo Road Direct)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_NORTH_EAST_PASSAGE",
+   "name": "North East Passage",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "R. Lidstone, P. Sands",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 16, 300 m, 13 Seillängen",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Riesiger Klemmblock in der zweiten Rinne südlich des North Col",
+     "lat": -42.268,
+     "lon": 145.8309,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle und Pfeiler",
+     "lat": -42.2682,
+     "lon": 145.8308,
+     "z": 1215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordseite von Terrays Turm, Scharte",
+     "lat": -42.2685,
+     "lon": 145.8306,
+     "z": 1285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand in der Wand links der Scharte",
+     "lat": -42.2687,
+     "lon": 145.8303,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "F.B. Seillänge",
+     "lat": -42.269,
+     "lon": 145.83,
+     "z": 1385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillängen 1 und 2, rechts am Klemmblock und durch die Höhle, 42 m",
+     "von_z": 1180,
+     "bis_z": 1215,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 3 bis 5, Quergänge nach Süden um einen Pfeiler",
+     "von_z": 1215,
+     "bis_z": 1232,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 6 und 7, nass gerade hoch an Terrays Turm, Gegendruck zur Scharte, 54 m",
+     "von_z": 1232,
+     "bis_z": 1285,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 8 bis 10, nach rechts, dann Quergang links auf die Wand, 75 m",
+     "von_z": 1285,
+     "bis_z": 1360,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillänge 11, Schlüsselstelle, 18 m",
+     "von_z": 1360,
+     "bis_z": 1378,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    },
+    {
+     "name": "Seillängen 12 und 13, Quergang links und hoch zum Gipfelplateau",
+     "von_z": 1378,
+     "bis_z": 1446,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap"
+   ],
+   "offen": "Seillängen aus dem Führer, der die alte Beschreibung selbst ungenau nennt. Werte, Lagen und Höhen geschätzt. Ostern 1962.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap (North East Passage)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FRENCHMANS_CAP_PILLAR_FACE",
+   "name": "Pillar Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1962,
+   "erstbegeher": "D. Cox, M. Douglas",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 15, 240 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rinne zwischen Gwendolen Buttress und Pillar Face",
+     "lat": -42.2685,
+     "lon": 145.8274,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite schräge Plattform über dem Wulst",
+     "lat": -42.2687,
+     "lon": 145.8279,
+     "z": 1215,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band mit auffälligen kleinen Pfeilern",
+     "lat": -42.269,
+     "lon": 145.8285,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhängende Blöcke am Ausstieg",
+     "lat": -42.2694,
+     "lon": 145.8291,
+     "z": 1385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Frenchmans Cap",
+     "lat": -42.26972,
+     "lon": 145.82975,
+     "z": 1446,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bauchiger Wulst, 15 m hoch und Quergang nach links, Schlüsselstelle, rund 30 m",
+     "von_z": 1180,
+     "bis_z": 1215,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/australia/frenchmans-cap/route/13669399"
+    },
+    {
+     "name": "Gerade hoch zu den überhängenden Blöcken, rund 150 m",
+     "von_z": 1215,
+     "bis_z": 1385,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/australia/frenchmans-cap/route/13669399"
+    },
+    {
+     "name": "Linker Bogen durch die Ausstiegsblöcke und Gelände zum Gipfel",
+     "von_z": 1385,
+     "bis_z": 1446,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/zh_hans/climbing/australia/frenchmans-cap/route/13669399"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thesarvo.com/confluence/display/thesarvo/Frenchmans+Cap",
+    "https://www.thecrag.com/zh_hans/climbing/australia/frenchmans-cap/route/13669399"
+   ],
+   "offen": "Nordwestwand, 240 m. Verlauf aus thecrag, Werte, Lagen und Höhen geschätzt.",
+   "vor_1963": true,
+   "gesucht": [],
+   "jahr_genau": "belegt"
   }
  ]
 }
