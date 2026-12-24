@@ -52,7 +52,13 @@ def verweise(K,R):
     for D in R:
         echt=[o for o in D['routen'] if not ist_leicht(o)]
         for r in D['routen']:
-            if r['id'] in fo:r['folgt']=fo[r['id']];continue
+            if r['id'] in fo:
+                r['folgt']=fo[r['id']]
+                if r['folgt'] is None:r['gleich_wie']=None
+                continue
+            q=next((o for o in D['routen'] if o['id']==r.get('gleich_wie')),None)
+            if q and q.get('gleich_wie')==r['id'] and q['id'] not in fo:(q if ist_leicht(r) and not ist_leicht(q) else r)['gleich_wie']=None      # zwei Einträge verweisen aufeinander: einer behält seine eigene Linie, sonst gibt es keine
+            if ist_leicht(r) and not r.get('gleich_wie') and q:continue
             if not ist_leicht(r) or r.get('folgt') or r.get('gleich_wie') or not echt or not r['wegpunkte']:continue
             mx=lambda o,k:max([a.get(k) or 0 for a in o.get('abschnitte') or []] or [0]);mehr=lambda o:max(mx(o,'fels')-mx(r,'fels'),mx(o,'eis')-mx(r,'eis'))      # um so viel ist die Route schwerer als der gesuchte leichte Weg
             halb=[o for o in echt if 2*len(pk(o)&pk(r))>=len(pk(r))]
