@@ -275,7 +275,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 66.1 Pyrenäen, Mallos de Riglos (1 Ziele, 10 Einträge)
 
-- [ ] Mallos de Riglos (1045 m), 10, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS.json`
+- [x] Mallos de Riglos (1045 m), 10, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALLOS_DE_RIGLOS.json`
 
 ### Stück 64.1 Pyrenäen, Pic du Midi d'Ossau (6 Ziele, 27 Einträge)
 
