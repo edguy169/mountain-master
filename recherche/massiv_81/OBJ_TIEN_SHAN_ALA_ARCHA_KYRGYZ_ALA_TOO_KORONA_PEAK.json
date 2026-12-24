@@ -50,7 +50,7 @@
    "grad_original": "2A (russisch)",
    "grad_uiaa": "III",
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
@@ -69,18 +69,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Bergschrund unter den Türmen (4450 m)",
+     "name": "Bergschrund unter den Türmen (4630 m)",
      "lat": 42.5085,
      "lon": 74.5615,
-     "z": 4450,
-     "genau": "geschätzt"
+     "z": 4630,
+     "genau": false
     },
     {
-     "name": "Zweiter Turm (4760 m)",
-     "lat": 42.5088,
-     "lon": 74.5659,
-     "z": 4760,
-     "genau": "geschätzt"
+     "name": "Sattel zwischen erstem und zweitem Turm (4732 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4732,
+     "genau": false
+    },
+    {
+     "name": "Zweiter Turm (4810 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4810,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -117,13 +124,13 @@
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Firn zum Bergschrund",
+     "name": "Verschneiter Eishang um 30 Grad, oben eine breite gefüllte Spalte",
      "von_z": 4000,
-     "bis_z": 4450,
+     "bis_z": 4350,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 1,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -133,30 +140,46 @@
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Eisflanke zum Sattel",
-     "von_z": 4450,
-     "bis_z": 4650,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "name": "Am Fels entlang bis 40 Grad mit etwas Eis, dann flacher mit großen Wechten",
+     "von_z": 4350,
+     "bis_z": 4630,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Grat mit 3 m Stufe",
-     "von_z": 4650,
-     "bis_z": 4760,
+     "name": "Bergschrund, dann 2 bis 3 Seillängen Eis um 40 Grad zum Sattel",
+     "von_z": 4630,
+     "bis_z": 4732,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.nsu.ru/mwiki/images/1/12/%D0%AD%D0%9A%D0%A1%D0%9F%D0%A0%D0%95%D0%A1%D0%A1_%D0%9E%D0%A2%D0%A7%D0%95%D0%A2_%D0%95%D1%84%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_3.pdf"
+    },
+    {
+     "name": "Verschneiter Felsgrat, rund 1,5 Seillängen, eine 3 m hohe Wandstufe",
+     "von_z": 4732,
+     "bis_z": 4810,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 2,
-     "steil_grad": 40,
-     "griffe": 4,
+     "steil_grad": 45,
+     "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": true,
@@ -169,13 +192,15 @@
    "quellen": [
     "https://ls-online.livejournal.com/58726.html",
     "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf",
-    "https://risk.ru/blog/204649"
+    "https://risk.ru/blog/204649",
+    "https://mountain.nsu.ru/mwiki/images/1/12/%D0%AD%D0%9A%D0%A1%D0%9F%D0%A0%D0%95%D0%A1%D0%A1_%D0%9E%D0%A2%D0%A7%D0%95%D0%A2_%D0%95%D1%84%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_3.pdf",
+    "https://summitx.info/en/articles/64776830"
    ],
-   "offen": "Jahr 1955 aus dem alten Bestand, nicht nachgeprüft. Der Turm liegt unter dem höchsten Punkt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Jahr 1955 aus dem alten Bestand, nicht nachgeprüft. Der zweite Turm (4810 m) liegt unter dem höchsten Punkt. Sattelhöhe 4732 m nach einem Winterbericht 2025, die übrigen Zwischenhöhen geschätzt.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона Ак-Сай 2А на вторую башню по Коронскому леднику описание маршрута",
+    "Корона 2 башня 2А с Коронского ледника описание подъем по кулуару на перемычку 1-2 башни",
+    "Корона Ак-Сай вторая башня 2А отчет о восхождении перемычка бергшрунд веревки гребень"
    ],
    "endet_unter_gipfel": true
   },
@@ -240,7 +265,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -256,51 +281,84 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Rinne zum Sattel",
+     "name": "Eisrinne von Süden zum Sattel",
      "von_z": 4000,
      "bis_z": 4600,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 50,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": "steinschlag",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/routes/58845089/materials?mode=best"
     },
     {
-     "name": "Felsgrat zum Turm",
+     "name": "Statt der Wand am Sattel: Bänder von rechts nach links",
      "von_z": 4600,
-     "bis_z": 4860,
-     "baustein": "Felsgrat",
+     "bis_z": 4670,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58845089/materials?mode=best"
+    },
+    {
+     "name": "Zwei volle Seillängen, 5. Kategorie (auf drei geteilt)",
+     "von_z": 4670,
+     "bis_z": 4750,
+     "baustein": "Steile Wand",
      "fels": 5,
      "eis": 2,
-     "steil_grad": 45,
+     "steil_grad": 75,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/routes/58845089/materials?mode=best"
+    },
+    {
+     "name": "Am Seil vom Sattel nahe dem Gipfelturm über den Grat",
+     "von_z": 4750,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58845089/materials?mode=best"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf",
+    "https://summitx.info/en/routes/58845089/materials?mode=best"
    ],
-   "offen": "Name im alten Bestand: Felswege am sechsten Turm. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Name im alten Bestand: Felswege am sechsten Turm. Abstieg auf dem Anstiegsweg, zweimal voll abseilen bis zu einem Hakenquergang. Die Quelle nennt keine Höhen, Zwischenhöhen geschätzt.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 6 башня 4Б с перемычки Двурогой Андреева описание маршрута",
+    "В. Андреев 1959 пик Корона 6 башня первопрохождение маршрут от Двурогой 4Б",
+    "Korona sixth tower Andreev 4B route from Dvurogaya col Павленко описание полки справа налево башня 4860"
    ]
   },
   {
@@ -418,13 +476,13 @@
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://summitx.info/en/articles/64776740",
+    "https://summitx.info/en/routes/58844837/materials"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Es gibt nur eine Zeile zum ersten und zweiten Turm und ein Video ohne Text. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 1 башня 4А Гаврилова описание участки веревки"
    ]
   },
   {
@@ -558,13 +616,13 @@
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
+    "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf",
+    "https://summitx.info/en/articles/64777122"
    ],
-   "offen": "Geht zwischen den Türmen immer wieder runter. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Geht zwischen den Türmen immer wieder runter. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона траверс башен с 1 по 6 5А описание Ала-Арча",
+    "\"Корона\" траверс всех башен 5А Гаврилов 1956 отчет о траверсе спуски между башнями"
    ]
   },
   {
@@ -698,18 +756,18 @@
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://americanalpineclub.org/publications/aaj/korona-first-tower-north-pillar-sport-marathon/"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Das American Alpine Journal bestätigt Jahr und Lage in der Nordwand. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 1 башня 5Б Смирнова 1962 маршрут описание участки",
+    "Корона 1-я башня по северной стене 5Б Ю. Смирнова 1962 описание Ак-Сай"
    ]
   },
   {
    "id": "MM_NEU_KORONA_GLUCHOWZEW_1963",
-   "name": "Sechster Turm, Südwand (Gluchowzew)",
+   "name": "Sechster Turm, Westwand (Gluchowzew)",
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": 1963,
@@ -719,8 +777,8 @@
    "frei_bis_1962": null,
    "grad_original": "5B (russisch)",
    "grad_uiaa": "V",
-   "wert_fels": 6,
-   "wert_eis": 3,
+   "wert_fels": 5,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -739,18 +797,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Südwand (4450 m)",
+     "name": "Gluchowzew: Fuß der Westwand (4100 m)",
      "lat": 42.5058,
      "lon": 74.5668,
-     "z": 4450,
-     "genau": "geschätzt"
+     "z": 4100,
+     "genau": false
     },
     {
      "name": "Gipfel Korona (sechster Turm)",
-     "lat": 42.50667,
-     "lon": 74.56694,
+     "lat": 42.5058,
+     "lon": 74.5668,
      "z": 4860,
-     "genau": "belegt"
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -768,7 +826,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -784,67 +842,146 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Zum Wandfuß",
+     "name": "Gletscher zum Einstieg (4100 m)",
      "von_z": 4000,
-     "bis_z": 4450,
-     "baustein": "Firnhang",
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://summitx.info/en/articles/64777122"
     },
     {
-     "name": "Südwand",
-     "von_z": 4450,
-     "bis_z": 4700,
-     "baustein": "Platte",
-     "fels": 6,
-     "eis": 1,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
-    },
-    {
-     "name": "Gipfellängen",
-     "von_z": 4700,
-     "bis_z": 4860,
-     "baustein": "Kamin",
-     "fels": 5,
-     "eis": 1,
-     "steil_grad": 65,
+     "name": "Rinne und Felsbänder, 220 m, II bis IV (R0 bis R3)",
+     "von_z": 4100,
+     "bis_z": 4240,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 42,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777122"
+    },
+    {
+     "name": "Wandstufen, 120 m, III bis V (R3 bis R6)",
+     "von_z": 4240,
+     "bis_z": 4330,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 63,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://summitx.info/en/articles/64777122"
+    },
+    {
+     "name": "Kamine und kurze Wände bis V+ (R6 bis R10)",
+     "von_z": 4330,
+     "bis_z": 4450,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777122"
+    },
+    {
+     "name": "Lange Steilstufe, 200 m um 70 Grad, IV und V (R10 bis R14)",
+     "von_z": 4450,
+     "bis_z": 4630,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777122"
+    },
+    {
+     "name": "Platten mit einer künstlichen Stelle, III bis V (R14 bis R17)",
+     "von_z": 4630,
+     "bis_z": 4730,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777122"
+    },
+    {
+     "name": "Rippe unter dem Vorturm, III und IV (R17 bis R19)",
+     "von_z": 4730,
+     "bis_z": 4800,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 52,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777122"
+    },
+    {
+     "name": "Gipfelturm, V und III (R19 bis R21)",
+     "von_z": 4800,
+     "bis_z": 4860,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777122"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf",
+    "https://summitx.info/en/articles/64777122"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht 2006 führt der Weg durch die Westwand (965 m, 760 Höhenmeter, im Mittel 65 Grad), früher stand hier Südwand. Höhen aus Länge und Neigung gerechnet.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 6 башня южная стена 5Б Глуховцева 1963 отчет участки"
    ]
   },
   {
@@ -859,7 +996,7 @@
    "frei_bis_1962": null,
    "grad_original": "5B (russisch)",
    "grad_uiaa": "V",
-   "wert_fels": 6,
+   "wert_fels": 5,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
@@ -879,18 +1016,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des fünften Turms (4500 m)",
+     "name": "Sadowski: oben in der Zustiegsrinne (4150 m)",
      "lat": 42.507,
      "lon": 74.5645,
-     "z": 4500,
-     "genau": "geschätzt"
+     "z": 4150,
+     "genau": false
     },
     {
-     "name": "Fünfter Turm (4830 m)",
-     "lat": 42.5073,
-     "lon": 74.5672,
-     "z": 4830,
-     "genau": "geschätzt"
+     "name": "Fünfter Turm (4860 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4860,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -908,7 +1045,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -924,51 +1061,178 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Kuloir zum Turm",
+     "name": "Schnee- und Eisrinne links der Wand, 200 m um 45 Grad (R0)",
      "von_z": 4000,
-     "bis_z": 4500,
+     "bis_z": 4150,
      "baustein": "Rinne",
      "fels": 0,
-     "eis": 4,
-     "steil_grad": 50,
+     "eis": 3,
+     "steil_grad": 43,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "stein",
+     "gefahr": "steinschlag",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776888"
     },
     {
-     "name": "Turmwand",
-     "von_z": 4500,
-     "bis_z": 4830,
-     "baustein": "Steile Wand",
-     "fels": 6,
-     "eis": 2,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
+     "name": "Enge Scharte mit losem Fels und vereistem Kamin (R1)",
+     "von_z": 4150,
+     "bis_z": 4230,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Vereiste Felsen bis 80 Grad (R2 und R3)",
+     "von_z": 4230,
+     "bis_z": 4310,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 73,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Kamin mit Klemmblock, Schlüsselstelle (R4 und R5)",
+     "von_z": 4310,
+     "bis_z": 4360,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 61,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Eiszapfen und Quergang nach links, bis V+ (R6 und R7)",
+     "von_z": 4360,
+     "bis_z": 4440,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 66,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Linke Verschneidung zur Gratwand (R8)",
+     "von_z": 4440,
+     "bis_z": 4480,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Wände und Rinnen, 120 m um 75 Grad, Zeltband (R9)",
+     "von_z": 4480,
+     "bis_z": 4610,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Steile Stufen und Verschneidung, quert eine Eisrinne (R10 bis R13)",
+     "von_z": 4610,
+     "bis_z": 4750,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 73,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Eisrinne, dann Wand (R14)",
+     "von_z": 4750,
+     "bis_z": 4800,
+     "baustein": "Eiswand",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
+    },
+    {
+     "name": "Zum Gratturm und über losen Fels zum Gipfel (R15 und R16)",
+     "von_z": 4800,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776888"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://summitx.info/en/articles/64776888"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht 2009: 900 m, 860 Höhenmeter ab den Koronahütten (4000 m), Südwestwand. Höhen aus Länge und Neigung gerechnet.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 5 башня 5Б Садовского 1968 отчет участки R1 крутизна"
    ]
   },
   {
@@ -1104,11 +1368,10 @@
     "https://risk.ru/blog/204649",
     "https://4sport.ua/articles?id=14244"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 1 башня 5Б Попова 1976 маршрут отчет участки",
+    "пик Корона 1 башня левая часть северной стены Ф. Попова 5Б маршрут Попова на Корону"
    ]
   },
   {
@@ -1124,7 +1387,7 @@
    "grad_original": "5B (russisch)",
    "grad_uiaa": "V",
    "wert_fels": 6,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -1143,18 +1406,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des fünften Turms (4500 m)",
+     "name": "Ruschewski: Einstiegsrinne (4160 m)",
      "lat": 42.507,
      "lon": 74.5645,
-     "z": 4500,
-     "genau": "geschätzt"
+     "z": 4160,
+     "genau": false
     },
     {
-     "name": "Fünfter Turm (4830 m)",
-     "lat": 42.5073,
-     "lon": 74.5672,
-     "z": 4830,
-     "genau": "geschätzt"
+     "name": "Fünfter Turm (4860 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4860,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -1172,7 +1435,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -1188,67 +1451,131 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Firn zum Einstieg",
+     "name": "Gletscher zum Einstieg (4160 m)",
      "von_z": 4000,
-     "bis_z": 4500,
-     "baustein": "Firnhang",
+     "bis_z": 4160,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776952"
     },
     {
-     "name": "Verschneidungen",
-     "von_z": 4500,
-     "bis_z": 4700,
+     "name": "Rinne zwischen fünftem und sechstem Turm, III mit kurzen V-Stellen (Start bis R3)",
+     "von_z": 4160,
+     "bis_z": 4360,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776952"
+    },
+    {
+     "name": "Steile Wände und Verschneidungen, V+ und V mit A2 (R4 bis R6)",
+     "von_z": 4360,
+     "bis_z": 4470,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 3,
-     "steil_grad": 70,
+     "steil_grad": 83,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776952"
     },
     {
-     "name": "Ausstieg",
-     "von_z": 4700,
-     "bis_z": 4830,
-     "baustein": "Riss",
+     "name": "Wandstufen, IV bis V+ mit A1 (R7 bis R10)",
+     "von_z": 4470,
+     "bis_z": 4580,
+     "baustein": "Steile Wand",
      "fels": 5,
      "eis": 2,
-     "steil_grad": 65,
+     "steil_grad": 80,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776952"
+    },
+    {
+     "name": "Senkrechte Risse, VI mit A2, Biwak auf einem Schneeband (R11 bis R13)",
+     "von_z": 4580,
+     "bis_z": 4720,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776952"
+    },
+    {
+     "name": "Eisrinnen und kurze Stufen bis V mit A1 (R14 bis R16)",
+     "von_z": 4720,
+     "bis_z": 4810,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776952"
+    },
+    {
+     "name": "Ausstieg zum Gipfel, IV und leichter (R17 und R18)",
+     "von_z": 4810,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776952"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://summitx.info/en/articles/64776952",
+    "https://summitx.info/en/articles/64776941"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht 2021: 870 m, 700 Höhenmeter, Einstieg 4160 m, im Mittel 62 Grad. Ein Bericht 2006 nennt 920 m und Abstieg über den vierten und dritten Turm. Höhen aus Länge und Neigung gerechnet.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 5 башня Ружевского 1976 5Б по 3-му контрфорсу отчет участки"
    ]
   },
   {
@@ -1368,11 +1695,10 @@
     "https://risk.ru/blog/204649",
     "https://4sport.ua/articles?id=14244"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 1 башня Белобаченко 3А маршрут описание",
+    "Корона 1 башня 3А Белобаченко с запада видеообзор Павленко описание маршрута"
    ]
   },
   {
@@ -1387,8 +1713,8 @@
    "frei_bis_1962": null,
    "grad_original": "6A (russisch)",
    "grad_uiaa": "VI",
-   "wert_fels": 7,
-   "wert_eis": 3,
+   "wert_fels": 6,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -1407,18 +1733,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des fünften Turms (4500 m)",
+     "name": "Balesin: Fuß der Südwestwand (4050 m)",
      "lat": 42.507,
      "lon": 74.5645,
-     "z": 4500,
-     "genau": "geschätzt"
+     "z": 4050,
+     "genau": false
     },
     {
-     "name": "Fünfter Turm (4830 m)",
-     "lat": 42.5073,
-     "lon": 74.5672,
-     "z": 4830,
-     "genau": "geschätzt"
+     "name": "Fünfter Turm (4860 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4860,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -1436,7 +1762,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -1452,67 +1778,132 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Zustieg",
+     "name": "Gletscher zum Einstieg (4050 m)",
      "von_z": 4000,
-     "bis_z": 4500,
-     "baustein": "Firnhang",
+     "bis_z": 4050,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776992"
     },
     {
-     "name": "Steilwand",
-     "von_z": 4500,
-     "bis_z": 4750,
+     "name": "Unterer Pfeiler, III bis IV, bis 80 Grad (R1 bis R3)",
+     "von_z": 4050,
+     "bis_z": 4170,
      "baustein": "Steile Wand",
-     "fels": 7,
+     "fels": 4,
      "eis": 2,
-     "steil_grad": 85,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    },
-    {
-     "name": "Schlussfelsen",
-     "von_z": 4750,
-     "bis_z": 4830,
-     "baustein": "Riss",
-     "fels": 6,
-     "eis": 2,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
+     "steil_grad": 76,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776992"
+    },
+    {
+     "name": "Kurz hinunter, Quergang nach rechts und flaches Stück (R4 bis R6)",
+     "von_z": 4170,
+     "bis_z": 4300,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776992"
+    },
+    {
+     "name": "Große Verschneidung, V und V+, fast senkrecht (R7 bis R9)",
+     "von_z": 4300,
+     "bis_z": 4450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 86,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776992"
+    },
+    {
+     "name": "Senkrechte Wand, IV bis VI, eine Stelle A1 (R10 bis R13)",
+     "von_z": 4450,
+     "bis_z": 4630,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776992"
+    },
+    {
+     "name": "Kamine mit Eis (R14 bis R17)",
+     "von_z": 4630,
+     "bis_z": 4770,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776992"
+    },
+    {
+     "name": "Zum Gipfelgrat, IV bis II (R18 bis R20)",
+     "von_z": 4770,
+     "bis_z": 4860,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776992"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://summitx.info/en/articles/64776992",
+    "https://summitx.info/en/articles/64777049",
+    "https://summitx.info/en/articles/64777067"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht 2006: 950 m, 850 Höhenmeter, Mitte der Südwestwand, 600 m V und 110 m VI. Andere Berichte (1996, 2004) nennen 720 und 890 m. Höhen aus Länge und Neigung gerechnet. Unterwegs geht es kurz runter.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 5 башня маршрут Балезина 6А описание по участкам внутренний угол"
    ]
   },
   {
@@ -1646,13 +2037,13 @@
    "stufe": "A",
    "quellen": [
     "https://alpinist.biz/archives/14938",
-    "https://risk.ru/blog/204649"
+    "https://risk.ru/blog/204649",
+    "https://americanalpineclub.org/publications/aaj/korona-first-tower-north-pillar-sport-marathon/"
    ],
-   "offen": "Eine Quelle führt ihn als Alleinweg mit 5B. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Eine Quelle führt ihn als Alleinweg mit 5B. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Das American Alpine Journal bestätigt Jahr und Lage in der Nordwand. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 1 башня правая часть северной стены Ручкина 2000 5А лед описание",
+    "Ручкин 2000 новый маршрут пик Корона 1 башня северная стена соло лед 70 градусов"
    ]
   },
   {
@@ -1786,13 +2177,13 @@
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://americanalpineclub.org/publications/aaj/korona-first-tower-north-pillar-sport-marathon/"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Das American Alpine Journal bestätigt Jahr und Lage in der Nordwand. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 1 башня Павленко соло 2009 новый маршрут 5Б описание",
+    "Павленко 2009 первопроход соло Корона первая башня 5Б описание линии"
    ]
   },
   {
@@ -1808,6 +2199,226 @@
    "grad_original": "6A (russisch)",
    "grad_uiaa": "VI, A1",
    "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am oberen Ak-Sai (4000 m)",
+     "lat": 42.505,
+     "lon": 74.54806,
+     "z": 4000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markewitsch: Zustiegsrinne unten (4130 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4130,
+     "genau": false
+    },
+    {
+     "name": "Fünfter Turm (4860 m)",
+     "lat": 42.507,
+     "lon": 74.5645,
+     "z": 4860,
+     "genau": false
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne neben dem Ak-Sai-Bruch",
+     "von_z": 3300,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Gletscherplateau zum Biwak",
+     "von_z": 3650,
+     "bis_z": 4000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Gletscher zum Einstieg (4130 m)",
+     "von_z": 4000,
+     "bis_z": 4130,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Rinne zum Kamin, 150 m (R0 bis R1)",
+     "von_z": 4130,
+     "bis_z": 4240,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Kamin mit Dach, VI und A2 (R1 bis R3)",
+     "von_z": 4240,
+     "bis_z": 4320,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Überhängende Wand, bis VI+ und A2+ (R3 bis R6)",
+     "von_z": 4320,
+     "bis_z": 4450,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 1,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Vereiste Verschneidung und Wand, IV bis VI (R6 bis R10)",
+     "von_z": 4450,
+     "bis_z": 4620,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 86,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Steilstück, dann Band (R10 bis R12)",
+     "von_z": 4620,
+     "bis_z": 4660,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Wand, trifft auf den Balesin-Weg (R12 bis R14)",
+     "von_z": 4660,
+     "bis_z": 4720,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    },
+    {
+     "name": "Kamin und Rinne zum Grat und Gipfel, III bis II (R14 bis R18)",
+     "von_z": 4720,
+     "bis_z": 4860,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776976"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://risk.ru/blog/204649",
+    "https://4sport.ua/articles?id=14244",
+    "https://summitx.info/en/articles/64776976",
+    "https://summitx.info/en/articles/64776969"
+   ],
+   "offen": "Nach dem Erstbericht 2013: 950 m, 725 Höhenmeter, rechter Teil der Südwestwand. Abstieg über den Grat zum dritten Turm und viermal 50 m abseilen. Höhen aus Länge und Neigung gerechnet.",
+   "gesucht": [
+    "Маркевич Сыщиков 2013 Корона 5 башня 6А правая часть ЮЗ стены описание веревки"
+   ]
+  },
+  {
+   "id": "MM_NEU_KORONA_LOGINOW_2013",
+   "name": "Sechster Turm (Loginow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "I. Loginow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B (russisch)",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
@@ -1827,158 +2438,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des fünften Turms (4500 m)",
-     "lat": 42.507,
-     "lon": 74.5645,
-     "z": 4500,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Fünfter Turm (4830 m)",
-     "lat": 42.5073,
-     "lon": 74.5672,
-     "z": 4830,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Moräne neben dem Ak-Sai-Bruch",
-     "von_z": 3300,
-     "bis_z": 3650,
-     "baustein": "Weg und Geröll",
-     "fels": 1,
-     "eis": 0,
-     "steil_grad": 25,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    },
-    {
-     "name": "Gletscherplateau zum Biwak",
-     "von_z": 3650,
-     "bis_z": 4000,
-     "baustein": "Flacher Gletscher",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 15,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    },
-    {
-     "name": "Rinne",
-     "von_z": 4000,
-     "bis_z": 4500,
-     "baustein": "Rinne",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    },
-    {
-     "name": "Überhänge",
-     "von_z": 4500,
-     "bis_z": 4700,
-     "baustein": "Dach und Überhang",
-     "fels": 7,
-     "eis": 3,
-     "steil_grad": 90,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 4700,
-     "bis_z": 4830,
-     "baustein": "Platte",
-     "fels": 5,
-     "eis": 2,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 2,
-     "fest": null,
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    }
-   ],
-   "stufe": "B",
-   "quellen": [
-    "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
-   ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
-   "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
-   ]
-  },
-  {
-   "id": "MM_NEU_KORONA_LOGINOW_2013",
-   "name": "Sechster Turm (Loginow)",
-   "art": "ROUTE",
-   "wichtig": "B",
-   "jahr": 2013,
-   "erstbegeher": "I. Loginow",
-   "vor_1963": false,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
-   "grad_original": "5B (russisch)",
-   "grad_uiaa": "V",
-   "wert_fels": 6,
-   "wert_eis": 3,
-   "mixed": null,
-   "linie_art": "wand",
-   "wegpunkte": [
-    {
-     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
-     "lat": 42.53111,
-     "lon": 74.52833,
-     "z": 3300,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Biwak am oberen Ak-Sai (4000 m)",
-     "lat": 42.505,
-     "lon": 74.54806,
-     "z": 4000,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Fuß der Südwand (4450 m)",
+     "name": "Loginow: Fuß der Westwand (4100 m)",
      "lat": 42.5058,
      "lon": 74.5672,
-     "z": 4450,
-     "genau": "geschätzt"
+     "z": 4100,
+     "genau": false
     },
     {
      "name": "Gipfel Korona (sechster Turm)",
-     "lat": 42.50667,
-     "lon": 74.56694,
+     "lat": 42.5058,
+     "lon": 74.5672,
      "z": 4860,
-     "genau": "belegt"
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -1996,7 +2467,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -2012,67 +2483,131 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Zum Wandfuß",
+     "name": "Gletscher zum Einstieg (4100 m)",
      "von_z": 4000,
-     "bis_z": 4450,
-     "baustein": "Firnhang",
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64777150"
     },
     {
-     "name": "Rissreihe",
-     "von_z": 4450,
-     "bis_z": 4750,
-     "baustein": "Riss",
-     "fels": 6,
+     "name": "Sockel und Verschneidung mit kleinem Dach, bis V und A1 (0 bis 2)",
+     "von_z": 4100,
+     "bis_z": 4200,
+     "baustein": "Verschneidung",
+     "fels": 5,
      "eis": 2,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
-     "fest": null,
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
-    },
-    {
-     "name": "Gipfelfelsen",
-     "von_z": 4750,
-     "bis_z": 4860,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 2,
-     "steil_grad": 45,
+     "steil_grad": 56,
      "griffe": 3,
-     "haken": 2,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64777150"
+    },
+    {
+     "name": "Breite Felsschlucht mit Sintereis, 220 m um 65 Grad, IV bis V (2 bis 3)",
+     "von_z": 4200,
+     "bis_z": 4390,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777150"
+    },
+    {
+     "name": "Senkrechter Kamin, VI A2 (3 bis 4)",
+     "von_z": 4390,
+     "bis_z": 4440,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777150"
+    },
+    {
+     "name": "100 m um 75 Grad, IV bis V mit A1 (4 bis 5)",
+     "von_z": 4440,
+     "bis_z": 4530,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777150"
+    },
+    {
+     "name": "Wand rechts der Rinne zur Schulter, VI A2 (5 bis 6)",
+     "von_z": 4530,
+     "bis_z": 4680,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777150"
+    },
+    {
+     "name": "Gipfelturm, Wände und Bänder, teils brüchig, VI A2 (6 bis 7)",
+     "von_z": 4680,
+     "bis_z": 4860,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 1,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64777150"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf",
+    "https://summitx.info/en/articles/64777150",
+    "https://4sport.ua/articles?id=14244"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Bericht vom März 2013: Schlucht der Westwand, 850 m, 760 Höhenmeter, im Mittel 70 Grad. Höhen aus Länge und Neigung gerechnet.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 6 башня Логинов 2013 новый маршрут 5Б южная стена"
    ]
   },
   {
@@ -2087,8 +2622,8 @@
    "frei_bis_1962": null,
    "grad_original": "5A (russisch)",
    "grad_uiaa": "IV+",
-   "wert_fels": 5,
-   "wert_eis": 3,
+   "wert_fels": 6,
+   "wert_eis": 5,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -2107,18 +2642,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß des vierten Turms (4500 m)",
+     "name": "Temerew: Kletterbeginn (4350 m)",
      "lat": 42.5078,
      "lon": 74.5645,
-     "z": 4500,
-     "genau": "geschätzt"
+     "z": 4350,
+     "genau": false
     },
     {
-     "name": "Vierter Turm (4850 m)",
-     "lat": 42.508,
-     "lon": 74.5668,
-     "z": 4850,
-     "genau": "geschätzt"
+     "name": "Vierter Turm (4820 m)",
+     "lat": 42.5078,
+     "lon": 74.5645,
+     "z": 4820,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -2136,7 +2671,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -2152,60 +2687,141 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Zustieg",
+     "name": "Gletscher unter die Wand (4210 m)",
      "von_z": 4000,
-     "bis_z": 4500,
-     "baustein": "Firnhang",
+     "bis_z": 4210,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776837"
     },
     {
-     "name": "Turmwand",
-     "von_z": 4500,
-     "bis_z": 4850,
-     "baustein": "Verschneidung",
-     "fels": 5,
+     "name": "Eisrinne, 380 m um 35 bis 55 Grad, III bis IV (R1)",
+     "von_z": 4210,
+     "bis_z": 4430,
+     "baustein": "Rinne",
+     "fels": 4,
      "eis": 3,
-     "steil_grad": 60,
+     "steil_grad": 45,
      "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776837"
+    },
+    {
+     "name": "Kamin und Steilwand bis VI (R2 und R3)",
+     "von_z": 4430,
+     "bis_z": 4500,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 82,
+     "griffe": 2,
      "haken": 2,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://risk.ru/blog/204649"
+     "quelle": "https://summitx.info/en/articles/64776837"
+    },
+    {
+     "name": "Kombinierte Wand, V bis VI (R4 und R5)",
+     "von_z": 4500,
+     "bis_z": 4570,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 83,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776837"
+    },
+    {
+     "name": "Eisrinne, 240 m um 65 bis 70 Grad (R6)",
+     "von_z": 4570,
+     "bis_z": 4760,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 67,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776837"
+    },
+    {
+     "name": "Zur Gipfelbastion, V bis III (R7)",
+     "von_z": 4760,
+     "bis_z": 4810,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776837"
+    },
+    {
+     "name": "Zum Gipfel, III (R8)",
+     "von_z": 4810,
+     "bis_z": 4820,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776837"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://risk.ru/blog/204649",
-    "https://4sport.ua/articles?id=14244"
+    "https://4sport.ua/articles?id=14244",
+    "https://summitx.info/en/articles/64776837",
+    "https://summitx.info/en/articles/64776858"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Nach dem Erstbericht vom 13. März 2014: 875 m, 610 Höhenmeter, Westwand und Eisrinne, endet auf dem vierten Turm (4820 m). Höhen aus Länge und Neigung gerechnet.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
-   ]
+    "Темерев 2014 Корона 4 башня западная стена ледовый кулуар 5А описание участков"
+   ],
+   "endet_unter_gipfel": true
   },
   {
    "id": "MM_NEU_KORONA_SELIWERSTOW_2014",
    "name": "Eisrinne der Nordwand (Seliwerstow)",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": 2014,
-   "erstbegeher": "Seliwerstow und Akbujukow",
+   "jahr": 2013,
+   "erstbegeher": "Sergej Seliwerstow, Pawel Wjasowezki",
    "vor_1963": false,
    "rang_bis_1962": null,
    "frei_bis_1962": null,
@@ -2231,18 +2847,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Nordwand (4350 m)",
+     "name": "Seliwerstow: Bergschrund (4040 m)",
      "lat": 42.512,
      "lon": 74.5658,
-     "z": 4350,
-     "genau": "geschätzt"
+     "z": 4040,
+     "genau": false
     },
     {
      "name": "Erster Turm (4810 m)",
-     "lat": 42.5093,
-     "lon": 74.5666,
+     "lat": 42.512,
+     "lon": 74.5658,
      "z": 4810,
-     "genau": "geschätzt"
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -2260,7 +2876,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -2276,67 +2892,130 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Zustieg",
+     "name": "Kleiner Bergschrund, leichtes Eis (R0 bis R1)",
      "von_z": 4000,
-     "bis_z": 4350,
+     "bis_z": 4030,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776755"
+    },
+    {
+     "name": "Gleichmäßiges Eis, 200 m um 40 bis 45 Grad (R1 bis R2)",
+     "von_z": 4030,
+     "bis_z": 4190,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/articles/64776755"
     },
     {
-     "name": "Eisgully",
-     "von_z": 4350,
-     "bis_z": 4700,
-     "baustein": "Rinne",
+     "name": "Breite steile Eisrinne, 100 m um 50 bis 55 Grad (R2 bis R3)",
+     "von_z": 4190,
+     "bis_z": 4290,
+     "baustein": "Eiswand",
      "fels": 0,
-     "eis": 5,
-     "steil_grad": 70,
+     "eis": 4,
+     "steil_grad": 52,
      "griffe": 0,
      "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776755"
+    },
+    {
+     "name": "Rinne unter 1 m eng, 60 bis 65 Grad, Ausstieg Fels und Eis (R3 bis R4)",
+     "von_z": 4290,
+     "bis_z": 4390,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/articles/64776755"
     },
     {
-     "name": "Ausstiegsfelsen",
-     "von_z": 4700,
-     "bis_z": 4810,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 3,
-     "haken": 2,
+     "name": "Ausstieg auf einen Schneehang, rund 400 m (R4 bis R5)",
+     "von_z": 4390,
+     "bis_z": 4660,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://4sport.ua/articles?id=14244"
+     "quelle": "https://summitx.info/en/articles/64776755"
+    },
+    {
+     "name": "Eisrinne zum Sattel links des Turms (R5 bis R6)",
+     "von_z": 4660,
+     "bis_z": 4780,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776755"
+    },
+    {
+     "name": "Nach rechts zum Gipfel, II (R6 bis R7)",
+     "von_z": 4780,
+     "bis_z": 4810,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64776755"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://4sport.ua/articles?id=14244",
-    "https://risk.ru/blog/204649"
+    "https://risk.ru/blog/204649",
+    "https://summitx.info/en/articles/64776755"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Der Erstbericht nennt den 3. Januar 2013 mit Pawel Wjasowezki, 800 Höhenmeter, 1050 m. Früher stand hier 2014 mit Akbujukow, dafür fand sich keine Quelle. Die Länge von R4 bis R5 fehlt und ist aus der Gesamtlänge gerechnet, ebenso die Höhen.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Селиверстов Акбюков Корона 1 башня ледовый кулуар северной стены первопроход 5А описание"
    ]
   },
   {
@@ -2472,11 +3151,10 @@
     "https://risk.ru/blog/204649",
     "https://publications.americanalpineclub.org/articles/13201214292.pdf"
    ],
-   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt. Keine Quelle nennt den Verlauf in Abschnitten.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 6 башня зимнее первопрохождение 2015 Сыщиков Ткач 5Б",
+    "Сыщиков Ткач зима 2015 Корона 6 башня 5Б первопрохождение южная стена"
    ]
   },
   {
@@ -2492,7 +3170,7 @@
    "grad_original": "5B (russisch), 5c M3+ A2+, 900 m, 17 Seillängen",
    "grad_uiaa": "VI, A2, M3",
    "wert_fels": 7,
-   "wert_eis": 3,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -2511,18 +3189,18 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Südwand (4450 m)",
+     "name": "Georgische Direkte: Rampe (4100 m)",
      "lat": 42.5057,
      "lon": 74.5675,
-     "z": 4450,
-     "genau": "geschätzt"
+     "z": 4100,
+     "genau": false
     },
     {
      "name": "Gipfel Korona (sechster Turm)",
-     "lat": 42.50667,
-     "lon": 74.56694,
+     "lat": 42.5057,
+     "lon": 74.5675,
      "z": 4860,
-     "genau": "belegt"
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -2540,7 +3218,7 @@
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
      "name": "Gletscherplateau zum Biwak",
@@ -2556,82 +3234,129 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Zum Wandfuß",
+     "name": "Gletscher zur Rampe (4100 m)",
      "von_z": 4000,
-     "bis_z": 4450,
-     "baustein": "Firnhang",
+     "bis_z": 4100,
+     "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 35,
+     "eis": 2,
+     "steil_grad": 20,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": null,
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
     },
     {
-     "name": "Untere Seillängen",
-     "von_z": 4450,
-     "bis_z": 4650,
-     "baustein": "Platte",
-     "fels": 6,
-     "eis": 3,
-     "steil_grad": 70,
-     "griffe": 2,
-     "haken": 3,
+     "name": "Nach rechts ansteigende Rampe, mäßiges Mischgelände",
+     "von_z": 4100,
+     "bis_z": 4350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
     },
     {
-     "name": "Künstliche Stellen",
-     "von_z": 4650,
-     "bis_z": 4750,
+     "name": "Vier schwere Längen in gerader Linie, Klettern mit Eisgeräten und künstlich bis A2+",
+     "von_z": 4350,
+     "bis_z": 4540,
      "baustein": "Dach und Überhang",
      "fels": 7,
-     "eis": 2,
-     "steil_grad": 90,
+     "eis": 3,
+     "steil_grad": 85,
      "griffe": 2,
-     "haken": 3,
+     "haken": "wenige",
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
     },
     {
-     "name": "Letzte Längen wie Gluchowzew",
-     "von_z": 4750,
-     "bis_z": 4860,
-     "baustein": "Kamin",
-     "fels": 5,
-     "eis": 2,
-     "steil_grad": 65,
+     "name": "Quergang nach links über breites Schneeband und Rinne",
+     "von_z": 4540,
+     "bis_z": 4600,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
      "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
+    },
+    {
+     "name": "Steile Felswand und nasse Länge, Biwak unter einer Felssperre",
+     "von_z": 4600,
+     "bis_z": 4720,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
      "haken": 2,
      "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
+    },
+    {
+     "name": "Nasser Kamin mit künstlichen Stellen",
+     "von_z": 4720,
+     "bis_z": 4780,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": "wenige",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
+    },
+    {
+     "name": "Letzte zwei Längen wie beim Gluchowzew-Weg",
+     "von_z": 4780,
+     "bis_z": 4860,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://publications.americanalpineclub.org/articles/13201214292.pdf"
+    "https://publications.americanalpineclub.org/articles/13201214292.pdf",
+    "https://americanalpineclub.org/publications/aaj/korona-vi-south-face-georgian-direct/"
    ],
-   "offen": "Endet über die letzten zwei Längen des Gluchowzew Wegs. Lage der Linie und der Türme geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "offen": "Endet über die letzten zwei Längen des Gluchowzew-Wegs. 900 m, 17 Seillängen. Die Quelle nennt keine Längen und Höhen je Abschnitt, diese sind geschätzt.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Badriashvili Tepnadze Korona VI Georgian Direct pitches topo description"
    ]
   },
   {
@@ -2647,7 +3372,7 @@
    "grad_original": "2A (russisch)",
    "grad_uiaa": "III",
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
@@ -2666,18 +3391,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Bergschrund unter den Türmen (4450 m)",
+     "name": "Bergschrund unter den Türmen (4630 m)",
      "lat": 42.5085,
      "lon": 74.5615,
-     "z": 4450,
-     "genau": "geschätzt"
+     "z": 4630,
+     "genau": false
     },
     {
-     "name": "Zweiter Turm (4760 m)",
-     "lat": 42.5088,
-     "lon": 74.5659,
-     "z": 4760,
-     "genau": "geschätzt"
+     "name": "Sattel zwischen erstem und zweitem Turm (4732 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4732,
+     "genau": false
+    },
+    {
+     "name": "Zweiter Turm (4810 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4810,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -2714,13 +3446,13 @@
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Firn zum Bergschrund",
+     "name": "Verschneiter Eishang um 30 Grad, oben eine breite gefüllte Spalte",
      "von_z": 4000,
-     "bis_z": 4450,
+     "bis_z": 4350,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 40,
+     "eis": 1,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -2730,30 +3462,46 @@
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Eisflanke zum Sattel",
-     "von_z": 4450,
-     "bis_z": 4650,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "name": "Am Fels entlang bis 40 Grad mit etwas Eis, dann flacher mit großen Wechten",
+     "von_z": 4350,
+     "bis_z": 4630,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "wechte",
      "alle_tage": null,
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Grat mit 3 m Stufe",
-     "von_z": 4650,
-     "bis_z": 4760,
+     "name": "Bergschrund, dann 2 bis 3 Seillängen Eis um 40 Grad zum Sattel",
+     "von_z": 4630,
+     "bis_z": 4732,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.nsu.ru/mwiki/images/1/12/%D0%AD%D0%9A%D0%A1%D0%9F%D0%A0%D0%95%D0%A1%D0%A1_%D0%9E%D0%A2%D0%A7%D0%95%D0%A2_%D0%95%D1%84%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_3.pdf"
+    },
+    {
+     "name": "Verschneiter Felsgrat, rund 1,5 Seillängen, eine 3 m hohe Wandstufe",
+     "von_z": 4732,
+     "bis_z": 4810,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 2,
-     "steil_grad": 40,
-     "griffe": 4,
+     "steil_grad": 45,
+     "griffe": 3,
      "haken": 1,
      "fest": null,
      "markant": true,
@@ -2766,13 +3514,15 @@
    "quellen": [
     "https://ls-online.livejournal.com/58726.html",
     "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf",
-    "https://risk.ru/blog/204649"
+    "https://risk.ru/blog/204649",
+    "https://mountain.nsu.ru/mwiki/images/1/12/%D0%AD%D0%9A%D0%A1%D0%9F%D0%A0%D0%95%D0%A1%D0%A1_%D0%9E%D0%A2%D0%A7%D0%95%D0%A2_%D0%95%D1%84%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_3.pdf",
+    "https://summitx.info/en/articles/64776830"
    ],
    "offen": "Üblicher leichter Weg, endet auf dem zweiten Turm unter dem höchsten Punkt. Russische Gesamtnote, UIAA geschätzt.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона Ак-Сай 2А на вторую башню по Коронскому леднику описание маршрута",
+    "Корона 2 башня 2А с Коронского ледника описание подъем по кулуару на перемычку 1-2 башни",
+    "Корона Ак-Сай вторая башня 2А отчет о восхождении перемычка бергшрунд веревки гребень"
    ],
    "endet_unter_gipfel": true,
    "gleich_wie": "ROUTE_KORONA_PEAK_AK_SAI_GLACIER_NORMAL_ROUTE"
@@ -2789,8 +3539,8 @@
    "frei_bis_1962": null,
    "grad_original": "Abseilen und Abklettern",
    "grad_uiaa": "abseilen",
-   "wert_fels": 1,
-   "wert_eis": 3,
+   "wert_fels": 2,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "flanke",
    "wegpunkte": [
@@ -2809,18 +3559,25 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Bergschrund unter den Türmen (4450 m)",
+     "name": "Bergschrund unter den Türmen (4630 m)",
      "lat": 42.5085,
      "lon": 74.5615,
-     "z": 4450,
-     "genau": "geschätzt"
+     "z": 4630,
+     "genau": false
     },
     {
-     "name": "Zweiter Turm (4760 m)",
-     "lat": 42.5088,
-     "lon": 74.5659,
-     "z": 4760,
-     "genau": "geschätzt"
+     "name": "Sattel zwischen erstem und zweitem Turm (4732 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4732,
+     "genau": false
+    },
+    {
+     "name": "Zweiter Turm (4810 m)",
+     "lat": 42.5085,
+     "lon": 74.5615,
+     "z": 4810,
+     "genau": false
     }
    ],
    "abschnitte": [
@@ -2857,13 +3614,13 @@
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Firn hinunter",
+     "name": "Hang hinunter zum Biwak",
      "von_z": 4000,
-     "bis_z": 4450,
+     "bis_z": 4350,
      "baustein": "Firnhang",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
+     "eis": 1,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -2873,28 +3630,46 @@
      "quelle": "https://ls-online.livejournal.com/58726.html"
     },
     {
-     "name": "Eisflanke hinab",
-     "von_z": 4450,
-     "bis_z": 4650,
+     "name": "Am Fels entlang zurück, Wechten",
+     "von_z": 4350,
+     "bis_z": 4630,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ls-online.livejournal.com/58726.html"
+    },
+    {
+     "name": "Drei Seillängen Eis zurück, abseilen an Eissanduhren, unten durch den Bergschrund",
+     "von_z": 4630,
+     "bis_z": 4732,
      "baustein": "Eiswand",
      "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
+     "eis": 2,
+     "steil_grad": 40,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
+     "quelle": "https://mountain.nsu.ru/mwiki/images/1/12/%D0%AD%D0%9A%D0%A1%D0%9F%D0%A0%D0%95%D0%A1%D0%A1_%D0%9E%D0%A2%D0%A7%D0%95%D0%A2_%D0%95%D1%84%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_3.pdf",
+     "abseilen": true,
+     "hoehe_m": 100
     },
     {
-     "name": "Eine Seillänge abseilen",
-     "von_z": 4650,
-     "bis_z": 4760,
+     "name": "Grat abklettern, dann rund 20 m doppelt abseilen",
+     "von_z": 4732,
+     "bis_z": 4810,
      "baustein": "Felsgrat",
      "fels": 0,
-     "eis": 0,
+     "eis": 2,
      "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
@@ -2904,7 +3679,7 @@
      "alle_tage": null,
      "quelle": "https://ls-online.livejournal.com/58726.html",
      "abseilen": true,
-     "hoehe_m": 50
+     "hoehe_m": 20
     }
    ],
    "stufe": "B",
@@ -2912,11 +3687,11 @@
     "https://ls-online.livejournal.com/58726.html",
     "https://mountainskytravel.com/images/uploads/5669c8c853a2b2356c9034b4de5fdd93.pdf"
    ],
-   "offen": "Höhenangaben geschätzt.",
+   "offen": "Zwischenhöhen geschätzt.",
    "gesucht": [
-    "пик Корона Ала-Арча маршруты по башням: первовосхождение, 2А ледник Ак-Сай, шестая башня 5А, пятая башня, категории и годы",
-    "Корона Ак-Сай маршрут Андреева шестая башня 4Б Гаврилова первая башня первовосхождение",
-    "Korona peak Ala Archa second tower normal route Korona glacier first ascent sixth tower history"
+    "Корона 2 башня 2А с Коронского ледника описание подъем по кулуару на перемычку 1-2 башни",
+    "Корона Ак-Сай вторая башня 2А отчет о восхождении перемычка бергшрунд веревки гребень",
+    "Корона Ак-Сай 2А на вторую башню по Коронскому леднику описание маршрута"
    ],
    "endet_unter_gipfel": true
   }
