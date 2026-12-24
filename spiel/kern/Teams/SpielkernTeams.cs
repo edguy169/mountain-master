@@ -86,15 +86,15 @@ public sealed partial class Spielkern
     {
         if (Hobbyleute.Gruppe(Teamregeln, Wuerfel, r.WertFels, r.WertEis) is not { } koennen) return null;
         var x = Gemeinschaft!; var auf = Weg.Auf(Gelaende!, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var leute = koennen.Select(k => Hobbyleute.Person(Anlage, Kartei, Wuerfel, k, tag.Year).Nummer).ToArray();
-        return Losgehen(x, Teamart.Hobby, Gruppe(leute, auf, Abstieg(r), tag, Zielgewicht.Normal, false, true), r, Zielart.Hinauf, 1);
+        return Losgehen(x, Teamart.Hobby, Gruppe(leute, auf, Abstieg(r), tag, Zielgewicht.Normal, false, true), r, r.Ziel, Zielart.Hinauf, 1);
     }
     /// <summary>Rettung gibt es für alle, die Rechnung bekommt der Spieler nur für seine eigenen Leute.</summary>
     private Notfall.Notfalldienst Teamdienst() => new(Notfallregeln, Rettungsdienst) { Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei };
-    private Team Losgehen(Gemeinschaft x, Teamart art, Berggruppe g, Route r, Zielart will, double tage)
+    private Team Losgehen(Gemeinschaft x, Teamart art, Berggruppe g, Route? r, string ziel, Zielart will, double tage)
     {
-        var tag = DateOnly.FromDateTime(g.Beginn); var gipfel = Gelaende!.OrteAmFeld(r.Felder[^1]).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
-        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = r.Felder[0], FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r.Id }, Wuerfel) { InDerWand = InDerWand, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Teamdienst() };
-        t.Beginne(g); t.Ereignisse.Clear(); return new Team { Nr = x.NaechsteNr, Art = art, Tour = t, Ziel = r.Ziel, Route = r.Id, Will = will, TageUebrig = tage };
+        var tag = DateOnly.FromDateTime(g.Beginn); var gipfel = Gelaende!.OrteAmFeld(g.Auf.Stellen[^1].FeldBis).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
+        var t = new Bergtour(Vorausschau, Entscheidung, Gemuetsregeln, Leiterregeln, new Tourverlauf { Gegend = Gelaende.Ordner, Beginn = tag, BeginnUhr = g.Beginn.TimeOfDay.TotalHours, Ausgangspunkt = g.Auf.Stellen[0].FeldVon, FreiGeplant = g.Frei, Zielgipfel = gipfel < 0 ? null : gipfel, Ziellinie = r?.Id }, Wuerfel) { InDerWand = InDerWand, Eintragen = TrageLinieEin, Nutzt = NutzeAb, NutztNachts = NutzeNachts, Rettung = Teamdienst(), SchautErst = art == Teamart.Eigen ? SchautErst : null };
+        t.Beginne(g); t.Ereignisse.Clear(); return new Team { Nr = x.NaechsteNr, Art = art, Tour = t, Ziel = ziel, Route = t.Verlauf.Ziellinie ?? "", Will = will, TageUebrig = tage };
     }
 
     /// <summary>Jemand, den es bis eben nicht gab: ein Kunde wie ein Hobbykletterer, ein Führer mit Können 7 wie ein guter Bergführer (ANNAHME).</summary>
@@ -112,7 +112,25 @@ public sealed partial class Spielkern
     public Team LegeTeamAn(IReadOnlyList<int> leute, string route, DateOnly tag, Zielgewicht ziel = Zielgewicht.Gross, Zielart will = Zielart.Hinauf, bool frei = false, double tageUebrig = 1, DateTime? beginn = null)
     {
         var x = Gemeinschaft ?? throw new InvalidOperationException("Erst BeginneMitAnderen"); if (leute.Count == 0) throw new ArgumentException("Ein Team braucht Leute", nameof(leute)); var r = Gelaende!.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route); var auf = Weg.Auf(Gelaende, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht);
-        return x.Nimm(Losgehen(x, Teamart.Eigen, Gruppe(leute, auf, Abstieg(r), tag, ziel, frei, Welt.Jahr.Kennt(r.Nr), beginn), r, will, tageUebrig));
+        return x.Nimm(Losgehen(x, Teamart.Eigen, Gruppe(leute, auf, Abstieg(r), tag, ziel, frei, Welt.Jahr.Kennt(r.Nr), beginn), r, r.Ziel, will, tageUebrig));
+    }
+
+    /// <summary>Ein weiteres Team auf einer Linie statt einer bekannten Route, etwa einem Vorschlag. Endet sie in der Wand, seilen sie danach ab, sonst gehen sie auf ihr zurück.</summary>
+    public Team LegeTeamAn(IReadOnlyList<int> leute, Linien.Linie linie, string ziel, DateOnly tag, Zielgewicht gewicht = Zielgewicht.Gross, Zielart will = Zielart.Hinauf, bool frei = false, double tageUebrig = 1, DateTime? beginn = null)
+    {
+        if (linie.Route is { } r) return LegeTeamAn(leute, r.Id, tag, gewicht, will, frei, tageUebrig, beginn); var x = Gemeinschaft ?? throw new InvalidOperationException("Erst BeginneMitAnderen"); if (leute.Count == 0) throw new ArgumentException("Ein Team braucht Leute", nameof(leute));
+        var auf = linie.Weg(Gelaende!, Unterwegs.Regeln, false, Welt!.Jahr.Steht); var ab = InDerWand(linie.Ziel) ? auf.Abgeseilt() : linie.Weg(Gelaende!, Unterwegs.Regeln, true, Welt.Jahr.Steht); return x.Nimm(Losgehen(x, Teamart.Eigen, Gruppe(leute, auf, ab, tag, gewicht, frei, false, beginn), null, ziel, will, tageUebrig));
+    }
+
+    /// <summary>
+    /// Ein weiteres Team, das nur weiß, an welche Wand es will. Ist ihm die ganze Wand zu schwer oder hat es nur einen Tag, sucht es sich eine kurze Route, die in der Wand endet, und seilt danach ab (P340). Gesucht wird mit dem Können und der Karte dessen, der am besten klettert, und was er sich sicher zutraut, kommt vor dem Schweren.
+    /// </summary>
+    /// <returns>null, wenn es dort für dieses Team keine kurze Route gibt. Dann braucht es eine ganze.</returns>
+    public Team? LegeTeamAnDerWandAn(IReadOnlyList<int> leute, string ziel, DateOnly tag, bool nurEinTag = false, Zielgewicht gewicht = Zielgewicht.Gross, Zielart will = Zielart.Hinauf, bool frei = false, double tageUebrig = 1, DateTime? beginn = null)
+    {
+        if (Gemeinschaft is null) throw new InvalidOperationException("Erst BeginneMitAnderen"); if (leute.Count == 0) throw new ArgumentException("Ein Team braucht Leute", nameof(leute)); if (Linienplaner.WandVon(ziel) is not (>= 0 and var wand)) return null;
+        var chef = Mitglied(leute.MaxBy(nr => Math.Max(Kartei[nr][Faehigkeit.Fels], Kartei[nr][Faehigkeit.Eis])), frei ? new Ausstattung() : Ausstattung.Neueste(Welt!.Jahr, Teil.Trittleitern)); var v = KurzeRoutenFuer(chef, wand, nurEinTag, haken: !frei, tag: Wetter.TagNr(tag));
+        return v.Count == 0 ? null : LegeTeamAn(leute, v.OrderBy(y => y.Meinung.Zutrauen).First().Linie, ziel, tag, gewicht, will, frei, tageUebrig, beginn);
     }
 
     /// <summary>
@@ -166,6 +184,6 @@ public sealed partial class Spielkern
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
-        Bergtour Mit(Bergtour t) { (t.InDerWand, t.Nutzt, t.NutztNachts, t.Rettung) = (InDerWand, NutzeAb, NutzeNachts, Teamdienst()); return t; }
+        Bergtour Mit(Bergtour t) { (t.InDerWand, t.Eintragen, t.Nutzt, t.NutztNachts, t.Rettung) = (InDerWand, TrageLinieEin, NutzeAb, NutzeNachts, Teamdienst()); return t; }
     }
 }
