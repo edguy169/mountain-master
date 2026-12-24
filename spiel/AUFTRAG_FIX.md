@@ -115,3 +115,8 @@ RED-C läuft noch. Seine sicheren Funde stehen in `spiel/BERICHT_RED2_C.md` und 
 **Dazu aus den Fragen von FIX-5a:** Sauerstoff abgeben als Möglichkeit im Notfall, neben der Last, mit deutschem und englischem Text. Ein fester Partner zum Start gilt sofort als fester Seilpartner.
 
 **Regeln.** Zu jedem Fund eine Prüfung, die ohne die Korrektur rot ist. Zum Suchen einen eigenen Lauf mit zufälligen Teams, Entscheidungen und Speicherpunkten schreiben, 200 Expeditionen und 200 Touren in Szenen ohne Absturz sind das Ziel. Ordner: `kern/Entscheiden`, `kern/Notfall`, `kern/Leiten`, `kern/Teams`. In `kern/Szenen` arbeiten S4d und S6, dort nur die einzelne Stelle ändern und vorher frisch holen. Nach jedem Fund hochladen und neu holen, dabei in `BERICHT_RED2_C.md` nachsehen, ob Neues dazugekommen ist, und es gleich mit beheben. Bericht `spiel/BERICHT_FIX6.md`, je Fund eine Zeile.
+
+**Nachtrag zu FIX-6 (23:15 Uhr), aus FIX-5b:**
+
+- `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` ist rot, weil mit den neuen Werten in den Beispielen niemand mehr an ein gemeinsames Seil geht. Ein Beispiel suchen, in dem das vorkommt.
+- Andere Teams mit Lagern (`LegeExpeditionAn` in `kern/Teams`) kennen Rivalen, Zuschauer und den Block im Kopf noch nicht. So anschließen wie die Expedition des Spielers.

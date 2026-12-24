@@ -90,3 +90,7 @@ Die Beispielwerte verschwinden Seite für Seite, dafür kommen die echten Werte 
 9. **Probe.** Ein Programm spielt über die Oberfläche 200 ganze Touren mit zufälligen Entscheidungen, mit Speichern und Laden mittendrin. Kein Abbruch, keine Sackgasse, kein Beispielwert mehr.
 
 Reihenfolge nach dem, was in den Paketen schon fertig ist. Fehlt etwas aus S4c, S4d, S4e oder S5a, mit dem nächsten Punkt weitermachen und später zurückkommen. Fremde Ordner nur aufrufen, kleine Anschlüsse sofort hochladen.
+
+## Nachtrag aus FIX-5b (24.12.2026), nach S6.4
+
+Zwei Seiten fehlen noch: Rollen im Team vergeben (`Expedition.Rollen`, `GibRolle`) und die Frage im Sturm, wer hinausgeht und die Zelte sichert (`Sturmfrage`, `AntworteSturm`). Texte auf Deutsch und Englisch sind da (`Leitentexte.Schluessel(Teamrolle)`, `Leitentexte.Sturm`).

@@ -69,3 +69,7 @@ Dreißig Expeditionen je Zeile sind wenig, einzelne Zeilen schwanken deshalb nac
 - **Wer `kern/Teams` hat:** Für die rote Prüfung oben braucht es ein Beispiel, in dem zwei Gruppen an einem Seil weitergehen.
 - **Andere Teams mit Lagern** (`LegeExpeditionAn` in `kern/Teams`) kennen Rivalen, Zuschauer und den Block im Kopf noch nicht. Dafür müssten sie dort genauso verbunden werden wie die Expedition des Spielers.
 - **World Mode:** Schafft jemand anderswo auf der Welt etwas früher als in echt, muss die Karriere es `Glaube.DenkbarBis` sagen. Bis dahin gelten dort die echten Jahre.
+
+## Abnahme durch den Betreuer (24.12.2026)
+
+Angenommen, alle 15 Prüfungen sind auch hier grün. Alle elf Fragen gelten wie vorgeschlagen. Die rote Prüfung in `kern/Teams` geht an FIX-6. Die beiden Seiten (Rollen vergeben, Frage im Sturm) gehen an S6. Andere Teams mit Lagern bekommen Rivalen, Zuschauer und den Block im Kopf ebenfalls mit FIX-6.
