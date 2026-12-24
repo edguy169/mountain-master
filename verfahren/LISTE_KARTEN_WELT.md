@@ -345,7 +345,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 227.1 Mulanje Massif | 1 | 113 | Copernicus 30 m |
 | [ ] | 281.1 Ethiopian Highlands, Abuna Yosef | 1 | 113 | Copernicus 30 m |
 | [ ] | 282.1 Ethiopian Highlands, Ras Dashen | 1 | 113 | Copernicus 30 m |
-| [ ] | 214.1 Guiana Highlands | 1 | 113 | Copernicus 30 m |
+| [x] | 214.1 Guiana Highlands | 1 | 113 | Copernicus 30 m |
 | [ ] | 174.1 Sierra Madre Oriental | 1 | 113 | Copernicus 30 m |
 
 ## W17 Himalaya, Karakorum, Hindukusch, Pamir, Tian Shan, China
