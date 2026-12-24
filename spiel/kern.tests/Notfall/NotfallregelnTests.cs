@@ -54,6 +54,19 @@ public static class NotfallregelnTests
     }
 
     [Pruefung]
+    public static void Helfen_und_den_Weg_wiederfinden_wie_in_P170()
+    {
+        var E = Umkehrtouren.E.Value; Person P(Wesen w = 0) => new(5, 5, 5, 5, 5, 5, 5, 5, 5, 5) { Wesen = w }; double G(Naehe n, Zielgewicht z = Zielgewicht.Normal, HilfeAussicht a = HilfeAussicht.Gut, Wesen w = 0) => E.GrenzeRettung(P(w), n, z, a);
+        foreach (var (n, gut, gross, traum, gering) in new[] { (Naehe.Fremder, 50, 45, 40, 35), (Naehe.Bekannter, 60, 55, 50, 45), (Naehe.Team, 85, 85, 85, 75), (Naehe.Freund, 90, 90, 90, 80), (Naehe.Eng, 100, 100, 100, 100) }) { Nah(gut, G(n), 1e-9, n + ""); Nah(gross, G(n, Zielgewicht.Gross), 1e-9, n + " beim großen Projekt"); Nah(traum, G(n, Zielgewicht.Traum), 1e-9, n + " beim Lebenstraum"); Nah(gering, G(n, a: HilfeAussicht.Gering), 1e-9, n + " bei geringer Aussicht"); }
+        Nah(100, G(Naehe.Team, w: Wesen.Treu), 1e-9, "Treue gehen bis 100"); Nah(67.5, G(Naehe.Fremder, w: Wesen.Aufopfernd), 1e-9, "Aufopfernde 1,35-mal"); Nah(25, G(Naehe.Fremder, w: Wesen.Egoistisch | Wesen.Gefuehlskalt), 1e-9, "nie unter der Hälfte");
+        Ist.Wahr(Entscheidung.Aussicht(10, 10) == HilfeAussicht.Gut && Entscheidung.Aussicht(6, 10) == HilfeAussicht.Gering && Entscheidung.Aussicht(4, 10) == HilfeAussicht.Keine, "Aussicht");
+        // Zurück auf den Weg: 18 % plus 6,5 je Punkt Orientierung, 2,5 je Stunde, 3,5 je Punkt Gegend
+        double W(double o, double b, double h, Bergwetter w = Bergwetter.Gut, bool n = false) => 100 * E.R.FindetWeg(o, b, h, w, n); Nah(18 + 32.5 + 2.5, W(5, 0, 1), 1e-6, "Orientierung 5"); Nah(18 + 32.5 + 2.5 + 7, W(5, 2, 1), 1e-6, "Gegend 2"); Nah(53 - 8, W(5, 0, 1, Bergwetter.Wind), 1e-6, "Wind"); Nah(53 - 20, W(5, 0, 1, Bergwetter.Nebel), 1e-6, "Nebel"); Nah(53 - 30, W(5, 0, 1, Bergwetter.Sturm), 1e-6, "Sturm"); Nah(53 - 12, W(5, 0, 1, n: true), 1e-6, "Nacht"); Nah(96, W(10, 8, 8), 1e-6, "nie über 96 %"); Nah(4, W(1, 0, 0, Bergwetter.Sturm, true), 1e-6, "nie unter 4 %");
+        // Wie lange er durchhält, schätzt jeder mit einem Irrtum nach seinem Überleben
+        Nah(5, R.Schaetzt(5, 5, 0), 1e-9, "ohne Irrtum"); Ist.Wahr(R.Schaetzt(5, 3, 1) > R.Schaetzt(5, 8, 1) && R.Schaetzt(5, 3, -1) < R.Schaetzt(5, 8, -1), "wer sich auskennt, irrt sich weniger");
+    }
+
+    [Pruefung]
     public static void Verschwundene_und_wer_sie_findet()
     {
         var v = R.Verschollen; Nah(.5, v.SiehtIhn(10, false), 1e-9, "bis 20 m"); Nah(.2, v.SiehtIhn(60, false), 1e-9, "bis 100 m"); Nah(0, v.SiehtIhn(150, false), 1e-9, "weiter weg"); Nah(.2, v.SiehtIhn(3, true), 1e-9, "Nebel bis 5 m"); Nah(0, v.SiehtIhn(10, true), 1e-9, "Nebel darüber"); Nah(0, v.SiehtIhn(10, false, true), 1e-9, "zugedeckt");

@@ -24,7 +24,8 @@ public sealed partial class Bergtour
     {
         if (g.Not is { Art: not Notart.Toter } n)
         {
-            n.Probiert = false; if (n.Art == Notart.SitzenFest && art != Notart.SitzenFest) { n.Wer = wer.Nummer; n.Art = art; n.Versorgt = false; n.Entschieden = false; g.Hilflos = wer.Nummer; Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); }
+            n.Probiert = false; if (art == Notart.InDerSpalte && wer.Nummer != n.Wer) { n.AuchDrin.Add(wer.Nummer); if (n.Art == Notart.Liegt) n.Art = art; n.Entschieden = false; return; }
+            if (n.Art == Notart.SitzenFest && art != Notart.SitzenFest) { n.Wer = wer.Nummer; n.Art = art; n.Versorgt = false; n.Entschieden = false; g.Hilflos = wer.Nummer; Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); }
             return;
         }
         Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); g.Hilflos = wer.Nummer; g.Zusammengebrochen = 0;
@@ -66,9 +67,9 @@ public sealed partial class Bergtour
     private DateTime Morgen(Berggruppe g) { var (hell, _) = V.Hell(g.Jetzt); return hell > g.Jetzt ? hell : V.Hell(g.Jetzt.AddDays(1)).Von; }
 
     /// <summary>Wer nicht selbst weiterkommt.</summary>
-    private static List<Mitglied> Opfer(Berggruppe g, Notlage n) => g.Leute.Where(l => l.Nummer == n.Wer || l.Lebt && (l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst)).ToList();
+    private static List<Mitglied> Opfer(Berggruppe g, Notlage n) => g.Leute.Where(l => l.Nummer == n.Wer || l.Lebt && (l.Hilflos || l.Koerper.Gehen.Kann != Kann.Selbst || n.AuchDrin.Contains(l.Nummer))).ToList();
     /// <summary>Wer noch helfen kann.</summary>
-    private static List<Mitglied> Helfer(Berggruppe g, Notlage n) => g.Leute.Where(l => l.Lebt && l.Nummer != n.Wer && !l.Hilflos && l.Koerper.Gehen.Kann == Kann.Selbst && l.Koerper.EntscheidetMit).ToList();
+    private static List<Mitglied> Helfer(Berggruppe g, Notlage n) => g.Leute.Where(l => l.Lebt && l.Nummer != n.Wer && !n.AuchDrin.Contains(l.Nummer) && !l.Hilflos && l.Koerper.Gehen.Kann == Kann.Selbst && l.Koerper.EntscheidetMit).ToList();
     private static bool HilftMit(Mitglied m) => m.Koerper.EntscheidetMit && Koerperregeln.Schlimmste(m.Koerper) < Stufe.SehrSchwer && m.Koerper.Energie > 10;
 
     /// <summary>Kommt er wieder selbst weiter, oder reicht es, ihn zu stützen (P322)?</summary>
@@ -77,18 +78,24 @@ public sealed partial class Bergtour
         if (n.Art is Notart.SitzenFest or Notart.InDerSpalte || n.Retter > 0) return false; var k = m.Koerper; if (m.Hilflos || k.Energie <= 10) return false;
         bool geht = k.Gehen.Kann == Kann.Selbst || k.Gehen.Kann == Kann.NurGestuetzt && Helfer(g, n).Count > 0; if (n.Art != Notart.Haengt || !geht) return geht;
         // Hier hing er fest. Vorbei ist es erst, wenn die nächste Stelle hinunter wieder für ihn geht
-        var (weg, ab) = Hinab(g); if (ab >= weg.Stellen.Count) return true; var seil = g.Lebende.Where(l => l != m).Take(2).Append(m).ToArray(); return V.Stelle(seil, weg.Stellen[ab], Technik.Ueblich, g.Jetzt, true, null, false, g.Neuland) is not null;
+        var (weg, ab) = Hinab(g); if (ab >= weg.Stellen.Count) return true; if (g.Abwaerts) return Teile(g, g.Lebende.ToList(), NaechsteKletterei(g)).All(s => V.Stueck(s, weg, ab, Technik.Ueblich, g.Jetzt, true, g.Zelt) is not null);
+        var seil = g.Lebende.Where(l => l != m).Take(2).Append(m).ToArray(); return V.Stelle(seil, weg.Stellen[ab], Technik.Ueblich, g.Jetzt, true, null, false, g.Neuland) is not null;
     }
 
     private void NotVorbei(Berggruppe g, Notlage n, Mitglied? opfer)
     {
         g.Not = null; g.Hilflos = null; Bezahle(g, n, opfer is { Lebt: true });
-        if (opfer is { Lebt: true }) { if (n.Unterwegs && g.Stelle >= g.Weg.Stellen.Count) { Melde(g, "berg.gerettet", new[] { opfer.Nummer }); Geholt(g, opfer); } }
+        if (opfer is { Lebt: true }) { if (n.Unterwegs && g.Stelle >= g.Weg.Stellen.Count) { Melde(g, "berg.gerettet", new[] { opfer.Nummer }); Geholt(g, opfer); Dankt(g, n, new[] { opfer }); } }
         else if (opfer is not null)
         {
             if (n.Geholfen || n.Gemeldet is not null) { Melde(g, "berg.rettung_gescheitert", new[] { opfer.Nummer }); foreach (var l in g.Lebende.ToArray()) Erlebe(g, l, Erlebnis.RettungGescheitert, 0, opfer); }
         }
         if (g.Stelle >= g.Weg.Stellen.Count) return; g.Seile.Clear(); if (!g.Abwaerts) KehreUm(g); g.OhneFortschritt = 0; g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg;
+    }
+    /// <summary>Er ist in Sicherheit. Wer ihn hinunterbrachte, bei ihm blieb oder die Hilfe holte, hat ihn gerettet (P130).</summary>
+    private void Dankt(Berggruppe g, Notlage n, IReadOnlyList<Mitglied> gerettet)
+    {
+        if (!n.Geholfen && n.Boten.Count == 0) return; var d = Rettung!.Regeln.HatGerettet; var halfen = g.Lebende.Concat(n.Boten.SelectMany(b => Gruppen[b].Lebende)).Where(l => !gerettet.Contains(l)).Distinct().ToArray(); foreach (var m in gerettet) foreach (var l in halfen) Rettung.Denkt?.Invoke(m.Nummer, l.Nummer, d.Vertrauen, d.Sympathie);
     }
     private void Geholt(Berggruppe g, Mitglied m) { var (tag, uhr) = Vorausschau.Zeit(g.Jetzt); Verlauf.Vorfaelle.Add(new Tourvorfall(m.Nummer, Vorfallart.Gerettet, g.Feld, tag, uhr)); Gemuet.InSicherheit(m.Koerper, m.Gemuet, g.Jetzt); Gemuet.Erlebt(m.Koerper, m.Gemuet, m.Wesen, Erlebnis.Gerettet, g.Jetzt, _w, sicher: true); }
 
@@ -119,18 +126,20 @@ public sealed partial class Bergtour
     private bool ZiehenIhnHeraus(Berggruppe g, Notlage n, Mitglied opfer)
     {
         int da = Helfer(g, n).Count + n.Retter; bool seil = n.Retter > 0 || Ausstattung.Beste(g.Lebende.Select(l => l.Geher).ToArray(), Teil.Seil) is not null; if (da < 2 || !seil || _bergung.Aussicht(Spaltenweg.MehrereZiehen, opfer.Geher, null, n.TiefeM, Unfallfolge.Schwer) is not var (_, h)) return false;
-        Ruhe(g, h, false); if (!opfer.Lebt) return true; Melde(g, "berg.aus_der_spalte", new[] { opfer.Nummer }); n.Art = Notart.Liegt; n.Versorgt = false; n.Entschieden = false; return true;
+        Ruhe(g, h, false); if (!opfer.Lebt) return true; Melde(g, "berg.aus_der_spalte", new[] { opfer.Nummer }); n.Art = Notart.Liegt; n.AuchDrin.Clear(); n.Versorgt = false; n.Entschieden = false; return true;
     }
 
     // ---- Hilfe rufen und wer kommt (P13, P151) ---------------------------------------------------------------------------------------------------------
 
+    /// <summary>Hat eine Expedition Funk, haben auch ihre Gruppen ein Handgerät dabei (P176).</summary>
+    private bool Funkt(Berggruppe g) => g.Funk || g.Auftrag && Rettung!.Andere.Any(a => a is Lagerhelfer { HatFunk: true });
     /// <summary>Gibt es jemanden, der einen Funkspruch hören könnte?</summary>
     private bool HoertWer(Berggruppe g) => Rettung!.Andere.Any(a => a.HatFunk) || Gruppen.Any(x => !ReferenceEquals(x, g) && x.Funk && x.Not is null && x.Lebende.Any());
 
     private void Benachrichtige(Berggruppe g, Notlage n)
     {
         if (n.Gemeldet is not null) return; bool jemand = g.Lebende.Any(l => l.Koerper.EntscheidetMit);
-        if (g.Funk && jemand && HoertWer(g))
+        if (Funkt(g) && jemand && HoertWer(g))
         {
             for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
             if (n.Gemeldet is null) Melde(g, "berg.funk_stumm"); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }); (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); n.Entschieden = false; return; }
@@ -201,7 +210,7 @@ public sealed partial class Bergtour
     /// <summary>Diese Leute sind gerettet und verlassen den Berg. Wer noch selbst gehen kann, geht hinunter.</summary>
     private void InSicherheit(Berggruppe g, Notlage n, List<Mitglied> wer)
     {
-        Bezahle(g, n, true); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
+        Bezahle(g, n, true); Dankt(g, n, wer); g.Not = null; g.Hilflos = null; var v = g; if (g.Lebende.Any(l => !wer.Contains(l))) { v = Spalte(g, wer); g.Suche = null; if (!g.Abwaerts) KehreUm(g); g.NeuEntscheiden = true; g.Anlass = Lagenart.Abstieg; g.OhneFortschritt = 0; }
         v.Not = null; v.Suche = null; v.Stand = Gruppenstand.Gerettet; foreach (var l in wer) { Melde(v, "berg.gerettet", new[] { l.Nummer }); Geholt(v, l); Gemuet.NachTour(l.Gemuet, l.Wesen, l.Ziel >= Zielgewicht.Gross); }
     }
     private void Bezahle(Berggruppe g, Notlage n, bool gerettet) { if (!n.Einsatz || Rettung!.Dienst.Stufe == Rettungsstufe.Niemand) return; n.Einsatz = false; Rettung.Bezahlt?.Invoke(new(DateOnly.FromDateTime(g.Jetzt), Rettung.Dienst.Region, Rettung.Dienst.Stufe, n.Fluege, Rettung.Dienst.Kosten(n.Fluege), new[] { n.Wer }, gerettet, n.RetterVerletzt)); }
@@ -315,8 +324,8 @@ public sealed partial class Bergtour
         var r = Rettung!; var d = r.Dienst; var liegen = Opfer(g, n); bool mithilft = HilftMit(opfer), spalte = n.Art == Notart.InDerSpalte; var ganz = spalte ? new Hinunterblick(false, 0, 99, 0) : Hinunter(g, liegen, mithilft, false); var ab = spalte ? ganz : Hinunter(g, liegen, mithilft, true);
         double haelt = Haelt(g, n, opfer, helfer), tag = r.Regeln.StundenAmTag; var (weg, an) = Hinab(g);
         // Hilfe von außen: wie lange, bis sie Bescheid wissen, und wie lange, bis jemand hier oder am Treffpunkt sein kann
-        bool kannRufen = d.Stufe != Rettungsstufe.Niemand || r.Andere.Count > 0, funk = g.Funk && HoertWer(g), holtHier = d.Hubschrauber && KannHolen(g.Feld) && (!spalte || d.AmSeil); double plan = (g.Abwaerts ? g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] : g.PlanZurueck!.StundenAb[Math.Min(an, g.PlanZurueck.StundenAb.Length - 1)]);
-        double melden = n.Gemeldet is not null || funk ? 0 : plan / tag + Leiten.Krise.MeldungTage(false, r.GehtageBisTelefon), kommt = d.Stufe switch { Rettungsstufe.Selten => 2, Rettungsstufe.Schnell => .4, Rettungsstufe.Bergrettung => .3, _ => 1 }, aussen = !kannRufen ? double.PositiveInfinity : holtHier ? melden + kommt : ab.Geht && d.Hubschrauber && helfer.Count >= ab.Helfer ? Math.Max(ab.Stunden / tag, melden + kommt) : d.SteigtHoch || r.Andere.Count > 0 ? melden + kommt + plan * 2 / tag : double.PositiveInfinity;
+        bool kannRufen = d.Stufe != Rettungsstufe.Niemand || r.Andere.Count > 0, funk = Funkt(g) && HoertWer(g), holtHier = d.Hubschrauber && KannHolen(g.Feld) && (!spalte || d.AmSeil); double plan = (g.Abwaerts ? g.Plan.StundenAb[Math.Min(g.Stelle, g.Plan.StundenAb.Length - 1)] : g.PlanZurueck!.StundenAb[Math.Min(an, g.PlanZurueck.StundenAb.Length - 1)]);
+        double melden = n.Gemeldet is not null || funk ? 0 : plan / tag + Leiten.Krise.MeldungTage(false, r.GehtageBisTelefon), kommt = d.Stufe switch { Rettungsstufe.Selten => 2, Rettungsstufe.Schnell => .4, Rettungsstufe.Bergrettung => .3, _ => 1 }, aussen = !kannRufen ? double.PositiveInfinity : holtHier || d.AmFuss && AmFussDerRoute(g) ? melden + kommt : ab.Geht && d.Hubschrauber && helfer.Count >= ab.Helfer ? Math.Max(ab.Stunden / tag, melden + kommt) : d.SteigtHoch || r.Andere.Count > 0 ? melden + kommt + plan * 2 / tag : double.PositiveInfinity;
         if (n.TruppOben is { } to) aussen = Math.Max(0, (to - g.Jetzt).TotalDays); if (n.HubschrauberAb is { } ha && holtHier) aussen = Math.Max(.3, (ha - g.Jetzt).TotalDays);
         bool genug = ganz.Geht && helfer.Count >= ganz.Helfer; var selbst = genug ? Entscheidung.Aussicht(haelt, ganz.Stunden / tag) : HilfeAussicht.Keine; var fremd = double.IsInfinity(aussen) ? HilfeAussicht.Keine : Entscheidung.Aussicht(haelt, aussen); var aussicht = selbst < fremd ? selbst : fremd;
 
@@ -324,7 +333,7 @@ public sealed partial class Bergtour
         var x = helfer.Select(l =>
         {
             var p = l.Jetzt(g.Jetzt); var nah = l.Naehe(opfer.Nummer); double grenze = E.GrenzeRettung(p, nah, l.Ziel, aussicht == HilfeAussicht.Keine ? HilfeAussicht.Gut : aussicht); var zurueck = AlleinZurueck(g, l); double gehen = zurueck is null ? 100 : E.Gefahr(p, zurueck); var wetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt));
-            var b = V.Bleiben(new[] { l }, g.Feld, g.Jetzt, 24); var bleib = new Moeglichkeit(Was.Biwak) { ZumZiel = false, Chance = b[0], Wetter = wetter, Rueckweg = zurueck?.Rueckweg ?? 1, VorratKnapp = l.Rationen < 1 }; double bleiben = E.Gefahr(p, bleib), tragen = 100;
+            var b = V.Bleiben(new[] { l }, g.Feld, g.Jetzt, 24); var bleib = new Moeglichkeit(Was.Biwak) { ZumZiel = false, Chance = b[0], Wetter = wetter, Rueckweg = (zurueck?.Rueckweg ?? 1) * Math.Clamp((l.Koerper.Energie + 3 * Math.Min(0, NachtBringt(g, g.Lebende.ToList(), g.Lebende.ToList().IndexOf(l)))) / Math.Max(1, l.Koerper.Energie), .01, 1), VorratKnapp = l.Rationen < 1 }; double bleiben = E.Gefahr(p, bleib), tragen = 100;     // ob er morgen selbst noch hinunterkommt, wenn er hier bleibt
             if (ganz.Geht || ab.Geht) { var stueck = V.Stueck(new[] { l }, weg, an, Technik.Gesichert, g.Jetzt, true, g.Zelt) ?? V.Stueck(new[] { l }, weg, an, Technik.Ueblich, g.Jetzt, true, g.Zelt); if (stueck is not null) tragen = E.Gefahr(p, new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Chance = 1 - (1 - stueck.Schlimm[0]) * (1 - stueck.Draussen), Summe = stueck.Summe[0], Wetter = stueck.Wetter, Rueckweg = Math.Min(9, l.Koerper.Energie / Math.Max(.01, 2 * stueck.Energie[0])) }); }
             return (L: l, Naehe: nah, Grenze: grenze, Tragen: tragen, Bleiben: bleiben, Gehen: gehen, Bleibt: aussicht == HilfeAussicht.Keine ? E.BleibtBeiIhm(p, nah, l.Ziel, bleib) : bleiben <= grenze, Traegt: tragen <= grenze);
         }).ToList();
@@ -363,7 +372,7 @@ public sealed partial class Bergtour
             var t = Spalte(g, wer); t.Suche = null; n.Boten.Add(t.Nr); if (!t.Abwaerts) KehreUm(t); else { t.NeuEntscheiden = true; t.Anlass = Lagenart.Abstieg; } g.Seile.Clear();
             if (was == Nothandlung.HilfeHolen) { n.Geholfen = true; Sage("notfall.holt_hilfe", g, wer[0].Nummer, opfer.Nummer); return; }
             // Wer Aussicht sieht und trotzdem nichts tut, hat ihn zurückgelassen (P170). Mit Funk ist Hilfe schon gerufen, das zählt als geholfen
-            bool zurueckgelassen = aussicht != HilfeAussicht.Keine && n.Gemeldet is null && !funk && n.Boten.Count <= 1 && !kannRufen; foreach (var l in wer) if (zurueckgelassen) { Melde(t, "berg.zurueckgelassen", new[] { l.Nummer, opfer.Nummer }); Erlebe(t, l, Erlebnis.Zurueckgelassen, 0, opfer); } if (!zurueckgelassen) Sage("notfall.geht_weg", g, wer[0].Nummer, opfer.Nummer);
+            bool zurueckgelassen = aussicht != HilfeAussicht.Keine && n.Gemeldet is null && !funk && n.Boten.Count <= 1 && !kannRufen; foreach (var l in wer) if (zurueckgelassen) { Melde(t, "berg.zurueckgelassen", new[] { l.Nummer, opfer.Nummer }); var z = r.Regeln.HatZurueckgelassen; r.Denkt?.Invoke(opfer.Nummer, l.Nummer, z.Vertrauen, z.Sympathie); Erlebe(t, l, Erlebnis.Zurueckgelassen, 0, opfer); } if (!zurueckgelassen) Sage("notfall.geht_weg", g, wer[0].Nummer, opfer.Nummer);
         }
     }
     private (Berggruppe G, List<Notwahl> M)? _notOffen;

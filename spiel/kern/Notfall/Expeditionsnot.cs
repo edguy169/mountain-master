@@ -15,8 +15,7 @@ namespace MountainMaster.Kern.Notfall
     {
         private readonly Func<Expedition?> _x; private readonly Func<Expeditionskarte?> _karte;
         public Lagerhelfer(Func<Expedition?> expedition, Func<Expeditionskarte?> karte) { _x = expedition; _karte = karte; }
-        /// <summary>Steht im Basislager oder in einem Lager eine Station, oder hat dort jemand ein Handgerät? Setzt, wer die Expedition ausrüstet (S4e).</summary>
-        public bool HatFunk { get; set; }
+        public bool HatFunk => _x()?.Funk ?? false;
         public Mitglied? Finde(int nummer) => _x()?.Leute.FirstOrDefault(l => l.Nummer == nummer)?.M;
 
         /// <summary>ANNAHME: Wer müde (unter 45), krank oder mittel verletzt ist, wird nicht gefragt. Sie gehen im Hellen los und höchstens zehn Stunden am Tag.</summary>
@@ -41,6 +40,8 @@ namespace MountainMaster.Kern
         /// <summary>Wer in einem Lager liegt und nicht mehr gehen kann, und wann der Hubschrauber frühestens kommt.</summary>
         private readonly Dictionary<int, DateOnly> _lagernot = new();
         public IReadOnlyDictionary<int, DateOnly> Lagernot => _lagernot;
+        /// <summary>So viele Stunden haben sie ihn schon Richtung nächstes Lager getragen.</summary>
+        private readonly Dictionary<int, double> _getragen = new();
 
         /// <summary>
         /// Ein Tag der Expedition mit allem, was zum Notfall gehört: wer aus den Lagern half, hat heute keine andere Arbeit, wer geholt wurde, ist nicht mehr da, und wer in einem Lager nicht mehr gehen kann, wird hinuntergetragen oder geholt (P72, P178).
@@ -58,7 +59,7 @@ namespace MountainMaster.Kern
             foreach (int nr in geholt) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is { M.Lebt: true } l) l.Heim = true;
             // Wer liegt und im Basislager ankam, wird von dort geholt, wo ein Hubschrauber hinkommt (P151, Beispiel Everest 1980)
             var d = Rettungsdienst; foreach (var l in x.Leute) if (vorher.Contains(l.Nummer) && l.Heim && l.M.Lebt && !geholt.Contains(l.Nummer) && l.M.Koerper.Gehen.Kann != Kann.Selbst && d.Hubschrauber && x.Lager[0].Hoehe <= d.HubschrauberBisM) Einsaetze.Add(new(x.Heute, d.Region, d.Stufe, 1, d.Kosten(1), new[] { l.Nummer }, true, 0));
-            foreach (int nr in _lagernot.Keys.ToArray()) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is not { Da: true, Wo: > 0 } l || l.M.Koerper.Gehen.Kann == Kann.Selbst) _lagernot.Remove(nr);
+            foreach (int nr in _lagernot.Keys.ToArray()) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is not { Da: true, Wo: > 0 } l || l.M.Koerper.Gehen.Kann == Kann.Selbst) _lagernot.Remove(nr); foreach (int nr in _getragen.Keys.ToArray()) if (x.Leute.FirstOrDefault(l => l.Nummer == nr) is not { Da: true, Wo: > 0 }) _getragen.Remove(nr);
         }
 
         /// <summary>Wie viele es braucht, jemanden von diesem Lager ins nächste darunter zu bringen, und wie lange es dauert.</summary>
@@ -81,17 +82,18 @@ namespace MountainMaster.Kern
                 var b = x.Berg.Etappe(l.Wo - 1, x.Heute, false); var wetter = x.Berg.Wetter(x.Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }; double haelt = Koerperregeln.HaeltNochTage(l.M.Koerper, hoehe, Kaelteort.Zelt, x.Lager[l.Wo].Rationen / Math.Max(1, x.Da.Count(o => o.Wo == l.Wo))), tage = t is { } tr ? tr.Stunden / Notfallregeln.StundenAmTag : 99; var aussicht = Entscheidung.Aussicht(haelt, tage);
                 bool Traut(Expeditionsteilnehmer o) { var p = x.Jetzt(o); return Entscheidung.Gefahr(p, new Moeglichkeit(Was.Umkehren) { ZumZiel = false, Chance = b.Chance, Wetter = wetter, Rueckweg = 2 }) <= Entscheidung.GrenzeRettung(p, o.M.Naehe(l.Nummer), o.M.Ziel, aussicht == HilfeAussicht.Keine ? HilfeAussicht.Gering : aussicht); }
                 var hier = x.Da.Where(o => o != l && o.Wo == l.Wo && !vergeben.Contains(o.Nummer) && !imWeg.Contains(o.Nummer) && o.M.Koerper.Energie >= Notfallregeln.HelferEnergieAb && o.M.Koerper.Gehen.Kann == Kann.Selbst && !(o.M.Spieler)).Where(Traut).OrderByDescending(o => o.M.Naehe(l.Nummer)).ThenByDescending(o => o.M.Koerper.Energie).ToList();
-                if (t is { } tra && hier.Count >= tra.Helfer && x.Berg.Wetter(x.Heute) != Phase.Sturm) { var mitgehen = hier.Take(tra.Helfer).ToArray(); Setze(l, Tagwerk.Hinunter, l.Wo - 1, gruppe); foreach (var o in mitgehen) Setze(o, Tagwerk.Hinunter, l.Wo - 1, gruppe); x.Ereignisse.Add(Bergereignis.Neu("berg.wird_getragen", x.Heute, 8, x.Lager[l.Wo].Feld, new[] { l.Nummer })); continue; }
+                if (t is { } tra && hier.Count >= tra.Helfer && x.Berg.Wetter(x.Heute) != Phase.Sturm) {
+                    // Dauert es länger als einen Tag, sind sie so lange damit beschäftigt und kommen erst am letzten an. ANNAHME: Dazwischen zählen sie noch zum oberen Lager
+                    var mitgehen = hier.Take(tra.Helfer).ToArray(); double schon = _getragen.GetValueOrDefault(l.Nummer) + Notfallregeln.StundenAmTag; bool da = schon >= tra.Stunden - 1e-9; if (da) _getragen.Remove(l.Nummer); else _getragen[l.Nummer] = schon;
+                    Setze(l, da ? Tagwerk.Hinunter : Tagwerk.Ruhen, da ? l.Wo - 1 : l.Wo, da ? gruppe : 0); foreach (var o in mitgehen) Setze(o, da ? Tagwerk.Hinunter : Tagwerk.Ruhen, da ? l.Wo - 1 : l.Wo, da ? gruppe : 0); if (schon > Notfallregeln.StundenAmTag + 1e-9) continue; x.Ereignisse.Add(Bergereignis.Neu("berg.wird_getragen", x.Heute, 8, x.Lager[l.Wo].Feld, new[] { l.Nummer })); continue; }
                 // Es sind zu wenige: Aus dem Lager darunter kommen welche herauf, und Hilfe wird gerufen
                 Setze(l, Tagwerk.Ruhen, l.Wo, 0); foreach (var o in hier) Setze(o, Tagwerk.Ruhen, o.Wo, 0); int fehlt = (t?.Helfer ?? 0) - hier.Count; if (t is not null && fehlt > 0 && x.Berg.Wetter(x.Heute) != Phase.Sturm && aussicht != HilfeAussicht.Keine)
                 { var unten = x.Da.Where(o => o.Wo == l.Wo - 1 && !vergeben.Contains(o.Nummer) && !imWeg.Contains(o.Nummer) && Lagerhelfer.Taugt(o) && !o.M.Spieler).Where(Traut).OrderByDescending(o => o.M.Koerper.Energie).Take(fehlt).ToArray(); if (unten.Length >= 2) { gruppe++; foreach (var o in unten) Setze(o, Tagwerk.ZumLager, l.Wo, gruppe); } }
-                if (!_lagernot.ContainsKey(l.Nummer) && d.Hubschrauber) { double melden = Leiterregeln.Krise.MeldungTage(ExpeditionHatFunk, x.Gehtage) + (d.Stufe == Rettungsstufe.Selten ? Wuerfel.Uniform(Notfallregeln.SeltenTage.Von, Notfallregeln.SeltenTage.Bis) : 0); _lagernot[l.Nummer] = x.Heute.AddDays((int)Math.Ceiling(melden)); x.Ereignisse.Add(Bergereignis.Neu("berg.hilfe_gerufen", x.Heute, 9, x.Lager[l.Wo].Feld, new[] { x.Leiter })); }
+                if (!_lagernot.ContainsKey(l.Nummer) && d.Hubschrauber) { double melden = Leiterregeln.Krise.MeldungTage(x.Funk, x.Gehtage) + (d.Stufe == Rettungsstufe.Selten ? Wuerfel.Uniform(Notfallregeln.SeltenTage.Von, Notfallregeln.SeltenTage.Bis) : 0); _lagernot[l.Nummer] = x.Heute.AddDays((int)Math.Ceiling(melden)); x.Ereignisse.Add(Bergereignis.Neu("berg.hilfe_gerufen", x.Heute, 9, x.Lager[l.Wo].Feld, new[] { x.Leiter })); }
             }
         }
-        /// <summary>Hat die Expedition eine Funkstation im Basislager (P13, P176)? Setzt, wer sie ausrüstet (S4e).</summary>
-        public bool ExpeditionHatFunk { get; set; }
 
-        private JsonNode SpeichereLagernot() => new JsonArray(_lagernot.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.DayNumber)).ToArray());
-        private void LadeLagernot(JsonArray? a) { if (a is not null) foreach (var x in a) _lagernot[x![0]!.GetValue<int>()] = DateOnly.FromDayNumber(x[1]!.GetValue<int>()); }
+        private JsonNode SpeichereLagernot() => new JsonArray(new JsonArray(_lagernot.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value.DayNumber)).ToArray()), new JsonArray(_getragen.OrderBy(p => p.Key).Select(p => (JsonNode?)new JsonArray(p.Key, p.Value)).ToArray()));
+        private void LadeLagernot(JsonArray? a) { if (a is not { Count: 2 }) return; foreach (var x in a[0]!.AsArray()) _lagernot[x![0]!.GetValue<int>()] = DateOnly.FromDayNumber(x[1]!.GetValue<int>()); foreach (var x in a[1]!.AsArray()) _getragen[x![0]!.GetValue<int>()] = x[1]!.GetValue<double>(); }
     }
 }

@@ -55,6 +55,9 @@ public sealed class Notfallregeln
     public double RufweiteM { get; }
     /// <summary>ANNAHME: Mit weniger Energie hilft keiner mehr beim Tragen (P72 sagt nur "genug").</summary>
     public double HelferEnergieAb { get; }
+    /// <summary>Er hat mich gerettet, er hat mich zurückgelassen: Vertrauen und Sympathie (P130).</summary>
+    public (double Vertrauen, double Sympathie) HatGerettet { get; }
+    public (double Vertrauen, double Sympathie) HatZurueckgelassen { get; }
     public double SuchrundeStunden { get; }
     public int RundenAmTag { get; }
     /// <summary>ANNAHME: Höher oben bleibt ein Toter liegen.</summary>
@@ -66,6 +69,7 @@ public sealed class Notfallregeln
         var d = daten("notfall"); var t = d.GetProperty("tragen"); _gehen = Z(t, "gehen_zeit_mal"); _flach = Z(t, "flach_zeit_mal"); _schnee = Z(t, "schnee_m_je_stunde"); _steil = Z(t, "steil_m_je_stunde"); _ueber7000 = Z(t, "ueber_7000_zeit_mal"); _ueber8000 = Z(t, "ueber_8000_m_je_stunde"); StundenAmTag = Z(t, "stunden_am_tag");
         var r = d.GetProperty("rettung"); BergrettungStunden = Spanne(r, "bergrettung_stunden"); SeltenTage = Spanne(r, "selten_tage"); TruppLeute = (int)Z(r, "trupp_leute"); TruppPunkte = Jahreswerte.Ganze(r.GetProperty("trupp_punkte")); LeiterPunkte = Jahreswerte.Ganze(r.GetProperty("leiter_punkte")); _seilAb = (int)Z(r, "bergrettung_am_seil_ab"); _einsatz = Z(r, "einsatz_m"); _flugJahre = Jahreswerte.Ganze(r.GetProperty("jahre")); _flug = Jahreswerte.Zahlen(r.GetProperty("flug_m"));
         var a = d.GetProperty("annahmen"); SchnellStunden = Spanne(a, "schnell_stunden"); LandenBisGrad = Z(a, "landen_bis_grad"); SchneehangAbGrad = Z(a, "schneehang_ab_grad"); RufweiteM = Z(a, "rufweite_m"); HelferEnergieAb = Z(a, "helfer_energie_ab"); SuchrundeStunden = Z(a, "suchrunde_stunden"); RundenAmTag = (int)Z(a, "runden_am_tag"); ToterHoechstensM = Z(a, "toter_hoechstens_m");
+        var b = d.GetProperty("beziehung"); HatGerettet = Spanne(b, "gerettet"); HatZurueckgelassen = Spanne(b, "zurueckgelassen");
         var g = d.GetProperty("gegenden"); static Dictionary<string, string> W(JsonElement x) => x.EnumerateObject().ToDictionary(p => p.Name, p => p.Value.GetString()!, StringComparer.Ordinal);
         _nachNummer = W(g.GetProperty("nach_nummer")).ToDictionary(p => int.Parse(p.Key, System.Globalization.CultureInfo.InvariantCulture), p => p.Value); _nachLand = W(g.GetProperty("nach_land")); _angenommen = W(g.GetProperty("angenommen"));
         foreach (var m in daten("massivliste").EnumerateArray()) if (m.TryGetProperty("land", out var l) && l.ValueKind == JsonValueKind.String) _land[m.GetProperty("nr").GetInt32()] = l.GetString()!.Split(';')[0].Trim();
