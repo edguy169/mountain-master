@@ -166,7 +166,7 @@ public sealed class Vorausschau
     {
         var k = l.Koerper; var h = new HashCode(); h.Add(l.Nummer); h.Add(k.Energie >= 70 ? 4 : k.Energie >= 45 ? 3 : k.Energie >= 25 ? 2 : k.Energie >= 10 ? 1 : 0); h.Add(k.Verfassung >= 40 ? 2 : k.Verfassung >= 10 ? 1 : 0); h.Add(l.Geher.LastKg); h.Add(l.Geher.Ausstattung.Stempel);
         foreach (var x in k.Leiden) { h.Add(x.Art); h.Add(x.Stufe); }
-        h.Add(k.Wie(Zustandsart.Unterkuehlung)); h.Add(k.Wie(Zustandsart.Hoehenkrankheit)); h.Add(k.TaubeHaende); h.Add(k.TaubeFuesse); h.Add(k.Flasche); h.Add(k.Tot);
+        h.Add(k.Wie(Zustandsart.Unterkuehlung)); h.Add(k.Wie(Zustandsart.Hoehenkrankheit)); h.Add(k.TaubeHaende); h.Add(k.TaubeFuesse); h.Add(k.Flasche); h.Add(k.Tot); h.Add(k.Schmerztabletten); h.Add(k.Aufputschmittel);
         return h.ToHashCode();
     }
 

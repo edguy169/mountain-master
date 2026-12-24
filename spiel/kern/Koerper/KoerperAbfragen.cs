@@ -47,6 +47,8 @@ public sealed partial class Koerper
     public double MerktNachtsGefahrMal => Merkmale.MerktGefahr;
     /// <summary>Chance, dass er nachts rechtzeitig aufwacht, wenn ein Hang abgeht oder das Zelt nachgibt: 50 %, mit leichtem Schlaf 60 %, mit tiefem 39 %.</summary>
     public double WachtRechtzeitigAuf => Math.Min(1, Regeln.RechtzeitigWach * MerktNachtsGefahrMal);
+    /// <summary>So schwer verletzt, dass es wehtut, und er muss noch selbst gehen (P121).</summary>
+    public bool BrauchtSchmerztablette(Stufe ab) { if (Gehen.Kann != Kann.Selbst) return false; foreach (var l in _leiden) if (l.Stufe >= ab && Koerperregeln.IstVerletzung(l.Art)) return true; return false; }
     /// <summary>Hände oder Füße taub. Dann fällt nach einem Fehlversuch öfter etwas herunter.</summary>
     public bool TaubeHaende => FrostHaende >= Regeln.TaubAb;
     public bool TaubeFuesse => FrostFuesse >= Regeln.TaubAb;

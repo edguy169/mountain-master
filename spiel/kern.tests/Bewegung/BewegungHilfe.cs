@@ -40,7 +40,7 @@ internal static class BewegungHilfe
     /// <summary>Alles wieder da und heil. Stürze machen das Seil schlecht, und manchmal fällt etwas herunter, das soll beim Zählen nicht stören.</summary>
     public static void Heile(IEnumerable<Geher> leute, Weltjahr jahr)
     {
-        foreach (var l in leute) { l.Koerper.HandschuhWeg = false; foreach (string t in Alles) if (l.Ausstattung[t] is not { Zustand: Geraetezustand.Gut } && jahr.Neuestes(t) is { } m) l.Ausstattung[t] = new Geraet(m) { Gekauft = jahr.Jahr }; }
+        foreach (var l in leute) { l.Koerper.HandschuhWeg = l.Koerper.BrilleWeg = false; foreach (string t in Alles) if (l.Ausstattung[t] is not { Zustand: Geraetezustand.Gut } && jahr.Neuestes(t) is { } m) l.Ausstattung[t] = new Geraet(m) { Gekauft = jahr.Jahr }; }
     }
 
     /// <summary>Eine erfundene Stelle an einem echten Feld.</summary>

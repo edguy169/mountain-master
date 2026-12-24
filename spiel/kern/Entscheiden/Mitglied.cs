@@ -23,6 +23,10 @@ public sealed class Mitglied
     public double FlascheAbM { get; set; } = 7000;
     /// <summary>Sein Atemgerät ist kaputt und nicht zu flicken (P170). Dann hilft auch eine volle Flasche nicht.</summary>
     public bool GeraetKaputt { get; internal set; }
+    /// <summary>An diesem Tag nahm er zuletzt eine Schmerztablette, und an diesem blendete ihn zuletzt der Schnee.</summary>
+    internal int SchmerzTag, GeblendetAm;
+    /// <summary>Wer ihm Last abgenommen hat und wie viel (P130).</summary>
+    internal (int Wer, double Kg)? Abgegeben;
     /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
     public bool HatLuft => !GeraetKaputt && Koerper.Sauerstoff.Summe > 0;
     /// <summary>Tagesrationen, die er noch hat.</summary>

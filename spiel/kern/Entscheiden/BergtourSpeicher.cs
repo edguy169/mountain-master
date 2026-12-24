@@ -24,7 +24,7 @@ public sealed partial class Bergtour
         if (l.Geher.Ausstattung.Verloren.Count > 0) o["verloren"] = Feld(l.Geher.Ausstattung.Verloren.OrderBy(x => x, StringComparer.Ordinal));
         if (l.Geher.Geuebt.Count > 0) o["geuebt"] = new JsonObject(l.Geher.Geuebt.OrderBy(x => x.Key, StringComparer.Ordinal).Select(x => KeyValuePair.Create(x.Key, (JsonNode?)new JsonArray(x.Value.Tage, x.Value.Geklettert, x.Value.VonAnderen))));
         if (l.Gemuet.Speichern() is { Count: > 0 } g) o["gemuet"] = g;
-        if (l.Spieler) o["spieler"] = true; if (l.Flaschenplan != 0) { o["flasche"] = (int)l.Flaschenplan; o["flasche_ab"] = l.FlascheAbM; } if (l.Familie != 1) o["familie"] = l.Familie; if (l.NachScheitern) o["gescheitert"] = true; if (l.Karte is null) o["weiss_alles"] = true; if (l.Geher.KenntWeg) o["kennt_weg"] = true; if (l.Geher.Eingeuebt != 0) o["eingeuebt"] = l.Geher.Eingeuebt; if (l.Geher.Zuletzt is { } z) o["seil"] = (int)z; if (l.GeraetKaputt) o["geraet_kaputt"] = true;
+        if (l.Spieler) o["spieler"] = true; if (l.Flaschenplan != 0) { o["flasche"] = (int)l.Flaschenplan; o["flasche_ab"] = l.FlascheAbM; } if (l.Familie != 1) o["familie"] = l.Familie; if (l.NachScheitern) o["gescheitert"] = true; if (l.Karte is null) o["weiss_alles"] = true; if (l.Geher.KenntWeg) o["kennt_weg"] = true; if (l.Geher.Eingeuebt != 0) o["eingeuebt"] = l.Geher.Eingeuebt; if (l.Geher.Zuletzt is { } z) o["seil"] = (int)z; if (l.GeraetKaputt) o["geraet_kaputt"] = true; if (l.SchmerzTag != 0) o["schmerz_am"] = l.SchmerzTag; if (l.GeblendetAm != 0) o["geblendet_am"] = l.GeblendetAm; if (l.Abgegeben is { } ag) o["abgegeben"] = new JsonArray(ag.Wer, ag.Kg);
         return o;
     }
 
@@ -36,7 +36,7 @@ public sealed partial class Bergtour
         return new Mitglied(g, Wesenszuege.Von(g.Wer, alle))
         {
             Blick = Welt.Blick.Von(g.Wer, alle), Karte = o["weiss_alles"] is null ? _welt.Karte(nr) : null, Gemuet = o["gemuet"] is JsonObject ge ? Entscheiden.Gemuet.Laden(ge) : new Gemuet(), Ziel = (Zielgewicht)o["ziel"]!.GetValue<int>(), Rationen = o["essen"]!.GetValue<double>(),
-            Spieler = o["spieler"] is not null, Flaschenplan = (Flaschenplan)(o["flasche"]?.GetValue<int>() ?? 0), FlascheAbM = o["flasche_ab"]?.GetValue<double>() ?? 7000, Familie = o["familie"]?.GetValue<double>() ?? 1, NachScheitern = o["gescheitert"] is not null, GeraetKaputt = o["geraet_kaputt"] is not null,
+            Spieler = o["spieler"] is not null, Flaschenplan = (Flaschenplan)(o["flasche"]?.GetValue<int>() ?? 0), FlascheAbM = o["flasche_ab"]?.GetValue<double>() ?? 7000, Familie = o["familie"]?.GetValue<double>() ?? 1, NachScheitern = o["gescheitert"] is not null, GeraetKaputt = o["geraet_kaputt"] is not null, SchmerzTag = o["schmerz_am"]?.GetValue<int>() ?? 0, GeblendetAm = o["geblendet_am"]?.GetValue<int>() ?? 0, Abgegeben = o["abgegeben"] is JsonArray ag ? (ag[0]!.GetValue<int>(), ag[1]!.GetValue<double>()) : null,
         };
     }
 

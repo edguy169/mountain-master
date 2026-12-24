@@ -80,6 +80,17 @@ public sealed partial class Expedition
             if (Koerperregeln.HatOedem(k) && k.OedemAufgehalten < 24 && K.Versorge(Behandlung.Hoehenmedizin, a.M.Koerper, k, Jahr, Lager[0].Medizin, a.ArztVonBeruf) is { Geht: true } o) Lager[0].Medizin -= o.Medizin;
         }
     }
+    /// <summary>Wer verletzt ist und trotzdem gehen muss, nimmt morgens eine Schmerztablette (P121, Nachtrag S4.4c). Der Spieler wählt selbst.</summary>
+    private void NimmtSchmerztablette(Expeditionsteilnehmer x, int von, double uhr)
+    {
+        var k = x.M.Koerper; if (x.M.Spieler || Lager[0].Medizin < 1 || k.Schmerztabletten > 0 || !k.EntscheidetMit || !k.BrauchtSchmerztablette(L.E.R.Tabletten.SchmerzAb)) return; NimmTablette(x, Tablette.Schmerz, von, uhr);
+    }
+    /// <summary>Eine Tablette aus der Medizin der Expedition. Falsch, wenn keine mehr da ist.</summary>
+    internal bool NimmTablette(Expeditionsteilnehmer x, Tablette was, int wo, double uhr)
+    {
+        var k = x.M.Koerper; if (Lager[0].Medizin < 1 || !x.M.Lebt) return false; Lager[0].Medizin--; if (was == Tablette.Schmerz) K.NimmSchmerztablette(k, Meldungen); else K.NimmAufputschmittel(k, Meldungen);
+        Melde((was == Tablette.Schmerz ? k.Schmerztabletten : k.Aufputschmittel) > 1 ? "berg.tabletten_zu_viel" : "berg.tabletten", uhr, wo, new[] { x.Nummer }); return true;
+    }
     /// <summary>Wer gepflegt wird, vergisst das nicht. Zählt je Krankheit einmal.</summary>
     private void Hilft(Expeditionsteilnehmer wer, Expeditionsteilnehmer wem) { if (wem.Gepflegt == wer.Nummer) return; wem.Gepflegt = wer.Nummer; Folge(wer.Nummer, wem.Nummer, Folgeart.Geholfen); if (wem.M.Lebt) Melde("berg.dank", 19, wem.Wo, new[] { wem.Nummer }); }
     /// <summary>Was der Arzt selbst raten würde: Ab Übelkeit und Schwindel oder schwer krank gehört man hinunter (P175).</summary>

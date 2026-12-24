@@ -105,7 +105,7 @@ public sealed partial class Bergtour
         Berggruppe? g = null; foreach (var x in Gruppen) if (x.Stand == Gruppenstand.Unterwegs && (g is null || x.Jetzt < g.Jetzt)) g = x;
         if (g is null) return false;
         var tag = g.Jetzt.Date; Mach(g);
-        if (Fertig && Rettung is not null) KlaereTote();
+        if (Fertig) GibtLastZurueck(Gruppen.SelectMany(x => x.Leute).ToArray(), true); if (Fertig && Rettung is not null) KlaereTote();
         if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); }
         if (Speichert is not null && Frage is null && Notfrage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();
         return Frage is null && Notfrage is null && !Fertig;
@@ -125,6 +125,7 @@ public sealed partial class Bergtour
         if (leute.All(l => l.Koerper.Gehen.Kann != Kann.Selbst)) { Hilfe(g, leute[0]); return; }
         // Schreck und Schock: Erst sammeln, dann geht es weiter
         if (leute.Any(l => l.Gemuet.MussStehen(g.Jetzt))) { Ruhe(g, Math.Clamp((leute.Max(l => l.Gemuet.SteigtNichtBis ?? g.Jetzt) - g.Jetzt).TotalHours, .1, 2), false); return; }
+        Kleinigkeiten(g, leute);
         bool neu = false; foreach (var l in leute) neu |= V.SiehtSichUm(l, g.Weg, g.Stelle, g.Stelle + 12, g.Jetzt);
         if (neu || g.KartenNeu) { V.Vergiss(); g.KartenNeu = false; }
         if (g.Verirrt && !g.VerirrtGemerkt && _w.Random() < _welt.Regeln.Erkennt(leute.Max(l => l.Koerper.Koennen(Faehigkeit.Orientierung))))
