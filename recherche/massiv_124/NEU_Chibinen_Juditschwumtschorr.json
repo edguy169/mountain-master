@@ -1,0 +1,363 @@
+{
+ "ziel": "NEU|Chibinen|Juditschwumtschorr",
+ "name": "Juditschwumtschorr",
+ "hoehe": 1200,
+ "lat": 67.725,
+ "lon": 33.474,
+ "gestein": [
+  {
+   "was": "Ganzes Massiv",
+   "gestein": "Alkaligestein mit Nephelin (Nephelinsyenit)",
+   "fest": "normal",
+   "quelle": "https://museum.msu.ru/images/pdf/exp/hibin.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Juditschwumtschorr",
+   "lat": 67.725,
+   "lon": 33.474,
+   "z": 1200,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.com/wiki/Yudychvumchorr"
+  },
+  {
+   "art": "scharte",
+   "name": "Westlicher Petrelius-Sattel",
+   "lat": 67.73023,
+   "lon": 33.50665,
+   "z": 849,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "http://www.skitalets.ru/foot/2009/khibiny08_kompaniets/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_JUDITSCHWUMTSCHORR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über den westlichen Petrelius-Sattel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "н/к (ohne russische Kategorie)",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tal des Petrelius-Flusses",
+     "lat": 67.735,
+     "lon": 33.53,
+     "z": 680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Petrelius-Sattel",
+     "lat": 67.73023,
+     "lon": 33.50665,
+     "z": 849,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufschwung zur Hochfläche",
+     "lat": 67.728,
+     "lon": 33.485,
+     "z": 927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Juditschwumtschorr",
+     "lat": 67.725,
+     "lon": 33.474,
+     "z": 1200,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal und Sattelanstieg auf dem Pfad",
+     "von_z": 680,
+     "bis_z": 849,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tourism.ru/docs/report/foot/7/6/550/index.html"
+    },
+    {
+     "name": "Steiles Blockgelände neben den Abbrüchen",
+     "von_z": 849,
+     "bis_z": 1100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://crazy-led.livejournal.com/103483.html"
+    },
+    {
+     "name": "Flache Hochfläche zum höchsten Punkt",
+     "von_z": 1100,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/208651"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.tourism.ru/docs/report/foot/7/6/550/index.html",
+    "https://risk.ru/blog/208651",
+    "https://crazy-led.livejournal.com/103483.html"
+   ],
+   "offen": "Kurzer üblicher Aufstieg. Bei Nebel ist der Abstieg von der Hochfläche schwer zu finden. Sattellage aus einem Wanderbericht, übrige Punkte geschätzt.",
+   "gesucht": [
+    "Юдычвумчорр восхождение маршрут гора Хибины 1200 м подъём на вершину тропа описание",
+    "как подняться на Юдычвумчорр с перевала поход отчёт плато гурий высшая точка Хибин маршрут от реки Малая Белая"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_JUDITSCHWUMTSCHORR_ABSTIEG",
+   "name": "Abstieg zum westlichen Petrelius-Sattel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "н/к (ohne russische Kategorie)",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tal des Petrelius-Flusses",
+     "lat": 67.735,
+     "lon": 33.53,
+     "z": 680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Petrelius-Sattel",
+     "lat": 67.73023,
+     "lon": 33.50665,
+     "z": 849,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aufschwung zur Hochfläche",
+     "lat": 67.728,
+     "lon": 33.485,
+     "z": 927,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Juditschwumtschorr",
+     "lat": 67.725,
+     "lon": 33.474,
+     "z": 1200,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Tal und Sattelanstieg auf dem Pfad",
+     "von_z": 680,
+     "bis_z": 849,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.tourism.ru/docs/report/foot/7/6/550/index.html"
+    },
+    {
+     "name": "Steiles Blockgelände neben den Abbrüchen",
+     "von_z": 849,
+     "bis_z": 1100,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://crazy-led.livejournal.com/103483.html"
+    },
+    {
+     "name": "Flache Hochfläche zum höchsten Punkt",
+     "von_z": 1100,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://risk.ru/blog/208651"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://crazy-led.livejournal.com/103483.html",
+    "http://www.tourism.ru/docs/report/foot/7/6/550/index.html"
+   ],
+   "offen": "Zurück auf dem Aufstiegsweg. Im Aufstiegssinn eingetragen.",
+   "gesucht": [
+    "как подняться на Юдычвумчорр с перевала поход отчёт плато гурий высшая точка Хибин маршрут от реки Малая Белая"
+   ],
+   "vor_1963": null,
+   "gleich_wie": "MM_NEU_JUDITSCHWUMTSCHORR_LEICHTESTER_WEG"
+  },
+  {
+   "id": "MM_NEU_JUDITSCHWUMTSCHORR_WESTSCHULTER",
+   "name": "Über die Westschulter vom Fersman-Bach",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "н/к (ohne russische Kategorie)",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fersman-Bach",
+     "lat": 67.745,
+     "lon": 33.36,
+     "z": 748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Ausläufer",
+     "lat": 67.745,
+     "lon": 33.4,
+     "z": 945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe auf der Hochfläche",
+     "lat": 67.74,
+     "lon": 33.44,
+     "z": 1134,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Juditschwumtschorr",
+     "lat": 67.725,
+     "lon": 33.474,
+     "z": 1200,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gras und kleine Steine auf den Ausläufer",
+     "von_z": 748,
+     "bis_z": 945,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.skitalets.ru/foot/2009/khibiny08_kompaniets/"
+    },
+    {
+     "name": "Ausläufer zur Hochfläche",
+     "von_z": 945,
+     "bis_z": 1134,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://www.skitalets.ru/foot/2009/khibiny08_kompaniets/"
+    },
+    {
+     "name": "Lange flache Hochfläche zum höchsten Punkt",
+     "von_z": 1134,
+     "bis_z": 1200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://bolshayastrana.com/kolskij-poluostrov/yudychvumchorr-vysochajshaya-vershina-hibin-248781"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://www.skitalets.ru/foot/2009/khibiny08_kompaniets/",
+    "https://bolshayastrana.com/kolskij-poluostrov/yudychvumchorr-vysochajshaya-vershina-hibin-248781"
+   ],
+   "offen": "Die Hänge sind fast überall steil, nur dieser Ausläufer ist flacher. Lage und Höhen geschätzt. Auf der Hochfläche geht es zwischendurch runter.",
+   "gesucht": [
+    "как подняться на Юдычвумчорр с перевала поход отчёт плато гурий высшая точка Хибин маршрут от реки Малая Белая"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_fehlend": "Keine Kletterroute an diesem Berg mit belegtem Verlauf gefunden. Die Klettermeldungen aus den Chibinen betreffen Nachbargipfel. Die Lage in der Zielliste (67,71861 / 33,43389) liegt rund 2 km neben dem höchsten Punkt, hier steht der Gipfel aus dem Höhenraster."
+}
