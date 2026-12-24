@@ -933,7 +933,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 290.1 Mount Cameroon (1 Ziele, 2 Einträge)
 
-- [ ] Mount Cameroon (4040 m), 2, `recherche/massiv_236/OBJ_AFRICA_CENTRAL_AFRICA_MOUNT_CAMEROON.json`
+- [x] Mount Cameroon (4040 m), 2, `recherche/massiv_236/OBJ_AFRICA_CENTRAL_AFRICA_MOUNT_CAMEROON.json`
 
 ### Stück 299.1 Hoggar / Ahaggar (1 Ziele, 1 Einträge)
 
