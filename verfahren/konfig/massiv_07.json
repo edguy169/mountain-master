@@ -1,0 +1,686 @@
+{
+ "nr": 7,
+ "name": "Matterhorn und Walliser Alpen",
+ "ordner": "massiv_07_matterhorn",
+ "stueck": "3.4",
+ "recherche_nr": 7,
+ "massivliste_nr": 7,
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "g2",
+ "hoehen_name": "swissALTI3D (swisstopo, 2 m), DTM 2005/2008 der Region Aostatal (2 m), DTM ICE 2009-2011 der Region Piemont (5 m), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: © swisstopo (swissALTI3D), Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta (CC BY 4.0), Regione Piemonte, DTM 5 ripresa aerea ICE 2009-2011 (CC BY 4.0), an der Grenze aneinander angeglichen",
+ "gletscher_name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)",
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 288,
+ "baumgrenze": 2300,
+ "schneegrenze": 3100,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [
+   {
+    "name": "Matterhorn",
+    "gestein": "Gneis",
+    "umkreis": [
+     45.97639,
+     7.65861,
+     2600
+    ],
+    "fest": 2,
+    "grund": "Ost- und Südwand brüchig (Recherche), Konzept P103 nennt das Matterhorn als Beispiel für brüchigen Fels"
+   },
+   {
+    "name": "Dom und Täschhorn",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.09391,
+     7.85886,
+     2200
+    ],
+    "fest": 2,
+    "grund": "Festigrat und Südgrat teils lose (Recherche)"
+   },
+   {
+    "name": "Lenzspitze",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.10464,
+     7.86844,
+     900
+    ],
+    "fest": 2,
+    "grund": "Gneis, oft sehr brüchig (Recherche)"
+   },
+   {
+    "name": "Grand Cornier",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.05222,
+     7.61167,
+     1100
+    ],
+    "fest": 2,
+    "grund": "Nordostwand schlechter Fels (SummitPost)"
+   },
+   {
+    "name": "Mont Collon",
+    "gestein": "Gneis",
+    "umkreis": [
+     45.97707,
+     7.50744,
+     1300
+    ],
+    "fest": 2,
+    "grund": "meist lockerer Fels (Bergwelten)"
+   },
+   {
+    "name": "Mont Blanc de Cheilon",
+    "gestein": "Schiefer",
+    "umkreis": [
+     45.99308,
+     7.41714,
+     1500
+    ],
+    "fest": 2,
+    "grund": "Schiefer, Nordwand bei wenig Schnee lose (UKC)"
+   },
+   {
+    "name": "Zinalrothorn",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.06472,
+     7.69,
+     1800
+    ],
+    "fest": 0,
+    "grund": "Gneis von sehr guter Qualität (zermatt.swiss)"
+   },
+   {
+    "name": "Ober Gabelhorn",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.03833,
+     7.66778,
+     1500
+    ],
+    "fest": 0,
+    "grund": "Arbengrat guter Fels (Recherche)"
+   },
+   {
+    "name": "Besso",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.07836,
+     7.65944,
+     1000
+    ],
+    "fest": 0,
+    "grund": "ausgezeichneter Fels (Recherche)"
+   }
+  ],
+  "hinweis": "Gneis nach der Übersicht der Walliser Alpen, Festigkeit je Berg aus der Recherche, Grenzen als Kreise geschätzt"
+ },
+ "gipfel": [
+  {
+   "name": "Dufourspitze (Monte Rosa)",
+   "lat": 45.93692,
+   "lon": 7.86676,
+   "z": 4634,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DUFOURSPITZE_MONTE_ROSA"
+  },
+  {
+   "name": "Nordend (Monte Rosa)",
+   "lat": 45.94199,
+   "lon": 7.86993,
+   "z": 4608,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NORDEND_MONTE_ROSA"
+  },
+  {
+   "name": "Zumsteinspitze (Monte Rosa)",
+   "lat": 45.93194,
+   "lon": 7.87139,
+   "z": 4563,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA"
+  },
+  {
+   "name": "Signalkuppe / Punta Gnifetti",
+   "lat": 45.92722,
+   "lon": 7.87694,
+   "z": 4554,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_SIGNALKUPPE_PUNTA_GNIFETTI"
+  },
+  {
+   "name": "Dom",
+   "lat": 46.09391,
+   "lon": 7.85886,
+   "z": 4546,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DOM"
+  },
+  {
+   "name": "Liskamm",
+   "lat": 45.9225,
+   "lon": 7.83556,
+   "z": 4532,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LISKAMM"
+  },
+  {
+   "name": "Weisshorn",
+   "lat": 46.10167,
+   "lon": 7.71611,
+   "z": 4505,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSHORN"
+  },
+  {
+   "name": "Täschhorn",
+   "lat": 46.08361,
+   "lon": 7.85722,
+   "z": 4491,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_TASCHHORN"
+  },
+  {
+   "name": "Liskamm Westgipfel",
+   "lat": 45.9265,
+   "lon": 7.82323,
+   "z": 4479,
+   "id": "NEU|Walliser Alpen|Liskamm Westgipfel"
+  },
+  {
+   "name": "Matterhorn",
+   "lat": 45.97639,
+   "lon": 7.65861,
+   "z": 4478,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MATTERHORN"
+  },
+  {
+   "name": "Parrotspitze",
+   "lat": 45.91972,
+   "lon": 7.87139,
+   "z": 4434,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE"
+  },
+  {
+   "name": "Dent Blanche",
+   "lat": 46.03417,
+   "lon": 7.61194,
+   "z": 4357,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_BLANCHE"
+  },
+  {
+   "name": "Ludwigshöhe",
+   "lat": 45.91667,
+   "lon": 7.86389,
+   "z": 4341,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE"
+  },
+  {
+   "name": "Nadelhorn",
+   "lat": 46.10875,
+   "lon": 7.86417,
+   "z": 4327,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_NADELHORN"
+  },
+  {
+   "name": "Schwarzhorn (Corno Nero)",
+   "lat": 45.9155,
+   "lon": 7.869,
+   "z": 4321,
+   "id": "NEU|Walliser Alpen|Schwarzhorn (Corno Nero)"
+  },
+  {
+   "name": "Lenzspitze",
+   "lat": 46.10464,
+   "lon": 7.86844,
+   "z": 4294,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LENZSPITZE"
+  },
+  {
+   "name": "Stecknadelhorn",
+   "lat": 46.11153,
+   "lon": 7.85967,
+   "z": 4240,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STECKNADELHORN"
+  },
+  {
+   "name": "Castor",
+   "lat": 45.92086,
+   "lon": 7.79333,
+   "z": 4225,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_CASTOR"
+  },
+  {
+   "name": "Zinalrothorn",
+   "lat": 46.06472,
+   "lon": 7.69,
+   "z": 4221,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZINALROTHORN"
+  },
+  {
+   "name": "Hohberghorn",
+   "lat": 46.11255,
+   "lon": 7.85385,
+   "z": 4218,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN"
+  },
+  {
+   "name": "Vincent Pyramid",
+   "lat": 45.9077,
+   "lon": 7.86209,
+   "z": 4215,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_VINCENT_PYRAMID"
+  },
+  {
+   "name": "Alphubel",
+   "lat": 46.06294,
+   "lon": 7.86391,
+   "z": 4206,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALPHUBEL"
+  },
+  {
+   "name": "Rimpfischhorn",
+   "lat": 46.02306,
+   "lon": 7.88389,
+   "z": 4199,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_RIMPFISCHHORN"
+  },
+  {
+   "name": "Strahlhorn",
+   "lat": 46.01322,
+   "lon": 7.90175,
+   "z": 4190,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_STRAHLHORN"
+  },
+  {
+   "name": "Dent d'Hérens",
+   "lat": 45.97006,
+   "lon": 7.60508,
+   "z": 4173,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DENT_D_HERENS"
+  },
+  {
+   "name": "Breithorn",
+   "lat": 45.94111,
+   "lon": 7.74722,
+   "z": 4160,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BREITHORN"
+  },
+  {
+   "name": "Breithorn Mittelgipfel",
+   "lat": 45.93877,
+   "lon": 7.75677,
+   "z": 4154,
+   "id": "NEU|Walliser Alpen|Breithorn Mittelgipfel"
+  },
+  {
+   "name": "Bishorn",
+   "lat": 46.11794,
+   "lon": 7.71506,
+   "z": 4151,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BISHORN"
+  },
+  {
+   "name": "Östliches Breithorn",
+   "lat": 45.939,
+   "lon": 7.764,
+   "z": 4138,
+   "id": "NEU|Walliser Alpen|Östliches Breithorn"
+  },
+  {
+   "name": "Breithorn, Gendarm",
+   "lat": 45.93583,
+   "lon": 7.77035,
+   "z": 4106,
+   "id": "NEU|Walliser Alpen|Breithorn, Gendarm"
+  },
+  {
+   "name": "Pollux",
+   "lat": 45.93333,
+   "lon": 7.78333,
+   "z": 4089,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_POLLUX"
+  },
+  {
+   "name": "Breithorn, Roccia Nera",
+   "lat": 45.9327,
+   "lon": 7.77513,
+   "z": 4075,
+   "id": "NEU|Walliser Alpen|Breithorn, Roccia Nera"
+  },
+  {
+   "name": "Ober Gabelhorn",
+   "lat": 46.03833,
+   "lon": 7.66778,
+   "z": 4063,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_OBER_GABELHORN"
+  },
+  {
+   "name": "Punta Giordani",
+   "lat": 45.90576,
+   "lon": 7.8678,
+   "z": 4046,
+   "id": "NEU|Walliser Alpen|Punta Giordani"
+  },
+  {
+   "name": "Dürrenhorn / Dirruhorn",
+   "lat": 46.11957,
+   "lon": 7.84827,
+   "z": 4035,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN"
+  },
+  {
+   "name": "Allalinhorn",
+   "lat": 46.04614,
+   "lon": 7.89481,
+   "z": 4027,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ALLALINHORN"
+  },
+  {
+   "name": "Grand Cornier",
+   "lat": 46.05222,
+   "lon": 7.61167,
+   "z": 3962,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_GRAND_CORNIER"
+  },
+  {
+   "name": "La Ruinette",
+   "lat": 45.97911,
+   "lon": 7.40036,
+   "z": 3875,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LA_RUINETTE"
+  },
+  {
+   "name": "Mont Blanc de Cheilon",
+   "lat": 45.99308,
+   "lon": 7.41714,
+   "z": 3870,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_BLANC_DE_CHEILON"
+  },
+  {
+   "name": "Pigne d'Arolla",
+   "lat": 45.99111,
+   "lon": 7.455,
+   "z": 3787,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PIGNE_D_AROLLA"
+  },
+  {
+   "name": "L'Évêque",
+   "lat": 45.96444,
+   "lon": 7.50278,
+   "z": 3738,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_L_EVEQUE"
+  },
+  {
+   "name": "Aiguille de la Tsa",
+   "lat": 46.02139,
+   "lon": 7.52222,
+   "z": 3668,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_AIGUILLE_DE_LA_TSA"
+  },
+  {
+   "name": "Besso",
+   "lat": 46.07836,
+   "lon": 7.65944,
+   "z": 3667,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_BESSO"
+  },
+  {
+   "name": "Mont Collon",
+   "lat": 45.97707,
+   "lon": 7.50744,
+   "z": 3637,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_MONT_COLLON"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "grenze_punkte": [
+  {
+   "name": "Fionnay, Dranse de Bagnes",
+   "lat": 46.031,
+   "lon": 7.308,
+   "art": "tal"
+  },
+  {
+   "name": "Lac de Mauvoisin",
+   "lat": 45.985,
+   "lon": 7.345,
+   "art": "tal"
+  },
+  {
+   "name": "Chanrion",
+   "lat": 45.937,
+   "lon": 7.362,
+   "art": "tal"
+  },
+  {
+   "name": "Fenêtre de Durand",
+   "lat": 45.919,
+   "lon": 7.353,
+   "art": "pass"
+  },
+  {
+   "name": "By",
+   "lat": 45.893,
+   "lon": 7.322,
+   "art": "tal"
+  },
+  {
+   "name": "Ollomont",
+   "lat": 45.85,
+   "lon": 7.311,
+   "art": "tal"
+  },
+  {
+   "name": "Col de Breuson",
+   "lat": 45.862,
+   "lon": 7.357,
+   "art": "pass"
+  },
+  {
+   "name": "Bionaz",
+   "lat": 45.876,
+   "lon": 7.425,
+   "art": "tal"
+  },
+  {
+   "name": "Lago di Place-Moulin",
+   "lat": 45.905,
+   "lon": 7.49,
+   "art": "tal"
+  },
+  {
+   "name": "Prarayer",
+   "lat": 45.918,
+   "lon": 7.525,
+   "art": "tal"
+  },
+  {
+   "name": "Colle di Valcournera",
+   "lat": 45.893,
+   "lon": 7.561,
+   "art": "pass"
+  },
+  {
+   "name": "Valtournenche",
+   "lat": 45.878,
+   "lon": 7.622,
+   "art": "tal"
+  },
+  {
+   "name": "Col di Nana",
+   "lat": 45.852,
+   "lon": 7.655,
+   "art": "pass"
+  },
+  {
+   "name": "Champoluc",
+   "lat": 45.832,
+   "lon": 7.727,
+   "art": "tal"
+  },
+  {
+   "name": "Passo della Bettaforca",
+   "lat": 45.871,
+   "lon": 7.772,
+   "art": "pass"
+  },
+  {
+   "name": "Stafal",
+   "lat": 45.857,
+   "lon": 7.813,
+   "art": "tal"
+  },
+  {
+   "name": "Colle d'Olen",
+   "lat": 45.872,
+   "lon": 7.868,
+   "art": "pass"
+  },
+  {
+   "name": "Alagna",
+   "lat": 45.855,
+   "lon": 7.937,
+   "art": "tal"
+  },
+  {
+   "name": "Colle del Turlo",
+   "lat": 45.894,
+   "lon": 7.96,
+   "art": "pass"
+  },
+  {
+   "name": "Macugnaga, Val Quarazza",
+   "lat": 45.96,
+   "lon": 7.985,
+   "art": "tal"
+  },
+  {
+   "name": "Pestarena",
+   "lat": 45.965,
+   "lon": 8.015,
+   "art": "tal"
+  },
+  {
+   "name": "Mondellipass",
+   "lat": 46.005,
+   "lon": 8.0,
+   "art": "pass"
+  },
+  {
+   "name": "Mattmark",
+   "lat": 46.045,
+   "lon": 7.963,
+   "art": "tal"
+  },
+  {
+   "name": "Saas-Almagell",
+   "lat": 46.094,
+   "lon": 7.955,
+   "art": "tal"
+  },
+  {
+   "name": "Saas-Balen",
+   "lat": 46.153,
+   "lon": 7.925,
+   "art": "tal"
+  },
+  {
+   "name": "Stalden",
+   "lat": 46.233,
+   "lon": 7.872,
+   "art": "tal"
+  },
+  {
+   "name": "St. Niklaus",
+   "lat": 46.176,
+   "lon": 7.803,
+   "art": "tal"
+  },
+  {
+   "name": "Augstbordpass",
+   "lat": 46.206,
+   "lon": 7.755,
+   "art": "pass"
+  },
+  {
+   "name": "Gruben im Turtmanntal",
+   "lat": 46.213,
+   "lon": 7.706,
+   "art": "tal"
+  },
+  {
+   "name": "Meidpass",
+   "lat": 46.196,
+   "lon": 7.668,
+   "art": "pass"
+  },
+  {
+   "name": "Ayer im Val d'Anniviers",
+   "lat": 46.18,
+   "lon": 7.606,
+   "art": "tal"
+  },
+  {
+   "name": "Grimentz",
+   "lat": 46.178,
+   "lon": 7.577,
+   "art": "tal"
+  },
+  {
+   "name": "Lac de Moiry",
+   "lat": 46.137,
+   "lon": 7.567,
+   "art": "tal"
+  },
+  {
+   "name": "Pas de Lona",
+   "lat": 46.153,
+   "lon": 7.52,
+   "art": "pass"
+  },
+  {
+   "name": "Evolène",
+   "lat": 46.115,
+   "lon": 7.497,
+   "art": "tal"
+  },
+  {
+   "name": "Col de la Meina",
+   "lat": 46.106,
+   "lon": 7.437,
+   "art": "pass"
+  },
+  {
+   "name": "Pralong im Val des Dix",
+   "lat": 46.11,
+   "lon": 7.392,
+   "art": "tal"
+  },
+  {
+   "name": "Col des Roux",
+   "lat": 46.08,
+   "lon": 7.374,
+   "art": "pass"
+  },
+  {
+   "name": "Col de Louvie",
+   "lat": 46.063,
+   "lon": 7.33,
+   "art": "pass"
+  }
+ ]
+}

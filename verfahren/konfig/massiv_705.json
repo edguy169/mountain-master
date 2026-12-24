@@ -1,0 +1,155 @@
+{
+ "nr": 705,
+ "name": "Weissmies",
+ "ordner": "massiv_07_weissmies",
+ "stueck": "3.5",
+ "recherche_nr": 7,
+ "massivliste_nr": 7,
+ "art": "Massiv",
+ "welle": 1,
+ "grenzen": null,
+ "epsg": 32632,
+ "res": 5,
+ "hoehen": "g2",
+ "hoehen_name": "swissALTI3D (swisstopo, 2 m), DTM 2005/2008 der Region Aostatal (2 m), DTM ICE 2009-2011 der Region Piemont (5 m), gerechnet auf 5 m",
+ "hoehen_hinweis": "Höhen: © swisstopo (swissALTI3D), Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta (CC BY 4.0), Regione Piemonte, DTM 5 ripresa aerea ICE 2009-2011 (CC BY 4.0), an der Grenze aneinander angeglichen",
+ "gletscher_name": "Randolph Glacier Inventory 6.2 (CC BY 4.0)",
+ "rgi": 11,
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "bild_res": 10,
+ "halbkugel": "N",
+ "hauptwind_grad": 286,
+ "baumgrenze": 2300,
+ "schneegrenze": 3100,
+ "kachel_km": 10,
+ "kachel_rand_km": 2.5,
+ "gestein": {
+  "standard": "Gneis",
+  "fest": 1,
+  "flaechen": [
+   {
+    "name": "Lagginhorn",
+    "gestein": "Gneis",
+    "umkreis": [
+     46.15722,
+     8.00306,
+     900
+    ],
+    "fest": 2,
+    "grund": "brüchige Gipfelfelsen (SAC)"
+   }
+  ],
+  "hinweis": "Gneis nach der Übersicht der Walliser Alpen, Festigkeit je Berg aus der Recherche, Grenzen als Kreise geschätzt"
+ },
+ "gipfel": [
+  {
+   "name": "Weissmies",
+   "lat": 46.12778,
+   "lon": 8.01194,
+   "z": 4013,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_WEISSMIES"
+  },
+  {
+   "name": "Lagginhorn",
+   "lat": 46.15722,
+   "lon": 8.00306,
+   "z": 4010,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LAGGINHORN"
+  },
+  {
+   "name": "Fletschhorn",
+   "lat": 46.16778,
+   "lon": 8.00306,
+   "z": 3985,
+   "id": "OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_FLETSCHHORN"
+  }
+ ],
+ "waende": [],
+ "markant": [],
+ "leichteste_frei": {},
+ "leichteste_frei_grund": {},
+ "grenze_punkte": [
+  {
+   "name": "Stalden",
+   "lat": 46.233,
+   "lon": 7.872,
+   "art": "tal"
+  },
+  {
+   "name": "Saas-Balen",
+   "lat": 46.153,
+   "lon": 7.925,
+   "art": "tal"
+  },
+  {
+   "name": "Saas-Almagell",
+   "lat": 46.094,
+   "lon": 7.955,
+   "art": "tal"
+  },
+  {
+   "name": "Mattmark",
+   "lat": 46.045,
+   "lon": 7.963,
+   "art": "tal"
+  },
+  {
+   "name": "Ofentalpass",
+   "lat": 46.036,
+   "lon": 8.006,
+   "art": "pass"
+  },
+  {
+   "name": "Antronapiana",
+   "lat": 46.06,
+   "lon": 8.112,
+   "art": "tal"
+  },
+  {
+   "name": "Passo di Pontimia",
+   "lat": 46.117,
+   "lon": 8.1,
+   "art": "pass"
+  },
+  {
+   "name": "Zwischbergental",
+   "lat": 46.165,
+   "lon": 8.112,
+   "art": "tal"
+  },
+  {
+   "name": "Gondo",
+   "lat": 46.196,
+   "lon": 8.139,
+   "art": "tal"
+  },
+  {
+   "name": "Simplon Dorf",
+   "lat": 46.195,
+   "lon": 8.056,
+   "art": "tal"
+  },
+  {
+   "name": "Simplonpass",
+   "lat": 46.25,
+   "lon": 8.031,
+   "art": "pass"
+  },
+  {
+   "name": "Brig",
+   "lat": 46.312,
+   "lon": 7.99,
+   "art": "tal"
+  },
+  {
+   "name": "Visp",
+   "lat": 46.297,
+   "lon": 7.88,
+   "art": "tal"
+  }
+ ]
+}
