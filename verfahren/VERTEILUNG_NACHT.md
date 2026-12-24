@@ -291,7 +291,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 - [ ] 38.1 Sächsische Schweiz, Felsen
 - [ ] 181.1 Donautal und Battert, Battertfelsen, Felsen
-- [ ] 182.1 Donautal und Battert, Stuhlfels, Felsen, Stuhlfels ohne Lage, Schaufelsen ohne Lage
+- [x] 182.1 Donautal und Battert, Stuhlfels, Felsen, Stuhlfels ohne Lage, Schaufelsen ohne Lage
 - [ ] 184.1 Fontainebleau, Felsen, Cuvier und Trois Pignons ohne Lage
 - [ ] 188.1 Krakauer Jura, Felsen, Gipfel weit weg: Mirów und Podlesice 2,9 km
 - [ ] 190.1 Nideggen in der Eifel, Felsen

@@ -1,0 +1,1627 @@
+{
+ "nr": 147,
+ "name": "Donautal",
+ "ordner": "massiv_147_donautal",
+ "stueck": "182.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32632,
+ "halbkugel": "N",
+ "scan_quellen": [
+  "baden_wuerttemberg",
+  "copernicus"
+ ],
+ "hoehen_name": "DGM1, Landesamt für Geoinformation und Landentwicklung Baden-Württemberg (1 m)",
+ "hinweise_hoehen": [
+  "DGM1, Landesamt für Geoinformation und Landentwicklung Baden-Württemberg (1 m), dl-de/by-2-0, Nennung LGL, www.lgl-bw.de",
+  "Höhen abseits der Felsen: Copernicus DEM GLO-30 (30 m), © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018",
+  "Verbindungsweg: Wegsuche mit BRouter auf OpenStreetMap"
+ ],
+ "hauptwind_grad": 217,
+ "baumgrenze": 1900,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 1
+ },
+ "felsfarbe": [
+  0.74,
+  0.71,
+  0.64
+ ],
+ "gipfel": [
+  {
+   "id": "NEU_Donautal und Battert_Schaufelsen",
+   "name": "Schaufelsen",
+   "lat": 48.089664,
+   "lon": 9.070522,
+   "z": 776
+  },
+  {
+   "id": "NEU_Donautal und Battert_Stuhlfels",
+   "name": "Stuhlfels",
+   "lat": 48.089733,
+   "lon": 9.03891,
+   "z": 761.9
+  }
+ ],
+ "wege_zwischen": [
+  "weg_stuhl_schauf"
+ ],
+ "felsen": [
+  {
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5,
+   "kurz": "schaufelsen",
+   "name": "Schaufelsen",
+   "nullpunkt": [
+    505239,
+    5326234
+   ],
+   "recherche": "../../verfahren/konfig/abseilen_182_1_schaufelsen",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 13,
+   "hoehe_m": 13,
+   "mind_hoehe": 15,
+   "flanke": 1.0,
+   "glatt": 8,
+   "weich": 1.2,
+   "tiefe": 50,
+   "absatz_m": 14,
+   "oben_plus": 4,
+   "fuss": [
+    [
+     3,
+     265
+    ],
+    [
+     -1,
+     262
+    ],
+    [
+     -8,
+     257
+    ],
+    [
+     -18,
+     253
+    ],
+    [
+     -27,
+     247
+    ],
+    [
+     -35,
+     243
+    ],
+    [
+     -39,
+     240
+    ],
+    [
+     -45,
+     233
+    ],
+    [
+     -49,
+     229
+    ],
+    [
+     -54,
+     222
+    ],
+    [
+     -57,
+     214
+    ],
+    [
+     -59,
+     205
+    ],
+    [
+     -60,
+     197
+    ],
+    [
+     -65,
+     189
+    ],
+    [
+     -69,
+     182
+    ],
+    [
+     -69,
+     181
+    ],
+    [
+     -68,
+     173
+    ],
+    [
+     -61,
+     167
+    ],
+    [
+     -57,
+     158
+    ],
+    [
+     -58,
+     146
+    ],
+    [
+     -59,
+     134
+    ],
+    [
+     -55,
+     126
+    ],
+    [
+     -46,
+     116
+    ],
+    [
+     -37,
+     107
+    ],
+    [
+     -33,
+     97
+    ],
+    [
+     -32,
+     87
+    ],
+    [
+     -36,
+     76
+    ],
+    [
+     -31,
+     64
+    ],
+    [
+     -24,
+     52
+    ],
+    [
+     -16,
+     42
+    ],
+    [
+     -12,
+     33
+    ],
+    [
+     -13,
+     25
+    ]
+   ],
+   "umkreis_m": 170,
+   "teile": [
+    {
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "ebinger_turm",
+     "name": "Schaufelsen, Ebinger Turm",
+     "nullpunkt": [
+      505239,
+      5326234
+     ],
+     "recherche": "NEU_Donautal und Battert_Schaufelsen",
+     "netz_m": 1,
+     "feld_min_m": 10.2,
+     "breite_m": 13,
+     "hoehe_m": 13,
+     "mind_hoehe": 15,
+     "flanke": 3.0,
+     "glatt": 8,
+     "weich": 1.2,
+     "tiefe": 40,
+     "absatz_m": 5,
+     "oben_plus": 4.0,
+     "fuss": [
+      [
+       3,
+       265
+      ],
+      [
+       -1,
+       262
+      ],
+      [
+       -8,
+       257
+      ],
+      [
+       -18,
+       253
+      ],
+      [
+       -27,
+       247
+      ],
+      [
+       -35,
+       243
+      ],
+      [
+       -39,
+       240
+      ]
+     ],
+     "oben": [
+      [
+       8,
+       253
+      ],
+      [
+       3,
+       252
+      ],
+      [
+       -6,
+       250
+      ],
+      [
+       -14,
+       245
+      ],
+      [
+       -21,
+       240
+      ],
+      [
+       -28,
+       235
+      ],
+      [
+       -31,
+       232
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Ebinger Turm",
+       "bei": [
+        -8,
+        257
+       ]
+      },
+      {
+       "name": "Abseilen",
+       "bei": [
+        -30,
+        246
+       ]
+      }
+     ]
+    },
+    {
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "vorbau",
+     "name": "Schaufelsen, Vorbau",
+     "nullpunkt": [
+      505239,
+      5326234
+     ],
+     "recherche": "NEU_Donautal und Battert_Schaufelsen",
+     "netz_m": 1,
+     "feld_min_m": 10.2,
+     "breite_m": 13,
+     "hoehe_m": 13,
+     "mind_hoehe": 15,
+     "flanke": 3,
+     "glatt": 8,
+     "weich": 1.2,
+     "tiefe": 34,
+     "absatz_m": 9,
+     "oben_plus": 4,
+     "fuss": [
+      [
+       -45,
+       233
+      ],
+      [
+       -49,
+       229
+      ],
+      [
+       -54,
+       222
+      ],
+      [
+       -57,
+       214
+      ],
+      [
+       -59,
+       205
+      ],
+      [
+       -60,
+       197
+      ],
+      [
+       -65,
+       189
+      ],
+      [
+       -69,
+       182
+      ]
+     ],
+     "oben": [
+      [
+       -32,
+       228
+      ],
+      [
+       -36,
+       223
+      ],
+      [
+       -40,
+       218
+      ],
+      [
+       -45,
+       212
+      ],
+      [
+       -48,
+       205
+      ],
+      [
+       -46,
+       198
+      ],
+      [
+       -45,
+       191
+      ],
+      [
+       -44,
+       185
+      ]
+     ],
+     "streifen": []
+    },
+    {
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "schaufelsen_west",
+     "name": "Schaufelsen, Hauptwand",
+     "nullpunkt": [
+      505239,
+      5326234
+     ],
+     "recherche": "NEU_Donautal und Battert_Schaufelsen",
+     "netz_m": 1,
+     "feld_min_m": 10.2,
+     "breite_m": 13,
+     "hoehe_m": 13,
+     "mind_hoehe": 15,
+     "flanke": 1.0,
+     "glatt": 8,
+     "weich": 1.2,
+     "tiefe": 50,
+     "absatz_m": 14,
+     "oben_plus": 4,
+     "fuss": [
+      [
+       -69,
+       181
+      ],
+      [
+       -68,
+       173
+      ],
+      [
+       -61,
+       167
+      ],
+      [
+       -57,
+       158
+      ],
+      [
+       -58,
+       146
+      ],
+      [
+       -59,
+       134
+      ],
+      [
+       -55,
+       126
+      ],
+      [
+       -46,
+       116
+      ],
+      [
+       -37,
+       107
+      ],
+      [
+       -33,
+       97
+      ],
+      [
+       -32,
+       87
+      ],
+      [
+       -36,
+       76
+      ],
+      [
+       -31,
+       64
+      ],
+      [
+       -24,
+       52
+      ],
+      [
+       -16,
+       42
+      ],
+      [
+       -12,
+       33
+      ],
+      [
+       -13,
+       25
+      ]
+     ],
+     "oben": [
+      [
+       -36,
+       176
+      ],
+      [
+       -38,
+       171
+      ],
+      [
+       -39,
+       165
+      ],
+      [
+       -38,
+       157
+      ],
+      [
+       -36,
+       147
+      ],
+      [
+       -34,
+       138
+      ],
+      [
+       -31,
+       128
+      ],
+      [
+       -26,
+       117
+      ],
+      [
+       -22,
+       106
+      ],
+      [
+       -17,
+       97
+      ],
+      [
+       -14,
+       88
+      ],
+      [
+       -13,
+       79
+      ],
+      [
+       -10,
+       67
+      ],
+      [
+       -4,
+       56
+      ],
+      [
+       0,
+       46
+      ],
+      [
+       -4,
+       35
+      ],
+      [
+       -3,
+       27
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Westkante",
+       "bei": [
+        -68,
+        177
+       ]
+      },
+      {
+       "name": "Vagabundenweg",
+       "bei": [
+        -60,
+        165
+       ]
+      },
+      {
+       "name": "Gelber Riss",
+       "bei": [
+        -58,
+        138
+       ]
+      },
+      {
+       "name": "Direttissima",
+       "bei": [
+        -47,
+        117
+       ]
+      },
+      {
+       "name": "Kaiserweg",
+       "bei": [
+        -36,
+        104
+       ]
+      },
+      {
+       "name": "Schöner Riss",
+       "bei": [
+        -32,
+        92
+       ]
+      },
+      {
+       "name": "Schurer",
+       "bei": [
+        -34,
+        72
+       ]
+      },
+      {
+       "name": "Normalweg",
+       "bei": [
+        -20,
+        47
+       ]
+      },
+      {
+       "name": "Gerader Riss",
+       "bei": [
+        -12,
+        33
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "_kante_m": -0.6,
+   "_unterbau_m": 1.5,
+   "kurz": "stuhlfels",
+   "name": "Stuhlfels",
+   "nullpunkt": [
+    502900,
+    5326274
+   ],
+   "recherche": "NEU_Donautal und Battert_Stuhlfels",
+   "netz_m": 0.5,
+   "feld_min_m": 6.3,
+   "breite_m": 10,
+   "hoehe_m": 10,
+   "mind_hoehe": 8,
+   "flanke": 1,
+   "glatt": 5,
+   "weich": 0.8,
+   "tiefe": 36,
+   "absatz_m": 7,
+   "oben_plus": 2.0,
+   "fuss": [
+    [
+     -20,
+     -32
+    ],
+    [
+     -14,
+     -37
+    ],
+    [
+     -6,
+     -37
+    ],
+    [
+     2,
+     -39
+    ],
+    [
+     10,
+     -42
+    ],
+    [
+     18,
+     -40
+    ],
+    [
+     25,
+     -38
+    ],
+    [
+     27,
+     -33
+    ],
+    [
+     26,
+     -26
+    ],
+    [
+     24,
+     -19
+    ],
+    [
+     22,
+     -12
+    ],
+    [
+     16,
+     -6
+    ],
+    [
+     9,
+     -2
+    ],
+    [
+     5,
+     3
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     4,
+     13
+    ],
+    [
+     2,
+     18
+    ],
+    [
+     34,
+     -65
+    ],
+    [
+     40,
+     -65
+    ],
+    [
+     44,
+     -68
+    ],
+    [
+     49,
+     -68
+    ],
+    [
+     53,
+     -63
+    ],
+    [
+     54,
+     -56
+    ]
+   ],
+   "umkreis_m": 90,
+   "teile": [
+    {
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "stuhlfels",
+     "name": "Stuhlfels, Südwand",
+     "nullpunkt": [
+      502900,
+      5326274
+     ],
+     "recherche": "NEU_Donautal und Battert_Stuhlfels",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 10,
+     "hoehe_m": 10,
+     "mind_hoehe": 8,
+     "flanke": 1,
+     "glatt": 5,
+     "weich": 0.8,
+     "tiefe": 36,
+     "absatz_m": 7,
+     "oben_plus": 2.0,
+     "fuss": [
+      [
+       -20,
+       -32
+      ],
+      [
+       -14,
+       -37
+      ],
+      [
+       -6,
+       -37
+      ],
+      [
+       2,
+       -39
+      ],
+      [
+       10,
+       -42
+      ],
+      [
+       18,
+       -40
+      ],
+      [
+       25,
+       -38
+      ]
+     ],
+     "oben": [
+      [
+       -13,
+       -20
+      ],
+      [
+       -10,
+       -18
+      ],
+      [
+       -5,
+       -18
+      ],
+      [
+       0,
+       -17
+      ],
+      [
+       5,
+       -16
+      ],
+      [
+       9,
+       -16
+      ],
+      [
+       13,
+       -17
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Irisweg",
+       "bei": [
+        -12,
+        -36
+       ]
+      },
+      {
+       "name": "Gotzmannkante",
+       "bei": [
+        10,
+        -41
+       ]
+      },
+      {
+       "name": "Normalweg",
+       "bei": [
+        23,
+        -38
+       ]
+      }
+     ]
+    },
+    {
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "stuhlfels_ost",
+     "name": "Stuhlfels, Ostwand",
+     "nullpunkt": [
+      502900,
+      5326274
+     ],
+     "recherche": "NEU_Donautal und Battert_Stuhlfels",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 10,
+     "hoehe_m": 10,
+     "mind_hoehe": 8,
+     "flanke": 2,
+     "glatt": 5,
+     "weich": 0.8,
+     "tiefe": 26,
+     "absatz_m": 5,
+     "oben_plus": 3,
+     "fuss": [
+      [
+       27,
+       -33
+      ],
+      [
+       26,
+       -26
+      ],
+      [
+       24,
+       -19
+      ],
+      [
+       22,
+       -12
+      ],
+      [
+       16,
+       -6
+      ],
+      [
+       9,
+       -2
+      ],
+      [
+       5,
+       3
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       4,
+       13
+      ],
+      [
+       2,
+       18
+      ]
+     ],
+     "oben": [
+      [
+       14,
+       -19
+      ],
+      [
+       14,
+       -16
+      ],
+      [
+       12,
+       -13
+      ],
+      [
+       9,
+       -11
+      ],
+      [
+       5,
+       -9
+      ],
+      [
+       -1,
+       -1
+      ],
+      [
+       -2,
+       4
+      ],
+      [
+       -4,
+       8
+      ],
+      [
+       -4,
+       13
+      ],
+      [
+       -5,
+       18
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Sockelwand",
+       "bei": [
+        25,
+        -23
+       ]
+      },
+      {
+       "name": "Stuhlgang",
+       "bei": [
+        17,
+        -8
+       ]
+      },
+      {
+       "name": "Mooswändchen",
+       "bei": [
+        5,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "_kante_m": -0.6,
+     "_unterbau_m": 1.5,
+     "kurz": "uebungsfels",
+     "name": "Stuhlfels, Übungsfels",
+     "nullpunkt": [
+      502900,
+      5326274
+     ],
+     "recherche": "NEU_Donautal und Battert_Stuhlfels",
+     "netz_m": 0.5,
+     "feld_min_m": 6.3,
+     "breite_m": 8,
+     "hoehe_m": 10,
+     "mind_hoehe": 7,
+     "flanke": 2,
+     "glatt": 5,
+     "weich": 0.8,
+     "tiefe": 14,
+     "absatz_m": 3,
+     "oben_plus": 2,
+     "fuss": [
+      [
+       34,
+       -65
+      ],
+      [
+       40,
+       -65
+      ],
+      [
+       44,
+       -68
+      ],
+      [
+       49,
+       -68
+      ],
+      [
+       53,
+       -63
+      ],
+      [
+       54,
+       -56
+      ]
+     ],
+     "oben": [
+      [
+       38,
+       -59
+      ],
+      [
+       41,
+       -58
+      ],
+      [
+       44,
+       -60
+      ],
+      [
+       46,
+       -61
+      ],
+      [
+       48,
+       -60
+      ],
+      [
+       49,
+       -57
+      ]
+     ],
+     "streifen": [
+      {
+       "name": "Lisa",
+       "bei": [
+        39,
+        -65
+       ]
+      },
+      {
+       "name": "Rinne",
+       "bei": [
+        50,
+        -66
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_SCHAUF_NORMALWEG": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -18,
+     46
+    ],
+    [
+     -11,
+     49
+    ],
+    [
+     -5,
+     53
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_EBINGER_TURM": {
+   "wand": "ebinger_turm",
+   "bei": [
+    [
+     -5,
+     257
+    ],
+    [
+     -8,
+     252
+    ],
+    [
+     -10,
+     246
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_KAISERWEG": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -36,
+     103
+    ],
+    [
+     -30,
+     104
+    ],
+    [
+     -22,
+     106
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_DIRETTISSIMA": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -46,
+     117
+    ],
+    [
+     -36,
+     116
+    ],
+    [
+     -27,
+     116
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_WESTKANTE": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -68,
+     178
+    ],
+    [
+     -50,
+     177
+    ],
+    [
+     -38,
+     175
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_VAGABUNDENWEG": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -60,
+     165
+    ],
+    [
+     -46,
+     163
+    ],
+    [
+     -39,
+     162
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_GELBER_RISS": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -58,
+     138
+    ],
+    [
+     -42,
+     137
+    ],
+    [
+     -34,
+     137
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_SCHURER": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -34,
+     73
+    ],
+    [
+     -24,
+     72
+    ],
+    [
+     -12,
+     72
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_SCHOENER_RISS": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -36,
+     102
+    ],
+    [
+     -28,
+     93
+    ],
+    [
+     -16,
+     91
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.4,
+    1
+   ]
+  },
+  "MM_NEU_SCHAUF_GERADER_RISS": {
+   "wand": "schaufelsen_west",
+   "bei": [
+    [
+     -12,
+     33
+    ],
+    [
+     -10,
+     33
+    ],
+    [
+     -8,
+     33
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.4,
+    0.75
+   ]
+  },
+  "MM_NEU_SCHAUF_LEICHTESTER_WEG": "folgt:MM_NEU_SCHAUF_NORMALWEG",
+  "MM_NEU_SCHAUF_ABSTIEG": {
+   "wand": "ebinger_turm",
+   "bei": [
+    [
+     -31,
+     245
+    ],
+    [
+     -28,
+     241
+    ],
+    [
+     -25,
+     239
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_STUHL_NORMALWEG": {
+   "wand": "stuhlfels",
+   "bei": [
+    [
+     24,
+     -38
+    ],
+    [
+     17,
+     -26
+    ],
+    [
+     11,
+     -17
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ],
+   "spalten": [
+    37,
+    49
+   ],
+   "weiter": [
+    [
+     5,
+     -10
+    ],
+    [
+     -1,
+     -5
+    ],
+    [
+     -2,
+     0
+    ]
+   ]
+  },
+  "MM_NEU_STUHL_IRISWEG": {
+   "wand": "stuhlfels",
+   "bei": [
+    [
+     -12,
+     -36
+    ],
+    [
+     -9,
+     -28
+    ],
+    [
+     -6,
+     -19
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_STUHL_GOTZMANNKANTE": {
+   "wand": "stuhlfels",
+   "bei": [
+    [
+     10,
+     -41
+    ],
+    [
+     8,
+     -32
+    ],
+    [
+     5,
+     -17
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.4,
+    1
+   ],
+   "spalten": [
+    24,
+    33
+   ]
+  },
+  "MM_NEU_STUHL_MOOSWAENDCHEN": {
+   "wand": "stuhlfels_ost",
+   "bei": [
+    [
+     5,
+     3
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     -1,
+     4
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ],
+   "spalten": [
+    40,
+    48
+   ]
+  },
+  "MM_NEU_STUHL_LISA": {
+   "wand": "uebungsfels",
+   "bei": [
+    [
+     39,
+     -65
+    ],
+    [
+     40,
+     -62
+    ],
+    [
+     41,
+     -59
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_STUHL_RINNE": {
+   "wand": "uebungsfels",
+   "bei": [
+    [
+     50,
+     -66
+    ],
+    [
+     49,
+     -63
+    ],
+    [
+     48,
+     -61
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_STUHL_VERBINDUNG": {
+   "wand": "stuhlfels_ost",
+   "bei": [
+    [
+     16,
+     -7
+    ],
+    [
+     15,
+     -10
+    ],
+    [
+     13,
+     -14
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.35,
+    1
+   ]
+  },
+  "MM_NEU_STUHL_FRUEHSPORTWEG": {
+   "wand": "stuhlfels_ost",
+   "bei": [
+    [
+     23,
+     -14
+    ],
+    [
+     17,
+     -12
+    ],
+    [
+     11,
+     -11
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ]
+  },
+  "MM_NEU_STUHL_SOCKELWAND": {
+   "wand": "stuhlfels_ost",
+   "bei": [
+    [
+     27,
+     -26
+    ],
+    [
+     23,
+     -24
+    ],
+    [
+     20,
+     -22
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.25,
+    0.5
+   ]
+  },
+  "MM_NEU_STUHL_STUHLGANG": {
+   "wand": "stuhlfels_ost",
+   "bei": [
+    [
+     17,
+     -7
+    ],
+    [
+     12,
+     -8
+    ],
+    [
+     7,
+     -8
+    ]
+   ],
+   "hoehen": [
+    0,
+    0.5,
+    1
+   ],
+   "spalten": [
+    28,
+    34
+   ]
+  },
+  "MM_NEU_STUHL_LEICHTESTER_WEG": "folgt:MM_NEU_STUHL_NORMALWEG",
+  "MM_NEU_STUHL_ABSTIEG": {
+   "hang": 1,
+   "bei": [
+    [
+     -19,
+     20
+    ],
+    [
+     -9,
+     10
+    ],
+    [
+     -2,
+     1
+    ]
+   ],
+   "umweg": {
+    "1": [
+     [
+      -6,
+      7
+     ],
+     [
+      -4,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "schneegrenze": 9999,
+ "griffe_passend": true,
+ "orte_lage": {
+  "Ebinger Haus, Zustieg": {
+   "lat": 48.08854,
+   "lon": 9.04017,
+   "z": 641
+  },
+  "Parkplatz": {
+   "lat": 48.08955,
+   "lon": 9.06788,
+   "z": 594
+  }
+ },
+ "gelaende_heben": false,
+ "feldgroesse_m": 40,
+ "offen_punkte": [
+  "Am Schaufelsen stehen die Einstiege von Normalweg, Kaiserweg und Altem Ebinger Turm Weg in der Landkarte und sind dort eingetragen. Gelber Riss und Direttissima liegen laut Quelle links vom Kaiserweg, der genaue Meter ist geschätzt.",
+  "Vagabundenweg und Schaufels-Westkante sind an die Stelle gelegt, an der die Wand am weitesten ins Tal vorspringt. Für die Westkante gibt es keine genauere Angabe.",
+  "Der Schurer-Gedächtnisweg ist zwischen Kaiserweg und Normalweg geschätzt, der Gerade Riss rechts vom Normalweg. Auch das obere Ende des Schönen Risses ist geschätzt.",
+  "Am Stuhlfels ist nur der Normalweg in der Landkarte eingezeichnet. Bei allen anderen Routen ist die Seite der Wand bekannt oder vermutet und die Linie geschätzt.",
+  "Als Übungsfels mit Lisa und Rinne gilt der kleine Felskopf unter dem Stuhlfels neben dem Zustiegsweg. Das ist geschätzt.",
+  "Der Abstieg am Stuhlfels ist nur vom Gipfel bis zum Rücken dahinter als Route eingetragen, von dort führen die Wege der Landkarte hinunter.",
+  "Der höchste Punkt am Schaufelsen liegt laut Laserscan bei 776 m, die Quelle nennt 768 m. Der Stuhlfels ist laut Laserscan 762 m hoch statt 746 m.",
+  "Die Abseilstrecke am Ebinger Turm ist geschätzt. Sie macht die Wand dort nicht leichter, wer sie hinaufklettert, hat den Grad der Wand.",
+  "Der Laserscan schaut von oben und sieht keine Überhänge. Wo die Quelle Überhänge nennt, ist die Wand leicht nach außen gewölbt, das ist geschätzt."
+ ],
+ "bild_hell": 0.5
+}
