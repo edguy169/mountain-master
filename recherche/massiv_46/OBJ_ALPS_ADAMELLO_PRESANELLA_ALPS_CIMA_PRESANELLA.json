@@ -1,0 +1,1363 @@
+{
+ "ziel": "OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA",
+ "name": "Cima Presanella",
+ "hoehe": 3558,
+ "lat": 46.22,
+ "lon": 10.66389,
+ "gestein": [
+  {
+   "was": "Gipfelstock",
+   "gestein": "Tonalit (allgemein bekannt, nicht nachgelesen)",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/cima-presanella/152071"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Denza",
+   "lat": 46.24056,
+   "lon": 10.66111,
+   "z": 2298,
+   "genau": "geschätzt",
+   "baujahr": 1898,
+   "lager": null,
+   "quelle": "https://www.gipfelbuch.ch/routen/8580-cima-presanella-cima-di-vermiglio-3558m-cima-presanella-3556-m-direkte-westliche-nordwand-route-faustinelli-maculotti"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Segantini",
+   "lat": 46.2075,
+   "lon": 10.70556,
+   "z": 2373,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.francescosalvaterra.com/attivita/cima-presanella-3558m/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sella Freshfield",
+   "lat": 46.21778,
+   "lon": 10.6525,
+   "z": 3375,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+  },
+  {
+   "art": "scharte",
+   "name": "Passo Cercen",
+   "lat": 46.22472,
+   "lon": 10.65139,
+   "z": 3022,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://it.wikipedia.org/wiki/Cima_Presanella"
+  },
+  {
+   "art": "scharte",
+   "name": "Bocchetta di Monte Nero",
+   "lat": 46.2175,
+   "lon": 10.67056,
+   "z": 3128,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CIMA_PRESANELLA_NORMAL_ROUTE_VIA_RIFUGIO_DENZA",
+   "name": "Normalweg über Rifugio Denza und Sella Freshfield",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield, M. Beachcroft und I. D. Walker mit F. Devouassoud und B. Delpero",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, Fels II",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo Cercen",
+     "lat": 46.22472,
+     "lon": 10.65139,
+     "z": 3022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher um die Cima Vermiglio",
+     "lat": 46.221,
+     "lon": 10.652,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella Freshfield",
+     "lat": 46.21778,
+     "lon": 10.6525,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat und Blockgelände",
+     "lat": 46.219,
+     "lon": 10.6585,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Gletscher zum Passo Cercen",
+     "von_z": 2298,
+     "bis_z": 3022,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Gletscherhang von etwa 35 Grad zur Sella Freshfield",
+     "von_z": 3022,
+     "bis_z": 3375,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 3375,
+     "bis_z": 3460,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Blockgelände II zum Gipfel",
+     "von_z": 3460,
+     "bis_z": 3558,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814",
+    "https://it.wikipedia.org/wiki/Cima_Presanella",
+    "https://www.summitpost.org/cima-presanella/152071"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "August 1864. Die Quellen nennen den 25. oder 27. August. Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von der Denzahütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo Cercen",
+     "lat": 46.22472,
+     "lon": 10.65139,
+     "z": 3022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher um die Cima Vermiglio",
+     "lat": 46.221,
+     "lon": 10.652,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella Freshfield",
+     "lat": 46.21778,
+     "lon": 10.6525,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat und Blockgelände",
+     "lat": 46.219,
+     "lon": 10.6585,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Gletscher zum Passo Cercen",
+     "von_z": 2298,
+     "bis_z": 3022,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Gletscherhang von etwa 35 Grad zur Sella Freshfield",
+     "von_z": 3022,
+     "bis_z": 3375,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 3375,
+     "bis_z": 3460,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Blockgelände II zum Gipfel",
+     "von_z": 3460,
+     "bis_z": 3558,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_CIMA_PRESANELLA_NORMAL_ROUTE_VIA_RIFUGIO_DENZA"
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_ABSTIEG",
+   "name": "Abstieg zur Denzahütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. W. Freshfield und Gefährten",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passo Cercen",
+     "lat": 46.22472,
+     "lon": 10.65139,
+     "z": 3022,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher um die Cima Vermiglio",
+     "lat": 46.221,
+     "lon": 10.652,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella Freshfield",
+     "lat": 46.21778,
+     "lon": 10.6525,
+     "z": 3375,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firngrat und Blockgelände",
+     "lat": 46.219,
+     "lon": 10.6585,
+     "z": 3460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hüttenweg und Gletscher zum Passo Cercen",
+     "von_z": 2298,
+     "bis_z": 3022,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Gletscherhang von etwa 35 Grad zur Sella Freshfield",
+     "von_z": 3022,
+     "bis_z": 3375,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Firngrat",
+     "von_z": 3375,
+     "bis_z": 3460,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Blockgelände II zum Gipfel",
+     "von_z": 3460,
+     "bis_z": 3558,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "Wie der Aufstieg, von oben nach unten.",
+   "gleich_wie": "ROUTE_CIMA_PRESANELLA_NORMAL_ROUTE_VIA_RIFUGIO_DENZA"
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_SEGANTINI",
+   "name": "Normalweg vom Rifugio Segantini über die Bocchetta di Monte Nero",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, kurzer Klettersteig",
+   "grad_uiaa": 2,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Segantini",
+     "lat": 46.2075,
+     "lon": 10.70556,
+     "z": 2373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Scharte",
+     "lat": 46.213,
+     "lon": 10.682,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bocchetta di Monte Nero",
+     "lat": 46.2175,
+     "lon": 10.67056,
+     "z": 3128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostflanke",
+     "lat": 46.2185,
+     "lon": 10.6675,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig von der Segantinihütte",
+     "von_z": 2373,
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Gletscher und versicherte Felsstufe zur Scharte",
+     "von_z": 2900,
+     "bis_z": 3128,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.francescosalvaterra.com/attivita/cima-presanella-3558m/"
+    },
+    {
+     "name": "Gletscher der Südostseite",
+     "von_z": 3128,
+     "bis_z": 3380,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    },
+    {
+     "name": "Blockflanke zum Gipfel",
+     "von_z": 3380,
+     "bis_z": 3558,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.francescosalvaterra.com/attivita/cima-presanella-3558m/",
+    "https://www.alpenverein.de/artikel/klassiker-cima-presanella_8317a1c4-0890-434c-8ff4-02105aec0814"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "Jahr unbekannt, vermutlich vor 1963. Höhen geschätzt."
+  },
+  {
+   "id": "ROUTE_CIMA_PRESANELLA_NORTH_FACE",
+   "name": "Nordwand (klassische östliche Wand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": "P. Arici mit U. Croux und E. Brocherel",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, Eis bis 55 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der Nordwand",
+     "lat": 46.225,
+     "lon": 10.66333,
+     "z": 3009,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.22222,
+     "lon": 10.66417,
+     "z": 3288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Wulst im oberen Drittel",
+     "lat": 46.22083,
+     "lon": 10.66389,
+     "z": 3443,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Denzahütte über Moräne und Gletscher zum Bergschrund",
+     "von_z": 2298,
+     "bis_z": 3009,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=45"
+    },
+    {
+     "name": "Bergschrund und unterer Wandteil",
+     "von_z": 3009,
+     "bis_z": 3288,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=45"
+    },
+    {
+     "name": "Eiswand bis 55 Grad",
+     "von_z": 3288,
+     "bis_z": 3443,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    },
+    {
+     "name": "Ausstieg über die Wulst zum Gipfel",
+     "von_z": 3443,
+     "bis_z": 3558,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=45"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/cima-presanella/152071",
+    "http://www.on-ice.it/onice/onice_view_itinerario.php?type=4&id=45"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "1906. In unserer Liste steht 1930."
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_NORDPFEILER",
+   "name": "Nordwandpfeiler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1908,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Gustav Jahn und Viktor Sohm",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 46.22417,
+     "lon": 10.66,
+     "z": 3001,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilermitte",
+     "lat": 46.222,
+     "lon": 10.6615,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeilerfuß",
+     "von_z": 2298,
+     "bis_z": 3001,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    },
+    {
+     "name": "Felsiger unterer Pfeiler",
+     "von_z": 3001,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    },
+    {
+     "name": "Kombinierter oberer Pfeiler",
+     "von_z": 3300,
+     "bis_z": 3558,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/cima-presanella/152071"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "Nur der Name ist belegt, dazu Jahr 1908 und die Erstbegeher. Linie angenommen."
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_FAUSTINELLI",
+   "name": "Direkte westliche Nordwand (Faustinelli und Maculotti)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Maculotti und G. Faustinelli",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "S-, Eis bis 55, stellenweise 60 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß der westlichen Nordwand",
+     "lat": 46.2238,
+     "lon": 10.662,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Neben den Felsinseln",
+     "lat": 46.2215,
+     "lon": 10.6618,
+     "z": 3320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weglos über die Vedretta Presanella zum Wandfuß",
+     "von_z": 2298,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/8580-cima-presanella-cima-di-vermiglio-3558m-cima-presanella-3556-m-direkte-westliche-nordwand-route-faustinelli-maculotti"
+    },
+    {
+     "name": "Untere Eiswand",
+     "von_z": 3050,
+     "bis_z": 3320,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/8580-cima-presanella-cima-di-vermiglio-3558m-cima-presanella-3556-m-direkte-westliche-nordwand-route-faustinelli-maculotti"
+    },
+    {
+     "name": "Dünnes Eis neben den Felsen",
+     "von_z": 3320,
+     "bis_z": 3500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/8580-cima-presanella-cima-di-vermiglio-3558m-cima-presanella-3556-m-direkte-westliche-nordwand-route-faustinelli-maculotti"
+    },
+    {
+     "name": "Ausstieg bis 60 Grad",
+     "von_z": 3500,
+     "bis_z": 3558,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/routen/8580-cima-presanella-cima-di-vermiglio-3558m-cima-presanella-3556-m-direkte-westliche-nordwand-route-faustinelli-maculotti"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gipfelbuch.ch/routen/8580-cima-presanella-cima-di-vermiglio-3558m-cima-presanella-3556-m-direkte-westliche-nordwand-route-faustinelli-maculotti",
+    "https://www.summitpost.org/cima-presanella/152071"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "1937. Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_NORDWANDRINNE",
+   "name": "Nordwandrinne (Grandi und Crugnola)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "erstbegeher": "R. Grandi und R. Crugnola",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "AD+, 55 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Rinne",
+     "lat": 46.2245,
+     "lon": 10.6648,
+     "z": 3020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnenmitte",
+     "lat": 46.2223,
+     "lon": 10.6652,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinnenausstieg",
+     "lat": 46.2208,
+     "lon": 10.6648,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seitenmoräne und Gletscher zum Rinnenfuß",
+     "von_z": 2298,
+     "bis_z": 3020,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.deichjodler.com/2024/05/presanella-nordwandrinne/"
+    },
+    {
+     "name": "Untere Rinne",
+     "von_z": 3020,
+     "bis_z": 3280,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.deichjodler.com/2024/05/presanella-nordwandrinne/"
+    },
+    {
+     "name": "Obere Rinne bis 55 Grad",
+     "von_z": 3280,
+     "bis_z": 3450,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.deichjodler.com/2024/05/presanella-nordwandrinne/"
+    },
+    {
+     "name": "Schlusshang zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3558,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.deichjodler.com/2024/05/presanella-nordwandrinne/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.deichjodler.com/2024/05/presanella-nordwandrinne/",
+    "https://www.summitpost.org/cima-presanella/152071"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "22. Juli 1949. Linie und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_OSTWAND",
+   "name": "Ostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "erstbegeher": "B. Detassis, C. Detassis, G. Alimonta, S. Serafini und N. Vidi",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 1,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Segantini",
+     "lat": 46.2075,
+     "lon": 10.70556,
+     "z": 2373,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 46.22028,
+     "lon": 10.66917,
+     "z": 3058,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 46.22,
+     "lon": 10.66778,
+     "z": 3303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Segantinihütte",
+     "von_z": 2373,
+     "bis_z": 3058,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 3058,
+     "bis_z": 3303,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    },
+    {
+     "name": "Oberer Wandteil zum Gipfel",
+     "von_z": 3303,
+     "bis_z": 3558,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/cima-presanella/152071"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/cima-presanella/152071"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "Nur Jahr 1949, Erstbegeher und Grad V sind belegt. Linie angenommen."
+  },
+  {
+   "id": "MM_NEU_CIMA_PRESANELLA_NORDOSTGRAT",
+   "name": "Nordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ZS, III, Firn bis 45 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Denza",
+     "lat": 46.24056,
+     "lon": 10.66111,
+     "z": 2298,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Gletscher",
+     "lat": 46.22778,
+     "lon": 10.66639,
+     "z": 2911,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte südlich der Bocca d'Amola",
+     "lat": 46.2235,
+     "lon": 10.6685,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Steilstufe",
+     "lat": 46.22222,
+     "lon": 10.66639,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cima Presanella",
+     "lat": 46.22,
+     "lon": 10.66389,
+     "z": 3558,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Passo Cercen und Abstieg auf den Gletscher",
+     "von_z": 2298,
+     "bis_z": 2911,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/val-di-sole-pejo-e-rabbi/presanella-nordostgrat/188584047/"
+    },
+    {
+     "name": "Gletscherrampe, Randkluft, Firn bis 45 Grad und Schutt",
+     "von_z": 2911,
+     "bis_z": 3250,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/val-di-sole-pejo-e-rabbi/presanella-nordostgrat/188584047/"
+    },
+    {
+     "name": "Erste Steilstufe III",
+     "von_z": 3250,
+     "bis_z": 3300,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/val-di-sole-pejo-e-rabbi/presanella-nordostgrat/188584047/"
+    },
+    {
+     "name": "Grat I bis II, Firnhang und breiter Firngrat",
+     "von_z": 3300,
+     "bis_z": 3558,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/val-di-sole-pejo-e-rabbi/presanella-nordostgrat/188584047/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.outdooractive.com/de/route/hochtour/val-di-sole-pejo-e-rabbi/presanella-nordostgrat/188584047/",
+    "https://www.francescosalvaterra.com/attivita/cima-presanella-3558m/"
+   ],
+   "gesucht": [
+    "Cima Presanella parete nord prima salita; via normale rifugio Denza; rifugio Segantini; cresta est; prima ascensione 1864 Freshfield",
+    "Presanella Nordwand Erstbegehung; Ostgrat; Normalweg Denzahuette Sella Freshfield; Nordwand Faustinelli",
+    "Cima Presanella north face 1906 Arici Croux Brocherel; east wall 1949 Detassis"
+   ],
+   "offen": "Jahr unbekannt, vermutlich vor 1963."
+  }
+ ],
+ "bemerkung_orte": "Punkte aus dem Höhenmodell geschätzt.",
+ "bemerkung_fehlend": "Nicht aufgenommen: Ostgrat als eigene Kletterei, weil keine Beschreibung gefunden wurde."
+}

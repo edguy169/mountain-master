@@ -124,7 +124,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Monte Zebrù (3735 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_ZEBRU.json`
 - [x] Thurwieserspitze (3652 m), 3, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_THURWIESERSPITZE.json`
 - [x] Monte Cevedale (3769 m), 2, `recherche/massiv_27/OBJ_ALPS_ORTLER_ALPS_MONTE_CEVEDALE.json`
-- [ ] Cima Presanella (3558 m), 2, `recherche/massiv_46/OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA.json`
+- [x] Cima Presanella (3558 m), 2, `recherche/massiv_46/OBJ_ALPS_ADAMELLO_PRESANELLA_ALPS_CIMA_PRESANELLA.json`
 
 ## Stück 25.1 Bernina und Bergell (11 Ziele, 55 Einträge)
 
