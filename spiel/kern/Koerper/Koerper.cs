@@ -84,7 +84,7 @@ public sealed partial class Koerper
     public bool Tot => Ursache != Todesursache.Keine;
     public Todesursache Ursache { get; internal set; }
 
-    /// <summary>Alter in Jahren, sobald es zählt (über 45), sonst 0. Kraft und Ausdauer lassen dann nach.</summary>
+    /// <summary>Alter in Jahren, sobald es zählen kann (über 32), sonst 0. Kraft, Ausdauer und die Spitze in Fels und Eis lassen dann nach.</summary>
     internal int Alt { get; set; }
 
     // Was nur über einen Tag oder eine Rast läuft

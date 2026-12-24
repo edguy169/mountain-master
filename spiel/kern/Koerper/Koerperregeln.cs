@@ -5,7 +5,7 @@ using MountainMaster.Kern.Welt;
 namespace MountainMaster.Kern;
 
 /// <summary>Was die Eigenschaften eines Kletterers am Körper ändern, einmal nachgeschlagen.</summary>
-internal sealed record Koerpermerkmale(double Frost, double Auskuehlen, double Hitze, double Reserven, double Erholung, double Rueckfall, double Dauerschaden, double Durchfall, double Auszehrung, double Schlaf);
+internal sealed record Koerpermerkmale(double Frost, double Auskuehlen, double Hitze, double Reserven, double Erholung, double Rueckfall, double Dauerschaden, double Durchfall, double Auszehrung, double Schlaf, double MerktGefahr);
 
 /// <summary>
 /// Alle Regeln für den Körper (S3.3 und S3.4) mit ihren Zahlen aus daten/koerper.json. Einmal gebaut, danach wird nur nachgeschlagen, keine Datei gelesen.
@@ -28,7 +28,8 @@ public sealed partial class Koerperregeln
     private readonly double[] _pause, _platz;
     private readonly double _nachtStunden, _ohneEssen;
     private readonly double[] _schlafsack;
-    private readonly Tabelle _nachtOhne, _nachtMit, _alterErholung, _alterKraft, _alterAusdauer;
+    private readonly Tabelle _nachtOhne, _nachtMit, _alterErholung, _alterKraft, _alterAusdauer, _alterWand, _alterTritt;
+    private readonly double _dauerJahre, _dauerJahreBis;
     // Auszehrung
     private readonly double[] _zehrAb, _zehr, _festAb, _fest;
     private readonly double _zehrFlasche, _zehrNie, _festHoehle;
@@ -71,6 +72,9 @@ public sealed partial class Koerperregeln
         _schlafsack = new[] { 1, Z(r, "schlafsack_angeschlagen_mal"), Z(r, "ohne_schlafsack_mal") };
         double erholung = Z(r, "schnell_langsam"), schlaf = Z(r, "schlaf_gestoert");
         _alterKraft = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("Kraft")); _alterAusdauer = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("Ausdauer"));
+        _alterWand = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("SteileWand")); _alterTritt = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("Frontzacken"));
+        _dauerJahre = Z(d.GetProperty("alter_hoechstens"), "je_dauerschaden_jahre"); _dauerJahreBis = Z(d.GetProperty("alter_hoechstens"), "dauerschaden_hoechstens_jahre");
+        double merktLeicht = Z(r.GetProperty("merkt_gefahr_mal"), "leicht"), merktTief = Z(r.GetProperty("merkt_gefahr_mal"), "tief");
 
         var a = d.GetProperty("auszehrung");
         (_zehrAb, _zehr) = Reihe(a.GetProperty("je_woche_ab_m")); (_festAb, _fest) = Reihe(a.GetProperty("festsitzen_je_tag_ab_m")); (_zurueckAb, _zurueck) = Reihe(a.GetProperty("zurueck_je_woche"));
@@ -105,7 +109,7 @@ public sealed partial class Koerperregeln
             double Mal(byte gut, byte schlecht, double g, double s) => w.Eigenschaften.Contains(gut) ? g : w.Eigenschaften.Contains(schlecht) ? s : 1;
             double rueck = Mal(rob, anf, robust, anfaellig);
             return new Koerpermerkmale(Mal(kalt, kaltS, frostGut, frostSchlecht), Mal(kalt, kaltS, kuehlGut, kuehlSchlecht), Mal(heiss, heissS, heissGut, heissSchlecht), Mal(tief, flach, 1 - reserven, 1 + reserven),
-                Mal(schnell, langsam, 1 + erholung, 1 - erholung), rueck, rueck, Mal(mag, magS, magenGut, magenSchlecht), Mal(isst, isstNicht, 1 - appetit, 1 + appetit), Mal(fest, leicht, 1 - schlaf, 1 + schlaf));
+                Mal(schnell, langsam, 1 + erholung, 1 - erholung), rueck, rueck, Mal(mag, magS, magenGut, magenSchlecht), Mal(isst, isstNicht, 1 - appetit, 1 + appetit), Mal(fest, leicht, 1 - schlaf, 1 + schlaf), Mal(leicht, fest, merktLeicht, merktTief));
         };
     }
 
@@ -245,7 +249,7 @@ public sealed partial class Koerperregeln
 
     private double ErholungVon(Koerper k, DateOnly tag)
     {
-        double f = _alterErholung[k.Wer.Alter(tag) + 0.3 * Math.Min(10, k._dauer.Count)] * k.Merkmale.Erholung;
+        double f = _alterErholung[k.Wer.Alter(tag) + DauerJahre(k)] * k.Merkmale.Erholung;
         if (Hat(k, Zustandsart.Durchfall)) f *= _durchfallErholung;
         return k.OhneEssen ? f * _ohneEssen : f;
     }
@@ -286,7 +290,6 @@ public sealed partial class Koerperregeln
         double voll = Math.Max(0, _platz[(int)platz.Art] - platz.Weniger), v = voll * ErholungInDerHoehe(u.Hoehe, flasche);
         double wieZelt = _platz[(int)Platzart.Zelt];
         if (v < wieZelt) v = Math.Max(0, wieZelt - (wieZelt - v) * k.Merkmale.Schlaf);
-        v = Math.Min(v, voll);
         if (platz.Art is not (Platzart.Huette or Platzart.Basislager)) v *= _schlafsack[(int)platz.Schlafsack];
         if (Hat(k, Zustandsart.Hoehenhusten)) v *= _hustenNacht;
         return v * Math.Min(1, stunden / _nachtStunden) * ErholungVon(k, u.Tag);
@@ -353,8 +356,12 @@ public sealed partial class Koerperregeln
         k.SchliefMitFlasche = false; k.HoechsterHeute = 0; k.OedemAufgehalten = Math.Max(0, k.OedemAufgehalten - 24); k.BlendStunden = 0; k.KletterStunden = 0; k.Ueber8000 = 0; k.WarErschoepft = false;
     }
 
+    /// <summary>So viele Jahre älter machen Dauerschäden den Körper, je 0,3 und höchstens 3 (§ 10.6).</summary>
+    private double DauerJahre(Koerper k) => Math.Min(_dauerJahreBis, _dauerJahre * k._dauer.Count);
+
     /// <summary>Merkt sich das Alter, wenn es zählt. Geschieht von selbst an jedem Tagesende und zu Beginn einer Tour.</summary>
-    private static void Altert(Koerper k, DateOnly tag) => k.Alt = k.Wer.Alter(tag) is var a and > 45 ? a : 0;
+    private static void Altert(Koerper k, DateOnly tag) => k.Alt = k.Wer.Alter(tag) is var a and > AltAb ? a : 0;
+    private const int AltAb = 32;       // mit 35 geht es los, Dauerschäden machen bis zu 3 Jahre älter
 
     /// <summary>Nur Anpassung, Höhenkrankheit und Auszehrung eines Tages, ohne Würfel. Damit plant man die Tage zum Anpassen (P172, P173).</summary>
     public void TagNurHoehe(Koerper k, double schlaf, double hoch, bool flasche)

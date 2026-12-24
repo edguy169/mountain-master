@@ -59,7 +59,11 @@ public sealed class Route
 }
 
 /// <summary>Gipfel, Scharte, Hütte, Lagerplatz, markante Stelle oder anderer Ort aus orte.json.</summary>
-public sealed record Bergort(int Nr, string Art, string Name, double X, double Y, double Z, int Feld, int? Baujahr, int? Lager, string? Dienst, string? Unterkunft, string? NebengipfelVon);
+public sealed record Bergort(int Nr, string Art, string Name, double X, double Y, double Z, int Feld, int? Baujahr, int? Lager, string? Dienst, string? Unterkunft, string? NebengipfelVon, int? Abriss = null)
+{
+    /// <summary>Steht er in diesem Jahr? Ab dem Baujahr, und bis zum Jahr des Abrisses, denn abgerissen wird erst nach der Saison (P169). Ohne Baujahr steht er schon immer.</summary>
+    public bool StehtIm(int jahr) => (Baujahr is not int b || b <= jahr) && (Abriss is not int a || jahr <= a);
+}
 
 /// <summary>
 /// Ein Wandnetz, also eine steile Wand als Raster von vorn. Zeile 0 ist unten, Säule 0 links. Im Speicher bleibt die Feldnummer je Punkt

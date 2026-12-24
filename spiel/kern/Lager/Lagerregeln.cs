@@ -25,7 +25,7 @@ public sealed class Lagerregeln
     public double MaterialKg { get; }
     private readonly double _zeltFlach, _zeltSchnee, _zeltSteil, _hochSturm, _hochAb, _allein, _wieder, _flachlegen, _hoehleAbCm, _mauer, _matte, _matteAb, _ledge, _ledgeAb, _bohr;
     private readonly int _bohrZahl, _rissBis;
-    private readonly Tabelle _hoehle, _hoehleKlappt;
+    private readonly Tabelle _hoehle, _hoehleKlappt, _reicht;
     internal readonly double SchutzMeter, SchutzHoehe;
     internal readonly double[] SchneeMal, Sturm, Orkan, Weht;
     internal readonly double AndererTag, SchneeStufe, BewohntMal, FlachMal, BesserMal, UeberlebenWeniger, SetztSich, Tauen, Regen, AbgedecktMal, FlascheJahr, SeilMal, BruchTage, FirnTage;
@@ -56,7 +56,7 @@ public sealed class Lagerregeln
         var f = d.GetProperty("finden"); _sichtbar = Z(f, "sichtbar_bis_cm"); _stoff = Z(f, "stoff_bis_cm"); _verloren = Z(f, "verloren_ab_cm"); _suchen = Z(f, "je_punkt_orientierung"); _suchenMax = Z(f, "hoechstens"); _stange = Z(f, "stange_mal"); _frei = Z(f, "freilegen_stunden"); _freiTief = Z(f, "freilegen_tief_stunden"); _freiAllein = Z(f, "allein_mal"); _freiHoch = Z(f, "hoch_mal");
         var v = d.GetProperty("vorraete"); Weht = JePlatz(v.GetProperty("weht_davon")); AbgedecktMal = Z(v, "abgedeckt_mal"); AbdeckenStunden = Z(v, "abdecken_stunden"); StangeKg = Z(v, "stange_kg"); FlascheJahr = Z(v, "flasche_verliert_teile_im_jahr"); SeilMal = Z(v, "seil_schlechter_mal");
         _essen = v.GetProperty("essen_haelt_tage").EnumerateObject().Select(p => (double.Parse(p.Name, System.Globalization.CultureInfo.InvariantCulture), p.Value.GetDouble())).OrderBy(p => p.Item1).ToArray();
-        BruchTage = Z(d.GetProperty("gletscher_weg_nach_tagen"), "bruch"); FirnTage = Z(d.GetProperty("gletscher_weg_nach_tagen"), "firn"); _strecken = Z(d, "essen_strecken");
+        BruchTage = Z(d.GetProperty("gletscher_weg_nach_tagen"), "bruch"); FirnTage = Z(d.GetProperty("gletscher_weg_nach_tagen"), "firn"); _strecken = Z(d, "essen_strecken"); _reicht = new Tabelle(d.GetProperty("essen_reicht_laenger"));
     }
 
     // ---- Wo man was aufbauen kann (P123) --------------------------------------------------------------------------------------------------
@@ -211,5 +211,13 @@ public sealed class Lagerregeln
     }
 
     /// <summary>Reicht das Essen nicht bis einen Tag nach dem geplanten Ende, gibt es halbe Rationen (P170).</summary>
-    public double RationJeTag(double rationen, int leute, double tageBisEnde) => rationen <= 0 ? 0 : rationen >= leute * (tageBisEnde + 1) ? 1 : _strecken;
+    /// <param name="ueberleben">Von dem, der es im Lager am besten kann. Mit ihm reicht dasselbe länger, siehe <see cref="ReichtMal"/>.</param>
+    public double RationJeTag(double rationen, int leute, double tageBisEnde, double ueberleben = 0) => rationen <= 0 ? 0 : rationen * ReichtMal(ueberleben) >= leute * (tageBisEnde + 1) - 1e-9 ? 1 : _strecken;
+
+    /// <summary>Wievielmal so lange Essen und Gas reichen, wenn jemand mit so viel Überleben sie einteilt: bis 2 gar nicht länger, mit 5 um 10 % und ab 8 um 20 %.</summary>
+    public double ReichtMal(double ueberleben) => _reicht[ueberleben];
+
+    /// <summary>So viele Tagesrationen gehen dabei wirklich weg.</summary>
+    /// <param name="satt">Wie viel jeder bekommt, 1 ist satt.</param>
+    public double Verbrauch(int leute, double tage, double satt, double ueberleben) => leute * tage * satt / ReichtMal(ueberleben);
 }

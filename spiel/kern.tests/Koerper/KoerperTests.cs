@@ -93,7 +93,7 @@ public static class KoerperTests
         Nah(20, Regeln.NachtBringt(k, 4, ImZelt, Luft(3000), false), 1e-9, "Schlaf zählt nach Stunden");
         // Ein Ruhetag im Basislager samt Nacht bringt rund 70 (P119)
         var b = Neu(5, ("energie", 0)); Regeln.Raste(b, 10, new Rastplatz(Platzart.Basislager), Luft(5300), R); Regeln.Schlafe(b, 8, new Rastplatz(Platzart.Basislager), Luft(5300), R); Nah(70, b.Energie, 1e-9, "Ruhetag im Basislager");
-        Nah(40 * 1.12, Regeln.NachtBringt(Neu(Mensch(5, eigenschaften: "FAST_RECOVERY")), 8, ImZelt, Luft(3000), false), 1e-9, "schnelle Erholung"); foreach (var (alter, kraft, ausdauer) in new[] { (40, 10, 10), (55, 9.5, 9.8), (65, 8.9, 9.6), (80, 7.6, 8.4) }) { var alt = Neu(Mensch(10, alter: alter)); Regeln.BeginneTour(alt, new Zufall(1), Mai1963); Nah(kraft, alt.Koennen(Faehigkeit.Kraft), 1e-9, $"Kraft höchstens mit {alter}"); Nah(ausdauer, alt.Koennen(Faehigkeit.Ausdauer), 1e-9, $"Ausdauer höchstens mit {alter}"); }
+        Nah(40 * 1.12, Regeln.NachtBringt(Neu(Mensch(5, eigenschaften: "FAST_RECOVERY")), 8, ImZelt, Luft(3000), false), 1e-9, "schnelle Erholung"); 
         Nah(40 * .92, Regeln.NachtBringt(Neu(Mensch(5, alter: 45)), 8, ImZelt, Luft(3000), false), 1e-9, "mit 45 noch 92 %");
     }
 
@@ -222,6 +222,33 @@ public static class KoerperTests
         Nah(.5, tot / (double)geblieben, .03, "wer oben bleibt, stirbt jeden Tag mit 50 %"); Ist.Gleich(4000, gerettet, "1.000 m tiefer ist man gerettet");
         // Mit Flasche zählt die Lücke über 6.000 m nur halb
         var x = Neu(5); Nah(45 * (1000 + 1000 - 1450) / 1000.0, Regeln.KrankAenderung(x, 8000, 5000, true), 1e-9, "Lücke mit Flasche"); Nah(45 * (3000 - 1450) / 1000.0, Regeln.KrankAenderung(x, 8000, 5000, false), 1e-9, "Lücke ohne Flasche");
+    }
+
+    [Pruefung]
+    public static void So_hoch_kommt_der_Koerper_im_Alter_noch()
+    {
+        // Tabelle aus dem Konzept (§ 10.6): Kraft, Ausdauer, steile Wände (Fels ab 5), Frontzacken (Eis ab 5). Dazwischen gleichmäßig, über 80 wie mit 80
+        (double, double, double, double) Werte(int alter, int dauer = 0, int koennen = 10)
+        {
+            var o = new System.Text.Json.Nodes.JsonObject(); if (dauer > 0) o["dauer"] = new System.Text.Json.Nodes.JsonArray(Enumerable.Range(0, dauer).Select(_ => (System.Text.Json.Nodes.JsonNode)new System.Text.Json.Nodes.JsonArray("Gehirnerschuetterung", 1)).ToArray());
+            var k = Koerper.Laden(o, Mensch(koennen, alter: alter), Regeln); Regeln.BeginneTour(k, new Zufall(1), Mai1963); return (k.Koennen(Faehigkeit.Kraft), k.Koennen(Faehigkeit.Ausdauer), k.Koennen(Faehigkeit.Fels, 9), k.Koennen(Faehigkeit.Eis, 9));
+        }
+        foreach (var (alter, kraft, ausdauer, wand, tritt) in new (int, double, double, double, double)[] { (20, 10, 10, 10, 10), (35, 10, 10, 10, 10), (40, 9.95, 10, 10, 10), (45, 9.9, 10, 10, 10), (50, 9.7, 9.9, 9.9, 9.95), (55, 9.5, 9.8, 9.8, 9.9), (60, 9.2, 9.7, 9.35, 9.75), (65, 8.9, 9.6, 8.9, 9.6), (70, 8.5, 9.2, 8.2, 9), (75, 8, 8.8, 7.6, 8.4), (80, 7.6, 8.4, 6.9, 7.9), (90, 7.6, 8.4, 6.9, 7.9) })
+        {
+            var (a, b, c, d) = Werte(alter); Nah(kraft, a, 1e-9, $"Kraft höchstens mit {alter}"); Nah(ausdauer, b, 1e-9, $"Ausdauer höchstens mit {alter}"); Nah(wand, c, 1e-9, $"lange steile Wände höchstens mit {alter}"); Nah(tritt, d, 1e-9, $"Frontzacken höchstens mit {alter}");
+        }
+        // Jeder Dauerschaden macht 0,3 Jahre älter, höchstens 3 Jahre. Mit 62 und zehn davon ist der Körper 65
+        Nah(8.9, Werte(62, 10).Item1, 1e-9, "zehn Dauerschäden machen drei Jahre"); Nah(8.9, Werte(62, 25).Item1, 1e-9, "mehr werden es nicht"); Nah(8.9 + .18, Werte(62).Item1, 1e-9, "ohne Dauerschäden"); Nah(8.9, Werte(62, 10).Item3, 1e-9, "auch in steilen Wänden");
+        var alt = Neu(Mensch(10, alter: 70)); Regeln.BeginneTour(alt, new Zufall(1), Mai1963); Nah(10, alt.Koennen(Faehigkeit.Fels, 4), 1e-9, "in leichtem Fels zählt es nicht"); Nah(10, alt.Koennen(Faehigkeit.Orientierung), 1e-9, "Orientierung altert nicht"); Nah(6, Werte(70, 0, 6).Item3, 1e-9, "wer darunter liegt, merkt nichts");
+    }
+
+    [Pruefung]
+    public static void Leichter_und_tiefer_Schlaf()
+    {
+        foreach (var (e, nacht, gefahr) in new[] { ("LIGHT_SLEEPER", 1.15, 1.2), ("HEAVY_SLEEPER", .85, .78), ("", 1.0, 1.0) })
+        {
+            var k = Neu(e == "" ? Mensch(5) : Mensch(5, eigenschaften: e), ("energie", 10)); Nah(gefahr, k.MerktNachtsGefahrMal, 1e-9, $"{e}: merkt nachts Gefahren so viel öfter"); Nah(40 - 15 * nacht, Regeln.NachtBringt(k, 8, Draussen, Luft(3000), false), 1e-9, $"{e}: so stören schlechte Nächte");
+        }
     }
 
     [Pruefung]

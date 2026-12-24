@@ -160,7 +160,8 @@ public sealed class Lagerplaner
         (int)Math.Round((steigstunden * Sauerstoff.JeStundeGehen + naechte * 8 * Sauerstoff.JeStundeSchlaf) / Sauerstoff.Voll * (1 + reserve), MidpointRounding.ToEven) + ohneFlasche;
 
     /// <summary>Tagesrationen für eine Tour, aufgerundet auf halbe.</summary>
-    public double Rationen(int leute, double tage, double reserve) => Math.Ceiling(leute * tage * (1 + reserve) * 2 - 1e-9) / 2;
+    /// <param name="ueberleben">Von dem, der es am besten kann. Dann reicht weniger (Konzept, "Vorräte einteilen").</param>
+    public double Rationen(int leute, double tage, double reserve, double ueberleben = 0) => Math.Ceiling(Regeln.Verbrauch(leute, tage, 1 + reserve, ueberleben) * 2 - 1e-9) / 2;
 
     // ---- Gruppen ohne Chef (P182) ---------------------------------------------------------------------------------------------------------------
 

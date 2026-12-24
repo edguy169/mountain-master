@@ -170,6 +170,21 @@ public sealed class Lagerbuch
         l.ZuletztBenutzt = Wetter.TagNr(tag);
     }
 
+    /// <summary>
+    /// Alle im Lager essen einen Tag lang daraus. Gibt, wie viel jeder bekommt: 1 satt, die Hälfte, wenn es sonst nicht bis einen Tag nach dem Ende reicht (P170), 0 wenn nichts da ist.
+    /// Wer Überleben gut kann, teilt es für alle ein.
+    /// </summary>
+    public double Iss(Lager l, DateOnly tag, IReadOnlyCollection<Koerper> leute, double tageBisEnde)
+    {
+        HoleNach(l, tag);
+        if (leute.Count == 0) return 0;
+        double ueberleben = leute.Max(k => k.Koennen(Faehigkeit.Ueberleben)), satt = Regeln.RationJeTag(l.Vorrat.Rationen, leute.Count, tageBisEnde, ueberleben), braucht = Regeln.Verbrauch(leute.Count, 1, satt, ueberleben);
+        if (braucht <= 0) return 0;
+        double da = l.Vorrat.Nimm(braucht).Rationen;
+        l.ZuletztBenutzt = Math.Max(l.ZuletztBenutzt, Wetter.TagNr(tag));
+        return satt * da / braucht;
+    }
+
     /// <summary>Flickt ein angeschlagenes Zelt. Kaputte sind am Berg nicht zu reparieren.</summary>
     public bool Flicke(Lager l, int zelt, double ueberleben)
     {

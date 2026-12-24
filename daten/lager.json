@@ -44,6 +44,7 @@
  },
  "gletscher_weg_nach_tagen": {"bruch": 365, "firn": 1095},
  "essen_strecken": 0.5,
+ "essen_reicht_laenger": {"_": "Startwert vom Betreuer, das Konzept nennt keine Zahl: So viel länger reichen Essen und Gas nach Überleben", "2": 1, "5": 1.1, "8": 1.2},
  "planer": {
   "abstand_stunden": {"Viele": 4, "Normal": 6, "Wenige": 9},
   "hoechstens_stunden": 9, "reicht_nicht_unter": 0.6, "gipfeltag_stunden": 16,
@@ -63,5 +64,5 @@
   "steigeisen_grad": 35, "pickel_grad": 25, "eisgeraete_ab": 5, "helm_ab": 3, "wand_grad": 60, "suchgeraet_ab_jahr": 1980, "biwaksack_ab_stunden": 6,
   "material_preis": {"1963": 125, "1970": 119, "1980": 106, "1990": 94, "2000": 88, "2010": 81, "2020": 75}
  },
- "annahme": ["bauen.allein_mal", "bauen.schneehoehle_ab_cm", "bauen.windmauer_stunden", "zelt.ueberleben_hoechstens_weniger gleichmäßig bis Überleben 10", "windschutz.hoehe_m auch fürs Abfallen", "vorraete.essen_haelt_tage (2 Monate sind 61 Tage)"]
+ "annahme": ["essen_reicht_laenger", "bauen.allein_mal", "bauen.schneehoehle_ab_cm", "bauen.windmauer_stunden", "zelt.ueberleben_hoechstens_weniger gleichmäßig bis Überleben 10", "windschutz.hoehe_m auch fürs Abfallen", "vorraete.essen_haelt_tage (2 Monate sind 61 Tage)"]
 }

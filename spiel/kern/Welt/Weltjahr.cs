@@ -86,7 +86,7 @@ public sealed class Weltjahr
 
         // Unterkünfte ohne Baujahr auf der Karte: Die Liste der Lager weiß, ob es sie 1963 schon gab
         var schon1963 = daten["lager_und_huetten"].EnumerateArray().Where(e => Text(e, "prebuilt_1963") == "YES").Select(e => Text(e, "camp_id") ?? "").ToHashSet(StringComparer.Ordinal);
-        _steht = gelaende.Orte.Select(o => o.Baujahr is int b ? b <= jahr : true).ToArray();
+        _steht = gelaende.Orte.Select(o => o.StehtIm(jahr)).ToArray();
         UnterkunftOhneBaujahr = gelaende.Orte.Where(o => o.Art == "huette" && o.Baujahr is null && !(o.Unterkunft is string u && schon1963.Contains(u))).Select(o => o.Nr).ToArray();
     }
 
@@ -109,7 +109,7 @@ public sealed class Weltjahr
     /// <summary>Nummern der Routen, bei denen die Recherche weder das Jahr noch "vor 1963" kennt.</summary>
     public IEnumerable<int> UngeklaerteRouten => Enumerable.Range(0, Routen.Count).Where(i => Routen[i] == Routenstand.Ungeklaert);
 
-    /// <summary>Steht dieser Ort in diesem Jahr schon (Hütte, Zeltplatz, Bahnhof)? Ohne Baujahr heißt es ja.</summary>
+    /// <summary>Steht dieser Ort in diesem Jahr (Hütte, Zeltplatz, Bahnhof)? Ohne Baujahr heißt es ja, nach dem Abriss nein.</summary>
     public bool Steht(int ort) => _steht[ort];
     /// <summary>Hütten, bei denen niemand weiß, seit wann es sie gibt.</summary>
     public IReadOnlyList<int> UnterkunftOhneBaujahr { get; }

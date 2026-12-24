@@ -40,11 +40,15 @@
   "ohne_essen_mal": 0.5,
   "alter": {"35": 1, "45": 0.92, "55": 0.83, "65": 0.74, "70": 0.7, "75": 0.66, "80": 0.62},
   "schnell_langsam": 0.12,
-  "schlaf_gestoert": 0.15
+  "schlaf_gestoert": 0.15,
+  "merkt_gefahr_mal": {"_": "Leichter und tiefer Schlaf (P15)", "leicht": 1.2, "tief": 0.78}
  },
  "alter_hoechstens": {
   "Kraft": {"35": 10, "45": 9.9, "55": 9.5, "65": 8.9, "70": 8.5, "75": 8, "80": 7.6},
-  "Ausdauer": {"45": 10, "55": 9.8, "65": 9.6, "70": 9.2, "75": 8.8, "80": 8.4}
+  "Ausdauer": {"45": 10, "55": 9.8, "65": 9.6, "70": 9.2, "75": 8.8, "80": 8.4},
+  "SteileWand": {"45": 10, "55": 9.8, "65": 8.9, "70": 8.2, "75": 7.6, "80": 6.9},
+  "Frontzacken": {"45": 10, "55": 9.9, "65": 9.6, "70": 9, "75": 8.4, "80": 7.9},
+  "je_dauerschaden_jahre": 0.3, "dauerschaden_hoechstens_jahre": 3
  },
  "auszehrung": {
   "je_woche_ab_m": {"5500": 2, "6000": 5, "6500": 10, "7000": 20, "7500": 35, "8000": 70},
@@ -213,7 +217,7 @@
  "annahme": [
   "energie.abseilen_je_stunde", "energie.hoehe unter 6.000 m", "energie.mehrverbrauch_nach_koennen für 8 und 10 aus den Worten", "erholung.platz.Biwaksack", "erholung.ohne_essen_mal", "erholung.schlaf_gestoert wirkt auf das, was eine Nacht weniger bringt",
   "kaelte Schuhe aus Kunststoff zählen nur für die Füße", "hunger.satt_macht_gut_je_tag", "durst.trinken_macht_gut_je_tag", "hitze.ganzer_tag_stunden", "hitze.hitzschlag_nach_tagen", "schneeblind.schwer_nach_stunden",
-  "naesse Halb nass trocknet in der halben Zeit", "naesse Draußen ohne Frost und ohne Sonne trocknet es wie im Zelt", "naesse Ein Biwaksack hält den Regen ab, in der Hängematte und im Portaledge nicht",
+  "alter_hoechstens Steile Wände und kleine Tritte zählen in Fels und Eis ab Wert 5, wie bei den Dauerschäden", "naesse Halb nass trocknet in der halben Zeit", "naesse Draußen ohne Frost und ohne Sonne trocknet es wie im Zelt", "naesse Ein Biwaksack hält den Regen ab, in der Hängematte und im Portaledge nicht",
   "krankheiten.lungenentzuendung.oben_ab_m", "fortkommen Beinbruch leicht, Handgelenk leicht und sehr schwer, wo es die Stufe nicht gibt", "heilen.brueche"
  ]
 }

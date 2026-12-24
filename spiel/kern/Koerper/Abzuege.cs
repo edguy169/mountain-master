@@ -94,7 +94,12 @@ public sealed partial class Koerperregeln
         if (k._dauer.Count > 0 && (f is not (Faehigkeit.Fels or Faehigkeit.Eis) || feldwert >= _dauerAbWert)) s += DauerAbzug(k, i);
         // Mehr als das Alter oder ein Herzschaden zulässt, geht nicht
         if (f == Faehigkeit.Ausdauer && k.Herzschaden) s = Math.Max(s, k.Wer[f] - _herzHoechstens);
-        if (k.Alt > 0 && (f is Faehigkeit.Kraft or Faehigkeit.Ausdauer)) s = Math.Max(s, k.Wer[f] - (f == Faehigkeit.Kraft ? _alterKraft : _alterAusdauer)[k.Alt]);
+        if (k.Alt > 0)
+        {
+            // ANNAHME: Lange steile Wände und kleine Tritte sind Fels und Eis ab Wert 5, dieselbe Grenze wie bei verlorenen Zehen und Fingern (P121)
+            var hoechstens = f switch { Faehigkeit.Kraft => _alterKraft, Faehigkeit.Ausdauer => _alterAusdauer, Faehigkeit.Fels when feldwert >= _dauerAbWert => _alterWand, Faehigkeit.Eis when feldwert >= _dauerAbWert => _alterTritt, _ => null };
+            if (hoechstens is not null) s = Math.Max(s, k.Wer[f] - hoechstens[k.Alt + DauerJahre(k)]);
+        }
         return s;
     }
 

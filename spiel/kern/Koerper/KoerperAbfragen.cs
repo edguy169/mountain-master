@@ -40,6 +40,11 @@ public sealed partial class Koerper
     public bool EntscheidetMit => !Tot && !Benommen && !KaumAnsprechbar;
     /// <summary>Jeder mit Ödem, schwerer Unterkühlung oder einer Verletzung ab schwer will sofort hinunter (P322).</summary>
     public bool WillSofortHinunter => Regeln.WillHinunter(this);
+    /// <summary>
+    /// Wievielmal so oft er nachts eine Gefahr merkt, zum Beispiel einen Hang, der abgeht, oder ein Zelt, das nachgibt. Leichter Schlaf 1,2-mal, tiefer 0,78-mal (P15).
+    /// Am Tag zählt es nicht.
+    /// </summary>
+    public double MerktNachtsGefahrMal => Merkmale.MerktGefahr;
     /// <summary>Hände oder Füße taub. Dann fällt nach einem Fehlversuch öfter etwas herunter.</summary>
     public bool TaubeHaende => FrostHaende >= Regeln.TaubAb;
     public bool TaubeFuesse => FrostFuesse >= Regeln.TaubAb;

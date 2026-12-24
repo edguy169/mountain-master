@@ -127,6 +127,38 @@ public static class LagerTests
     }
 
     [Pruefung]
+    public static void Mit_Ueberleben_reicht_das_Essen_laenger()
+    {
+        // Startwerte: mit 2 gar nicht, mit 5 um 10 %, mit 8 um 20 % länger, dazwischen gleichmäßig
+        foreach (var (u, mal) in new[] { (1, 1.0), (2, 1), (3, 1 + .1 / 3), (5, 1.1), (8, 1.2), (10, 1.2) })
+        {
+            Nah(mal, L.ReichtMal(u), 1e-9, $"mit Überleben {u}"); Nah(20 / mal, L.Verbrauch(4, 5, 1, u), 1e-9, "so viele Rationen gehen weg"); Nah(10 / mal, L.Verbrauch(4, 5, .5, u), 1e-9, "halbe Rationen halb so viele");
+            // Ein Lager mit 60 Rationen für zwei: so viele Tage werden sie satt
+            var w = Welt(1966, 3); var b = Buch(w); var tag = new DateOnly(1966, 7, 1); int feld = Enumerable.Range(0, w.Gelaende.N).First(f => w.Gelaende.Lager[f] >= 2 && w.Gelaende.Z[f] > 3200); var l = b.Baue(feld, 1, tag, 1); b.LegeAb(l, new Vorraete { Rationen = 60 }, tag);
+            var leute = new[] { Neu(Mensch(3, ueberleben: 1)), Neu(Mensch(3, ueberleben: u)) }; b.ZiehEin(l, tag, leute); int satt = 0; double summe = 0; for (int d = 0; d < 60; d++) { double x = b.Iss(l, tag.AddDays(d), leute, 0); summe += x; if (x >= 1 - 1e-9) satt++; }
+            Nah(30 * mal, summe, 1e-6, $"mit {u} reicht es {30 * mal:0.#} Tage, der Beste zählt"); Ist.Wahr(satt >= 30 * mal - 2, "bis kurz vor dem Ende satt"); Nah(0, l.Vorrat.Rationen, 1e-9, "dann ist es leer"); Nah(0, b.Iss(l, tag.AddDays(61), leute, 0), 0, "und es gibt nichts mehr");
+        }
+        Nah(.5, L.RationJeTag(21, 2, 10), 0, "21 Rationen reichen zu zweit nicht bis einen Tag nach dem Ende"); Nah(1, L.RationJeTag(21, 2, 10, 5), 0, "mit Überleben 5 schon"); Nah(26, P.Rationen(2, 10, .3), 0, "Planer ohne Können"); Nah(24, P.Rationen(2, 10, .3, 5), 0, "mit Können packt er weniger ein");
+    }
+
+    [Pruefung]
+    public static void Huetten_stehen_vom_Baujahr_bis_zum_Abriss()
+    {
+        var g = Probenhilfe.Gelaende(Ort.Eiger); var huette = g.Orte.First(o => o.Art == "huette" && o.Baujahr is not null); int b = huette.Baujahr!.Value;
+        bool[] Steht(Bergort o, params int[] jahre) => jahre.Select(o.StehtIm).ToArray();
+        Ist.Folge(new[] { false, true, true }, Steht(huette, b - 1, b, 2020), "ab dem Baujahr"); Ist.Folge(new[] { false, true, true, false, false }, Steht(huette with { Abriss = b + 20 }, b - 1, b, b + 20, b + 21, 2020), "im Jahr des Abrisses noch, danach weg"); Ist.Folge(new[] { true, true, false }, Steht(huette with { Baujahr = null, Abriss = 1970 }, 1963, 1970, 1971), "auch ohne Baujahr");
+        // Aus der Karte bis in die Welt: dieselbe Karte, einmal mit Abriss
+        string kopie = Ort.Kopie(Ort.Wurzel());
+        try
+        {
+            string orte = Path.Combine(kopie, "massive", Ort.Yosemite, "orte.json"); var liste = JsonNode.Parse(File.ReadAllText(orte))!.AsArray(); liste[0]!["abriss"] = 1980; File.WriteAllText(orte, liste.ToJsonString());
+            var karte = new Gelaende(DatenLader.LadeMassiv(kopie, Ort.Yosemite, new LadeBericht())!); Ist.Gleich((int?)1980, karte.Orte[0].Abriss, "aus der Karte gelesen"); Weltjahr Im(int jahr) => new(JahrTests.Daten, new Ausruestung(JahrTests.Daten["ausruestung"]), karte, jahr);
+            Ist.Wahr(Im(1980).Steht(0) && !Im(1981).Steht(0) && Im(1981).Steht(1), "in der Welt von 1981 ist sie weg, die anderen nicht");
+        }
+        finally { Ort.Aufraeumen(kopie); }
+    }
+
+    [Pruefung]
     public static void Finden_und_Freilegen()
     {
         Nah(1, L.FindenJeStunde(50, 5, false, false), 0, "bis 50 cm sieht man es sofort"); Nah(1, L.FindenJeStunde(150, 5, false, false), 0, "bis 150 cm Stangen oder Stoff"); Nah(0, L.FindenJeStunde(200, 5, false, false), 0, "tiefer sucht nur, wer den Platz kennt"); Nah(.25, L.FindenJeStunde(200, 5, true, false), 1e-9, "5 % je Punkt Orientierung"); Nah(.45, L.FindenJeStunde(200, 10, true, false), 1e-9, "höchstens 45 %"); Nah(.5, L.FindenJeStunde(200, 5, true, true), 1e-9, "mit Stange doppelt so oft"); Nah(0, L.FindenJeStunde(501, 10, true, true), 0, "über 5 Meter gar nicht mehr");
