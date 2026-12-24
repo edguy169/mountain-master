@@ -10,7 +10,8 @@ public sealed class Szenenregeln
     private readonly double _pauseSzene, _pauseSatz;
     public int Saetze { get; } public int SaetzeVomWeg { get; } public int Wiederholung { get; } public int WiederholungMindestens { get; } public int GefahrAb { get; } public int GruendeHoechstens { get; }
     public double LeichtAb { get; } public double WiederFragenAb { get; } public double SteilOhneSeil { get; } public double GipfelNahM { get; } public double KaelteUnter { get; } public double HitzeAb { get; } public double EisHartUnter { get; }
-    public double MuedeUnter { get; } public double AlleinAb { get; } public double AbstiegLangAb { get; } public double LastAb { get; } public double MomentChance { get; }
+    /// <summary>So lange steht ein wörtlicher Satz noch über der Auswahl.</summary>
+    public double RedeGiltStunden { get; } public double MuedeUnter { get; } public double AlleinAb { get; } public double AbstiegLangAb { get; } public double LastAb { get; } public double MomentChance { get; }
 
     public Szenenregeln(JsonElement d)
     {
@@ -19,7 +20,7 @@ public sealed class Szenenregeln
         double Z(string n) => d.GetProperty(n).GetDouble(); var p = d.GetProperty("pause_stunden"); _pauseSzene = p.GetProperty("szene").GetDouble(); _pauseSatz = p.GetProperty("satz").GetDouble(); foreach (var x in p.GetProperty("einzeln").EnumerateObject()) _pause[Bergereignisse.Hole(x.Name).Kennung] = x.Value.GetDouble();
         Saetze = (int)Z("saetze"); SaetzeVomWeg = (int)Z("saetze_vom_weg"); Wiederholung = (int)Z("wiederholung_saetze"); WiederholungMindestens = (int)Z("wiederholung_mindestens"); GefahrAb = (int)Z("gefahr_erkannt_ab_stufe"); GruendeHoechstens = (int)Z("gruende_hoechstens");
         LeichtAb = Z("leicht_ab_punkten"); WiederFragenAb = Z("wieder_fragen_ab_gefahr"); SteilOhneSeil = Z("steil_ohne_seil"); GipfelNahM = Z("gipfel_nah_m"); KaelteUnter = Z("kaelte_unter"); HitzeAb = Z("hitze_ab"); EisHartUnter = Z("eis_hart_unter");
-        MuedeUnter = Z("muede_unter"); AlleinAb = Z("allein_ab_stunden"); AbstiegLangAb = Z("abstieg_lang_ab_stunden"); LastAb = Z("last_zu_schwer_ab"); MomentChance = Z("moment_chance");
+        MuedeUnter = Z("muede_unter"); RedeGiltStunden = Z("rede_gilt_stunden"); AlleinAb = Z("allein_ab_stunden"); AbstiegLangAb = Z("abstieg_lang_ab_stunden"); LastAb = Z("last_zu_schwer_ab"); MomentChance = Z("moment_chance");
     }
 
     /// <summary>Kommt dafür eine eigene Szene? Sonst reicht ein Satz in der nächsten. Not am Berg ist auch dann eine, wenn sie noch nicht in der Liste steht.</summary>

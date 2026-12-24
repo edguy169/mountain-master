@@ -433,6 +433,7 @@
  "hitze_ab": 30,
  "eis_hart_unter": -15,
  "muede_unter": 45,
+ "rede_gilt_stunden": 0.5,
  "allein_ab_stunden": 6,
  "abstieg_lang_ab_stunden": 4,
  "last_zu_schwer_ab": 1,
@@ -444,6 +445,7 @@
   "saetze_vom_weg: Von den höchstens vier Sätzen erzählen höchstens zwei Normales vom Weg",
   "wieder_fragen_ab_gefahr: Bei gleich schweren Stellen wird nur einmal gefragt. Neu gefragt wird, wenn dieselbe Wahl um so viele Punkte gefährlicher geworden ist (Skala aus P170)",
   "gefahr_erkannt_ab_stufe: Ab dieser Stufe der Anzeige ist eine Gefahr auffällig genug für einen Satz",
+  "rede_gilt_stunden: So lange steht über der Auswahl, was jemand wörtlich gesagt hat. Danach ist es keine Rede von jetzt mehr (FIX-5c)",
   "steil_ohne_seil, gipfel_nah_m, hitze_ab, eis_hart_unter, muede_unter, allein_ab_stunden, abstieg_lang_ab_stunden, moment_chance: nur für Sätze, sie ändern nichts am Spiel"
  ]
 }

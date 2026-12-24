@@ -22,20 +22,36 @@ public sealed record Satz(string Kennung, string Schluessel, DateOnly Tag, doubl
     internal static Satz Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<string>(), a[1]!.GetValue<string>(), DateOnly.FromDayNumber(a[2]!.GetValue<int>()), a[3]!.GetValue<double>(), a[4]!.GetValue<int>(), a[5]?.GetValue<int>(), a[6]?.GetValue<int>(), a[7]?.GetValue<int>(), a[8]?.GetValue<double>(), a[9]?.GetValue<string>(), a[10]!.GetValue<bool>()); }
 }
 
-/// <summary>Kurze englische Namen von Orten und Routen aus daten/namen_am_berg.json, bis die Karte selbst welche hat.</summary>
+/// <summary>
+/// Kurze englische Namen von Orten und Routen aus daten/namen_am_berg.json, bis die Karte selbst welche hat (K836). Zuerst gilt, was dort für diese Karte steht, dann das erste Muster, das passt.
+/// Eigennamen bleiben, wie sie sind. Ist ein Name eine deutsche Beschreibung und passt kein Muster, gibt es keinen englischen, dann steht im Satz etwas Allgemeines.
+/// </summary>
 public sealed class Bergnamen
 {
     private readonly Dictionary<string, (Dictionary<string, string> Orte, Dictionary<string, string> Routen)> _karten = new(StringComparer.Ordinal);
+    private readonly (Regex Muster, string Wird)[] _orte, _routen; private readonly Regex _deutscherOrt, _deutscheRoute; private readonly Dictionary<(string, bool), string?> _schon = new();
     public Bergnamen(JsonElement d)
     {
         static Dictionary<string, string> L(JsonElement e) => e.EnumerateObject().ToDictionary(x => x.Name, x => x.Value.GetString()!, StringComparer.Ordinal);
+        static (Regex, string)[] M(JsonElement e) => e.EnumerateArray().Select(x => (new Regex(x[0].GetString()!, RegexOptions.CultureInvariant), x[1].GetString()!)).ToArray();
         foreach (var k in d.GetProperty("karten").EnumerateObject()) _karten[k.Name] = (L(k.Value.GetProperty("orte")), L(k.Value.GetProperty("routen")));
+        _orte = M(d.GetProperty("muster_orte")); _routen = M(d.GetProperty("muster_routen")); _deutscherOrt = new(d.GetProperty("deutsch_orte").GetString()!, RegexOptions.CultureInvariant); _deutscheRoute = new(d.GetProperty("deutsch_routen").GetString()!, RegexOptions.CultureInvariant);
     }
     private static readonly Regex Klammer = new(@"\s*\([^)]*\)", RegexOptions.Compiled), Punkt = new(@"^Punkt (\d)\.?(\d{3})$", RegexOptions.Compiled);
     /// <summary>Wie in der Karte, ohne das, was in Klammern steht.</summary>
     public static string Kurz(string name) { string s = Klammer.Replace(name, "").Split(" / ")[0].Trim(); return s.Length == 0 ? name : s; }
+    /// <summary>Wie der Ort auf den Seiten heißt. Wer nicht in der Liste steht, heißt wie in der Karte.</summary>
     public string Ort(string karte, string name, bool englisch) => !englisch ? Kurz(name) : _karten.TryGetValue(karte, out var k) && k.Orte.TryGetValue(name, out var n) ? n : Punkt.Replace(Kurz(name), "Point $1$2");
     public string Route(string karte, Route r, bool englisch) => englisch && _karten.TryGetValue(karte, out var k) && k.Routen.TryGetValue(r.Id, out var n) ? n : Kurz(r.Name);
+    /// <summary>Wie er in einem Satz heißt, dort steht nie eine deutsche Beschreibung im englischen Text. null heißt, dafür gibt es keinen Namen.</summary>
+    public string? OrtImSatz(string karte, string name, bool englisch) => !englisch || _karten.TryGetValue(karte, out var k) && k.Orte.ContainsKey(name) ? Ort(karte, name, englisch) : Uebersetzt(Kurz(name), true);
+    public string? RouteImSatz(string karte, Route r, bool englisch) => !englisch || _karten.TryGetValue(karte, out var k) && k.Routen.ContainsKey(r.Id) ? Route(karte, r, englisch) : Uebersetzt(Kurz(r.Name), false);
+    private string? Uebersetzt(string kurz, bool ort)
+    {
+        if (_schon.TryGetValue((kurz, ort), out var da)) return da; string? wird = null; bool passt = false;
+        foreach (var (muster, x) in ort ? _orte : _routen) if (muster.IsMatch(kurz)) { (wird, passt) = (muster.Replace(kurz, x, 1), true); break; }
+        return _schon[(kurz, ort)] = passt ? wird : (ort ? _deutscherOrt : _deutscheRoute).IsMatch(kurz) ? null : kurz;
+    }
 }
 
 /// <summary>
@@ -62,8 +78,9 @@ public sealed class Erzaehler
     /// <summary>Die Fassung, die am besten passt und am längsten nicht dran war. null, wenn es für diese Lage keine gibt oder sie eben erst kam.</summary>
     /// <param name="belegt">Sätze, die schon für die nächste Szene vorgemerkt sind.</param>
     /// <param name="zustand">Krankheit oder Verletzung, um die es geht, wenn sie nicht im Ereignis steht.</param>
+    /// <param name="zahl">So viele sind gerade beisammen, der Spieler mitgezählt.</param>
     /// <param name="muss">Auch wenn er vor nicht langer Zeit dran war, denn ohne ihn stünde da nichts. Kurz hintereinander kommt trotzdem keiner zweimal.</param>
-    public Satz? Finde(Bergereignis e, bool allein, string? richtung, IReadOnlyList<Satz> belegt, bool muss = false, bool gesprochen = false, string? zustand = null, string? unterkunft = null)
+    public Satz? Finde(Bergereignis e, bool allein, string? richtung, IReadOnlyList<Satz> belegt, bool muss = false, bool gesprochen = false, string? zustand = null, string? unterkunft = null, int? zahl = null)
     {
         int? wer = null, wen = null, ort = null; double? uhr = null; string? linie = null, teil = null, ursache = null; var zustaende = new List<string>();
         for (int i = 0; i < e.Art.Leute.Count; i++) if (e.Art.Leute[i] == "wer") wer = e.Beteiligte[i]; else wen = e.Beteiligte[i];
@@ -78,7 +95,7 @@ public sealed class Erzaehler
                 case "verletzung": zustaende.Add(Wort(e.Werte[i])); break;
             }
         if (zustand is not null) zustaende.Add(zustand);
-        return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
+        return Finde(e, Berglage(e.Feld, e.Tag, e.Uhr, wer, wen, ort, allein, richtung, teil, zustaende, ursache) with { Unterkunft = unterkunft, Zahl = zahl }, wer, wen, ort, uhr, linie, belegt, muss, gesprochen);
     }
 
     internal Satz? Finde(Bergereignis e, Berglage lage, int? wer, int? wen, int? ort, double? uhr, string? linie, IReadOnlyList<Satz> belegt, bool muss, bool gesprochen)
@@ -103,6 +120,8 @@ public sealed class Erzaehler
 
     /// <summary>War dieser Text eben erst dran?</summary>
     public bool EbenErst(string schluessel) => _dran.TryGetValue(schluessel, out int n) && _zahl - n < _r.WiederholungMindestens;
+    /// <summary>Wann er zuletzt dran war, gezählt in Sätzen, noch nie ist 0.</summary>
+    internal int ZuletztDran(string schluessel) => _dran.GetValueOrDefault(schluessel);
     /// <summary>Der Satz wird jetzt gelesen.</summary>
     public void Gelesen(Satz s) => _dran[s.Schluessel] = ++_zahl;
 
@@ -168,11 +187,11 @@ public sealed class Erzaehler
     /// <summary>Name des Orts. Ohne Namen nennt er die Höhe.</summary>
     public string Ortsname(int ort, bool? englisch = null)
     {
-        bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; if (ort >= 0) return _namen.Ort(g.Ordner, g.Orte[ort].Name, en);
+        bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; var g = _k.Gelaende!; if (ort >= 0 && _namen.OrtImSatz(g.Ordner, g.Orte[ort].Name, en) is { } name) return name; if (ort >= 0) ort = -1 - g.Orte[ort].Feld;
         if (Lager?.Invoke(-1 - ort) is { } lager) return lager == 0 ? _k.Texte.HoleIn(en, "szene.basislager") : _k.Texte.HoleIn(en, "szene.lager", ("zahl", lager));
         return _k.Texte.HoleIn(en, "szene.ort_hoehe", ("hoehe", _fmt.Meter(Math.Round(g.Z[-1 - ort] / 10.0) * 10)));
     }
-    public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.Route(_k.Gelaende.Ordner, r, en) : _k.Texte.HoleIn(en, "szene.eigene_linie"); }
+    public string Linienname(string linie, bool? englisch = null) { bool en = englisch ?? _k.Texte.Sprache == Texte.Grundsprache; return _k.Gelaende!.Route(linie) is { } r ? _namen.RouteImSatz(_k.Gelaende.Ordner, r, en) ?? _k.Texte.HoleIn(en, "szene.die_route") : _k.Texte.HoleIn(en, "szene.eigene_linie"); }
 
     /// <summary>Gerechnet wird in Minuten, gezeigt werden volle Stunden (P38).</summary>
     public string Uhr(double uhr, bool? englisch = null)

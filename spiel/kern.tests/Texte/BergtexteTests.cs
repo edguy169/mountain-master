@@ -87,16 +87,34 @@ public static class BergtexteTests
                 foreach (string g in Bausteine())
                     foreach (string w in wetter)
                         foreach (string z in zeiten)
-                            for (int i = 0; i < 4; i++)
+                            for (int i = 0; i < 6; i++)
                             {
                                 // Ohne Höhe, Eigenschaften und alles, was nicht jedes Ereignis mitbringt: das ist der ärmste Fall
-                                var lage = new Berglage(p, g, new[] { w }, z, Allein: (i & 1) == 0, Richtung: (i & 2) == 0 ? "auf" : "ab");
+                                int zahl = i / 2 + 1; var lage = new Berglage(p, g, new[] { w }, z, Allein: zahl == 1, Richtung: (i & 1) == 0 ? "auf" : "ab") { Zahl = zahl };
                                 int n = Berg.Passende(e.Kennung, lage).Count, soll = e.Nach is not null ? 1 : e.Haeufig ? 4 : 2;
-                                if (n < soll) fehler.Add($"{e.Kennung} {p} {(lage.Allein == true ? "allein" : "in der Gruppe")}, {lage.Richtung}: {n}");
+                                if (n < soll) fehler.Add($"{e.Kennung} {p} {(zahl == 1 ? "allein" : zahl == 2 ? "zu zweit" : "zu dritt")}, {lage.Richtung}: {n}");
                             }
         // Was sich nur nach etwas Bestimmtem unterscheidet, prüft der nächste Test
         fehler.RemoveWhere(f => L.Value[f.Split(' ')[0]].Nach is not null);
         Leer(fehler, "Zu wenig passende Fassungen");
+    }
+
+    /// <summary>FIX-5c, Fund C1: Zu zweit gibt es kein everybody und keine others, zu dritt kein both.</summary>
+    [Pruefung]
+    public static void Die_Saetze_passen_zur_Zahl_der_Leute()
+    {
+        var viele = new Regex(@"\b(everybody|everyone|the others|the rest (of you (are|stand|have)|follow|stay|look)|all of (you|us)|you all(?! right))\b", RegexOptions.IgnoreCase); var beide = new Regex(@"\byou( have| had)? both\b|\bwe('ll| are| have)? both\b|\bthe two of you\b", RegexOptions.IgnoreCase);
+        // Hier ist gemeint, wer sonst da ist: das ganze Lager, andere Teams, die Leute im Tal, oder nur der Spieler und der, von dem der Satz handelt
+        var anders = new[] { "funk_", "warnung_funk", "plan_", "gipfelteam", "nicht_im_gipfelteam", "auftrag", "versprechen_", "ein_hochtraeger", "abbruch", "arzt_rat", "wer_macht_weiter", "posten_frei", "vorbeigelassen", "ueberholt", "engstelle", "konkurrenten", "andere_waren_zuerst", "notruf_", "markante_stelle", "bohrhaken", "wird_hell", "fremder", "heimgehen", "erkundung" };
+        var fehler = new List<string>();
+        foreach (var (k, f, text) in Alle())
+        {
+            if (anders.Any(a => k.StartsWith("berg." + a, StringComparison.Ordinal))) continue; string? leute = f.Worte.Where(w => w.Was == "leute").Select(w => w.Werte[0]).FirstOrDefault();
+            if (viele.IsMatch(text) && leute != "viele") fehler.Add($"{f.Schluessel} passt erst ab drei Leuten: {text}"); if (beide.IsMatch(text) && leute != "zweit" && f.Person is null) fehler.Add($"{f.Schluessel} passt nur zu zweit: {text}");
+        }
+        Leer(fehler, "Falsche Zahl der Leute");
+        foreach (string s in new[] { "einstieg_10", "neue_stelle_5", "umkehr_10", "wird_dunkel_8", "abstieg_lang_9", "nacht_8", "will_biwakieren_8" }) { var f = Alle().Single(x => x.F.Schluessel == "berg." + s).F; Berglage L(int n) => new(f.Person, Zeit: "nacht", Allein: n == 1, Eigenschaften: new[] { "cautious" }) { Zahl = n }; Ist.Wahr(!f.Passt(L(1)) && !f.Passt(L(2)) && f.Passt(L(3)) && f.Passt(L(4)), s + " erst ab drei"); }
+        foreach (string s in new[] { "will_biwakieren_6", "muede_17" }) { var f = Alle().Single(x => x.F.Schluessel == "berg." + s).F; Berglage L(int n) => new(f.Person, Allein: n == 1) { Zahl = n }; Ist.Wahr(f.Passt(L(2)) && !f.Passt(L(3)), s + " nur zu zweit"); }
     }
 
     [Pruefung]

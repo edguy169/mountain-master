@@ -123,15 +123,19 @@ public sealed partial class Szenenfolge
     {
         if (ZuEnde) return; var g = _b.Gruppe; var neu = _b.Schau(); if (g is not null) foreach (var x in neu) Merke(g, x);
         if (g is not null) foreach (var m in _t.Notmeldungen) Merke(g, m); _t.Notmeldungen.Clear();
+        _warenDa = _b.Gruppe?.Lebende.Count() ?? 0;
         foreach (var b in _b.Beraten) { if (_selbstGewaehlt) { _selbstGewaehlt = false; continue; } if (Grund(b) is { } a) Alleingaenge.Add(a); } _b.Beraten.Clear();
     }
+
+    /// <summary>So viele waren sie vor dem letzten Schritt. Wo gerade jemand stirbt, zählt er noch mit.</summary>
+    private int _warenDa;
 
     private void Merke(Berggruppe g, Beobachtung x, bool muss = false, bool gesprochen = false)
     {
         var e = x.E; string k = e.Kennung; var wer = e.Beteiligte.Count > 0 ? e.Beteiligte[0] : (int?)null; string schluessel = e.Art.Gruppe is Ereignisgruppe.Koerper or Ereignisgruppe.Kopf or Ereignisgruppe.Entscheidung && wer is not null ? k + "|" + wer : k == "berg.gelaende_neu" ? k + "|" + _k.Gelaende!.Baustein[e.Feld] : k;
         double t = Stunden(e.Tag.ToDateTime(TimeOnly.MinValue).AddHours(e.Uhr)); if (_zuletzt.TryGetValue(schluessel, out double vor) && !muss && (_r.Einmal(k) || t - vor < _r.Pause(k))) return;
-        foreach (int p in e.Beteiligte) Erzaehler.Kommt(p); bool allein = g.Lebende.Count() == 1; string richtung = g.Abwaerts ? "ab" : "auf";
-        var s = Erzaehler.Finde(e, allein, richtung, _wartet, muss, gesprochen, x.Zustand, x.Unterkunft); if (s is null && _r.IstSzene(k)) s = Erzaehler.Finde(e, allein, richtung, _wartet, true, gesprochen, x.Zustand, x.Unterkunft); if (s is null) return;
+        foreach (int p in e.Beteiligte) Erzaehler.Kommt(p); int da = g.Lebende.Count(), zahl = e.Art.Gruppe == Ereignisgruppe.Not ? Math.Max(da, _warenDa) : da; bool allein = da == 1; string richtung = g.Abwaerts ? "ab" : "auf";
+        var s = Erzaehler.Finde(e, allein, richtung, _wartet, muss, gesprochen, x.Zustand, x.Unterkunft, zahl); if (s is null && _r.IstSzene(k)) s = Erzaehler.Finde(e, allein, richtung, _wartet, true, gesprochen, x.Zustand, x.Unterkunft, zahl); if (s is null) return;
         _zuletzt[schluessel] = t; _wartet.Add(s);
     }
 
@@ -206,6 +210,10 @@ public sealed partial class Szenenfolge
         if (ende) _wartet.RemoveAll(s => !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Wetter or Ereignisgruppe.Gefahr or Ereignisgruppe.Seil);
         if (not is not null) { var (d, h) = Vorausschau.Zeit(g.Jetzt); if (!Erzaehler.EbenErst(Notfalltexte.Schluessel(not.Aussicht))) gesagt.Add(new Satz("", Notfalltexte.Schluessel(not.Aussicht), d, h, g.Feld)); if (_wartet.Count == 0) MerkeJetzt(g, "berg.braucht_hilfe", not.Opfer.Nummer, null, gesagt.Count == 0); }
         if (team is { Art: Teamfragenart.Helfen } && _wartet.All(s => Gruppe(s) != Ereignisgruppe.Not)) MerkeJetzt(g, "berg.notruf_gehoert"); else if (team is { Art: Teamfragenart.Zusammen } && _wartet.All(s => s.Kennung != "berg.zusammen_frage")) { Erzaehler.Kommt(team.Andere.Sprecher(team.Ihre).Nummer); MerkeJetzt(g, "berg.zusammen_frage", team.Andere.Sprecher(team.Ihre).Nummer); }
+        // Was jemand sagte, steht mit seinem Bild über der Auswahl, als sagte er es jetzt. Ist es länger her, gehört es nicht mehr dorthin
+        _wartet.RemoveAll(s => s.Gesprochen && s.Zeit < jetztUm.AddHours(-_r.RedeGiltStunden));
+        // "Hier könntest du bleiben" stimmt nur, solange sie dort sind. Der Kopf der Szene nennt den Ort von jetzt
+        _wartet.RemoveAll(s => s.Kennung is "berg.platz_erreicht" or "berg.markante_stelle" && s.Ort is { } dort && !AmOrt(dort, hier));
         if (_wartet.Count == 0 && not is null && g.Lebende.Any()) Notdurft(g, f, gesagt.Count > 0);
         var da = _wartet.Select(s => s.Kennung).ToHashSet(StringComparer.Ordinal); foreach (var (wenn, weg) in Verdraengt) if (da.Contains(wenn)) foreach (string w in weg) _wartet.RemoveAll(s => s.Kennung == w);
         // Wo jemand stirbt, steht nichts anderes daneben
@@ -217,7 +225,7 @@ public sealed partial class Szenenfolge
             if (nimmt.Count >= platz) break; if (nimmt.Any(x => x.Kennung == s.Kennung && (x.Wer == s.Wer || !_r.IstNotfall(s.Kennung)))) continue; bool normal = !_r.IstSzene(s.Kennung); if (normal && (s.Zeit < jetztUm.AddHours(-1) || nimmt.Count > 0) && ++vomWeg > _r.SaetzeVomWeg) continue; nimmt.Add(s);
         }
         if (nimmt.Count == 0 && gesagt.Count == 0) nimmt.Add(new Satz("", new[] { Entscheidungstexte.Schluessel(f?.Lage ?? Lagenart.Planen), Entscheidungstexte.Schluessel(Lagenart.Planen), "szene.noch_da", "szene.weiter_so" }.First(x => x == "szene.weiter_so" || !Erzaehler.EbenErst(x)), tag, uhr, g.Feld)); if (g.Stand == Gruppenstand.SitztFest) nimmt.Add(new Satz("", "szene.sitzt_fest", tag, uhr, g.Feld)); if (nimmt.Count + gesagt.Count > _r.Saetze) nimmt.RemoveAt(nimmt.Count - 2);
-        gesagt.AddRange(nimmt.Where(s => s.Gesprochen)); nimmt.RemoveAll(s => s.Gesprochen); 
+        gesagt.AddRange(nimmt.Where(s => s.Gesprochen)); nimmt.RemoveAll(s => s.Gesprochen);
         // Erst, was bis hierher war, der Reihe nach. Dann das Neueste, das Wichtigste zuerst, und was dazu noch auffällt
         var wann = nimmt.Where(s => _r.IstSzene(s.Kennung)).Select(s => (DateTime?)s.Zeit).Max(); bool Davor(Satz s) => wann is { } w ? s.Zeit < w.AddMinutes(-6) || s.Zeit <= w && !_r.IstSzene(s.Kennung) && Gruppe(s) is Ereignisgruppe.Weg or Ereignisgruppe.Seil : s.Zeit < jetztUm.AddMinutes(-15);
         var vorher = nimmt.Where(s => s.Kennung.Length > 0 && Davor(s)).OrderBy(s => s.Zeit).ToArray(); var jetzt = nimmt.Where(s => !vorher.Contains(s)).OrderBy(s => _r.IstSzene(s.Kennung) ? 0 : 1).ThenBy(s => s.Zeit).ThenBy(s => folge.IndexOf(s)).ToArray(); if (jetzt.Length == 0 && gesagt.Count == 0) (vorher, jetzt) = (vorher[..^1], vorher[^1..]);
@@ -225,6 +233,8 @@ public sealed partial class Szenenfolge
         var ganzOben = nimmt.FirstOrDefault(s => s.Kennung is "berg.gipfel" or "berg.route_zu_ende");       // von dort geht es gleich auf einem anderen Weg hinunter
         return new Szene { Nr = Tagebuch.Count, Tag = tag, Uhr = uhr, Feld = ganzOben?.Ort is < 0 and { } z ? -1 - z : hier, Ort = ganzOben?.Ort ?? (o.Length > 0 ? o[0] : -1 - hier), Ergebnis = vorher, Jetzt = jetzt, Gesagt = gesagt, Notfall = not is not null || vorher.Concat(jetzt).Any(s => _r.IstNotfall(s.Kennung)), Uebersprungen = uebersprungen, Wahlen = not is not null ? Knoepfe(not) : team is not null ? Knoepfe(team) : f is null ? Array.Empty<Szenenwahl>() : Knoepfe(g, f) };
     }
+    /// <summary>Stehen sie an diesem Ort?</summary>
+    private bool AmOrt(int ort, int feld) => ort < 0 ? -1 - ort == feld : _k.Gelaende!.Orte[ort].Feld == feld || _k.Gelaende.OrteAmFeld(feld).Contains(ort);
     private static Ereignisgruppe Gruppe(Satz s) => s.Kennung.StartsWith("berg.", StringComparison.Ordinal) ? Bergereignisse.Hole(s.Kennung).Gruppe : Ereignisgruppe.Not;
 
     private static Szenenwahl[] Knoepfe(Teamfrage f) => f.Art == Teamfragenart.Zusammen ? new[] { new Szenenwahl(0, Was.Weiter, "szene.zusammen_ja", null, null, Ja: true), new Szenenwahl(1, Was.Weiter, "szene.zusammen_nein", null, null, Ja: false) }

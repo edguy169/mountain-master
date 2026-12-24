@@ -48,7 +48,9 @@
    "eigenschaft": "Wer spricht oder wer gemeint ist, hat mindestens eine davon. Namen wie in kletterer.eig_",
    "leute": {
     "allein": "Der Spieler ist ohne andere unterwegs",
-    "gruppe": "Mindestens einer ist dabei"
+    "gruppe": "Mindestens einer ist dabei",
+    "zweit": "Genau zwei, für Sätze mit both",
+    "viele": "Mindestens drei, für Sätze mit everybody, the others oder all of you"
    },
    "richtung": {
     "auf": "Im Aufstieg",

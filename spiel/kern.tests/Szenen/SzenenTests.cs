@@ -81,6 +81,38 @@ public static class SzenenTests
         Ist.Gleich(Szenentouren.Lauf(a), Szenentouren.Lauf(b, sieh: _ => b.Speicherstand()), "derselbe Text"); Ist.Wahr(gespeichert > 1, "zwischendurch wurde gespeichert");
     }
 
+    /// <summary>
+    /// FIX-5c, Fund A1: Am Everest stand mit "you" da, was andere getan haben. Jetzt steht dort nur, wobei der Spieler dabei war. Was andere tun, kommt höchstens als Nachricht mit eigenem Satz, und nur, wenn sie ihn erreicht hat.
+    /// Wer dabei war, wird hier aus dem gerechnet, was die Expedition selbst meldet, und nicht so, wie es die Szenen tun.
+    /// </summary>
+    [Pruefung("test")]
+    public static void Eine_Expedition_erzaehlt_nur_was_der_Spieler_erlebt()
+    {
+        using var k = Leiten.EverestKarte.Kern() ?? throw new PruefungFaelltAus($"die Karte {Ort.Everest} liegt nur in mountain-master-maps und ist hier nicht da"); int erlebt = 0, nachrichten = 0, ohneIhn = 0, uebermittelt = 0; var falsch = new List<string>(); var wege = new SortedDictionary<string, int>(StringComparer.Ordinal);
+        for (int nr = 0; nr < 4; nr++)
+        {
+            var (x, _, _) = Leiten.EverestKarte.Beginne(k, nr * 8, 12, 20, 8, spieler: true); int ich = x.Leute.First(l => l.M.Spieler).Nummer; var ichDort = x.Leute.First(l => l.Nummer == ich); x.Funk = nr != 3; var z = k.BeginneLagerszenen(ich); int tage = 0; var war = new List<Kern.Entscheiden.Bergereignis>();
+            while (x.Stand == Kern.Leiten.Expeditionsstand.Laeuft && ++tage < 90)
+            {
+                k.RechneTag(); var heute = x.Ereignisse.ToArray(); war.AddRange(heute); ohneIhn += heute.Count(e => e.Dazu is { Count: > 0 } d && !d.Contains(ich)); if (z.Tag() is not { } s) continue;
+                foreach (var y in s.Saetze)
+                {
+                    string text = z.Erzaehler.Text(y);
+                    if (y.Schluessel.StartsWith("szene.nachricht_", StringComparison.Ordinal))
+                    {
+                        nachrichten++; string weg = y.Schluessel.Split('_') is var t ? t.First(w => w is "funk" or "erzaehlt" or "sicht") : ""; wege[weg] = wege.GetValueOrDefault(weg) + 1; if (System.Text.RegularExpressions.Regex.IsMatch(text, @"\byou", System.Text.RegularExpressions.RegexOptions.IgnoreCase)) falsch.Add("eine Nachricht mit you: " + text);
+                        if (weg == "funk" && !x.Funk) falsch.Add("ohne Funkgerät: " + text); if (weg == "erzaehlt" && x.Leute.First(l => l.Nummer == y.Wer) is var er && (!er.M.Lebt || er.Wo != ichDort.Wo)) falsch.Add("er ist gar nicht da: " + text); if (war.Any(e => e.Kennung == y.Kennung && e.Dazu?.Contains(ich) == true && e.Werte.Count > 0 && y.Ort is { } o && e.Werte[0].Equals(o) && e.Tag == s.Tag)) falsch.Add("das hat er selbst erlebt: " + text); uebermittelt++; continue;
+                    }
+                    erlebt++; var dazu = heute.Where(e => e.Kennung == y.Kennung && e.Feld == y.Feld && (y.Wer is null || e.Beteiligte.Contains(y.Wer.Value))).ToArray(); if (dazu.Length > 0 && dazu.All(e => e.Dazu is { Count: > 0 } d && !d.Contains(ich) && !e.Beteiligte.Contains(ich))) falsch.Add($"{s.Tag:d. M.}: {text}");
+                    // Zelte: Er muss in diesem Lager geschlafen haben
+                    if (y.Kennung is "berg.zelt_kaputt" or "berg.zelt_beschaedigt" or "berg.zelt_gesichert" && x.Lager[Math.Min(ichDort.Wo, x.Lager.Count - 1)].Feld != y.Feld) falsch.Add($"{s.Tag:d. M.}: {text}");
+                }
+            }
+            k.BeendeExpedition();
+        }
+        Console.WriteLine($"       {erlebt} Sätze über Erlebtes, {nachrichten} Nachrichten ({string.Join(", ", wege.Select(w => w.Value + " " + w.Key))}), {ohneIhn} Meldungen ohne ihn"); Ist.Wahr(falsch.Count == 0, $"{falsch.Count} falsche: " + string.Join(" / ", falsch.Take(8))); Ist.Wahr(erlebt > 50 && nachrichten > 5 && ohneIhn > 100, "genug, um es zu prüfen");
+    }
+
     [Pruefung("test")]
     public static void Frag_mich_haelt_an_wenn_es_noetig_ist()
     {
