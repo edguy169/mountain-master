@@ -1,0 +1,200 @@
+{
+ "ziel": "ADV_ANTARCTICA_CONTINENTAL_TRAVERSE_ANTARCTICA_TRANSCONTINENTAL_CROSSING",
+ "name": "Antarctica Transcontinental Crossing",
+ "start": {
+  "name": "Shackleton Base",
+  "lat": -77.95,
+  "lon": -37.28
+ },
+ "ende": {
+  "name": "Scott Base",
+  "lat": -77.85,
+  "lon": 166.77
+ },
+ "laenge_km": 3473.0,
+ "wegpunkte": [
+  {
+   "name": "Shackleton Base",
+   "lat": -77.95,
+   "lon": -37.28,
+   "z": 58,
+   "km": 0.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "South Ice",
+   "lat": -81.95,
+   "lon": -28.9,
+   "z": 1350,
+   "km": 480.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Südpol",
+   "lat": -90.0,
+   "lon": 0.0,
+   "z": 2835,
+   "km": 1600.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Depot 700",
+   "lat": -80.0,
+   "lon": 148.0,
+   "z": 2700,
+   "km": 2350.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Plateau-Depot über dem Skelton-Gletscher",
+   "lat": -78.0,
+   "lon": 155.0,
+   "z": 2500,
+   "km": 3000.0,
+   "genau": "geschätzt"
+  },
+  {
+   "name": "Scott Base",
+   "lat": -77.85,
+   "lon": 166.77,
+   "z": 10,
+   "km": 3473.0,
+   "genau": "belegt"
+  }
+ ],
+ "abschnitte": [
+  {
+   "name": "Schelfeis und Anstieg nach South Ice",
+   "von_km": 0.0,
+   "bis_km": 480.0,
+   "boden": "Gletscher",
+   "hoehe_von": 58,
+   "hoehe_bis": 1350,
+   "gefahren": [
+    "Spalten",
+    "Schneebrücken",
+    "Whiteout"
+   ]
+  },
+  {
+   "name": "Anstieg zum Pol",
+   "von_km": 480.0,
+   "bis_km": 1600.0,
+   "boden": "Sastrugi",
+   "hoehe_von": 1350,
+   "hoehe_bis": 2835,
+   "gefahren": [
+    "Sastrugi",
+    "Kälte",
+    "Höhe",
+    "Spalten"
+   ]
+  },
+  {
+   "name": "Polarplateau nach Norden",
+   "von_km": 1600.0,
+   "bis_km": 3000.0,
+   "boden": "Inlandeis",
+   "hoehe_von": 2835,
+   "hoehe_bis": 2500,
+   "gefahren": [
+    "extreme Kälte",
+    "Höhe",
+    "Whiteout",
+    "Sastrugi"
+   ]
+  },
+  {
+   "name": "Abstieg über den Skelton-Gletscher",
+   "von_km": 3000.0,
+   "bis_km": 3300.0,
+   "boden": "Gletscher",
+   "hoehe_von": 2500,
+   "hoehe_bis": 100,
+   "gefahren": [
+    "Spalten",
+    "Fallwinde"
+   ]
+  },
+  {
+   "name": "Ross-Schelfeis bis Scott Base",
+   "von_km": 3300.0,
+   "bis_km": 3473.0,
+   "boden": "Schnee",
+   "hoehe_von": 100,
+   "hoehe_bis": 10,
+   "gefahren": [
+    "Spalten",
+    "Sturm"
+   ]
+  }
+ ],
+ "jahreszeit": {
+  "monate": "November bis März",
+  "temperatur": "geschätzt, minus 45 bis minus 10 Grad, auf dem Plateau am kältesten",
+  "wind": "Fallwinde an den Rändern, Stürme über 100 km/h (geschätzt)"
+ },
+ "rekorde": [
+  {
+   "art": "erster",
+   "jahr": 1958,
+   "wer": "Vivian Fuchs mit zwölf Mann und Fahrzeugen, 24.11.1957 bis 2.3.1958, 3.473 km in 99 Tagen",
+   "quelle": "https://www.guinnessworldrecords.com/world-records/first-crossing-of-the-antarctic-continent"
+  },
+  {
+   "art": "erster",
+   "jahr": 1990,
+   "wer": "Reinhold Messner und Arved Fuchs, erste Querung ohne Motorschlitten und Hunde, 1989/90, andere Linie",
+   "quelle": "https://en.wikipedia.org/wiki/Reinhold_Messner"
+  },
+  {
+   "art": "allein",
+   "jahr": 1997,
+   "wer": "Børge Ousland, erste Alleinquerung 1996/97 mit Segeldrachen, andere Linie",
+   "quelle": "https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland"
+  }
+ ],
+ "stand_1963": "Einmal gemacht, 1957/58 von Fuchs mit Fahrzeugen. Ohne Motoren noch nie.",
+ "anreise": {
+  "wie": "Mit dem Schiff ins Weddellmeer, Rückweg ab McMurdo mit Schiff oder Flug (geschätzt)",
+  "ab_jahr": null,
+  "erlaubnis": "Antarktisvertrag seit 1961, heute Genehmigung des Heimatstaats (nicht nachgeprüft)"
+ },
+ "stationen": [
+  {
+   "name": "Shackleton Base",
+   "baujahr": 1956,
+   "lat": -77.95,
+   "lon": -37.28
+  },
+  {
+   "name": "South Ice",
+   "baujahr": 1957,
+   "lat": -81.95,
+   "lon": -28.9
+  },
+  {
+   "name": "Amundsen-Scott Südpolstation",
+   "baujahr": 1956,
+   "lat": -90.0,
+   "lon": 0.0
+  },
+  {
+   "name": "Scott Base",
+   "baujahr": 1957,
+   "lat": -77.85,
+   "lon": 166.77
+  }
+ ],
+ "varianten": "Allein oder ohne Unterstützung als Stil. Andere Küstenpunkte (Messner und Fuchs, Ousland).",
+ "quellen": [
+  "https://en.wikipedia.org/wiki/Commonwealth_Trans-Antarctic_Expedition",
+  "https://www.guinnessworldrecords.com/world-records/first-crossing-of-the-antarctic-continent",
+  "http://www.antarctic-circle.org/traverse.pdf",
+  "https://antarctic-logistics.com/sir-vivian-fuchs/",
+  "https://en.wikipedia.org/wiki/Reinhold_Messner",
+  "https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland",
+  "daten/routen.json"
+ ],
+ "bemerkung_fehlend": "Länge und Dauer belegt. Koordinaten, Höhen, Kilometer der Zwischenorte und Klima geschätzt. Baujahre der Stationen teils aus Allgemeinwissen. Kein Winter oder Schnellrekord gefunden."
+}
