@@ -5,6 +5,7 @@ Programm `verfahren/landschaft/hima_c/`, was anders ist als am Everest steht dor
 | Karte | km² | Felder | Routen | MB | Beide Prüfungen |
 |---|---|---|---|---|---|
 | 127.1 Manaslu | 944 | 439.568 | 24, dazu 8 Verweise | 63,1 | ja und ja |
+| 108.1 Kangchenjunga und Janak | 1.312 | 504.068 | 53, dazu 24 Verweise | 71,3 | ja und ja |
 
 ## 127.1 Manaslu
 
@@ -14,3 +15,14 @@ Programm `verfahren/landschaft/hima_c/`, was anders ist als am Everest steht dor
 - Die Tabelle im Konzept nennt für den Manaslu keine Vergleichsroute. Der Normalweg hat Fels 2 und Eis 4.
 - Himmelsrichtung im Namen gegen die Lage der Linie: alle Routen passen. Der polnische Versuch von 1980 heißt in der Liste Nordostwand, lag aber auf der Ostseite.
 - 29 Prozent der Karte misst die NASA nicht, vor allem steile Wände nach Süden. Dort sind Wände und Kanten zu weich.
+
+## 108.1 Kangchenjunga und Janak
+
+- Gebaut bis in die tiefen Täler, 1.312 statt der geschätzten 1.087 km². Ausläufer nach Süden und Osten ohne Ziel sind abgeschnitten.
+- Am Jannu fehlen in allen freien Höhen bis zu 680 m Gipfelaufbau. Er ist nach dem Grat und der echten Höhe nachgeformt, Rippen und Rinnen sind geschätzt.
+- Der Domo lag in der Kartenliste 835 m neben seinem höchsten Punkt, der Kabru South 228 m und der Jannu 161 m.
+- 64 Wegpunkte sind neu gesetzt. Der Nordsattel und das Lager darunter lagen am Kangchenjunga auf der falschen Stelle (7.537 statt 6.100 m), das Basislager Pangpema 4 km zu weit südlich, der Zugang zum Siniolchu im falschen Gletscherbecken. Der Nordsattel hat im Modell 6.774 m statt 6.900 m, sein Lager steht jetzt so in der Wegdatei.
+- Die Überschreitung von 1989 geht jetzt wirklich über den Yalung Kang.
+- Himmelsrichtung im Namen gegen die Lage: fünf Meldungen, alle angesehen und richtig. Es sind Umwege durch den Zustieg (Polen 1978, Kabru South), Routen links in der Jannu-Nordwand und am Nordsattel sowie der falsche Name der Liste am Siniolchu.
+- Die Tabelle im Konzept nennt hier keine Vergleichsroute. Der Normalweg von 1955 hat Fels 5 und Eis 4 (kurzer Riss unter dem Gipfel), die Russische Direttissima am Jannu Fels 7 und Eis 5.
+- 42 Prozent der Karte misst die NASA nicht, dort sind Wände und Kanten zu weich.

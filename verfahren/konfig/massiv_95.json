@@ -199,7 +199,11 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
+ "leichteste_frei": {
+  "Jannu, Nordwand": 5,
+  "e02a049": 4,
+  "e04a041": 3
+ },
  "grob_rand": [
   0.12,
   0.14,
@@ -637,7 +641,26 @@
   "Fließgeschwindigkeit: NASA ITS_LIVE",
   "Wind: NOAA/NCEP Reanalysis"
  ],
- "zwischenpunkte": [],
+ "zwischenpunkte": [
+  {
+   "von": "Lager 5 der Sowjets unter dem Westgipfel",
+   "nach": "Gipfel Kangchenjunga",
+   "punkte": [
+    [
+     "Gipfel Yalung Kang (Überschreitung)",
+     27.70531,
+     88.13594,
+     8505
+    ],
+    [
+     "Westgrat unter dem Hauptgipfel, Überschreitung",
+     27.70297,
+     88.14565,
+     8454
+    ]
+   ]
+  }
+ ],
  "lawine_faktor": 0.5,
  "lawine_faktor_grund": "Annahme wie im Khumbu: von Oktober bis Mai trocken und windig, der meiste Schnee fällt im Monsun, wenn niemand steigt. Gilt nur für die Stufe der Anzeige, die Zahl der Hänge je Feld bleibt",
  "luecke_glatt": [],
@@ -724,5 +747,19 @@
    "z": 7460,
    "suche_m": 150
   }
+ ],
+ "leichteste_frei_grund": {
+  "Jannu, Nordwand": "Die Route „Wall of Shadows, Japanerroute über Nordwand und Nordostgrat“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e02a049": "Die Route „Südgrat, Route der Erstbesteiger (Frankreich 1962)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e04a041": "Die Route „Südgrat von Sikkim (Indien 1994)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e02a000": 5,
+  "e02a049": 4,
+  "e04a041": 3
+ },
+ "offen_text": [
+  "**Jannu.** In allen freien Höhen fehlen am Gipfel bis zu 680 m. Der Aufbau ist nach Grat und Gipfelhöhe nachgeformt, Rippen und Rinnen darin sind geschätzt.",
+  "**Überschreitung 1939** vom Nepal Peak zum Kirat Chuli endet im Modell am Nepal Peak, die Überschreitung des Jongsang zum Domo am Jongsang, so steht es in der Recherche."
  ]
 }
