@@ -57,7 +57,7 @@ public sealed partial class Expedition
     public Gipfelgelaende Gelaende { get; init; } = Gipfelgelaende.SteilOderUnbekannt;
     /// <summary>Gehtage vom Basislager bis zum letzten Ort mit Straße oder Flugplatz.</summary>
     public double Gehtage { get; init; } = 10;
-    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff; private bool _ruhteVorDemSteilen; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
+    private int _pauseBis, _arbeitstage, _ungefaehrlich, _unglueck, _letztesUnglueck = -99, _naechsterAngriff, _saat; private bool _ruhteVorDemSteilen; private readonly List<(int Wer, Todesgrund Grund)> _tote = new(); private readonly List<int> _zerstoert = new();
 
     /// <summary>Eine Gruppe wird Feld für Feld gerechnet statt in einem Wurf. Gibt null, wenn dafür kein Weg da ist.</summary>
     public Func<Expedition, IReadOnlyList<Expeditionsteilnehmer>, Tagesauftrag, IReadOnlyList<int>?>? Genau { get; set; }
@@ -67,6 +67,7 @@ public sealed partial class Expedition
         P = planer; K = koerper; G = gemuet; Basislager = basis; Berg = berg; Leiter = leiter; Beginn = Heute = beginn; Frist = tage; _w = wurf; Leute.AddRange(leute); Reserve = planer.Lager.ReserveAnteil(plan.Reserve);
         Plan = plan = MitWegflaschen(plan);
         foreach (var l in Leute) if (plan.Von(l.Nummer) is { } e) (l.Rolle, l.Trupp) = (e.Rolle, e.Gruppe);
+        _saat = (int)(_w.Random() * (1 << 30));
         // Unten liegt, was hinauf soll, und dazu Essen für alle bis zum Ende
         Lager.Add(new Expeditionslager { Feld = basisfeld, Hoehe = plan.Basis, Steht = true, Weg = 1, MaterialKg = plan.Bedarf.Sum(b => b.MaterialKg) * 1.5, Flaschen = Math.Ceiling(plan.Bedarf.Sum(b => b.Flaschen) * 1.5), Rationen = Leute.Count * tage * (1 + Reserve) });
         for (int i = 0; i < plan.Lager.Count; i++) Lager.Add(new Expeditionslager { Feld = feld(plan.Lager[i]), Hoehe = plan.Hoehen[i] });
@@ -141,8 +142,11 @@ public sealed partial class Expedition
     /// <summary>Wie krank jemand ist, soweit es der Leiter weiß.</summary>
     private Krankenrat Rat(Expeditionsteilnehmer t) => !t.Bekannt ? Krankenrat.Nichts : L.Kranker(Jetzt(Chef), t.M.Koerper.Hoehenkrankheit, t.KrankGestern, Koerperregeln.HatOedem(t.M.Koerper), Arzt(t) is { } a ? Jetzt(a) : null);
     private Expeditionsteilnehmer? Arzt(Expeditionsteilnehmer ausser) { Expeditionsteilnehmer? b = null; foreach (var l in Da) if (l != ausser && (b is null || l.M.Koerper.Koennen(Faehigkeit.Ueberleben) > b.M.Koerper.Koennen(Faehigkeit.Ueberleben))) b = l; return b; }
+    /// <summary>Bräuchte jemand Pause, schickt ihn ein schwacher Leiter manchmal trotzdem los, mit Führung 2 in 25 % der Fälle, mit 10 in 2 % (P68). Der Wurf hängt fest an Tag und Person, damit sich der Vorschlag beim Ansehen nicht ändert.</summary>
+    private bool Verplant(Expeditionsteilnehmer t) => _verplant[((long)(_saat ^ Heute.DayNumber) << 24) | (uint)(t.Nummer & 0xffffff)] < Expeditionsplaner.Pech(Chef.M.Koerper.Koennen(Faehigkeit.Fuehrung));
+    private static readonly FesterWurf _verplant = new("expedition|verplant");
     /// <summary>Kann er heute am Berg arbeiten?</summary>
-    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && t.Pause <= 0 && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
+    private bool KannArbeiten(Expeditionsteilnehmer t) => t.Da && (t.Pause <= 0 || t.Pause == 1 && Verplant(t)) && !t.BleibtUnten && t.M.Koerper.Energie >= Math.Min(Basislager.AusruhenUnter, .85 * t.M.Koerper.Obergrenze) && t.M.Koerper.Obergrenze >= Basislager.ObergrenzeAb + (t.Wo == 0 && TageUebrig > 15 ? 8 : 0) && !Schwer(t) && (!t.Bekannt || t.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh) && t.M.Koerper.EntscheidetMit;
     /// <summary>Reicht seine Kraft für diese Etappen, und es bleibt noch etwas übrig? Wer sich völlig verausgabt, wird krank (P65).</summary>
     private bool Schafft(Expeditionsteilnehmer t, int von, int bis, double last, bool zurueck)
     {
