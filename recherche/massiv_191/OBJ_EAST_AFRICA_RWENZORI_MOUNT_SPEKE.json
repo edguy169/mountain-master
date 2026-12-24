@@ -1,0 +1,897 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_RWENZORI_MOUNT_SPEKE",
+ "name": "Mount Speke",
+ "hoehe": 4890,
+ "lat": 0.39812,
+ "lon": 29.89222,
+ "gestein": [
+  {
+   "was": "Gipfelstock",
+   "gestein": "Gneis, Amphibolit und metamorpher Schiefer",
+   "fest": "mittel",
+   "quelle": "https://cambridge.org/core/journals/journal-of-glaciology/article/british-ruwenzori-expedition-1952-glaciological-observationspreliminary-report/EDD2625B1A1CC1D46E6733D7A097052D"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Vittorio Emanuele",
+   "lat": 0.39812,
+   "lon": 29.89222,
+   "z": 4890,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=1093326"
+  },
+  {
+   "art": "huette",
+   "name": "Bujuku-Hütte",
+   "lat": 0.38482,
+   "lon": 29.88793,
+   "z": 3962,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.summitpost.org/view_object.php?object_id=1093326"
+  },
+  {
+   "art": "scharte",
+   "name": "Stuhlmann-Pass",
+   "lat": 0.39008,
+   "lon": 29.88336,
+   "z": 4176,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SPEKE_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE",
+   "name": "Über den Westgrat (Erstbesteigung 1906)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Stuhlmann-Pass",
+     "lat": 0.3898,
+     "lon": 29.8842,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V unter dem Gipfel",
+     "lat": 0.3952,
+     "lon": 29.8868,
+     "z": 4475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat",
+     "lat": 0.3974,
+     "lon": 29.89,
+     "z": 4730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vittorio Emanuele",
+     "lat": 0.39812,
+     "lon": 29.89222,
+     "z": 4890,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moorpfad zum Pass",
+     "von_z": 3962,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+    },
+    {
+     "name": "Hinauf zum alten Hochlager",
+     "von_z": 4176,
+     "bis_z": 4475,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 4475,
+     "bis_z": 4730,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 32,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+    },
+    {
+     "name": "Westgrat zum Gipfel",
+     "von_z": 4730,
+     "bis_z": 4890,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 42,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf",
+    "https://www.summitpost.org/view_object.php?object_id=1093326"
+   ],
+   "gesucht": [
+    "summitpost Seite zu Mount Speke aus der Suche nach Rwenzori Routen",
+    "Seite geöffnet https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm (23. Juni 1906 Westgrat)",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=1093326 (Normalweg PD)",
+    "Mount Speke Rwenzori routes Vittorio Emanuele south ridge Speke glacier Stuhlmann Pass route grade"
+   ],
+   "offen": "Gipfeltag 23. Juni 1906 vom Lager V, die Begleiter des Herzogs sind in den geöffneten Seiten nicht genannt. Wegpunkte am Grat und Schwierigkeit geschätzt. Fels oft nass oder vereist.",
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS",
+   "name": "Heutiger Weg vom Stuhlmann-Pass über Gratrücken und Speke-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kraxelei, eine schwerere Seillänge",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Stuhlmann-Pass",
+     "lat": 0.3898,
+     "lon": 29.8842,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken",
+     "lat": 0.3935,
+     "lon": 29.889,
+     "z": 4544,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Speke-Gletscher",
+     "lat": 0.396,
+     "lon": 29.89,
+     "z": 4696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vittorio Emanuele",
+     "lat": 0.39812,
+     "lon": 29.89222,
+     "z": 4890,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Stuhlmann-Pass",
+     "von_z": 3962,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Breiter Rücken mit Kraxelstellen",
+     "von_z": 4176,
+     "bis_z": 4544,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Stufe und Abstieg zum Gletscher",
+     "von_z": 4544,
+     "bis_z": 4696,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Gletscherrest und Gipfelfelsen",
+     "von_z": 4696,
+     "bis_z": 4890,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html",
+    "https://www.summitpost.org/view_object.php?object_id=1093326"
+   ],
+   "gesucht": [
+    "Mount Speke Rwenzori routes Vittorio Emanuele south ridge Speke glacier Stuhlmann Pass route grade",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=1093326 (Start und Hütten)",
+    "uib.no Beschreibung Vittorio Emanuele aus den Suchtreffern"
+   ],
+   "offen": "Heutiger Trekkingweg. Wer ihn zuerst ging, ist nicht belegt, die Besteigung 1906 zählt bei der Westgrat-Route. Der Gletscher ist fast weg.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_MOUNT_SPEKE_GRATUEBERSCHREITUNG",
+   "name": "Überschreitung des Speke-Grats (Belgier 1932)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Walter Ganshof van der Meersch",
+    "Michot",
+    "Jean de la Vallée-Poussin",
+    "Joseph Georges"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Gratüberschreitung",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Nordende des Grats",
+     "lat": 0.406,
+     "lon": 29.888,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Johnston-Gipfel",
+     "lat": 0.4035,
+     "lon": 29.8895,
+     "z": 4834,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ensonga",
+     "lat": 0.4014,
+     "lon": 29.8911,
+     "z": 4865,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vittorio Emanuele",
+     "lat": 0.39812,
+     "lon": 29.89222,
+     "z": 4890,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zum Nordende",
+     "von_z": 3962,
+     "bis_z": 4350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori"
+    },
+    {
+     "name": "Grat zum Johnston-Gipfel",
+     "von_z": 4350,
+     "bis_z": 4834,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori"
+    },
+    {
+     "name": "Über Ensonga zum höchsten Punkt",
+     "von_z": 4834,
+     "bis_z": 4890,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193313204/Africa-Ruwenzori (Speke ridge)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1933_files/AJ45%201933%20275-289%20De%20Grunne%20Ruwenzori.pdf (Speke 3. August)"
+   ],
+   "offen": "Belegt ist nur, dass die Belgier 1932 den ganzen Grat überschritten. Richtung, Wegpunkte und Schwierigkeit sind geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SPEKE_NORDGRAT_CAVALLI",
+   "name": "Grat vom Cavalli-Pass (Pawlowski allein)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Pawlowski"
+   ],
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "Grat",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unterstand unter dem Cavalli-Pass",
+     "lat": 0.4109,
+     "lon": 29.9025,
+     "z": 4128,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavalli-Pass",
+     "lat": 0.4072,
+     "lon": 29.895,
+     "z": 4280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über Ensonga",
+     "lat": 0.4014,
+     "lon": 29.8911,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vittorio Emanuele",
+     "lat": 0.39812,
+     "lon": 29.89222,
+     "z": 4890,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Pass",
+     "von_z": 4128,
+     "bis_z": 4280,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Grat aufwärts",
+     "von_z": 4280,
+     "bis_z": 4800,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4800,
+     "bis_z": 4890,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (Grat vom Cavalli-Pass)"
+   ],
+   "offen": "Belegt sind Alleingang, Jahr und Ausgangspunkt. Verlauf, Lage des Passes und Schwierigkeit geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SPEKE_NORDOSTWAND_VERSUCH",
+   "name": "Nordostwand (polnischer Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1939,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Bernardzikiewicz",
+    "Pawlowski"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 0.3995,
+     "lon": 29.895,
+     "z": 4500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt",
+     "lat": 0.3988,
+     "lon": 29.8935,
+     "z": 4700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 3962,
+     "bis_z": 4500,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4500,
+     "bis_z": 4700,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1954_files/AJ59%201954%20407-416%20Busk%20Ruwenzori.pdf (Nordostwand)"
+   ],
+   "offen": "Nur der Name ist belegt. Versuch bei schlechtem Wetter abgebrochen, Linie und Umkehrpunkt geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_SPEKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (heutiger Weg vom Stuhlmann-Pass)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kraxelei, eine schwerere Seillänge",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Stuhlmann-Pass",
+     "lat": 0.3898,
+     "lon": 29.8842,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken",
+     "lat": 0.3935,
+     "lon": 29.889,
+     "z": 4544,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Speke-Gletscher",
+     "lat": 0.396,
+     "lon": 29.89,
+     "z": 4696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vittorio Emanuele",
+     "lat": 0.39812,
+     "lon": 29.89222,
+     "z": 4890,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Stuhlmann-Pass",
+     "von_z": 3962,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Breiter Rücken mit Kraxelstellen",
+     "von_z": 4176,
+     "bis_z": 4544,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Stufe und Abstieg zum Gletscher",
+     "von_z": 4544,
+     "bis_z": 4696,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Gletscherrest und Gipfelfelsen",
+     "von_z": 4696,
+     "bis_z": 4890,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html",
+    "https://www.summitpost.org/view_object.php?object_id=1093326"
+   ],
+   "gesucht": [
+    "Mount Speke Rwenzori routes Vittorio Emanuele south ridge Speke glacier Stuhlmann Pass route grade",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=1093326 (Start und Hütten)",
+    "uib.no Beschreibung Vittorio Emanuele aus den Suchtreffern"
+   ],
+   "offen": "Gleiche Linie wie der heutige Weg.",
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SPEKE_ABSTIEG",
+   "name": "Üblicher Abstieg (zur Bujuku-Hütte)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Kraxelei, eine schwerere Seillänge",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Bujuku-Hütte",
+     "lat": 0.38482,
+     "lon": 29.88793,
+     "z": 3962,
+     "genau": "belegt"
+    },
+    {
+     "name": "Unter dem Stuhlmann-Pass",
+     "lat": 0.3898,
+     "lon": 29.8842,
+     "z": 4176,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breiter Rücken",
+     "lat": 0.3935,
+     "lon": 29.889,
+     "z": 4544,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Speke-Gletscher",
+     "lat": 0.396,
+     "lon": 29.89,
+     "z": 4696,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vittorio Emanuele",
+     "lat": 0.39812,
+     "lon": 29.89222,
+     "z": 4890,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad Richtung Stuhlmann-Pass",
+     "von_z": 3962,
+     "bis_z": 4176,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Breiter Rücken mit Kraxelstellen",
+     "von_z": 4176,
+     "bis_z": 4544,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Stufe und Abstieg zum Gletscher",
+     "von_z": 4544,
+     "bis_z": 4696,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    },
+    {
+     "name": "Gletscherrest und Gipfelfelsen",
+     "von_z": 4696,
+     "bis_z": 4890,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ii.uib.no/~petter/mountains/4000mtn/speke.html",
+    "https://www.summitpost.org/view_object.php?object_id=1093326"
+   ],
+   "gesucht": [
+    "Mount Speke Rwenzori routes Vittorio Emanuele south ridge Speke glacier Stuhlmann Pass route grade",
+    "Seite geöffnet https://www.summitpost.org/view_object.php?object_id=1093326 (Start und Hütten)",
+    "uib.no Beschreibung Vittorio Emanuele aus den Suchtreffern"
+   ],
+   "offen": "Gleiche Linie, insgesamt runter, an der Kraxelstufe oft abgeseilt.",
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_MOUNT_SPEKE_VITTORIO_EMANUELE_PEAK_VIA_STUHLMANN_PASS"
+  }
+ ]
+}
