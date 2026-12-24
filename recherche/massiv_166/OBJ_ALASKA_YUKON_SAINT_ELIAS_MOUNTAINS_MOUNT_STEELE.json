@@ -1,0 +1,1278 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_STEELE",
+ "name": "Mount Steele",
+ "hoehe": 5073,
+ "lat": 61.0932,
+ "lon": -140.3105,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Steele und Lucania",
+   "lat": 61.068,
+   "lon": -140.398,
+   "z": 4231,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_STEELE_EAST_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Ostgrat (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Harrison Wood, Hans Fuhrer, Joseph Fobes",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee bis etwa 50 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Moränenfuß des Ostgrats",
+     "lat": 61.104,
+     "lon": -140.245,
+     "z": 2840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Pfeiler des Ostgrats",
+     "lat": 61.112,
+     "lon": -140.2625,
+     "z": 3186,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des langen Steilhangs (11.000 Fuß)",
+     "lat": 61.1095,
+     "lon": -140.268,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter, an der der Ostgrat zum Gipfel biegt",
+     "lat": 61.1075,
+     "lon": -140.283,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter der Gipfelpyramide",
+     "lat": 61.1,
+     "lon": -140.2985,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Moränenlager über einen langen Schneehang zum Pfeiler",
+     "von_z": 2840,
+     "bis_z": 3186,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Langer steiler Schneehang, etwa 50 Grad",
+     "von_z": 3186,
+     "bis_z": 3353,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Messerschneide",
+     "von_z": 3353,
+     "bis_z": 4100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Breiter, dann schmaler Rücken",
+     "von_z": 4100,
+     "bis_z": 4550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 4550,
+     "bis_z": 5073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/",
+    "https://en.wikipedia.org/wiki/Mount_Steele",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-ridge-in-winter/"
+   ],
+   "gesucht": [
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Mount Steele southwest ridge 1945 OR \"north face\" first ascent Yukon Steele 5073 new route climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/ (Ostgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Steele (Ostgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-ridge-in-winter/ (Ostgrat)"
+   ],
+   "offen": "Gipfel am 15. August 1935. Die Spielliste nennt 1910, das ist falsch. Verlauf und Steilheit belegt, Lage der Punkte auf der Karte geschätzt. Erste Winterbegehung am 1. Januar 1982 (Tschechen um Jiří Kohout)."
+  },
+  {
+   "id": "ROUTE_MOUNT_STEELE_SOUTHWEST_RIDGE",
+   "name": "Südwestgrat vom Steele-Lucania-Sattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1937,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Bradford Washburn, Robert Bates",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager II auf dem Walsh-Gletscher (9.000 Fuß)",
+     "lat": 61.0,
+     "lon": -140.33,
+     "z": 2693,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager V am Kopf des Walsh-Gletschers unter der großen Wand",
+     "lat": 61.05,
+     "lon": -140.355,
+     "z": 3126,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VI auf dem Strebepfeiler (12.500 Fuß)",
+     "lat": 61.064,
+     "lon": -140.387,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager VII über dem Eisturmriegel (13.800 Fuß)",
+     "lat": 61.067,
+     "lon": -140.395,
+     "z": 4206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Steele und Lucania",
+     "lat": 61.068,
+     "lon": -140.398,
+     "z": 4231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestschulter des Steele (16.400 Fuß)",
+     "lat": 61.093,
+     "lon": -140.314,
+     "z": 4999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Langer spaltiger Gletscher bis zum Talschluss",
+     "von_z": 2693,
+     "bis_z": 3126,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Schmaler Strebepfeiler in der großen Wand",
+     "von_z": 3126,
+     "bis_z": 3810,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Umgehung eines Riegels aus Eistürmen",
+     "von_z": 3810,
+     "bis_z": 4206,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Hang zum Sattel",
+     "von_z": 4206,
+     "bis_z": 4231,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Südwestgrat zur Schulter",
+     "von_z": 4231,
+     "bis_z": 4999,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4999,
+     "bis_z": 5073,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12193811900"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12193811900",
+    "https://en.wikipedia.org/wiki/Mount_Steele"
+   ],
+   "gesucht": [
+    "Mount Steele southwest ridge 1945 OR \"north face\" first ascent Yukon Steele 5073 new route climbers",
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Mount Steele Yukon southeast ridge OR east-southeast ridge first ascent Walsh AAJ expedition 1967 Microys 1984 Young",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12193811900 (Südwestgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Steele (Südwestgrat)"
+   ],
+   "offen": "Zweite Besteigung des Steele am 11. Juli 1937. Die Spielliste nennt 1945, dafür fand sich nichts. Dass der Aufstieg vom Sattel dem Südwestgrat folgt, ist aus der Lage geschlossen; Schwierigkeit und Lage der Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_STEELE_NORTH_FACE",
+   "name": "Westlicher Wulst der Nordflanke vom Chitina-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Gerry Roach, Mike Humphreys, Gary Lukis, Jerry Halpern",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager am oberen Chitina-Gletscher unter dem Nordgrat",
+     "lat": 61.097,
+     "lon": -140.456,
+     "z": 2648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toe Camp auf Felsen am Nordgrat",
+     "lat": 61.093,
+     "lon": -140.444,
+     "z": 3227,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Nordgrats auf das Hochplateau",
+     "lat": 61.084,
+     "lon": -140.42,
+     "z": 4049,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat des Steele (16.000 Fuß)",
+     "lat": 61.092,
+     "lon": -140.335,
+     "z": 4783,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestschulter des Steele (16.400 Fuß)",
+     "lat": 61.093,
+     "lon": -140.314,
+     "z": 4999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wulst bis zu den Felsen",
+     "von_z": 2648,
+     "bis_z": 3227,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Felsen und Wechten, steiler Schnee und loser Fels",
+     "von_z": 3227,
+     "bis_z": 3900,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Eis bis zum Hochplateau",
+     "von_z": 3900,
+     "bis_z": 4049,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Weites Plateau und Hang zum Südwestgrat",
+     "von_z": 4049,
+     "bis_z": 4783,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Südwestgrat zur Schulter",
+     "von_z": 4783,
+     "bis_z": 4999,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    },
+    {
+     "name": "Kleiner Gipfelkegel mit Steigeisen",
+     "von_z": 4999,
+     "bis_z": 5073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196815801"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196815801",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-and-steele-4/"
+   ],
+   "gesucht": [
+    "Mount Steele north face first ascent Yukon 1980s 1990s new route Steele Glacier side",
+    "Mount Steele southwest ridge 1945 OR \"north face\" first ascent Yukon Steele 5073 new route climbers",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196815801 (Nordflanke)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-lucania-and-steele-4/ (Nordflanke)",
+    "\"Mount Steele\" \"north ridge\" first ascent 1968 OR 1977 OR 1978 Yukon American Alpine Journal"
+   ],
+   "offen": "Die Spielliste nennt eine \"North Face\". Eine direkte Durchsteigung der Nordostwand fand sich nicht. Belegt ist der westliche Wulst der Nordflanke, den 1967 und 1984 Gruppen nutzten (1967 am 5. Juli auf den Gipfel). Verlauf oberhalb des Plateaus und Grad geschätzt. Japaner stiegen 1969 über eine \"Nordgrat\" genannte Linie zum Chitina-Gletscher ab, wahrscheinlich dieselbe."
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEELE_NORDGRAT",
+   "name": "Nordgrat vom Mount Macaulay her",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Alun Hubbard, Jeremy Frimer, Dave Hildes, John Millar, David Persson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee und Eis bis 75 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Nordwestgipfel des Steele (4.220 m)",
+     "lat": 61.1432,
+     "lon": -140.395,
+     "z": 4220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Nordgrat",
+     "lat": 61.129,
+     "lon": -140.363,
+     "z": 3527,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Nordgrat (3.870 m)",
+     "lat": 61.121,
+     "lon": -140.347,
+     "z": 3870,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Windmulde am Nordgrat (4.150 m)",
+     "lat": 61.113,
+     "lon": -140.331,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg über den Grat in die Scharte mit großer Wechte",
+     "von_z": 4220,
+     "bis_z": 3527,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    },
+    {
+     "name": "Schneegrat zum Lager",
+     "von_z": 3527,
+     "bis_z": 3870,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    },
+    {
+     "name": "Querung eines 75 Grad steilen Hangs um die Wechten",
+     "von_z": 3870,
+     "bis_z": 4150,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    },
+    {
+     "name": "Grat, meist 45 Grad, stellenweise 70 Grad",
+     "von_z": 4150,
+     "bis_z": 5073,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf"
+   ],
+   "gesucht": [
+    "\"Mount Steele\" \"north ridge\" first ascent 1968 OR 1977 OR 1978 Yukon American Alpine Journal",
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Mount Steele north face first ascent Yukon 1980s 1990s new route Steele Glacier side",
+    "Seite geöffnet https://www.mef.org.uk/uploads/uploads/MEF-98-48.pdf (Nordgrat)",
+    "Mount Steele Yukon southeast ridge OR east-southeast ridge first ascent Walsh AAJ expedition 1967 Microys 1984 Young"
+   ],
+   "offen": "Teil der Überschreitung Wood, Macaulay, Steele vom 28. Juli bis 15. August 1998. Start hier am Nordwestgipfel; von dort geht es zuerst runter in die Scharte. Ein Versuch am Nordgrat 1977 (David Mention) endete bei 14.000 Fuß. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEELE_SUEDOSTGRAT",
+   "name": "Südostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Helmut Microys, Stan Rosenbaum",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager im südlichen Gletscherbecken unter dem Südostgrat",
+     "lat": 61.05,
+     "lon": -140.255,
+     "z": 3091,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südostgrat unter dem Südostgipfel",
+     "lat": 61.0735,
+     "lon": -140.2435,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der steilen Gipfelflanke am Südostgrat",
+     "lat": 61.0835,
+     "lon": -140.2855,
+     "z": 4096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Gletscherbecken auf den Grat",
+     "von_z": 3091,
+     "bis_z": 3917,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Langer Grat",
+     "von_z": 3917,
+     "bis_z": 4096,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Steile Schlussflanke von rund 1.000 m, oft Blankeis",
+     "von_z": 4096,
+     "bis_z": 5073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/",
+    "https://en.wikipedia.org/wiki/Mount_Steele"
+   ],
+   "gesucht": [
+    "Mount Steele Yukon southeast ridge OR east-southeast ridge first ascent Walsh AAJ expedition 1967 Microys 1984 Young",
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Mount Steele southwest ridge 1945 OR \"north face\" first ascent Yukon Steele 5073 new route climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/ (Südostgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Steele (Südostgrat)"
+   ],
+   "offen": "Erste Begehung im Aufstieg am 4. August 1967 (am 29. Juli schon abgestiegen). Verlauf unterhalb der Gipfelflanke und Lage der Punkte geschätzt. Ein Versuch 2019 scheiterte am Blankeis der Schlussflanke. 1971 stieg eine Gruppe um Joseph LaBelle vom Donjek-Gletscher über diesen Grat an und querte dann die Südflanke."
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEELE_OSTSUEDOSTGRAT",
+   "name": "Ostsüdostgrat vom Mount Walsh her",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Hans Schwarz, Dave Bidwell, Scipio Merler, Dave Wessel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "lang, nicht schwierig",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Walsh-Sattel am Fuß des Ostsüdostgrats",
+     "lat": 61.0,
+     "lon": -140.135,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über dem Walsh-Sattel (12.000 Fuß)",
+     "lat": 61.013,
+     "lon": -140.183,
+     "z": 3735,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager am Ostsüdostgrat (13.500 Fuß)",
+     "lat": 61.049,
+     "lon": -140.225,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgipfel des Steele (4.300 m)",
+     "lat": 61.065,
+     "lon": -140.222,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südostgrat unter dem Südostgipfel",
+     "lat": 61.0735,
+     "lon": -140.2435,
+     "z": 3917,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der steilen Gipfelflanke am Südostgrat",
+     "lat": 61.0835,
+     "lon": -140.2855,
+     "z": 4096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufschwung vom Sattel auf den Grat",
+     "von_z": 3275,
+     "bis_z": 3735,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Sehr langer, wenig schwieriger Grat",
+     "von_z": 3735,
+     "bis_z": 4115,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Aufschwung zum Südostgipfel",
+     "von_z": 4115,
+     "bis_z": 4300,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 4300,
+     "bis_z": 3917,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Grat zur Gipfelflanke",
+     "von_z": 3917,
+     "bis_z": 4096,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    },
+    {
+     "name": "Steile Schlussflanke",
+     "von_z": 4096,
+     "bis_z": 5073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-southeast-ridge/",
+    "https://publications.americanalpineclub.org/articles/12199118002/North-America-Canada-Yukon-Territory-Mount-Steele"
+   ],
+   "gesucht": [
+    "Mount Steele Yukon southeast ridge OR east-southeast ridge first ascent Walsh AAJ expedition 1967 Microys 1984 Young",
+    "\"Steele\" 1984 \"east-southeast ridge\" Steven Young Greg White Brejc Petersen Yukon Walsh Glacier climb",
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-wood-and-walsh-and-other-climbs-made-from-the-general-camp-of-the-yukon-alpine-centennial-expedition/ (Ostsüdostgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-southeast-ridge/ (Ostsüdostgrat)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12199118002/North-America-Canada-Yukon-Territory-Mount-Steele (Ostsüdostgrat)"
+   ],
+   "offen": "1967 erstmals das Gratstück vom Walsh-Lager zum Steele-Lager begangen, Gipfel am 7. August (Merler, Wessel). Gilt als lang, aber nicht schwierig; Gruppen um Steven Young und Dan Mazur wiederholten ihn später. Lage und Höhen der Punkte geschätzt. Hinter dem Südostgipfel geht es runter."
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEELE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Ostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Harrison Wood, Hans Fuhrer, Joseph Fobes",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee bis etwa 50 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Moränenfuß des Ostgrats",
+     "lat": 61.104,
+     "lon": -140.245,
+     "z": 2840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Pfeiler des Ostgrats",
+     "lat": 61.112,
+     "lon": -140.2625,
+     "z": 3186,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des langen Steilhangs (11.000 Fuß)",
+     "lat": 61.1095,
+     "lon": -140.268,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter, an der der Ostgrat zum Gipfel biegt",
+     "lat": 61.1075,
+     "lon": -140.283,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter der Gipfelpyramide",
+     "lat": 61.1,
+     "lon": -140.2985,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Moränenlager über einen langen Schneehang zum Pfeiler",
+     "von_z": 2840,
+     "bis_z": 3186,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Langer steiler Schneehang, etwa 50 Grad",
+     "von_z": 3186,
+     "bis_z": 3353,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Messerschneide",
+     "von_z": 3353,
+     "bis_z": 4100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Breiter, dann schmaler Rücken",
+     "von_z": 4100,
+     "bis_z": 4550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 4550,
+     "bis_z": 5073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/",
+    "https://en.wikipedia.org/wiki/Mount_Steele",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-ridge-in-winter/"
+   ],
+   "gesucht": [
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Mount Steele southwest ridge 1945 OR \"north face\" first ascent Yukon Steele 5073 new route climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/ (Ostgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Steele (Ostgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-ridge-in-winter/ (Ostgrat)"
+   ],
+   "offen": "Der Ostgrat ist der am häufigsten genannte Weg (1935, 1977, 1982 und öfter). Dass er der leichteste ist, ist geschätzt.",
+   "gleich_wie": "ROUTE_MOUNT_STEELE_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_STEELE_ABSTIEG",
+   "name": "Abstieg über den Ostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Walter Wood, Harrison Wood, Hans Fuhrer, Joseph Fobes",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Schnee bis etwa 50 Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Moränenfuß des Ostgrats",
+     "lat": 61.104,
+     "lon": -140.245,
+     "z": 2840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Pfeiler des Ostgrats",
+     "lat": 61.112,
+     "lon": -140.2625,
+     "z": 3186,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des langen Steilhangs (11.000 Fuß)",
+     "lat": 61.1095,
+     "lon": -140.268,
+     "z": 3353,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter, an der der Ostgrat zum Gipfel biegt",
+     "lat": 61.1075,
+     "lon": -140.283,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau unter der Gipfelpyramide",
+     "lat": 61.1,
+     "lon": -140.2985,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Steele",
+     "lat": 61.0932,
+     "lon": -140.3105,
+     "z": 5073,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Moränenlager über einen langen Schneehang zum Pfeiler",
+     "von_z": 2840,
+     "bis_z": 3186,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Langer steiler Schneehang, etwa 50 Grad",
+     "von_z": 3186,
+     "bis_z": 3353,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Messerschneide",
+     "von_z": 3353,
+     "bis_z": 4100,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Breiter, dann schmaler Rücken",
+     "von_z": 4100,
+     "bis_z": 4550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    },
+    {
+     "name": "Gipfelpyramide",
+     "von_z": 4550,
+     "bis_z": 5073,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/",
+    "https://en.wikipedia.org/wiki/Mount_Steele",
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-ridge-in-winter/"
+   ],
+   "gesucht": [
+    "Mount Steele Yukon new route southwest ridge north ridge north face first ascent American Alpine Journal",
+    "Mount Steele southwest ridge 1945 OR \"north face\" first ascent Yukon Steele 5073 new route climbers",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/the-ascent-of-mt-steele/ (Ostgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Steele (Ostgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-canada-yukon-territory-mount-steele-east-ridge-in-winter/ (Ostgrat)"
+   ],
+   "offen": "Der Abstieg über den Ostgrat ist 1977 (Überschreitung Harmony-Grat) und 1982 belegt.",
+   "gleich_wie": "ROUTE_MOUNT_STEELE_EAST_RIDGE_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}
