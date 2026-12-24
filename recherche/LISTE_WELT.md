@@ -873,7 +873,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 92.1 Bariloche mit Frey, Tronador (1 Ziele, 0 Einträge)
 
-- [ ] Tronador (3491 m), 0, `recherche/massiv_85/NEU_Bariloche mit Frey_Tronador.json`
+- [x] Tronador (3491 m), 0, `recherche/massiv_85/NEU_Bariloche mit Frey_Tronador.json`
 
 ### Stück 94.1 Cajón del Maipo (3 Ziele, 0 Einträge)
 
