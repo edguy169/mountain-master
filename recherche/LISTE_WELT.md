@@ -334,7 +334,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 154.1 Korsika (1 Ziele, 3 Einträge)
 
-- [ ] Monte Cinto (2706 m), 3, `recherche/massiv_120/OBJ_EUROPE_OUTSIDE_ALPS_CORSICA_MONTE_CINTO.json`
+- [x] Monte Cinto (2706 m), 3, `recherche/massiv_120/OBJ_EUROPE_OUTSIDE_ALPS_CORSICA_MONTE_CINTO.json`
 
 ### Stück 65.1 Pyrenäen, Aneto (3 Ziele, 13 Einträge)
 

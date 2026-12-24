@@ -1,0 +1,1189 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_CORSICA_MONTE_CINTO",
+ "name": "Monte Cinto",
+ "hoehe": 2706,
+ "lat": 42.37971,
+ "lon": 8.94569,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau und Flanken",
+   "gestein": "Rhyolith",
+   "fest": "brüchig",
+   "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Monte Cinto",
+   "lat": 42.37971,
+   "lon": 8.94569,
+   "z": 2706,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pointe des Éboulis",
+   "lat": 42.37597,
+   "lon": 8.93684,
+   "z": 2607,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Bocca Borba",
+   "lat": 42.38483,
+   "lon": 8.94112,
+   "z": 2207,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Bocca Crucetta",
+   "lat": 42.37139,
+   "lon": 8.92953,
+   "z": 2452,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Bocca Pampanosa",
+   "lat": 42.3739,
+   "lon": 8.92035,
+   "z": 2400,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de l'Ercu",
+   "lat": 42.3642,
+   "lon": 8.9633,
+   "z": 1667,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbing7.com/?p=41118"
+  },
+  {
+   "art": "huette",
+   "name": "Refuge de Tighjettu",
+   "lat": 42.36225,
+   "lon": 8.90885,
+   "z": 1683,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "ort",
+   "name": "Haut-Asco",
+   "lat": 42.40329,
+   "lon": 8.92356,
+   "z": 1422,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MONTE_CINTO_LOZZI_ERCU_ROUTE",
+   "name": "Südseite von Lozzi über die Ercu-Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1882,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Édouard Rochat",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Bergwanderung mit Handeinsatz",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refuge de l'Ercu",
+     "lat": 42.3642,
+     "lon": 8.9633,
+     "z": 1667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostufer des Lac du Cinto",
+     "lat": 42.3707,
+     "lon": 8.935,
+     "z": 2289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe des Éboulis",
+     "lat": 42.37597,
+     "lon": 8.93684,
+     "z": 2607,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südflanke unter dem Gipfelgrat",
+     "lat": 42.377,
+     "lon": 8.94,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsiges Tal am linken Bachufer zum See",
+     "von_z": 1667,
+     "bis_z": 2289,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi"
+    },
+    {
+     "name": "Feines rutschiges Geröll nach Nordosten",
+     "von_z": 2289,
+     "bis_z": 2607,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi"
+    },
+    {
+     "name": "Vom Éboulis in die Südflanke",
+     "von_z": 2607,
+     "bis_z": 2520,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi"
+    },
+    {
+     "name": "Blöcke, Kamine und Platten zum Gipfel",
+     "von_z": 2520,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Monte_Cinto",
+    "https://www.randozone.com/fiche/10367/monte-cinto.html",
+    "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi",
+    "https://climbing7.com/?p=41118"
+   ],
+   "gesucht": [
+    "Monte Cinto voie normale depuis Lozzi refuge de l'Ercu Pointe des Éboulis itinéraire 1882 première ascension Édouard Rochat",
+    "Monte Cinto Édouard Rochat 1882 première ascension versant sud depuis Lozzi récit",
+    "Lozzi refuge de l'Ercu Monte Cinto itinéraire lac du Cinto altitude étapes crête sud"
+   ],
+   "offen": "Belegt ist die Erstbesteigung am 6.6.1882 über die Südseite, eine Quelle nennt 1883. Der genaue Weg von 1882 ist nicht beschrieben, eingetragen ist der heutige markierte Weg. Hinter dem Éboulis geht es erst runter in die Südflanke."
+  },
+  {
+   "id": "ROUTE_MONTE_CINTO_HAUT_ASCO_NORTH_ROUTE",
+   "name": "Nordseite von Haut-Asco über die Pointe des Éboulis",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung mit Handeinsatz",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Haut-Asco",
+     "lat": 42.40329,
+     "lon": 8.92356,
+     "z": 1422,
+     "genau": "belegt"
+    },
+    {
+     "name": "Steg über den Tighiettu",
+     "lat": 42.3955,
+     "lon": 8.9258,
+     "z": 1495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter der Bocca Borba",
+     "lat": 42.3858,
+     "lon": 8.94,
+     "z": 2135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lac d'Argentu",
+     "lat": 42.3822,
+     "lon": 8.9425,
+     "z": 2293,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pointe des Éboulis",
+     "lat": 42.37597,
+     "lon": 8.93684,
+     "z": 2607,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südflanke unter dem Gipfelgrat",
+     "lat": 42.377,
+     "lon": 8.94,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Taleingang bis zum Steg",
+     "von_z": 1422,
+     "bis_z": 1495,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Felsstufen an der Schlucht",
+     "von_z": 1495,
+     "bis_z": 2135,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Geröll zum kleinen See",
+     "von_z": 2135,
+     "bis_z": 2293,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Grobes steiles Geröll der Nordflanke",
+     "von_z": 2293,
+     "bis_z": 2607,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Vom Éboulis in die Südflanke",
+     "von_z": 2607,
+     "bis_z": 2520,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Blöcke, Kamine und Platten zum Gipfel",
+     "von_z": 2520,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par",
+    "https://www.randozone.com/topos/randonnee/10311/monte-cinto",
+    "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/",
+    "https://www.refuges.info/point/8298"
+   ],
+   "gesucht": [
+    "Monte Cinto depuis Haut-Asco voie nord itinéraire Bocca Borba Pointe des Éboulis lac d'Argento randonnée",
+    "Haut-Asco Monte Cinto passerelle Tighiettu Bocca Borba lac d'Argento Pointe des Éboulis passages cheminée dalles balisage rouge",
+    "Monte Cinto face nord voie escalade couloir Cinto Corse première ascension paroi"
+   ],
+   "offen": "Jahr und Erstbegeher des Wegs nicht gefunden. Hinter dem Éboulis geht es erst runter in die Südflanke. Linie nach Karte und Wegbeschreibung, Zwischenpunkte geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MONTE_CINTO_GR20_CINTO_MASSIF_TRAVERSE_LINK",
+   "name": "Vom Refuge de Tighjettu über die Bocca Crucetta (GR20)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung mit Handeinsatz",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refuge de Tighjettu",
+     "lat": 42.36225,
+     "lon": 8.90885,
+     "z": 1683,
+     "genau": "belegt"
+    },
+    {
+     "name": "Quelle unter der Bocca Crucetta",
+     "lat": 42.37,
+     "lon": 8.92536,
+     "z": 2211,
+     "genau": "belegt"
+    },
+    {
+     "name": "Bocca Crucetta",
+     "lat": 42.37139,
+     "lon": 8.92953,
+     "z": 2452,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat über dem Lac du Cinto",
+     "lat": 42.373,
+     "lon": 8.933,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe des Éboulis",
+     "lat": 42.37597,
+     "lon": 8.93684,
+     "z": 2607,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südflanke unter dem Gipfelgrat",
+     "lat": 42.377,
+     "lon": 8.94,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Am Bach entlang über rutschige Steine",
+     "von_z": 1683,
+     "bis_z": 2211,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/"
+    },
+    {
+     "name": "Kurze steile Stufe zur Bocca Crucetta",
+     "von_z": 2211,
+     "bis_z": 2452,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/"
+    },
+    {
+     "name": "Gratpfad über dem See abwärts",
+     "von_z": 2452,
+     "bis_z": 2430,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/"
+    },
+    {
+     "name": "Grat zum Éboulis",
+     "von_z": 2430,
+     "bis_z": 2607,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/"
+    },
+    {
+     "name": "Vom Éboulis in die Südflanke",
+     "von_z": 2607,
+     "bis_z": 2520,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/"
+    },
+    {
+     "name": "Blöcke, Kamine und Platten zum Gipfel",
+     "von_z": 2520,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.visorando.com/en/walk-gr20-nord-sud-etape-04-variante/",
+    "https://www.le-gr20.fr/en/pages/profile-stages/haut-asco-to-vallone.html",
+    "https://www.halfwayanywhere.com/europe/france/gr20-northbound-thru-hike-day-8/"
+   ],
+   "gesucht": [
+    "GR20 Pointe des Éboulis Bocca Crucetta Tighjettu nouvelle étape 4 2015 cirque de la Solitude GR20 créé 1972",
+    "GR20 Refuge de Tighjettu Bocca Crucetta Monte Cinto montée ruisseau de Crucetta dalles éboulis description",
+    "GR20 Variante Pointe des Éboulis Monte Cinto Etappe Tighjettu Bocca Crucetta seit 2015 Beschreibung"
+   ],
+   "offen": "Seit dem Unglück von 2015 führt der GR20 offiziell über die Pointe des Éboulis. Wann dieser Weg zuerst begangen wurde, ist nicht gefunden. Es geht am Grat und hinter dem Éboulis zwischendurch runter. Linie geschätzt.",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_MONTE_CINTO_KARLSRUHE",
+   "name": "Nordwestwand, Karlsruher Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1960,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. Hertrampf, W. Krah, G. Winkler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "6c max, 6a+ obligatorisch, A1",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Einstieg über dem Felssockel",
+     "lat": 42.38045,
+     "lon": 8.9445,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidungen und Risse",
+     "lat": 42.38015,
+     "lon": 8.945,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Kletterei",
+     "lat": 42.3799,
+     "lon": 8.9454,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwere Seillängen 1 und 2 (6a+, 6c oder A1)",
+     "von_z": 2440,
+     "bis_z": 2500,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=648305"
+    },
+    {
+     "name": "Seillängen 3 und 4 (6a, 6b+ oder A1)",
+     "von_z": 2500,
+     "bis_z": 2580,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=648305"
+    },
+    {
+     "name": "Leichtere Länge (4+)",
+     "von_z": 2580,
+     "bis_z": 2600,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=648305"
+    },
+    {
+     "name": "Klassischer Ausstieg (zweimal 6a)",
+     "von_z": 2600,
+     "bis_z": 2660,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=648305"
+    },
+    {
+     "name": "Leichte Felsen zum Gipfel",
+     "von_z": 2660,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=648305"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.gulliver.it/?p=648305"
+   ],
+   "gesucht": [
+    "Monte Cinto Karlsruhe voie 1960 Hertrampf Krah Winkler face nord-ouest escalade",
+    "Monte Cinto face nord voie escalade couloir Cinto Corse première ascension paroi",
+    "Monte Cinto depuis Haut-Asco voie nord itinéraire Bocca Borba Pointe des Éboulis lac d'Argento randonnée",
+    "Haut-Asco Monte Cinto passerelle Tighiettu Bocca Borba lac d'Argento Pointe des Éboulis passages cheminée dalles balisage rouge",
+    "Monte Cinto voie normale depuis Lozzi refuge de l'Ercu Pointe des Éboulis itinéraire 1882 première ascension Édouard Rochat"
+   ],
+   "offen": "Erstbegangen am 3.9.1960, rund 250 m Kletterstrecke. Ob 1960 alles frei ging, ist nicht bekannt, die hohen Grade sind heutige Angaben. Linie und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONTE_CINTO_PAMPANOSA",
+   "name": "Pampanosa-Rinne und Südwestgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "40 bis 45 Grad Schnee und Eis, etwas Klettern",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Haut-Asco",
+     "lat": 42.40329,
+     "lon": 8.92356,
+     "z": 1422,
+     "genau": "belegt"
+    },
+    {
+     "name": "Beginn der Rinne im Cirque de Trimbolacciu",
+     "lat": 42.38058,
+     "lon": 8.92053,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bocca Pampanosa",
+     "lat": 42.3739,
+     "lon": 8.92035,
+     "z": 2385,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": 42.371,
+     "lon": 8.9305,
+     "z": 2465,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pointe des Éboulis",
+     "lat": 42.37597,
+     "lon": 8.93684,
+     "z": 2607,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südflanke unter dem Gipfelgrat",
+     "lat": 42.377,
+     "lon": 8.94,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in den Kessel",
+     "von_z": 1422,
+     "bis_z": 1750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bocca-pampanosa/294602"
+    },
+    {
+     "name": "600 m Rinne, zuoberst am steilsten",
+     "von_z": 1750,
+     "bis_z": 2385,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 43,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Lawinen und Wechten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bocca-pampanosa/294602"
+    },
+    {
+     "name": "Querung unter Punkt 2499 zum Südwestgrat",
+     "von_z": 2385,
+     "bis_z": 2465,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bocca-pampanosa/294602"
+    },
+    {
+     "name": "Grat zum Éboulis",
+     "von_z": 2465,
+     "bis_z": 2607,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bocca-pampanosa/294602"
+    },
+    {
+     "name": "Vom Éboulis in die Südflanke",
+     "von_z": 2607,
+     "bis_z": 2520,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bocca-pampanosa/294602"
+    },
+    {
+     "name": "Blöcke, Kamine und Platten zum Gipfel",
+     "von_z": 2520,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/bocca-pampanosa/294602"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/bocca-pampanosa/294602"
+   ],
+   "gesucht": [
+    "Monte Cinto face nord voie escalade couloir Cinto Corse première ascension paroi",
+    "Monte Cinto depuis Haut-Asco voie nord itinéraire Bocca Borba Pointe des Éboulis lac d'Argento randonnée",
+    "Haut-Asco Monte Cinto passerelle Tighiettu Bocca Borba lac d'Argento Pointe des Éboulis passages cheminée dalles balisage rouge",
+    "Monte Cinto Karlsruhe voie 1960 Hertrampf Krah Winkler face nord-ouest escalade",
+    "Monte Cinto voie normale depuis Lozzi refuge de l'Ercu Pointe des Éboulis itinéraire 1882 première ascension Édouard Rochat"
+   ],
+   "offen": "Lohnt mit Schnee, meist bis Juli. Erstbegeher und Jahr nicht gefunden. Es geht hinter dem Éboulis kurz runter. Linie zwischen den Scharten geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONTE_CINTO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (von Haut-Asco über die Pointe des Éboulis)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung mit Handeinsatz",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Haut-Asco",
+     "lat": 42.40329,
+     "lon": 8.92356,
+     "z": 1422,
+     "genau": "belegt"
+    },
+    {
+     "name": "Steg über den Tighiettu",
+     "lat": 42.3955,
+     "lon": 8.9258,
+     "z": 1495,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter der Bocca Borba",
+     "lat": 42.3858,
+     "lon": 8.94,
+     "z": 2135,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lac d'Argentu",
+     "lat": 42.3822,
+     "lon": 8.9425,
+     "z": 2293,
+     "genau": "belegt"
+    },
+    {
+     "name": "Pointe des Éboulis",
+     "lat": 42.37597,
+     "lon": 8.93684,
+     "z": 2607,
+     "genau": "belegt"
+    },
+    {
+     "name": "Südflanke unter dem Gipfelgrat",
+     "lat": 42.377,
+     "lon": 8.94,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Taleingang bis zum Steg",
+     "von_z": 1422,
+     "bis_z": 1495,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Felsstufen an der Schlucht",
+     "von_z": 1495,
+     "bis_z": 2135,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Geröll zum kleinen See",
+     "von_z": 2135,
+     "bis_z": 2293,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Grobes steiles Geröll der Nordflanke",
+     "von_z": 2293,
+     "bis_z": 2607,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Vom Éboulis in die Südflanke",
+     "von_z": 2607,
+     "bis_z": 2520,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    },
+    {
+     "name": "Blöcke, Kamine und Platten zum Gipfel",
+     "von_z": 2520,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.altituderando.com/Monte-Cinto-2706m-versant-nord-par",
+    "https://www.randozone.com/topos/randonnee/10311/monte-cinto",
+    "https://www.refuges.info/point/8298"
+   ],
+   "gesucht": [
+    "Monte Cinto depuis Haut-Asco voie nord itinéraire Bocca Borba Pointe des Éboulis lac d'Argento randonnée",
+    "Haut-Asco Monte Cinto passerelle Tighiettu Bocca Borba lac d'Argento Pointe des Éboulis passages cheminée dalles balisage rouge"
+   ],
+   "offen": "Gleiche Linie wie die Nordseite von Haut-Asco. Hinter dem Éboulis geht es erst runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_MONTE_CINTO_HAUT_ASCO_NORTH_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MONTE_CINTO_ABSTIEG",
+   "name": "Üblicher Abstieg (Südflanke zur Ercu-Hütte)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "steiles ausgesetztes Gehgelände",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refuge de l'Ercu",
+     "lat": 42.3642,
+     "lon": 8.9633,
+     "z": 1667,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfad beim Punkt 2425",
+     "lat": 42.3763,
+     "lon": 8.9472,
+     "z": 2425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Monte Cinto",
+     "lat": 42.37971,
+     "lon": 8.94569,
+     "z": 2706,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad nach Südosten zur Hütte",
+     "von_z": 1667,
+     "bis_z": 2425,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi"
+    },
+    {
+     "name": "Steile ausgesetzte Flanke nach Süden",
+     "von_z": 2425,
+     "bis_z": 2706,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Monte-Cinto-2706m-versant-Sud-en-traversee-par-Lozzi",
+    "https://climbing7.com/?p=41118"
+   ],
+   "gesucht": [
+    "Monte Cinto voie normale depuis Lozzi refuge de l'Ercu Pointe des Éboulis itinéraire 1882 première ascension Édouard Rochat",
+    "Lozzi refuge de l'Ercu Monte Cinto itinéraire lac du Cinto altitude étapes crête sud"
+   ],
+   "offen": "Abstieg rückwärts als Aufstieg eingetragen. Lage von Punkt 2425 und Linie geschätzt.",
+   "verlauf": "gelaende"
+  }
+ ]
+}
