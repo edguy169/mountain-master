@@ -1500,6 +1500,756 @@
    "ort": "Chengdu",
    "herkunft": "abgeleitet",
    "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_107",
+   "massiv": 107,
+   "name": "Langtang Himal",
+   "art": "Massiv",
+   "land": "Nepal",
+   "lage": [
+    28.2236,
+    85.6402
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kathmandu",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_108",
+   "massiv": 108,
+   "name": "Batura Muztagh",
+   "art": "Massiv",
+   "land": "Pakistan",
+   "lage": [
+    36.4598,
+    74.6203
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Gilgit",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_109",
+   "massiv": 109,
+   "name": "Himachal Himalaya",
+   "art": "Massiv",
+   "land": "Indien",
+   "lage": [
+    32.2499,
+    77.273
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Manali",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_110",
+   "massiv": 110,
+   "name": "Lofoten",
+   "art": "Massiv",
+   "land": "Norwegen",
+   "lage": [
+    68.2136,
+    14.4043
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Svolvær",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_111",
+   "massiv": 111,
+   "name": "Oregon Cascades",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    45.0239,
+    -121.7477
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Portland",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_113",
+   "massiv": 113,
+   "name": "Southern Carpathians",
+   "art": "Massiv",
+   "land": "Rumänien",
+   "lage": [
+    45.5134,
+    25.1107
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Brașov",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_122",
+   "massiv": 122,
+   "name": "Warrumbungles",
+   "art": "Massiv",
+   "land": "Australien",
+   "lage": [
+    -31.3342,
+    148.9977
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Dubbo",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_123",
+   "massiv": 123,
+   "name": "Eastern Arthur Range",
+   "art": "Massiv",
+   "land": "Australien",
+   "lage": [
+    -43.2736,
+    146.4764
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Hobart",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_130",
+   "massiv": 130,
+   "name": "Damaraland / Spitzkoppe",
+   "art": "Massiv",
+   "land": "Namibia",
+   "lage": [
+    -21.8233,
+    15.1697
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Swakopmund",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_131",
+   "massiv": 131,
+   "name": "Squamish / Sea-to-Sky",
+   "art": "Massiv",
+   "land": "Kanada",
+   "lage": [
+    49.6858,
+    -123.1352
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Vancouver",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_132",
+   "massiv": 132,
+   "name": "Tahquitz",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    33.76,
+    -116.68
+   ],
+   "lage_aus": "Massivliste",
+   "ort": "Palm Springs",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_133",
+   "massiv": 133,
+   "name": "Orkney",
+   "art": "Massiv",
+   "land": "Großbritannien",
+   "lage": [
+    58.8967,
+    -3.4232
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kirkwall",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_134",
+   "massiv": 134,
+   "name": "Meteora",
+   "art": "Klettergarten",
+   "land": "Griechenland",
+   "lage": [
+    39.7173,
+    21.6283
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Trikala",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_135",
+   "massiv": 135,
+   "name": "Verdon Gorge",
+   "art": "Massiv",
+   "land": "Frankreich",
+   "lage": [
+    43.7752,
+    6.384
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Digne-les-Bains",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_137",
+   "massiv": 137,
+   "name": "Smith Rock State Park",
+   "art": "Klettergarten",
+   "land": "USA",
+   "lage": [
+    44.3685,
+    -121.1446
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Bend",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_138",
+   "massiv": 138,
+   "name": "Navajo Volcanic Field",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    36.6876,
+    -108.8363
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Farmington",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_139",
+   "massiv": 139,
+   "name": "Castle Valley",
+   "art": "Klettergarten",
+   "land": "USA",
+   "lage": [
+    38.6513,
+    -109.3679
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Moab",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_140",
+   "massiv": 140,
+   "name": "Fisher Towers",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    38.7171,
+    -109.2995
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Moab",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_179",
+   "massiv": 179,
+   "name": "High Hindu Kush",
+   "art": "Massiv",
+   "land": "Pakistan; Afghanistan",
+   "lage": [
+    36.43278,
+    71.83
+   ],
+   "lage_aus": "wichtigstes Ziel (Noshaq), Ziele liegen weit auseinander",
+   "ort": "Chitral",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_180",
+   "massiv": 180,
+   "name": "Central Hindu Kush",
+   "art": "Massiv",
+   "land": "Afghanistan",
+   "lage": [
+    36.1428,
+    70.9825
+   ],
+   "lage_aus": "wichtigstes Ziel (Koh-e-Ka-Safed), Ziele liegen weit auseinander",
+   "ort": "Faizabad",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_181",
+   "massiv": 181,
+   "name": "Central Volcanic Zone",
+   "art": "Massiv",
+   "land": "Argentinien; Chile",
+   "lage": [
+    -27.10972,
+    -68.54139
+   ],
+   "lage_aus": "wichtigstes Ziel (Ojos del Salado), Ziele liegen weit auseinander",
+   "ort": "Copiapó",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_182",
+   "massiv": 182,
+   "name": "Hispar Muztagh",
+   "art": "Massiv",
+   "land": "Pakistan",
+   "lage": [
+    36.2655,
+    75.2183
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Gilgit",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_183",
+   "massiv": 183,
+   "name": "Waddington Range",
+   "art": "Massiv",
+   "land": "Kanada",
+   "lage": [
+    51.3906,
+    -125.235
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Campbell River",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_184",
+   "massiv": 184,
+   "name": "Mulanje Massif",
+   "art": "Massiv",
+   "land": "Malawi",
+   "lage": [
+    -15.897,
+    35.5258
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Blantyre",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_185",
+   "massiv": 185,
+   "name": "Central Mexican Volcanoes",
+   "art": "Massiv",
+   "land": "Mexiko",
+   "lage": [
+    19.17611,
+    -98.64083
+   ],
+   "lage_aus": "wichtigstes Ziel (Iztaccíhuatl), Ziele liegen weit auseinander",
+   "ort": "Puebla",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_187",
+   "massiv": 187,
+   "name": "Southern Patagonian Icefield",
+   "art": "Massiv",
+   "land": "Argentinien; Chile",
+   "lage": [
+    -49.79778,
+    -73.42478
+   ],
+   "lage_aus": "wichtigstes Ziel (Cerro Murallón), Ziele liegen weit auseinander",
+   "ort": "El Calafate",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_188",
+   "massiv": 188,
+   "name": "Wind River Range",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    42.8702,
+    -109.319
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Lander",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_189",
+   "massiv": 189,
+   "name": "Kishtwar Himalaya",
+   "art": "Massiv",
+   "land": "Indien",
+   "lage": [
+    33.4231,
+    76.3919
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kishtwar",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_190",
+   "massiv": 190,
+   "name": "Rolwaling Himal",
+   "art": "Massiv",
+   "land": "Nepal",
+   "lage": [
+    27.9308,
+    86.4097
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kathmandu",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_191",
+   "massiv": 191,
+   "name": "Rwenzori",
+   "art": "Massiv",
+   "land": "Uganda; DR Congo",
+   "lage": [
+    0.3887,
+    29.8918
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kasese",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_193",
+   "massiv": 193,
+   "name": "Western Kokshaal-Too",
+   "art": "Massiv",
+   "land": "Kirgisistan",
+   "lage": [
+    41.0428,
+    77.4582
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Naryn",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_194",
+   "massiv": 194,
+   "name": "Baffin Island",
+   "art": "Massiv",
+   "land": "Kanada",
+   "lage": [
+    66.54639,
+    -65.43
+   ],
+   "lage_aus": "wichtigstes Ziel (Mount Odin), Ziele liegen weit auseinander",
+   "ort": "Iqaluit",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_195",
+   "massiv": 195,
+   "name": "Bhutan Himalaya",
+   "art": "Massiv",
+   "land": "Bhutan; China",
+   "lage": [
+    28.0475,
+    90.45444
+   ],
+   "lage_aus": "wichtigstes Ziel (Gangkhar Puensum), Ziele liegen weit auseinander",
+   "ort": "Thimphu",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_196",
+   "massiv": 196,
+   "name": "Tasermiut Fjord",
+   "art": "Massiv",
+   "land": "Grönland",
+   "lage": [
+    60.3816,
+    -44.4872
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Qaqortoq",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_197",
+   "massiv": 197,
+   "name": "Academy of Sciences Range",
+   "art": "Massiv",
+   "land": "Tadschikistan",
+   "lage": [
+    38.9365,
+    72.033
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Duschanbe",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_198",
+   "massiv": 198,
+   "name": "Cordillera Occidental",
+   "art": "Massiv",
+   "land": "Bolivien; Chile",
+   "lage": [
+    -18.1338,
+    -69.0513
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Oruro",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_199",
+   "massiv": 199,
+   "name": "Fenriskjeften",
+   "art": "Massiv",
+   "land": "Antarktis",
+   "lage": [
+    -71.8846,
+    8.3366
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kapstadt",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_200",
+   "massiv": 200,
+   "name": "High Atlas",
+   "art": "Massiv",
+   "land": "Marokko",
+   "lage": [
+    31.0598,
+    -7.9149
+   ],
+   "lage_aus": "wichtigstes Ziel (Jebel Toubkal), Ziele liegen weit auseinander",
+   "ort": "Marrakesch",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_201",
+   "massiv": 201,
+   "name": "Kongur Shan",
+   "art": "Massiv",
+   "land": "China",
+   "lage": [
+    38.4954,
+    75.2084
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Kaschgar",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_202",
+   "massiv": 202,
+   "name": "Northern Patagonian Icefield",
+   "art": "Massiv",
+   "land": "Argentinien; Chile",
+   "lage": [
+    -47.59091,
+    -72.31085
+   ],
+   "lage_aus": "wichtigstes Ziel (Monte San Lorenzo), Ziele liegen weit auseinander",
+   "ort": "Coyhaique",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_203",
+   "massiv": 203,
+   "name": "Altai",
+   "art": "Massiv",
+   "land": "Russland; Kasachstan; Mongolei; China",
+   "lage": [
+    49.4786,
+    87.2079
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Bijsk",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_204",
+   "massiv": 204,
+   "name": "Black Canyon of the Gunnison",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    38.5837,
+    -107.7187
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Montrose",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_205",
+   "massiv": 205,
+   "name": "Ndoto Mountains",
+   "art": "Massiv",
+   "land": "Kenia",
+   "lage": [
+    1.7999,
+    37.257
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Maralal",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_206",
+   "massiv": 206,
+   "name": "Pirin",
+   "art": "Massiv",
+   "land": "Bulgarien",
+   "lage": [
+    41.7465,
+    23.3785
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Bansko",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_208",
+   "massiv": 208,
+   "name": "California Cascades",
+   "art": "Massiv",
+   "land": "USA",
+   "lage": [
+    41.4092,
+    -122.1949
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Redding",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_211",
+   "massiv": 211,
+   "name": "Meili Snow Mountains",
+   "art": "Massiv",
+   "land": "China",
+   "lage": [
+    28.4286,
+    98.6798
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Deqin",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_213",
+   "massiv": 213,
+   "name": "Rila",
+   "art": "Massiv",
+   "land": "Bulgarien",
+   "lage": [
+    42.1765,
+    23.4742
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Samokow",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_215",
+   "massiv": 215,
+   "name": "Trans-Alay Range",
+   "art": "Massiv",
+   "land": "Kirgisistan; Tadschikistan",
+   "lage": [
+    39.3437,
+    72.8779
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Osch",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_218",
+   "massiv": 218,
+   "name": "Antarctic Peninsula",
+   "art": "Massiv",
+   "land": "Antarktis",
+   "lage": [
+    -64.704,
+    -63.5525
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Ushuaia",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
+  },
+  {
+   "kennung": "GEB_220",
+   "massiv": 220,
+   "name": "Gangdise / Kailash Range",
+   "art": "Massiv",
+   "land": "China",
+   "lage": [
+    31.0664,
+    81.3108
+   ],
+   "lage_aus": "Mitte der Ziele aus den Bergdateien",
+   "ort": "Ali (Shiquanhe)",
+   "herkunft": "abgeleitet",
+   "ort_herkunft": "geschätzt"
   }
  ],
  "haefen_flugplaetze": [],
