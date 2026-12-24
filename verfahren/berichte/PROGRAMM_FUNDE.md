@@ -43,3 +43,4 @@
 - **Löcher in den groben Höhen, Kanada (Liste G, 25.12.2026).** An sehr steilen Bergen fehlen bis 530 m. Das frei nutzbare CDEM von NRCan hat dort Werte, Beispiel `verfahren/nacht/flicken_83_1.py`. Vorschlag: eigene Quelle `quellen/cdem.py`.
 
 - **Routen laufen über Seen (Nacht D, 25.12.2026, Karte 211.1 Monte Sarmiento).** Die Routensuche behandelt Wasserfelder als begehbar. Die Route von 1993 läuft rund 150 m über das Westende eines Sees. Vorschlag: Wasserfelder in der Wegsuche sperren oder sehr teuer machen. Karte so hochgeladen.
+- **J, 25.12.2026. Satellitenbild nur halb gefüllt, ohne Warnung** (`laden.py` mit `daten.bild`, Picos de Europa, 48 % leer). Es zählt nur, wie wenig Wolken eine Aufnahme hat, nicht wie viel vom Stück sie deckt. Umgangen mit `bild_aufnahmen`. Vorschlag: Aufnahmen nach Abdeckung wählen und ab 5 % leer eine Zeile mit `!`.
