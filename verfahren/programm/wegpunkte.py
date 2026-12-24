@@ -64,6 +64,7 @@ def rechnen(nr):
     for D in RE:
         zg=kg[D['ziel']]
         for r in D['routen']:
+            if not r['wegpunkte']:continue      # Route ohne Linie
             p=r['wegpunkte'][-1]
             if abs(p['z']-D['hoehe'])<=12 and min(abs(p['lat']-D['lat'])+abs(p['lon']-D['lon']),abs(p['lat']-zg['lat'])+abs(p['lon']-zg['lon']))<5e-3:fest[(p['name'],p['z'])]=gipfelpunkt(zg['lat'],zg['lon'],zg['z'],12)
     # Himmelsrichtung (Konfig wegpunkte_richtung, mit Grund): der Punkt kommt auf die Seite, die der Name der Route nennt. wand: vom Gipfel aus in dieser Richtung bis zur Höhe des Punkts. grat: dort auf den ausgeprägtesten Grat

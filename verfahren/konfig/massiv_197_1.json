@@ -1,0 +1,1018 @@
+{
+ "nr": 163,
+ "name": "Cordillera Huayhuash",
+ "ordner": "massiv_163_cordillera_huayhuash",
+ "stueck": "197.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  163
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 16,
+ "halbkugel": "S",
+ "bild_monate": [
+  5,
+  6,
+  7,
+  8
+ ],
+ "baumgrenze": 4200,
+ "schneegrenze": 5100,
+ "hauptwind_grad": 28,
+ "gestein": {
+  "standard": "Kalk",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Yerupajá",
+   "lat": -10.2673,
+   "lon": -76.9058,
+   "z": 6635,
+   "id": "OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA",
+   "suche_m": 150
+  },
+  {
+   "name": "Siula Grande",
+   "lat": -10.293705,
+   "lon": -76.892331,
+   "z": 6344,
+   "id": "OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 54 m neben der Kartenliste"
+  },
+  {
+   "name": "Jirishanca",
+   "lat": -10.235446,
+   "lon": -76.907408,
+   "z": 6094,
+   "id": "OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 283 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "Yerupajá, Nordostwand": 4,
+  "e01a033": 4
+ },
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Cacanapunta",
+   "lat": -10.157,
+   "lon": -76.9117,
+   "art": "pass"
+  },
+  {
+   "name": "Janca",
+   "lat": -10.1811,
+   "lon": -76.8908,
+   "art": "tal"
+  },
+  {
+   "name": "Mitucocha",
+   "lat": -10.2046,
+   "lon": -76.8835,
+   "art": "tal"
+  },
+  {
+   "name": "Paso Carhuac",
+   "lat": -10.2113,
+   "lon": -76.8734,
+   "art": "pass"
+  },
+  {
+   "name": "Carhuacocha",
+   "lat": -10.2409,
+   "lon": -76.8602,
+   "art": "tal"
+  },
+  {
+   "name": "Paso Siula",
+   "lat": -10.2874,
+   "lon": -76.8556,
+   "art": "pass"
+  },
+  {
+   "name": "Huayhuash",
+   "lat": -10.3277,
+   "lon": -76.8428,
+   "art": "tal"
+  },
+  {
+   "name": "Paso del Trapecio",
+   "lat": -10.3478,
+   "lon": -76.8741,
+   "art": "pass"
+  },
+  {
+   "name": "Huanacpatay",
+   "lat": -10.362,
+   "lon": -76.886,
+   "art": "tal"
+  },
+  {
+   "name": "Paso San Antonio",
+   "lat": -10.3564,
+   "lon": -76.8988,
+   "art": "pass"
+  },
+  {
+   "name": "Cutatambo",
+   "lat": -10.3425,
+   "lon": -76.9032,
+   "art": "tal"
+  },
+  {
+   "name": "Caramarca",
+   "lat": -10.3071,
+   "lon": -76.9352,
+   "art": "tal"
+  },
+  {
+   "name": "Punta Rasac",
+   "lat": -10.285,
+   "lon": -76.93,
+   "art": "pass"
+  },
+  {
+   "name": "Rasactal",
+   "lat": -10.262,
+   "lon": -76.94,
+   "art": "tal"
+  },
+  {
+   "name": "Jahuacocha Ostufer",
+   "lat": -10.2368,
+   "lon": -76.9515,
+   "art": "tal"
+  },
+  {
+   "name": "Paso Rondoy",
+   "lat": -10.2171,
+   "lon": -76.9376,
+   "art": "pass"
+  },
+  {
+   "name": "Quebrada Rondoy",
+   "lat": -10.1868,
+   "lon": -76.9272,
+   "art": "tal"
+  }
+ ],
+ "bild_aufnahmen": [
+  "S2B_18LTP_20230727_0_L2A",
+  "S2B_18LTP_20260611_0_L2A",
+  "S2B_18LTP_20260721_0_L2A",
+  "S2A_18LTP_20220627_0_L2A",
+  "S2B_18LTP_20200712_0_L2A",
+  "S2A_18LTP_20200607_0_L2A"
+ ],
+ "wegpunkte_berichtigt": {
+  "Hauptgipfel": [
+   -10.23542,
+   -76.90748,
+   6094
+  ],
+  "Jirishanca Norte": [
+   -10.23447,
+   -76.90761,
+   6015
+  ],
+  "Basislager über dem Carhuacocha": [
+   -10.24077,
+   -76.8892,
+   4500
+  ],
+  "Schulter des Ostgrats unter den Eispilzen": [
+   -10.2355,
+   -76.905857,
+   5850
+  ],
+  "Einmündung in den Ostgrat am oberen Pfeiler": [
+   -10.23555,
+   -76.9051,
+   5700
+  ],
+  "ROUTE_JIRISHANCA_EAST_BUTTRESS_EGGER_JUNGMAIR|Fuß des Ostpfeilers": [
+   -10.23557,
+   -76.8988,
+   5050
+  ],
+  "ROUTE_JIRISHANCA_EAST_BUTTRESS_EGGER_JUNGMAIR|Oberkante der ersten Bastion": [
+   -10.235301,
+   -76.901247,
+   5300
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_JAPANESE_ROUTE|Wandfuß unter dem rechten Felsgürtel": [
+   -10.239192,
+   -76.900494,
+   5050
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_JAPANESE_ROUTE|Linke Kante des rechten Felsgürtels": [
+   -10.23727,
+   -76.904544,
+   5600
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_FEAR_AND_LOATHING|Einstieg in das mittlere Couloir": [
+   -10.24027,
+   -76.90084,
+   5050
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_FEAR_AND_LOATHING|Gabelung des Couloirs unter einem Überhang": [
+   -10.239405,
+   -76.902777,
+   5300
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_FEAR_AND_LOATHING|Fuß des 100 m hohen Eisfalls": [
+   -10.238038,
+   -76.90464,
+   5600
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_FEAR_AND_LOATHING|Eispilz kurz vor dem höchsten Punkt": [
+   -10.235673,
+   -76.90709,
+   6055
+  ],
+  "ROUTE_JIRISHANCA_EAST_SOUTHEAST_FACE_TAMBO_CHURROS_Y_AMIGOS|Tiefster und steilster Punkt der Felswand": [
+   -10.23836,
+   -76.9005,
+   5050
+  ],
+  "ROUTE_JIRISHANCA_EAST_SOUTHEAST_FACE_TAMBO_CHURROS_Y_AMIGOS|Oberkante der ersten Bastion der Franzosen": [
+   -10.2379,
+   -76.90226,
+   5300
+  ],
+  "ROUTE_JIRISHANCA_EAST_SOUTHEAST_FACE_TAMBO_CHURROS_Y_AMIGOS|Verschneidung zum Japanerweg": [
+   -10.23727,
+   -76.904544,
+   5600
+  ],
+  "ROUTE_JIRISHANCA_EAST_SOUTHEAST_FACE_TAMBO_CHURROS_Y_AMIGOS|Band unter der letzten Bastion": [
+   -10.23665,
+   -76.9057,
+   5800
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUERTE|Wandfuß rechts des gelben Überhangs": [
+   -10.236935,
+   -76.900116,
+   5050
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUERTE|Beginn der Rampe nach rechts": [
+   -10.236338,
+   -76.901709,
+   5300
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUERTE|Biwakhöhle und oberes Biwak unter den Eisdächern": [
+   -10.23555,
+   -76.9051,
+   5700
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_KOLIBRI|Wandfuß zwischen Franzosen und Italienern": [
+   -10.23735,
+   -76.90036,
+   5050
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_KOLIBRI|Eisrampe der Italienerroute": [
+   -10.23655,
+   -76.9027,
+   5400
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_KOLIBRI|Ausstieg der Risse auf den Ostgrat": [
+   -10.23555,
+   -76.90564,
+   5800
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_KOLIBRI|Ostgipfel": [
+   -10.23525,
+   -76.90684,
+   6028
+  ],
+  "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_REINO_HONGO|Fuß des Südsüdostsporns": [
+   -10.241933,
+   -76.903248,
+   5300
+  ],
+  "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_REINO_HONGO|Unterer Pfeiler mit Eishöhle unter der Wechte": [
+   -10.24127,
+   -76.9038,
+   5400
+  ],
+  "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_REINO_HONGO|Pilzgrat unter der Südabbruchwand": [
+   -10.23737,
+   -76.90694,
+   5880
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_DIRETTISSIMA|Steinschlagtrichter unter der Wandmitte": [
+   -10.2395,
+   -76.901956,
+   5200
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_DIRETTISSIMA|Halbrunder Felsgürtel": [
+   -10.23816,
+   -76.90464,
+   5600
+  ],
+  "ROUTE_JIRISHANCA_SOUTHEAST_FACE_DIRETTISSIMA|Steile Kopfwand mit Eiszapfen": [
+   -10.23715,
+   -76.906,
+   5800
+  ],
+  "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_TO_SOUTH_RIDGE|Eingang der Rinne links vom Sporn": [
+   -10.24324,
+   -76.90276,
+   5200
+  ],
+  "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_TO_SOUTH_RIDGE|Rinne unter dem Südabbruch": [
+   -10.24063,
+   -76.90586,
+   5600
+  ],
+  "ROUTE_JIRISHANCA_SOUTH_SOUTHEAST_SPUR_TO_SOUTH_RIDGE|Höchster Punkt unter dem Südabbruch": [
+   -10.23809,
+   -76.90681,
+   5800
+  ],
+  "ROUTE_JIRISHANCA_EAST_FACE_NEW_ROUTE|Wandfuß der Ostwand links der Italiener": [
+   -10.23774,
+   -76.901489,
+   5200
+  ],
+  "ROUTE_JIRISHANCA_EAST_FACE_NEW_ROUTE|Mitte der Felswand": [
+   -10.236954,
+   -76.904588,
+   5600
+  ],
+  "ROUTE_JIRISHANCA_EAST_FACE_NEW_ROUTE|Ostgrat über der Felswand": [
+   -10.23585,
+   -76.90556,
+   5800
+  ],
+  "ROUTE_JIRISHANCA_NORTH_RIDGE|Hängegletscher unter der Gipfelkuppe": [
+   -10.23331,
+   -76.90596,
+   5700
+  ],
+  "Basislager an zwei kleinen Seen im Westen": [
+   -10.24848,
+   -76.93872,
+   4500
+  ],
+  "Colle El Toro": [
+   -10.244,
+   -76.913,
+   5300
+  ],
+  "Vorgeschobenes Lager unter der Westwand": [
+   -10.24013,
+   -76.91426,
+   5120
+  ],
+  "Wandfuß der Westwand": [
+   -10.2364,
+   -76.91095,
+   5400
+  ],
+  "Westrippe unter den Seracs": [
+   -10.23622,
+   -76.90999,
+   5600
+  ],
+  "Eishöhle, zweites Biwak": [
+   -10.23568,
+   -76.90917,
+   5800
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTH_FACE_BOWLIN_CALDWELL|Gletscher südwestlich unter dem Berg": [
+   -10.240793,
+   -76.912688,
+   5200
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTH_FACE_BOWLIN_CALDWELL|Schrund am Fuß der Südwand": [
+   -10.23899,
+   -76.90855,
+   5600
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTH_FACE_BOWLIN_CALDWELL|Biwak in der Ecke zwischen Süd- und Westwand": [
+   -10.23745,
+   -76.90845,
+   5800
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTHWEST_FACE_1982|Erster Bergschrund": [
+   -10.23812,
+   -76.91009,
+   5400
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTHWEST_FACE_1982|Zweiter Bergschrund unter dem Eiscouloir": [
+   -10.2374,
+   -76.90945,
+   5600
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SOUTHWEST_FACE_1982|Fuß der Gipfelwand": [
+   -10.23663,
+   -76.90885,
+   5800
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WEST_FACE_PONHOLZER_BUERGER|Zeltlager auf dem Gletscher im Westen": [
+   -10.23512,
+   -76.91295,
+   5200
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WEST_FACE_PONHOLZER_BUERGER|Wandfuß unter dem Hängegletscher": [
+   -10.23477,
+   -76.91112,
+   5400
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WEST_FACE_PONHOLZER_BUERGER|Ende der langen Querung": [
+   -10.23496,
+   -76.91012,
+   5600
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WEST_FACE_PONHOLZER_BUERGER|Steile obere Wand": [
+   -10.2351,
+   -76.90921,
+   5800
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WSW_VERSUCH_1964|Basislager auf dem Gletscher im Westen": [
+   -10.24923,
+   -76.91901,
+   5000
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WSW_VERSUCH_1964|Ghost Col mit Lager II": [
+   -10.244,
+   -76.913,
+   5300
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_WSW_VERSUCH_1964|Höchste Spalte in der Rillenwand": [
+   -10.23908,
+   -76.90896,
+   5500
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_OSTWAND_VERSUCH_1972|Lager II unter einem Pfeiler der unteren Wand": [
+   -10.23892,
+   -76.90096,
+   5100
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_OSTWAND_VERSUCH_1972|Höchster Punkt der Japaner 1972": [
+   -10.23866,
+   -76.9039,
+   5486
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUEDGRAT_VERSUCH_1974|Wandfuß ganz links": [
+   -10.244074,
+   -76.900432,
+   5050
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_JIRISHANCA_SUEDGRAT_VERSUCH_1974|Südgrat nahe dem Sattel zum Yerupajá Chico": [
+   -10.239386,
+   -76.906108,
+   5677
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_SIMPSON_YATES_ROUTE|Westlicher Gletscher": [
+   -10.2949,
+   -76.90071,
+   5294
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_SIMPSON_YATES_ROUTE|Eisfeld unter dem Pfeiler": [
+   -10.29389,
+   -76.89569,
+   5728
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_SIMPSON_YATES_ROUTE|Zweites Biwak": [
+   -10.29349,
+   -76.89349,
+   6200
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_AVOIDING_THE_TOUCH|Westlicher Gletscher": [
+   -10.2949,
+   -76.90071,
+   5294
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_AVOIDING_THE_TOUCH|Eisfeld unter dem Pfeiler": [
+   -10.29389,
+   -76.89569,
+   5728
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_NOCHES_DE_JUERGA|Schneepilz-Biwak": [
+   -10.29041,
+   -76.89585,
+   5800
+  ],
+  "ROUTE_SIULA_GRANDE_WEST_FACE_NOCHES_DE_JUERGA|Gratausstieg 50 m unter dem Gipfel": [
+   -10.29305,
+   -76.89281,
+   6294
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_PILLAR_SOUTHEAST_RIDGE_LE_BRUIT_DES_GLA_ONS|Gletscher unter dem Ostpfeiler": [
+   -10.298,
+   -76.88129,
+   5150
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_PILLAR_SOUTHEAST_RIDGE_LE_BRUIT_DES_GLA_ONS|Biwak im Pfeiler": [
+   -10.29828,
+   -76.88658,
+   5600
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_PILLAR_SOUTHEAST_RIDGE_LE_BRUIT_DES_GLA_ONS|Südostgrat": [
+   -10.29668,
+   -76.89,
+   5932
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_PILLAR_VALORE_ALPINO|Gletscher unter dem Ostpfeiler": [
+   -10.298,
+   -76.88129,
+   5150
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_PILLAR_VALORE_ALPINO|Fuß rechts von Le Bruit": [
+   -10.2969,
+   -76.88361,
+   5420
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_PILLAR_VALORE_ALPINO|Pfeilermitte": [
+   -10.29702,
+   -76.88603,
+   5650
+  ],
+  "ROUTE_SIULA_GRANDE_EAST_FACE_NIMA_DE_CORALL|Serakgürtel": [
+   -10.2936,
+   -76.89071,
+   6170
+  ],
+  "ROUTE_SIULA_GRANDE_NORTHEAST_FACE_LOS_R_PIDOS|Gletscher unter der Nordostwand": [
+   -10.28282,
+   -76.88636,
+   5300
+  ],
+  "ROUTE_SIULA_GRANDE_NORTHEAST_FACE_LOS_R_PIDOS|Untere Wandmitte": [
+   -10.28836,
+   -76.88995,
+   5600
+  ],
+  "ROUTE_SIULA_GRANDE_NORTHEAST_FACE_LOS_R_PIDOS|Obere Wandmitte": [
+   -10.29125,
+   -76.89102,
+   6000
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_FULTON_FLAVELLE|Westlicher Gletscher": [
+   -10.2949,
+   -76.90071,
+   5294
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_FULTON_FLAVELLE|Ausweichen nach links": [
+   -10.28904,
+   -76.89721,
+   5685
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_SOUTHERN_DISCOMFORT|Hochlager im Südkessel": [
+   -10.30193,
+   -76.88834,
+   5500
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_SOUTHERN_DISCOMFORT|Serakband": [
+   -10.29848,
+   -76.89142,
+   5750
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_SOUTHERN_DISCOMFORT|Spaltenbiwak": [
+   -10.29703,
+   -76.89219,
+   6000
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_SOUTHERN_DISCOMFORT|Schulter am Südostgrat": [
+   -10.29504,
+   -76.8919,
+   6250
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_MAMMUT_TRACKS|Gletscher nordwestlich": [
+   -10.28872,
+   -76.89922,
+   5400
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_MAMMUT_TRACKS|Wand links der drei Linien": [
+   -10.28905,
+   -76.8968,
+   5750
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_VIA_GAMMA|Gletscher unter dem Ostpfeiler": [
+   -10.298,
+   -76.88129,
+   5150
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_SIULA_GRANDE_VIA_GAMMA|Fuß links im Pfeiler": [
+   -10.29884,
+   -76.88444,
+   5420
+  ],
+  "ATTEMPT_SIULA_GRANDE_1983_019|Westlicher Gletscher": [
+   -10.2949,
+   -76.90071,
+   5294
+  ],
+  "ATTEMPT_SIULA_GRANDE_1983_019|Umkehr im Eisfeld wegen Steinschlag": [
+   -10.29393,
+   -76.89591,
+   5650
+  ],
+  "ATTEMPT_SIULA_GRANDE_1985_020|Westlicher Gletscher": [
+   -10.2949,
+   -76.90071,
+   5294
+  ],
+  "ROUTE_YERUPAJ_WEST_FACE_NORMAL_WEST_SIDE_LINE|Hochlager unter Eisüberhang": [
+   -10.27238,
+   -76.9098,
+   6013
+  ],
+  "ROUTE_YERUPAJ_WEST_FACE_NORMAL_WEST_SIDE_LINE|Grat beim Südgipfel": [
+   -10.27289,
+   -76.90797,
+   6355
+  ],
+  "ROUTE_YERUPAJ_WEST_FACE_DIRECT|Wand fast senkrecht unter dem Gipfel": [
+   -10.26706,
+   -76.90844,
+   6208
+  ],
+  "ROUTE_YERUPAJ_WEST_FACE_DIRECT|Lager 3 und Querung nach rechts": [
+   -10.2686,
+   -76.90777,
+   6330
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_DIREKTE_WESTWAND_1977|Serakzone der Westwand": [
+   -10.26727,
+   -76.90981,
+   5950
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_DIREKTE_WESTWAND_1977|Beginn der Gipfelrinne": [
+   -10.26715,
+   -76.90744,
+   6398
+  ],
+  "ROUTE_YERUPAJ_NORTHEAST_FACE_JONES_DIX_AMAZON_FACE|Ausstieg der Eisrinne am Nordgrat": [
+   -10.26526,
+   -76.90587,
+   6420
+  ],
+  "ROUTE_YERUPAJ_SOUTHEAST_RIDGE|Aufschwung im Südostgrat": [
+   -10.27729,
+   -76.90517,
+   6045
+  ],
+  "ROUTE_YERUPAJ_SOUTHEAST_RIDGE|Schulter unter dem Südgipfel": [
+   -10.27643,
+   -76.9058,
+   6169
+  ],
+  "ROUTE_YERUPAJ_SOUTHEAST_RIDGE|Yerupajá Sur": [
+   -10.27393,
+   -76.90725,
+   6515
+  ],
+  "ROUTE_YERUPAJA_SOUTHWEST_FACE_RIDGE_NEW_LINE|Südwestlicher Gletscher": [
+   -10.28202,
+   -76.91611,
+   5300
+  ],
+  "ROUTE_YERUPAJA_SOUTHWEST_FACE_RIDGE_NEW_LINE|Umkehr in 6200 m": [
+   -10.27587,
+   -76.90827,
+   6200
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_NORDWESTGRAT|Yerupajá Norte": [
+   -10.26513,
+   -76.90628,
+   6430
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_NORDGRAT_JAPANER|Gletscherbecken östlich der Scharte": [
+   -10.25948,
+   -76.90493,
+   5535
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_NORDGRAT_JAPANER|Yerupajá Norte": [
+   -10.26513,
+   -76.90628,
+   6430
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SLOWENISCHE_NORDOSTWAND|Oberes Ende der 70 Grad Rinne": [
+   -10.26387,
+   -76.90432,
+   6000
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SLOWENISCHE_NORDOSTWAND|Ausstieg auf den Nordgrat": [
+   -10.26386,
+   -76.90628,
+   6200
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SLOWENISCHE_NORDOSTWAND|Yerupajá Norte": [
+   -10.26513,
+   -76.90628,
+   6430
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_OSTSPORN_1969|Fuß des Gipfelaufbaus": [
+   -10.26704,
+   -76.90306,
+   6270
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_MESSNER_HABELER_1969|Verlassen der Wand nach links": [
+   -10.26511,
+   -76.90095,
+   5900
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_MESSNER_HABELER_1969|Umkehr 20 m unter dem Gipfel": [
+   -10.2673,
+   -76.90561,
+   6615
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_LIMITLESS_MADNESS|Seraks links der Amazon Face": [
+   -10.26498,
+   -76.90026,
+   5850
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_LIMITLESS_MADNESS|Felsstufen zum Ostsporn": [
+   -10.26669,
+   -76.90228,
+   6150
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_LIMITLESS_MADNESS|Ende auf dem Ostsporn": [
+   -10.26703,
+   -76.9052,
+   6550
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_ESSENCIA_DEL_COMPROMIS|Gletscher am Fuß des Ostsporns": [
+   -10.27117,
+   -76.89368,
+   5320
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_ESSENCIA_DEL_COMPROMIS|Schneepilze im Ostgrat": [
+   -10.26704,
+   -76.90306,
+   6270
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_PULASKI_CONLEY|Kanäle unter dem Gipfelgrat": [
+   -10.26923,
+   -76.90736,
+   6347
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_POLNISCHE_WESTWAND|Yerupajá Norte": [
+   -10.26513,
+   -76.90628,
+   6430
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_LINKS_1982|Westplateau linker Wandteil": [
+   -10.26377,
+   -76.91426,
+   5560
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_LINKS_1982|Linke Westwand Mitte": [
+   -10.26466,
+   -76.90911,
+   5980
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_LINKS_1982|Linker Ausstieg zum Grat": [
+   -10.2648,
+   -76.90697,
+   6340
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_WESTWAND_LINKS_1982|Yerupajá Norte": [
+   -10.26513,
+   -76.90628,
+   6430
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTGRAT|Wächtenstufe im Südwestgrat": [
+   -10.2755,
+   -76.91013,
+   6062
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTGRAT|Schulter im Südwestgrat": [
+   -10.27533,
+   -76.90822,
+   6317
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTGRAT|Yerupajá Sur": [
+   -10.27393,
+   -76.90725,
+   6515
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWAND_CARRINGTON_ROUSE|Südgletscher unter der Wand": [
+   -10.2812,
+   -76.90839,
+   5370
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWAND_CARRINGTON_ROUSE|Ausstieg zum Südostgrat": [
+   -10.27643,
+   -76.9058,
+   6169
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWAND_CARRINGTON_ROUSE|Yerupajá Sur": [
+   -10.27393,
+   -76.90725,
+   6515
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_FURIEUX_MAIS_ROMANTIQUES|Kurze Rinne zum Hängegletscher": [
+   -10.28097,
+   -76.90926,
+   5350
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_FURIEUX_MAIS_ROMANTIQUES|Biwak oben am Hängegletscher": [
+   -10.27939,
+   -76.90957,
+   5600
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_FURIEUX_MAIS_ROMANTIQUES|Ausstieg zum Westgrat": [
+   -10.27555,
+   -76.90877,
+   6250
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_FURIEUX_MAIS_ROMANTIQUES|Yerupajá Sur": [
+   -10.27393,
+   -76.90725,
+   6515
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDOSTWAND_1965|Südlicher Ostgletscher": [
+   -10.27846,
+   -76.89098,
+   5350
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDOSTWAND_1965|Biwak auf 6200 m": [
+   -10.27616,
+   -76.90576,
+   6200
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDOSTWAND_1965|Umkehr knapp unter dem Südgipfel": [
+   -10.27411,
+   -76.90721,
+   6505
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1978|Sporn südlich des Südwestgrats": [
+   -10.27874,
+   -76.9128,
+   5650
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1978|Yerupajá Sur": [
+   -10.27393,
+   -76.90725,
+   6515
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1981|Sattel zur Südwand": [
+   -10.27987,
+   -76.91194,
+   5600
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1981|Südwestgrat oberhalb des Bandes": [
+   -10.27605,
+   -76.90868,
+   6150
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_ITALIENER_1981|Yerupajá Sur": [
+   -10.27393,
+   -76.90725,
+   6515
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTWAND_NAAR|Zweiter Schrund der Südwestwand": [
+   -10.27824,
+   -76.91271,
+   5700
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTWAND_NAAR|Rampe in der Südwestwand": [
+   -10.27622,
+   -76.90982,
+   6000
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_SUEDWESTWAND_NAAR|Wechte unter dem Südgipfel": [
+   -10.27443,
+   -76.90739,
+   6480
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_TWO_TOOLS|Basis der Südwand Ost": [
+   -10.284305,
+   -76.907381,
+   5200
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_TWO_TOOLS|Mitte der Direktlinie": [
+   -10.28027,
+   -76.9061,
+   5650
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_SUR_TWO_TOOLS|Ende auf 5950 m am Südostgrat": [
+   -10.27784,
+   -76.90435,
+   5950
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_1936|Schulter im Grat 1936": [
+   -10.2755,
+   -76.91013,
+   6062
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_1948|Basis der Südwestflanke 1948": [
+   -10.27959,
+   -76.91408,
+   5500
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_1948|Untere Südwestflanke": [
+   -10.27879,
+   -76.91221,
+   5700
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_1948|Umkehr in der Südwestflanke": [
+   -10.27703,
+   -76.91069,
+   5900
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_NORDWESTFLANKE_1963|Geistersattel Camp II": [
+   -10.244358,
+   -76.913622,
+   5375
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_NORDWESTFLANKE_1963|Höhle unter Hängeeis": [
+   -10.26326,
+   -76.90856,
+   5944
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_WESTWAND_1964|Biwak in der Westwand": [
+   -10.26981,
+   -76.90964,
+   6000
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_WESTWAND_1964|Nordende der Senke im Grat": [
+   -10.26879,
+   -76.9064,
+   6445
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_WESTWAND_1964|Vereiste Felswand im Hauptgrat": [
+   -10.26842,
+   -76.90626,
+   6475
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_SCHOTTEN_OST|Östlicher Sporn zum Gipfel 5660": [
+   -10.26509,
+   -76.89629,
+   5396
+  ],
+  "MM_NEU_OBJ_ANDES_CORDILLERA_HUAYHUASH_YERUPAJA_VERSUCH_SCHOTTEN_OST|Überhang am östlichen Sporn": [
+   -10.26514,
+   -76.89629,
+   5400
+  ]
+ },
+ "orte_korrektur": {
+  "Jirishanca": {
+   "lat": -10.23542,
+   "lon": -76.90748,
+   "z": 6092
+  },
+  "Yerupajá Sur": {
+   "lat": -10.27393,
+   "lon": -76.90725,
+   "z": 6513
+  },
+  "Basislager Jahuacocha": {
+   "lat": -10.2365,
+   "lon": -76.949,
+   "z": 4060
+  }
+ },
+ "wegpunkte_grund": "Wegpunkte an die nächste Stelle mit der belegten Höhe gerückt (grobe Höhen, Gipfel angehoben), Lager Jahuacocha an das Ostende des Sees nach der Landkarte",
+ "gipfel_dazu": [
+  {
+   "name": "Yerupajá Sur",
+   "lat": -10.27393,
+   "lon": -76.90725,
+   "z": 6515,
+   "suche_m": 100
+  }
+ ],
+ "leichteste_frei_grund": {
+  "Yerupajá, Nordostwand": "Die Route „Nordnordostgrat (japanische Route)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e01a033": "Die Route „Nordnordostgrat (japanische Route)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a002": 4,
+  "e01a033": 4
+ },
+ "offen_punkte": [
+  "Kartenliste und Recherche legen den Jirishanca auf den Yerupajá Chico, 1,75 km zu weit südlich. Gebaut ist er nach Wikipedia und OpenStreetMap an der nächsten Spitze nördlich davon, alle 18 Linien des Bergs sind dort von Hand neu gelegt.",
+  "Die Linien in der Südostwand des Jirishanca sind nach der Reihenfolge der Beschreibungen verteilt (Ostpfeiler rechts, Südsüdostsporn links), die genaue Lage in der Wand ist geschätzt.",
+  "Colle El Toro und Ghost Col sind als derselbe Sattel der Rippe westlich des Yerupajá Chico angenommen (5310 m), belegt ist die Lage nicht.",
+  "Jirishanca Norte liegt 110 m nördlich des Hauptgipfels auf dem Grat, in den groben Höhen gibt es dort keine eigene Spitze.",
+  "Die groben Höhen zeigen Yerupajá 171 m, Jirishanca 280 m und Yerupajá Sur 157 m zu niedrig, die drei Gipfel sind angehoben. Yerupajá Chico (6023 statt 6089 m) und Rasac sind nicht angehoben.",
+  "Die Grenze ist von Hand über Pässe und Täler des Trekkingrings gelegt (183 statt 172 km²), die selbst gerechnete Grenze umfasste die ganze Kette mit 774 km².",
+  "Das Satellitenbild stammt aus sechs von Hand gewählten Aufnahmen, die selbst gewählten deckten nur den Ostrand.",
+  "Schneegrenze 5100 m nach Messungen von 1986 bis 2005 (Ost 5015 bis 5069 m, West 5069 bis 5116 m). Baumgrenze 4200 m ist geschätzt (Polylepis am Jahuacocha). Gestein Kalk, brüchig, nach den Berichten.",
+  "Ob die Erstbesteiger des Siula Grande 1936 von Osten oder Westen in den Sattel stiegen, ist nicht geprüft, die Linie der Recherche (von Osten) blieb.",
+  "Wegpunkte an Yerupajá und Siula Grande sind nur an die nächste Stelle mit der genannten Höhe gerückt, ihre Lage in den Wänden ist geschätzt wie in der Recherche.",
+  "Das Basislager Jahuacocha liegt nach der Landkarte am Ostende des Sees, die Recherche hatte es 700 m höher am Hang."
+ ]
+}
