@@ -577,7 +577,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 186.1 Hell’s Gate (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
-- [ ] Fischer’s Tower, 0, `recherche/massiv_151/NEU_Hell’s Gate_Fischer’s Tower.json`
+- [x] Fischer’s Tower, 0, `recherche/massiv_151/NEU_Hell’s Gate_Fischer’s Tower.json`
 
 ### Stück 195.1 Stolby bei Krasnojarsk (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 

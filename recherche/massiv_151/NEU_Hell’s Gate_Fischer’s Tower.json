@@ -1,0 +1,1103 @@
+{
+ "ziel": "NEU|Hell’s Gate|Fischer’s Tower",
+ "name": "Fischer’s Tower",
+ "hoehe": 1978,
+ "lat": -0.85945,
+ "lon": 36.362608,
+ "bemerkung": "Nationalpark mit Eintritt, zeitweise Sperren wegen Vogelnestern.",
+ "gestein": [
+  {
+   "was": "Felsturm",
+   "gestein": "Vulkangestein",
+   "fest": "normal",
+   "quelle": "https://www.mountainproject.com/area/106142708/hells-gate"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Fischer's Tower",
+   "lat": -0.85945,
+   "lon": 36.362608,
+   "z": 1978,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+  },
+  {
+   "art": "markant",
+   "name": "Fischer's Cliff, großer Pfeiler westlich",
+   "lat": -0.85945,
+   "lon": 36.362108,
+   "z": 1958,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_NORMAL_ROUTE",
+   "name": "Normal Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. C. Pereira, J. Moore",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VD (britisch)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normal Route",
+     "lat": -0.859507,
+     "lon": 36.362551,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normal Route Stand 1",
+     "lat": -0.859473,
+     "lon": 36.362585,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung mit Feigenbaum",
+     "von_z": 1938,
+     "bis_z": 1962,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Band und Gipfelblöcke",
+     "von_z": 1962,
+     "bis_z": 1978,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: Südwestseite, Rinne mit Feigenbaum am Fuß, dann rechts auf ein Band und über Blöcke zum Gipfel, 37 m, VD. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (Normal Route)"
+   ],
+   "laenge_m": 37
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_WEST_RIB",
+   "name": "West Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1952,
+   "jahr_genau": "belegt",
+   "erstbegeher": "T. Rees, P. Campbell",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MS (britisch)",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg West Rib",
+     "lat": -0.859525,
+     "lon": 36.362581,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Rib Stand 1",
+     "lat": -0.859487,
+     "lon": 36.362595,
+     "z": 1958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kante am Feigenbaum",
+     "von_z": 1938,
+     "bis_z": 1958,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Obere Kante",
+     "von_z": 1958,
+     "bis_z": 1978,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: Kante links der Südwand, an einem Feigenbaum vorbei, 40 m, MS. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (West Rib)"
+   ],
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_MAP_OF_AFRICA",
+   "name": "West Rib Variation (Map of Africa)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Iain Allan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VS (britisch), 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg West Rib Variation (Map of Africa)",
+     "lat": -0.859529,
+     "lon": 36.362594,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Rib Variation (Map of Africa) Stand 1",
+     "lat": -0.859499,
+     "lon": 36.362599,
+     "z": 1953,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "West Rib Variation (Map of Africa) Stand 2",
+     "lat": -0.85948,
+     "lon": 36.362603,
+     "z": 1963,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kante unten",
+     "von_z": 1938,
+     "bis_z": 1953,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Untergriff",
+     "von_z": 1953,
+     "bis_z": 1963,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Zurück zum West Rib",
+     "von_z": 1963,
+     "bis_z": 1978,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280",
+    "https://mountainproject.com/area/108292155/fischers-tower"
+   ],
+   "offen": "Belegt: Kante am Fuß des West Rib, feine Züge, dann Piazen und zurück in den West Rib, 40 m, VS (Mountain Project 5.6). Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (West Rib Variation / Map of Africa)"
+   ],
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_THE_REPLACEMENT",
+   "name": "The Replacement",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Iain Allan, J. P. Sutcliffe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "S (britisch)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Replacement",
+     "lat": -0.859393,
+     "lon": 36.362551,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Replacement Stand 1",
+     "lat": -0.859404,
+     "lon": 36.362562,
+     "z": 1946,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Replacement Stand 2",
+     "lat": -0.859422,
+     "lon": 36.36258,
+     "z": 1958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rechter Rand der Obsidianwand",
+     "von_z": 1938,
+     "bis_z": 1946,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Plattenquergang",
+     "von_z": 1946,
+     "bis_z": 1958,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Verschneidung und Rippe",
+     "von_z": 1958,
+     "bis_z": 1978,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: Nordwestseite, rechts an der Obsidianwand, Quergang nach links über Platten, Verschneidung auf eine Rippe, 40 m, S. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (The Replacement)"
+   ],
+   "laenge_m": 40
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_EAST_RIB",
+   "name": "East Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Iain Allan, Peter Sutcliffe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "HS 4a (britisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg East Rib",
+     "lat": -0.85945,
+     "lon": 36.362688,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "East Rib Stand 1",
+     "lat": -0.85945,
+     "lon": 36.362649,
+     "z": 1957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Senkrechte Stufen und Schuppe",
+     "von_z": 1938,
+     "bis_z": 1957,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Steile Wand und Risse",
+     "von_z": 1957,
+     "bis_z": 1978,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: Ostkante, Treppe aus Stufen, Schuppe, steile Wand und Risse zum Gipfel, 37 m, HS 4a. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (East Rib)"
+   ],
+   "laenge_m": 37
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_RECOMPENSE",
+   "name": "Recompense",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "M. Harris, C. Powell, R. Metcalfe",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "HS 4b (britisch)",
+   "grad_uiaa": "V-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Recompense",
+     "lat": -0.859375,
+     "lon": 36.362635,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Recompense Stand 1",
+     "lat": -0.859411,
+     "lon": 36.362622,
+     "z": 1957,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rinne zum Baum",
+     "von_z": 1938,
+     "bis_z": 1957,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Spreizen und Überhang rechts",
+     "von_z": 1957,
+     "bis_z": 1978,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: Rinne zu Baum und Stand am Block, Spreizen, Überhang rechts umgangen, 37 m, HS 4b. Seite am Turm nicht belegt. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (Recompense)"
+   ],
+   "laenge_m": 37
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_SOUTH_GROOVE",
+   "name": "South Groove",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1966,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Iain Allan, J. Start",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VS (britisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg South Groove",
+     "lat": -0.859516,
+     "lon": 36.362562,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "South Groove Stand 1",
+     "lat": -0.859487,
+     "lon": 36.362582,
+     "z": 1955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Normal Route bis zum Baum",
+     "von_z": 1938,
+     "bis_z": 1955,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Rinne und Steilwand",
+     "von_z": 1955,
+     "bis_z": 1978,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: über die Normal Route zum Baum, dann die Rinne zu einer steilen Wand, 37 m, VS. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (South Groove)"
+   ],
+   "laenge_m": 37
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_THE_GROOVE",
+   "name": "The Groove",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Martin Harris, Ian Howell",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "HVS 5a (britisch)",
+   "grad_uiaa": "VI-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Einstieg The Groove",
+     "lat": -0.859519,
+     "lon": 36.362648,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Groove Stand 1",
+     "lat": -0.859478,
+     "lon": 36.362624,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markante Rinne",
+     "von_z": 1938,
+     "bis_z": 1962,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Riss und Überhang",
+     "von_z": 1962,
+     "bis_z": 1978,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: auffällige Rinne unter einem dreieckigen Block, dann Riss und Überhang zum Gipfel, 37 m, HVS 5a. Seite am Turm nicht belegt. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (The Groove)"
+   ],
+   "laenge_m": 37
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_COMPENSATION",
+   "name": "Compensation",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Bill O'Connor, John Temple, John Cleare",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VS 4c (britisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Compensation",
+     "lat": -0.859384,
+     "lon": 36.362654,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Compensation Stand 1",
+     "lat": -0.859414,
+     "lon": 36.362633,
+     "z": 1956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eigener Einstieg",
+     "von_z": 1938,
+     "bis_z": 1956,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Überhang wie Recompense",
+     "von_z": 1956,
+     "bis_z": 1978,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: beginnt rechts von Recompense und trifft sie unter dem Überhang, 37 m, VS 4c. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280 (Compensation)"
+   ],
+   "laenge_m": 37
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_CRESCENT_MOON",
+   "name": "Crescent Moon",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Crescent Moon",
+     "lat": -0.85945,
+     "lon": 36.362528,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crescent Moon Stand 1",
+     "lat": -0.85945,
+     "lon": 36.362564,
+     "z": 1956,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crescent Moon Stand 2",
+     "lat": -0.85945,
+     "lon": 36.362576,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichter Aufstieg zum Sichelriss",
+     "von_z": 1938,
+     "bis_z": 1956,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108292164/crescent-moon"
+    },
+    {
+     "name": "Wulst über dem Sichelriss",
+     "von_z": 1956,
+     "bis_z": 1962,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108292164/crescent-moon"
+    },
+    {
+     "name": "Handriss zum Gipfel",
+     "von_z": 1962,
+     "bis_z": 1978,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108292164/crescent-moon"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108292164/crescent-moon"
+   ],
+   "offen": "Belegt: Straßenseite, unter der sichelförmigen Nische, Sichelriss, Wulst, Stand rechts, Handriss, 2 Seillängen, etwa 45 m, 5.10a. Jahr und Erstbegeher unbekannt. Seite am Turm nach der Quelle, soweit genannt, genaue Linie und Höhen der Abschnitte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/108292164/crescent-moon (Crescent Moon)",
+    "\"Crescent Moon\" Fischer's Tower Hell's Gate Kenya first ascent year"
+   ],
+   "laenge_m": 45
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Normal Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "jahr_genau": "belegt",
+   "erstbegeher": "H. C. Pereira, J. Moore",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VD (britisch)",
+   "grad_uiaa": "III+",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normal Route",
+     "lat": -0.859507,
+     "lon": 36.362551,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Normal Route Stand 1",
+     "lat": -0.859473,
+     "lon": 36.362585,
+     "z": 1962,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung mit Feigenbaum",
+     "von_z": 1938,
+     "bis_z": 1962,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    },
+    {
+     "name": "Band und Gipfelblöcke",
+     "von_z": 1962,
+     "bis_z": 1978,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Gleiche Linie wie die Normal Route.",
+   "gesucht": [],
+   "laenge_m": 37,
+   "gleich_wie": "MM_NEU_FISCHERS_TOWER_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_FISCHERS_TOWER_ABSTIEG",
+   "name": "Abseilen vom Gipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Fischer's Tower",
+     "lat": -0.859507,
+     "lon": 36.362551,
+     "z": 1938,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstrecke Mitte",
+     "lat": -0.859478,
+     "lon": 36.36258,
+     "z": 1958,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Fischer's Tower",
+     "lat": -0.85945,
+     "lon": 36.362608,
+     "z": 1978,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen an Bohrhaken",
+     "von_z": 1938,
+     "bis_z": 1978,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280",
+     "abseilen": true,
+     "hoehe_m": 40
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/kenya/nairobi/area/2331740280"
+   ],
+   "offen": "Belegt: Abseilen an Haken am Gipfel. Seite geschätzt.",
+   "gesucht": []
+  }
+ ]
+}
