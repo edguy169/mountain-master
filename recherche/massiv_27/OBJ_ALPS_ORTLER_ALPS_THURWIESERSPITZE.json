@@ -82,8 +82,8 @@
    "frei_bis_1962": true,
    "grad_original": "ZS, III, Eis bis 55 Grad",
    "grad_uiaa": 3,
-   "wert_fels": 2,
-   "wert_eis": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -93,7 +93,7 @@
      "lat": 46.48056,
      "lon": 10.54056,
      "z": 2877,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Zebrùferner",
@@ -106,14 +106,21 @@
      "name": "Thurwieserjoch",
      "lat": 46.49694,
      "lon": 10.52889,
-     "z": 3478,
-     "genau": "geschätzt"
+     "z": 3480,
+     "genau": "belegt"
     },
     {
-     "name": "Ostgrat über dem Sattel",
+     "name": "Ostgrat, wo er steil wird",
      "lat": 46.4966,
      "lon": 10.5268,
      "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des steilen Gratstücks",
+     "lat": 46.4961,
+     "lon": 10.5253,
+     "z": 3620,
      "genau": "geschätzt"
     },
     {
@@ -121,19 +128,19 @@
      "lat": 46.49583,
      "lon": 10.52444,
      "z": 3652,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Vom Rifugio auf den Zebrùferner",
+     "name": "Von der Hütte in Kehren hinauf bis etwa zur Mitte des Zebrùferners",
      "von_z": 2877,
      "bis_z": 3103,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 28,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -142,9 +149,9 @@
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     },
     {
-     "name": "Gletscher und steinschlägige Rinne (45 Grad) zum Joch",
+     "name": "Schnee- und Eisrinne zum Thurwieserjoch, rund 300 m bis 45 Grad, mit Randspalte, spät im Jahr starker Steinschlag",
      "von_z": 3103,
-     "bis_z": 3478,
+     "bis_z": 3480,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
@@ -155,17 +162,18 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
+     "quelle": "https://summitpost.org/mountain/830090",
+     "laenge_m": 300
     },
     {
-     "name": "Sattel und Ansatz des Ostgrats",
-     "von_z": 3478,
+     "name": "Über den verwechteten Sattel auf den anfangs breiten und flachen Grat",
+     "von_z": 3480,
      "bis_z": 3540,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -174,34 +182,51 @@
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     },
     {
-     "name": "Steiler brüchiger Ostgrat bis 55 Grad",
+     "name": "Grat wird schmal, steil und luftig, bis 55 Grad, sehr brüchiger Fels, Bohrhaken und alte Haken",
      "von_z": 3540,
-     "bis_z": 3652,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 2,
-     "eis": 4,
+     "bis_z": 3620,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
      "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "sehr brüchig",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
+    },
+    {
+     "name": "Oben flacher, über leichte Felsen zum Gipfel",
+     "von_z": 3620,
+     "bis_z": 3652,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/mountain/830090",
     "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/",
     "https://de.wikipedia.org/wiki/Thurwieserspitze",
     "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser cresta est dal Passo Thurwieser relazione canale rifugio Quinto Alpini tiri",
+    "Thurwieserspitze Ostgrat Thurwieserjoch Tourenbericht Rinne Steinschlag Gratkletterei",
+    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung"
    ],
-   "offen": "20. August 1869 (eine Quelle: 21.). Heute von Süden. Der erste Aufstieg kam von Trafoi."
+   "offen": "20. August 1869 (eine Quelle: 21.). Heute von Süden, der erste Aufstieg kam von Trafoi. Statt der Rinne geht man auch über Ortlerpass und die Eisköfel zum Joch. Höhen am Grat geschätzt."
   },
   {
    "id": "MM_NEU_THURWIESERSPITZE_LEICHTESTER_WEG",
@@ -215,8 +240,8 @@
    "frei_bis_1962": true,
    "grad_original": "ZS",
    "grad_uiaa": 3,
-   "wert_fels": 2,
-   "wert_eis": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -226,7 +251,7 @@
      "lat": 46.48056,
      "lon": 10.54056,
      "z": 2877,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Zebrùferner",
@@ -239,14 +264,21 @@
      "name": "Thurwieserjoch",
      "lat": 46.49694,
      "lon": 10.52889,
-     "z": 3478,
-     "genau": "geschätzt"
+     "z": 3480,
+     "genau": "belegt"
     },
     {
-     "name": "Ostgrat über dem Sattel",
+     "name": "Ostgrat, wo er steil wird",
      "lat": 46.4966,
      "lon": 10.5268,
      "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des steilen Gratstücks",
+     "lat": 46.4961,
+     "lon": 10.5253,
+     "z": 3620,
      "genau": "geschätzt"
     },
     {
@@ -254,19 +286,19 @@
      "lat": 46.49583,
      "lon": 10.52444,
      "z": 3652,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Vom Rifugio auf den Zebrùferner",
+     "name": "Von der Hütte in Kehren hinauf bis etwa zur Mitte des Zebrùferners",
      "von_z": 2877,
      "bis_z": 3103,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 28,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -275,9 +307,9 @@
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     },
     {
-     "name": "Gletscher und steinschlägige Rinne (45 Grad) zum Joch",
+     "name": "Schnee- und Eisrinne zum Thurwieserjoch, rund 300 m bis 45 Grad, mit Randspalte, spät im Jahr starker Steinschlag",
      "von_z": 3103,
-     "bis_z": 3478,
+     "bis_z": 3480,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
@@ -288,17 +320,18 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
+     "quelle": "https://summitpost.org/mountain/830090",
+     "laenge_m": 300
     },
     {
-     "name": "Sattel und Ansatz des Ostgrats",
-     "von_z": 3478,
+     "name": "Über den verwechteten Sattel auf den anfangs breiten und flachen Grat",
+     "von_z": 3480,
      "bis_z": 3540,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -307,33 +340,49 @@
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     },
     {
-     "name": "Steiler brüchiger Ostgrat bis 55 Grad",
+     "name": "Grat wird schmal, steil und luftig, bis 55 Grad, sehr brüchiger Fels, Bohrhaken und alte Haken",
      "von_z": 3540,
-     "bis_z": 3652,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 2,
-     "eis": 4,
+     "bis_z": 3620,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
      "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "sehr brüchig",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
+    },
+    {
+     "name": "Oben flacher, über leichte Felsen zum Gipfel",
+     "von_z": 3620,
+     "bis_z": 3652,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/mountain/830090",
     "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/",
     "https://de.wikipedia.org/wiki/Thurwieserspitze"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser cresta est dal Passo Thurwieser relazione canale rifugio Quinto Alpini tiri",
+    "Thurwieserspitze Ostgrat Thurwieserjoch Tourenbericht Rinne Steinschlag Gratkletterei"
    ],
-   "offen": "Gleiche Linie. Etwas leichter geht es über Ortlerpass und Eiskögel zum Joch.",
+   "offen": "Gleiche Linie wie der Ostgrat.",
    "gleich_wie": "ROUTE_THURWIESERSPITZE_EAST_RIDGE_VIA_THURWIESERJOCH"
   },
   {
@@ -348,7 +397,7 @@
    "frei_bis_1962": true,
    "grad_original": "ZS",
    "grad_uiaa": 3,
-   "wert_fels": 1,
+   "wert_fels": 3,
    "wert_eis": 3,
    "mixed": false,
    "linie_art": "grat",
@@ -359,7 +408,7 @@
      "lat": 46.48056,
      "lon": 10.54056,
      "z": 2877,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Zebrùferner",
@@ -372,14 +421,21 @@
      "name": "Thurwieserjoch",
      "lat": 46.49694,
      "lon": 10.52889,
-     "z": 3478,
-     "genau": "geschätzt"
+     "z": 3480,
+     "genau": "belegt"
     },
     {
-     "name": "Ostgrat über dem Sattel",
+     "name": "Ostgrat, wo er steil wird",
      "lat": 46.4966,
      "lon": 10.5268,
      "z": 3540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende des steilen Gratstücks",
+     "lat": 46.4961,
+     "lon": 10.5253,
+     "z": 3620,
      "genau": "geschätzt"
     },
     {
@@ -387,19 +443,19 @@
      "lat": 46.49583,
      "lon": 10.52444,
      "z": 3652,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Vom Rifugio auf den Zebrùferner",
+     "name": "Von der Hütte in Kehren hinauf bis etwa zur Mitte des Zebrùferners",
      "von_z": 2877,
      "bis_z": 3103,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
-     "steil_grad": 30,
-     "griffe": 1,
+     "steil_grad": 28,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -408,9 +464,9 @@
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     },
     {
-     "name": "Gletscher und steinschlägige Rinne (45 Grad) zum Joch",
+     "name": "Schnee- und Eisrinne zum Thurwieserjoch, rund 300 m bis 45 Grad, mit Randspalte, spät im Jahr starker Steinschlag",
      "von_z": 3103,
-     "bis_z": 3478,
+     "bis_z": 3480,
      "baustein": "Rinne",
      "fels": 1,
      "eis": 3,
@@ -421,17 +477,18 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
+     "quelle": "https://summitpost.org/mountain/830090",
+     "laenge_m": 300
     },
     {
-     "name": "Sattel und Ansatz des Ostgrats",
-     "von_z": 3478,
+     "name": "Über den verwechteten Sattel auf den anfangs breiten und flachen Grat",
+     "von_z": 3480,
      "bis_z": 3540,
      "baustein": "Firngrat",
-     "fels": 1,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -440,34 +497,32 @@
      "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     },
     {
-     "name": "Drei bis vier Abseilstellen am steilen Gipfelgrat",
+     "name": "Am steilen Gipfelgrat drei bis vier Abseilstellen",
      "von_z": 3540,
      "bis_z": 3652,
      "baustein": "Steile Wand",
-     "fels": 0,
-     "eis": 0,
-     "steil_grad": 55,
-     "griffe": 0,
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 2,
      "haken": 0,
      "fest": "sehr brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/",
-     "abseilen": true,
-     "hoehe_m": 110
+     "quelle": "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/"
+    "https://www.outdooractive.com/de/route/hochtour/ortlerhauptkamm/thurwieserspitze-3.652-m-einsamer-berg-im-schatten-von-ortler-co/11095835/",
+    "https://summitpost.org/mountain/830090"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser cresta est dal Passo Thurwieser relazione canale rifugio Quinto Alpini tiri",
+    "Thurwieserspitze Ostgrat Thurwieserjoch Tourenbericht Rinne Steinschlag Gratkletterei"
    ],
-   "offen": "Wird von oben nach unten begangen und abgeseilt."
+   "offen": "Wird von oben nach unten begangen und abgeseilt. Um die Eisrinne zu meiden, kann man über die Eisköfel und den Ortlerpass gehen."
   },
   {
    "id": "ROUTE_THURWIESERSPITZE_HISTORIC_NORTH_APPROACH_FROM_TRAFOI_VIA_NIEDERER_ORTLERFERNER",
@@ -736,11 +791,11 @@
     "https://it.wikipedia.org/wiki/Punta_Thurwieser"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser costola nord Holzer Authier 1964 relazione roccia IV ghiaccio",
+    "Thurwieserspitze Nordpfeiler Heini Holzer Hans Authier 1964 Erstbegehung Route Beschreibung",
+    "Heini Holzer 1964 Thurwieser north rib first ascent Authier December"
    ],
-   "offen": "Nur Name, Jahr und Grad sind belegt (12. Dezember 1964). Linie und Abschnitte geschätzt."
+   "offen": "Nur Name, Jahr und Grad sind belegt (12. Dezember 1964). Linie und Abschnitte geschätzt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_THURWIESERSPITZE_NORDWAND_LAMMER",
@@ -754,7 +809,7 @@
    "frei_bis_1962": true,
    "grad_original": "D-, rund 250 m",
    "grad_uiaa": 4,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": false,
    "linie_art": "wand",
@@ -791,28 +846,28 @@
    ],
    "abschnitte": [
     {
-     "name": "Vom Biwak unter die Nordwand",
+     "name": "Vom Biwak über den Gletscher unter die Nordwand",
      "von_z": 3226,
      "bis_z": 3400,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
+     "eis": 1,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090"
+     "quelle": "https://summitpost.org/mountain/830090"
     },
     {
-     "name": "Randkluft und unterer Wandteil",
+     "name": "Randkluft und Beginn auf der linken Wandseite",
      "von_z": 3400,
-     "bis_z": 3500,
+     "bis_z": 3420,
      "baustein": "Randkluft",
      "fels": 0,
-     "eis": 4,
+     "eis": 3,
      "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
@@ -820,50 +875,49 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090"
+     "quelle": "https://it.wikipedia.org/wiki/Punta_Thurwieser"
     },
     {
-     "name": "Steile Firn- und Eiswand",
-     "von_z": 3500,
+     "name": "Links in der Wand gerade zum Gipfel hinauf, rund 250 m, Eis bis 60 Grad",
+     "von_z": 3420,
      "bis_z": 3600,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 60,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090"
+     "quelle": "https://it.wikipedia.org/wiki/Punta_Thurwieser"
     },
     {
-     "name": "Ausstieg durch Fels und Wechte",
+     "name": "Zum Schluss Felsstellen auf den Gipfel",
      "von_z": 3600,
      "bis_z": 3652,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 2,
-     "eis": 4,
+     "fels": 3,
+     "eis": 3,
      "steil_grad": 55,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090"
+     "quelle": "https://it.wikipedia.org/wiki/Punta_Thurwieser"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090",
-    "https://it.wikipedia.org/wiki/Punta_Thurwieser"
+    "https://it.wikipedia.org/wiki/Punta_Thurwieser",
+    "https://summitpost.org/mountain/830090",
+    "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser parete nord via Lammer relazione pendenza crepaccio terminale uscita"
    ],
    "offen": "19. August 1893. Höhen in der Wand geschätzt."
   },
@@ -985,11 +1039,9 @@
     "https://it.wikipedia.org/wiki/Punta_Thurwieser"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser spigolo nord Mauri Pirovano 1957 relazione tiri difficoltà"
    ],
-   "offen": "1957. Grad belegt, Linie und Höhen geschätzt. Nur eine Website."
+   "offen": "1957. Die Quelle nennt nur: nach einem Eishang den Sporn hinauf, 5 mit Stellen 6, brüchiger Fels. Keine Quelle nennt den Verlauf Länge für Länge."
   },
   {
    "id": "MM_NEU_THURWIESERSPITZE_SUEDOSTWAND",
@@ -1118,11 +1170,10 @@
     "https://it.wikipedia.org/wiki/Punta_Thurwieser"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Punta Thurwieser parete sud-est salita relazione rampa detriti roccia friabile Zanoletti",
+    "Thurwieserspitze Südostwand 3652 Firnrampe Bänder Südwestgrat Route Zanoletti Beschreibung II brüchig"
    ],
-   "offen": "1895. Die Quellen sprechen teils von Südost-, teils von Südwand."
+   "offen": "1895. Die Quellen sprechen teils von Südost-, teils von Südwand. Keine lesbare Quelle nennt den Verlauf genauer."
   },
   {
    "id": "MM_NEU_THURWIESERSPITZE_SUEDGRAT",
@@ -1465,14 +1516,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.summitpost.org/thurwieser-spitze-punta-thurwieser/830090",
-    "https://de.wikipedia.org/wiki/Thurwieserspitze"
+    "https://de.wikipedia.org/wiki/Thurwieserspitze",
+    "https://it.wikipedia.org/wiki/Punta_Thurwieser",
+    "https://summitpost.org/mountain/830090"
    ],
    "gesucht": [
-    "Thurwieserspitze Ostgrat Thurwieserjoch Erstbesteigung 1869; Nordpfeiler 1964; Nordwand; Suedwand; Westgrat Beschreibung",
-    "Punta Thurwieser pilastro nord 1964 prima salita parete nord; cresta sud 1929; parete est 1940; Baeckmanngrat",
-    "Punta Thurwieser parete nord via Lammer descrizione; spigolo nord Mauri Pirovano 1957"
+    "Thurwieserspitze Bäckmanngrat Trafoier Eiswand Überschreitung Tourenbericht Gratzacken Grad"
    ],
-   "offen": "16. September 1890. Der Weg geht erst runter auf den Grat und dann wieder hoch. Höhen geschätzt."
+   "offen": "16. September 1890. Der Weg geht erst runter auf den Grat und dann wieder hoch. Die Quellen nennen rund 800 m Gratlänge und 3 bis 4, aber nicht den Verlauf Länge für Länge. Höhen geschätzt."
   }
  ],
  "bemerkung_orte": "Das Höhenmodell zeigt den spitzen Gipfel viel zu niedrig, Punkte geschätzt.",
