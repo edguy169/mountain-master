@@ -1,0 +1,838 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_VYSOKA",
+ "name": "Vysoká",
+ "hoehe": 2547,
+ "lat": 49.1728,
+ "lon": 20.0943,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://cs.wikipedia.org/wiki/Vysok%C3%A1_(Tatry)"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Vysoká",
+   "lat": 49.1728,
+   "lon": 20.0943,
+   "z": 2547,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://pl.wikipedia.org/wiki/Wysoka_(Tatry)"
+  },
+  {
+   "art": "huette",
+   "name": "Chata pod Rysmi",
+   "lat": 49.1758,
+   "lon": 20.0868,
+   "z": 2250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+  },
+  {
+   "art": "scharte",
+   "name": "Dračie sedlo",
+   "lat": 49.1712,
+   "lon": 20.0925,
+   "z": 2331,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+  },
+  {
+   "art": "scharte",
+   "name": "Sedlo Váha",
+   "lat": 49.1766,
+   "lon": 20.09,
+   "z": 2337,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_VYSOKA_FIRST_ASCENT_ROUTE",
+   "name": "Weg der Erstbesteigung über das Dračie sedlo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1874,
+   "erstbegeher": "Mór Déchy, Ján Ruman Driečny der Jüngere, Martin Spitzkopf",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Popradské pleso",
+     "lat": 49.154,
+     "lon": 20.08,
+     "z": 1494,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zlomisková dolina",
+     "lat": 49.164,
+     "lon": 20.089,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dračie sedlo",
+     "lat": 49.1712,
+     "lon": 20.0925,
+     "z": 2331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentralrinne",
+     "lat": 49.1718,
+     "lon": 20.0941,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Štrbina Vysoká",
+     "lat": 49.1726,
+     "lon": 20.0944,
+     "z": 2517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vysoká",
+     "lat": 49.1728,
+     "lon": 20.0943,
+     "z": 2547,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Zlomisková dolina",
+     "von_z": 1494,
+     "bis_z": 2034,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cs.wikipedia.org/wiki/Vysok%C3%A1_(Tatry)"
+    },
+    {
+     "name": "Kessel unter dem Dračie sedlo",
+     "von_z": 2034,
+     "bis_z": 2205,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kamnahory.sk/info-o-pohori/vysoke-tatry/vystupy-na-vrcholy-s-horskym-vodcom/vysoka"
+    },
+    {
+     "name": "Rinne zum Dračie sedlo",
+     "von_z": 2205,
+     "bis_z": 2331,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://kamnahory.sk/info-o-pohori/vysoke-tatry/vystupy-na-vrcholy-s-horskym-vodcom/vysoka"
+    },
+    {
+     "name": "Südwestkerbe in die Zentralrinne",
+     "von_z": 2331,
+     "bis_z": 2430,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Zentralrinne",
+     "von_z": 2430,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Ausstiegsplatte nach links zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2547,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://www.goat.cz/index.php?path=VysokeTatry_Vrcholy_Vysoka_Vysoka",
+    "https://cs.wikipedia.org/wiki/Vysok%C3%A1_(Tatry)",
+    "https://sk.wikipedia.org/wiki/M%C3%B3r_D%C3%A9chy",
+    "https://pl.wikipedia.org/wiki/Wysoka_(Tatry)",
+    "https://tatry.sk/en/vystup-na-vysoku-3"
+   ],
+   "offen": "3. September 1874. Grad nicht gefunden, Feldwert 2 geschätzt. Lage geschätzt.",
+   "gesucht": [
+    "Vysoká prvovýstup 1874 Mór Déchy Dračie sedlo Still Ruman Driečny trasa výstupu",
+    "Wysoka Tatry 1874 Déchy pierwsze wejście przez Smoczą Przełęcz historia którędy",
+    "Vysoká najľahší výstup Štrbina pod Kohútikom centrálny žľab Lavica Dračie sedlo popis, zostup"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VYSOKA_STANISLAWSKI_NORDWAND",
+   "name": "Stanisławski-Weg durch die Nordwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Wiesław Stanisławski, Marek Żuławski",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "V (drytooling.pl)",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ťažká dolina unter der Wand",
+     "lat": 49.1768,
+     "lon": 20.095,
+     "z": 1990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg an der großen Rinne",
+     "lat": 49.1755,
+     "lon": 20.095,
+     "z": 2080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Kessel in der Wandmitte",
+     "lat": 49.1745,
+     "lon": 20.095,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin über dem Plattenquergang",
+     "lat": 49.1739,
+     "lon": 20.0949,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne unter der Gipfelscharte",
+     "lat": 49.1733,
+     "lon": 20.0947,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vysoká",
+     "lat": 49.1728,
+     "lon": 20.0943,
+     "z": 2547,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Geröll zum Einstieg",
+     "von_z": 1990,
+     "bis_z": 2080,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6583-droga-stanislawskiego-wysoka"
+    },
+    {
+     "name": "Untere Rinne mit Stufen",
+     "von_z": 2080,
+     "bis_z": 2250,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6583-droga-stanislawskiego-wysoka"
+    },
+    {
+     "name": "Kessel und Plattenquergang",
+     "von_z": 2250,
+     "bis_z": 2340,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://wspinanie.pl/2016/04/kasper-tekieli-tatry/"
+    },
+    {
+     "name": "Schlüsselkamin",
+     "von_z": 2340,
+     "bis_z": 2410,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://wspinanie.pl/2016/04/kasper-tekieli-tatry/"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 2410,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6583-droga-stanislawskiego-wysoka"
+    },
+    {
+     "name": "Nach rechts auf flachen Felsen zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2547,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://supertopo.pl/2016/02/stanislawski-na-wysokiej/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6583-droga-stanislawskiego-wysoka",
+    "https://drytooling.pl/baza/gory/5849-wysoka-tatry",
+    "http://supertopo.pl/2016/02/stanislawski-na-wysokiej/",
+    "https://wspinanie.pl/2016/04/kasper-tekieli-tatry/"
+   ],
+   "offen": "27. August 1932. Wand rund 500 m. Der Weg folgt der großen Rinne zur Gipfelscharte, im Winter ganz in der Rinne. Wie der Sommerweg die Rinne verlässt, ist nur in Teilen belegt. Abschnittsgrenzen, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Wysoka ściana północna 500 m Dolina Ciężka droga pierwsze przejście; Vysoká severná stena prvovýstup",
+    "Wysoka Droga Stanisławskiego północna ściana opis wyciągów żleb lodospad komin trawers na wierzchołek"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VYSOKA_MOTYKA_OSTWAND",
+   "name": "Motyka-Weg durch die Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1936,
+   "erstbegeher": "Stanisław Motyka, I. Demková, Zoltán Brüll, S. Lux, Štefan Zamkovský",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV (drytooling.pl)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dolinka Rumanova unter der Wand",
+     "lat": 49.1727,
+     "lon": 20.0998,
+     "z": 2120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattiger Wandsockel",
+     "lat": 49.1727,
+     "lon": 20.0978,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der großen Rinne",
+     "lat": 49.1727,
+     "lon": 20.0966,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gabelung der Rinne",
+     "lat": 49.1727,
+     "lon": 20.0956,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vysoká",
+     "lat": 49.1728,
+     "lon": 20.0943,
+     "z": 2547,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Plattiger Sockel",
+     "von_z": 2120,
+     "bis_z": 2330,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/gory/5849-wysoka-tatry"
+    },
+    {
+     "name": "Große Rinne mit Schnee und Eis",
+     "von_z": 2330,
+     "bis_z": 2430,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6401-motyka-wysoka"
+    },
+    {
+     "name": "Felsstufen und Kamine in der Gabelung",
+     "von_z": 2430,
+     "bis_z": 2510,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://drytooling.pl/baza/topo/tatry/6401-motyka-wysoka"
+    },
+    {
+     "name": "Leichter oberer Teil zum Südostgipfel",
+     "von_z": 2510,
+     "bis_z": 2547,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://zipi.atthouse.pl/16/0103WysokaMotyka/index.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://drytooling.pl/baza/topo/tatry/6401-motyka-wysoka",
+    "https://drytooling.pl/baza/gory/5849-wysoka-tatry",
+    "http://zipi.atthouse.pl/16/0103WysokaMotyka/index.html"
+   ],
+   "offen": "18. September 1936. Wand 450 m, nach anderer Angabe bis 600 m, endet am Südostgipfel. Feinverlauf nicht gefunden, Höhen, Grenzen und Lage geschätzt.",
+   "gesucht": [
+    "Droga Motyki wschodnia ściana Wysokiej opis Dolinka Rumanowa żleb komin płyty 1936 przebieg"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_VYSOKA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über Dračie sedlo und Zentralrinne",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Popradské pleso",
+     "lat": 49.154,
+     "lon": 20.08,
+     "z": 1494,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zlomisková dolina",
+     "lat": 49.164,
+     "lon": 20.089,
+     "z": 2034,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dračie sedlo",
+     "lat": 49.1712,
+     "lon": 20.0925,
+     "z": 2331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentralrinne",
+     "lat": 49.1718,
+     "lon": 20.0941,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Štrbina Vysoká",
+     "lat": 49.1726,
+     "lon": 20.0944,
+     "z": 2517,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vysoká",
+     "lat": 49.1728,
+     "lon": 20.0943,
+     "z": 2547,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg durch die Zlomisková dolina",
+     "von_z": 1494,
+     "bis_z": 2034,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://cs.wikipedia.org/wiki/Vysok%C3%A1_(Tatry)"
+    },
+    {
+     "name": "Kessel unter dem Dračie sedlo",
+     "von_z": 2034,
+     "bis_z": 2205,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kamnahory.sk/info-o-pohori/vysoke-tatry/vystupy-na-vrcholy-s-horskym-vodcom/vysoka"
+    },
+    {
+     "name": "Rinne zum Dračie sedlo",
+     "von_z": 2205,
+     "bis_z": 2331,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://kamnahory.sk/info-o-pohori/vysoke-tatry/vystupy-na-vrcholy-s-horskym-vodcom/vysoka"
+    },
+    {
+     "name": "Südwestkerbe in die Zentralrinne",
+     "von_z": 2331,
+     "bis_z": 2430,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Zentralrinne",
+     "von_z": 2430,
+     "bis_z": 2500,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Ausstiegsplatte nach links zum Gipfel",
+     "von_z": 2500,
+     "bis_z": 2547,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://tatry.sk/en/vystup-na-vysoku-3",
+    "https://kamnahory.sk/info-o-pohori/vysoke-tatry/vystupy-na-vrcholy-s-horskym-vodcom/vysoka"
+   ],
+   "offen": "Üblicher Führerweg von Popradské pleso, gleiche Linie wie die Erstbesteigung. Grad nicht gefunden.",
+   "gesucht": [
+    "Vysoká najľahší výstup Štrbina pod Kohútikom centrálny žľab Lavica Dračie sedlo popis, zostup"
+   ],
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_MX_VYSOKA_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_VYSOKA_ABSTIEG",
+   "name": "Abstieg über Štrbina pod Kohútikom und Váha",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Popradské pleso",
+     "lat": 49.154,
+     "lon": 20.08,
+     "z": 1494,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Chata pod Rysmi",
+     "lat": 49.1758,
+     "lon": 20.0868,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sedlo Váha",
+     "lat": 49.1766,
+     "lon": 20.09,
+     "z": 2337,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Štrbina pod Kohútikom",
+     "lat": 49.1742,
+     "lon": 20.0925,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Vysoká",
+     "lat": 49.1728,
+     "lon": 20.0943,
+     "z": 2547,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Chata pod Rysmi",
+     "von_z": 1494,
+     "bis_z": 2250,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Weg zum Sattel Váha",
+     "von_z": 2250,
+     "bis_z": 2337,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Bänder und Felsen zur Štrbina pod Kohútikom",
+     "von_z": 2337,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    },
+    {
+     "name": "Querung zur Gipfelscharte und Gipfelfelsen",
+     "von_z": 2450,
+     "bis_z": 2547,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://tatry.sk/en/vystup-na-vysoku-3"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://tatry.sk/en/vystup-na-vysoku-3"
+   ],
+   "offen": "Üblicher Abstieg laut tatry.sk. Verlauf am Berg grob, Höhen und Lage geschätzt.",
+   "gesucht": [
+    "Vysoká najľahší výstup Štrbina pod Kohútikom centrálny žľab Lavica Dračie sedlo popis, zostup"
+   ],
+   "vor_1963": true
+  }
+ ],
+ "bemerkung_fehlend": "Weitere Ostwandwege (unter anderem Weg der Dobruckis) und der Südostgrat über die Szarpane Turnie sind nicht eingetragen."
+}
