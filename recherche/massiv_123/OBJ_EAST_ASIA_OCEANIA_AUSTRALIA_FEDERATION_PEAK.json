@@ -1,0 +1,1131 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_FEDERATION_PEAK",
+ "name": "Federation Peak",
+ "hoehe": 1224,
+ "lat": -43.27361,
+ "lon": 146.47639,
+ "gestein": [
+  {
+   "was": "Ganzer Gipfelaufbau",
+   "gestein": "Quarzit",
+   "fest": "fest",
+   "quelle": "https://www.thesarvo.com.au/confluence/plugins/viewsource/viewpagesrc.action?pageId=15794188"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Bechervaise Plateau",
+   "lat": -43.2702,
+   "lon": 146.4785,
+   "z": 920,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://thesarvo.com/g/west/federation-peak/"
+  },
+  {
+   "art": "ort",
+   "name": "Southern Traverse, Steinmann am Einstieg",
+   "lat": -43.27465,
+   "lon": 146.4752,
+   "z": 1130,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thesarvo.com/g/west/federation-peak/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Federation Peak",
+   "lat": -43.27361,
+   "lon": 146.47639,
+   "z": 1224,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Federation_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_FEDERATION_PEAK_DIRECT_ASCENT_BECHERVAISE_ROUTE",
+   "name": "Bechervaise Gully (Climbing Gully)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1949,
+   "erstbegeher": "John Béchervaise, Bill Elliott, Fred Elliott, Allan Rogers",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Australisch 12",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bechervaise Plateau, Lager",
+     "lat": -43.2702,
+     "lon": 146.4785,
+     "z": 920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsterrasse über der unteren Steilstufe",
+     "lat": -43.2726,
+     "lon": 146.4779,
+     "z": 1070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin mit Klemmblock an der Südostseite",
+     "lat": -43.2735,
+     "lon": 146.4774,
+     "z": 1105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht unter dem Gipfel",
+     "lat": -43.2737,
+     "lon": 146.4769,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Federation Peak",
+     "lat": -43.27361,
+     "lon": 146.47639,
+     "z": 1224,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiles Schrofengelände vom Plateau zur Terrasse, rund 150 m",
+     "von_z": 920,
+     "bis_z": 1070,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gnet.tgc.vic.edu.au/wiki/FEDERATION-PEAK-ASCENT-1949"
+    },
+    {
+     "name": "Kamin mit Klemmblock (Climbing Gully), Schlüsselstelle",
+     "von_z": 1070,
+     "bis_z": 1110,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Gebrochener Fels über dem Kamin, rund 75 bis 90 m",
+     "von_z": 1110,
+     "bis_z": 1190,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gnet.tgc.vic.edu.au/wiki/FEDERATION-PEAK-ASCENT-1949"
+    },
+    {
+     "name": "Schlucht zum Gipfel über dem Abbruch zum Lake Geeves",
+     "von_z": 1190,
+     "bis_z": 1224,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gnet.tgc.vic.edu.au/wiki/FEDERATION-PEAK-ASCENT-1949"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/federation-peak/",
+    "https://gnet.tgc.vic.edu.au/wiki/FEDERATION-PEAK-ASCENT-1949",
+    "https://utas.edu.au/library/companion_to_tasmanian_history/F/Federation%20Peak.htm",
+    "https://en.wikipedia.org/wiki/Federation_Peak"
+   ],
+   "offen": "Die alte Liste nennt Direct Ascent und Bechervaise zusammen. Hier steht die Erstbegehung durch den Kamin, der heutige kurze Direktaufstieg steht beim leichtesten Weg. Der Führer gibt für den Kamin nur 36 m an, der Bericht von 1949 rund 300 m ab dem Plateau. Lage und Höhen geschätzt. Datum je nach Quelle 27. oder 29. Januar.",
+   "vor_1963": true,
+   "gesucht": [
+    "Bechervaise 1949 Federation Peak first ascent route taken final climb gully side",
+    "Federation Peak North West Face climb first ascent 1968 pitches Climbing Gully ledge trip report",
+    "Federation Peak Climbing Gully grade 12 Bechervaise chimney Terrace first pitch corner shelf summit"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_FEDERATION_PEAK_BLADE_RIDGE",
+   "name": "Blade Ridge mit Ausstieg durch die Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Peter Heddles, Rod Harris, David Neilson, Jack Woods",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 17, 420 m Grat, 12 Seillängen",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Geröllrinne am oberen Ende des Northern Lakes Tals",
+     "lat": -43.2692,
+     "lon": 146.4737,
+     "z": 720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überhang nach dem Gestrüpp",
+     "lat": -43.27,
+     "lon": 146.474,
+     "z": 820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waagrechter Teil der zweiten Stufe",
+     "lat": -43.2709,
+     "lon": 146.4744,
+     "z": 890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritte Stufe",
+     "lat": -43.2716,
+     "lon": 146.4748,
+     "z": 945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand, Ende der Schneide",
+     "lat": -43.2723,
+     "lon": 146.4753,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band Bus Stop",
+     "lat": -43.2727,
+     "lon": 146.4756,
+     "z": 1075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin durch das große Dach",
+     "lat": -43.2729,
+     "lon": 146.4758,
+     "z": 1115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Federation Peak",
+     "lat": -43.27361,
+     "lon": 146.47639,
+     "z": 1224,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, steil durch Gestrüpp zum Fels, 60 m",
+     "von_z": 720,
+     "bis_z": 760,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Seillängen 2 und 3, Gestrüpp, kleines Band, bis das Gelände flacher wird, 72 m",
+     "von_z": 760,
+     "bis_z": 800,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Seillängen 4 und 5, Verschneidung, Überhang, Risse und unbequemer Spalt, 81 m",
+     "von_z": 800,
+     "bis_z": 860,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Seillängen 6 bis 8, auf der Schneide, unbequemer Überhang zur zweiten Stufe, 63 m",
+     "von_z": 860,
+     "bis_z": 890,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Seillänge 9, waagrechte Schneide bis zur dreieckigen Wand, 22 m",
+     "von_z": 890,
+     "bis_z": 895,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Seillänge 10, linke Gratseite zur dritten Stufe, 36 m",
+     "von_z": 895,
+     "bis_z": 945,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Seillängen 11 und 12, waagrechter Grat mit kleinem Überhang links, letzte Stufe zur Wand, 86 m",
+     "von_z": 945,
+     "bis_z": 1000,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Nordwestwand, Rinne mit Gras und Rampe zum Bus Stop (Wandlängen 4 bis 6)",
+     "von_z": 1000,
+     "bis_z": 1075,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Verschneidung und Kante unter das große Dach (Wandlänge 7)",
+     "von_z": 1075,
+     "bis_z": 1108,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Quergang und überhängender Kamin durch das Dach (Wandlängen 8 und 9)",
+     "von_z": 1108,
+     "bis_z": 1135,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Riss, Rampe und gebrochener Riss zum Gipfel (Wandlängen 10 und 11)",
+     "von_z": 1135,
+     "bis_z": 1224,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/federation-peak/",
+    "https://en.wikipedia.org/wiki/Federation_Peak"
+   ],
+   "offen": "Seillängen und Grad 17 aus dem Führer (Wikipedia nennt 18). Einstufung je Seillänge und alle Lagen und Höhen geschätzt. Erste Winterbegehung 2016.",
+   "vor_1963": false,
+   "gesucht": [
+    "Federation Peak Blade Ridge climb pitches Heddles Neilson 1968",
+    "Federation Peak Blade Ridge pitch description grade arete north-west face theCrag",
+    "Federation Peak \"north west face\" first ascent 1967 Tasmanian climbers Narkowicz history Blade Ridge"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FEDERATION_PEAK_NORTH_WEST_FACE",
+   "name": "North West Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1961,
+   "erstbegeher": "Bob Jones, Geoff Shaw, Rob Dunse, Jack O'Halloran",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 17, 330 m, 11 Seillängen",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fettige Platte rund 30 m unter dem Ende des Blade Ridge, Zugang durch die linke Schlucht",
+     "lat": -43.2724,
+     "lon": 146.4749,
+     "z": 945,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Felszacken, wo der Blade Ridge die Wand trifft",
+     "lat": -43.2723,
+     "lon": 146.4753,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band Bus Stop",
+     "lat": -43.2727,
+     "lon": 146.4756,
+     "z": 1075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Band unter dem großen Dach",
+     "lat": -43.2728,
+     "lon": 146.4757,
+     "z": 1105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin durch das große Dach",
+     "lat": -43.2729,
+     "lon": 146.4758,
+     "z": 1115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rampe über dem Kamin",
+     "lat": -43.2731,
+     "lon": 146.476,
+     "z": 1165,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Federation Peak",
+     "lat": -43.27361,
+     "lon": 146.47639,
+     "z": 1224,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandlängen 1 bis 3, brüchiges Gestrüpp, um den Pfeiler und Verschneidung zur Wand, 90 m",
+     "von_z": 945,
+     "bis_z": 1000,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 4, grasige Rinne nach rechts, 36 m",
+     "von_z": 1000,
+     "bis_z": 1028,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 5, Riss und luftiger Quergang nach rechts, 22 m",
+     "von_z": 1028,
+     "bis_z": 1045,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 6, Rampe und lose Blöcke zum Bus Stop, 36 m",
+     "von_z": 1045,
+     "bis_z": 1075,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 7, steiler werdende Verschneidung und rechte Kante, 33 m",
+     "von_z": 1075,
+     "bis_z": 1105,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 8, dünner Quergang links zum Kamin, 15 m",
+     "von_z": 1105,
+     "bis_z": 1108,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 9, nasser überhängender Kamin, 27 m",
+     "von_z": 1108,
+     "bis_z": 1135,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 10, Riss und steile Rampe nach rechts, 36 m",
+     "von_z": 1135,
+     "bis_z": 1168,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Wandlänge 11, breiter gebrochener Riss und Schrofen zum Gipfel, 36 m und mehr",
+     "von_z": 1168,
+     "bis_z": 1224,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/federation-peak/",
+    "https://verticallifemag.com/articles/rock-magazine-tasmanias-federation-peak/",
+    "https://www.thesarvo.com.au/confluence/plugins/viewsource/viewpagesrc.action?pageId=15794188"
+   ],
+   "offen": "Seillängen aus dem Führer, Grade je Seillänge und alle Lagen und Höhen geschätzt. Am 2. und 3. Januar 1961.",
+   "vor_1963": true,
+   "gesucht": [
+    "Federation Peak North West Face climb first ascent 1968 pitches Climbing Gully ledge trip report",
+    "Federation Peak \"north west face\" first ascent 1967 Tasmanian climbers Narkowicz history Blade Ridge"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FEDERATION_PEAK_NW_FACE_DIRECT",
+   "name": "North West Face Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Reg Marron, John Croker, Keith Egerton",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 18, 220 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Treffpunkt Blade Ridge und Wand",
+     "lat": -43.2723,
+     "lon": 146.4753,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band Bus Stop",
+     "lat": -43.2727,
+     "lon": 146.4756,
+     "z": 1075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem großen Dach",
+     "lat": -43.2728,
+     "lon": 146.4757,
+     "z": 1105,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lippe des 45 Grad Dachs",
+     "lat": -43.2728,
+     "lon": 146.4759,
+     "z": 1122,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Band über dem klassischen Kamin",
+     "lat": -43.2731,
+     "lon": 146.4761,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Federation Peak",
+     "lat": -43.27361,
+     "lon": 146.47639,
+     "z": 1224,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gemeinsam mit der Nordwestwand bis zum Bus Stop",
+     "von_z": 1000,
+     "bis_z": 1075,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Verschneidung unter das Dach",
+     "von_z": 1075,
+     "bis_z": 1105,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Riss durch das 45 Grad Dach und kurzer Kamin",
+     "von_z": 1105,
+     "bis_z": 1135,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Klassischer Kamin und steile griffige Wand zum großen Band",
+     "von_z": 1135,
+     "bis_z": 1180,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Kaminverschneidung zum Gipfel",
+     "von_z": 1180,
+     "bis_z": 1224,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/federation-peak/"
+   ],
+   "offen": "Variante durch das große Dach, 220 m. Höhen und Werte je Abschnitt geschätzt. Ein Bildtext nennt 1977 als Jahr der Erstbegehung. Weitere Wege unter 300 m (etwa North East Corner, Carlyle, Wild West Route) fehlen mit Absicht.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_FEDERATION_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Normal Route vom Southern Traverse (Direct Ascent)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": "Brian Wells, John Young",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Australisch 5",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Großer Steinmann am Southern Traverse, breiter Pfeiler",
+     "lat": -43.27465,
+     "lon": 146.4752,
+     "z": 1130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe in der Rinne",
+     "lat": -43.2744,
+     "lon": 146.4755,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felswand nach dem kurzen Grat",
+     "lat": -43.2741,
+     "lon": 146.4758,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrampe zur Geeves Gully",
+     "lat": -43.2739,
+     "lon": 146.4761,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Geeves Gully",
+     "lat": -43.2737,
+     "lon": 146.4762,
+     "z": 1212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Federation Peak",
+     "lat": -43.27361,
+     "lon": 146.47639,
+     "z": 1224,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steinmännern folgen zur Felsstufe in der Rinne",
+     "von_z": 1130,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Felsstufe, links hoch und über eine Rampe nach rechts, dann Wechsel in die nächste Rinne",
+     "von_z": 1150,
+     "bis_z": 1165,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Rinne rund 30 m und steiler Grat nach rechts rund 20 m",
+     "von_z": 1165,
+     "bis_z": 1180,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Ecke links an der Wand, Band nach rechts, flache Rille zur Grasrampe",
+     "von_z": 1180,
+     "bis_z": 1200,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Geeves Gully und linker Grat zum Gipfel",
+     "von_z": 1200,
+     "bis_z": 1224,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/federation-peak/",
+    "https://www.thecrag.com/climbing/australia/federation-peak/route/80227533"
+   ],
+   "offen": "100 m, im Führer Grad 5, ausgesetzt. 1967 mit Steinmännern markiert. Lage und Höhen geschätzt.",
+   "vor_1963": true,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_FEDERATION_PEAK_ABSTIEG",
+   "name": "Abstieg über die Normal Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1951,
+   "erstbegeher": "Brian Wells, John Young",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Australisch 5",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Großer Steinmann am Southern Traverse, breiter Pfeiler",
+     "lat": -43.27465,
+     "lon": 146.4752,
+     "z": 1130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe in der Rinne",
+     "lat": -43.2744,
+     "lon": 146.4755,
+     "z": 1150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felswand nach dem kurzen Grat",
+     "lat": -43.2741,
+     "lon": 146.4758,
+     "z": 1180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasrampe zur Geeves Gully",
+     "lat": -43.2739,
+     "lon": 146.4761,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat über der Geeves Gully",
+     "lat": -43.2737,
+     "lon": 146.4762,
+     "z": 1212,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Federation Peak",
+     "lat": -43.27361,
+     "lon": 146.47639,
+     "z": 1224,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steinmännern folgen zur Felsstufe in der Rinne",
+     "von_z": 1130,
+     "bis_z": 1150,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Felsstufe, links hoch und über eine Rampe nach rechts, dann Wechsel in die nächste Rinne",
+     "von_z": 1150,
+     "bis_z": 1165,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Rinne rund 30 m und steiler Grat nach rechts rund 20 m",
+     "von_z": 1165,
+     "bis_z": 1180,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Ecke links an der Wand, Band nach rechts, flache Rille zur Grasrampe",
+     "von_z": 1180,
+     "bis_z": 1200,
+     "baustein": "Verschneidung",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    },
+    {
+     "name": "Geeves Gully und linker Grat zum Gipfel",
+     "von_z": 1200,
+     "bis_z": 1224,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thesarvo.com/g/west/federation-peak/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://thesarvo.com/g/west/federation-peak/"
+   ],
+   "offen": "Laut Führer steigt man von fast allen Routen so ab. Gleiche Linie wie der leichteste Weg.",
+   "vor_1963": true,
+   "gesucht": [],
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_FEDERATION_PEAK_LEICHTESTER_WEG"
+  }
+ ]
+}

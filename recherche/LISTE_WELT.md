@@ -723,7 +723,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 156.1 Eastern Arthur Range (1 Ziele, 2 Einträge)
 
-- [ ] Federation Peak (1224 m), 2, `recherche/massiv_123/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_FEDERATION_PEAK.json`
+- [x] Federation Peak (1224 m), 2, `recherche/massiv_123/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_FEDERATION_PEAK.json`
 
 ### Stück 160.1 Tasmanien, Frenchmans Cap (1 Ziele, 0 Einträge)
 
