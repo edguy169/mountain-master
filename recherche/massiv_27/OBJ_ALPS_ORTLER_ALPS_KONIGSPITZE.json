@@ -1,0 +1,1753 @@
+{
+ "ziel": "OBJ_ALPS_ORTLER_ALPS_KONIGSPITZE",
+ "name": "Königspitze",
+ "hoehe": 3851,
+ "lat": 46.47861,
+ "lon": 10.56833,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Hauptdolomit, zu Dolomitmarmor umgewandelt",
+   "fest": "brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  },
+  {
+   "was": "Unterbau",
+   "gestein": "Gneis, Glimmerschiefer, Phyllit",
+   "fest": "sehr brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Casati",
+   "lat": 46.45889,
+   "lon": 10.62,
+   "z": 3254,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Pizzini",
+   "lat": 46.4555,
+   "lon": 10.5945,
+   "z": 2701,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Hintergrathütte",
+   "lat": 46.50917,
+   "lon": 10.57361,
+   "z": 2661,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Schaubachhütte",
+   "lat": 46.49833,
+   "lon": 10.60333,
+   "z": 2581,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  },
+  {
+   "art": "scharte",
+   "name": "Suldenjoch",
+   "lat": 46.485,
+   "lon": 10.55806,
+   "z": 3395,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+  },
+  {
+   "art": "scharte",
+   "name": "Königsjoch",
+   "lat": 46.47389,
+   "lon": 10.57389,
+   "z": 3295,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+  },
+  {
+   "art": "markant",
+   "name": "Mitscherkopf",
+   "lat": 46.48556,
+   "lon": 10.57,
+   "z": 3111,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KOENIGSPITZE_NORMAL_ROUTE_VIA_SULDENJOCH_SOUTHEAST_FLANK",
+   "name": "Normalweg über die Südostflanke",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. F. Tuckett und E. N. Buxton mit Michel und Franz Biner",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "I im Fels, Firn bis 42 bis 45 Grad",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Pizzini",
+     "lat": 46.4555,
+     "lon": 10.5945,
+     "z": 2701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Königsjoch",
+     "lat": 46.47389,
+     "lon": 10.57389,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schulter am Südostrücken",
+     "lat": 46.4752,
+     "lon": 10.5715,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schulter",
+     "lat": 46.4778,
+     "lon": 10.5695,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vedretta del Gran Zebrù von der Pizzinihütte unter das Königsjoch",
+     "von_z": 2701,
+     "bis_z": 3295,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Schmale Rinne, rund 200 Höhenmeter bis 45 Grad",
+     "von_z": 3295,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Südostflanke bis 45 Grad",
+     "von_z": 3500,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Obere Schulter und Gipfelgrat",
+     "von_z": 3760,
+     "bis_z": 3851,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergnews.com/touren/europatouren/koenigspitze_ortler.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/",
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze",
+    "https://www.bergnews.com/touren/europatouren/koenigspitze_ortler.php"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "3. August 1864. Stephan Steinberger soll 1854 oben gewesen sein, das gilt nicht als gesichert. Die Liste nennt das Suldenjoch, der heutige Weg führt über die Rinne unter dem Königsjoch."
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostflanke)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. F. Tuckett und E. N. Buxton mit Michel und Franz Biner",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Pizzini",
+     "lat": 46.4555,
+     "lon": 10.5945,
+     "z": 2701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Königsjoch",
+     "lat": 46.47389,
+     "lon": 10.57389,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schulter am Südostrücken",
+     "lat": 46.4752,
+     "lon": 10.5715,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schulter",
+     "lat": 46.4778,
+     "lon": 10.5695,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vedretta del Gran Zebrù von der Pizzinihütte unter das Königsjoch",
+     "von_z": 2701,
+     "bis_z": 3295,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Schmale Rinne, rund 200 Höhenmeter bis 45 Grad",
+     "von_z": 3295,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Südostflanke bis 45 Grad",
+     "von_z": 3500,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Obere Schulter und Gipfelgrat",
+     "von_z": 3760,
+     "bis_z": 3851,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergnews.com/touren/europatouren/koenigspitze_ortler.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/",
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_KOENIGSPITZE_NORMAL_ROUTE_VIA_SULDENJOCH_SOUTHEAST_FLANK"
+  },
+  {
+   "id": "ROUTE_KOENIGSPITZE_EAST_RIDGE",
+   "name": "Ostnordostgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1886,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III, 50 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schaubachhütte",
+     "lat": 46.49833,
+     "lon": 10.60333,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ostgrats",
+     "lat": 46.47833,
+     "lon": 10.58139,
+     "z": 2998,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grattürme in halber Höhe",
+     "lat": 46.4785,
+     "lon": 10.576,
+     "z": 3330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Felsköpfe am Ostgrat",
+     "lat": 46.4786,
+     "lon": 10.572,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Suldenferner von der Schaubachhütte zum Gratfuß",
+     "von_z": 2581,
+     "bis_z": 2998,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Unterer Felsgrat (II bis III)",
+     "von_z": 2998,
+     "bis_z": 3330,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Firnschneide bis 50 Grad",
+     "von_z": 3330,
+     "bis_z": 3600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Felsköpfe und oberer Grat zum Gipfel",
+     "von_z": 3600,
+     "bis_z": 3851,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29357"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze",
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29357"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "Jahr wahrscheinlich 1886, damals war die Begehung der Grate abgeschlossen. Gliederung und Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_KOENIGSPITZE_NORTH_FACE_PICHL_ROUTE",
+   "name": "Nordwand, Route Pichl",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hintergrathütte",
+     "lat": 46.50917,
+     "lon": 10.57361,
+     "z": 2661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Königswand",
+     "lat": 46.48333,
+     "lon": 10.5695,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand in halber Höhe links der Falllinie",
+     "lat": 46.4813,
+     "lon": 10.569,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hintergrathütte in den Kessel unter der Wand",
+     "von_z": 2661,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 3100,
+     "bis_z": 3450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Obere Nordwand zum Gipfelgrat",
+     "von_z": 3450,
+     "bis_z": 3851,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "Nur der Name ist belegt. Er steht in unserer Liste, in den gelesenen Quellen kommt keine Route Pichl an dieser Wand vor. Linie und Abschnitte sind nur als allgemeine Nordwandlinie angenommen, Jahr unbekannt."
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_ERTLWEG",
+   "name": "Nordwand, Ertlweg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hans Ertl und Hans Brehm",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 60 Grad",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hintergrathütte",
+     "lat": 46.50917,
+     "lon": 10.57361,
+     "z": 2661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Mitscherkopf",
+     "lat": 46.48639,
+     "lon": 10.57472,
+     "z": 2903,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Königswand",
+     "lat": 46.48333,
+     "lon": 10.5695,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Eisteils",
+     "lat": 46.4815,
+     "lon": 10.569,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Links der großen Wechte",
+     "lat": 46.4796,
+     "lon": 10.5678,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hintergrathütte zum Wandfuß",
+     "von_z": 2661,
+     "bis_z": 2903,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/14190/Nordwand/Koenigsspitze"
+    },
+    {
+     "name": "Felsvorbau des Mitscherkopfs",
+     "von_z": 2903,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Bergschrund, heikles Mischgelände und schwere erste Seillänge",
+     "von_z": 3100,
+     "bis_z": 3400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/14190/Nordwand/Koenigsspitze"
+    },
+    {
+     "name": "Eisteil, mehrere Seillängen",
+     "von_z": 3400,
+     "bis_z": 3720,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/14190/Nordwand/Koenigsspitze"
+    },
+    {
+     "name": "Ausstieg links der Wechte zum Gipfel",
+     "von_z": 3720,
+     "bis_z": 3851,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/14190/Nordwand/Koenigsspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.gipfelbuch.ch/tourenfuehrer/routen/id/14190/Nordwand/Koenigsspitze",
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=21409"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "September 1930. Die Wand ist heute viel stärker ausgeapert."
+  },
+  {
+   "id": "ROUTE_KONIGSPITZE_NORTH_FACE_DIRECT_DIEMBERGER_ROUTE",
+   "name": "Nordwand direkt, Ausstieg durch die Schaumrolle",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1956,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kurt Diemberger, Herbert Knapp und Hannes Unterweger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": false,
+   "grad_original": "V und VI im Eis (Einzelstellen), damals um 90 Grad",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 8,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hintergrathütte",
+     "lat": 46.50917,
+     "lon": 10.57361,
+     "z": 2661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Königswand",
+     "lat": 46.48333,
+     "lon": 10.5695,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Eiswulst, wo der Ertlweg nach links abgeht",
+     "lat": 46.481,
+     "lon": 10.5688,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisgrotte unter der Schaumrolle",
+     "lat": 46.4794,
+     "lon": 10.5685,
+     "z": 3790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Mitscherkopf in den Gletscherkessel",
+     "von_z": 2661,
+     "bis_z": 3100,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Rinne in der Falllinie bis zur Felssperre, rechts auf eine Schneerippe",
+     "von_z": 3100,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Steiles blaues Eis bis 70 Grad schräg rechts und gerade hinauf",
+     "von_z": 3500,
+     "bis_z": 3760,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Querung in die Eisgrotte unter der Wechte",
+     "von_z": 3760,
+     "bis_z": 3790,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Überhängendes Eisband und Wülste mit Haken und Trittschlingen",
+     "von_z": 3790,
+     "bis_z": 3835,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 8,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    },
+    {
+     "name": "Flacher Ausstieg durch die Wechte zum Gipfel",
+     "von_z": 3835,
+     "bis_z": 3851,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29342",
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "22. September 1956. Die Schaumrolle gibt es so nicht mehr. VI ist hier der Grad der schwersten Stelle."
+  },
+  {
+   "id": "ROUTE_KONIGSPITZE_SCHACH_MATT",
+   "name": "Schach matt (Nordwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Martin und Florian Riegler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M10+, WI5, 55 Grad, etwa 1000 m",
+   "grad_uiaa": null,
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Schaubachhütte",
+     "lat": 46.49833,
+     "lon": 10.60333,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg an der überhängenden Wand",
+     "lat": 46.48333,
+     "lon": 10.57972,
+     "z": 2730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehang über den sieben Seillängen",
+     "lat": 46.4825,
+     "lon": 10.576,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe M5",
+     "lat": 46.4815,
+     "lon": 10.5725,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Gipfelgrat, Umkehr",
+     "lat": 46.48,
+     "lon": 10.569,
+     "z": 3650,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von Sulden und Schaubach unter die Wand",
+     "von_z": 2581,
+     "bis_z": 2730,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/schach-matt-koenigspitze-nordwand/"
+    },
+    {
+     "name": "Sieben Seillängen an der überhängenden Wand bis M10+",
+     "von_z": 2730,
+     "bis_z": 3000,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 7,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/checkmate-by-the-riegler-brothers-on-gran-zebru.html"
+    },
+    {
+     "name": "Schneehang",
+     "von_z": 3000,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/checkmate-by-the-riegler-brothers-on-gran-zebru.html"
+    },
+    {
+     "name": "Felsstufe (M5)",
+     "von_z": 3300,
+     "bis_z": 3380,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/checkmate-by-the-riegler-brothers-on-gran-zebru.html"
+    },
+    {
+     "name": "Langer Hang zum Gipfelgrat",
+     "von_z": 3380,
+     "bis_z": 3650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/checkmate-by-the-riegler-brothers-on-gran-zebru.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/checkmate-by-the-riegler-brothers-on-gran-zebru.html",
+    "https://www.bergsteigen.com/news/neuigkeiten/schach-matt/",
+    "https://www.bergsteigen.com/touren/eisklettern/schach-matt-koenigspitze-nordwand/"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "Durchstieg am 7. Januar 2010, ohne Gipfel. Abstieg über die Ostrinne. Die Schwierigkeit M10+ ist hier als Höchstwert 8 eingetragen.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_LANGER_SULDENGRAT",
+   "name": "Langer Suldengrat (Mitschergrat)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pallavicini, Meurer, Alois und Johann Pinggera und Peter Dangl",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV, 60 Grad",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hintergrathütte",
+     "lat": 46.50917,
+     "lon": 10.57361,
+     "z": 2661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Gratfuß",
+     "lat": 46.48944,
+     "lon": 10.57333,
+     "z": 2748,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratmitte",
+     "lat": 46.48806,
+     "lon": 10.56667,
+     "z": 3209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberhalb der Königswand",
+     "lat": 46.4835,
+     "lon": 10.5655,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hintergrathütte zum Gratfuß",
+     "von_z": 2661,
+     "bis_z": 2750,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post136219.html"
+    },
+    {
+     "name": "Unterer Grat mit erstem steilen Aufschwung und Riss (III)",
+     "von_z": 2750,
+     "bis_z": 3209,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post136219.html"
+    },
+    {
+     "name": "Gratstufen und Schneiden (IV)",
+     "von_z": 3209,
+     "bis_z": 3500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Langer Firngrat zum Gipfel",
+     "von_z": 3500,
+     "bis_z": 3851,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze",
+    "https://www.hikr.org/tour/post136219.html"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "6. Juli 1878. Höhen der Stufen geschätzt."
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_KURZER_SULDENGRAT",
+   "name": "Kurzer Suldengrat (vom Suldenjoch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1880,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Johann Grill mit R. Levy und A. Jörg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "IV-, 60 Grad",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hintergrathütte",
+     "lat": 46.50917,
+     "lon": 10.57361,
+     "z": 2661,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Suldenjoch",
+     "lat": 46.485,
+     "lon": 10.55806,
+     "z": 3395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbuckel",
+     "lat": 46.482,
+     "lon": 10.5625,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vereinigung mit dem Langen Suldengrat",
+     "lat": 46.4805,
+     "lon": 10.566,
+     "z": 3700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Suldenferner zum Suldenjoch",
+     "von_z": 2661,
+     "bis_z": 3395,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Erste Felsstufe über dem Joch",
+     "von_z": 3395,
+     "bis_z": 3550,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Kombinierter Grat",
+     "von_z": 3550,
+     "bis_z": 3700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Firnschneide zum Gipfel",
+     "von_z": 3700,
+     "bis_z": 3851,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "26. Juli 1880. Gliederung und Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_MINNIGERODE_NORDOSTWAND",
+   "name": "Nordostwand, Minnigerodeführe",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1881,
+   "jahr_genau": "belegt",
+   "erstbegeher": "B. Minnigerode mit Alois und Johann Pinggera und Peter Reinstadler",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Eis 50 bis 53 Grad",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schaubachhütte",
+     "lat": 46.49833,
+     "lon": 10.60333,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 46.48278,
+     "lon": 10.57306,
+     "z": 3209,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostwand",
+     "lat": 46.481,
+     "lon": 10.571,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Wanddrittel",
+     "lat": 46.4795,
+     "lon": 10.5693,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Suldenferner zum Wandfuß",
+     "von_z": 2581,
+     "bis_z": 3209,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 3209,
+     "bis_z": 3500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    },
+    {
+     "name": "Steilste Zone, 53 Grad",
+     "von_z": 3500,
+     "bis_z": 3750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 53,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=21409"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 3750,
+     "bis_z": 3851,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=21409"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "1881. Höhen und Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_OSTWAND",
+   "name": "Ostwand (Ostrinne)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Josef Anton Specht mit Franz Pöll",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "III, 50 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Schaubachhütte",
+     "lat": 46.49833,
+     "lon": 10.60333,
+     "z": 2581,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostrinne",
+     "lat": 46.477,
+     "lon": 10.577,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen zwei Felsköpfen auf den Ostgrat",
+     "lat": 46.4783,
+     "lon": 10.5715,
+     "z": 3620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von der Schaubachhütte über Moräne und Ferner zum Rinnenfuß",
+     "von_z": 2581,
+     "bis_z": 3100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/koenigspitze-ostwand-ostrinne/"
+    },
+    {
+     "name": "Breite, oben engere Rinne",
+     "von_z": 3100,
+     "bis_z": 3620,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/koenigspitze-ostwand-ostrinne/"
+    },
+    {
+     "name": "Ostgrat zum Gipfel",
+     "von_z": 3620,
+     "bis_z": 3851,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29357"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=29357",
+    "https://www.bergsteigen.com/touren/eisklettern/koenigspitze-ostwand-ostrinne/",
+    "https://de.wikipedia.org/wiki/K%C3%B6nigspitze"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "17. September 1864."
+  },
+  {
+   "id": "MM_NEU_KONIGSPITZE_ABSTIEG",
+   "name": "Abstieg über die Südostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1864,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. F. Tuckett und E. N. Buxton mit Michel und Franz Biner",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "I",
+   "grad_uiaa": 1,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": false,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Pizzini",
+     "lat": 46.4555,
+     "lon": 10.5945,
+     "z": 2701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne unter dem Königsjoch",
+     "lat": 46.47389,
+     "lon": 10.57389,
+     "z": 3295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Schulter am Südostrücken",
+     "lat": 46.4752,
+     "lon": 10.5715,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Schulter",
+     "lat": 46.4778,
+     "lon": 10.5695,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Königspitze",
+     "lat": 46.47861,
+     "lon": 10.56833,
+     "z": 3851,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vedretta del Gran Zebrù von der Pizzinihütte unter das Königsjoch",
+     "von_z": 2701,
+     "bis_z": 3295,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Schmale Rinne, rund 200 Höhenmeter bis 45 Grad",
+     "von_z": 3295,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Südostflanke bis 45 Grad",
+     "von_z": 3500,
+     "bis_z": 3760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+    },
+    {
+     "name": "Obere Schulter und Gipfelgrat",
+     "von_z": 3760,
+     "bis_z": 3851,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.bergnews.com/touren/europatouren/koenigspitze_ortler.php"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/koenigspitze-normalweg-gran-zebru-via-normale/"
+   ],
+   "gesucht": [
+    "Koenigspitze Normalweg Casatihuette Suldenjoch Suedostflanke Schulter Beschreibung; Suldengrat; Nordwand Ertl 1930; Schaumrolle Diemberger 1956",
+    "Koenigspitze Nordwand Schach matt Riegler 2010 M10 WI5 Seillaengen Ausstieg",
+    "Koenigspitze Nordwand Ertlweg 1930 Verlauf; Langer Suldengrat; Ostwand Specht 1864; Minnigerodefuehre Nordostwand",
+    "Koenigspitze Nordwand Pichlweg Pichl Route Erstbegehung; Diemberger 1956 Schaumrolle Nordwand direkt",
+    "Eduard Pichl Koenigspitze Nordwand Weg Erstbegehung Koenigswand Pichlroute",
+    "Koenigspitze Langer Suldengrat Einstieg 2750 Hintergrathuette Mitschergrat; Kurzer Suldengrat Suldenjoch"
+   ],
+   "offen": "Wie der Aufstieg, von oben nach unten.",
+   "gleich_wie": "ROUTE_KOENIGSPITZE_NORMAL_ROUTE_VIA_SULDENJOCH_SOUTHEAST_FLANK"
+  }
+ ],
+ "bemerkung_orte": "Punkte aus dem Höhenmodell geschätzt. Das Modell zeigt den Gipfel etwa 50 m zu niedrig.",
+ "bemerkung_fehlend": "Nicht aufgenommen, weil zu wenig bekannt: Westliche Nordwand (1984), Klimek und Gruhl (1976), Klimek und Grasegger (1978), Aschenbrennerführe (1935, nie wiederholt), Brigatti und Zangelmi (1937), Apollonioführe (1943), Südwestrinne, Südwestwand (1995), Ghost Zebrù (1997)."
+}
