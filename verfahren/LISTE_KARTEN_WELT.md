@@ -306,7 +306,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 53.1 Arthur’s Pass | 2 | 160 | LINZ Neuseeland 1 m, wo vorhanden |
 | [ ] | 104.1 Snowy Mountains | 1 | 113 | Copernicus 30 m |
 | [ ] | 149.1 Victorian Alps | 1 | 113 | Copernicus 30 m |
-| [ ] | 156.1 Eastern Arthur Range | 1 | 113 | Copernicus 30 m |
+| [x] | 156.1 Eastern Arthur Range | 1 | 113 | Copernicus 30 m |
 | [ ] | 159.1 Tasmanien, Cradle Mountain | 1 | 113 | Copernicus 30 m |
 | [ ] | 160.1 Tasmanien, Frenchmans Cap | 1 | 113 | Copernicus 30 m |
 | [x] | 217.1 Lord Howe Island | 1 | 113 | Copernicus 30 m |

@@ -159,7 +159,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 53.1 Arthur’s Pass, 160 km²
 - [ ] 104.1 Snowy Mountains, 113 km²
 - [ ] 149.1 Victorian Alps, 113 km²
-- [ ] 156.1 Eastern Arthur Range, 113 km²
+- [x] 156.1 Eastern Arthur Range, 113 km²
 - [ ] 159.1 Tasmanien, Cradle Mountain, 113 km²
 - [ ] 160.1 Tasmanien, Frenchmans Cap, 113 km²
 - [x] 217.1 Lord Howe Island, 113 km²

@@ -1,0 +1,61 @@
+{
+ "nr": 123,
+ "name": "Eastern Arthur Range",
+ "ordner": "massiv_123_eastern_arthur_range",
+ "stueck": "156.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  123
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32755,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 850,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 279,
+ "gestein": {
+  "standard": "Quarzit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Federation Peak",
+   "lat": -43.27352,
+   "lon": 146.47653,
+   "z": 1224,
+   "id": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_FEDERATION_PEAK",
+   "suche_m": 150,
+   "lage": "höchste Stelle der gemessenen Höhen, Kartenliste 250 m daneben"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 1150,
+ "offen_punkte": [
+  "Gestein Quarzit nach der Recherche. Baumgrenze 850 m und Wiese bis 1150 m sind geschätzt."
+ ],
+ "grenze_ring": {
+  "kern_m": 3500,
+  "schliessen_m": 4000,
+  "weit_m": 4000
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
