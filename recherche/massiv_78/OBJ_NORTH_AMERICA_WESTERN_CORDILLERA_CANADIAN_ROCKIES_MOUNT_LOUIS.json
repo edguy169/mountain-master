@@ -1,0 +1,1730 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CANADIAN_ROCKIES_MOUNT_LOUIS",
+ "name": "Mount Louis",
+ "hoehe": 2682,
+ "lat": 51.21542,
+ "lon": -115.67957,
+ "gestein": [
+  {
+   "was": "ganzer Turm",
+   "gestein": "Steil gestellter Kalk, für die Rockies fest, unten an der Südwand stellenweise lose",
+   "fest": "normal",
+   "quelle": "https://gripped.com/?p=25783"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Louis",
+   "lat": 51.21542,
+   "lon": -115.67957,
+   "z": 2682,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_LOUIS_KAIN_ROUTE",
+   "name": "Kain Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1916,
+   "erstbegeher": "Conrad Kain, Albert MacCarthy",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III, 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostplatten",
+     "lat": 51.2159,
+     "lon": -115.6776,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostplatten",
+     "lat": 51.21578,
+     "lon": -115.67815,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle am Ostgrat",
+     "lat": 51.21548,
+     "lon": -115.6785,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südostseite",
+     "lat": 51.21515,
+     "lon": -115.6789,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2340,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Nordostseite zum Ostgrat",
+     "von_z": 2440,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Abseilen auf die Südostseite",
+     "von_z": 2550,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Rippen und Rinnen",
+     "von_z": 2540,
+     "bis_z": 2610,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/110824105/the-kain-route",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://gripped.com/?p=17951"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)",
+    "Mount Louis Banff Kain Route 1916 Conrad Kain MacCarthy route description gully chimneys",
+    "Kain Route Mount Louis pitch by pitch 5.5 gully chimney rappel southeast face Perren crack"
+   ],
+   "offen": "19. Juli 1916. Damals durch den Kain Kamin, die Perren Risse kamen in den 1950ern. Einmal etwa 10 m runter beim Abseilen. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_LOUIS_GMOSER_ROUTE",
+   "name": "Gmoser Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Hans Gmoser",
+   "vor_1963": null,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III, 5.8, heute oft 5.10a",
+   "grad_uiaa": "VI-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Platten westlich des Südostgrats",
+     "lat": 51.2144,
+     "lon": -115.6782,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Verschneidungssystem",
+     "lat": 51.21468,
+     "lon": -115.67848,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Verschneidung",
+     "lat": 51.21495,
+     "lon": -115.67872,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südostseite",
+     "lat": 51.21515,
+     "lon": -115.6789,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2300,
+     "bis_z": 2390,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gmoser-route-iii-5-8/165322"
+    },
+    {
+     "name": "Verschneidungssystem",
+     "von_z": 2390,
+     "bis_z": 2470,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gmoser-route-iii-5-8/165322"
+    },
+    {
+     "name": "Steile Verschneidung, Schlüssel",
+     "von_z": 2470,
+     "bis_z": 2540,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gmoser-route-iii-5-8/165322",
+     "schluessel": true
+    },
+    {
+     "name": "Abstiegsrinne und Rippen",
+     "von_z": 2540,
+     "bis_z": 2610,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gmoser-route-iii-5-8/165322"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gmoser-route-iii-5-8/165322"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gmoser-route-iii-5-8/165322"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/gmoser-route-iii-5-8/165322",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://www.thecrag.com/es/escalar/canada/mt-louis"
+   ],
+   "gesucht": [
+    "Mount Louis Gmoser Route 1961 route description south face pitches",
+    "Gmoser Route Mount Louis pitches 5.8 corner slabs rib chimneys summitpost",
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
+   ],
+   "offen": "Jahr widersprüchlich, Quellen nennen 1956, 1961 und 1964. Punkte geschätzt"
+  },
+  {
+   "id": "ROUTE_MOUNT_LOUIS_KOR_FULLER_ROUTE",
+   "name": "Kor–Fuller Route / South Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1964,
+   "erstbegeher": "Layton Kor, Jeremy Fuller",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.10d, erstbegangen mit Hakenhilfe",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schuttkegel unter der Südostwand",
+     "lat": 51.21425,
+     "lon": -115.679,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Verschneidung unter dem Dach",
+     "lat": 51.21455,
+     "lon": -115.67925,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame Rippe der Südwand",
+     "lat": 51.2148,
+     "lon": -115.6795,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südrippe",
+     "lat": 51.21505,
+     "lon": -115.67945,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Verschneidung mit Dach, 5.10d",
+     "von_z": 2350,
+     "bis_z": 2420,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664",
+     "schluessel": true
+    },
+    {
+     "name": "Wand zur Rippe",
+     "von_z": 2420,
+     "bis_z": 2490,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664"
+    },
+    {
+     "name": "Lose Rippe",
+     "von_z": 2490,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664"
+    },
+    {
+     "name": "Rippe zum Gipfelaufbau",
+     "von_z": 2560,
+     "bis_z": 2610,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/kor-fuller-iii-5-10drx-12-pitches/554664",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://www.summitpost.org/mountain/rock/150423/mt-louis.html"
+   ],
+   "gesucht": [
+    "Mount Louis Kor-Fuller route pitches left facing corner roof 5.10d scree cone southeast face",
+    "Kor-Fuller Mount Louis 1964 first ascent Dougherty free ascent topo",
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
+   ],
+   "offen": "1964 technisch, erst Jahre später frei von Sean Dougherty. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_LOUIS_GREENWOOD_MACKAY_ROUTE",
+   "name": "Greenwood–MacKay Route / South Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": "Brian Greenwood, Lloyd MacKay",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.8",
+   "grad_uiaa": "VI-",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwandrippe",
+     "lat": 51.21428,
+     "lon": -115.67962,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südrippe",
+     "lat": 51.21458,
+     "lon": -115.67966,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gemeinsame Rippe der Südwand",
+     "lat": 51.2148,
+     "lon": -115.6795,
+     "z": 2490,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südrippe",
+     "lat": 51.21505,
+     "lon": -115.67945,
+     "z": 2560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lose untere Seillängen",
+     "von_z": 2330,
+     "bis_z": 2420,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Rippe",
+     "von_z": 2420,
+     "bis_z": 2490,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+     "schluessel": true
+    },
+    {
+     "name": "Obere Rippe",
+     "von_z": 2490,
+     "bis_z": 2560,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Rippe zum Gipfelaufbau",
+     "von_z": 2560,
+     "bis_z": 2610,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://summitpost.org/kor-fuller-iii-5-10drx/553793",
+    "https://summitpost.org/mountain/150423"
+   ],
+   "gesucht": [
+    "Mount Louis Greenwood MacKay route 1965 south face rib winter ascent description",
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)",
+    "Mount Louis Diamond Face 1978 first ascent route description Banff"
+   ],
+   "offen": "1965, zugleich erste Winterbesteigung. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_LOUIS_HOMAGE_TO_THE_SPIDER",
+   "name": "Homage to the Spider",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "Tim Auger, Peter Arbic, Reg Bunyan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.10a",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sattel am Nordende",
+     "lat": 51.217,
+     "lon": -115.679,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der großen Verschneidung",
+     "lat": 51.2165,
+     "lon": -115.67892,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung nach der Rinne",
+     "lat": 51.2161,
+     "lon": -115.67915,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelalterliche Gasse",
+     "lat": 51.21578,
+     "lon": -115.67938,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schrofen",
+     "von_z": 2420,
+     "bis_z": 2470,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824108/homage-to-the-spider"
+    },
+    {
+     "name": "Ausgezeichnete Verschneidung",
+     "von_z": 2470,
+     "bis_z": 2550,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824108/homage-to-the-spider"
+    },
+    {
+     "name": "Verschneidung und Wulst, 5.10a",
+     "von_z": 2550,
+     "bis_z": 2620,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824108/homage-to-the-spider",
+     "schluessel": true
+    },
+    {
+     "name": "Kamin und Grat zum Gipfel",
+     "von_z": 2620,
+     "bis_z": 2682,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824108/homage-to-the-spider"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/110824108/homage-to-the-spider",
+    "https://summitpost.org/homage-to-the-spider-iii-5-10a/426448",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/route/110824108/homage-to-the-spider (Homage to the Spider)",
+    "Mount Louis Gmoser Route 1961 route description south face pitches",
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
+   ],
+   "offen": "1987. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_LOUIS_DIAMOND_FACE",
+   "name": "Diamond Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.12a",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostplatten",
+     "lat": 51.2159,
+     "lon": -115.6776,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostplatten",
+     "lat": 51.21578,
+     "lon": -115.67815,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Diamanten",
+     "lat": 51.21562,
+     "lon": -115.6786,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Diamanten",
+     "lat": 51.21553,
+     "lon": -115.67895,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Diamanten",
+     "lat": 51.21547,
+     "lon": -115.67925,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2340,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Zwei steile Seillängen zum Band",
+     "von_z": 2440,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Diamantwand, 5.12",
+     "von_z": 2480,
+     "bis_z": 2580,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+     "schluessel": true
+    },
+    {
+     "name": "Obere Diamantwand",
+     "von_z": 2580,
+     "bis_z": 2650,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2650,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://rockclimbing.com/routes/North_America/Canada/Alberta/Banff-Lake_Louise/Mt_Louis/Mt__Louis",
+    "https://gripped.com/news/new-5-12-established-on-mount-louis-in-banff-national-park/"
+   ],
+   "gesucht": [
+    "Mount Louis Diamond Face 1978 first ascent route description Banff",
+    "Mount Louis \"Diamond Face\" 1978 climbed by 5.12 east face first ascent Canadian Alpine Journal",
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
+   ],
+   "offen": "Jahr 1978 nicht bestätigt, Erstbegeher nicht belegt. Linie und Feldwerte geschätzt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_LOUIS_GARGOYLE",
+   "name": "Gargoyle",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2010,
+   "erstbegeher": "Will Meinen, Brandon Pullan",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.10a, 14 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einsamer Baum über dem Zustieg",
+     "lat": 51.21435,
+     "lon": -115.67845,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelbes Dach",
+     "lat": 51.2146,
+     "lon": -115.67872,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lange Verschneidung links",
+     "lat": 51.21488,
+     "lon": -115.67905,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht zum Ostgrat",
+     "lat": 51.21518,
+     "lon": -115.6788,
+     "z": 2545,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wandklettern zum Dach",
+     "von_z": 2310,
+     "bis_z": 2390,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gargoyle-iii-5-10a/637177"
+    },
+    {
+     "name": "Handleiste links aus dem Dach, 5.10a",
+     "von_z": 2390,
+     "bis_z": 2470,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gargoyle-iii-5-10a/637177",
+     "schluessel": true
+    },
+    {
+     "name": "Lange leichte Verschneidung",
+     "von_z": 2470,
+     "bis_z": 2545,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gargoyle-iii-5-10a/637177"
+    },
+    {
+     "name": "Grat und kurze Wände",
+     "von_z": 2545,
+     "bis_z": 2610,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gargoyle-iii-5-10a/637177"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gargoyle-iii-5-10a/637177"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/gargoyle-iii-5-10a/637177"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/gargoyle-iii-5-10a/637177",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)",
+    "Kain Route Mount Louis pitch by pitch 5.5 gully chimney rappel southeast face Perren crack",
+    "Mount Louis Kor-Fuller route pitches left facing corner roof 5.10d scree cone southeast face"
+   ],
+   "offen": "2010. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_LOUIS_THE_SHINING",
+   "name": "The Shining",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Sonnie Trotter, Tommy Caldwell",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.13, 15 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostplatten",
+     "lat": 51.2159,
+     "lon": -115.6776,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostplatten",
+     "lat": 51.21578,
+     "lon": -115.67815,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band unter dem Diamanten",
+     "lat": 51.21562,
+     "lon": -115.6786,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrum der Diamantwand",
+     "lat": 51.21556,
+     "lon": -115.67898,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Diamantplatte",
+     "lat": 51.2155,
+     "lon": -115.67928,
+     "z": 2655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2340,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/sasha-digiulian-sends-the-shining-5-13-on-mount-louis/"
+    },
+    {
+     "name": "Zustieg zum Band",
+     "von_z": 2440,
+     "bis_z": 2480,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/sasha-digiulian-sends-the-shining-5-13-on-mount-louis/"
+    },
+    {
+     "name": "Mitte der Diamantwand, 5.13",
+     "von_z": 2480,
+     "bis_z": 2590,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/sasha-digiulian-sends-the-shining-5-13-on-mount-louis/",
+     "schluessel": true
+    },
+    {
+     "name": "Oberer Diamant",
+     "von_z": 2590,
+     "bis_z": 2655,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/sasha-digiulian-sends-the-shining-5-13-on-mount-louis/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2655,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gripped.com/news/sasha-digiulian-sends-the-shining-5-13-on-mount-louis/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gripped.com/news/sasha-digiulian-sends-the-shining-5-13-on-mount-louis/",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/"
+   ],
+   "gesucht": [
+    "Mount Louis \"Diamond Face\" 1978 climbed by 5.12 east face first ascent Canadian Alpine Journal",
+    "Seite geöffnet: https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/ (alle Routen)"
+   ],
+   "offen": "Jahr 2011 oder 2012 je nach Quelle. Linie geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_LOUIS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Kain Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1916,
+   "erstbegeher": "Conrad Kain, Albert MacCarthy",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III, 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostplatten",
+     "lat": 51.2159,
+     "lon": -115.6776,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostplatten",
+     "lat": 51.21578,
+     "lon": -115.67815,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle am Ostgrat",
+     "lat": 51.21548,
+     "lon": -115.6785,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südostseite",
+     "lat": 51.21515,
+     "lon": -115.6789,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2340,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Nordostseite zum Ostgrat",
+     "von_z": 2440,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Abseilen auf die Südostseite",
+     "von_z": 2550,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Rippen und Rinnen",
+     "von_z": 2540,
+     "bis_z": 2610,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/110824105/the-kain-route",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://gripped.com/?p=17951"
+   ],
+   "gesucht": [],
+   "offen": "Leichteste Route am Berg. Einmal etwa 10 m runter beim Abseilen",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_LOUIS_KAIN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_LOUIS_ABSTIEG",
+   "name": "Üblicher Abstieg (Abseilen an der Kain Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1916,
+   "erstbegeher": "Conrad Kain, Albert MacCarthy",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "III, 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostplatten",
+     "lat": 51.2159,
+     "lon": -115.6776,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostplatten",
+     "lat": 51.21578,
+     "lon": -115.67815,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseilstelle am Ostgrat",
+     "lat": 51.21548,
+     "lon": -115.6785,
+     "z": 2550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südostseite",
+     "lat": 51.21515,
+     "lon": -115.6789,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Perren Risse",
+     "lat": 51.2153,
+     "lon": -115.6793,
+     "z": 2610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Perren Risse",
+     "lat": 51.21536,
+     "lon": -115.67945,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Louis",
+     "lat": 51.21542,
+     "lon": -115.67957,
+     "z": 2682,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Platten",
+     "von_z": 2340,
+     "bis_z": 2440,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Nordostseite zum Ostgrat",
+     "von_z": 2440,
+     "bis_z": 2550,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Abseilen auf die Südostseite",
+     "von_z": 2550,
+     "bis_z": 2540,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Rippen und Rinnen",
+     "von_z": 2540,
+     "bis_z": 2610,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Perren Risse",
+     "von_z": 2610,
+     "bis_z": 2660,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2660,
+     "bis_z": 2682,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/110824105/the-kain-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/110824105/the-kain-route",
+    "https://gripped.com/profiles/climbing-routes-on-mount-louis-in-banff-national-park/",
+    "https://gripped.com/?p=17951"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg mit Abseilen auf der Westseite, Linie nicht gelesen. Hier wie der Aufstieg eingetragen, mit einer Stelle runter",
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MOUNT_LOUIS_KAIN_ROUTE"
+  }
+ ]
+}
