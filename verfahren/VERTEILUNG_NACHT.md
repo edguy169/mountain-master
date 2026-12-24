@@ -174,7 +174,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 202.1 Saint Elias Mountains, Mount Saint Elias, 113 km²
 - [x] 203.1 Saint Elias Mountains, Mount Blackburn, 113 km²
 - [x] 204.1 Saint Elias Mountains, Mount Bona, 113 km²
-- [ ] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
+- [x] 205.1 Saint Elias Mountains, Mount Lucania, 499 km²
 - [ ] 206.1 Saint Elias Mountains, Mount Vancouver, 113 km², Gipfel weit weg: Mount Vancouver 2,7 km
 - [ ] 267.1 Wrangell Mountains, 366 km²
 - [x] 209.1 Baffin Island, Auyuittuq, 519 km²

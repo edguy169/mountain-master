@@ -149,7 +149,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 202.1 Saint Elias Mountains, Mount Saint Elias | 1 | 113 | ArcticDEM 2 m |
 | [x] | 203.1 Saint Elias Mountains, Mount Blackburn | 1 | 113 | ArcticDEM 2 m |
 | [x] | 204.1 Saint Elias Mountains, Mount Bona | 1 | 113 | ArcticDEM 2 m |
-| [ ] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
+| [x] | 205.1 Saint Elias Mountains, Mount Lucania | 3 | 499 | ArcticDEM 2 m |
 | [ ] | 206.1 Saint Elias Mountains, Mount Vancouver | 1 | 113 | ArcticDEM 2 m |
 | [ ] | 267.1 Wrangell Mountains | 2 | 366 | ArcticDEM 2 m |
 | [x] | 209.1 Baffin Island, Auyuittuq | 4 | 519 | ArcticDEM 2 m |
