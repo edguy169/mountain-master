@@ -27,7 +27,7 @@ Jeder Block bekommt einen eigenen Chat mit eigenem Prompt vom Auftraggeber. Ein 
 | M20 Antarktis | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 21 Ziele, 96 Routen, 62 neu (dazu je Ziel leichtester Weg und Abstieg), 20 ohne Linie |
 | M21 Asien 1 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 28 Ziele, 192 Einträge, davon 58 neu gefundene Routen und 56 für leichtesten Weg und Abstieg, 6 ohne Linie, 66 auf Stufe C |
 | M22 Asien 2 | `recherche/LISTE_WELT.md` |  | fertig 24.12.2026: 10 Ziele, 84 Einträge, davon 28 neu gefundene Routen und 20 für leichtesten Weg und Abstieg |
-| M23 Asien 3 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
+| M23 Asien 3 | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 32 Ziele, 300 Einträge, davon 173 neu gefundene Routen und 64 für leichtesten Weg und Abstieg, 2 ohne Linie, 98 auf Stufe C |
 | M24 Asien 4 und Europa | `recherche/LISTE_WELT.md` |  | fertig am 24.12.2026: 27 Ziele, 187 Einträge, 74 neu gefundene Routen |
 | M25 Nordamerika und Arktis 1 | `recherche/LISTE_WELT.md` |  | freigegeben 24.12.2026, eigener Prompt |
 | M26 Nordamerika und Arktis 2 und Ozeanien | `recherche/LISTE_WELT.md` |  | fertig und geprüft 24.12.2026: 34 Ziele, 266 Einträge, davon 124 neu gefundene Routen und 68 für leichtesten Weg und Abstieg, 72 auf Stufe C |
