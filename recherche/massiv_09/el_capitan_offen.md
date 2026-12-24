@@ -73,3 +73,8 @@ GOLDGRUBE, ab 13 Uhr zuerst lesen: Forum von Peter Zabrok mit Fotoberichten zu v
 https://www.mountainproject.com/forum/message/124751908 (Bad Seed, Bad to the Bone, Born Under a Bad Sign), https://www.mountainproject.com/forum/message/124752343 , https://www.mountainproject.com/forum/message/124745639 , https://www.mountainproject.com/forum/message/123797196 . Weitere Seiten des Forums (Big Wall Porn Post) enthalten weitere Routen.
 Bad Seed: Suchtreffer: beginnt kurz rechts von Zodiac, Dach Devil's Brow, mündet später in Eagle's Way.
 
+
+Stand 24.12. nach 13 Uhr:
+Gelesen und erledigt: AAJ Atlantis, AAJ 1999 various activity, AAJ Ephemeron (Schluss berichtigt), gripped Iron Hawk.
+Mountain Project war beim Abruf begrenzt. Als Erstes neu versuchen: die Forumsseiten von Peter Zabrok oben und MP 201938266 (Wyoming Sheep Ranch).
+Nightmare: die SuperTopo-Seite ließ sich ohne Freigabe nicht öffnen. Nur eine Adresse öffnen, die direkt als Suchtreffer kommt.
