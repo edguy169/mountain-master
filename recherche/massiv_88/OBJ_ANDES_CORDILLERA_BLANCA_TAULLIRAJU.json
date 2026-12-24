@@ -1,0 +1,2508 @@
+{
+ "ziel": "OBJ_ANDES_CORDILLERA_BLANCA_TAULLIRAJU",
+ "name": "Taulliraju",
+ "hoehe": 5830,
+ "lat": -8.89378,
+ "lon": -77.57743,
+ "gestein": [
+  {
+   "was": "Ostrippe und Nordwand",
+   "gestein": "Granit",
+   "fest": "normal",
+   "quelle": "https://alpinist.com/?p=49997"
+  }
+ ],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Lager Taullipampa",
+   "lat": -8.9182,
+   "lon": -77.60482,
+   "z": 4163,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Punta Union",
+   "lat": -8.91257,
+   "lon": -77.58174,
+   "z": 4742,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel im Südsüdostgrat",
+   "lat": -8.8966,
+   "lon": -77.5763,
+   "z": 5300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter der Nordwand",
+   "lat": -8.889,
+   "lon": -77.576,
+   "z": 5150,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Taulliraju",
+   "lat": -8.89378,
+   "lon": -77.57743,
+   "z": 5830,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org/"
+  }
+ ],
+ "bemerkung_orte": "Lage von Gipfel, Pass und Talager nach OpenStreetMap, der Rest geschätzt. Das Höhenraster zeigt den Gipfel deutlich zu niedrig.",
+ "bemerkung_fehlend": "Nicht aufgenommen: Versuche von Italienern 1976 an der Westwand und von Amerikanern 1977 am Südgrat. Routen am Taulliraju Sur gehören zu einem anderen Gipfel.",
+ "neue_ziele": [],
+ "routen": [
+  {
+   "id": "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS",
+   "name": "Weg der französischen Führer, Südwand und Südsüdostgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Jean-Paul Balmat",
+    "Jean Luc Fabre",
+    "Daniel Monaci",
+    "Hervé Thivierge"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südseite",
+     "lat": -8.8968,
+     "lon": -77.5779,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südsüdostgrat",
+     "lat": -8.8966,
+     "lon": -77.5763,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Grat",
+     "lat": -8.8957,
+     "lon": -77.5766,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdostgrat",
+     "lat": -8.8946,
+     "lon": -77.5771,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Randkluft unter der Südwand",
+     "von_z": 5100,
+     "bis_z": 5130,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Südwand zum Sattel",
+     "von_z": 5130,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Aufschwung im Südsüdostgrat",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 5750,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/",
+    "https://alpinist.com/?p=57237",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_2009_files/AJ%202009%20294-296%20Bohorquez%20Blanca.pdf"
+   ],
+   "offen": "30. und 31. Mai 1978, ein Biwak. Grad und Länge aus Alpinist. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/ Südwand und Südsüdostgrat 1978",
+    "Seite geöffnet https://alpinist.com/?p=57237 Guides Route",
+    "Taulliraju 1978 French guides route south-southeast ridge Jaeger southwest face Italian south buttress first ascent"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südsüdostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "erstbegeher": [
+    "Jean-Paul Balmat",
+    "Jean Luc Fabre",
+    "Daniel Monaci",
+    "Hervé Thivierge"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, 800 m",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südseite",
+     "lat": -8.8968,
+     "lon": -77.5779,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südsüdostgrat",
+     "lat": -8.8966,
+     "lon": -77.5763,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Grat",
+     "lat": -8.8957,
+     "lon": -77.5766,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdostgrat",
+     "lat": -8.8946,
+     "lon": -77.5771,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Randkluft unter der Südwand",
+     "von_z": 5100,
+     "bis_z": 5130,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Südwand zum Sattel",
+     "von_z": 5130,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Aufschwung im Südsüdostgrat",
+     "von_z": 5300,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 5750,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/",
+    "https://en.wikipedia.org/wiki/Taulliraju"
+   ],
+   "offen": "Gleich wie der Weg der Führer. Wikipedia nennt Grat und Nordwand als die leichteren Wege (TD-).",
+   "gesucht": [
+    "Taulliraju 1978 French guides route south-southeast ridge Jaeger southwest face Italian south buttress first ascent"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_TAULLIRAJU_GMHM_FRENCH_GUIDES_ROUTE_SOUTH_SOUTHEAST_RIDGE_ACCESS"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_ABSTIEG",
+   "name": "Abstieg über den Weg der Führer",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mit Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß Südseite",
+     "lat": -8.8968,
+     "lon": -77.5779,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Grat",
+     "lat": -8.8957,
+     "lon": -77.5766,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-yanapaccha-northwest-couloir-pisco-south-face-chacraraju-attempt-and-taulliraju-south-southeast-ridge/"
+    },
+    {
+     "name": "Abseilen über die Südwand",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/",
+     "abseilen": true,
+     "hoehe_m": 400
+    },
+    {
+     "name": "Abseilen über den oberen Grat",
+     "von_z": 5500,
+     "bis_z": 5830,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/",
+     "abseilen": true,
+     "hoehe_m": 330
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/",
+    "https://alpinist.com/?p=49997"
+   ],
+   "offen": "Lage der Abseilstellen geschätzt.",
+   "gesucht": [
+    "Taulliraju 1978 French guides route south-southeast ridge Jaeger southwest face Italian south buttress first ascent"
+   ]
+  },
+  {
+   "id": "ROUTE_TAULLIRAJU_NORTH_RIDGE_FIRST_ASCENT_ROUTE",
+   "name": "Nordwand und Nordostgrat (Terray)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1956,
+   "erstbegeher": [
+    "Lionel Terray",
+    "Maurice Davaille",
+    "Claude Gaudin",
+    "Pierre Souriac",
+    "Robert Sennelier"
+   ],
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "MD, A1, 60 Grad, 500 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": -8.875,
+     "lon": -77.57,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgletscher",
+     "lat": -8.884,
+     "lon": -77.574,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Nordwand",
+     "lat": -8.889,
+     "lon": -77.576,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß links",
+     "lat": -8.8902,
+     "lon": -77.5762,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat",
+     "lat": -8.8917,
+     "lon": -77.5758,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe am Grat",
+     "lat": -8.8927,
+     "lon": -77.5765,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Nordgletscher",
+     "von_z": 4700,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Linker Teil der Nordwand",
+     "von_z": 5150,
+     "bis_z": 5400,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    },
+    {
+     "name": "Nordostgrat",
+     "von_z": 5400,
+     "bis_z": 5570,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/"
+    },
+    {
+     "name": "Felsstufe von 40 m",
+     "von_z": 5570,
+     "bis_z": 5610,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5610,
+     "bis_z": 5830,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/",
+    "https://alpinist.com/?p=56479",
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/"
+   ],
+   "offen": "18. August 1956, Biwak unter der Felsstufe. Wer genau am Gipfel war, steht nicht im Bericht. Höhe der Felsstufe und Linie geschätzt.",
+   "gesucht": [
+    "Taulliraju Terray 1956 north face northeast ridge first ascent route description",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-chacraraju-and-taulliraju-cordillera-blanca/ Terray Route",
+    "Seite geöffnet https://alpinist.com/?p=56479 Terray Route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAULLIRAJU_BAJANBUSCH_NORTH_FACE_DIRECT",
+   "name": "Nordwand direkt (Bajan und Busch)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Joseph P. Bajan",
+    "Peter Busch"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V, 5.9, AI4, bis 95 Grad, 600 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": -8.875,
+     "lon": -77.57,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgletscher",
+     "lat": -8.884,
+     "lon": -77.574,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Nordwand",
+     "lat": -8.889,
+     "lon": -77.576,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg wie Terray",
+     "lat": -8.8904,
+     "lon": -77.5764,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrale Rippe",
+     "lat": -8.8918,
+     "lon": -77.577,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granit unter dem Gipfel",
+     "lat": -8.893,
+     "lon": -77.5773,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Nordgletscher",
+     "von_z": 4700,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/"
+    },
+    {
+     "name": "Eis am Einstieg",
+     "von_z": 5150,
+     "bis_z": 5350,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/"
+    },
+    {
+     "name": "Kombiniertes Gelände",
+     "von_z": 5350,
+     "bis_z": 5600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/"
+    },
+    {
+     "name": "Granitfelsen",
+     "von_z": 5600,
+     "bis_z": 5780,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/"
+    },
+    {
+     "name": "Überhängender Gipfelpilz",
+     "von_z": 5780,
+     "bis_z": 5830,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 95,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/",
+    "https://alpinist.com/?p=56479"
+   ],
+   "offen": "29. Juli 1979. Danach zerstörte ein Sturz von Fels und Eis den Abstieg. Werte und Linie geschätzt.",
+   "gesucht": [
+    "Taulliraju Terray 1956 north face northeast ridge first ascent route description",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-peru-cordillera-blanca-taulliraju-north-face-1976/ Bajan Busch North Face",
+    "Seite geöffnet https://alpinist.com/?p=56479 Bajan Busch direttissima"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_NORDWAND_RECHTS_2007",
+   "name": "Nordwand rechts, Eisrinne (Retz und Turner)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2007,
+   "erstbegeher": [
+    "Micah Retz",
+    "Dave Turner"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10 WI5 M6, 650 m",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nordseite",
+     "lat": -8.875,
+     "lon": -77.57,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgletscher",
+     "lat": -8.884,
+     "lon": -77.574,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Nordwand",
+     "lat": -8.889,
+     "lon": -77.576,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": -8.8903,
+     "lon": -77.5788,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Ende der Rinne",
+     "lat": -8.8911,
+     "lon": -77.5786,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Rinne",
+     "lat": -8.8928,
+     "lon": -77.5781,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über den Nordgletscher",
+     "von_z": 4700,
+     "bis_z": 5150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    },
+    {
+     "name": "Felsriegel von 60 m",
+     "von_z": 5150,
+     "bis_z": 5300,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    },
+    {
+     "name": "Eisrinne von 400 m",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    },
+    {
+     "name": "Überhängende Eiswülste",
+     "von_z": 5700,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56479"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=56479"
+   ],
+   "offen": "Ende Juni 2007, Abstieg durch Abseilen über die Route. Lage in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=56479 Retz Turner"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAULLIRAJU_FOWLERWATTS_EAST_BUTTRESS_OF_SOUTHWEST_FACE",
+   "name": "Südwestwand, Ostpfeiler (Fowler und Watts)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": [
+    "Michael Fowler",
+    "Christopher Watts"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1 bis ED2, V+, A3+",
+   "grad_uiaa": "",
+   "wert_fels": 8,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg wie Jaeger",
+     "lat": -8.8968,
+     "lon": -77.5793,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekante des Pfeilers",
+     "lat": -8.8959,
+     "lon": -77.5788,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Granitwand im Pfeiler",
+     "lat": -8.895,
+     "lon": -77.5783,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Schneeband",
+     "lat": -8.8944,
+     "lon": -77.5779,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/"
+    },
+    {
+     "name": "Steile Schneerampen",
+     "von_z": 5100,
+     "bis_z": 5350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/"
+    },
+    {
+     "name": "Granitwand mit künstlicher Kletterei",
+     "von_z": 5350,
+     "bis_z": 5600,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 8,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    },
+    {
+     "name": "Gemischtes Gelände und faules Eis",
+     "von_z": 5600,
+     "bis_z": 5750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 5750,
+     "bis_z": 5830,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/",
+    "https://en.wikipedia.org/wiki/Taulliraju",
+    "https://www.mef.org.uk/expeditions/british-taulliraju-south-face-1982"
+   ],
+   "offen": "26. Mai 1982, fünf Tage, Abstieg mit etwa 20 Abseilstellen. Linie geschätzt.",
+   "gesucht": [
+    "Taulliraju south buttress OR southwest face Italian route first ascent Jaeger 1978 Sykes Clay 1989 Taulliraju",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/taullirajus-southwest-face/ Fowler Watts",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Taulliraju Fowler Watts"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_SYKES_CLAY_1989",
+   "name": "Ostpfeiler, Variante Sykes und Clay",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1989,
+   "erstbegeher": [
+    "Sykes",
+    "Clay"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Pfeiler",
+     "lat": -8.8969,
+     "lon": -77.5791,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Variante im Pfeiler",
+     "lat": -8.8953,
+     "lon": -77.578,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Schneeband",
+     "lat": -8.8944,
+     "lon": -77.5777,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5100,
+     "bis_z": 5400,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    },
+    {
+     "name": "Pfeilerwand",
+     "von_z": 5400,
+     "bis_z": 5700,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    },
+    {
+     "name": "Gipfeleis",
+     "von_z": 5700,
+     "bis_z": 5830,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Taulliraju"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Taulliraju"
+   ],
+   "offen": "10. Juli 1989, nur als Variante genannt. Vornamen, Verlauf, Werte und Linie unbekannt und geschätzt.",
+   "gesucht": [
+    "Taulliraju south buttress OR southwest face Italian route first ascent Jaeger 1978 Sykes Clay 1989 Taulliraju"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_ANZAC_VARIANTE_2016",
+   "name": "ANZAC Variante am dritten Pfeiler der Südwestwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2016,
+   "erstbegeher": [
+    "Steve Fortune",
+    "Daniel Joll",
+    "Matthew Scholes"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6 AI6",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des dritten Pfeilers",
+     "lat": -8.8973,
+     "lon": -77.5781,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante des Pfeilers",
+     "lat": -8.8962,
+     "lon": -77.5776,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an den Weg der Führer",
+     "lat": -8.8948,
+     "lon": -77.5772,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/"
+    },
+    {
+     "name": "Pfeiler, neun Seillängen",
+     "von_z": 5100,
+     "bis_z": 5650,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/"
+    },
+    {
+     "name": "Überhängendes Eis am Gipfel",
+     "von_z": 5650,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/",
+    "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/"
+   ],
+   "offen": "Begonnen am 16. Juni 2016. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/ ANZAC Variation",
+    "Seite geöffnet https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/ ANZAC Variation"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_GMHM_1987",
+   "name": "GMHM Route in der Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": [
+    "Gleizes",
+    "Gryska",
+    "Prom"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, WI4+, M4, 400 m",
+   "grad_uiaa": "",
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg GMHM",
+     "lat": -8.8974,
+     "lon": -77.5772,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des Pfeilers",
+     "lat": -8.8964,
+     "lon": -77.5768,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": -8.8957,
+     "lon": -77.5766,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Südsüdostgrat",
+     "lat": -8.8946,
+     "lon": -77.5771,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Pfeiler der GMHM Route",
+     "von_z": 5100,
+     "bis_z": 5500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 5500,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Gipfelwächte",
+     "von_z": 5750,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57237"
+   ],
+   "offen": "Endet am Kopf des Pfeilers im Grat und folgt dann dem Weg der Führer. Vornamen nicht genannt. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57237 GMHM Route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAULLIRAJU_EL_CENTELLEO_EAST_FACE",
+   "name": "El Centelleo, Ostwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": [
+    "Tadej Golob",
+    "Matej Flis",
+    "Grega Lačen"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, 6b, M6+, 700 m",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südsüdostgrat",
+     "lat": -8.8966,
+     "lon": -77.5763,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -8.8952,
+     "lon": -77.5749,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Ostwand",
+     "lat": -8.8943,
+     "lon": -77.5759,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil der Ostwand",
+     "lat": -8.894,
+     "lon": -77.5767,
+     "z": 5720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Zustieg zum Sattel",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Untere Ostwand",
+     "von_z": 5300,
+     "bis_z": 5550,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Obere Ostwand",
+     "von_z": 5550,
+     "bis_z": 5720,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Letzte Seillänge mit Pulverschnee",
+     "von_z": 5720,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=57237",
+    "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/"
+   ],
+   "offen": "29. Mai, Zustieg über GMHM Route und Weg der Führer, Abstieg durch Abseilen über die Ostwand. Der Fuß liegt laut Zeichnung tiefer als der Sattel, deshalb Wegpunkt runter. Linie geschätzt.",
+   "gesucht": [
+    "Taulliraju El Centelleo 2006 Slovenian east face new route grade length",
+    "Seite geöffnet https://alpinist.com/?p=57237 El Centelleo",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/ El Centelleo"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_MONASTERIO_RICHEY_2002",
+   "name": "Ostwand, Versuch Monasterio und Richey",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": [
+    "Aritza Monasterio",
+    "Mark Richey"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südsüdostgrat",
+     "lat": -8.8966,
+     "lon": -77.5763,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -8.8952,
+     "lon": -77.5749,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linke Ostwand",
+     "lat": -8.8946,
+     "lon": -77.5758,
+     "z": 5550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Versuchs",
+     "lat": -8.8942,
+     "lon": -77.5768,
+     "z": 5750,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Zustieg zum Sattel",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    },
+    {
+     "name": "Ostwand",
+     "von_z": 5300,
+     "bis_z": 5750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57237"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57237"
+   ],
+   "offen": "Endete eineinhalb Seillängen unter dem Gipfel. Wegpunkt runter zum Wandfuß. Lage neben El Centelleo geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=57237 Monasterio Richey"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAULLIRAJU_EAST_RIB",
+   "name": "Ostrippe",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": [
+    "Ben Dare",
+    "Steve Skelton"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10b M5 AI5",
+   "grad_uiaa": "",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moräne unter der Südseite",
+     "lat": -8.905,
+     "lon": -77.586,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südgletscher",
+     "lat": -8.899,
+     "lon": -77.5797,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Südsüdostgrat",
+     "lat": -8.8966,
+     "lon": -77.5763,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgletscher unter der Rippe",
+     "lat": -8.8932,
+     "lon": -77.5744,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bug des Pfeilers",
+     "lat": -8.8931,
+     "lon": -77.5752,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak am Nordostgrat",
+     "lat": -8.8928,
+     "lon": -77.5766,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg aus der Quebrada Santa Cruz",
+     "von_z": 4163,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    },
+    {
+     "name": "Südgletscher",
+     "von_z": 4700,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    },
+    {
+     "name": "Zustieg zum Sattel",
+     "von_z": 5100,
+     "bis_z": 5300,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    },
+    {
+     "name": "Schneehänge und Bänder",
+     "von_z": 5300,
+     "bis_z": 5400,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    },
+    {
+     "name": "Granitrippe, 12 Seillängen",
+     "von_z": 5400,
+     "bis_z": 5740,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    },
+    {
+     "name": "Gemischte Seillängen",
+     "von_z": 5740,
+     "bis_z": 5800,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    },
+    {
+     "name": "Überhängendes Eis am Gipfel",
+     "von_z": 5800,
+     "bis_z": 5830,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=49997"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=49997",
+    "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/",
+    "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/"
+   ],
+   "offen": "Etwa 17. Juni 2016. 100 bis 200 m rechts von El Centelleo. Wegpunkt runter zum Ostgletscher. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/?p=49997 East Face Rock Rib",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/ East Rib",
+    "Seite geöffnet https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/ East Rib"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_TAULLIRAJU_WEST_RIDGE",
+   "name": "Westgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2016,
+   "erstbegeher": [
+    "Rose Pearson",
+    "Alastair McDowell",
+    "Steve Fortune",
+    "Reg Measures"
+   ],
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.8 AI5 M4",
+   "grad_uiaa": "",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager Taullipampa",
+     "lat": -8.9182,
+     "lon": -77.60482,
+     "z": 4163,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gletscher unter dem Westgrat",
+     "lat": -8.9,
+     "lon": -77.59,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Westgrat",
+     "lat": -8.8933,
+     "lon": -77.586,
+     "z": 5080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Felsstufe",
+     "lat": -8.8935,
+     "lon": -77.5826,
+     "z": 5350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "lat": -8.8937,
+     "lon": -77.5798,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Taulliraju",
+     "lat": -8.89378,
+     "lon": -77.57743,
+     "z": 5830,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tal zum Gletscher",
+     "von_z": 4163,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 4800,
+     "bis_z": 5080,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/"
+    },
+    {
+     "name": "Unterer Westgrat",
+     "von_z": 5080,
+     "bis_z": 5350,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/"
+    },
+    {
+     "name": "Große Felsstufe",
+     "von_z": 5350,
+     "bis_z": 5450,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/"
+    },
+    {
+     "name": "Oberer Westgrat",
+     "von_z": 5450,
+     "bis_z": 5830,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/",
+    "https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/",
+    "https://en.wikipedia.org/wiki/Taulliraju"
+   ],
+   "offen": "Gipfel am 26. Juni 2016, fünf Tage, drei Biwaks. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/newswire/new-zealand-expedition-racks-up-first-ascents-on-taulliraju/ West Ridge",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/new-routes-on-taulliraju-and-other-ascents/ West ridge",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Taulliraju West ridge"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_TAULLIRAJU_ITALIENER_PFEILER",
+   "name": "Italienische Route (Italienischer Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED1, VI, 5.9, A1, 900 m",
+   "grad_uiaa": "",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [],
+   "abschnitte": [],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/climbing-notes/cayesh/"
+   ],
+   "offen": "Erstbegehung nicht gefunden. 1983 erste Begehung im Alpinstil durch Jeff und Alex Lowe, 2005 erste freie durch House und Prezelj. Wandseite nicht genannt, deshalb ohne Linie.",
+   "gesucht": [
+    "Seite geöffnet https://alpinist.com/climbing-notes/cayesh/ Italian Route"
+   ],
+   "ohne_linie": true
+  }
+ ]
+}
