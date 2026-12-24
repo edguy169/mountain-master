@@ -61,3 +61,7 @@ Bericht: `spiel/BERICHT_RED_K.md` mit der Zusammenfassung und allen Funden, die 
 ## Am Ende
 
 Bericht hochladen, oben die Zahl der Funde je Schwere und die wichtigsten zuerst. Dazu, was nicht geprüft werden konnte. Dann kurz berichten und warten.
+
+## Entscheidungen zu den Funden
+
+- **RED-K 16 und 30, Routennamen (Auftraggeber, 24.12.2026).** Im Prototyp heißen die Routen wie in echt, das ist so gewollt und kein Fehler. Es bleibt dort bei drei Einstellungen. Im ganzen Spiel stellt man für die Karriere ein, ob man echte oder erfundene Namen will (P211). Die erfundenen Namen und die Einstellung kommen erst mit der Karriere.
