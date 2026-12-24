@@ -1,0 +1,1366 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_ROCKY_MOUNTAINS_MOUNT_OWEN",
+ "name": "Mount Owen",
+ "hoehe": 3940,
+ "lat": 43.7469,
+ "lon": -110.7973,
+ "gestein": [
+  {
+   "was": "hohe Gipfel der Kette",
+   "gestein": "Alter Granit, härter als der Gneis der Umgebung, mit Schnee und Schutt dazwischen",
+   "fest": "fest",
+   "quelle": "https://www.nps.gov/grte/learn/nature/geology.htm"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Mount Owen",
+   "lat": 43.7469,
+   "lon": -110.7973,
+   "z": 3940,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "markant",
+   "name": "Koven Couloir",
+   "lat": 43.7457,
+   "lon": -110.7935,
+   "z": 3517,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/koven/165718"
+  },
+  {
+   "art": "markant",
+   "name": "Scharte am East Prong",
+   "lat": 43.74642,
+   "lon": -110.7933,
+   "z": 3647,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/koven/165718"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_OWEN_WEST_LEDGES_FIRST_ASCENT_ROUTE",
+   "name": "West Ledges",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "vor_1963": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, 5.1",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Valhalla Canyon unter der Westseite",
+     "lat": 43.7455,
+     "lon": -110.8045,
+     "z": 3409,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Westbänder",
+     "lat": 43.7455,
+     "lon": -110.8015,
+     "z": 3524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Westbänder",
+     "lat": 43.74575,
+     "lon": -110.7994,
+     "z": 3701,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte auf der Südschulter",
+     "lat": 43.7463,
+     "lon": -110.7979,
+     "z": 3851,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koven Kamin am Gipfelblock",
+     "lat": 43.74668,
+     "lon": -110.79765,
+     "z": 3902,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen und Bänder",
+     "von_z": 3409,
+     "bis_z": 3524,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115390589/intrepidity-arete?print=1"
+    },
+    {
+     "name": "Ansteigende Bänder",
+     "von_z": 3524,
+     "bis_z": 3701,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115390589/intrepidity-arete?print=1"
+    },
+    {
+     "name": "Ausgesetzte Platten zur Scharte",
+     "von_z": 3701,
+     "bis_z": 3851,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115390589/intrepidity-arete?print=1"
+    },
+    {
+     "name": "Schulter zum Gipfelblock",
+     "von_z": 3851,
+     "bis_z": 3902,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115390589/intrepidity-arete?print=1"
+    },
+    {
+     "name": "Tiefer Kamin am Gipfel",
+     "von_z": 3902,
+     "bis_z": 3940,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/115390589/intrepidity-arete?print=1",
+     "schluessel": true
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/115390589/intrepidity-arete?print=1",
+    "https://publications.americanalpineclub.org/articles/13201215752",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2288"
+   ],
+   "gesucht": [
+    "Mount Owen West Ledges route 1930 Underhill Fryxell Henderson Smith first ascent description summit knob Koven chimney",
+    "Mount Owen 1930 first ascent route Underhill Fryxell Valhalla west side ledges summit knob account Teton Glacier",
+    "Mount Owen \"West Ledges\" Teton first climbed by Petzoldt route Valhalla Canyon"
+   ],
+   "offen": "Jahr und Erstbegeher nicht belegt. Der alte Name Erstbegehungsroute ist nicht bestätigt, Mountain Project ordnet die Erstbesteigung 1930 dem Ostgrat zu. Verlauf geschätzt"
+  },
+  {
+   "id": "ROUTE_MOUNT_OWEN_EAST_RIDGE",
+   "name": "East Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "erstbegeher": "Robert Underhill, Kenneth Henderson, Fritiof Fryxell, Phil Smith",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Teton Gletscher unter dem Koven Couloir",
+     "lat": 43.7444,
+     "lon": -110.794,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koven Couloir",
+     "lat": 43.7455,
+     "lon": -110.79345,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am East Prong",
+     "lat": 43.74642,
+     "lon": -110.7933,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratstufe über der Scharte",
+     "lat": 43.7466,
+     "lon": -110.795,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collar Schneeband",
+     "lat": 43.74688,
+     "lon": -110.796,
+     "z": 3820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordseite um die Gratnase",
+     "lat": 43.74722,
+     "lon": -110.7967,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teton Gletscher",
+     "von_z": 3430,
+     "bis_z": 3484,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106410744"
+    },
+    {
+     "name": "Koven Couloir, oben über 50 Grad",
+     "von_z": 3484,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106410744"
+    },
+    {
+     "name": "Kamin oder Bänder an der Gratstufe",
+     "von_z": 3647,
+     "bis_z": 3760,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106410744"
+    },
+    {
+     "name": "Grat zum Collar",
+     "von_z": 3760,
+     "bis_z": 3820,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106410744"
+    },
+    {
+     "name": "Querung im Schnee um die Nase",
+     "von_z": 3820,
+     "bis_z": 3850,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106410744"
+    },
+    {
+     "name": "Steile Platten, 25 Fuß",
+     "von_z": 3850,
+     "bis_z": 3940,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/v/east-ridge/106410744",
+     "schluessel": true
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/v/east-ridge/106410744",
+    "https://summitpost.org/east-ridge/158924"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.mountainproject.com/v/east-ridge/106410744 (East Ridge)",
+    "Seite geöffnet: https://summitpost.org/east-ridge/158924 (East Ridge)",
+    "Mount Owen Teton routes Koven route North Ridge East Ridge Northwest Face first ascent 1930 description"
+   ],
+   "offen": "16. Juli 1930, Route laut Mountain Project. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_OWEN_KOVEN_ROUTE",
+   "name": "Koven Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": "Gustav Koven, Theodore Koven, Paul Petzoldt, Glenn Exum",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Teton Gletscher unter dem Koven Couloir",
+     "lat": 43.7444,
+     "lon": -110.794,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koven Couloir",
+     "lat": 43.7455,
+     "lon": -110.79345,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am East Prong",
+     "lat": 43.74642,
+     "lon": -110.7933,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Bänder",
+     "lat": 43.7463,
+     "lon": -110.795,
+     "z": 3753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südseite",
+     "lat": 43.74615,
+     "lon": -110.797,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Grand Teton",
+     "lat": 43.74645,
+     "lon": -110.79815,
+     "z": 3815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teton Gletscher",
+     "von_z": 3430,
+     "bis_z": 3484,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Koven Couloir, oben über 50 Grad",
+     "von_z": 3484,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Kamin auf die oberen Bänder",
+     "von_z": 3647,
+     "bis_z": 3753,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Bänder nach Westen",
+     "von_z": 3753,
+     "bis_z": 3810,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Aufstieg zum Südwestgrat",
+     "von_z": 3810,
+     "bis_z": 3815,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Kamin und tiefer Kamin zum Gipfel",
+     "von_z": 3815,
+     "bis_z": 3940,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718",
+     "schluessel": true
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/koven/165718",
+    "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/3ed2af33-abdc-562e-aa8c-e66508975772/koven-route"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://summitpost.org/koven/165718 (Koven Route)",
+    "Mount Owen Teton routes Koven route North Ridge East Ridge Northwest Face first ascent 1930 description",
+    "Mount Owen West Ledges route 1930 Underhill Fryxell Henderson Smith first ascent description summit knob Koven chimney"
+   ],
+   "offen": "20. Juli 1931. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_OWEN_NORTH_RIDGE",
+   "name": "North Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": "Dick Emerson, William Clayton",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": false,
+   "grad_original": "IV, 5.7 A1 (frei 5.9)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 43.752,
+     "lon": -110.7985,
+     "z": 3232,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg von links",
+     "lat": 43.7506,
+     "lon": -110.7983,
+     "z": 3429,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung links der Kante",
+     "lat": 43.7493,
+     "lon": -110.7981,
+     "z": 3525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Nordgrat",
+     "lat": 43.748,
+     "lon": -110.7978,
+     "z": 3855,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von links an den Grat",
+     "von_z": 3232,
+     "bis_z": 3429,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-u-s-wyoming-tetons-north-ridge-of-mt-owen-july-31-1951/"
+    },
+    {
+     "name": "Große Verschneidung, 5.7 A1",
+     "von_z": 3429,
+     "bis_z": 3525,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-u-s-wyoming-tetons-north-ridge-of-mt-owen-july-31-1951/",
+     "schluessel": true
+    },
+    {
+     "name": "Langer Grat",
+     "von_z": 3525,
+     "bis_z": 3855,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-u-s-wyoming-tetons-north-ridge-of-mt-owen-july-31-1951/"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 3855,
+     "bis_z": 3940,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-u-s-wyoming-tetons-north-ridge-of-mt-owen-july-31-1951/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-u-s-wyoming-tetons-north-ridge-of-mt-owen-july-31-1951/",
+    "https://publications.americanalpineclub.org/articles/13201216787"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-u-s-wyoming-tetons-north-ridge-of-mt-owen-july-31-1951/ (North Ridge)",
+    "Mount Owen North Ridge Serendipity Arete route description pitches Grandstand Valhalla",
+    "Mount Owen Teton routes Koven route North Ridge East Ridge Northwest Face first ascent 1930 description"
+   ],
+   "offen": "31. Juli 1951. Feldwert A1. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_OWEN_NORTHWEST_FACE",
+   "name": "Northwest Face",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1965,
+   "erstbegeher": null,
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, 5.6",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Valhalla Canyon unter der Nordwestwand",
+     "lat": 43.749,
+     "lon": -110.8033,
+     "z": 3188,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 43.7484,
+     "lon": -110.8008,
+     "z": 3452,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wandschwäche",
+     "lat": 43.74775,
+     "lon": -110.7992,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg unter dem Gipfel",
+     "lat": 43.7472,
+     "lon": -110.7981,
+     "z": 3819,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Bänder in die Wand",
+     "von_z": 3188,
+     "bis_z": 3452,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198717903/North-America-United-States-Wyoming-Tetons-Teton-Climbs-Art-Brent-Pinnacle"
+    },
+    {
+     "name": "Wandstufen und Kamine",
+     "von_z": 3452,
+     "bis_z": 3780,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198717903/North-America-United-States-Wyoming-Tetons-Teton-Climbs-Art-Brent-Pinnacle",
+     "schluessel": true
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 3780,
+     "bis_z": 3819,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198717903/North-America-United-States-Wyoming-Tetons-Teton-Climbs-Art-Brent-Pinnacle"
+    },
+    {
+     "name": "Gipfelblöcke",
+     "von_z": 3819,
+     "bis_z": 3940,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12198717903/North-America-United-States-Wyoming-Tetons-Teton-Climbs-Art-Brent-Pinnacle"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12198717903/North-America-United-States-Wyoming-Tetons-Teton-Climbs-Art-Brent-Pinnacle",
+    "https://www.summitpost.org/show/mountain_link.pl/mountain_id/2288"
+   ],
+   "gesucht": [
+    "Mount Owen Northwest Face route Teton first ascent 1965 AAJ description Valhalla Canyon",
+    "\"Mount Owen\" \"Northwest Face\" Teton first ascent August 1965 AAJ Ortenburger route Gunsight ledges Jackson variation",
+    "Mount Owen Teton routes Koven route North Ridge East Ridge Northwest Face first ascent 1930 description"
+   ],
+   "offen": "Erstbegehung 1965, Namen nicht gelesen. Nur Wandseite bekannt, Linie und Feldwerte geschätzt",
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_MOUNT_OWEN_SERENDIPITY_ARETE",
+   "name": "Serendipity Arete",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "erstbegeher": "Buckingham und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "IV, 5.7",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Valhalla Canyon unter dem Westgrat",
+     "lat": 43.7462,
+     "lon": -110.804,
+     "z": 3331,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westbänder",
+     "lat": 43.7458,
+     "lon": -110.8014,
+     "z": 3538,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Serendipity Kante",
+     "lat": 43.7466,
+     "lon": -110.8003,
+     "z": 3588,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großes Dach und Verschneidung",
+     "lat": 43.7468,
+     "lon": -110.7995,
+     "z": 3648,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Turms",
+     "lat": 43.74695,
+     "lon": -110.7986,
+     "z": 3731,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte unter dem Gipfelgrat",
+     "lat": 43.74668,
+     "lon": -110.79815,
+     "z": 3852,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schrofen und Bänder",
+     "von_z": 3331,
+     "bis_z": 3538,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/16906697@N00/7960863148"
+    },
+    {
+     "name": "Querung nach links zum Kantenfuß",
+     "von_z": 3538,
+     "bis_z": 3588,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/16906697@N00/7960863148"
+    },
+    {
+     "name": "Handquerung und steile Risse",
+     "von_z": 3588,
+     "bis_z": 3648,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/16906697@N00/7960863148"
+    },
+    {
+     "name": "Kante bis zum Turmkopf",
+     "von_z": 3648,
+     "bis_z": 3731,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/16906697@N00/7960863148",
+     "schluessel": true
+    },
+    {
+     "name": "Abstieg in die Scharte",
+     "von_z": 3731,
+     "bis_z": 3852,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/16906697@N00/7960863148",
+     "abseilen": true,
+     "hoehe_m": 15
+    },
+    {
+     "name": "Kamine zum Gipfel",
+     "von_z": 3852,
+     "bis_z": 3940,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://flic.kr/photos/16906697@N00/7960863148"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://flic.kr/photos/16906697@N00/7960863148",
+    "https://open-tacos-obzngx0g7-openbeta-dev.vercel.app/climb/21d37eea-66bd-5440-a55a-40c54b918c7b/serendipity-arete",
+    "https://mountainproject.com/route/119121235/jennis-way"
+   ],
+   "gesucht": [
+    "Mount Owen North Ridge Serendipity Arete route description pitches Grandstand Valhalla",
+    "Serendipity Arete Mount Owen first ascent 1959 route description pitches",
+    "Mount Owen West Ledges route 1930 Underhill Fryxell Henderson Smith first ascent description summit knob Koven chimney"
+   ],
+   "offen": "1959. runter in die Scharte. Punkte geschätzt",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_OWEN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Koven Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Gustav Koven, Theodore Koven, Paul Petzoldt, Glenn Exum",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Teton Gletscher unter dem Koven Couloir",
+     "lat": 43.7444,
+     "lon": -110.794,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koven Couloir",
+     "lat": 43.7455,
+     "lon": -110.79345,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am East Prong",
+     "lat": 43.74642,
+     "lon": -110.7933,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Bänder",
+     "lat": 43.7463,
+     "lon": -110.795,
+     "z": 3753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südseite",
+     "lat": 43.74615,
+     "lon": -110.797,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Grand Teton",
+     "lat": 43.74645,
+     "lon": -110.79815,
+     "z": 3815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teton Gletscher",
+     "von_z": 3430,
+     "bis_z": 3484,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Koven Couloir, oben über 50 Grad",
+     "von_z": 3484,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Kamin auf die oberen Bänder",
+     "von_z": 3647,
+     "bis_z": 3753,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Bänder nach Westen",
+     "von_z": 3753,
+     "bis_z": 3810,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Aufstieg zum Südwestgrat",
+     "von_z": 3810,
+     "bis_z": 3815,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Kamin und tiefer Kamin zum Gipfel",
+     "von_z": 3815,
+     "bis_z": 3940,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718",
+     "schluessel": true
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/koven/165718",
+    "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/3ed2af33-abdc-562e-aa8c-e66508975772/koven-route"
+   ],
+   "gesucht": [],
+   "offen": "Üblichster Weg",
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MOUNT_OWEN_KOVEN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_OWEN_ABSTIEG",
+   "name": "Üblicher Abstieg (Koven Route mit Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": "Gustav Koven, Theodore Koven, Paul Petzoldt, Glenn Exum",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Grade II, 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Teton Gletscher unter dem Koven Couloir",
+     "lat": 43.7444,
+     "lon": -110.794,
+     "z": 3430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Koven Couloir",
+     "lat": 43.7455,
+     "lon": -110.79345,
+     "z": 3484,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am East Prong",
+     "lat": 43.74642,
+     "lon": -110.7933,
+     "z": 3647,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Bänder",
+     "lat": 43.7463,
+     "lon": -110.795,
+     "z": 3753,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung auf der Südseite",
+     "lat": 43.74615,
+     "lon": -110.797,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat zum Grand Teton",
+     "lat": 43.74645,
+     "lon": -110.79815,
+     "z": 3815,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Owen",
+     "lat": 43.7469,
+     "lon": -110.7973,
+     "z": 3940,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teton Gletscher",
+     "von_z": 3430,
+     "bis_z": 3484,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Koven Couloir, oben über 50 Grad",
+     "von_z": 3484,
+     "bis_z": 3647,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Kamin auf die oberen Bänder",
+     "von_z": 3647,
+     "bis_z": 3753,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Bänder nach Westen",
+     "von_z": 3753,
+     "bis_z": 3810,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Aufstieg zum Südwestgrat",
+     "von_z": 3810,
+     "bis_z": 3815,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718"
+    },
+    {
+     "name": "Kamin und tiefer Kamin zum Gipfel",
+     "von_z": 3815,
+     "bis_z": 3940,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/koven/165718",
+     "schluessel": true
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/koven/165718",
+    "https://open-tacos-4mlzexxoa-openbeta-dev.vercel.app/climb/3ed2af33-abdc-562e-aa8c-e66508975772/koven-route"
+   ],
+   "gesucht": [],
+   "offen": "Abseilen am Gipfelblock und im Koven Couloir",
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_MOUNT_OWEN_KOVEN_ROUTE"
+  }
+ ]
+}
