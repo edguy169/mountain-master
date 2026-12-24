@@ -1,0 +1,475 @@
+{
+ "ziel": "NEU|Transili-Alatau|Pik Talgar",
+ "name": "Pik Talgar",
+ "hoehe": 4973,
+ "lat": 43.11833,
+ "lon": 77.34083,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "nicht genannt",
+   "fest": "normal",
+   "quelle": "https://en.wikipedia.org/wiki/Pik_Talgar"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Pik Talgar",
+   "lat": 43.1184,
+   "lon": 77.3405,
+   "z": 4973,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Pik_Talgar"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Korschenewski-Gletscher (3900 m)",
+   "lat": 43.0975,
+   "lon": 77.36333,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_TALGAR_NORDOSTGRAT",
+   "name": "Nordostgrat über die Nordspitze",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "L. Katuchtin, G. Makatrow, I. Kropotow",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "keine Kategorie gelesen",
+   "grad_uiaa": "geschätzt III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager östlich des Nordostgrats (4100 m)",
+     "lat": 43.12583,
+     "lon": 77.36667,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgrat auf 4450 m",
+     "lat": 43.12806,
+     "lon": 77.35222,
+     "z": 4450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordspitze (4930 m)",
+     "lat": 43.1216,
+     "lon": 77.3415,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Talgar",
+     "lat": 43.1184,
+     "lon": 77.3405,
+     "z": 4973,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn zum Grat",
+     "von_z": 4100,
+     "bis_z": 4450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://morena.kz/art/articles/talg%20pel.html"
+    },
+    {
+     "name": "Nordostgrat zur Nordspitze",
+     "von_z": 4450,
+     "bis_z": 4930,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://morena.kz/art/articles/talg%20pel.html"
+    },
+    {
+     "name": "Übergang zum Hauptgipfel",
+     "von_z": 4930,
+     "bis_z": 4973,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://morena.kz/art/articles/talg%20pel.html",
+    "https://mountain.ru/eng/climb/2005/talgar",
+    "https://en.wikipedia.org/wiki/Pik_Talgar"
+   ],
+   "offen": "Erste Besteigung des Hauptgipfels. Kurz runter in die Scharte zwischen den Spitzen. Verlauf geschätzt.",
+   "gesucht": [
+    "пик Талгар 4973 маршруты восхождения: первовосхождение 1935, по южному гребню, северная стена, северо-западная стена, категории",
+    "Talgar peak 4973 northeast ridge first ascent 1938 normal route Zailiysky Alatau climbing category",
+    "пик Талгар простейший маршрут 4А через северную вершину по северо-восточному гребню Катухтин 1938 подход по леднику"
+   ]
+  },
+  {
+   "id": "MM_NEU_TALGAR_SUEDOSTFLANKE",
+   "name": "Südostflanke vom Korschenewski-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "erstbegeher": "Gruppe unter Oberst Gorin",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "keine Kategorie gelesen",
+   "grad_uiaa": "geschätzt II",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Korschenewski-Gletscher (3900 m)",
+     "lat": 43.0975,
+     "lon": 77.36333,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostflanke auf 4400 m",
+     "lat": 43.10778,
+     "lon": 77.35194,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel (4750 m)",
+     "lat": 43.11361,
+     "lon": 77.34611,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Talgar",
+     "lat": 43.1184,
+     "lon": 77.3405,
+     "z": 4973,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Hang",
+     "von_z": 3900,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    },
+    {
+     "name": "Südosthang",
+     "von_z": 4400,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4750,
+     "bis_z": 4973,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2005/talgar",
+    "https://publications.americanalpineclub.org/articles/13201214387.pdf"
+   ],
+   "offen": "Laut Quelle der zugänglichste Weg zum Hauptgipfel. Abschnitte geschätzt.",
+   "gesucht": [
+    "пик Талгар 4973 маршруты восхождения: первовосхождение 1935, по южному гребню, северная стена, северо-западная стена, категории",
+    "Talgar peak 4973 northeast ridge first ascent 1938 normal route Zailiysky Alatau climbing category",
+    "пик Талгар простейший маршрут 4А через северную вершину по северо-восточному гребню Катухтин 1938 подход по леднику"
+   ]
+  },
+  {
+   "id": "MM_NEU_TALGAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "erstbegeher": "Gruppe unter Oberst Gorin",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "keine Kategorie gelesen",
+   "grad_uiaa": "geschätzt II",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Korschenewski-Gletscher (3900 m)",
+     "lat": 43.0975,
+     "lon": 77.36333,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostflanke auf 4400 m",
+     "lat": 43.10778,
+     "lon": 77.35194,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel (4750 m)",
+     "lat": 43.11361,
+     "lon": 77.34611,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Talgar",
+     "lat": 43.1184,
+     "lon": 77.3405,
+     "z": 4973,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Hang",
+     "von_z": 3900,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    },
+    {
+     "name": "Südosthang",
+     "von_z": 4400,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4750,
+     "bis_z": 4973,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2005/talgar",
+    "https://publications.americanalpineclub.org/articles/13201214387.pdf"
+   ],
+   "offen": "Als zugänglichster Weg beschrieben.",
+   "gesucht": [
+    "пик Талгар 4973 маршруты восхождения: первовосхождение 1935, по южному гребню, северная стена, северо-западная стена, категории",
+    "Talgar peak 4973 northeast ridge first ascent 1938 normal route Zailiysky Alatau climbing category",
+    "пик Талгар простейший маршрут 4А через северную вершину по северо-восточному гребню Катухтин 1938 подход по леднику"
+   ],
+   "gleich_wie": "MM_NEU_TALGAR_SUEDOSTFLANKE"
+  },
+  {
+   "id": "MM_NEU_TALGAR_ABSTIEG",
+   "name": "Abstieg: Südostflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1940,
+   "erstbegeher": "üblicher Abstieg",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern",
+   "grad_uiaa": "geschätzt II",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Korschenewski-Gletscher (3900 m)",
+     "lat": 43.0975,
+     "lon": 77.36333,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostflanke auf 4400 m",
+     "lat": 43.10778,
+     "lon": 77.35194,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter unter dem Gipfel (4750 m)",
+     "lat": 43.11361,
+     "lon": 77.34611,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Pik Talgar",
+     "lat": 43.1184,
+     "lon": 77.3405,
+     "z": 4973,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zurück zum Lager",
+     "von_z": 3900,
+     "bis_z": 4400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    },
+    {
+     "name": "Abklettern des Südosthangs",
+     "von_z": 4400,
+     "bis_z": 4750,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    },
+    {
+     "name": "Abklettern vom Gipfel",
+     "von_z": 4750,
+     "bis_z": 4973,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountain.ru/eng/climb/2005/talgar"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountain.ru/eng/climb/2005/talgar",
+    "https://publications.americanalpineclub.org/articles/13201214387.pdf"
+   ],
+   "offen": "Verlauf geschätzt.",
+   "gesucht": [
+    "пик Талгар 4973 маршруты восхождения: первовосхождение 1935, по южному гребню, северная стена, северо-западная стена, категории",
+    "Talgar peak 4973 northeast ridge first ascent 1938 normal route Zailiysky Alatau climbing category",
+    "пик Талгар простейший маршрут 4А через северную вершину по северо-восточному гребню Катухтин 1938 подход по леднику"
+   ]
+  }
+ ]
+}

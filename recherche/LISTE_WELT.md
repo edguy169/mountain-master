@@ -243,7 +243,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 88.1 Transili-Alatau (2 Ziele, 0 Einträge)
 
-- [ ] Pik Talgar (4973 m), 0, `recherche/massiv_82/NEU_Transili-Alatau_Pik Talgar.json`
+- [x] Pik Talgar (4973 m), 0, `recherche/massiv_82/NEU_Transili-Alatau_Pik Talgar.json`
 - [ ] Pik Komsomol (4330 m), 0, `recherche/massiv_82/NEU_Transili-Alatau_Pik Komsomol.json`
 
 ## Block M6 Asien 3 (Phase 2: 2 Stücke, 13 Ziele, 22 Einträge)
