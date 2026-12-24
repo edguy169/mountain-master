@@ -65,3 +65,17 @@ Bericht hochladen, oben die Zahl der Funde je Schwere und die wichtigsten zuerst
 ## Entscheidungen zu den Funden
 
 - **RED-K 16 und 30, Routennamen (Auftraggeber, 24.12.2026).** Im Prototyp heißen die Routen wie in echt, das ist so gewollt und kein Fehler. Es bleibt dort bei drei Einstellungen. Im ganzen Spiel stellt man für die Karriere ein, ob man echte oder erfundene Namen will (P211). Die erfundenen Namen und die Einstellung kommen erst mit der Karriere.
+
+# Runde 2, S4 und S5 (freigegeben am 24.12.2026)
+
+Es gelten alle Regeln oben, mit diesen Änderungen:
+
+- Geprüft wird der Stand `b38cdf39` (`git worktree add /tmp/red2 b38cdf39`). Daneben arbeiten S6 und S8 weiter, das geht euch nichts an.
+- Geprüft werden S4.1 bis S4.8, S5.1, S5.2 und was FIX-1 bis FIX-4 geändert haben. Ordner `kern/Entscheiden`, `Leiten`, `Lager`, `Linien`, `Wert`, `Notfall`, `Teams`, `Szenen`, `Spielstand`, dazu die Änderungen in den alten Ordnern. Nicht geprüft werden die Oberfläche (S6.4 ist noch nicht abgegeben) und die Abenteuer (S8).
+- Konzept ist v450. Schon entschieden ist, was in `spiel/AUFTRAG_S4.md`, `AUFTRAG_S4_2.md` und `AUFTRAG_FIX.md` unter Abnahme und Nachtrag steht. Das ist kein Fund.
+- Schon bekannt und kein Fund: Gruppen ohne Expedition haben noch keine Medizin (kommt mit FIX-5, eine Einheit je Kopf), Ziehen und Sauerstoff teilen zählen noch nicht wie geholfen (FIX-5), alles in `spiel/EICHEN.md`, Sätze auf Deutsch (S7.3).
+- Karten für die Prüfungen liegen in `mountain-master-maps`, geprüft wird an Eiger, Yosemite, Everest und Wadi Rum.
+
+**RED-C, dazu besonders:** Speichern und Laden mitten im Notfall, mit mehreren Teams, in der Expedition und in einer offenen Frage. Gruppen, die sich teilen, verlieren, zusammengehen oder aussterben. Der Letzte im Team stirbt, der Leiter stirbt, der Spieler stirbt. 100 gewürfelte Expeditionen ganz durch. Tourende mit Verletzten, Vermissten und Toten. Kein Lauf hängt, bricht ab oder läuft unendlich. Wieder an mindestens 30 Stellen etwas verdrehen und nachsehen, ob eine Prüfung rot wird. Bericht: `spiel/BERICHT_RED2_C.md`.
+
+**RED-K, dazu besonders:** die 41 offenen Regeln der ersten Runde und alle Zeilen „Kommt noch“ mit S4 oder S5. Alle Regeln, die seit v446 dazukamen oder geändert wurden (P337 bis P343). Ob die Entscheidungen aus den Abnahmen wirklich eingebaut sind. Texte: passt der Satz zur Lage, zum Ort und zur Zahl der Leute, an je 50 ganzen Touren je Karte. Liste in `spiel/RED_K_LISTE.md` weiterführen, Bericht: `spiel/BERICHT_RED2_K.md`.
