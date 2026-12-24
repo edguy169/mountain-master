@@ -158,7 +158,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher zum Lager 1",
+     "name": "Moräne und Gletscher zum Lager 1 (1953 rund 5490 m)",
      "von_z": 4637,
      "bis_z": 5485,
      "baustein": "Flacher Gletscher",
@@ -171,70 +171,101 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://suzutravels.com/mountains-of-india/nun-kun/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
     },
     {
-     "name": "Schneewand der Westflanke auf den Grat",
+     "name": "Schneehänge der Westflanke zum Westgrat (1953 Lager 2 rund 5850 m)",
      "von_z": 5485,
      "bis_z": 6075,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://suzutravels.com/mountains-of-india/nun-kun/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
     },
     {
-     "name": "Westgrat mit Felsstufen",
+     "name": "Großer Turm aus Fels und Schnee, der den Westgrat versperrt",
      "von_z": 6075,
-     "bis_z": 6500,
-     "baustein": "Firngrat",
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/"
-    },
-    {
-     "name": "Eiswand und Gipfelflanke",
-     "von_z": 6500,
-     "bis_z": 7135,
-     "baustein": "Eiswand",
-     "fels": 1,
-     "eis": 4,
      "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Nun_Kun"
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
+    },
+    {
+     "name": "Gratstück zum Lager 3 (1953 rund 6400 m)",
+     "von_z": 6400,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
+    },
+    {
+     "name": "Schräg hinauf über eine rund 500 m breite lawinengefährliche Flanke zum Schlussgrat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
+    },
+    {
+     "name": "Schlussgrat am Seil bis zum Gipfel",
+     "von_z": 6900,
+     "bis_z": 7135,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/",
     "https://en.wikipedia.org/wiki/Nun_Kun",
     "https://suzutravels.com/mountains-of-india/nun-kun/",
     "https://publications.americanalpineclub.org/articles/12195402900"
    ],
-   "offen": "Jahr, Datum, Namen und Lagerhöhen belegt (1953 rund 4730, 5490, 5850 und 6400 m, hier die Höhen von 2017). Grade und Lage geschätzt.",
+   "offen": "Ablauf nach Bernard Pierre (AAJ 1954). Die Wegpunkte folgen den heutigen Lagerplätzen, Grade nennt die Quelle nicht.",
    "gesucht": [
+    "Nun 1953 Vittoz Claude Kogan arête ouest récit camps mur de glace sommet 7135",
     "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge"
    ]
   },
   {
@@ -391,14 +422,12 @@
     "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/",
     "https://en.wikipedia.org/wiki/Nun_Kun",
     "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face",
-    "https://suzutravels.com/mountains-of-india/nun-kun/"
+    "https://suzutravels.com/mountains-of-india/nun-kun/",
+    "https://risk.ru/blog/5551"
    ],
-   "offen": "Jahr und Datum belegt, Wikipedia nennt die Linie Nordwestwand, AAJ und Himalayan Journal Nordwestgrat. Grade und Lage geschätzt.",
+   "offen": "Ein kurzer Bericht nennt Lager 2 auf 6170 m, einen Eisbruch und das Fixieren am Grat. Abschnitte mit Längen und Graden nennt keine gelesene Quelle, der Verlauf bleibt grob und geschätzt.",
    "gesucht": [
-    "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 1976 severozápadní hřeben československá expedice Kun výstup tábory popis cesty Čejka"
    ]
   },
   {
@@ -413,7 +442,7 @@
    "frei_bis_1962": null,
    "grad_original": "kein Grad genannt, zwei Tage mit einem Lager",
    "grad_uiaa": "Eis bis 55 Grad",
-   "wert_fels": 4,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
@@ -470,7 +499,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zum Kangriz-Gletscher",
+     "name": "Zustieg zum westlichen Kangriz-Gletscher",
      "von_z": 4637,
      "bis_z": 5485,
      "baustein": "Flacher Gletscher",
@@ -486,80 +515,93 @@
      "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
     },
     {
-     "name": "Gletscher bis unter den Grat",
+     "name": "Gletscher zum Hochlager (rund 6250 m, 20500 Fuß)",
      "von_z": 5485,
-     "bis_z": 5700,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 6200,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 25,
+     "steil_grad": 35,
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
-    },
-    {
-     "name": "Ein Stück auf dem tschechischen Grat",
-     "von_z": 5700,
-     "bis_z": 6200,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
     },
     {
-     "name": "Querung in die Westwand und Aufstieg unter den Gipfelfelsen",
+     "name": "Ein paar hundert Fuß auf der tschechischen Route am Nordwestgrat mit alten Fixseilen",
      "von_z": 6200,
-     "bis_z": 6800,
+     "bis_z": 6350,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
+    },
+    {
+     "name": "Vom Grat weg in die Westwand",
+     "von_z": 6350,
+     "bis_z": 6650,
      "baustein": "Eiswand",
-     "fels": 1,
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
+    },
+    {
+     "name": "Lange Querung auf 55 Grad steilem Eis um 6700 m, die bremsende Stelle",
+     "von_z": 6650,
+     "bis_z": 6800,
+     "baustein": "Quergang",
+     "fels": 0,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
     },
     {
-     "name": "Ausstieg zum Gipfel",
+     "name": "Obere Westwand zum Gipfel, erreicht am späten Nachmittag im Schneesturm",
      "von_z": 6800,
      "bis_z": 7135,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
+     "baustein": "Eiswand",
+     "fels": 2,
      "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/12197860902/Asia-India-Kashmir-and-Jammu-Nun-Northwest-Ridge-and-West-Face"
    ],
-   "offen": "Belegt durch den Bericht von Rowell. Das Himalayan Journal nennt für 1977 eine Erstbegehung des Nordgrats durch dieselbe Gruppe, vermutlich diese Linie. Höhen und Grade geschätzt.",
+   "offen": "Zwei Tage mit nur einem Lager. Höhen aus Fußangaben umgerechnet, Grade nennt die Quelle nicht.",
    "gesucht": [
-    "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 1977 Mountain Travel Galen Rowell west face northwest ridge ascent camps account"
    ]
   },
   {
@@ -574,7 +616,7 @@
    "frei_bis_1962": null,
    "grad_original": "kein Grad genannt, mit Fixseil am Bergschrund",
    "grad_uiaa": "Fels III, Eis bis 55 Grad geschätzt",
-   "wert_fels": 5,
+   "wert_fels": 3,
    "wert_eis": 4,
    "mixed": null,
    "linie_art": "grat",
@@ -615,6 +657,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Querung durch die Südflanke zurück auf den Ostgrat (6350 m)",
+     "lat": 33.98123,
+     "lon": 76.03047,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Nun",
      "lat": 33.98222,
      "lon": 76.02444,
@@ -624,7 +673,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher zum vorgeschobenen Lager",
+     "name": "Moräne und Gletscher zum vorgeschobenen Lager (5600 m) über dem Hasenfelsen",
      "von_z": 5000,
      "bis_z": 5600,
      "baustein": "Flacher Gletscher",
@@ -640,50 +689,66 @@
      "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
     },
     {
-     "name": "Südostgrat des Fariabad bis unter die White Needle",
+     "name": "Südostgrat des Fariabad zum Lager 1 (6000 m), dann bis zur Gratschulter vor der White Needle",
      "von_z": 5600,
-     "bis_z": 6000,
+     "bis_z": 6100,
      "baustein": "Firngrat",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
-    },
-    {
-     "name": "Grat und Querung in den Sattel unter dem Ostgrat",
-     "von_z": 6000,
-     "bis_z": 6200,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
     },
     {
-     "name": "Ostgrat mit Felspfeilern und Wechten",
-     "von_z": 6200,
-     "bis_z": 6700,
+     "name": "Über die White Needle in den Sattel (Lager 2)",
+     "von_z": 6100,
+     "bis_z": 6200,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
+     "fels": 3,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 3,
-     "haken": 2,
-     "fest": "brüchig",
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
+    },
+    {
+     "name": "Vom Sattel absteigen und schräg ansteigend durch die Südflanke queren, um Felstürme und Wechtengrate zu umgehen",
+     "von_z": 6200,
+     "bis_z": 6350,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
+    },
+    {
+     "name": "Zurück auf den Ostgrat, Biwak in einer Randkluft",
+     "von_z": 6350,
+     "bis_z": 6700,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
     },
@@ -692,30 +757,27 @@
      "von_z": 6700,
      "bis_z": 7135,
      "baustein": "Firnhang",
-     "fels": 1,
+     "fels": 0,
      "eis": 4,
      "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/",
     "https://americanalpineclub.org/publications/aaj/asia-india-kashmir-and-ladakh-nun-east-ridge/",
     "https://www.himalayanclub.org/hj/38/18/the-lure-of-nun/"
    ],
-   "offen": "Jahr aus dem Himalayan Journal, Datum und Namen aus dem AAJ. 1981 britische Wiederholung mit zweiter Begehung (Lager 5000, 5600 und 6000 m belegt). Höhere Lagen und Grade geschätzt.",
+   "offen": "Japaner drei Biwaks ab Lager 3, Linie nach den Wiederholern von 1981 (Himalayan Journal). Vom Sattel geht es kurz runter. Grade nennt keine Quelle.",
    "gesucht": [
-    "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "ヌン峰 東稜 1978 明治学院大学 登頂 ルート キャンプ ホワイトニードル"
    ]
   },
   {
@@ -873,12 +935,9 @@
     "https://publications.americanalpineclub.org/articles/12198134800/Thomas-A-Mutch-1931-1980",
     "https://www.himalayanclub.org/hj/38/26/expeditions-1980-1981/"
    ],
-   "offen": "Belegt sind Jahr, Nation und Nordwand (Himalayan Journal). Mutch stürzte beim Abstieg nach einem Biwak über der Nordwestwand und gilt als verschollen. Linie und Höhen geschätzt.",
+   "offen": "Die Quellen nennen nur den Gipfelgang und das Biwak über 6400 m beim Abstieg. Keine nennt den Verlauf der Nordwand, der Eintrag bleibt grob.",
    "gesucht": [
-    "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 1980 north face American expedition Mutch Nun Kun plateau route account"
    ]
   },
   {
@@ -989,12 +1048,9 @@
     "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/",
     "https://en.wikipedia.org/wiki/Nun_Kun"
    ],
-   "offen": "Nur Jahr, Nation und Wand sind belegt. Die Wand ist rund 1800 m hoch und 55 Grad steil (AAJ). Linie und Grade geschätzt.",
+   "offen": "Keine gelesene Quelle nennt den Verlauf der österreichischen Westwandroute, der Eintrag bleibt grob und geschätzt.",
    "gesucht": [
-    "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 1980 österreichische Expedition Westwand Nun 7135 Erstbegehung Lager"
    ]
   },
   {
@@ -1143,12 +1199,9 @@
    "quellen": [
     "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/"
    ],
-   "offen": "Nur Jahr, Nation, Grat und Stil sind belegt (Himalayan Journal). Alles andere geschätzt.",
+   "offen": "Keine gelesene Quelle nennt den Verlauf am Nordostgrat, der Eintrag bleibt grob und geschätzt.",
    "gesucht": [
-    "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 1982 deutsche Expedition Nordostgrat Alpinstil Nun Kun Erstbegehung"
    ]
   },
   {
@@ -1306,12 +1359,11 @@
     "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/",
     "https://en.wikipedia.org/wiki/Nun_Kun"
    ],
-   "offen": "Der alte Bestand nennt 1965, dafür gibt es keinen Beleg. Belegt ist die Begehung 2017 rechts des Nordgrats mit Ausstieg auf 7050 m.",
+   "offen": "Die Quelle nennt Nordwestwand rechts vom Nordgrat, tiefen Schnee, oberen Nordwestgrat, zwei Längen durch ein Felsband zum Gipfelgrat bei 7050 m und beim Abstieg eine 55-Grad-Stufe. Höhen dazwischen nennt sie nicht.",
    "gesucht": [
+    "Nun 2017 Duperier Langenstein face nord-ouest ski récit camps arête 7135",
     "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge"
    ]
   },
   {
@@ -1369,7 +1421,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher zum Lager 1",
+     "name": "Moräne und Gletscher zum Lager 1 (1953 rund 5490 m)",
      "von_z": 4637,
      "bis_z": 5485,
      "baustein": "Flacher Gletscher",
@@ -1382,55 +1434,87 @@
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://suzutravels.com/mountains-of-india/nun-kun/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
     },
     {
-     "name": "Schneewand der Westflanke auf den Grat",
+     "name": "Schneehänge der Westflanke zum Westgrat (1953 Lager 2 rund 5850 m)",
      "von_z": 5485,
      "bis_z": 6075,
      "baustein": "Firnhang",
      "fels": 1,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": false,
      "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://suzutravels.com/mountains-of-india/nun-kun/"
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
     },
     {
-     "name": "Westgrat mit Felsstufen",
+     "name": "Großer Turm aus Fels und Schnee, der den Westgrat versperrt",
      "von_z": 6075,
-     "bis_z": 6500,
-     "baustein": "Firngrat",
+     "bis_z": 6400,
+     "baustein": "Fels mit Schnee und Eis",
      "fels": 3,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 2,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
-     "alle_tage": null,
-     "quelle": "https://www.himalayanclub.org/hj/73/9/nun-mountain-king-of-the-suru-valley/"
-    },
-    {
-     "name": "Eiswand und Gipfelflanke",
-     "von_z": 6500,
-     "bis_z": 7135,
-     "baustein": "Eiswand",
-     "fels": 1,
-     "eis": 4,
      "steil_grad": 50,
-     "griffe": 0,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": null,
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Nun_Kun"
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
+    },
+    {
+     "name": "Gratstück zum Lager 3 (1953 rund 6400 m)",
+     "von_z": 6400,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
+    },
+    {
+     "name": "Schräg hinauf über eine rund 500 m breite lawinengefährliche Flanke zum Schlussgrat",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
+    },
+    {
+     "name": "Schlussgrat am Seil bis zum Gipfel",
+     "von_z": 6900,
+     "bis_z": 7135,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195402900"
     }
    ],
    "stufe": "B",
@@ -1442,10 +1526,9 @@
    ],
    "offen": "Heute üblicher Weg aller Expeditionen.",
    "gesucht": [
+    "Nun 1953 Vittoz Claude Kogan arête ouest récit camps mur de glace sommet 7135",
     "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge"
    ],
    "gleich_wie": "ROUTE_NUN_WEST_RIDGE_FIRST_ASCENT_ROUTE"
   },
@@ -1577,10 +1660,9 @@
    ],
    "offen": "Abseillänge geschätzt.",
    "gesucht": [
+    "Nun 1953 Vittoz Claude Kogan arête ouest récit camps mur de glace sommet 7135",
     "Nun 7135 m all routes history first ascent 1953 west ridge, new routes northwest face, north ridge, south face Kashmir",
-    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge",
-    "Nun peak 1980 north face American expedition; 1980 Austrian west face; 1977 Rowell north ridge; 1978 Japanese east ridge",
-    "American Alpine Journal 1981 Nun north face 1980 Mutch; Austrian west face 1980 Nun; German northeast ridge 1982 Nun"
+    "Nun 7135m new route AAJ OR Himalayan Journal northwest face 1976 Czech, east ridge 1981 British, north face, south ridge"
    ]
   }
  ]
