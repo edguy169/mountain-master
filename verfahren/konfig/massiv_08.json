@@ -121,8 +121,18 @@
  ],
  "waende": [],
  "markant": [],
- "leichteste_frei": {},
- "leichteste_frei_grund": {},
+ "leichteste_frei": {
+  "Tre Cime di Lavaredo, Südostwand": 5,
+  "Tre Cime di Lavaredo, Nordostwand 2": 5,
+  "e11a348": 4,
+  "Tre Cime di Lavaredo, Südwand 25": 5
+ },
+ "leichteste_frei_grund": {
+  "Tre Cime di Lavaredo, Südostwand": "Die Routen „Normalweg durch die Südwand der Cima Grande“, „Gelbe Kante (Spigolo Giallo) an der Cima Piccola“, „Guides Route an der Cima Piccola“, „Cassin-Route an der Cima Piccolissima“ führen durch Teile dieser Wand. Der leichteste Weg liegt ganz auf ihren Feldern und auf flachen Absätzen, die so bleiben müssen, seine schwerste Stelle ist 5. (aus den echten Routen, stueck.py wandwerte)",
+  "Tre Cime di Lavaredo, Nordostwand 2": "Die Route „Via degli Italiani an der Cima Ovest“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e11a348": "Die Route „Guides Route an der Cima Piccola“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "Tre Cime di Lavaredo, Südwand 25": "Die Route „Au Milieu de Nulle Part“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 5. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
  "dolomit": true,
  "zonen": [
   {
@@ -287,5 +297,11 @@
    ],
    "grund": "gelbe überhängende Wand der Diretta Sud-Ovest (Recherche)"
   }
- ]
+ ],
+ "leichteste_frei_netz": {
+  "e11a004": 5,
+  "e11a042": 5,
+  "e11a348": 4,
+  "e11a433": 5
+ }
 }
