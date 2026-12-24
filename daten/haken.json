@@ -13,6 +13,8 @@
   "_": "ANNAHME: Alle Zahlen hier sind geschätzt und an der Eiger-Nordwand (16 Begehungen bis Ende 1959, 51 bis Ende 1964) und an The Nose (2 bis Ende 1962, 3 bis Ende 1963) verglichen. Seilschaften im Jahr = je_gruppe mal Hobbygruppen der Region 1963 mal Bekanntheit mal Schwere mal Jahr",
   "koennen": 6,
   "_koennen": "ANNAHME: Eine übliche Seilschaft klettert mit Haken, wo es mit diesem Können frei nur zu 50 % oder seltener klappt (P126), also ab Fels 7",
+  "sichert_unter_summe": 3,
+  "_sichert_unter_summe": "ANNAHME: Wer drei Punkte besser ist als die Stelle, macht keinen Fehler mehr (P71) und sichert nicht. Eine übliche Seilschaft sichert also ab Fels 4. Wie viele Haken sie dabei braucht, steht in bewegung.json (P124)",
   "je_gruppe": 0.5,
   "gruppen_mindestens": 0.5,
   "_gruppen": "Die Hobbygruppen kommen aus wie_viel_los.json, zusammengezählt je Region",

@@ -23,7 +23,7 @@ public static class TempoTests
         foreach (int n in new[] { 2, 20, 100 })
         {
             double beste = double.PositiveInfinity;
-            for (int mal = 0; mal < 3; mal++) { var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 100 + mal); Tag(u, 6); var uhr = Stopwatch.StartNew(); Tag(u, n); beste = Math.Min(beste, uhr.Elapsed.TotalMilliseconds); }
+            for (int mal = 0; mal < 2; mal++) { var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966, 100 + mal); Tag(u, 6); var uhr = Stopwatch.StartNew(); Tag(u, n); beste = Math.Min(beste, uhr.Elapsed.TotalMilliseconds); }
             zeit[n] = beste;
         }
         Console.WriteLine("       ein Tag am Eiger: " + string.Join(", ", zeit.Select(z => $"{z.Key} Leute {z.Value:0.0} ms ({z.Value / z.Key:0.00} je Kopf)")));

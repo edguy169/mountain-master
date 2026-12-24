@@ -111,7 +111,7 @@ public sealed partial class Unterwegs
         int vorn = wie.Vorn ?? Enumerable.Range(0, leute.Count).OrderByDescending(i => stand[i].Summe).ThenBy(i => i).First();
         if (wie.FixseilLegen && stand[vorn].Summe < _r.Fixseil.LegenAb) return Versuchsplan.Nein(Hindernis.NichtGutGenug);
         var z = Sicherung.Legt(leute, leute[vorn], stand[vorn], tag, uhr, wie.Gangart, wie.Gefuehlt, wie.MitHaken, wie.NeuBohren);
-        bool quer = Rechnung.Quergang(stand[vorn].Feld); double stunden = 0, haken = 0, bohr = 0;
+        bool quer = Rechnung.Quergang(stand[vorn].Feld); double stunden = 0, haken = 0, bohr = 0, sicherung = 0;
         double partner = leute.Where((_, i) => i != vorn).Max(l => l.Koennen(Faehigkeit.Kraft));
         for (int i = 0; i < leute.Count; i++)
         {
@@ -139,7 +139,8 @@ public sealed partial class Unterwegs
             {
                 if (_g.Fels[g.Feld] < 3) continue;
                 double selbst = (1 - Rechnung.Steckt(g.Feld, eigene, wie.NeuBohren).Anteil) * g.LaengeM;
-                if (Rechnung.Risse(g.Feld) == 4) bohr += selbst / _r.Haken.MeterJeTeil; else haken += (fs?.Werte.HakenVerlust ?? 0) * selbst / 100;
+                if (Rechnung.Risse(g.Feld) == 4) bohr += selbst / _r.Haken.MeterJeTeil;
+                else { double n = (fs?.Werte.HakenVerlust ?? 0) * selbst / 100; haken += n; if (Rechnung.Stecken?.NurSicherung(st.Linie, g.Feld, true) == true) sicherung += n; }
             }
         }
         else
@@ -147,6 +148,14 @@ public sealed partial class Unterwegs
             // Das übliche Sichern steckt schon in der Zeit. Schneller als gleichzeitig am Seil geht es nie (Annahme)
             double schnellstens = Rechnung.KletterStunden(leute[vorn], st, stand[vorn], Seilart.Gleichzeitig, tag, uhr, wie.Abwaerts, wie.Gangart, spur, last[vorn]);
             stunden = Math.Max(schnellstens, stunden + z.StundenDazu * st.LaengeM / _r.Sichern.SeillaengeM);
+            // Auch von den Haken zum Sichern bleibt ein Teil stecken, aber nur, wo er selbst welche schlagen muss
+            if (Rechnung.Stecken is { } stecken && Ausstattung.Beste(leute, Teil.Felssicherung) is { } fs)
+                foreach (var g in st.Glieder)
+                {
+                    if (_g.Fels[g.Feld] < 3 || Rechnung.Risse(g.Feld) == 4) continue;
+                    double n = fs.Werte.HakenVerlust * stecken.AbstandM / 100 * stecken.SchlaegtJeM(g.Feld, true) * g.LaengeM;
+                    haken += n; if (stecken.NurSicherung(st.Linie, g.Feld, false)) sicherung += n;
+                }
         }
         if (wie.FixseilLegen)
         {
@@ -157,7 +166,7 @@ public sealed partial class Unterwegs
         else if (leute.Count > 2) stunden *= _r.ZuDrittMal;
         if (nach) { var n = Ausstattung.Beste(leute, Teil.Nachzug)!; stunden *= n.Angeschlagen ? _r.NachzugAltZeit : n.Werte.Zeit; }
         if (wie.Ziehen && !quer) stunden += _r.ZiehenStunden * (leute.Count - 1);
-        return new Versuchsplan(Hindernis.Keins, stunden + um, plaene, haken + bohr, bohr);
+        return new Versuchsplan(Hindernis.Keins, stunden + um, plaene, haken + bohr, bohr, sicherung);
     }
 
     private Versuchsplan AmFixseil(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double[] last)
@@ -222,7 +231,7 @@ public sealed partial class Unterwegs
                 sturz[i] = sturz[i].Und(k.Ausgang.Mal(stuerze));
                 if (k.Mit) for (int j = 0; j < sturz.Length; j++) if (j != i) sturz[j] = sturz[j].Und(Sturzausgang.NurAbsturz.Mal(stuerze * k.Ausgang.Absturz));
             }
-            stunden = plan.Stunden + fehl * _r.FehlversuchStunden;
+            stunden = plan.Stunden * (wie.MitHaken && lauf is not null ? 1 - lauf.Fortschritt : 1) + fehl * _r.FehlversuchStunden;
         }
         var droht = new Bedrohung[leute.Count];
         var ge = Drohen(leute, st, wie, tag, uhr, stunden, karte);

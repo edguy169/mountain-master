@@ -181,6 +181,10 @@ public sealed partial class Unterwegs
         lauf.Verfehlt ??= VerfehltChance(leute, _v.Um(st.FeldVon, tag, uhr), wie.Gangart) is var v and > 0 && wurf.Random() < v;
         var plan = Plane(leute, st, wie, tag, uhr, lauf);
         if (!plan.Geht) return Nein(plan.Hindernis);
+        // Mit Haken kann man mittendrin schlafen: Reicht die Zeit nicht für den Rest, endet das Stück im Seil. Gewürfelt wird erst, wenn sie die Stelle zu Ende klettern
+        double rest = wie.MitHaken ? 1 - lauf.Fortschritt : 1;
+        if (wie.MitHaken && wie.HoechstensStunden is double zeit && zeit < plan.Stunden * rest - 1e-9) return Teilweise(leute, st, wie, tag, uhr, wurf, lauf, plan, Math.Max(0, zeit) / plan.Stunden);
+        var ganz = st; if (rest < 1) st = Ausschnitt(st, lauf.Fortschritt, 1);
         lauf.Versuche++;
         if (!wie.AmFixseil) foreach (var l in leute) l.Zuletzt = leute.Count < 2 ? Seilart.OhneSeil : wie.MitHaken || wie.FixseilLegen ? Seilart.Gesichert : wie.Seil;
         // Erst der Vorsteiger, dann die anderen. Beim Abklettern geht der Schwächere zuerst
@@ -197,7 +201,7 @@ public sealed partial class Unterwegs
             else continue;
             if (!einzeln) break;
         }
-        double t = scheitert.Count == 0 ? plan.Stunden : einzeln && scheitert.Count < reihe.Length ? Math.Max(plan.Stunden, _r.FehlversuchStunden) : _r.FehlversuchStunden;
+        double t = scheitert.Count == 0 ? plan.Stunden * rest : einzeln && scheitert.Count < reihe.Length ? Math.Max(plan.Stunden * rest, _r.FehlversuchStunden) : _r.FehlversuchStunden;
         Gefahren.Kletternde.Klettert(leute, st.Glieder.Where(g => _g.Fels[g.Feld] > 0 && Rechnung.Festigkeit(g.Feld, tag) >= 2).Select(g => g.Feld).ToArray(), tag, uhr, t);
         var a = new Lauf(leute, tag, uhr, wurf);
         if (scheitert.Count == 0) Durchlauf(a, st, wie, t, wie.AmFixseil ? -1 : Math.Max(0, Array.FindIndex(plan.Leute.ToArray(), k => k.Vorn)), null); else Durchlauf(a, An(st, plan.Leute[scheitert[0].I].Punkte.Feld), wie, t, -1, null);
@@ -218,8 +222,38 @@ public sealed partial class Unterwegs
         var aus = scheitert.Count == 0 ? Ausgang.Geschafft : stuerzt ? Ausgang.Sturz : Ausgang.Fehlversuch;
         var erg = Fertig(a, st, wie, t, aus, plan, scheitert.Select(x => x.I).ToHashSet(), null, 0);
         if (aus != Ausgang.Geschafft) return erg with { Wer = leute[wer!.Value] };
-        if (wie.MitHaken) Rechnung.Stecken?.Setzt(st, plan.HakenVerbraucht - plan.Bohrhaken, plan.Bohrhaken);
-        return erg with { Haken = plan.HakenVerbraucht, FixseilStuecke = wie.FixseilLegen ? Fixseile.Lege(st, tag) : 0 };
+        Hinterlasse(ganz, wie, plan, rest);
+        return erg with { Haken = plan.HakenVerbraucht * rest, FixseilStuecke = wie.FixseilLegen ? Fixseile.Lege(ganz, tag) : 0 };
+    }
+
+    private void Hinterlasse(Stelle st, Vorgehen wie, Versuchsplan plan, double teil)
+    {
+        if (wie.MitHaken || plan.HakenVerbraucht > 0) Rechnung.Stecken?.Setzt(st, (plan.HakenVerbraucht - plan.Bohrhaken - plan.NurSicherung) * teil, plan.Bohrhaken * teil, plan.NurSicherung * teil, wie.MitHaken);
+    }
+
+    /// <summary>Sie klettern, bis die Zeit um ist, und hängen dann im Seil. Unterwegs kann alles passieren, was dort droht.</summary>
+    private Ergebnis Teilweise(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, Zufall wurf, Stellenlauf lauf, Versuchsplan plan, double teil)
+    {
+        double von = lauf.Fortschritt; var stueck = Ausschnitt(st, von, von + teil);
+        foreach (var l in leute) l.Zuletzt = Seilart.Gesichert;
+        double t = plan.Stunden * teil; var a = new Lauf(leute, tag, uhr, wurf);
+        Gefahren.Kletternde.Klettert(leute, stueck.Glieder.Where(g => _g.Fels[g.Feld] > 0 && Rechnung.Festigkeit(g.Feld, tag) >= 2).Select(g => g.Feld).ToArray(), tag, uhr, t);
+        Durchlauf(a, stueck, wie, t, Math.Max(0, Array.FindIndex(plan.Leute.ToArray(), k => k.Vorn)), null);
+        if (a.Halt is null) { lauf.Fortschritt = von + teil; Hinterlasse(st, wie, plan, teil); }
+        return Fertig(a, stueck, wie, t, Ausgang.Teilweise, plan, null, null, 0) with { Haken = a.Halt is null ? plan.HakenVerbraucht * teil : 0 };
+    }
+
+    /// <summary>Ein Teil einer Stelle, von und bis als Anteil ihrer Länge. Wert, Linie und Nummer bleiben, gewürfelt wird weiter für die ganze Stelle.</summary>
+    public static Stelle Ausschnitt(Stelle st, double von, double bis)
+    {
+        var l = new List<Glied>(); double ab = 0, a = von * st.LaengeM, e = bis * st.LaengeM;
+        foreach (var g in st.Glieder)
+        {
+            double m = Math.Min(e, ab + g.LaengeM) - Math.Max(a, ab); ab += g.LaengeM;
+            if (m > 1e-9) l.Add(new Glied(g.Feld, m, g.LaengeM > 0 ? g.Hoehenmeter * m / g.LaengeM : 0));
+        }
+        if (l.Count == 0) l.Add(st.Glieder[^1] with { LaengeM = 0, Hoehenmeter = 0 });
+        return new Stelle { Nr = st.Nr, Glieder = l.ToArray(), LaengeM = Math.Max(0, e - a), Hoehenmeter = l.Sum(g => g.Hoehenmeter), Wert = st.Wert, Gefahr = st.Gefahr, Ort = bis >= 1 ? st.Ort : -1, Minuten = st.Minuten * (bis - von), Linie = st.Linie, Abseilen = st.Abseilen };
     }
 
     /// <summary>Dieselbe Stelle, aber nur an diesem Feld. Wer scheitert, ist dort und nicht überall.</summary>
@@ -279,7 +313,7 @@ public sealed partial class Unterwegs
     private Ergebnis Fertig(Lauf a, Stelle st, Vorgehen wie, double stunden, Ausgang aus, Versuchsplan? plan, HashSet<int>? gescheitert, Spurstand[]? spur, int vorn, Stueckart? art = null)
     {
         if (a.Halt is double halt) { stunden = halt + a.Dazu; aus = Ausgang.Unfall; }
-        bool da = aus == Ausgang.Geschafft; int von = st.FeldVon, bis = da ? st.FeldBis : a.Halt is null ? von : a.HaltFeld;
+        bool da = aus is Ausgang.Geschafft or Ausgang.Teilweise; int von = st.FeldVon, bis = da ? st.FeldBis : a.Halt is null ? von : a.HaltFeld;
         double hVon = _g.Z[von], hBis = da ? hVon + st.Hoehenmeter : a.Halt is null ? hVon : _g.Z[bis], weg = da ? st.LaengeM : 0;
         if (a.Halt is double x && plan is null && st.LaengeM > 0) foreach (var g in st.Glieder) { if (g.Feld == a.HaltFeld) break; weg += g.LaengeM; }
 

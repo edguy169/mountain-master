@@ -27,6 +27,10 @@ public sealed record Vorgehen
     public int? Vorn { get; init; }
     /// <summary>Alte Bohrhaken durch neue ersetzen, dafür braucht man Bohrzeug. Sonst hängt man die alten ein.</summary>
     public bool NeuBohren { get; init; }
+    /// <summary>
+    /// So viele Stunden haben sie an dieser Stelle noch, bevor sie schlafen müssen. Klettern sie mit Haken und werden nicht fertig, hängen sie im Seil und machen später dort weiter (<see cref="Ausgang.Teilweise"/>).
+    /// </summary>
+    public double? HoechstensStunden { get; init; }
     /// <summary>So schwer kommt dem Vorsteiger die Stelle vor, als Summe. Wer sich irrt, sichert zu wenig (P124). Ohne Angabe schätzt er richtig.</summary>
     public double? Gefuehlt { get; init; }
 }
@@ -46,7 +50,8 @@ public sealed record Kletterplan(Geher Wer, bool Vorn, bool Wuerfelt, Punktstand
 /// <summary>Ein Versuch an einer Stelle, fertig durchgerechnet und noch nicht gewürfelt. Fragen und Würfeln gehen vom selben Plan aus, deshalb passen Chance und Ergebnis immer zusammen.</summary>
 /// <param name="Stunden">So lange dauert es, wenn es klappt.</param>
 /// <param name="HakenVerbraucht">So viele Haken bleiben stecken, die Bohrhaken mitgezählt.</param>
-public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht, double Bohrhaken = 0)
+/// <param name="NurSicherung">Davon die auf Strecken, die man frei klettert.</param>
+public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht, double Bohrhaken = 0, double NurSicherung = 0)
 {
     public bool Geht => Hindernis == Hindernis.Keins;
     internal static Versuchsplan Nein(Hindernis h) => new(h, 0, Array.Empty<Kletterplan>(), 0);
@@ -59,13 +64,15 @@ public sealed class Stellenlauf
     internal HashSet<Geher> Oben { get; } = new();
     public bool IstOben(Geher g) => Oben.Contains(g);
     /// <summary>Haben sie die leichteste Linie verfehlt? Dann ist die Stelle einen Punkt schwerer. null heißt, noch nicht gewürfelt.</summary>
-    public bool? Verfehlt { get; internal set; }
+    public bool? Verfehlt { get; set; }
     public int Versuche { get; internal set; }
+    /// <summary>So viel der Stelle ist schon geschafft, 0 bis 1. Nur mit Haken bleibt der Fortschritt über Nacht, denn dort können sie im Seil hängen.</summary>
+    public double Fortschritt { get; internal set; }
     /// <summary>So viele Höhenmeter liegt die Stelle über dem letzten Platz, an dem man stehen bleibt. Zählt nur ohne Seil.</summary>
     public double UeberBoden { get; init; } = 1000;
     internal static Stellenlauf Mit(Stellenlauf? l, bool verfehlt)
     {
-        var n = new Stellenlauf { UeberBoden = l?.UeberBoden ?? 1000, Verfehlt = verfehlt, Versuche = l?.Versuche ?? 0 };
+        var n = new Stellenlauf { UeberBoden = l?.UeberBoden ?? 1000, Verfehlt = verfehlt, Versuche = l?.Versuche ?? 0, Fortschritt = l?.Fortschritt ?? 0 };
         if (l is not null) n.Oben.UnionWith(l.Oben);
         return n;
     }
@@ -81,6 +88,8 @@ public enum Ausgang : byte
     /// <summary>Eine Gefahr hat sie aufgehalten: jemand ist schwer verletzt, tot, verschüttet oder in einer Spalte.</summary>
     Unfall,
     NichtMoeglich,
+    /// <summary>Die Zeit reichte nicht für die ganze Stelle. Sie hängen mittendrin im Seil, der Fortschritt bleibt.</summary>
+    Teilweise,
 }
 
 /// <summary>Was bei einer Stelle herauskam. Zu jedem, der dabei war, gibt es ein Stück.</summary>

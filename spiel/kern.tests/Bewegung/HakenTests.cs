@@ -115,6 +115,42 @@ public static class HakenTests
     }
 
     [Pruefung("gegend")]
+    public static void Haken_zum_Sichern_in_der_Nordwand()
+    {
+        var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var s = u.Rechnung.Stecken!; var g = u.Rechnung.G; var r = g.Route(Nordwand)!; var weg = Weg.Auf(g, r, Regeln); var ab = g.Route("MM_NEU_EIGER_ABSTIEG")!;
+        foreach (int jahr in new[] { 1938, 1950, 1960, 1966 }) { var p = s.Plaetze(r, jahr); var z = Zaehle(s, p, jahr); Console.WriteLine($"       Nordwand {jahr}: {s.SeilschaftenBis(r, jahr - 1):0} Seilschaften vorher, {z.Alle} Plätze (davon {p.Count(x => x.Stand)} an Ständen, {p.Count(x => x.Sicherung)} nur zum Sichern), {z.Gut} gut, {z.Alt} angeschlagen, {z.Leer} leer"); }
+        var jetzt = s.Plaetze(r, 1966); Ist.Wahr(jetzt.Count(x => x.Jahr > 0) > jetzt.Count / 2, "1966 stecken in der Nordwand Haken"); Ist.Wahr(jetzt.All(x => x.Sicherung), "alle nur zum Sichern, denn sie wird frei geklettert"); Ist.Wahr(jetzt.Where(x => x.Stand).All(x => x.Jahr > 0), "zuerst an den Ständen");
+        double meter = Weg.Glieder(g, r).Where(x => s.SicherungJeM(x.Feld) > 0).Sum(x => x.LaengeM); Ist.Wahr(jetzt.Count / meter < .25, $"viel weniger Plätze als alle zwei Meter ({jetzt.Count} auf {meter:0} m)"); Ist.Gleich(0, s.Plaetze(ab, 1966).Count, "auf dem leichten Abstieg sichert niemand mit Haken");
+        // Wer dort sichert, hängt ein, was steckt, und lässt nur zurück, wo er selbst schlagen muss
+        var j = u.Welt.Jahr; var zwei = new[] { Mensch(7, j), Mensch(7, j) }; var ohne = OhneHaken(Ort.Eiger, 1966); var st = weg.Stellen.First(x => x.Klettern && x.Glieder.Where(y => g.Fels[y.Feld] >= 3).All(y => s.An(y.Feld) is { Plaetze: > 0 } a && a.Gut == a.Plaetze)); int f = st.Glieder.First(y => g.Fels[y.Feld] >= 3).Feld;
+        var (tag, uhr) = Zeit(u.Rechnung.V, st.FeldVon, w => !w.Dunkel && !w.SchlechteSicht && w.Grad > 0, 1966, 7, 8, new[] { 10.0 }); Nahe(0, u.Plane(zwei, st, new Vorgehen(), tag, uhr).HakenVerbraucht, 1e-9, "wo alles steckt, bleibt keiner zurück"); var an = new Punktstand(1, f, 1, double.NaN);
+        Ist.Wahr(u.Sicherung.Legt(zwei, zwei[0], an, tag, uhr, Gangart.Normal).Teile > ohne.Sicherung.Legt(zwei, zwei[0], an, tag, uhr, Gangart.Normal).Teile, "mit den steckenden sichert er dichter");
+        Ist.Wahr(s.Brauchbar(f, true).Anteil < .5, "zum Hochziehen reichen sie nicht"); Nahe(5 * 2 / 100.0, Ausstattung.Beste(zwei, Teil.Felssicherung)!.Werte.HakenVerlust * s.AbstandM / 100, 1e-9, "zehn von hundert geschlagenen");
+        // Eine eigene Linie, frei geklettert: vorher leer, danach stecken ein paar, auch nach dem Laden
+        int a0 = Feld(g, x => g.Fels[x] == 5 && g.Eis[x] == 0 && u.Rechnung.Risse(x) == 1 && g.RoutenAmFeld(x).Count == 0); var neu = new Stelle { Nr = 0, Glieder = new[] { new Glied(a0, 100, 80) }, LaengeM = 100, Hoehenmeter = 80, Wert = 5, Gefahr = 0, Ort = -1, Minuten = 0, Linie = "linie|frei" };
+        Nahe(16 * .1, u.Plane(zwei, neu, new Vorgehen(), tag, uhr).HakenVerbraucht, 1e-6, "je 50 m sechs zum Sichern und zwei am Stand, davon bleibt jeder zehnte"); var w = new Zufall("frei");
+        for (int i = 0; i < 6; i++) while (u.Versuche(zwei, neu, new Vorgehen(), tag, uhr, w).Ausgang != Ausgang.Geschafft) ; var x0 = s.An(a0); Ist.Wahr(x0 is { Plaetze: 16, Gut: >= 5 and <= 9 }, $"nach sechs Begehungen {x0.Gut} von {x0.Plaetze}");
+        var n = new Steckend(g, S.Value, Regeln, u.Welt.Ausruestung, u.Rechnung.Risse, 1966); n.Laden((JsonObject)JsonNode.Parse(s.Speichern().ToJsonString())!); Ist.Gleich(x0, n.An(a0), "Spielstand"); Ist.Wahr(n.NurSicherung("linie|frei", a0, false), "und es bleibt eine freie Strecke");
+    }
+
+    [Pruefung("gegend")]
+    public static void Im_Seil_uebernachten()
+    {
+        // Eine lange Stelle mit Haken über drei Tage: zusammen dieselbe Zeit, ein einziger Wurf, der Fortschritt bleibt
+        var u = OhneHaken(Ort.Yosemite, 1963); var g = u.Rechnung.G; var weg = Weg.Auf(g, g.Route(Nose)!, Regeln); var j = u.Welt.Jahr; var zwei = new[] { Mensch(7, j), Mensch(7, j) }; var haken = new Vorgehen { MitHaken = true };
+        var (tag, uhr) = Zeit(u.Rechnung.V, weg.Stellen[^1].FeldVon, w => !w.Dunkel && !w.Schlimm && w.Grad > 5, 1963, 6, 7, new[] { 10.0 }); var st = weg.Stellen.Where(x => u.Plane(zwei, x, haken, tag, uhr).Geht).MaxBy(x => u.Plane(zwei, x, haken, tag, uhr).Stunden)!; var w = new Zufall("seil");
+        foreach (var l in zwei) l.Zuletzt = Seilart.Gesichert; double alles = u.Plane(zwei, st, haken, tag, uhr).Stunden, heute = alles * .4; Ist.Wahr(alles > 8, $"lang genug ({alles:0.0} Stunden)");
+        var lauf = new Stellenlauf { UeberBoden = 500 }; lauf = new Stellenlauf { UeberBoden = 500, Verfehlt = false }; var a = u.Versuche(zwei, st, haken with { HoechstensStunden = heute }, tag, uhr, w, lauf); var b = u.Versuche(zwei, st, haken with { HoechstensStunden = heute }, tag, uhr, w, lauf);
+        Ist.Gleich(Ausgang.Teilweise, a.Ausgang, "am ersten Tag nicht fertig"); Ist.Gleich(Ausgang.Teilweise, b.Ausgang, "am zweiten auch nicht"); Nahe(heute, a.Stunden, 1e-9, "die Zeit ist voll genutzt"); Nahe(.8, lauf.Fortschritt, 1e-6, "vier Fünftel geschafft"); Nahe(st.LaengeM * .4, a.Stuecke[0].LaengeM, .01, "so viel Weg"); Ist.Gleich(0, lauf.Versuche, "noch kein Wurf");
+        Nahe(alles * .2, u.Frage(zwei, st, haken, tag, uhr, lauf, null, 1).Stunden - u.Frage(zwei, st, haken, tag, uhr, lauf, null, 1).Fehlversuche * Regeln.FehlversuchStunden, .01, "morgen fehlt noch ein Fünftel");
+        // Klappt es nicht, stehen sie wieder dort, wo sie geschlafen haben
+        Ergebnis c; int n = 0; do { c = u.Versuche(zwei, st, haken with { HoechstensStunden = heute }, tag, uhr, w, lauf); n++; Nahe(.8, lauf.Fortschritt, 1e-6, "der Fortschritt bleibt auch nach einem Fehlversuch"); } while (c.Ausgang != Ausgang.Geschafft && n < 50 && !zwei.Any(l => l.Tot)); Nahe(alles * .2, c.Stunden, .01, "der Rest"); Ist.Gleich(st.FeldBis, c.Stuecke[0].FeldBis, "oben angekommen");
+        // Die Chance ist dieselbe wie an einem Stück
+        double Quote(bool geteilt) { int ja = 0; for (int i = 0; i < 4000; i++) { foreach (var l in zwei) l.Ausstattung[Teil.Seil]!.Zustand = Geraetezustand.Gut; var k = new Stellenlauf { Verfehlt = false }; if (geteilt) u.Versuche(zwei, st, haken with { HoechstensStunden = heute }, tag, uhr, w, k); if (u.Versuche(zwei, st, haken, tag, uhr, w, k).Ausgang == Ausgang.Geschafft) ja++; } return ja / 4000.0; }
+        double q1 = Quote(false), q2 = Quote(true); Console.WriteLine($"       {st.LaengeM:0} m mit Haken in {alles:0.0} Stunden, beim ersten Versuch an einem Stück {q1:0.000}, mit Nacht im Seil {q2:0.000}"); Nahe(q1, q2, .035, "gleich oft geschafft"); Ist.Wahr(u.Plane(zwei, st, new Vorgehen { HoechstensStunden = .1 }, tag, uhr) is var frei && (!frei.Geht || u.Versuche(zwei, st, new Vorgehen { HoechstensStunden = .1 }, tag, uhr, w).Ausgang != Ausgang.Teilweise), "ohne Haken gibt es das nicht");
+    }
+
+    [Pruefung("gegend")]
     public static void Steine_von_oben()
     {
         var u = BewegungHilfe.Unterwegs(Ort.Eiger, 1966); var g = u.Rechnung.G; var weg = Weg.Auf(g, g.Route(Nordwand)!, Regeln); var tag = new DateOnly(1966, 10, 5); var oben = new[] { Mensch(7, u.Welt.Jahr), Mensch(7, u.Welt.Jahr) }; var unten = new[] { Mensch(7, u.Welt.Jahr), Mensch(7, u.Welt.Jahr) };
