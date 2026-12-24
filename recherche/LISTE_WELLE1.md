@@ -294,7 +294,7 @@ Erzeugt am 20.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 11.1 Alaska Range, Mount Deborah (3 Ziele, 10 Einträge)
 
-- [ ] Mount Deborah (3761 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DEBORAH.json`
+- [x] Mount Deborah (3761 m), 4, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_DEBORAH.json`
 - [ ] Mount Hayes (4216 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_HAYES.json`
 - [ ] Mount Moffit (3969 m), 3, `recherche/massiv_14/OBJ_ALASKA_YUKON_ALASKA_RANGE_MOUNT_MOFFIT.json`
 
