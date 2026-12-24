@@ -89,6 +89,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Beginn des Ködnitzkeeses",
+     "lat": 47.063,
+     "lon": 12.688,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kampl am Fuß des Klettersteigs",
+     "lat": 47.0695,
+     "lon": 12.697,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Erzherzog-Johann-Hütte",
      "lat": 47.0718,
      "lon": 12.6995,
@@ -96,10 +110,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Glocknerleitl",
+     "name": "Fuß des Glocknerleitls",
+     "lat": 47.0728,
+     "lon": 12.6985,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattele über dem Glocknerleitl",
      "lat": 47.0736,
-     "lon": 12.6972,
-     "z": 3660,
+     "lon": 12.6965,
+     "z": 3680,
      "genau": "geschätzt"
     },
     {
@@ -121,47 +142,47 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Ködnitzkees und Felssteig",
+     "name": "Steig Richtung Salmhütte und um die Schere",
      "von_z": 2801,
-     "bis_z": 3454,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
-    },
-    {
-     "name": "Glocknerleitl",
-     "von_z": 3454,
-     "bis_z": 3660,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
     },
     {
-     "name": "Grat auf den Kleinglockner",
-     "von_z": 3660,
-     "bis_z": 3770,
-     "baustein": "Felsgrat",
+     "name": "Ködnitzkees am linken Rand hinauf",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Mürztaler Klettersteig zur Adlersruhe",
+     "von_z": 3250,
+     "bis_z": 3454,
+     "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
@@ -171,51 +192,102 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
     },
     {
-     "name": "Kurz hinab in die Scharte",
+     "name": "Flacher Rücken von der Hütte",
+     "von_z": 3454,
+     "bis_z": 3550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Glocknerleitl bis 40 Grad",
+     "von_z": 3550,
+     "bis_z": 3680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nkbv.nl/files/kenniscentrum/Alpinisme/Grossglockner_deutsch.pdf"
+    },
+    {
+     "name": "Plattiger Grat auf den Kleinglockner",
+     "von_z": 3680,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Kurz und steil in die Scharte",
      "von_z": 3770,
      "bis_z": 3756,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
-    },
-    {
-     "name": "Gipfelfelsen",
-     "von_z": 3756,
-     "bis_z": 3798,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 55,
      "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Rund 30 m zum höchsten Punkt",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/",
+     "laenge_m": 30
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/",
+    "https://nkbv.nl/files/kenniscentrum/Alpinisme/Grossglockner_deutsch.pdf",
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
     "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
    ],
-   "offen": "Vom Kleinglockner geht es runter in die Scharte. Punkte geschätzt",
+   "offen": "Vom Kleinglockner geht es runter in die Scharte. Lage der Punkte geschätzt",
    "gesucht": [
-    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Großglockner Normalweg Stüdlhütte Ködnitzkees Erzherzog-Johann-Hütte Glocknerleitl Kleinglockner Scharte Höhen",
+    "Grossglockner normal route Adlersruhe Glocknerleitl Kleinglockner Glocknerscharte climbing description",
+    "Grossglockner via normale Adlersruhe Kleinglockner forcella descrizione salita"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -244,6 +316,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Beginn des Ködnitzkeeses",
+     "lat": 47.063,
+     "lon": 12.688,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kampl am Fuß des Klettersteigs",
+     "lat": 47.0695,
+     "lon": 12.697,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Erzherzog-Johann-Hütte",
      "lat": 47.0718,
      "lon": 12.6995,
@@ -251,10 +337,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Glocknerleitl",
+     "name": "Fuß des Glocknerleitls",
+     "lat": 47.0728,
+     "lon": 12.6985,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattele über dem Glocknerleitl",
      "lat": 47.0736,
-     "lon": 12.6972,
-     "z": 3660,
+     "lon": 12.6965,
+     "z": 3680,
      "genau": "geschätzt"
     },
     {
@@ -276,47 +369,47 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Ködnitzkees und Felssteig",
+     "name": "Steig Richtung Salmhütte und um die Schere",
      "von_z": 2801,
-     "bis_z": 3454,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
-    },
-    {
-     "name": "Glocknerleitl",
-     "von_z": 3454,
-     "bis_z": 3660,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
     },
     {
-     "name": "Grat auf den Kleinglockner",
-     "von_z": 3660,
-     "bis_z": 3770,
-     "baustein": "Felsgrat",
+     "name": "Ködnitzkees am linken Rand hinauf",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Mürztaler Klettersteig zur Adlersruhe",
+     "von_z": 3250,
+     "bis_z": 3454,
+     "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
@@ -326,54 +419,106 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
     },
     {
-     "name": "Kurz hinab in die Scharte",
+     "name": "Flacher Rücken von der Hütte",
+     "von_z": 3454,
+     "bis_z": 3550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Glocknerleitl bis 40 Grad",
+     "von_z": 3550,
+     "bis_z": 3680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nkbv.nl/files/kenniscentrum/Alpinisme/Grossglockner_deutsch.pdf"
+    },
+    {
+     "name": "Plattiger Grat auf den Kleinglockner",
+     "von_z": 3680,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Kurz und steil in die Scharte",
      "von_z": 3770,
      "bis_z": 3756,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
-    },
-    {
-     "name": "Gipfelfelsen",
-     "von_z": 3756,
-     "bis_z": 3798,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 55,
      "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Rund 30 m zum höchsten Punkt",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/",
+     "laenge_m": 30
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
-    "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+    "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/",
+    "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/",
+    "https://nkbv.nl/files/kenniscentrum/Alpinisme/Grossglockner_deutsch.pdf"
    ],
    "offen": "Gleiche Linie wie der Normalweg. Punkte geschätzt. Vom Kleinglockner geht es runter in die Scharte",
    "gesucht": [
-    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Großglockner Normalweg Stüdlhütte Ködnitzkees Erzherzog-Johann-Hütte Glocknerleitl Kleinglockner Scharte Höhen",
+    "Grossglockner normal route Adlersruhe Glocknerleitl Kleinglockner Glocknerscharte climbing description",
+    "Grossglockner via normale Adlersruhe Kleinglockner forcella descrizione salita"
    ],
    "vor_1963": true,
-   "jahr_genau": "belegt"
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_GROSSGLOCKNER_NORMAL_ROUTE_VIA_ADLERSRUHE"
   },
   {
    "id": "MM_NEU_GROSSGLOCKNER_ABSTIEG",
@@ -399,6 +544,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Beginn des Ködnitzkeeses",
+     "lat": 47.063,
+     "lon": 12.688,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kampl am Fuß des Klettersteigs",
+     "lat": 47.0695,
+     "lon": 12.697,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Erzherzog-Johann-Hütte",
      "lat": 47.0718,
      "lon": 12.6995,
@@ -406,10 +565,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Oberes Glocknerleitl",
+     "name": "Fuß des Glocknerleitls",
+     "lat": 47.0728,
+     "lon": 12.6985,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattele über dem Glocknerleitl",
      "lat": 47.0736,
-     "lon": 12.6972,
-     "z": 3660,
+     "lon": 12.6965,
+     "z": 3680,
      "genau": "geschätzt"
     },
     {
@@ -431,47 +597,47 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Ködnitzkees und Felssteig",
+     "name": "Steig Richtung Salmhütte und um die Schere",
      "von_z": 2801,
-     "bis_z": 3454,
-     "baustein": "Flacher Gletscher",
+     "bis_z": 2900,
+     "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
-    },
-    {
-     "name": "Glocknerleitl",
-     "von_z": 3454,
-     "bis_z": 3660,
-     "baustein": "Firnhang",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
     },
     {
-     "name": "Grat auf den Kleinglockner",
-     "von_z": 3660,
-     "bis_z": 3770,
-     "baustein": "Felsgrat",
+     "name": "Ködnitzkees am linken Rand hinauf",
+     "von_z": 2900,
+     "bis_z": 3250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Mürztaler Klettersteig zur Adlersruhe",
+     "von_z": 3250,
+     "bis_z": 3454,
+     "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
@@ -481,51 +647,103 @@
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
     },
     {
-     "name": "Kurz hinab in die Scharte",
+     "name": "Flacher Rücken von der Hütte",
+     "von_z": 3454,
+     "bis_z": 3550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Glocknerleitl bis 40 Grad",
+     "von_z": 3550,
+     "bis_z": 3680,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://nkbv.nl/files/kenniscentrum/Alpinisme/Grossglockner_deutsch.pdf"
+    },
+    {
+     "name": "Plattiger Grat auf den Kleinglockner",
+     "von_z": 3680,
+     "bis_z": 3770,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Kurz und steil in die Scharte",
      "von_z": 3770,
      "bis_z": 3756,
      "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
      "steil_grad": 45,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
-    },
-    {
-     "name": "Gipfelfelsen",
-     "von_z": 3756,
-     "bis_z": 3798,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 55,
      "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/"
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/"
+    },
+    {
+     "name": "Rund 30 m zum höchsten Punkt",
+     "von_z": 3756,
+     "bis_z": 3798,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/",
+     "laenge_m": 30
     }
    ],
    "stufe": "A",
    "quellen": [
     "http://www.outdooractive.com/de/hochtour/ferienregion-nationalpark-hohe-tauern/grossglockner-weg-der-erstbesteiger-normalweg/9392550/",
-    "https://www.thecrag.com/de/klettern/austria/grossglockner"
+    "https://www.thecrag.com/de/klettern/austria/grossglockner",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
+    "https://www.bergsteigen.com/touren/hochtour/grossglockner-normalweg/",
+    "https://nkbv.nl/files/kenniscentrum/Alpinisme/Grossglockner_deutsch.pdf"
    ],
    "offen": "Gleiche Linie wie der Normalweg, hier von unten nach oben beschrieben, beim Abstieg geht es runter",
    "gesucht": [
-    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Großglockner Normalweg Stüdlhütte Ködnitzkees Erzherzog-Johann-Hütte Glocknerleitl Kleinglockner Scharte Höhen",
+    "Grossglockner normal route Adlersruhe Glocknerleitl Kleinglockner Glocknerscharte climbing description",
+    "Grossglockner via normale Adlersruhe Kleinglockner forcella descrizione salita"
    ],
    "vor_1963": null,
    "gleich_wie": "MM_NEU_GROSSGLOCKNER_LEICHTESTER_WEG"
@@ -541,8 +759,8 @@
    "frei_bis_1962": true,
    "grad_original": "III+",
    "grad_uiaa": "III",
-   "wert_fels": 4,
-   "wert_eis": 2,
+   "wert_fels": 3,
+   "wert_eis": 1,
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
@@ -554,24 +772,45 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Luisengrat",
-     "lat": 47.07,
-     "lon": 12.686,
-     "z": 3300,
+     "name": "Gletscher westlich des Luisengrats",
+     "lat": 47.066,
+     "lon": 12.681,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Luisenscharte",
+     "lat": 47.0703,
+     "lon": 12.687,
+     "z": 3175,
      "genau": "geschätzt"
     },
     {
      "name": "Frühstücksplatzl",
-     "lat": 47.073,
-     "lon": 12.6912,
-     "z": 3550,
+     "lat": 47.0725,
+     "lon": 12.69,
+     "z": 3450,
      "genau": "geschätzt"
     },
     {
      "name": "Kanzel",
-     "lat": 47.0739,
+     "lat": 47.073,
+     "lon": 12.691,
+     "z": 3520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Stufe",
+     "lat": 47.0737,
      "lon": 12.692,
      "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Aufschwung Klapfl",
+     "lat": 47.0743,
+     "lon": 12.6928,
+     "z": 3740,
      "genau": "geschätzt"
     },
     {
@@ -579,86 +818,136 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zum Grat",
+     "name": "Rücken und Gletscher westlich des Luisengrats",
      "von_z": 2801,
-     "bis_z": 3300,
+     "bis_z": 3000,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 30,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.alpenverein.de/artikel/stuedlgrat-grossglockner_4c64ecf4-23a5-4237-a186-cad870e8a9d0"
     },
     {
-     "name": "Unterer Grat",
-     "von_z": 3300,
-     "bis_z": 3550,
-     "baustein": "Felsgrat",
+     "name": "Zustiegsrinne an der Scharte",
+     "von_z": 3000,
+     "bis_z": 3175,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf"
+    },
+    {
+     "name": "Blockgelände und Kaminrinne",
+     "von_z": 3175,
+     "bis_z": 3450,
+     "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
-    },
-    {
-     "name": "Steiler Gratabschnitt",
-     "von_z": 3550,
-     "bis_z": 3640,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf"
     },
     {
-     "name": "Gipfelaufschwung",
+     "name": "Verschneidung und ausgesetzte Kante",
+     "von_z": 3450,
+     "bis_z": 3520,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf"
+    },
+    {
+     "name": "Türme westlich umgehen, Drahtseilstelle",
+     "von_z": 3520,
+     "bis_z": 3640,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf"
+    },
+    {
+     "name": "Große Stufe mit Platte und Bohrhaken",
      "von_z": 3640,
+     "bis_z": 3740,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf"
+    },
+    {
+     "name": "Klapfl mit Haken und Seil, dann Blöcke",
+     "von_z": 3740,
      "bis_z": 3798,
      "baustein": "Felsgrat",
      "fels": 3,
-     "eis": 1,
+     "eis": 0,
      "steil_grad": 55,
      "griffe": 2,
-     "haken": 1,
+     "haken": 4,
      "fest": "normal",
-     "markant": false,
-     "gefahr": "stein",
+     "markant": true,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://ssl.dropnet.ch/casticino/dropbox/touren/files/Beschreibung_1416.pdf",
+    "https://www.alpenverein.de/artikel/stuedlgrat-grossglockner_4c64ecf4-23a5-4237-a186-cad870e8a9d0",
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
     "https://www.bergsteigen.com/touren/klettern/stuedlgrat-grossglockner/",
     "https://www.alpenvereinaktiv.com/de/tour/grossglockner-3.798-m-ueber-stuedlgrat/12214513/"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Höhen am Grat geschätzt. Die Quellen nennen als schwerste Stellen 3+ bis IV minus",
    "gesucht": [
-    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Stüdlgrat Frühstücksplatzl Kanzel Schlüsselstellen Seillängen Topo Großglockner",
+    "Stüdlgrat Grossglockner southwest ridge route description Luisengrat grade",
+    "Großglockner Stüdlgrat Tourenbericht Einstieg Verschneidung Turm Klapfl Gipfel"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -672,10 +961,10 @@
    "erstbegeher": "A. Pallavicini, J. Tribusser, G. Bäuerle und J. Kramser",
    "rang_bis_1962": 3,
    "frei_bis_1962": true,
-   "grad_original": "55 Grad, Fels IV",
+   "grad_original": "50 bis 55 Grad, Fels III, rund 600 m",
    "grad_uiaa": "IV",
-   "wert_fels": 2,
-   "wert_eis": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
@@ -690,14 +979,28 @@
      "name": "Einstieg Pallavicinirinne",
      "lat": 47.0764,
      "lon": 12.699,
-     "z": 3220,
+     "z": 3250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flaschenhals",
+     "lat": 47.076,
+     "lon": 12.6978,
+     "z": 3350,
      "genau": "geschätzt"
     },
     {
      "name": "Mitte der Pallavicinirinne",
      "lat": 47.0754,
      "lon": 12.696,
-     "z": 3480,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abzweig zum Fels unter dem Grat",
+     "lat": 47.0747,
+     "lon": 12.6942,
+     "z": 3690,
      "genau": "geschätzt"
     },
     {
@@ -712,85 +1015,118 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher",
+     "name": "Gletscherquerung unter der Nordwand",
      "von_z": 3205,
-     "bis_z": 3220,
+     "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
+     "fels": 0,
+     "eis": 1,
      "steil_grad": 25,
-     "griffe": 1,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://summitpost.org/pallavicinirinne/156198"
     },
     {
-     "name": "Untere Rinne",
-     "von_z": 3220,
-     "bis_z": 3480,
-     "baustein": "Rinne",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
-    },
-    {
-     "name": "Obere Rinne",
-     "von_z": 3480,
-     "bis_z": 3756,
-     "baustein": "Rinne",
-     "fels": 2,
-     "eis": 4,
+     "name": "Randkluft und enger Flaschenhals",
+     "von_z": 3250,
+     "bis_z": 3350,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
      "steil_grad": 55,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pallavicinirinne/156198"
+    },
+    {
+     "name": "Breiter werdende Rinne rund 50 Grad",
+     "von_z": 3350,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pallavicinirinne/156198"
+    },
+    {
+     "name": "Oberes Drittel rund 55 Grad",
+     "von_z": 3500,
+     "bis_z": 3690,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/pallavicinirinne/156198"
+    },
+    {
+     "name": "Rechts in steilen, lockeren Fels",
+     "von_z": 3690,
+     "bis_z": 3756,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://summitpost.org/pallavicinirinne/156198"
     },
     {
-     "name": "Gipfelfelsen",
+     "name": "Von der Scharte über den Gipfelgrat",
      "von_z": 3756,
      "bis_z": 3798,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 1,
      "fest": "normal",
-     "markant": true,
+     "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://summitpost.org/pallavicinirinne/156198"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://summitpost.org/pallavicinirinne/156198",
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
     "https://www.planetmountain.com/en/routes/pallavicinirinne-grossglockner.html"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Lage der Punkte geschätzt",
    "gesucht": [
+    "Pallavicinirinne Einstieg Höhe Neigung Ausstieg Obere Glocknerscharte Beschreibung 600 m",
     "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -804,10 +1140,10 @@
    "erstbegeher": "E. Rainer (9. September 1929)",
    "rang_bis_1962": 4,
    "frei_bis_1962": true,
-   "grad_original": "50 Grad",
+   "grad_original": "Eis bis 55 Grad, Grat III",
    "grad_uiaa": "III",
    "wert_fels": 3,
-   "wert_eis": 4,
+   "wert_eis": 2,
    "mixed": null,
    "linie_art": "rinne",
    "wegpunkte": [
@@ -822,7 +1158,7 @@
      "name": "Einstieg Berglerrinne",
      "lat": 47.0772,
      "lon": 12.6955,
-     "z": 3260,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
@@ -833,7 +1169,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Nordwestgrat",
+     "name": "Grögerschneid",
      "lat": 47.0755,
      "lon": 12.6928,
      "z": 3660,
@@ -844,85 +1180,87 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher",
+     "name": "Gletscherquerung zum Einstieg",
      "von_z": 3205,
-     "bis_z": 3260,
+     "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/berglerrinne/"
     },
     {
-     "name": "Rinne",
-     "von_z": 3260,
+     "name": "Randkluft und untere Rinne",
+     "von_z": 3250,
      "bis_z": 3520,
      "baustein": "Rinne",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 50,
-     "griffe": 2,
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/berglerrinne/"
     },
     {
-     "name": "Ausstieg zum Grat",
+     "name": "Rechter Ausstieg zur Grögerschneid",
      "von_z": 3520,
      "bis_z": 3660,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 2,
      "steil_grad": 55,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/berglerrinne/"
     },
     {
-     "name": "Nordwestgrat",
+     "name": "Nordwestgrat rund 140 m",
      "von_z": 3660,
      "bis_z": 3798,
      "baustein": "Felsgrat",
      "fels": 3,
-     "eis": 1,
-     "steil_grad": 50,
+     "eis": 0,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren/eisklettern/berglerrinne/",
+     "laenge_m": 140
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.bergsteigen.com/touren/eisklettern/berglerrinne/",
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
     "https://www.alpenvereinaktiv.com/de/tour/grossglockner-3.798-m-nordwand-berglerrinne/12540401/"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Lage der Punkte geschätzt. Nach Quelle rund 400 m Kletterlänge",
    "gesucht": [
+    "Berglerrinne Großglockner Nordwestwand Einstieg Ausstieg Nordwestgrat Beschreibung",
     "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -936,10 +1274,10 @@
    "erstbegeher": "S. Mayerl, H. Lindner und H. Messner",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
-   "grad_original": "70 Grad, WI4",
+   "grad_original": "Eis bis 70 Grad, Grat III",
    "grad_uiaa": "IV",
-   "wert_fels": 4,
-   "wert_eis": 5,
+   "wert_fels": 3,
+   "wert_eis": 4,
    "mixed": null,
    "linie_art": "wand",
    "wegpunkte": [
@@ -951,24 +1289,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg Mayerlrampe",
-     "lat": 47.0768,
-     "lon": 12.6978,
-     "z": 3240,
+     "name": "Einstiegswand rechts der Berglerrinne",
+     "lat": 47.0772,
+     "lon": 12.695,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
-     "name": "Rampe in der Mitte",
-     "lat": 47.0759,
-     "lon": 12.6955,
-     "z": 3500,
+     "name": "Beginn der Rampe",
+     "lat": 47.0764,
+     "lon": 12.6935,
+     "z": 3450,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstiegseis",
-     "lat": 47.0751,
-     "lon": 12.694,
-     "z": 3700,
+     "name": "Grögerschneid",
+     "lat": 47.0755,
+     "lon": 12.6928,
+     "z": 3660,
      "genau": "geschätzt"
     },
     {
@@ -976,85 +1314,88 @@
      "lat": 47.07472,
      "lon": 12.69328,
      "z": 3798,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher",
+     "name": "Gletscherquerung zum Einstieg",
      "von_z": 3205,
-     "bis_z": 3240,
+     "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
-     "eis": 2,
-     "steil_grad": 25,
-     "griffe": 1,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=178"
     },
     {
-     "name": "Rampe unten",
-     "von_z": 3240,
-     "bis_z": 3500,
+     "name": "Einstiegswand rund 250 m mit 40 bis 50 Grad",
+     "von_z": 3250,
+     "bis_z": 3450,
      "baustein": "Eiswand",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 2,
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "lawine",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=178",
+     "laenge_m": 250
     },
     {
-     "name": "Steiles Eis",
-     "von_z": 3500,
-     "bis_z": 3700,
+     "name": "Rampe mit Blankeis bis 70 Grad",
+     "von_z": 3450,
+     "bis_z": 3660,
      "baustein": "Steiles und dünnes Eis",
-     "fels": 4,
-     "eis": 5,
+     "fels": 0,
+     "eis": 4,
      "steil_grad": 70,
-     "griffe": 3,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "serac",
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=178"
     },
     {
-     "name": "Ausstieg",
-     "von_z": 3700,
+     "name": "Nordwestgrat rund 140 m",
+     "von_z": 3660,
      "bis_z": 3798,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 4,
-     "steil_grad": 60,
-     "griffe": 3,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner"
+     "quelle": "https://www.bergsteigen.com/touren.aspx?ID=178",
+     "laenge_m": 140
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.bergsteigen.com/touren.aspx?ID=178",
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
     "https://www.thecrag.com/de/klettern/austria/grossglockner"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Lage der Punkte geschätzt. Nach Quelle rund 500 m Kletterlänge",
    "gesucht": [
+    "Mayerlrampe Großglockner Seillängen WI4 Verlauf Tourenbericht",
     "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -1182,11 +1523,10 @@
     "https://de.wikipedia.org/wiki/Gro%C3%9Fglockner",
     "https://www.alpinwiki.at/portal/navigation/routen/routedetail.php?route=10718"
    ],
-   "offen": "Punkte geschätzt",
+   "offen": "Punkte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
-    "Großglockner Anstiege Erstbegehung Stüdlgrat 1864 Pallavicinirinne 1876 Berglerrinne Mayerlrampe Nordwestgrat",
-    "Glocknerwand Großglockner Nordwestwand Südwand Erstbegehung Routen Geschichte Willo Welzenbach Mayerlrampe 1927 Berglerrinne 1929",
-    "Großglockner Stüdlgrat Erstbegehung 1864 Kerer Südwand Pillwaxrinne Schwierigkeit Nordwestgrat Stüdlhütte III"
+    "Großglockner Nordwand Welzenbach Route 1926 Glocknerwand Verlauf Seillängen Tourenbericht",
+    "Grossglockner north face Welzenbach route 1926 description pitches"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
