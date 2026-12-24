@@ -340,7 +340,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Aneto (3404 m), 6, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_ANETO.json`
 - [x] Posets (3375 m), 4, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_POSETS.json`
-- [ ] Maladeta (3308 m), 3, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALADETA.json`
+- [x] Maladeta (3308 m), 3, `recherche/massiv_71/OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALADETA.json`
 
 ### Stück 169.1 Verdon Gorge (1 Ziele, 8 Einträge)
 

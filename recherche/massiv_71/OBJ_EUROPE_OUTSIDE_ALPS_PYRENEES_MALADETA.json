@@ -1,0 +1,1037 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_PYRENEES_MALADETA",
+ "name": "Maladeta",
+ "hoehe": 3308,
+ "lat": 42.6464,
+ "lon": 0.64038,
+ "gestein": [
+  {
+   "was": "Gipfel, Grate, Südwand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://summitpost.org/mountain/190593"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Maladeta",
+   "lat": 42.6464,
+   "lon": 0.64038,
+   "z": 3308,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+  },
+  {
+   "art": "gipfel",
+   "name": "Pico Abadías",
+   "lat": 42.64325,
+   "lon": 0.63848,
+   "z": 3271,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Collado de la Rimaya",
+   "lat": 42.64681,
+   "lon": 0.63885,
+   "z": 3232,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+  },
+  {
+   "art": "scharte",
+   "name": "Portillón Superior",
+   "lat": 42.65444,
+   "lon": 0.64666,
+   "z": 2889,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Refugio de la Renclusa",
+   "lat": 42.66937,
+   "lon": 0.65038,
+   "z": 2140,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MALADETA_NORMAL_ROUTE_VIA_RENCLUSA_MALADETA_GLACIER",
+   "name": "Normalweg über Gletscher und Collado de la Rimaya",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1817,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Friedrich Parrot, Pierre Barrau",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "PD, 45 bis 50 Grad",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.66937,
+     "lon": 0.65038,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter dem Portillón Superior",
+     "lat": 42.65441,
+     "lon": 0.64269,
+     "z": 2850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rimaya-Rinne",
+     "lat": 42.6476,
+     "lon": 0.6394,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de la Rimaya",
+     "lat": 42.64681,
+     "lon": 0.63885,
+     "z": 3232,
+     "genau": "belegt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockgelände und Bäche zum oberen Becken",
+     "von_z": 2140,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Maladeta-Gletscher",
+     "von_z": 2850,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Rimaya-Rinne, 45 bis 50 Grad",
+     "von_z": 3150,
+     "bis_z": 3232,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Randspalte",
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Blockgrat zum Gipfel",
+     "von_z": 3232,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf",
+    "https://summitpost.org/mountain/190593",
+    "https://www.nevasport.com/nix/art/68894/maladeta-un-final-de-temporada-magnifico/"
+   ],
+   "gesucht": [
+    "Maladeta ruta normal La Renclusa glaciar de la Maladeta collado de la Rimaya cresta primera ascensión 1817 Parrot",
+    "Pico Maladeta collado de la Rimaya corredor primavera Friedrich Parrot Pierre Barrau 29 septiembre 1817 itinerario",
+    "Maladeta ruta normal La Renclusa Portillón canal de la Rimaya rimaya abierta verano esquí descripción"
+   ],
+   "offen": "Erstbesteigung im September 1817. Die Quellen nennen den 28. oder 29., eine auch 1816. Im Sommer ist die Randspalte oft nicht passierbar. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_MALADETA_CRESTA_DE_LOS_PORTILLONES",
+   "name": "Cresta de los Portillones",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Portillón Superior",
+     "lat": 42.65444,
+     "lon": 0.64666,
+     "z": 2889,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat über dem Gletscher",
+     "lat": 42.65,
+     "lon": 0.6435,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil des Portillones-Grats",
+     "von_z": 2889,
+     "bis_z": 3050,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Maladeta"
+    },
+    {
+     "name": "Oberer Grat zum Gipfel",
+     "von_z": 3050,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Maladeta"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Maladeta",
+    "https://summitpost.org/maladeta-massif/climbers-log/152626"
+   ],
+   "gesucht": [
+    "cresta de los Portillones Maladeta escalada reseña grado primera ascensión",
+    "arista de los Portillones a la Maladeta pico Abadías Portillón Superior cresta integral III reseña",
+    "crête des Portillons Maladeta arête nord-est traversée alpinisme AD description"
+   ],
+   "offen": "Belegt ist der Grat vom Portillón zur Maladeta und dass er begangen wird. Jahr, Erstbegeher und Grad nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_MALADETA_VIA_DIRECTA",
+   "name": "Vía Directa in der Südwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.9 (V+), kurz 5.10b (6b)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Ibón de Cregüeña",
+     "lat": 42.638,
+     "lon": 0.635,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Südwandfuß",
+     "lat": 42.6438,
+     "lon": 0.6402,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler neben dem Merlin-Diedro",
+     "lat": 42.645,
+     "lon": 0.6403,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockhalde zum Wandfuß",
+     "von_z": 2660,
+     "bis_z": 2990,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/maladeta-massif/climbers-log/152626"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 2990,
+     "bis_z": 3150,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/maladeta-massif/climbers-log/152626"
+    },
+    {
+     "name": "Obere Längen mit der schweren Stelle",
+     "von_z": 3150,
+     "bis_z": 3308,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/maladeta-massif/climbers-log/152626"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/maladeta-massif/climbers-log/152626",
+    "https://www.summitpost.org/looking-south-while-climbing/79724/c-79724"
+   ],
+   "gesucht": [
+    "Maladeta vía directa 1976 cara norte escalada primera ascensión reseña pico Maladeta",
+    "Maladeta Oriental cara sur vía directa 300 m 6a reseña Cregüeña komandokroketa",
+    "Maladeta face sud voie directe escalade granit Cregüeña première ascension 1976",
+    "Desnivel Maladeta Oriental cara sur vías escalada Directa diedro Merlín granito Cregüeña reseña Abadías",
+    "Maladeta Oriental south face Direct Route 5.10b Merlin dihedral first ascent 1976 climbing"
+   ],
+   "offen": "Die Quelle nennt 300 m in der Südwand. Sie führt mitten durch den Pfeiler neben dem Merlin-Diedro. Jahr und Erstbegeher nicht gefunden. Ob die Vía Directa der Spieldatei genau diese Route meint, ist nicht belegt. Lage der Längen geschätzt."
+  },
+  {
+   "id": "MM_NEU_MALADETA_MERLIN_DIEDER",
+   "name": "Merlin-Diedro (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Einstieg zum Diedro",
+     "lat": 42.6437,
+     "lon": 0.6397,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Diedros",
+     "lat": 42.6444,
+     "lon": 0.6396,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Diedro",
+     "lat": 42.6456,
+     "lon": 0.6399,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unübersichtlicher Vorbau",
+     "von_z": 2990,
+     "bis_z": 3080,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/maladeta-massif/climbers-log/152626"
+    },
+    {
+     "name": "Das Merlin-Diedro",
+     "von_z": 3080,
+     "bis_z": 3240,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/maladeta-massif/climbers-log/152626"
+    },
+    {
+     "name": "Blöcke zum Gipfel",
+     "von_z": 3240,
+     "bis_z": 3308,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/maladeta-massif/climbers-log/152626"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/maladeta-massif/climbers-log/152626",
+    "https://www.summitpost.org/looking-south-while-climbing/79724/c-79724"
+   ],
+   "gesucht": [
+    "Desnivel Maladeta Oriental cara sur vías escalada Directa diedro Merlín granito Cregüeña reseña Abadías",
+    "Maladeta Oriental south face Direct Route 5.10b Merlin dihedral first ascent 1976 climbing"
+   ],
+   "offen": "Die Quelle nennt 250 m und V+. Jahr und Erstbegeher nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_MALADETA_SUEDGRAT_ABADIAS",
+   "name": "Südgrat vom Pico Abadías",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II+",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Ibón de Cregüeña Ostufer",
+     "lat": 42.637,
+     "lon": 0.6385,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pico Abadías",
+     "lat": 42.64325,
+     "lon": 0.63848,
+     "z": 3271,
+     "genau": "belegt"
+    },
+    {
+     "name": "Scharte nach dem Abadías",
+     "lat": 42.6445,
+     "lon": 0.639,
+     "z": 3235,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Von Süden auf den Abadías",
+     "von_z": 2660,
+     "bis_z": 3271,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    },
+    {
+     "name": "Abstieg vom Abadías",
+     "von_z": 3271,
+     "bis_z": 3235,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    },
+    {
+     "name": "Verbindungsgrat zum Gipfel",
+     "von_z": 3235,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/190593",
+    "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+   ],
+   "gesucht": [
+    "Desnivel Maladeta Oriental cara sur vías escalada Directa diedro Merlín granito Cregüeña reseña Abadías",
+    "arista de los Portillones a la Maladeta pico Abadías Portillón Superior cresta integral III reseña"
+   ],
+   "offen": "Nach dem Abadías geht es kurz runter. Jahr und Erstbegeher nicht gefunden. Aufstieg von Süden geschätzt."
+  },
+  {
+   "id": "MM_NEU_MALADETA_COLLADO_MALDITO",
+   "name": "Sommerweg über Collado Maldito",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD, Kamin II+",
+   "grad_uiaa": "II+",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.66937,
+     "lon": 0.65038,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Portillón Superior",
+     "lat": 42.65444,
+     "lon": 0.64666,
+     "z": 2889,
+     "genau": "belegt"
+    },
+    {
+     "name": "Aneto-Gletscher unter dem Maladeta-Grat",
+     "lat": 42.646,
+     "lon": 0.6448,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado Maldito",
+     "lat": 42.643,
+     "lon": 0.6415,
+     "z": 3191,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Abadías",
+     "lat": 42.6442,
+     "lon": 0.639,
+     "z": 3238,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blocktal zum Portillón",
+     "von_z": 2140,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    },
+    {
+     "name": "Gletscher und Geröll zum Fuß des Kamins",
+     "von_z": 2889,
+     "bis_z": 3050,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    },
+    {
+     "name": "Kamin zum Collado Maldito (II+)",
+     "von_z": 3050,
+     "bis_z": 3191,
+     "baustein": "Kamin",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    },
+    {
+     "name": "Blöcke zum Verbindungsgrat",
+     "von_z": 3191,
+     "bis_z": 3238,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3238,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/190593"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/mountain/190593"
+   ],
+   "gesucht": [
+    "Maladeta ruta normal La Renclusa glaciar de la Maladeta collado de la Rimaya cresta primera ascensión 1817 Parrot",
+    "arista de los Portillones a la Maladeta pico Abadías Portillón Superior cresta integral III reseña"
+   ],
+   "offen": "Üblicher Sommerweg, wenn die Randspalte offen ist. Jahr und Erstbegeher nicht gefunden. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_MALADETA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Collado de la Rimaya im Frühjahr)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.66937,
+     "lon": 0.65038,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter dem Portillón Superior",
+     "lat": 42.65441,
+     "lon": 0.64269,
+     "z": 2850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rimaya-Rinne",
+     "lat": 42.6476,
+     "lon": 0.6394,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de la Rimaya",
+     "lat": 42.64681,
+     "lon": 0.63885,
+     "z": 3232,
+     "genau": "belegt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockgelände und Bäche zum oberen Becken",
+     "von_z": 2140,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Maladeta-Gletscher",
+     "von_z": 2850,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Rimaya-Rinne, 45 bis 50 Grad",
+     "von_z": 3150,
+     "bis_z": 3232,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Randspalte",
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Blockgrat zum Gipfel",
+     "von_z": 3232,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf",
+    "https://summitpost.org/mountain/190593"
+   ],
+   "gesucht": [
+    "Maladeta ruta normal La Renclusa glaciar de la Maladeta collado de la Rimaya cresta primera ascensión 1817 Parrot",
+    "Pico Maladeta collado de la Rimaya corredor primavera Friedrich Parrot Pierre Barrau 29 septiembre 1817 itinerario"
+   ],
+   "offen": "Gleiche Linie wie der Normalweg.",
+   "gleich_wie": "ROUTE_MALADETA_NORMAL_ROUTE_VIA_RENCLUSA_MALADETA_GLACIER"
+  },
+  {
+   "id": "MM_NEU_MALADETA_ABSTIEG",
+   "name": "Üblicher Abstieg (Rimaya-Rinne)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "PD",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Refugio de la Renclusa",
+     "lat": 42.66937,
+     "lon": 0.65038,
+     "z": 2140,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager unter dem Portillón Superior",
+     "lat": 42.65441,
+     "lon": 0.64269,
+     "z": 2850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Rimaya-Rinne",
+     "lat": 42.6476,
+     "lon": 0.6394,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Collado de la Rimaya",
+     "lat": 42.64681,
+     "lon": 0.63885,
+     "z": 3232,
+     "genau": "belegt"
+    },
+    {
+     "name": "Maladeta",
+     "lat": 42.6464,
+     "lon": 0.64038,
+     "z": 3308,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Blockgelände und Bäche zum oberen Becken",
+     "von_z": 2140,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Maladeta-Gletscher",
+     "von_z": 2850,
+     "bis_z": 3150,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Spalten",
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Rimaya-Rinne, 45 bis 50 Grad",
+     "von_z": 3150,
+     "bis_z": 3232,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Randspalte",
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    },
+    {
+     "name": "Blockgrat zum Gipfel",
+     "von_z": 3232,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 5,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.rutaspirineos.org/images/pico-maladeta-oriental-y-pico-abadias/RUTAS-PIRINEOS-pico-maladeta-oriental-y-pico-abadias_es.pdf",
+    "https://summitpost.org/mountain/190593"
+   ],
+   "gesucht": [
+    "Maladeta ruta normal La Renclusa glaciar de la Maladeta collado de la Rimaya cresta primera ascensión 1817 Parrot",
+    "Pico Maladeta collado de la Rimaya corredor primavera Friedrich Parrot Pierre Barrau 29 septiembre 1817 itinerario"
+   ],
+   "offen": "Abstieg auf dem Normalweg, rückwärts eingetragen.",
+   "gleich_wie": "ROUTE_MALADETA_NORMAL_ROUTE_VIA_RENCLUSA_MALADETA_GLACIER"
+  }
+ ]
+}
