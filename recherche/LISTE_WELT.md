@@ -826,7 +826,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 110.1 Ecuadorian Andes, Cotopaxi (1 Ziele, 2 Einträge)
 
-- [ ] Cotopaxi (5897 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_COTOPAXI.json`
+- [x] Cotopaxi (5897 m), 2, `recherche/massiv_96/OBJ_ANDES_ECUADORIAN_ANDES_COTOPAXI.json`
 
 ### Stück 115.1 Ecuadorian Andes, Illiniza Sur (2 Ziele, 4 Einträge)
 
