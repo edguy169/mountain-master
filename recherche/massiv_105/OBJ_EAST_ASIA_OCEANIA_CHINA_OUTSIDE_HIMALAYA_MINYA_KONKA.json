@@ -169,24 +169,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 auf dem linken Pfeiler",
-     "lat": 29.61431,
-     "lon": 101.84208,
-     "z": 5330,
+     "name": "Lager 1 von 1932 auf dem steilen Pfeiler",
+     "lat": 29.6133,
+     "lon": 101.8444,
+     "z": 5486,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 2 am Grat, wo der Pfeiler endet",
+     "name": "Lager 2 von 1932 oben auf dem Grat",
      "lat": 29.61153,
      "lon": 101.85403,
-     "z": 6105,
+     "z": 6035,
      "genau": "geschätzt"
     },
     {
-     "name": "Kuppe des Höckers (Hump)",
-     "lat": 29.60653,
-     "lon": 101.85903,
-     "z": 6300,
+     "name": "Lager 3 von 1932 vor dem Höcker",
+     "lat": 29.6079,
+     "lon": 101.8575,
+     "z": 6310,
      "genau": "geschätzt"
     },
     {
@@ -197,10 +197,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 4 auf dem Schneekamm",
+     "name": "Lager 4 von 1932 in einer Mulde im Schneegrat",
      "lat": 29.60042,
      "lon": 101.87153,
-     "z": 6700,
+     "z": 6706,
      "genau": "geschätzt"
     },
     {
@@ -211,16 +211,23 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Vorgipfel",
+     "lat": 29.5968,
+     "lon": 101.8774,
+     "z": 7465,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Minya Konka",
      "lat": 29.59583,
      "lon": 101.87917,
      "z": 7556,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscherhang und Lawinenrinne unter dem Pfeiler",
+     "name": "Anstieg von Westen an den Fuß des Pfeilers",
      "von_z": 4380,
      "bis_z": 5000,
      "baustein": "Firnhang",
@@ -230,83 +237,35 @@
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 10,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Felsband und steiler Sporn zum Sattel auf dem linken Pfeiler",
+     "name": "Steiler Pfeiler vom Gletscher zum Gratkamm",
      "von_z": 5000,
-     "bis_z": 5330,
+     "bis_z": 5486,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 15,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
-    },
-    {
-     "name": "Linker Pfeiler bis auf den Nordwestgrat",
-     "von_z": 5330,
-     "bis_z": 6105,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 48,
-     "griffe": 0,
+     "steil_grad": 50,
+     "griffe": 1,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 20,
-     "quelle": "https://summitpost.org/minya-konka-gongga-shan/150812"
-    },
-    {
-     "name": "Firngrat zum Höcker",
-     "von_z": 6105,
-     "bis_z": 6210,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/minya-konka-gongga-shan/150812"
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Der Höcker, Eisbuckel mit Spalte, dahinter Abstieg",
-     "von_z": 6210,
-     "bis_z": 6300,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 30,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
-    },
-    {
-     "name": "Überwechteter Schneekamm zum Gipfelaufbau",
-     "von_z": 6300,
-     "bis_z": 6700,
+     "name": "Schmale, stark verwechtete Schneeschneide",
+     "von_z": 5486,
+     "bis_z": 6035,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -316,36 +275,100 @@
      "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Gipfelgrat mit Eistürmen und verschneitem Fels, Ausweichen nach Osten",
-     "von_z": 6700,
+     "name": "Immer steiler werdender Grat bis vor den Höcker",
+     "von_z": 6035,
+     "bis_z": 6310,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Querung um den Höcker (Hump)",
+     "von_z": 6310,
+     "bis_z": 6400,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Schneegrat hinauf zum Lager 4",
+     "von_z": 6400,
+     "bis_z": 6706,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Gipfelgrat mit wenig Fels, höchstens UIAA II",
+     "von_z": 6706,
      "bis_z": 7400,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Steiler Eisaufschwung an der Nordostflanke zum Gipfel",
+     "name": "Zwischen Eistürmen und großen Eisblöcken",
      "von_z": 7400,
+     "bis_z": 7465,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Vom Vorgipfel nach links, Stufen durch eine niedrige Wand, dann sehr schmale Schneide",
+     "von_z": 7465,
      "bis_z": 7556,
-     "baustein": "Eiswand",
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 60,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     }
    ],
    "stufe": "B",
@@ -353,14 +376,15 @@
     "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka",
     "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/",
     "https://summitpost.org/minya-konka-gongga-shan/150812",
-    "https://en.wikipedia.org/wiki/Mount_Gongga"
+    "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "https://zhuanlan.zhihu.com/p/27458987"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude"
+    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
+    "Minya Konka 1932 northwest ridge Burdsall Moore camp III camp IV summit day ice slope hump description",
+    "贡嘎山 西北山脊 传统路线 C1 C2 C3 C4 营地海拔 坡度 驼峰 冲顶 路线详解"
    ],
-   "offen": "Lagen der Lager aus dem Höhengitter geschätzt. Die Höhen der Lager 1932 (5486, 6035, 6310, 6706 m) und bei SummitPost (5310, 5900, 6600 bis 6800 m) weichen etwas voneinander ab. Steilheit der Abschnitte geschätzt. Die Daten des Projekts nennen als Erstbegeher einen anderen Namen, belegt sind Moore und Burdsall. Hinter dem Höcker geht es rund 90 m runter",
+   "offen": "Belegt: Lager 1932 bei 5486, 6035, 6310 und 6706 m, Höcker umgangen, Gipfeltag ab 5 Uhr, Eistürme, Vorgipfel rund 90 m unter dem Gipfel, niedrige Wand, sehr schmale Schneide, Gipfel um 14:40 Uhr. Die Chinesen hatten 1957 fünf Lager bei 4206, 5181, 5791, 6096 und 6553 m und nennen am Höcker eine Eiswand von rund 80 Grad. Heutige Lager laut SummitPost 5310, 5900 und 6600 bis 6800 m. Hinter dem Höcker geht es runter. Steilheit und Lagen geschätzt. Die Daten des Projekts nennen als Erstbegeher einen anderen Namen, belegt sind Moore und Burdsall",
    "jahr_genau": "belegt"
   },
   {
@@ -380,6 +404,13 @@
    "mixed": null,
    "linie_art": "grat",
    "wegpunkte": [
+    {
+     "name": "Basislager am Hailuogou-Gletscher (Japaner 1982)",
+     "lat": 29.5955,
+     "lon": 101.952,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
     {
      "name": "Lager 1 rechts vom Eisfall",
      "lat": 29.599,
@@ -402,6 +433,13 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Grataufschwung mit Lager der Japaner",
+     "lat": 29.606,
+     "lon": 101.8935,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Nordostgrat unter dem Nordsporn",
      "lat": 29.60208,
      "lon": 101.88986,
@@ -420,63 +458,111 @@
      "lat": 29.59583,
      "lon": 101.87917,
      "z": 7556,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscher neben dem Eisfall bis zum oberen Plateau",
+     "name": "Gletscher und Moräne zum Eisfall",
+     "von_z": 3500,
+     "bis_z": 4300,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-minya-konka-1982/"
+    },
+    {
+     "name": "Eisfall des Hailuogou-Gletschers",
      "von_z": 4300,
      "bis_z": 5300,
      "baustein": "Gletscherbruch",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 35,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "serac",
-     "alle_tage": 15,
-     "quelle": "https://kknews.cc/zh-sg/news/8zng6vl.html"
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-minya-konka-1982/"
     },
     {
-     "name": "Steile Felsstufe mit Eis zur Scharte",
+     "name": "Steile felsige Stufe mit schwerem Eis in die breite Scharte",
      "von_z": 5300,
      "bis_z": 5800,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 4,
      "eis": 5,
-     "steil_grad": 60,
-     "griffe": 3,
+     "steil_grad": 70,
+     "griffe": 2,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 15,
-     "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
-    },
-    {
-     "name": "Scharfer Grat mit Türmen von der Scharte aufwärts",
-     "von_z": 5800,
-     "bis_z": 6750,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 45,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
     },
     {
-     "name": "Oberer Nordostgrat im Sturm",
+     "name": "Steiler, lawinengefährdeter Grat mit Fixseilen",
+     "von_z": 5800,
+     "bis_z": 6200,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-minya-konka-1982/"
+    },
+    {
+     "name": "Grat zum höchsten Lager der Japaner",
+     "von_z": 6200,
+     "bis_z": 6750,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-minya-konka-1982/"
+    },
+    {
+     "name": "Oberer Nordostgrat",
      "von_z": 6750,
      "bis_z": 7300,
      "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 7300,
+     "bis_z": 7556,
+     "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
      "steil_grad": 40,
@@ -484,25 +570,9 @@
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
-    },
-    {
-     "name": "Gipfelhang über dem Grat",
-     "von_z": 7300,
-     "bis_z": 7556,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 60,
-     "quelle": "https://kknews.cc/zh-sg/news/8zng6vl.html"
     }
    ],
    "stufe": "B",
@@ -513,12 +583,11 @@
     "https://explorersweb.com/great-tales-in-mountaineering-history-minya-konka-1982/"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
-    "1998 Korean first ascent northeast ridge Minya Konka Hailuogou camps AAJ Mokpo University"
+    "1998 Korean first ascent northeast ridge Minya Konka Hailuogou camps AAJ Mokpo University",
+    "贡嘎山 东北山脊 1998年韩国队 首登 营地 路线 冰瀑 海螺沟",
+    "민야콩카 북동릉 1998 초등 목포대 원정대 캠프 루트 정상"
    ],
-   "offen": "Die Liste des Projekts führt 1972, belegt ist als erste Begehung 1998. Die Lage von Lager 1 und die Grade sind geschätzt. Japaner versuchten dieselbe Linie 1981 und 1982 (Lager auf 5790, 6200 und 6800 m, Biwak 50 m unter dem Gipfel). Die Scharte liegt im Höhengitter auf rund 5900 m. Im chinesischen Bericht nur als Suchtreffer gelesen",
+   "offen": "Belegt: Koreaner 1998 über den Hailuogou-Gletscher, Lager 3 bei 5300 m, schweres Eis und Mixed an einer steilen Felsstufe zur Scharte bei 5800 m, dann der Grat. Die Japaner hatten 1982 das Basislager bei 3500 m und Lager bei 5790, 6200 und 6800 m und kehrten rund 50 m unter dem Gipfel nach einem Biwak um. Keine Quelle nennt Winkel oder Seillängen, Grade und Lagen geschätzt. Die Liste des Projekts führt 1972, belegt ist 1998",
    "jahr_genau": "belegt"
   },
   {
@@ -583,7 +652,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletschermoräne bis unter den Yanzigou-Bruch",
+     "name": "Anmarsch vom Haizi-Basislager durch das Yanzigou-Tal",
      "von_z": 3700,
      "bis_z": 4200,
      "baustein": "Weg und Geröll",
@@ -599,7 +668,7 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
     },
     {
-     "name": "Gletscher bis zum Lager 1",
+     "name": "Yanzigou-Gletscher bis Lager 1",
      "von_z": 4200,
      "bis_z": 5050,
      "baustein": "Gletscherbruch",
@@ -615,13 +684,13 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
     },
     {
-     "name": "Firnhänge zum Plateau unter dem Sporn",
+     "name": "Steiler Hang von rund 800 m zum Plateau unter dem Nordsporn",
      "von_z": 5050,
      "bis_z": 5800,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 45,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -631,13 +700,13 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
     },
     {
-     "name": "Steiler Nordsporn auf den Nordostgrat",
+     "name": "Nordsporn aus Schnee und Eis bis 75 Grad, 11 Stunden bis Lager 3",
      "von_z": 5800,
      "bis_z": 6700,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 5,
-     "steil_grad": 65,
+     "steil_grad": 75,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -647,7 +716,7 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
     },
     {
-     "name": "Windiger Nordostgrat zum Gipfel",
+     "name": "Hinauf zum Nordostgrat und bis zum Gipfel, Sicht unter 10 m",
      "von_z": 6700,
      "bis_z": 7556,
      "baustein": "Firngrat",
@@ -663,19 +732,17 @@
      "quelle": "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
     "https://americanalpineclub.org/publications/aaj/minya-konka-alpine-style-a-new-route-from-the-north/",
     "https://www.peakwiki.org/peak.php?pid=7",
     "https://m.gmw.cn/2024-11/04/content_1303888816.htm"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
-    "贡嘎山 2024年10月 西壁转西北山脊 孙斌 攀登 营地海拔 岩石"
+    "贡嘎山 北壁新路线 无畏 2018 刘峻甫 李宗利 迪力夏提 营地 冰雪坡 度 绳距",
+    "贡嘎 李宗利 小海 2018 阿尔卑斯式 新路线 北山脊 C3营地 坡度75度 登顶记录"
    ],
-   "offen": "Lage von Basislager und Lager 1 geschätzt. 2024 wurde die Linie von Tong Haijun, Chen Chujun und Wang Yongpeng wiederholt. 2016 ein Versuch bis rund 6700 m",
+   "offen": "Belegt: Basislager 3700 m, Lager 1 bei 5050 m, Lager 2 bei 5800 m, Lager 3 bei 6700 m, Sporn bis 75 Grad, am 18. Oktober gegen 16:45 Uhr wurde das Gelände flach und es ging nicht höher, Notnacht um 6800 m beim Abstieg. Keine Quelle nennt Seillängen oder Grade. Lage von Basislager und Lager 1 geschätzt. 2024 wurde die Linie von Tong Haijun, Chen Chujun und Wang Yongpeng wiederholt. 2016 ein Versuch bis rund 6700 m",
    "jahr_genau": "belegt"
   },
   {
@@ -817,12 +884,11 @@
    "quellen": [
     "https://summitpost.org/minya-konka-gongga-shan/150812",
     "https://explorersweb.com/great-tales-in-mountaineering-history-minya-konka-1982/",
-    "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ 1983 190-191 Bonington China.pdf"
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ 1983 190-191 Bonington China.pdf",
+    "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka",
+    "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
     "1982 Swiss expedition Gongga Shan northwest ridge from Yanzigou glacier summit May 1982 AAJ"
    ],
    "offen": "Belegt ist, dass die Schweizer 1982 von Osten über den Nordwestgrat zum Gipfel kamen und dass drei von acht Erfolgen aus dem Yanzigou-Tal ansetzten. Wo genau die Linie den Grat erreicht, ist nicht beschrieben, Verlauf unter dem Grat geschätzt. Japaner bestiegen den Berg 1997 auf diesem Weg",
@@ -931,9 +997,6 @@
     "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
     "Gongga Shan attempts south face west face southwest ridge 1980 2017 2018 Ramsden Bullock Chinese 2024 west face expedition"
    ],
    "offen": "Lage der Lager und des Umkehrpunkts geschätzt. Am 12.10.1980 erreichten Reichardt, Williamson und Harvard rund 6325 m. 2018 versuchten Nick Bullock und Paul Ramsden die Südwand und kamen nur bis an den Beginn der schweren Kletterei",
@@ -964,24 +1027,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 auf dem linken Pfeiler",
-     "lat": 29.61431,
-     "lon": 101.84208,
-     "z": 5330,
+     "name": "Lager 1 von 1932 auf dem steilen Pfeiler",
+     "lat": 29.6133,
+     "lon": 101.8444,
+     "z": 5486,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 2 am Grat, wo der Pfeiler endet",
+     "name": "Lager 2 von 1932 oben auf dem Grat",
      "lat": 29.61153,
      "lon": 101.85403,
-     "z": 6105,
+     "z": 6035,
      "genau": "geschätzt"
     },
     {
-     "name": "Kuppe des Höckers (Hump)",
-     "lat": 29.60653,
-     "lon": 101.85903,
-     "z": 6300,
+     "name": "Lager 3 von 1932 vor dem Höcker",
+     "lat": 29.6079,
+     "lon": 101.8575,
+     "z": 6310,
      "genau": "geschätzt"
     },
     {
@@ -992,10 +1055,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 4 auf dem Schneekamm",
+     "name": "Lager 4 von 1932 in einer Mulde im Schneegrat",
      "lat": 29.60042,
      "lon": 101.87153,
-     "z": 6700,
+     "z": 6706,
      "genau": "geschätzt"
     },
     {
@@ -1006,16 +1069,23 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Vorgipfel",
+     "lat": 29.5968,
+     "lon": 101.8774,
+     "z": 7465,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Minya Konka",
      "lat": 29.59583,
      "lon": 101.87917,
      "z": 7556,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscherhang und Lawinenrinne unter dem Pfeiler",
+     "name": "Anstieg von Westen an den Fuß des Pfeilers",
      "von_z": 4380,
      "bis_z": 5000,
      "baustein": "Firnhang",
@@ -1025,83 +1095,35 @@
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 10,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Felsband und steiler Sporn zum Sattel auf dem linken Pfeiler",
+     "name": "Steiler Pfeiler vom Gletscher zum Gratkamm",
      "von_z": 5000,
-     "bis_z": 5330,
+     "bis_z": 5486,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 15,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
-    },
-    {
-     "name": "Linker Pfeiler bis auf den Nordwestgrat",
-     "von_z": 5330,
-     "bis_z": 6105,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 48,
-     "griffe": 0,
+     "steil_grad": 50,
+     "griffe": 1,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 20,
-     "quelle": "https://summitpost.org/minya-konka-gongga-shan/150812"
-    },
-    {
-     "name": "Firngrat zum Höcker",
-     "von_z": 6105,
-     "bis_z": 6210,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/minya-konka-gongga-shan/150812"
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Der Höcker, Eisbuckel mit Spalte, dahinter Abstieg",
-     "von_z": 6210,
-     "bis_z": 6300,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 30,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
-    },
-    {
-     "name": "Überwechteter Schneekamm zum Gipfelaufbau",
-     "von_z": 6300,
-     "bis_z": 6700,
+     "name": "Schmale, stark verwechtete Schneeschneide",
+     "von_z": 5486,
+     "bis_z": 6035,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -1111,48 +1133,114 @@
      "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Gipfelgrat mit Eistürmen und verschneitem Fels, Ausweichen nach Osten",
-     "von_z": 6700,
+     "name": "Immer steiler werdender Grat bis vor den Höcker",
+     "von_z": 6035,
+     "bis_z": 6310,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Querung um den Höcker (Hump)",
+     "von_z": 6310,
+     "bis_z": 6400,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Schneegrat hinauf zum Lager 4",
+     "von_z": 6400,
+     "bis_z": 6706,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Gipfelgrat mit wenig Fels, höchstens UIAA II",
+     "von_z": 6706,
      "bis_z": 7400,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Steiler Eisaufschwung an der Nordostflanke zum Gipfel",
+     "name": "Zwischen Eistürmen und großen Eisblöcken",
      "von_z": 7400,
+     "bis_z": 7465,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Vom Vorgipfel nach links, Stufen durch eine niedrige Wand, dann sehr schmale Schneide",
+     "von_z": 7465,
      "bis_z": 7556,
-     "baustein": "Eiswand",
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 60,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka",
     "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/",
-    "https://summitpost.org/minya-konka-gongga-shan/150812"
+    "https://summitpost.org/minya-konka-gongga-shan/150812",
+    "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "https://zhuanlan.zhihu.com/p/27458987"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude"
+    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
+    "Minya Konka 1932 northwest ridge Burdsall Moore camp III camp IV summit day ice slope hump description",
+    "贡嘎山 西北山脊 传统路线 C1 C2 C3 C4 营地海拔 坡度 驼峰 冲顶 路线详解"
    ],
    "offen": "Gleiche Linie wie die Erstbesteigung. Hinter dem Höcker geht es rund 90 m runter",
    "gleich_wie": "ROUTE_MINYA_KONKA_NORTHWEST_RIDGE_1932_FIRST_ASCENT_ROUTE",
@@ -1184,24 +1272,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 1 auf dem linken Pfeiler",
-     "lat": 29.61431,
-     "lon": 101.84208,
-     "z": 5330,
+     "name": "Lager 1 von 1932 auf dem steilen Pfeiler",
+     "lat": 29.6133,
+     "lon": 101.8444,
+     "z": 5486,
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 2 am Grat, wo der Pfeiler endet",
+     "name": "Lager 2 von 1932 oben auf dem Grat",
      "lat": 29.61153,
      "lon": 101.85403,
-     "z": 6105,
+     "z": 6035,
      "genau": "geschätzt"
     },
     {
-     "name": "Kuppe des Höckers (Hump)",
-     "lat": 29.60653,
-     "lon": 101.85903,
-     "z": 6300,
+     "name": "Lager 3 von 1932 vor dem Höcker",
+     "lat": 29.6079,
+     "lon": 101.8575,
+     "z": 6310,
      "genau": "geschätzt"
     },
     {
@@ -1212,10 +1300,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Lager 4 auf dem Schneekamm",
+     "name": "Lager 4 von 1932 in einer Mulde im Schneegrat",
      "lat": 29.60042,
      "lon": 101.87153,
-     "z": 6700,
+     "z": 6706,
      "genau": "geschätzt"
     },
     {
@@ -1226,16 +1314,23 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Vorgipfel",
+     "lat": 29.5968,
+     "lon": 101.8774,
+     "z": 7465,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Gipfel Minya Konka",
      "lat": 29.59583,
      "lon": 101.87917,
      "z": 7556,
-     "genau": "belegt"
+     "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Gletscherhang und Lawinenrinne unter dem Pfeiler",
+     "name": "Anstieg von Westen an den Fuß des Pfeilers",
      "von_z": 4380,
      "bis_z": 5000,
      "baustein": "Firnhang",
@@ -1245,83 +1340,35 @@
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 10,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Felsband und steiler Sporn zum Sattel auf dem linken Pfeiler",
+     "name": "Steiler Pfeiler vom Gletscher zum Gratkamm",
      "von_z": 5000,
-     "bis_z": 5330,
+     "bis_z": 5486,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 45,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "brüchig",
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 15,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
-    },
-    {
-     "name": "Linker Pfeiler bis auf den Nordwestgrat",
-     "von_z": 5330,
-     "bis_z": 6105,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 48,
-     "griffe": 0,
+     "steil_grad": 50,
+     "griffe": 1,
      "haken": 0,
      "fest": null,
      "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 20,
-     "quelle": "https://summitpost.org/minya-konka-gongga-shan/150812"
-    },
-    {
-     "name": "Firngrat zum Höcker",
-     "von_z": 6105,
-     "bis_z": 6210,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 2,
-     "steil_grad": 35,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://summitpost.org/minya-konka-gongga-shan/150812"
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Der Höcker, Eisbuckel mit Spalte, dahinter Abstieg",
-     "von_z": 6210,
-     "bis_z": 6300,
-     "baustein": "Eiswand",
-     "fels": 0,
-     "eis": 4,
-     "steil_grad": 55,
-     "griffe": 0,
-     "haken": 0,
-     "fest": null,
-     "markant": true,
-     "gefahr": "lawine",
-     "alle_tage": 30,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
-    },
-    {
-     "name": "Überwechteter Schneekamm zum Gipfelaufbau",
-     "von_z": 6300,
-     "bis_z": 6700,
+     "name": "Schmale, stark verwechtete Schneeschneide",
+     "von_z": 5486,
+     "bis_z": 6035,
      "baustein": "Firngrat",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 40,
+     "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -1331,48 +1378,114 @@
      "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Gipfelgrat mit Eistürmen und verschneitem Fels, Ausweichen nach Osten",
-     "von_z": 6700,
+     "name": "Immer steiler werdender Grat bis vor den Höcker",
+     "von_z": 6035,
+     "bis_z": 6310,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Querung um den Höcker (Hump)",
+     "von_z": 6310,
+     "bis_z": 6400,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Schneegrat hinauf zum Lager 4",
+     "von_z": 6400,
+     "bis_z": 6706,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Gipfelgrat mit wenig Fels, höchstens UIAA II",
+     "von_z": 6706,
      "bis_z": 7400,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
      "eis": 3,
      "steil_grad": 45,
-     "griffe": 2,
+     "griffe": 0,
      "haken": 0,
-     "fest": "normal",
+     "fest": null,
      "markant": false,
-     "gefahr": "wechte",
+     "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     },
     {
-     "name": "Steiler Eisaufschwung an der Nordostflanke zum Gipfel",
+     "name": "Zwischen Eistürmen und großen Eisblöcken",
      "von_z": 7400,
+     "bis_z": 7465,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
+    },
+    {
+     "name": "Vom Vorgipfel nach links, Stufen durch eine niedrige Wand, dann sehr schmale Schneide",
+     "von_z": 7465,
      "bis_z": 7556,
-     "baustein": "Eiswand",
+     "baustein": "Firngrat",
      "fels": 0,
      "eis": 4,
      "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": null,
-     "markant": false,
-     "gefahr": "lawine",
-     "alle_tage": 60,
-     "quelle": "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/"
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.summitjournal.com/blogs/scree/from-the-archive-minya-konka",
     "https://americanalpineclub.org/publications/aaj/gongga-shan-minya-konka-revisited/",
-    "https://summitpost.org/minya-konka-gongga-shan/150812"
+    "https://summitpost.org/minya-konka-gongga-shan/150812",
+    "https://en.wikipedia.org/wiki/Mount_Gongga",
+    "https://zhuanlan.zhihu.com/p/27458987"
    ],
    "gesucht": [
-    "Minya Konka climbing routes history northeast ridge southwest face American Alpine Journal",
-    "贡嘎山 登山史 路线 西北山脊 东北山脊 首登",
-    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude"
+    "Minya Konka 1932 first ascent Moore Burdsall northwest ridge camps altitude",
+    "Minya Konka 1932 northwest ridge Burdsall Moore camp III camp IV summit day ice slope hump description",
+    "贡嘎山 西北山脊 传统路线 C1 C2 C3 C4 营地海拔 坡度 驼峰 冲顶 路线详解"
    ],
    "offen": "Üblicher Abstieg auf dem Aufstiegsweg. Der Höcker muss dabei wieder überschritten werden, rund 80 m Abseilen sind belegt. Abschnitte und Punkte in Aufstiegsrichtung wie beim Normalweg, hinter dem Höcker geht es im Aufstieg runter",
    "gleich_wie": "ROUTE_MINYA_KONKA_NORTHWEST_RIDGE_1932_FIRST_ASCENT_ROUTE",
