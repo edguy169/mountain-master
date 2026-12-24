@@ -358,7 +358,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 150.1 Apennin (1 Ziele, 4 Einträge)
 
-- [ ] Corno Grande (2912 m), 4, `recherche/massiv_116/OBJ_EUROPE_OUTSIDE_ALPS_APENNINES_CORNO_GRANDE.json`
+- [x] Corno Grande (2912 m), 4, `recherche/massiv_116/OBJ_EUROPE_OUTSIDE_ALPS_APENNINES_CORNO_GRANDE.json`
 
 ### Stück 63.1 Steiner Alpen (3 Ziele, 0 Einträge)
 

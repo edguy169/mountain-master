@@ -1,0 +1,1295 @@
+{
+ "ziel": "OBJ_EUROPE_OUTSIDE_ALPS_APENNINES_CORNO_GRANDE",
+ "name": "Corno Grande",
+ "hoehe": 2912,
+ "lat": 42.46937,
+ "lon": 13.56506,
+ "gestein": [
+  {
+   "was": "Gipfelmassiv",
+   "gestein": "Dolomit",
+   "fest": "brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/Corno_Grande"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Hotel Campo Imperatore",
+   "lat": 42.4424,
+   "lon": 13.55901,
+   "z": 2130,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Franchetti",
+   "lat": 42.4778,
+   "lon": 13.5665,
+   "z": 2433,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+  },
+  {
+   "art": "scharte",
+   "name": "Sella del Brecciaio",
+   "lat": 42.46738,
+   "lon": 13.55383,
+   "z": 2506,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Vetta Orientale",
+   "lat": 42.4717,
+   "lon": 13.57061,
+   "z": 2903,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "gipfel",
+   "name": "Vetta Centrale",
+   "lat": 42.47079,
+   "lon": 13.56963,
+   "z": 2893,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CORNO_GRANDE_VIA_NORMALE_SELLA_DEL_BRECCIAIO",
+   "name": "Via Normale über die Sella del Brecciaio",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1573,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Francesco De Marchi, Francesco Di Domenico und Begleiter",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "EE",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Hotel Campo Imperatore",
+     "lat": 42.4424,
+     "lon": 13.55901,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella di Monte Aquila",
+     "lat": 42.45478,
+     "lon": 13.55904,
+     "z": 2335,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella del Brecciaio",
+     "lat": 42.46738,
+     "lon": 13.55383,
+     "z": 2506,
+     "genau": "belegt"
+    },
+    {
+     "name": "Conca degli Invalidi",
+     "lat": 42.47001,
+     "lon": 13.55935,
+     "z": 2648,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat an der Nordwestseite",
+     "lat": 42.4706,
+     "lon": 13.5628,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corno Grande, Westgipfel",
+     "lat": 42.46937,
+     "lon": 13.56506,
+     "z": 2912,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg zur Sella di Monte Aquila",
+     "von_z": 2130,
+     "bis_z": 2335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Weg und Schutt zur Sella del Brecciaio",
+     "von_z": 2335,
+     "bis_z": 2506,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Geröll in die Conca degli Invalidi",
+     "von_z": 2506,
+     "bis_z": 2648,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Steiles Geröll der Nordwestseite",
+     "von_z": 2648,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Felsstufen rechts umgehen, Grat zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2912,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340",
+    "https://www.montagna.tv/183343/gran-sasso-ditalia/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.vienormali.it/montagna/cima_scheda.asp?cod=340 (Via normale)",
+    "Corno Grande Gran Sasso via normale Direttissima Cresta Ovest via delle creste vetta occidentale dislivello descrizione",
+    "Gran Sasso Corno Grande prima salita Francesco De Marchi 1573 Direttissima primi salitori cresta ovest storia alpinistica vetta occidentale Calderone via parete nord"
+   ],
+   "offen": "Erstbesteigung am 19. August 1573 auf dem Weg der heutigen Normalroute. Linie zwischen den Sätteln geschätzt."
+  },
+  {
+   "id": "ROUTE_CORNO_GRANDE_VIA_DIRETTISSIMA",
+   "name": "Via Direttissima",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EE/F, I bis II, stellenweise III",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Hotel Campo Imperatore",
+     "lat": 42.4424,
+     "lon": 13.55901,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella di Monte Aquila",
+     "lat": 42.45478,
+     "lon": 13.55904,
+     "z": 2335,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella di Corno Grande",
+     "lat": 42.46156,
+     "lon": 13.56423,
+     "z": 2421,
+     "genau": "belegt"
+    },
+    {
+     "name": "Il Sassone",
+     "lat": 42.4652,
+     "lon": 13.56397,
+     "z": 2578,
+     "genau": "belegt"
+    },
+    {
+     "name": "Ausgesetzter Felsrücken (Schlüsselstelle)",
+     "lat": 42.468,
+     "lon": 13.5647,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corno Grande, Westgipfel",
+     "lat": 42.46937,
+     "lon": 13.56506,
+     "z": 2912,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zur Sella di Monte Aquila",
+     "von_z": 2130,
+     "bis_z": 2335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html"
+    },
+    {
+     "name": "Kamm zur Sella di Corno Grande",
+     "von_z": 2335,
+     "bis_z": 2421,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html"
+    },
+    {
+     "name": "Schutt zum Sassone",
+     "von_z": 2421,
+     "bis_z": 2578,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html"
+    },
+    {
+     "name": "Rinnen und kleine Wände, grün markiert",
+     "von_z": 2578,
+     "bis_z": 2790,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.iteredizioni.it/la-direttissima-corno-grande-descritta-stefano-ardito/"
+    },
+    {
+     "name": "Ausgesetzter Felsrücken",
+     "von_z": 2790,
+     "bis_z": 2830,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html"
+    },
+    {
+     "name": "Kleine Schuttmulde zum Gipfel",
+     "von_z": 2830,
+     "bis_z": 2912,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html",
+    "https://www.iteredizioni.it/la-direttissima-corno-grande-descritta-stefano-ardito/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html (Direttissima)",
+    "Seite geöffnet: https://www.iteredizioni.it/la-direttissima-corno-grande-descritta-stefano-ardito/ (Direttissima, Ardito)",
+    "Corno Grande Gran Sasso via normale Direttissima Cresta Ovest via delle creste vetta occidentale dislivello descrizione",
+    "Gran Sasso Corno Grande prima salita Francesco De Marchi 1573 Direttissima primi salitori cresta ovest storia alpinistica vetta occidentale Calderone via parete nord"
+   ],
+   "offen": "Anfang des 20. Jahrhunderts von römischen Bergsteigern gefunden. Genaues Jahr unsicher (eine Liste nennt 1892), deshalb kein Jahr. Linie geschätzt."
+  },
+  {
+   "id": "ROUTE_CORNO_GRANDE_CRESTA_OVEST",
+   "name": "Cresta Ovest (Via delle Creste)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EE, I",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Hotel Campo Imperatore",
+     "lat": 42.4424,
+     "lon": 13.55901,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella di Monte Aquila",
+     "lat": 42.45478,
+     "lon": 13.55904,
+     "z": 2335,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella del Brecciaio",
+     "lat": 42.46738,
+     "lon": 13.55383,
+     "z": 2506,
+     "genau": "belegt"
+    },
+    {
+     "name": "Abzweig oberhalb der Conca degli Invalidi",
+     "lat": 42.4691,
+     "lon": 13.5588,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat mit Platten",
+     "lat": 42.4693,
+     "lon": 13.5625,
+     "z": 2790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corno Grande, Westgipfel",
+     "lat": 42.46937,
+     "lon": 13.56506,
+     "z": 2912,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg zur Sella di Monte Aquila",
+     "von_z": 2130,
+     "bis_z": 2335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/"
+    },
+    {
+     "name": "Weg zur Sella del Brecciaio",
+     "von_z": 2335,
+     "bis_z": 2506,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/"
+    },
+    {
+     "name": "Pfad bis über die Conca",
+     "von_z": 2506,
+     "bis_z": 2630,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/"
+    },
+    {
+     "name": "Aufstieg auf den Westgrat",
+     "von_z": 2630,
+     "bis_z": 2790,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/"
+    },
+    {
+     "name": "Grat mit Platten und einer ausgesetzten Stelle",
+     "von_z": 2790,
+     "bis_z": 2912,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/",
+    "https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.stefanoardito.it/2018/07/09/la-cresta-ovest-della-vetta-occidentale-del-corno-grande-gran-sasso-abruzzo/ (Cresta Ovest)",
+    "Seite geöffnet: https://www.winterseason.it/item/corno-grande-direttissima-gran-sasso-trekking-escursioni.html (Via delle Creste)",
+    "Corno Grande Gran Sasso via normale Direttissima Cresta Ovest via delle creste vetta occidentale dislivello descrizione",
+    "Gran Sasso Corno Grande prima salita Francesco De Marchi 1573 Direttissima primi salitori cresta ovest storia alpinistica vetta occidentale Calderone via parete nord"
+   ],
+   "offen": "Erstbegehung nicht gefunden. Linie auf dem Grat geschätzt."
+  },
+  {
+   "id": "ROUTE_CORNO_GRANDE_CALDERONE_NORTH_SIDE_ROUTE",
+   "name": "Nordseite über den Calderone",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "F mit Firn",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Prati di Tivo",
+     "lat": 42.49916,
+     "lon": 13.5587,
+     "z": 1450,
+     "genau": "belegt"
+    },
+    {
+     "name": "La Madonnina",
+     "lat": 42.48735,
+     "lon": 13.56811,
+     "z": 2028,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rifugio Franchetti",
+     "lat": 42.4778,
+     "lon": 13.5665,
+     "z": 2433,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sella dei Due Corni",
+     "lat": 42.47426,
+     "lon": 13.56195,
+     "z": 2547,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Calderone-Becken",
+     "lat": 42.471,
+     "lon": 13.5665,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte rechts vom Gipfel",
+     "lat": 42.469,
+     "lon": 13.5656,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corno Grande, Westgipfel",
+     "lat": 42.46937,
+     "lon": 13.56506,
+     "z": 2912,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Madonnina",
+     "von_z": 1450,
+     "bis_z": 2028,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+    },
+    {
+     "name": "Vallone delle Cornacchie zur Franchettihütte",
+     "von_z": 2028,
+     "bis_z": 2433,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+    },
+    {
+     "name": "Gratschutt an der Sella dei Due Corni",
+     "von_z": 2433,
+     "bis_z": 2547,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+    },
+    {
+     "name": "Moräne und Schneefelder in das Becken",
+     "von_z": 2547,
+     "bis_z": 2700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+    },
+    {
+     "name": "Schmales steiles Stück zur Gipfelscharte",
+     "von_z": 2700,
+     "bis_z": 2860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+    },
+    {
+     "name": "Gipfelgrat der Normalroute",
+     "von_z": 2860,
+     "bis_z": 2912,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/routes/corno-grande-western-summit-via-calderone-glacier-corno-grande.html (Calderone)",
+    "Gran Sasso Corno Grande prima salita Francesco De Marchi 1573 Direttissima primi salitori cresta ovest storia alpinistica vetta occidentale Calderone via parete nord",
+    "Corno Grande via dal Calderone versante nord Rifugio Franchetti Passo del Cannone vetta occidentale salita ghiacciaio",
+    "Corno Grande planetmountain Calderone Luca Mazzoleni (in der Suche zur Nordseite gelesen)",
+    "Gulliver Corno Grande Vetta Occidentale normale invernale dal Calderone (in der Suche zur Nordseite gelesen)"
+   ],
+   "offen": "Beschreibung für Ende Mai bis Anfang Juli mit Steigeisen. Erstbegehung nicht gefunden. Linie im oberen Teil geschätzt."
+  },
+  {
+   "id": "MM_NEU_CORNO_GRANDE_CANALE_JANNETTA",
+   "name": "Canale Jannetta am Paretone (Vetta Orientale)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1922,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Enrico Jannetta, Michele Busiri, Mario Giaquinto, Raffaele Rossi, Raffaello Mattiangeli, Tavella",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Fels mit steilem Gras, Stellen bis III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Fuß des Paretone",
+     "lat": 42.47,
+     "lon": 13.583,
+     "z": 1730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grasbänder und Felsstufen",
+     "lat": 42.4705,
+     "lon": 13.579,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Farfalla",
+     "lat": 42.471,
+     "lon": 13.575,
+     "z": 2210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer großer Kanal",
+     "lat": 42.4714,
+     "lon": 13.5725,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vetta Orientale",
+     "lat": 42.4717,
+     "lon": 13.57061,
+     "z": 2903,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grashänge und brüchige Stufen",
+     "von_z": 1730,
+     "bis_z": 2210,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://certastampa.it/cronaca/51189-cento-anni-dalla-prima-salita-sul-paretone-del-gran-sasso.html"
+    },
+    {
+     "name": "Besserer Fels und bleibendes Schneefeld",
+     "von_z": 2210,
+     "bis_z": 2500,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://certastampa.it/cronaca/51189-cento-anni-dalla-prima-salita-sul-paretone-del-gran-sasso.html"
+    },
+    {
+     "name": "Großer Kanal zum Grat",
+     "von_z": 2500,
+     "bis_z": 2800,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://certastampa.it/cronaca/51189-cento-anni-dalla-prima-salita-sul-paretone-del-gran-sasso.html"
+    },
+    {
+     "name": "Üblicher Grat zum Ostgipfel",
+     "von_z": 2800,
+     "bis_z": 2903,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.loscarpone.cai.it/mondo-cai/dettaglio/cento-anni-fa-prima-salita-paretone-gran-sasso/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.loscarpone.cai.it/mondo-cai/dettaglio/cento-anni-fa-prima-salita-paretone-gran-sasso/",
+    "https://certastampa.it/cronaca/51189-cento-anni-dalla-prima-salita-sul-paretone-del-gran-sasso.html"
+   ],
+   "gesucht": [
+    "Gran Sasso Paretone Vetta Orientale vie storiche Jannetta 1922 Alessandri-Leone diretta 1966 Farfalla prima salita",
+    "Canale Jannetta Paretone 19 luglio 1922 (Lo Scarpone und Certa Stampa in der Suche gelesen)",
+    "planetmountain Canale Jannetta Vetta Orientale (nur Suchauszug gelesen, Seite ließ sich nicht öffnen)"
+   ],
+   "offen": "Erste Durchsteigung der Nordostwand am 19. Juli 1922, Wand fast 1500 Meter hoch. Endet auf der Vetta Orientale (2903 m). Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_CORNO_GRANDE_DIRETTA_ALESSANDRI",
+   "name": "Paretone, Diretta Alessandri (dritter Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1968,
+   "jahr_genau": "belegt",
+   "erstbegeher": "D. Alessandri, R. Furi, C. Leone",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD+, VI (V+ A0)",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Beginn des schrägen Bandes am Canale Jannetta",
+     "lat": 42.4713,
+     "lon": 13.574,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dritter Pfeiler, Mitte",
+     "lat": 42.4715,
+     "lon": 13.5727,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Seillängen",
+     "lat": 42.47165,
+     "lon": 13.5717,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vetta Orientale",
+     "lat": 42.4717,
+     "lon": 13.57061,
+     "z": 2903,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Längen mit der Stelle VI",
+     "von_z": 2400,
+     "bis_z": 2520,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinistidappennino.it/2024/08/26/diretta-alessandri/"
+    },
+    {
+     "name": "Pfeiler, IV bis V",
+     "von_z": 2520,
+     "bis_z": 2710,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinistidappennino.it/2024/08/26/diretta-alessandri/"
+    },
+    {
+     "name": "Obere Längen mit zweiter schwerer Stelle",
+     "von_z": 2710,
+     "bis_z": 2800,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinistidappennino.it/2024/08/26/diretta-alessandri/"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2903,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinistidappennino.it/2024/08/26/diretta-alessandri/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinistidappennino.it/2024/08/26/diretta-alessandri/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.alpinistidappennino.it/2024/08/26/diretta-alessandri/ (Diretta Alessandri)",
+    "Gran Sasso Paretone Vetta Orientale vie storiche Jannetta 1922 Alessandri-Leone diretta 1966 Farfalla prima salita"
+   ],
+   "offen": "Am 21. Juli 1968, 13 Längen, rund 500 Meter Kletterweg. Endet auf der Vetta Orientale. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_CORNO_GRANDE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Via Normale)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "EE",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Hotel Campo Imperatore",
+     "lat": 42.4424,
+     "lon": 13.55901,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella di Monte Aquila",
+     "lat": 42.45478,
+     "lon": 13.55904,
+     "z": 2335,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella del Brecciaio",
+     "lat": 42.46738,
+     "lon": 13.55383,
+     "z": 2506,
+     "genau": "belegt"
+    },
+    {
+     "name": "Conca degli Invalidi",
+     "lat": 42.47001,
+     "lon": 13.55935,
+     "z": 2648,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat an der Nordwestseite",
+     "lat": 42.4706,
+     "lon": 13.5628,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corno Grande, Westgipfel",
+     "lat": 42.46937,
+     "lon": 13.56506,
+     "z": 2912,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg zur Sella di Monte Aquila",
+     "von_z": 2130,
+     "bis_z": 2335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Weg und Schutt zur Sella del Brecciaio",
+     "von_z": 2335,
+     "bis_z": 2506,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Geröll in die Conca degli Invalidi",
+     "von_z": 2506,
+     "bis_z": 2648,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Steiles Geröll der Nordwestseite",
+     "von_z": 2648,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Felsstufen rechts umgehen, Grat zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2912,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie die Via Normale.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CORNO_GRANDE_VIA_NORMALE_SELLA_DEL_BRECCIAIO"
+  },
+  {
+   "id": "MM_NEU_CORNO_GRANDE_ABSTIEG",
+   "name": "Abstieg über die Via Normale",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Hotel Campo Imperatore",
+     "lat": 42.4424,
+     "lon": 13.55901,
+     "z": 2130,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella di Monte Aquila",
+     "lat": 42.45478,
+     "lon": 13.55904,
+     "z": 2335,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sella del Brecciaio",
+     "lat": 42.46738,
+     "lon": 13.55383,
+     "z": 2506,
+     "genau": "belegt"
+    },
+    {
+     "name": "Conca degli Invalidi",
+     "lat": 42.47001,
+     "lon": 13.55935,
+     "z": 2648,
+     "genau": "belegt"
+    },
+    {
+     "name": "Grat an der Nordwestseite",
+     "lat": 42.4706,
+     "lon": 13.5628,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Corno Grande, Westgipfel",
+     "lat": 42.46937,
+     "lon": 13.56506,
+     "z": 2912,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Markierter Weg zur Sella di Monte Aquila",
+     "von_z": 2130,
+     "bis_z": 2335,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Weg und Schutt zur Sella del Brecciaio",
+     "von_z": 2335,
+     "bis_z": 2506,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Geröll in die Conca degli Invalidi",
+     "von_z": 2506,
+     "bis_z": 2648,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Steiles Geröll der Nordwestseite",
+     "von_z": 2648,
+     "bis_z": 2800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    },
+    {
+     "name": "Felsstufen rechts umgehen, Grat zum Gipfel",
+     "von_z": 2800,
+     "bis_z": 2912,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.vienormali.it/montagna/cima_scheda.asp?cod=340"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_CORNO_GRANDE_VIA_NORMALE_SELLA_DEL_BRECCIAIO"
+  }
+ ]
+}
