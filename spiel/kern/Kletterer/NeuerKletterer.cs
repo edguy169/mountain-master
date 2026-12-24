@@ -90,6 +90,36 @@ public sealed class NeuerKletterer
         return n;
     }
 
+    /// <summary>
+    /// Ein Hochträger (P163): entsteht wie jeder andere, mit Namen, Charakter und Aussehen. Punkte und Profil kommen aus seiner Stufe, Höhe und Kraft haben einen Mindestwert.
+    /// Für ihn zählen weder die Altersgrenzen der Neuen noch die Aufnahme in den Staatskader.
+    /// </summary>
+    internal static Kletterer AlsHochtraeger(Anlage anlage, Kartei kartei, Zufall r, Hochtraegerstufe stufe, string land, bool sherpa, int punkte, string profil, Schwerpunkt schwerpunkt, int hoehe, int kraft, int jahr)
+    {
+        var n = new NeuerKletterer(anlage, kartei, jahr) { _hochtraeger = true };
+        for (int versuch = 0; ; versuch++)
+        {
+            n.Alter = (int)r.RandInt(Hochtraegerregeln.AlterVon, Hochtraegerregeln.AlterBis);
+            var (ort, ist) = sherpa ? (anlage.WuerfleSherpaOrt(r), true) : anlage.WuerfleHeimat(r, land);
+            n.SetzeHeimat(land, ort);
+            n.SherpaGewaehlt = ist ?? n.WuerfleSherpaAmOrt(r);
+            if (n.WuerfleName(r)) break;
+            if (versuch == 100) throw new NamenAusgegangen(n.Namensliste);
+        }
+        n.WuerfleAussehen(r);
+        double[] anteile = { n.Sherpa ? 0 : 40, 30, 20, 9, 1 };
+        n.Talent = r.Choices(Enum.GetValues<Talentstufe>(), anteile)[0];
+        n.Schwerpunkt = schwerpunkt; n.Punkte = punkte;
+        var hoechstens = Enumerable.Range(0, Begriffe.AnzahlFaehigkeiten).Select(i => n.Hoechstwert((Faehigkeit)i)).ToArray();
+        var mindestens = Enumerable.Repeat(1, Begriffe.AnzahlFaehigkeiten).ToArray(); mindestens[(int)Faehigkeit.Hoehe] = hoehe; mindestens[(int)Faehigkeit.Kraft] = kraft;
+        n.Werte = Profile.Verteile(r, punkte, Profile.Gewichte(profil), hoechstens, mindestens);
+        n.WuerfleCharakter(r);
+        var k = n.Fertig(kartei, r);
+        k.Hochtraeger = stufe;
+        return Teams.MitEigenemGesicht(anlage, k, r);
+    }
+    private bool _hochtraeger;
+
     /// <summary>Heimat, Name und Aussehen. Sind am Ort alle Namen vergeben, wird eine andere Heimat gewürfelt.</summary>
     private void WuerflePerson(Zufall r, bool frau)
     {
@@ -155,8 +185,13 @@ public sealed class NeuerKletterer
         var (ort, sherpa) = _a.WuerfleHeimat(r, land);
         SetzeHeimat(land, ort);
         Alter = r.Choice(AlterWahl);
+        SherpaGewaehlt = sherpa ?? WuerfleSherpaAmOrt(r);
+    }
+
+    private bool WuerfleSherpaAmOrt(Zufall r)
+    {
         var anteile = _a.Namen.Anteile(Land, Heimat, Math.Max(Startregeln.ErstesJahr, Jahr - Alter + 18));
-        SherpaGewaehlt = sherpa ?? anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
+        return anteile.TryGetValue(Namen.Sherpa, out double s) && r.Random() * anteile.Values.Sum() < s;
     }
 
     /// <summary>
@@ -227,6 +262,7 @@ public sealed class NeuerKletterer
         void Nein(TextRef t) => l.Add(new Einwand(NeuerSchritt.Heimat, t));
         if (!_a.Laender.Contains(Land)) { Nein(TextRef.Von("kletterer.fehler_land")); return; }
         if (!HeimatGibtEs) Nein(TextRef.Von("kletterer.fehler_ort"));
+        if (_hochtraeger) return;
         if (!Startregeln.Aufnahme(Land, Jahr)) Nein(TextRef.Von("kletterer.fehler_china_zu"));
         else if (!AlterWahl.Contains(Alter))
         {
@@ -261,8 +297,8 @@ public sealed class NeuerKletterer
     {
         void Nein(TextRef t, string? bezug = null) => l.Add(new Einwand(NeuerSchritt.Talent, t, bezug));
         if (!Enum.IsDefined(Talent) || !Enum.IsDefined(Schwerpunkt)) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
-        if (!Startregeln.TalentErlaubt(Land, Jahr, Talent, Alter)) Nein(TextRef.Von("kletterer.fehler_talent_kader"));
-        if (Vorlage is null && !PunkteWahl.Contains(Punkte)) { Nein(TextRef.Von("kletterer.fehler_punkte", ("punkte", Punkte))); return; }
+        if (!_hochtraeger && !Startregeln.TalentErlaubt(Land, Jahr, Talent, Alter)) Nein(TextRef.Von("kletterer.fehler_talent_kader"));
+        if (Vorlage is null && !_hochtraeger && !PunkteWahl.Contains(Punkte)) { Nein(TextRef.Von("kletterer.fehler_punkte", ("punkte", Punkte))); return; }
         if (Werte.Length != Begriffe.AnzahlFaehigkeiten) { Nein(TextRef.Von("kletterer.fehler_talent")); return; }
         bool werteGehen = true;
         for (int i = 0; i < Werte.Length; i++)

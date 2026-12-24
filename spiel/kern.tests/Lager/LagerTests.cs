@@ -261,6 +261,22 @@ public static class LagerTests
     // ---- Spielstand, Tempo, Dateien ------------------------------------------------------------------------------------------------------------
 
     [Pruefung]
+    public static void Hochtraeger_bekommen_ihre_Ausruestung()
+    {
+        // Muster vom Everest wie in verfahren/spiel/packliste.py, das Konzept nennt 12.304 M, 34 Stück Fixseil und 307 kg für 12 Kletterer und 20 Hochträger (P140)
+        Packfeld E(int steil, double hoehe, int fels = 0, int eis = 0, int spalten = 0, bool law = false) => new(steil, hoehe, fels, eis, 0, 0, spalten, 0, law, true);
+        var everest = Enumerable.Repeat(E(25, 120, eis: 3, spalten: 3), 5).Concat(Enumerable.Repeat(E(10, 60, spalten: 1), 4)).Concat(Enumerable.Repeat(E(42, 100, eis: 3, law: true), 11)).Concat(Enumerable.Repeat(E(35, 90, eis: 2), 8)).Append(E(50, 15, 4, 3)).ToArray();
+        var leute = Enumerable.Repeat((5.0, 5.0), 12).ToArray(); var mit = P.Packliste.Baue(everest, everest, leute, 1963, Stil.Belagerung, lagerAusMaterial: true, hochtraeger: 20);
+        Nah(12304, mit.Preis, 1e-9, "Preis"); Ist.Gleich(34, mit[Packliste.Fixseil]!.Menge, "Fixseile"); Nah(307, mit.Kg, 1, "Gewicht"); Ist.Gleich(16, mit[Teil.Seil]!.Menge, "ein Seil je Zweierseilschaft, auch bei den Hochträgern");
+        var traeger = mit.Zeilen.Where(z => z.FuerHochtraeger).ToArray(); Ist.Folge(new[] { Teil.Steigeisen, Teil.Pickel, Teil.Helm, Teil.Steigklemmen, Packliste.Biwaksack }, traeger.Select(z => z.Teil).ToArray(), "Steigeisen, Pickel, Helm, Steigklemmen und Biwaksack"); Ist.Wahr(traeger.All(z => z.Menge == 20 && !z.Reserve), "für jeden eins"); Nah(200 * 20, traeger.Sum(z => z.Preis), 1e-9, "200 M je Hochträger");
+        // The Nose zu viert: mit zwei Hochträgern 400 M mehr und ein Seil für die beiden, auch wenn die Route weder Steigeisen noch Pickel braucht
+        var g = Probenhilfe.Gelaende(Ort.Yosemite); Packfeld[] Weg(string n) => LagerProbe.Kette(g, g.Routen.First(r => r.Name == n)); var vier = Enumerable.Repeat((7.0, 4.0), 4).ToArray(); var ohne = P.Packliste.Baue(Weg("The Nose"), Weg("East Ledges"), vier, 1963, Stil.Unterstuetzt); var zwei = P.Packliste.Baue(Weg("The Nose"), Weg("East Ledges"), vier, 1963, Stil.Unterstuetzt, hochtraeger: 2);
+        Nah(400 + 90, zwei.Preis - ohne.Preis, 1e-9, "Ausrüstung und Seil für zwei"); Ist.Wahr(zwei[Teil.Steigeisen] is null, "die Kletterer brauchen dort keine Steigeisen");
+        double[] Last(Packergebnis p) => P.Packliste.Verteile(p, 0, 1, new[] { 40.0, 40, 40, 40 }, out _); Nah(Last(ohne).Sum() + 3.5, Last(zwei).Sum(), .11, "was die Hochträger anhaben, trägt niemand sonst");
+        Ist.Wahr(KletterHilfe.Kern.Texte.Gibt("lager.grund_hochtraeger"), "Text dazu");
+    }
+
+    [Pruefung]
     public static void Lager_im_Spielstand_und_Tempo()
     {
         var kern = KletterHilfe.Neu(5); kern.Betrete(Ort.Eiger); kern.BaueWelt(1966, 5); var g = kern.Gelaende!; var tag = new DateOnly(1966, 2, 1);

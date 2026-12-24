@@ -67,7 +67,7 @@ public static class Teams
     /// Gewürfelte Leute bekommen ihr eigenes Gesicht aus ihrer Zahl (P313), nicht eines der 30 fertigen. Die 30 sind die
     /// Auswahl für den, der selbst baut.
     /// </summary>
-    private static Kletterer MitEigenemGesicht(Anlage anlage, Kletterer k, Zufall r)
+    internal static Kletterer MitEigenemGesicht(Anlage anlage, Kletterer k, Zufall r)
     {
         k.Wahl = null;
         k.Zahl = r.RandRange(1L << 31);

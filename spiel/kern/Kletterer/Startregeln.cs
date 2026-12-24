@@ -139,7 +139,7 @@ public sealed class Profile
     /// Verteilt die Punkte genau: die Summe aus Gewicht mal Wert minus 0,55 mal Wert mal Wert ist am größten. Gehen mehrere
     /// Verteilungen gleich gut auf, entscheidet das Los (jede mit gleicher Chance).
     /// </summary>
-    public static byte[] Verteile(Zufall r, int punkte, IReadOnlyList<int> gewichte, IReadOnlyList<int> hoechstens)
+    public static byte[] Verteile(Zufall r, int punkte, IReadOnlyList<int> gewichte, IReadOnlyList<int> hoechstens, IReadOnlyList<int>? mindestens = null)
     {
         int n = gewichte.Count;
         // In ganzen Zahlen rechnen (mal 100), damit "gleich gut" genau ist.
@@ -149,7 +149,7 @@ public sealed class Profile
         best[n][0] = 0; wege[n][0] = 1;
         for (int i = n - 1; i >= 0; i--)
             for (int p = 0; p <= punkte; p++)
-                for (int w = 1; w <= hoechstens[i] && Startregeln.Kosten(w) <= p; w++)
+                for (int w = mindestens?[i] ?? 1; w <= hoechstens[i] && Startregeln.Kosten(w) <= p; w++)
                 {
                     long rest = best[i + 1][p - Startregeln.Kosten(w)];
                     if (rest == long.MinValue) continue;
@@ -163,7 +163,7 @@ public sealed class Profile
         for (int i = 0; i < n; i++)
         {
             double los = r.Random() * wege[i][offen];
-            for (int w = 1; w <= hoechstens[i] && Startregeln.Kosten(w) <= offen; w++)
+            for (int w = mindestens?[i] ?? 1; w <= hoechstens[i] && Startregeln.Kosten(w) <= offen; w++)
             {
                 int danach = offen - Startregeln.Kosten(w);
                 if (best[i + 1][danach] == long.MinValue || best[i + 1][danach] + 100L * gewichte[i] * w - 55L * w * w != best[i][offen]) continue;

@@ -119,6 +119,8 @@ public static class Bezeichnungen
         ["gemischt"] = "kletterer.typ_gemischt",
     };
 
+    private static readonly string[] Hochtraeger = { "kletterer.hochtraeger_einfach", "kletterer.hochtraeger_solide", "kletterer.hochtraeger_sehr_gut", "kletterer.hochtraeger_spitze" };
+    public static string Schluessel(Hochtraegerstufe s) => Hochtraeger[(int)s];
     public static string Schluessel(Faehigkeit f) => Nach[f.Code()];
     public static string Schluessel(Vorlagenstufe s) => Stufen[s];
     public static string Schluessel(Talentstufe t) => Nach[t.Code()];

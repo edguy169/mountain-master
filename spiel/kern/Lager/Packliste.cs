@@ -17,13 +17,15 @@ public readonly record struct Packfeld(int Steil, double Hoehe, int Fels = 0, in
 /// <param name="Teil">Kennung wie in <see cref="Ausruestung"/>, dazu fixseil und abseilhaken.</param>
 /// <param name="Reserve">Nur für alle Fälle, nicht nötig.</param>
 /// <param name="Grund">Schlüssel des Textes, warum es auf der Liste steht.</param>
-public sealed record Packzeile(string Teil, Modell? Modell, int Menge, double Preis, double Kg, bool Reserve, string Grund);
+/// <param name="FuerHochtraeger">Gehört den Hochträgern, jeder trägt und behält seins (P140).</param>
+public sealed record Packzeile(string Teil, Modell? Modell, int Menge, double Preis, double Kg, bool Reserve, string Grund, bool FuerHochtraeger = false);
 
 public sealed record Packergebnis(double Stunden, int Naechte, IReadOnlyList<Packzeile> Zeilen)
 {
     public double Preis => Zeilen.Sum(z => z.Preis);
     public double Kg => Wetter.AufZehntel(Zeilen.Sum(z => z.Kg));
-    public Packzeile? this[string teil] => Zeilen.FirstOrDefault(z => z.Teil == teil);
+    /// <summary>Die Zeile der Kletterer zu diesem Teil. Was die Hochträger bekommen, steht in eigenen Zeilen.</summary>
+    public Packzeile? this[string teil] => Zeilen.FirstOrDefault(z => z.Teil == teil && !z.FuerHochtraeger);
 }
 
 /// <summary>Welche Teile ein Team für eine Linie, einen Stil und ein Jahr braucht (P140). Gegenstück zu verfahren/spiel/packliste.py.</summary>
@@ -56,7 +58,8 @@ public sealed class Packliste
     /// <param name="frei">Der Schalter Frei: Es wird nicht mit Haken geklettert.</param>
     /// <param name="hakenStecken">Haken und Abseilstände stecken schon.</param>
     /// <param name="lagerAusMaterial">Expedition mit Lagern, dann schlafen alle dort.</param>
-    public Packergebnis Baue(IReadOnlyList<Packfeld> auf, IReadOnlyList<Packfeld> ab, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr, Stil stil = Stil.Alpinstil, bool frei = false, bool hakenStecken = false, bool lagerAusMaterial = false)
+    /// <param name="hochtraeger">So viele Hochträger kommen mit. Jeder bekommt seine Ausrüstung, und auch sie gehen zu zweit am Seil.</param>
+    public Packergebnis Baue(IReadOnlyList<Packfeld> auf, IReadOnlyList<Packfeld> ab, IReadOnlyList<(double Fels, double Eis)> koennen, int jahr, Stil stil = Stil.Alpinstil, bool frei = false, bool hakenStecken = false, bool lagerAusMaterial = false, int hochtraeger = 0)
     {
         int n = koennen.Count;
         bool ohneSeil = stil == Stil.AlleinOhneSeil;
@@ -87,16 +90,16 @@ public sealed class Packliste
         foreach (var f in auf) if ((f.Steil >= _fixFels && f.Fels >= _fixWert) || (f.Steil >= _fixEis && f.Eis >= _fixWert)) fixMeter += f.Hoehe / Math.Sin(Math.Max(40, Math.Min(89, f.Steil)) * (Math.PI / 180));
         int fix = stil >= Stil.Selbststaendig ? (int)Math.Ceiling(fixMeter / _fixM) : 0, staende = hakenStecken ? 0 : (int)Math.Ceiling(abseil / _abMeter);
         // Bei der Belagerung geht nur eine Gruppe voraus
-        int paare = Math.Max(1, (n + 1) / 2), vorsteiger = stil == Stil.Belagerung ? Math.Min(paare, 3) : paare;
+        int paare = Math.Max(1, (n + 1) / 2), seile = Math.Max(1, (n + hochtraeger + 1) / 2), vorsteiger = stil == Stil.Belagerung ? Math.Min(paare, 3) : paare;
 
         var l = new List<Packzeile>();
-        void Nimm(string teil, int menge, string grund, bool reserve = false)
+        void Nimm(string teil, int menge, string grund, bool reserve = false, bool traeger = false)
         {
             var m = teil == Schlafsack ? _markt.Teil(teil).Modelle.First(x => x.GibtEs(jahr)) : Neuestes(teil, jahr)!;
             if (teil == Schlafplatz) menge = (int)Math.Ceiling(menge / (double)m.Werte.GetProperty("personen").GetInt32());
-            l.Add(new Packzeile(teil, m, menge, Preis(m, jahr) * menge, Wetter.AufZehntel(m.Kg * menge), reserve, grund));
+            l.Add(new Packzeile(teil, m, menge, Preis(m, jahr) * menge, Wetter.AufZehntel(m.Kg * menge), reserve, grund, traeger));
         }
-        if (!ohneSeil && (sichernFels || sichernEis || abseilen || weg.Any(f => f.Spalten > 0))) Nimm(Teil.Seil, paare, "lager.grund_seil");
+        if (!ohneSeil && (sichernFels || sichernEis || abseilen || weg.Any(f => f.Spalten > 0))) Nimm(Teil.Seil, seile, "lager.grund_seil");
         else if (ohneSeil && abseilen) Nimm(Teil.Seil, 1, "lager.grund_seil_abseilen");
         if (weg.Any(f => f.Schnee && f.Steil >= _eisenGrad)) Nimm(Teil.Steigeisen, n, "lager.grund_steigeisen");
         if (weg.Any(f => f.Eis > 0 || (f.Schnee && f.Steil >= _pickelGrad) || f.Spalten > 0)) Nimm(Teil.Pickel, n, "lager.grund_pickel");
@@ -117,6 +120,7 @@ public sealed class Packliste
         else if (h >= _sackAb || lagerAusMaterial) Nimm(Biwaksack, n, "lager.grund_biwaksack_reserve", true);
         if (weg.Any(f => f.Fels >= _helm || f.Stein > 1e-5)) Nimm(Teil.Helm, n, "lager.grund_helm");
         if (jahr >= _suchgeraet && n > 1 && weg.Any(f => f.Lawine)) Nimm(Teil.Suchgeraet, n, "lager.grund_suchgeraet");
+        if (hochtraeger > 0) foreach (string teil in Hochtraegerregeln.Ausruestung) Nimm(teil, hochtraeger, "lager.grund_hochtraeger", traeger: true);
         if (fix > 0) l.Add(new Packzeile(Fixseil, null, fix, fix * MaterialPreis(jahr), fix * _fixKg, false, "lager.grund_fixseil"));
         if (staende > 0) l.Add(new Packzeile(Abseilhaken, null, staende, staende * _hakenPreis, Wetter.AufZehntel(staende * _hakenKg), false, "lager.grund_abseilhaken"));
         return new Packergebnis(h, naechte, l);
@@ -148,6 +152,7 @@ public sealed class Packliste
         var gemeinsam = new List<double>();
         foreach (var z in p.Zeilen)
         {
+            if (z.FuerHochtraeger) continue;        // Jeder Hochträger hat seine Sachen an
             double je = z.Kg / z.Menge;
             bool eigen = z.Modell is not null && _markt.Teil(z.Teil).FuerJeden && z.Menge == n && z.Teil != Teil.Seil;
             for (int i = 0; i < z.Menge; i++) if (eigen) last[i] += je; else gemeinsam.Add(je);

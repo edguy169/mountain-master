@@ -59,7 +59,7 @@ public sealed partial class Spielkern
 
     private void SpeichereKletterer(JsonObject stand)
     {
-        if (Kartei.Anzahl > 0) stand[Kartei.ImStand] = Kartei.Speichern(Eigenschaften);
+        if (Kartei.GabEsWelche) stand[Kartei.ImStand] = Kartei.Speichern(Eigenschaften);
     }
 
     private void LadeKletterer(JsonObject stand)

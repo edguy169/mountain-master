@@ -25,6 +25,17 @@ public sealed partial class Kartei
         return k;
     }
 
+    /// <summary>Nimmt jemanden heraus, der nicht mehr gebraucht wird. Seine Nummer bekommt niemand mehr, sein Name ist wieder frei.</summary>
+    internal void Entferne(Kletterer k)
+    {
+        if (!_nachNummer.Remove(k.Nummer)) return;
+        _alle.Remove(k);
+        _namen.Remove(k.Name);
+    }
+
+    /// <summary>Gab es je jemanden? Auch in einer leeren Kartei zählt die Nummer weiter.</summary>
+    internal bool GabEsWelche => _naechste > 1;
+
     private void Trage(Kletterer k)
     {
         _nachNummer.Add(k.Nummer, k);

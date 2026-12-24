@@ -145,10 +145,13 @@ public sealed class Anlage
     /// </summary>
     public (string Ort, bool? Sherpa) WuerfleHeimat(Zufall r, string land)
     {
-        if (land == "NEPALESE") return r.Random() < _sherpaAnteil ? (r.Choices(_sherpaOrte.Was, _sherpaOrte.Gewichte)[0], true) : (WuerfleOrt(r, land), false);
+        if (land == "NEPALESE") return r.Random() < _sherpaAnteil ? (WuerfleSherpaOrt(r), true) : (WuerfleOrt(r, land), false);
         string ort = WuerfleOrt(r, land);
         return (ort, land == "INDIAN" && ort != SherpaOrtIndien ? false : null);
     }
+    /// <summary>Wo ein Sherpa aus Nepal wohnt, neun von zehn im Khumbu.</summary>
+    public string WuerfleSherpaOrt(Zufall r) => r.Choices(_sherpaOrte.Was, _sherpaOrte.Gewichte)[0];
+
     private const string SherpaOrtIndien = "Darjeeling";
     private readonly double _sherpaAnteil;
     private readonly (string[] Was, double[] Gewichte) _sherpaOrte;

@@ -43,6 +43,7 @@ public sealed partial class Kartei
         o["zahl"] = k.Zahl;
         o["miene"] = k.Miene;
         o["seit"] = k.Entstanden;
+        if (k.Hochtraeger is { } h) o["hochtraeger"] = (int)h;
         if (k.Wahl is { } w)
             o["wahl"] = new System.Text.Json.Nodes.JsonObject
             {
@@ -56,6 +57,7 @@ public sealed partial class Kartei
         k.Zahl = o["zahl"]!.GetValue<long>();
         k.Miene = o["miene"]!.GetValue<string>();
         k.Entstanden = o["seit"]!.GetValue<int>();
+        if (o["hochtraeger"] is { } h) k.Hochtraeger = h.GetValue<int>() is var s && s >= 0 && s <= (int)Hochtraegerstufe.Spitze ? (Hochtraegerstufe)s : throw new FormatException("hochtraeger");
         if (o["wahl"] is System.Text.Json.Nodes.JsonObject w)
             k.Wahl = new AussehenWahl
             {
