@@ -148,10 +148,10 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 97.1 Mount Kenya (4 Ziele, 17 Einträge)
 
-- [ ] Batian (5199 m), 10, `recherche/massiv_89/OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_BATIAN.json`
-- [ ] Nelion (5188 m), 2, `recherche/massiv_89/OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_NELION.json`
-- [ ] Point Lenana (4985 m), 3, `recherche/massiv_89/OBJ_AFRICA_EAST_AFRICA_POINT_LENANA.json`
-- [ ] Point John (4883 m), 2, `recherche/massiv_89/OBJ_AFRICA_EAST_AFRICA_POINT_JOHN.json`
+- [x] Batian (5199 m), 10, `recherche/massiv_89/OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_BATIAN.json`
+- [x] Nelion (5188 m), 2, `recherche/massiv_89/OBJ_EAST_AFRICA_MOUNT_KENYA_MASSIF_NELION.json`
+- [x] Point Lenana (4985 m), 3, `recherche/massiv_89/OBJ_AFRICA_EAST_AFRICA_POINT_LENANA.json`
+- [x] Point John (4883 m), 2, `recherche/massiv_89/OBJ_AFRICA_EAST_AFRICA_POINT_JOHN.json`
 
 ## Block M4 Asien 1 (Phase 2: 5 Stücke, 24 Ziele, 93 Einträge)
 

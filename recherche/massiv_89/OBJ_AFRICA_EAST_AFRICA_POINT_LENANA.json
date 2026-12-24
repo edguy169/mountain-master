@@ -1,0 +1,629 @@
+{
+ "ziel": "OBJ_AFRICA_EAST_AFRICA_POINT_LENANA",
+ "name": "Point Lenana",
+ "hoehe": 4985,
+ "lat": -0.155,
+ "lon": 37.31778,
+ "gestein": [
+  {
+   "was": "Gipfelstock",
+   "gestein": "Syenit und Phonolith",
+   "fest": "normal",
+   "quelle": "http://publications.americanalpineclub.org/articles/13201217621.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Point Lenana",
+   "lat": -0.155,
+   "lon": 37.31778,
+   "z": 4985,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+  },
+  {
+   "art": "huette",
+   "name": "Austrian Hut",
+   "lat": -0.1585,
+   "lon": 37.315,
+   "z": 4790,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+  },
+  {
+   "art": "lager",
+   "name": "Mackinder's Camp",
+   "lat": -0.166,
+   "lon": 37.297,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+  },
+  {
+   "art": "lager",
+   "name": "Shipton's Camp",
+   "lat": -0.127,
+   "lon": 37.311,
+   "z": 4200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE",
+   "name": "Naro-Moru-Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mackinder's Camp",
+     "lat": -0.166,
+     "lon": 37.297,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talschluss Teleki",
+     "lat": -0.161,
+     "lon": 37.312,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Austrian Hut",
+     "lat": -0.1585,
+     "lon": 37.315,
+     "z": 4790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Point Lenana",
+     "lat": -0.155,
+     "lon": 37.31778,
+     "z": 4985,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teleki-Tal",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    },
+    {
+     "name": "Steiler Schutt zur Hütte",
+     "von_z": 4600,
+     "bis_z": 4790,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4790,
+     "bis_z": 4985,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en-academic.com/dic.nsf/enwiki/11772547",
+    "https://en.wikipedia.org/wiki/Mount_Kenya"
+   ],
+   "offen": "Jahr nicht belegt, 1899 in unserer Liste ist nur die Zeit der Erstbesteigung des Batian. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
+    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
+    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
+    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
+    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
+    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_POINT_LENANA_CHOGORIA_ROUTE",
+   "name": "Chogoria-Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1920,
+   "erstbegeher": [
+    "Ernest Carr"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Bergwanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Minto's Hut",
+     "lat": -0.17,
+     "lon": 37.34,
+     "z": 4290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Weg unter Simba Col",
+     "lat": -0.162,
+     "lon": 37.332,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Simba Col",
+     "lat": -0.1575,
+     "lon": 37.325,
+     "z": 4620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Point Lenana",
+     "lat": -0.155,
+     "lon": 37.31778,
+     "z": 4985,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Oberes Gorges-Tal",
+     "von_z": 4290,
+     "bis_z": 4550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    },
+    {
+     "name": "Anstieg zum Sattel",
+     "von_z": 4550,
+     "bis_z": 4620,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    },
+    {
+     "name": "Schutt zum Gipfel",
+     "von_z": 4620,
+     "bis_z": 4985,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kenya",
+    "https://en-academic.com/dic.nsf/enwiki/11772547"
+   ],
+   "offen": "Weg in den 1920er Jahren von der Mission in Chogoria aus angelegt, genaues Jahr unsicher. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
+    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
+    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
+    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
+    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
+    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_POINT_LENANA_SIRIMON_ROUTE",
+   "name": "Sirimon-Weg",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Shipton's Camp",
+     "lat": -0.127,
+     "lon": 37.311,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anstieg zum Harris Tarn",
+     "lat": -0.145,
+     "lon": 37.319,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordflanke unter dem Gipfel",
+     "lat": -0.1525,
+     "lon": 37.319,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Point Lenana",
+     "lat": -0.155,
+     "lon": 37.31778,
+     "z": 4985,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nordtal",
+     "von_z": 4200,
+     "bis_z": 4550,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    },
+    {
+     "name": "Schutthang",
+     "von_z": 4550,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    },
+    {
+     "name": "Felsiger Gipfelanstieg",
+     "von_z": 4800,
+     "bis_z": 4985,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kenya",
+    "https://en-academic.com/dic.nsf/enwiki/11772547"
+   ],
+   "offen": "Jahr nicht belegt, 1950 in unserer Liste ist nicht gefunden. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
+    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
+    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
+    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
+    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
+    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_POINT_LENANA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Naro Moru)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mackinder's Camp",
+     "lat": -0.166,
+     "lon": 37.297,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talschluss Teleki",
+     "lat": -0.161,
+     "lon": 37.312,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Austrian Hut",
+     "lat": -0.1585,
+     "lon": 37.315,
+     "z": 4790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Point Lenana",
+     "lat": -0.155,
+     "lon": 37.31778,
+     "z": 4985,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teleki-Tal",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    },
+    {
+     "name": "Steiler Schutt zur Hütte",
+     "von_z": 4600,
+     "bis_z": 4790,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4790,
+     "bis_z": 4985,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en-academic.com/dic.nsf/enwiki/11772547",
+    "https://en.wikipedia.org/wiki/Mount_Kenya"
+   ],
+   "offen": "Jahr nicht belegt, 1899 in unserer Liste ist nur die Zeit der Erstbesteigung des Batian. Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
+    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
+    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
+    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
+    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
+    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE"
+  },
+  {
+   "id": "MM_NEU_POINT_LENANA_ABSTIEG",
+   "name": "Abstieg nach Naro Moru",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Bergwanderung",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Mackinder's Camp",
+     "lat": -0.166,
+     "lon": 37.297,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Talschluss Teleki",
+     "lat": -0.161,
+     "lon": 37.312,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Austrian Hut",
+     "lat": -0.1585,
+     "lon": 37.315,
+     "z": 4790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Point Lenana",
+     "lat": -0.155,
+     "lon": 37.31778,
+     "z": 4985,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Teleki-Tal",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    },
+    {
+     "name": "Steiler Schutt zur Hütte",
+     "von_z": 4600,
+     "bis_z": 4790,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    },
+    {
+     "name": "Gipfelaufbau",
+     "von_z": 4790,
+     "bis_z": 4985,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en-academic.com/dic.nsf/enwiki/11772547"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en-academic.com/dic.nsf/enwiki/11772547",
+    "https://en.wikipedia.org/wiki/Mount_Kenya"
+   ],
+   "offen": "Rückweg. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Mount Kenya Batian routes first ascents Diamond Buttress East Face Ice Window Diamond Couloir North Face West Face history",
+    "AAC Recon Mt. Kenya Batian East Face Ice Window North Face Diamond Couloir Equator Scott-Braithwaite first ascents 1970s",
+    "Mount Kenya West Face Batian 1930 Shipton Tilman West Ridge Southwest Ridge Howard Firmin 1946 North East Face Nelion routes grades",
+    "Mount Kenya East Face of Nelion first ascent 1963 NE Pillar of Nelion East Gate North Gate first ascent climbers",
+    "thecrag Nelion and Batian routes Mackinder's Route Normal Route Shipton De Graaf variation Darwin Glacier Ice Window first ascent",
+    "Mount Kenya Nelion South Face route Point John South East Gully first ascent Point Lenana Naro Moru Sirimon Chogoria history"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_POINT_LENANA_NARO_MORU_ROUTE"
+  }
+ ],
+ "bemerkung_fehlend": "Restliche Zustiegswege durch Wald und Moor (Meru, Kamweti, Burguret, Timau) sind nicht aufgenommen."
+}
