@@ -374,8 +374,9 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 207.1 Panmah Muztagh | 4 | 219 | HMA 8 m, Kachel 370 (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 219.1 High Hindu Kush, Noshaq | 21 | 1325 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 220.1 High Hindu Kush, Baba Tangi | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 221.1 Central Hindu Kush, Koh-e-Ka-Safed | 11 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 222.1 Central Hindu Kush, Koh-e Bandaka | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [ ] | 221.1 Central Hindu Kush, Koh-i-Marchech | 9 | 560 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [ ] | 221.2 Central Hindu Kush, Mir Samir | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [ ] | 222.1 Central Hindu Kush, Koh-e Bandaka | 2 | 150 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 238.1 Ganesh und Sringi | 6 | 668 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 239.1 Western Kokshaal-Too | 3 | 448 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 242.1 Bhutan Himalaya, Gangkhar Puensum | 2 | 390 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

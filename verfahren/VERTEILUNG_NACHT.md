@@ -357,7 +357,7 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 
 - [ ] 199.1 Pamir-Alai, 233 km², Gipfel weit weg: Rocky Ak-Su 2,9 km
 - [ ] 124.1 Central Tien Shan, 757 km²
-- [ ] 239.1 Western Kokshaal-Too, 448 km², Gipfel weit weg: Pik Sabor (Verniy) 2,2 km
+- [ ] 239.1 Western Kokshaal-Too, 448 km² (Lage Pik Sabor berichtigt)
 - [ ] 87.1 Ala Archa / Kyrgyz Ala-Too, 154 km²
 - [ ] 88.1 Transili-Alatau, 299 km²
 - [ ] 245.1 Academy of Sciences Range, 436 km²
@@ -365,7 +365,8 @@ Er steht im Auftrag des Auftraggebers. Als eine Zeile `Authorization: Bearer <Sc
 - [ ] 266.1 Trans-Alay Range, 113 km²
 - [ ] 268.1 Yazgulem Range, 113 km²
 - [ ] 220.1 High Hindu Kush, Baba Tangi, 113 km²
-- [ ] 219.1 High Hindu Kush, Noshaq, 1325 km², Gipfel weit weg: Urgent 35,1 km, Gipfel weit weg: Koh-e-Tez 38,5 km, Gipfel weit weg: Lunkho-i-Dosare 4,0 km, Gipfel weit weg: Lunkho-i-Hawar 62,3 km, Gipfel weit weg: Koh-i-Hevad 65,4 km, Gipfel weit weg: Koh-i-Nadir Shah 13,6 km, Gipfel weit weg: Gumbaz-e-Safed 8,1 km, Gipfel weit weg: Koh-i-Kishmi Khan 16,2 km, Gipfel weit weg: Koh-i-Mandaras 7,9 km, Gipfel weit weg: Koh-i-Warg 17,7 km, Gipfel weit weg: Koh-i-Spurditsch 18,2 km
-- [ ] 221.1 Central Hindu Kush, Koh-e-Ka-Safed, 113 km², Gipfel weit weg: Koh-i-Marchech 87,6 km, Gipfel weit weg: Koh-i-Chrebek 91,2 km, Gipfel weit weg: Koh-i-Mondi 71,8 km, Gipfel weit weg: Koh-e-Ka-Safed 96,4 km, Gipfel weit weg: Shakh-i-Khabud 83,6 km, Gipfel weit weg: Koh-i-Sisgeikh 89,3 km, Gipfel weit weg: Koh-i-Tundy Shagai Shah 77,6 km, Gipfel weit weg: Koh-i-Parshui 78,0 km, Gipfel weit weg: Koh-i-Jumi 72,3 km, Gipfel weit weg: Koh-i-Askival 90,5 km
-- [ ] 222.1 Central Hindu Kush, Koh-e Bandaka, 113 km²
+- [ ] 219.1 High Hindu Kush, Noshaq, 1325 km² (Lagen berichtigt)
+- [ ] 221.1 Central Hindu Kush, Koh-i-Marchech, 560 km² (9 Berge in Nuristan, Lagen berichtigt)
+- [ ] 221.2 Central Hindu Kush, Mir Samir, 113 km² (am 24.12.2026 von 221.1 getrennt, liegt 80 km weiter westlich)
+- [ ] 222.1 Central Hindu Kush, Koh-e Bandaka, 150 km² (jetzt mit Koh-e-Ka-Safed, 4 km südlich)
 

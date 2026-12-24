@@ -1,0 +1,43 @@
+# Bericht Nacht, Liste O, Tian Shan, Pamir, Hindukusch
+
+Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
+
+| Karte | Fläche | Felder | Routen, Verweise | MB | `pruefen.py`, `widerspruch.py` | Falsche Lagen, berichtigt |
+|---|---|---|---|---|---|---|
+
+## Höhen der NASA
+
+Der Schlüssel war am Anfang nicht da (Anhang kam nicht an, einmal nachgefragt). An den öffentlichen Vorschaubildern der NASA nachgesehen, wie viel sie je Karte gemessen hat, die Zahlen sind ungefähr.
+
+| Karte | gemessen |
+|---|---|
+| 245.1, 266.1, 268.1 | 0 % |
+| 199.1 | 7 % |
+| 221.2 Mir Samir | 68 % |
+| 259.1 | 90 % |
+| 87.1 | 94 % |
+| 239.1 | 99 % |
+| 220.1, 219.1 | mindestens 18 %, zu einem Teil gibt es keine Vorschau |
+| 124.1, 88.1, 221.1, 222.1 | unbekannt, keine Vorschau |
+
+Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
+
+## Lagen vor dem Bau geklärt
+
+- **Hindukusch und Kokshaal-Too.** Alle 36 Gipfellagen der Recherche am Gelände geprüft. Jede sitzt auf einem echten Gipfel. Die Kartenliste war bei 29 falsch oder ungenau, bis 96 km. Berichtigt in `daten/massivliste.json`.
+- **Höhen.** Bei Marchech, Langar Zom, Warg, Spurditsch und Pik Sabor passt die Höhe der Recherche zum Gelände, die der Kartenliste nicht. Ebenfalls berichtigt.
+- **221.1 geteilt.** Neun Berge stehen in Nuristan (jetzt 221.1), Mir Samir 80 km westlich (neu 221.2), Koh-e-Ka-Safed 4 km neben Bandaka (jetzt in 222.1).
+
+## Annahmen je Karte
+
+- Agenten laufen mit Opus 5.6.
+
+## Hängt
+
+Bisher nichts.
+
+## Fragen mit Vorschlag
+
+Der Vorschlag ist jeweils schon umgesetzt.
+
+1. **221.1 teilen?** Ja, sonst würde eine Karte 97 km Leere umfassen.

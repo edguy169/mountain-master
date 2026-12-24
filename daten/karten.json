@@ -7189,8 +7189,8 @@
      "km2": 1325,
      "grenzen": [
       36.192,
-      71.763,
-      36.829,
+      71.74,
+      36.885,
       72.507
      ],
      "ziele": [
@@ -7251,12 +7251,41 @@
   },
   {
    "nr": 221,
-   "name": "Central Hindu Kush, Koh-e-Ka-Safed",
+   "name": "Central Hindu Kush, Koh-i-Marchech",
    "welle": 4,
    "stuecke": [
     {
      "nr": "221.1",
-     "name": "Central Hindu Kush, Koh-e-Ka-Safed",
+     "name": "Central Hindu Kush, Koh-i-Marchech",
+     "art": "Massiv",
+     "welle": 4,
+     "massivliste": [
+      180
+     ],
+     "km2": 560,
+     "grenzen": [
+      35.64,
+      70.86,
+      35.985,
+      71.175
+     ],
+     "ziele": [
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MARCHECH",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_CHREBEK",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MONDI",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_SHAKH_I_KHABUD",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_SISGEIKH",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_TUNDY_SHAGAI_SHAH",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_PARSHUI",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_JUMI",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_ASKIVAL"
+     ],
+     "nachbarn": [],
+     "stand": "offen"
+    },
+    {
+     "nr": "221.2",
+     "name": "Central Hindu Kush, Mir Samir",
      "art": "Massiv",
      "welle": 4,
      "massivliste": [
@@ -7270,16 +7299,6 @@
       70.23
      ],
      "ziele": [
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MARCHECH",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_CHREBEK",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_MONDI",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_SHAKH_I_KHABUD",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_SISGEIKH",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_TUNDY_SHAGAI_SHAH",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_PARSHUI",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_JUMI",
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_I_ASKIVAL",
       "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_MIR_SAMIR"
      ],
      "nachbarn": [],
@@ -7300,15 +7319,16 @@
      "massivliste": [
       180
      ],
-     "km2": 113,
+     "km2": 150,
      "grenzen": [
-      36.126,
+      36.09,
       70.918,
       36.232,
       71.049
      ],
      "ziele": [
-      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_BANDAKA"
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_BANDAKA",
+      "OBJ_HINDU_KUSH_CENTRAL_HINDU_KUSH_KOH_E_KA_SAFED"
      ],
      "nachbarn": [],
      "stand": "offen"
