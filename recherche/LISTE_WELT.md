@@ -1442,7 +1442,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 232.1 Southern Patagonian Icefield, Cerro Murallón (3 Ziele, 8 Einträge)
 
-- [ ] Cerro Murallón (2656 m), 3, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON.json`
+- [x] Cerro Murallón (2656 m), 3, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON.json`
 - [ ] Cerro Riso Patrón (2550 m), 3, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_RISO_PATRON.json`
 - [ ] Cerro Don Bosco (2500 m), 2, `recherche/massiv_187/OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_DON_BOSCO.json`
 

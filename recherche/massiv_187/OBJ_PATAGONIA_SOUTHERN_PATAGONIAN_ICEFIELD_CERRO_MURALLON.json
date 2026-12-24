@@ -1,0 +1,1341 @@
+{
+ "ziel": "OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON",
+ "name": "Cerro Murallón",
+ "hoehe": 2831,
+ "lat": -49.79778,
+ "lon": -73.42478,
+ "gestein": [
+  {
+   "was": "Südostpfeiler",
+   "gestein": "Granit, grau mit Quarzadern, oben orange",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+  },
+  {
+   "was": "Gipfelplateau",
+   "gestein": "Eis mit Eispilzen über Granit",
+   "fest": null,
+   "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Ost- und Hauptgipfel",
+   "lat": -49.79778,
+   "lon": -73.42478,
+   "z": 2831,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/News.aspx?id=5943"
+  },
+  {
+   "art": "gipfel",
+   "name": "Westgipfel",
+   "lat": -49.7903,
+   "lon": -73.4476,
+   "z": 2770,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://thebmc.co.uk/News.aspx?id=5943"
+  },
+  {
+   "art": "markant",
+   "name": "Torre Ben",
+   "lat": -49.7955,
+   "lon": -73.4145,
+   "z": 2156,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ragnilecco.com/murallon-1984/"
+  },
+  {
+   "art": "lager",
+   "name": "Chateau am Südostpfeiler",
+   "lat": -49.8035,
+   "lon": -73.4152,
+   "z": 2000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+  },
+  {
+   "art": "markant",
+   "name": "Südostpfeiler",
+   "lat": -49.8025,
+   "lon": -73.416,
+   "z": 2328,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CERRO_MURALLN_NORTH_PILLAR_FIRST_ASCENT_ROUTE",
+   "name": "Nordostpfeiler (Ragni di Lecco, 1984)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1984,
+   "erstbegeher": "Carlo Aldè, Casimiro Ferrari, Paolo Vitali",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED+, VI 5.10 A2/A3 80°, 1300 m (Ferrari)",
+   "grad_uiaa": "VII (technisch A3)",
+   "wert_fels": 7,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Schneehöhle am Fuß des Pfeilers",
+     "lat": -49.7895,
+     "lon": -73.4085,
+     "z": 1320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sockel mit Fixseilen",
+     "lat": -49.7918,
+     "lon": -73.411,
+     "z": 1566,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Torre Ben",
+     "lat": -49.7935,
+     "lon": -73.413,
+     "z": 1876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf der Torre Ben (Biwak)",
+     "lat": -49.7955,
+     "lon": -73.4145,
+     "z": 2156,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": -49.797,
+     "lon": -73.4155,
+     "z": 2522,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eishang unter dem Plateau",
+     "lat": -49.798,
+     "lon": -73.4185,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Murallón (Ost- und Hauptgipfel)",
+     "lat": -49.79778,
+     "lon": -73.42478,
+     "z": 2831,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sockel des Pfeilers mit Fixseilen",
+     "von_z": 1320,
+     "bis_z": 1876,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ragnilecco.com/murallon-1984/"
+    },
+    {
+     "name": "Pfeiler zur Torre Ben",
+     "von_z": 1876,
+     "bis_z": 2156,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ragnilecco.com/murallon-1984/"
+    },
+    {
+     "name": "Oberer Pfeiler, frei, technisch und gemischt",
+     "von_z": 2156,
+     "bis_z": 2522,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.paolo-sonja.net/viaggi/patagonia/murallon.pdf"
+    },
+    {
+     "name": "Eisstufe unter dem Gipfelplateau",
+     "von_z": 2522,
+     "bis_z": 2700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://ragnilecco.com/murallon-1984/"
+    },
+    {
+     "name": "Gipfelplateau mit Eispilzen",
+     "von_z": 2700,
+     "bis_z": 2831,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ragnilecco.com/murallon-1984/"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Cerro Murallón Patagonia routes history Ragni 1984 Glowacz north pillar first ascent",
+    "Ferrari Aldè Vitali 1984 Cerro Murallon pilastro nord-est salita lunghezze corde fisse cima est descrizione via",
+    "Seite geöffnet https://ragnilecco.com/murallon-1984/ Nordostpfeiler 1984",
+    "Seite geöffnet https://www.paolo-sonja.net/viaggi/patagonia/murallon.pdf Nordostpfeiler 1984"
+   ],
+   "quellen": [
+    "https://ragnilecco.com/murallon-1984/",
+    "https://www.paolo-sonja.net/viaggi/patagonia/murallon.pdf",
+    "https://pataclimb.com/climbingareas/murallon.html",
+    "https://thebmc.co.uk/News.aspx?id=5943"
+   ],
+   "offen": "Verlauf (rund 700 m Fixseile bis zur Torre Ben, darüber rund 600 m V und V+ mit Technik, Eisstufe 70 bis 80 Grad, Gipfel im Sturm am 14.2.1984) ist belegt, die Höhen der Abschnitte und die Wegpunkte sind am Gelände geschätzt. Ragni und BMC nennen den erreichten Punkt Ost- und Hauptgipfel, Pataclimb sagt Ostgipfel und nicht Hauptgipfel. Manche Quellen nennen die Linie Nordpfeiler oder Nordostgrat."
+  },
+  {
+   "id": "ROUTE_CERRO_MURALLN_EAST_FACE",
+   "name": "Ostwand, El Valor del Miedo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2017,
+   "erstbegeher": "David Bacci, Matteo Bernasconi, Matteo Della Bordella",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6 A2 90°+",
+   "grad_uiaa": "VI (M6, A2)",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M6",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg der Eisrinne",
+     "lat": -49.8,
+     "lon": -73.405,
+     "z": 1610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneite Schulter",
+     "lat": -49.7998,
+     "lon": -73.4085,
+     "z": 1884,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixedlängen zum mittleren Schneefeld",
+     "lat": -49.7996,
+     "lon": -73.4105,
+     "z": 2129,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband links unter der Gipfelwand",
+     "lat": -49.7993,
+     "lon": -73.4125,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus der Gipfelwand",
+     "lat": -49.799,
+     "lon": -73.415,
+     "z": 2674,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Murallón (Ost- und Hauptgipfel)",
+     "lat": -49.79778,
+     "lon": -73.42478,
+     "z": 2831,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Sechs Längen Eisrinne mit überhängendem Ende",
+     "von_z": 1610,
+     "bis_z": 1884,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/"
+    },
+    {
+     "name": "Drei Mixedlängen über die Schulter",
+     "von_z": 1884,
+     "bis_z": 2129,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/"
+    },
+    {
+     "name": "Senkrechte Eisrinne und rund 300 m bis unter die Gipfelwand",
+     "von_z": 2129,
+     "bis_z": 2470,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 7,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/"
+    },
+    {
+     "name": "Gipfelwand, 200 m, letzte Länge technisch",
+     "von_z": 2470,
+     "bis_z": 2674,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 6,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/"
+    },
+    {
+     "name": "Leichtes Gehen zum Gipfel",
+     "von_z": 2674,
+     "bis_z": 2831,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro Murallón andeshandbook rutas cara este pilar norte",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/ El Valor del Miedo",
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html East Face El Valor del Miedo"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/",
+    "https://pataclimb.com/climbingareas/murallon.html",
+    "https://www.planetmountain.com/en/news/alpinism/patagonia-cerro-murallon-new-east-face-climb-by-ragni-di-lecco.html"
+   ],
+   "offen": "Grad und Verlauf aus dem AAJ (4. bis 6.2.2017, M6 A2 90°+, rund 1000 m). Höhen und Wegpunkte am Gelände geschätzt. Der AAJ nennt den erreichten Punkt Ostgipfel (rund 2770 m), er wird hier mit dem höchsten Punkt des Höhenrasters gleichgesetzt. Ein Versuch von Monnoyeur und Sourzac 1999 kam rund 350 m unter den Ausstieg."
+  },
+  {
+   "id": "ROUTE_CERRO_MURALLN_WEST_FACE",
+   "name": "Westseite und Nordwestgrat (Shipton 1961)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1961,
+   "erstbegeher": "Eric Shipton, Jack Ewer, Eduardo García, Cedomir Marangunic",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager auf dem Inlandeis",
+     "lat": -49.772,
+     "lon": -73.47,
+     "z": 2096,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang unter dem Nordwestgrat",
+     "lat": -49.781,
+     "lon": -73.461,
+     "z": 2119,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe im Nordwestgrat",
+     "lat": -49.7845,
+     "lon": -73.4565,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratrücken",
+     "lat": -49.787,
+     "lon": -73.452,
+     "z": 2525,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Westgipfel",
+     "lat": -49.7903,
+     "lon": -73.4476,
+     "z": 2759,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über das Inlandeis",
+     "von_z": 2096,
+     "bis_z": 2119,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf"
+    },
+    {
+     "name": "Heikle Stufe im Firn und Eis",
+     "von_z": 2119,
+     "bis_z": 2525,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf"
+    },
+    {
+     "name": "Gipfelgrat mit Eistürmen",
+     "von_z": 2525,
+     "bis_z": 2759,
+     "baustein": "Raueis und Eispilz",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Shipton Ewer García Marangunic 1961 Cerro Murallón west side climb ascent from ice cap description",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf Shipton 1961",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gone-with-the-wind/ Shipton 1961",
+    "Seite geöffnet https://www.paolo-sonja.net/viaggi/patagonia/murallon.pdf Shipton 1961"
+   ],
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1962_files/AJ%201962%20250-258%20Shipton%20Patagonia.pdf",
+    "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/",
+    "https://en.wikipedia.org/wiki/Cerro_Murall%C3%B3n",
+    "https://www.paolo-sonja.net/viaggi/patagonia/murallon.pdf"
+   ],
+   "offen": "Belegt ist der Anstieg von Nordwesten auf den langen Gipfelgrat im Januar 1961 in dichtem Nebel. Ob der höchste Punkt erreicht wurde, ist offen. Wikipedia nennt den 24.1., das Alpine Journal den Tag der Don-Bosco-Besteigung (25.1.). Linie und Werte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_SUEDWESTSEITE",
+   "name": "Südwestseite (Garibotti und Karo, 2003)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Rolando Garibotti, Silvo Karo",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leicht, mit Ski machbar",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Inlandeis südwestlich des Berges",
+     "lat": -49.803,
+     "lon": -73.475,
+     "z": 2147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Eisausläufer",
+     "lat": -49.798,
+     "lon": -73.458,
+     "z": 2334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eiszunge",
+     "lat": -49.795,
+     "lon": -73.452,
+     "z": 2387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -49.7903,
+     "lon": -73.4476,
+     "z": 2759,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke auf dem Gipfelplateau",
+     "lat": -49.7955,
+     "lon": -73.4325,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Murallón (Ost- und Hauptgipfel)",
+     "lat": -49.79778,
+     "lon": -73.42478,
+     "z": 2831,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Eiszungen vom Inlandeis",
+     "von_z": 2147,
+     "bis_z": 2387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/murallon.html"
+    },
+    {
+     "name": "Firnhänge zum Westgipfel",
+     "von_z": 2387,
+     "bis_z": 2759,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/murallon.html"
+    },
+    {
+     "name": "Plateau über den Zwischengipfel zum Hauptgipfel",
+     "von_z": 2759,
+     "bis_z": 2831,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5943"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Garibotti Karo 2003 Cerro Murallón southwest face first ascent to the summit AAJ",
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html Southwest face",
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5943 Garibotti Karo West Summit Main Summit"
+   ],
+   "quellen": [
+    "https://pataclimb.com/climbingareas/murallon.html",
+    "https://thebmc.co.uk/News.aspx?id=5943"
+   ],
+   "offen": "Belegt sind die leichten Eiszungen von Südwesten, der Westgipfel und der Weiterweg über einen Zwischengipfel zum Hauptgipfel (Oktober 2003). Nach dem Westgipfel geht es kurz runter und wieder hoch. Linie und Werte geschätzt."
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_LOST_WORLD",
+   "name": "Nordwestpfeiler, The Lost World",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Stefan Glowacz, Robert Jasper, Klaus Fengler",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V 5.10+ M8, 1100 m",
+   "grad_uiaa": "VII+ (M8)",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M8",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basis unter der Nordwand",
+     "lat": -49.779,
+     "lon": -73.433,
+     "z": 1383,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufen rechts des Pfeilers",
+     "lat": -49.7825,
+     "lon": -73.4355,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des ersten Pfeilers",
+     "lat": -49.7842,
+     "lon": -73.437,
+     "z": 2183,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steiler Felsteil des Hauptpfeilers",
+     "lat": -49.7855,
+     "lon": -73.439,
+     "z": 2431,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneepilze über dem Pfeiler",
+     "lat": -49.7885,
+     "lon": -73.443,
+     "z": 2644,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -49.7903,
+     "lon": -73.4476,
+     "z": 2759,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichtes Gelände und Eisrinne zum ersten Pfeiler",
+     "von_z": 1383,
+     "bis_z": 2183,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-hielo-continental-cerro-murallon-the-lost-world/"
+    },
+    {
+     "name": "Rissseillängen mit Steigeisen am Hauptpfeiler",
+     "von_z": 2183,
+     "bis_z": 2431,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-hielo-continental-cerro-murallon-the-lost-world/"
+    },
+    {
+     "name": "Sehr steiler Felsteil auf der Nordostseite",
+     "von_z": 2431,
+     "bis_z": 2560,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/climbing-notes/north-pillar-of-murallon-the-lost-world/"
+    },
+    {
+     "name": "Schneepilze und steile Firnfelder",
+     "von_z": 2560,
+     "bis_z": 2759,
+     "baustein": "Raueis und Eispilz",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-hielo-continental-cerro-murallon-the-lost-world/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro Murallón Patagonia routes history Ragni 1984 Glowacz north pillar first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/south-america-hielo-continental-cerro-murallon-the-lost-world/ The Lost World",
+    "Seite geöffnet https://alpinist.com/climbing-notes/north-pillar-of-murallon-the-lost-world/ The Lost World",
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html The Lost World"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-hielo-continental-cerro-murallon-the-lost-world/",
+    "https://alpinist.com/climbing-notes/north-pillar-of-murallon-the-lost-world/",
+    "https://pataclimb.com/climbingareas/murallon.html",
+    "https://thebmc.co.uk/News.aspx?id=5943"
+   ],
+   "offen": "Verlauf und Grad (V 5.10+ M8, rund 1100 m, ein Tag, 3.12.2003) belegt. BMC und Pataclimb sagen, der Hauptgipfel wurde nicht erreicht, der AAJ spricht vom Gipfel. Hier endet die Linie am Westgipfel. Höhen und Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_GONE_WITH_THE_WIND",
+   "name": "Nordpfeiler, Gone with the Wind (Vom Winde verweht)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2005,
+   "erstbegeher": "Stefan Glowacz, Robert Jasper",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7c+ A2 M4 (auch 9+ A2)",
+   "grad_uiaa": "IX+",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": "M4",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Eishöhle unter der Wand",
+     "lat": -49.787,
+     "lon": -73.4265,
+     "z": 1487,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg des unteren Pfeilers",
+     "lat": -49.789,
+     "lon": -73.428,
+     "z": 1630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des unteren Pfeilers",
+     "lat": -49.791,
+     "lon": -73.4292,
+     "z": 2107,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakband unter der Gipfelwand",
+     "lat": -49.793,
+     "lon": -73.43,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Kopfwand",
+     "lat": -49.7945,
+     "lon": -73.4305,
+     "z": 2558,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau über der Nordwand",
+     "lat": -49.796,
+     "lon": -73.43,
+     "z": 2700,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneehang zum Einstieg",
+     "von_z": 1487,
+     "bis_z": 1630,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/"
+    },
+    {
+     "name": "Unterer Pfeiler mit überhängenden Rissen",
+     "von_z": 1630,
+     "bis_z": 2107,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/"
+    },
+    {
+     "name": "Grat zwischen den beiden Pfeilerteilen",
+     "von_z": 2107,
+     "bis_z": 2350,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/"
+    },
+    {
+     "name": "Ausbauchender oberer Wandteil",
+     "von_z": 2350,
+     "bis_z": 2558,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/"
+    },
+    {
+     "name": "Ausstieg auf das Plateau",
+     "von_z": 2558,
+     "bis_z": 2700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro Murallón Patagonia routes history Ragni 1984 Glowacz north pillar first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/gone-with-the-wind/ Gone with the Wind",
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html Gone with the Wind"
+   ],
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/gone-with-the-wind/",
+    "https://publications.americanalpineclub.org/articles/12200627901",
+    "https://www.planetmountain.com/en/news/alpinism/glowacz-and-jasper-summit-murallon.html",
+    "https://pataclimb.com/climbingareas/murallon.html"
+   ],
+   "offen": "27 Seillängen, 7c+ A2 M4, rund 1000 bis 1200 m, Plateau am 13.11.2005. Die Quellen streiten, ob der höchste Punkt betreten wurde, die Linie endet auf dem Plateau. Höhen und Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_PILAR_DEL_SOL_NACIENTE",
+   "name": "Südostpfeiler, Pilar del Sol Naciente",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2012,
+   "erstbegeher": "Lise Billon, François Poncet, Jérémy Stagnetto, Jerome Sullivan, Pedro Angel Galan Diaz",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "7b A1 WI6 M6",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 8,
+   "mixed": "M6",
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf dem Gletscher",
+     "lat": -49.8065,
+     "lon": -73.412,
+     "z": 1453,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Pfeilerfuß",
+     "lat": -49.8045,
+     "lon": -73.414,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Chateau",
+     "lat": -49.8035,
+     "lon": -73.4152,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der orangefarbenen Gipfelwand",
+     "lat": -49.8025,
+     "lon": -73.416,
+     "z": 2328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mixedstelle unter dem Pfeilerkopf",
+     "lat": -49.8015,
+     "lon": -73.417,
+     "z": 2483,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Pfeilers",
+     "lat": -49.8,
+     "lon": -73.419,
+     "z": 2618,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Pfeiler",
+     "von_z": 1453,
+     "bis_z": 1650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+    },
+    {
+     "name": "Unteres Drittel mit deutlichen Rissen",
+     "von_z": 1650,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+    },
+    {
+     "name": "Grauer Granit mit Quarzadern",
+     "von_z": 2000,
+     "bis_z": 2328,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+    },
+    {
+     "name": "Orangefarbener überhängender Bug mit Verschneidung und zwei Dächern",
+     "von_z": 2328,
+     "bis_z": 2483,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+    },
+    {
+     "name": "Eis- und Mixedlänge zum Pfeilerkopf",
+     "von_z": 2483,
+     "bis_z": 2618,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 5,
+     "eis": 8,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201212114.pdf"
+    }
+   ],
+   "stufe": "A",
+   "gesucht": [
+    "Cerro Murallón andeshandbook rutas cara este pilar norte",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/13201212114.pdf Pillar of the Rising Sun",
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5943 Pilar del Sol Naciente",
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html Pilar del Sol Naciente"
+   ],
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201212114.pdf",
+    "https://thebmc.co.uk/News.aspx?id=5943",
+    "https://pataclimb.com/climbingareas/murallon.html"
+   ],
+   "offen": "32 Seillängen, 7b A1 WI6 M6, rund 1000 m, neun Tage, Oktober und November 2012. Endet am Kopf des Pfeilers, rund eine halbe Gehstunde unter dem Gipfel. Höhen und Wegpunkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südwestseite)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Rolando Garibotti, Silvo Karo",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Inlandeis südwestlich des Berges",
+     "lat": -49.803,
+     "lon": -73.475,
+     "z": 2147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Eisausläufer",
+     "lat": -49.798,
+     "lon": -73.458,
+     "z": 2334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eiszunge",
+     "lat": -49.795,
+     "lon": -73.452,
+     "z": 2387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -49.7903,
+     "lon": -73.4476,
+     "z": 2759,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke auf dem Gipfelplateau",
+     "lat": -49.7955,
+     "lon": -73.4325,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Murallón (Ost- und Hauptgipfel)",
+     "lat": -49.79778,
+     "lon": -73.42478,
+     "z": 2831,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Eiszungen vom Inlandeis",
+     "von_z": 2147,
+     "bis_z": 2387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/murallon.html"
+    },
+    {
+     "name": "Firnhänge zum Westgipfel",
+     "von_z": 2387,
+     "bis_z": 2759,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/murallon.html"
+    },
+    {
+     "name": "Plateau über den Zwischengipfel zum Hauptgipfel",
+     "von_z": 2759,
+     "bis_z": 2831,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5943"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html Southwest face",
+    "Seite geöffnet https://thebmc.co.uk/News.aspx?id=5943 West Summit Main Summit"
+   ],
+   "quellen": [
+    "https://pataclimb.com/climbingareas/murallon.html",
+    "https://thebmc.co.uk/News.aspx?id=5943"
+   ],
+   "offen": "Gleiche Linie wie die Südwestseite. Die Ostwandgruppe von 2017 verirrte sich beim Abstieg und seilte an einem großen Serac nach Süden zum Cono-Gletscher ab (rund zehn Mal). Nach dem Westgipfel geht es kurz runter und wieder hoch.",
+   "gleich_wie": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_SUEDWESTSEITE"
+  },
+  {
+   "id": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_ABSTIEG",
+   "name": "Abstieg über die Südwestseite",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Rolando Garibotti, Silvo Karo",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Inlandeis südwestlich des Berges",
+     "lat": -49.803,
+     "lon": -73.475,
+     "z": 2147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Eisausläufer",
+     "lat": -49.798,
+     "lon": -73.458,
+     "z": 2334,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Eiszunge",
+     "lat": -49.795,
+     "lon": -73.452,
+     "z": 2387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgipfel",
+     "lat": -49.7903,
+     "lon": -73.4476,
+     "z": 2759,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke auf dem Gipfelplateau",
+     "lat": -49.7955,
+     "lon": -73.4325,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cerro Murallón (Ost- und Hauptgipfel)",
+     "lat": -49.79778,
+     "lon": -73.42478,
+     "z": 2831,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Eiszungen vom Inlandeis",
+     "von_z": 2147,
+     "bis_z": 2387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/murallon.html"
+    },
+    {
+     "name": "Firnhänge zum Westgipfel",
+     "von_z": 2387,
+     "bis_z": 2759,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://pataclimb.com/climbingareas/murallon.html"
+    },
+    {
+     "name": "Plateau über den Zwischengipfel zum Hauptgipfel",
+     "von_z": 2759,
+     "bis_z": 2831,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://thebmc.co.uk/News.aspx?id=5943"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Seite geöffnet https://pataclimb.com/climbingareas/murallon.html Southwest face",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/el-valor-del-miedo/ Abstieg Südwestseite"
+   ],
+   "quellen": [
+    "https://pataclimb.com/climbingareas/murallon.html",
+    "https://thebmc.co.uk/News.aspx?id=5943"
+   ],
+   "offen": "Gleiche Linie wie die Südwestseite. Die Ostwandgruppe von 2017 verirrte sich beim Abstieg und seilte an einem großen Serac nach Süden zum Cono-Gletscher ab (rund zehn Mal). Nach dem Westgipfel geht es kurz runter und wieder hoch.",
+   "gleich_wie": "MM_NEU_OBJ_PATAGONIA_SOUTHERN_PATAGONIAN_ICEFIELD_CERRO_MURALLON_SUEDWESTSEITE"
+  }
+ ],
+ "bemerkung": "Die Massivliste führt den Berg mit 2656 m bei -49.7894/-73.4511, das sind 2,1 km neben dem höchsten Punkt des Höhenrasters (2807 m bei -49.7978/-73.4248). Verwendet sind diese Lage und 2831 m (AAJ)."
+}
