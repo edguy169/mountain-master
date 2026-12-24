@@ -111,6 +111,9 @@ public sealed partial class Spielkern : IDisposable
         try
         {
             var wuerfel = s.WuerfelWiederherstellen();
+            // Fehlen darf ein Teil, ältere Spielstände haben ihn noch nicht. Steht da aber etwas anderes, ist die Datei beschädigt
+            foreach (string teil in TeileImStand)
+                if (s.Stand[teil] is not (null or System.Text.Json.Nodes.JsonObject)) throw new FormatException(teil);
             LadeWelt(s.Stand);
             LadeBewegung(s.Stand);
             LadeLager(s.Stand);
@@ -131,6 +134,8 @@ public sealed partial class Spielkern : IDisposable
         _laedt = false;
         if (!ReferenceEquals(altesMassiv, Massiv)) altesMassiv?.Dispose();
     }
+    private static readonly string[] TeileImStand = { WeltAmBerg.ImStand, BewegungImStand, LagerImStand, LinienImStand, Kartei.ImStand, KoerperImStand, "werte" };
+
     /// <summary>Solange geladen wird, bleibt die alte Gegend offen. Vielleicht wird sie noch gebraucht.</summary>
     private bool _laedt;
 

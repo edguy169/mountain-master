@@ -42,6 +42,7 @@ public static class DatenLader
             }
         }
         catch (JsonException e) { Kaputt(bericht, anzeige, e); }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { bericht.Fehler(anzeige, "laden.nicht_lesbar", ("grund", e.Message)); }
         return liste;
     }
 

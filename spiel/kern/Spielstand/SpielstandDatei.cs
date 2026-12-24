@@ -62,7 +62,12 @@ public static class SpielstandDatei
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { throw new SpielstandException(e, "spielstand.nicht_lesbar", ("grund", e.Message)); }
 
         JsonObject wurzel;
-        try { wurzel = JsonNode.Parse(roh) as JsonObject ?? throw new SpielstandException("spielstand.kaputt_form"); }
+        try
+        {
+            wurzel = JsonNode.Parse(roh) as JsonObject ?? throw new SpielstandException("spielstand.kaputt_form");
+            _ = wurzel.Count;       // erst hier merkt .NET, dass ein Eintrag doppelt dasteht
+        }
+        catch (ArgumentException e) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
         catch (JsonException e) { var (k, w) = Texte.KaputtArt("spielstand.kaputt", "spielstand.kaputt_stelle", e); throw new SpielstandException(e, k, w); }
 
         int version = wurzel["version"] is JsonValue v && v.TryGetValue<int>(out int vi) ? vi : -1;
@@ -87,8 +92,9 @@ public static class SpielstandDatei
 
         Spielstand s;
         try { s = wurzel.Deserialize<Spielstand>(Optionen) ?? throw new SpielstandException("spielstand.leer"); }
-        catch (JsonException e) { throw new SpielstandException(e, "spielstand.format", ("grund", e.Message)); }
+        catch (Exception e) when (e is JsonException or ArgumentException or InvalidOperationException or NotSupportedException) { throw new SpielstandException(e, "spielstand.format", ("grund", e.Message)); }
         s.Version = ziel;
+        if (s.Stand is null) throw new SpielstandException("spielstand.leer");
         if (s.Wuerfel is null || s.Wuerfel.Z is null || s.Wuerfel.Z.Length != 624) throw new SpielstandException("spielstand.ohne_wuerfel");
         if (sicherung is not null) Schreibe(pfad, s);   // der alte Stand ist gesichert, jetzt liegt der neue an seiner Stelle
         uhr.Stop();

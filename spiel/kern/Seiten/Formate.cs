@@ -29,9 +29,10 @@ public sealed class Formate
     /// <summary>Zahl mit den Zeichen der Sprache, 4,550 oder 4.550. Eine Null hinter dem Komma fällt weg.</summary>
     public string Zahl(double wert, int stellen = 0)
     {
-        string s = Math.Abs(Math.Round(wert, stellen, MidpointRounding.AwayFromZero)).ToString("#,0." + new string('#', stellen), CultureInfo.InvariantCulture);
+        double r = Math.Round(wert, stellen, MidpointRounding.AwayFromZero);   // einmal gerundet, daraus kommen Ziffern und Minus
+        string s = Math.Abs(r).ToString("#,0." + new string('#', stellen), CultureInfo.InvariantCulture);
         s = s.Replace(",", "\u0001").Replace(".", T("seite.fmt_komma")).Replace("\u0001", T("seite.fmt_tausender"));
-        return Math.Round(wert, stellen) < 0 ? "\u2212" + s : s;
+        return r < 0 ? "\u2212" + s : s;
     }
 
     /// <summary>Höhe oder Strecke, gerechnet wird immer in Metern.</summary>

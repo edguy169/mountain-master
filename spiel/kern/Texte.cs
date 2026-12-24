@@ -52,6 +52,7 @@ public sealed class Texte
         var t = new Texte();
         t._en = LeseDatei(ordner, "en", bericht, fehlendIstFehler: true);
         t._de = LeseDatei(ordner, "de", bericht, fehlendIstFehler: false);
+        if (t._en.Count == 0) t._en = new(t._de.Where(p => p.Value.Length > 0), StringComparer.Ordinal);   // ohne Englisch bleibt Deutsch, sonst könnte niemand lesen, was kaputt ist
         foreach (var (schluessel, text) in t._de.ToList())
         {
             if (text.Length == 0) { t._de.Remove(schluessel); continue; }   // leer heißt: noch nicht übersetzt
@@ -90,7 +91,9 @@ public sealed class Texte
         catch (Exception e) when (e is IOException or UnauthorizedAccessException) { Melde("laden.nicht_lesbar", ("grund", e.Message)); return leer; }
         b.DateienGelesen++;
         b.BytesGelesen += roh.Length;
-        if (roh.Length == 0) return leer;   // eine ganz leere Datei ist für Deutsch erlaubt, für Englisch fällt es bei den Schlüsseln auf
+        // Deutsch darf leer sein, dann gilt Englisch. Ohne Englisch gäbe es im ganzen Spiel keinen Text
+        void Leer() { if (fehlendIstFehler) b.Fehler(anzeige, "laden.leer"); }
+        if (roh.Length == 0) { Leer(); return leer; }
         try
         {
             using var doc = JsonDocument.Parse(roh);
@@ -101,6 +104,7 @@ public sealed class Texte
                 if (p.Value.ValueKind == JsonValueKind.String) d[p.Name] = p.Value.GetString() ?? "";
                 else b.Hinweis(anzeige, "texte.kein_text", ("schluessel", p.Name));
             }
+            if (d.Count == 0) Leer();
             return d;
         }
         catch (JsonException e)

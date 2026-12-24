@@ -127,4 +127,114 @@ public static class SpielstandSeitenTests
         k.Uebernehme(gut);
         Ist.Gleich(Bild(andere.Kern), Bild(k), "ein heiler Stand lässt sich danach laden");
     }
+
+    // ---- B4 -------------------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Jede_beschaedigte_Datei_ergibt_einen_Satz_aus_den_Sprachdateien()
+    {
+        string ordner = NeuerOrdner();
+        try
+        {
+            string heil;
+            using (var s = new Spieler(ordner, 7))
+            {
+                string seite = GeheLos(s, 2);
+                s.Kern.Speichere();
+                heil = File.ReadAllText(s.Kern.SpielstandPfad!);
+            }
+            string Mit(Action<JsonObject> tun) { var o = JsonNode.Parse(heil)!.AsObject(); tun(o); return o.ToJsonString(); }
+            var dateien = new Dictionary<string, string>
+            {
+                ["Zähler des Würfels 700"] = Mit(o => o["wuerfel"]!["pos"] = 700),
+                ["Würfel ohne Art"] = Mit(o => o["wuerfel"]!.AsObject().Remove("art")),
+                ["Würfel mit falscher Art"] = Mit(o => o["wuerfel"]!["art"] = 5),
+                ["doppelter Eintrag ganz oben"] = heil.Replace("{\"version\":1,", "{\"version\":1,\"version\":1,"),
+                ["doppelter Eintrag im Stand"] = heil.Replace("\"seite\":", "\"seite\":\"x\",\"seite\":"),
+                ["laufende Tour ist eine Zahl"] = Mit(o => o["stand"]!["werte"]!["tour"] = 5),
+                ["Stand ist eine Zahl"] = Mit(o => o["stand"] = 5),
+                ["Stand fehlt ganz"] = Mit(o => o["stand"] = null),
+                ["Welt ist eine Zahl"] = Mit(o => o["stand"]!["welt"] = 5),
+                ["Kletterer ist eine Zahl"] = Mit(o => o["stand"]!["kletterer"] = 5),
+                ["abgeschnitten"] = heil[..(heil.Length / 2)],
+                ["leer"] = "",
+            };
+            foreach (var (name, inhalt) in dateien)
+            {
+                Ist.Wahr(inhalt != heil, name + " ist wirklich beschädigt");
+                using var s = new Spieler(ordner, 1);
+                GeheLos(s, 0);
+                string vorher = Bild(s.Kern);
+                File.WriteAllText(s.Kern.SpielstandPfad!, inhalt);
+                s.Sende("berg", "menue");
+                string meldung = s.Sende("menue", "laden")["meldung"]!.GetValue<string>();
+                Ist.Wahr(meldung.StartsWith("The saved game ", StringComparison.Ordinal) || meldung.StartsWith("The climbers in the saved game", StringComparison.Ordinal), $"{name}, der Spieler bekommt einen Satz und nicht '{meldung}'");
+                Ist.Wahr(vorher == Bild(s.Kern), name + ", das Spiel läuft unverändert weiter");
+            }
+        }
+        finally { Ort.Aufraeumen(ordner); }
+    }
+
+    // ---- C5 bis C7 --------------------------------------------------------------------------------------------------------------
+
+    [Pruefung]
+    public static void Zahlen_unter_null_behalten_ihr_Minus()
+    {
+        using var s = new Spieler();
+        var f = s.Kern.Formate;
+        foreach (var (wert, stellen, text) in new[] { (-.5, 0, "\u22121"), (-.05, 1, "\u22120.1"), (-1.5, 0, "\u22122"), (-2.5, 0, "\u22123"), (-.4, 0, "0"), (-.04, 1, "0"), (.5, 0, "1"), (.05, 1, "0.1"), (0, 0, "0"), (-1234.5, 0, "\u22121,235") })
+            Ist.Gleich(text, f.Zahl(wert, stellen), $"{wert} mit {stellen} Stellen");
+        for (int i = -4000; i <= 4000; i++)
+        {
+            double w = i / 80.0;
+            string a = f.Zahl(w, 1), b = f.Zahl(-w, 1);
+            Ist.Gleich(a.TrimStart('\u2212'), b.TrimStart('\u2212'), $"{w} und das Gegenteil sind gleich groß");
+            Ist.Wahr(a == "0" ? b == "0" : a.StartsWith('\u2212') != b.StartsWith('\u2212'), $"von {w} und dem Gegenteil hat genau eins ein Minus, {a} und {b}");
+        }
+        Ist.Gleich("\u22121 °C", f.Temperatur(-.5), "minus 0,5 Grad");
+    }
+
+    [Pruefung]
+    public static void Eine_gesperrte_Liste_der_Gegenden_wird_gemeldet()
+    {
+        string wurzel = NeuerOrdner(), datei = Path.Combine(wurzel, "massive", "index.json");
+        try
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(datei)!);
+            File.WriteAllText(datei, "[{\"ordner\":\"x\"}]");
+            using var sperre = new FileStream(datei, FileMode.Open, FileAccess.ReadWrite, FileShare.None);
+            var b = new LadeBericht();
+            Ist.Gleich(0, DatenLader.LadeGegenden(wurzel, b).Count, "keine Gegend");
+            Ist.Wahr(b.Meldungen.Any(m => m.Datei == "massive/index.json" && m.Schluessel == "laden.nicht_lesbar" && m.Schwere == Schwere.Fehler), "gesperrte Datei wird gemeldet: " + b);
+            using var kern = new Spielkern(wurzel, 1, Path.Combine(Ort.Spiel(Ort.Wurzel()), "texte"));
+            kern.Starte();      // bricht nicht ab
+            Ist.Wahr(kern.Bericht.Meldungen.Any(m => m.Datei == "massive/index.json"), "auch beim Start");
+        }
+        finally { Ort.Aufraeumen(wurzel); }
+    }
+
+    [Pruefung]
+    public static void Leeres_oder_fehlendes_Englisch_wird_gemeldet_und_die_Meldung_ist_lesbar()
+    {
+        string echt = Path.Combine(Ort.Spiel(Ort.Wurzel()), "texte");
+        foreach (var (inhalt, schluessel) in new (string?, string)[] { ("", "laden.leer"), ("{}", "laden.leer"), ("  ", ""), (null, "laden.fehlt"), ("{kaputt", ""), ("[]", "laden.falsche_form_objekt") })
+        {
+            string ordner = NeuerOrdner();
+            try
+            {
+                Directory.CreateDirectory(ordner);
+                foreach (string f in Directory.GetFiles(echt)) File.Copy(f, Path.Combine(ordner, Path.GetFileName(f)));
+                if (inhalt is null) File.Delete(Path.Combine(ordner, "en.json")); else File.WriteAllText(Path.Combine(ordner, "en.json"), inhalt);
+                using var kern = new Spielkern(Ort.Wurzel(), 1, ordner);
+                kern.Starte();
+                Ist.Wahr(!kern.Bericht.Ok && kern.Bericht.Meldungen.Any(m => m.Datei == "texte/en.json" && m.Schwere == Schwere.Fehler && (schluessel.Length == 0 || m.Schluessel == schluessel)), $"Englisch '{inhalt ?? "fehlt"}' wird als Fehler gemeldet: {kern.Bericht}");
+                JsonObject? antwort = null;
+                kern.Bruecke.AnOberflaeche += t => antwort = JsonNode.Parse(t)!["daten"]!.AsObject();
+                kern.Bruecke.VonOberflaeche(Bruecke.Nachricht("start", "start_fragen", new JsonObject()));
+                Ist.Wahr(!antwort!["daten_ok"]!.GetValue<bool>(), "die Startseite sagt, dass etwas fehlt");
+                Ist.Wahr(antwort["meldungen"]!.AsArray().Any(m => m!.GetValue<string>().StartsWith("Fehler bei texte/en.json. Die Datei ", StringComparison.Ordinal)), "in einem lesbaren Satz, zur Not auf Deutsch: " + antwort["meldungen"]);
+            }
+            finally { Ort.Aufraeumen(ordner); }
+        }
+    }
 }
