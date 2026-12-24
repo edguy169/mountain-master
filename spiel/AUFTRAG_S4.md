@@ -79,3 +79,14 @@ Beides als Allererstes anlegen und hochladen, noch ohne Rechnung dahinter.
 ## Bericht
 
 `spiel/BERICHT_S4a.md`, `spiel/BERICHT_S4b.md` und `spiel/BERICHT_S5T.md`: je Paket fertig oder nicht, was geprüft wurde, Zeiten, Abweichungen von der Vorlage, Annahmen, Fragen mit Vorschlag. Dazu in `STAND.md` die eigene Zeile pflegen. Danach auf die nächste Freigabe warten.
+
+## Abnahme (24.12.2026)
+
+**S5T** angenommen, beide Fragen wie vorgeschlagen. **S4b** angenommen (256 Prüfungen in Ordnung). Zu den Fragen in `BERICHT_S4b.md`:
+
+| Frage | Entscheidung |
+|---|---|
+| 1 Rekorde nach 1962 | Im Prototyp so lassen. Die drei Jahre (erste allein, im Winter, frei) kommen nur für die bekanntesten Routen, als eigene kleine Recherche nach den Blöcken M1 bis M27 |
+| 2 Direttissima am Eiger | An der neuen Eiger-Karte aus 4c noch einmal messen. Erst wenn es dann nicht passt, 12 % |
+| 3, 4 | So lassen |
+| 5 Suche trifft echte Routen nicht genau | An den neuen Karten noch einmal messen, danach Risse, Rinnen und Grate etwas bevorzugen (L4) |
