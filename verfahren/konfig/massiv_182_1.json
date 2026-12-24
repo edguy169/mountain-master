@@ -31,14 +31,14 @@
  ],
  "gipfel": [
   {
-   "id": "NEU_Donautal und Battert_Schaufelsen",
+   "id": "NEU|Donautal und Battert|Schaufelsen",
    "name": "Schaufelsen",
    "lat": 48.089664,
    "lon": 9.070522,
    "z": 776
   },
   {
-   "id": "NEU_Donautal und Battert_Stuhlfels",
+   "id": "NEU|Donautal und Battert|Stuhlfels",
    "name": "Stuhlfels",
    "lat": 48.089733,
    "lon": 9.03891,
@@ -618,7 +618,8 @@
       }
      ]
     }
-   ]
+   ],
+   "ziel": "NEU|Donautal und Battert|Schaufelsen"
   },
   {
    "_kante_m": -0.6,
@@ -1061,7 +1062,8 @@
       }
      ]
     }
-   ]
+   ],
+   "ziel": "NEU|Donautal und Battert|Stuhlfels"
   }
  ],
  "linien": {

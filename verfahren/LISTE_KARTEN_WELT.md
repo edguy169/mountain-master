@@ -277,7 +277,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 182.1 Donautal und Battert, Stuhlfels | 2 | Felsen | Copernicus 30 m |
 | [x] | 184.1 Fontainebleau | 1 | Felsen | IGN Frankreich 1 bis 5 m |
 | [x] | 188.1 Krakauer Jura | 1 | Felsen | Copernicus 30 m |
-| [ ] | 190.1 Nideggen in der Eifel | 1 | Felsen | Copernicus 30 m |
+| [x] | 190.1 Nideggen in der Eifel | 1 | Felsen | Copernicus 30 m |
 | [ ] | 191.1 Peak District | 3 | Felsen | Copernicus 30 m |
 | [ ] | 192.1 Peilstein | 1 | Felsen | Copernicus 30 m |
 | [x] | 193.1 Pfälzer Felsenland | 3 | Felsen | Copernicus 30 m |

@@ -25,6 +25,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 163.1 | Tasman Peninsula | 140 | 8 | Beide Prüfungen ja. Nadel nachgebaut, 11 m dick, Turmseite der Routen geschätzt, Candlestick fehlt. |
 | 176.1 | Mount Arapiles | 1.044 | 12 | Beide Prüfungen ja. Sieben Wände nachgebaut. The Bard lag 330 m daneben, berichtigt. Watchtower, Pinnacle Face und Kachoong geschätzt. |
 | 196.1 | Suesca | 543 | 12 | Beide Prüfungen ja. Wände nachgebaut, keine feinen Höhen frei erreichbar. |
+| 190.1 | Nideggen in der Eifel | 214 | 8 | Beide Prüfungen ja. Felsen nachgebaut, die feinen Höhen des Landes sind von diesem Rechner aus nicht erreichbar. |
 
 ## Hängt
 
