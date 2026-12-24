@@ -80,7 +80,7 @@ public sealed class Karrierewelt
             Fahrten.IstGestorben(m.Wer);
             if (m.Wer != Spieler) return;
             Fragen.SpielerIstTot();
-            _halte.Add(new Halt(Haltegrund.Gestorben, m.Wer));
+            _halte.Add(new Halt(Anhaltegrund.Gestorben, m.Wer));
         });
         foreach (var x in Themen) x.Verbinde(this);
     }
@@ -101,7 +101,7 @@ public sealed class Karrierewelt
         return k;
     }
 
-    internal void NimmAuf(Person p)
+    internal void NimmAuf(Mensch p)
     {
         if (!_laeuft) return;       // beim Bauen der Welt kommt jeder gleich noch dran
         foreach (var x in Themen) x.NimmAuf(p);
@@ -121,7 +121,7 @@ public sealed class Karrierewelt
         var von = Heute;
         while (_halte.Count == 0 && Heute < ziel)
         {
-            if (Lage == Lebenslage.Berg && Seiten.SpieltAmBerg) { Halte(Haltegrund.AmBerg); break; }
+            if (Lage == Lebenslage.Berg && Seiten.SpieltAmBerg) { Halte(Anhaltegrund.AmBerg); break; }
             EinTag(true);
         }
         var h = _halte.ToArray();
@@ -157,7 +157,7 @@ public sealed class Karrierewelt
     }
 
     /// <summary>Hält das Spiel an diesem Morgen an, wenn der Spieler das nicht abgeschaltet hat (P77). In einer Welt ohne Spieler passiert nichts.</summary>
-    public void Halte(Haltegrund grund, int wer = 0, TextRef? text = null)
+    public void Halte(Anhaltegrund grund, int wer = 0, TextRef? text = null)
     {
         if (SpielerLebt && Kalender.HaeltBei(grund)) _halte.Add(new Halt(grund, wer, text));
     }
@@ -192,7 +192,7 @@ public sealed class Karrierewelt
         k.Kalender.Laden(o["kalender"]!.AsObject());
         k.Fragen.Laden(o["fragen"]!.AsObject());
         k.Rueckblick.Laden(o["rueckblick"]!.AsArray());
-        foreach (var n in o["halte"]?.AsArray() ?? new JsonArray()) k._halte.Add(new Halt((Haltegrund)n![0]!.GetValue<int>(), n[1]!.GetValue<int>(), n.AsArray().Count > 2 ? Textstand.Lies(n[2]!.AsArray()) : null));
+        foreach (var n in o["halte"]?.AsArray() ?? new JsonArray()) k._halte.Add(new Halt((Anhaltegrund)n![0]!.GetValue<int>(), n[1]!.GetValue<int>(), n.AsArray().Count > 2 ? Textstand.Lies(n[2]!.AsArray()) : null));
         k._laeuft = true;
         var teile = o["themen"]!.AsObject();
         // Ein Thema, das neu anfängt, darf die anderen schon fragen. Deshalb kommen erst alle, die ihren Teil haben

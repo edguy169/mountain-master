@@ -29,14 +29,14 @@ public class LeutePlatzhalter : Thema, ILeute
             if (m.Alter == 60) Nachwuchs();     // wer aufhört, macht Platz für Neue
         });
         Auf<Gestorben>(m => { if (K.Bestand.Alter(m.Wer) < 60) Nachwuchs(); _krank.Entferne(m.Wer); _gelernt.Entferne(m.Wer); });
-        Faellig("leute/tod", v => Stirbt(v.Wer, Todesursache.Alter));
+        Faellig("leute/tod", v => Stirbt(v.Wer, Todesart.Alter));
         Faellig("leute/neu", _ => K.Bestand.Nimm(Wuerfle()));
         Faellig("leute/gesund", v =>
         {
             if (_krank.Finde(v.Wer) is not { } k || k.Bis != K.Heute) return;      // inzwischen liegt er länger
             _krank.Entferne(v.Wer);
             Melde(new Genesen(v.Wer));
-            if (v.Wer == K.Spieler) K.Halte(Haltegrund.VerletzungVerheilt, v.Wer);
+            if (v.Wer == K.Spieler) K.Halte(Anhaltegrund.VerletzungVerheilt, v.Wer);
         });
         K.Kalender.Biete("training", t => Trainiert(t.Wer, Array.IndexOf(Begriffe.FaehigkeitCodes.ToArray(), t.Angabe) is >= 0 and var f ? (Faehigkeit)f : Faehigkeit.Ausdauer, t.Anteil));
         K.Kalender.Biete("erholung", t => Erholt(t.Wer, t.Anteil));
@@ -110,14 +110,14 @@ public class LeutePlatzhalter : Thema, ILeute
         _krank[wer] = new Krank { Bis = bis };
         Merke(bis, "leute/gesund", wer);
         Melde(new Verletzt(wer, bis, schwere));
-        if (wer != K.Spieler && K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer)) K.Halte(Haltegrund.UnfallBeiFreunden, wer);
+        if (wer != K.Spieler && K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer)) K.Halte(Anhaltegrund.UnfallBeiFreunden, wer);
     }
 
-    public virtual void Stirbt(int wer, Todesursache ursache, string ziel = "")
+    public virtual void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine)
     {
         if (!K.Bestand.IstGestorben(wer)) return;
-        Melde(new Gestorben(wer, ursache, ziel));
-        if (K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer)) K.Halte(Haltegrund.UnfallBeiFreunden, wer);
+        Melde(new Gestorben(wer, art, ziel, ursache));
+        if (K.SpielerLebt && K.Beziehungen.Kennt(K.Spieler, wer)) K.Halte(Anhaltegrund.UnfallBeiFreunden, wer);
     }
 
     public virtual void ZiehtUm(int wer, string heimat)

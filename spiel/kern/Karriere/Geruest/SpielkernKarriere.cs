@@ -24,7 +24,12 @@ public sealed partial class Spielkern
     }
 
     /// <summary>Beginnt eine Karriere am 1. Januar 1963.</summary>
-    public Karrierewelt BeginneKarriere(Karriereangaben? angaben = null) => Karrierewelt = Karrierewelt.Neu(this, angaben ?? new());
+    public Karrierewelt BeginneKarriere(Karriereangaben? angaben = null)
+    {
+        Karrierewelt = Karrierewelt.Neu(this, angaben ?? new());
+        Seiten.Karriere.Karriereseiten.MeldeAn(this);
+        return Karrierewelt;
+    }
 
     public void BeendeKarriere() => Karrierewelt = null;
 
@@ -59,5 +64,9 @@ public sealed partial class Spielkern
 
     private void SpeichereKarriere(JsonObject stand) { if (Karrierewelt is { } k) stand[KarriereImStand] = k.Speichern(); }
 
-    private void LadeKarriere(JsonObject stand) => Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o) : null;
+    private void LadeKarriere(JsonObject stand)
+    {
+        Karrierewelt = stand[KarriereImStand] is JsonObject o ? Karrierewelt.Laden(this, o) : null;
+        if (Karrierewelt is not null) Seiten.Karriere.Karriereseiten.MeldeAn(this);
+    }
 }

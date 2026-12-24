@@ -1,6 +1,7 @@
 namespace MountainMaster.Kern.Karriere;
 
-public enum Todesursache : byte { Absturz, Steinschlag, Lawine, Spalte, Hoehenkrankheit, Erfroren, Erschoepft, Verschollen, Blitz, Krankheit, Alter, Unfall }
+/// <summary>Wie jemand gestorben ist. Was genau am Berg geschah, sagt <see cref="Todesursache"/> aus dem Körper des Kletterers.</summary>
+public enum Todesart : byte { AmBerg, Verschollen, Krankheit, Alter, Unfall }
 
 /// <summary>Anschluss von Thema 2, Leute (WM1.1 bis WM1.5): wer in der Welt ist, was er kann, wie es ihm geht und wann er stirbt.</summary>
 public interface ILeute
@@ -24,7 +25,7 @@ public interface ILeute
     void Verletze(int wer, DateOnly bis, int schwere);
     /// <summary>Der eine Weg, auf dem jemand stirbt, egal wo und woran. Meldet <see cref="Gestorben"/>. Ist er schon tot, passiert nichts.</summary>
     /// <param name="ziel">Kennung des Bergs, leer wenn es nicht am Berg war.</param>
-    void Stirbt(int wer, Todesursache ursache, string ziel = "");
+    void Stirbt(int wer, Todesart art, string ziel = "", Todesursache ursache = Todesursache.Keine);
     /// <summary>Er zieht um (P205). Wohnung und Kosten sind Sache von Thema 6.</summary>
     void ZiehtUm(int wer, string heimat);
 
@@ -34,7 +35,7 @@ public interface ILeute
 }
 
 // Was Thema 2 meldet
-public sealed record Gestorben(int Wer, Todesursache Ursache, string Ziel) : Meldung;
+public sealed record Gestorben(int Wer, Todesart Art, string Ziel, Todesursache Ursache) : Meldung;
 /// <param name="Schwere">1 leicht, 2 mittel, 3 schwer, 4 lebensgefährlich, wie die Stufen im Körper des Kletterers.</param>
 public sealed record Verletzt(int Wer, DateOnly Bis, int Schwere) : Meldung;
 public sealed record Genesen(int Wer) : Meldung;

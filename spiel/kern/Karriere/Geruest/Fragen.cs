@@ -34,7 +34,7 @@ public sealed class Fragen
 
     /// <summary>Fragt den Spieler. Das Spiel hält noch heute an. Solange es keine Seite dafür gibt, gilt sofort der Vorschlag.</summary>
     /// <param name="grund">Eine Einladung hält nur an, wenn der Spieler das nicht abgeschaltet hat (P77). Am letzten Tag hält das Spiel immer an.</param>
-    public Karrierefrage Stelle(string art, TextRef text, IReadOnlyList<TextRef> antworten, int vorschlag, int ohneAntwort, DateOnly bis, int von = 0, long zahl = 0, string angabe = "", Haltegrund grund = Haltegrund.Frage)
+    public Karrierefrage Stelle(string art, TextRef text, IReadOnlyList<TextRef> antworten, int vorschlag, int ohneAntwort, DateOnly bis, int von = 0, long zahl = 0, string angabe = "", Anhaltegrund grund = Anhaltegrund.Frage)
     {
         if (!_k.SpielerLebt) throw new InvalidOperationException("Es gibt keinen Spieler, den man fragen kann");
         if (!_tun.ContainsKey(art)) throw new ArgumentException("Niemand wartet auf diese Antwort: " + art);
@@ -45,7 +45,7 @@ public sealed class Fragen
         if (!_k.Seiten.FragtSpieler) { Beantworte(f.Nr, vorschlag); return f; }
         if (bis > _k.Heute) _k.Vormerkliste.Merke(bis, LetzterTagArt, 0, f.Nr);
         _k.Vormerkliste.Merke(bis.AddDays(1), FristVorbeiArt, 0, f.Nr);
-        _k.Halte(bis == _k.Heute ? Haltegrund.Frage : grund, von, text);
+        _k.Halte(bis == _k.Heute ? Anhaltegrund.Frage : grund, von, text);
         return f;
     }
 
@@ -62,7 +62,7 @@ public sealed class Fragen
     /// <summary>Die Frage hat sich erledigt, etwa weil der andere sich verletzt hat. Niemand bekommt eine Antwort.</summary>
     public bool NimmZurueck(long nr) => _offen.Remove(nr);
 
-    internal void LetzterTag(Vormerkung v) { if (_offen.TryGetValue(v.Zahl, out var f)) _k.Halte(Haltegrund.Frage, f.Von, f.Text); }
+    internal void LetzterTag(Vormerkung v) { if (_offen.TryGetValue(v.Zahl, out var f)) _k.Halte(Anhaltegrund.Frage, f.Von, f.Text); }
     internal void FristVorbei(Vormerkung v) { if (_offen.TryGetValue(v.Zahl, out var f)) Beantworte(f.Nr, f.OhneAntwort); }
     internal void SpielerIstTot() => _offen.Clear();
 

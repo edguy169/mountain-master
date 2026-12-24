@@ -36,14 +36,14 @@ public class RuhmPlatzhalter : Thema, IRuhm
                 n.Lebenswerk += wert;
             }
             if (!erste) return;
-            var e = new Chronikeintrag(m.Ergebnis.Gipfeltag ?? K.Heute, Rekordart.Erstbesteigung, b.Id, m.Ergebnis.Route, m.Oben.Order().ToArray());
+            var e = new Chronikeintrag(m.Ergebnis.Gipfeltag ?? K.Heute, Chronikart.Erstbesteigung, b.Id, m.Ergebnis.Route, m.Oben.Order().ToArray());
             _chronik.Add(e);
             _oben.Add(b.Id);
-            Melde(new Rekord(e));
+            Melde(new RekordGeschafft(e));
         });
     }
 
-    protected override void Kommt(Person p)
+    protected override void Kommt(Mensch p)
     {
         var n = new Name { Jahr = K.Heute.Year };
         if (_start.TryGetValue(p.Name, out var s)) (n.Ansehen, n.Ruhm, n.Lebenswerk) = (s.GetProperty("ansehen").GetDouble(), s.GetProperty("ruhm").GetDouble(), s.GetProperty("lebenswerk").GetDouble());
@@ -56,7 +56,7 @@ public class RuhmPlatzhalter : Thema, IRuhm
     protected override void Lies(JsonObject teil)
     {
         foreach (var n in teil["chronik"]!.AsArray())
-            _chronik.Add(new Chronikeintrag(DateOnly.FromDayNumber(n![0]!.GetValue<int>()), (Rekordart)n[1]!.GetValue<int>(), n[2]!.GetValue<string>(), n[3]!.GetValue<string>(), n[4]!.AsArray().Select(w => w!.GetValue<int>()).ToArray(), n[5]!.GetValue<string>()));
+            _chronik.Add(new Chronikeintrag(DateOnly.FromDayNumber(n![0]!.GetValue<int>()), (Chronikart)n[1]!.GetValue<int>(), n[2]!.GetValue<string>(), n[3]!.GetValue<string>(), n[4]!.AsArray().Select(w => w!.GetValue<int>()).ToArray(), n[5]!.GetValue<string>()));
         foreach (var e in _chronik) _oben.Add(e.Ziel);
     }
 

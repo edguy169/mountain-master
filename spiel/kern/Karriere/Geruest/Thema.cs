@@ -34,7 +34,7 @@ public abstract class Thema
     /// <summary>Ein neues Spiel beginnt. Danach kommt <see cref="Kommt"/> für jeden.</summary>
     protected virtual void NeueWelt() { }
     /// <summary>Diese Person gibt es ab jetzt. Läuft beim Start für alle und später für jeden Neuen, in allen Themen, bevor <see cref="PersonDazu"/> gemeldet wird.</summary>
-    protected virtual void Kommt(Person p) { }
+    protected virtual void Kommt(Mensch p) { }
     /// <summary>Ein alter Spielstand kennt dieses Thema noch nicht. Ohne eigenen Weg fängt es für die laufende Welt so an wie bei einem neuen Spiel.</summary>
     protected virtual void Nachtragen() { NeueWelt(); foreach (var p in K.Bestand.Lebende) Kommt(p); }
     /// <summary>Bringt den eigenen Teil eines älteren Spielstands von einer Version zur nächsten.</summary>
@@ -76,7 +76,7 @@ public abstract class Thema
 
     internal void Verbinde(Karrierewelt k) { K = k; Verbinde(); }
     internal void BeginneNeu() => NeueWelt();
-    internal void NimmAuf(Person p) => Kommt(p);
+    internal void NimmAuf(Mensch p) => Kommt(p);
 
     internal JsonObject Speichern()
     {

@@ -4,10 +4,10 @@ namespace MountainMaster.Kern.Karriere;
 public enum Karrierestand : byte { Aktiv, Halbrente, Rente }
 
 /// <summary>Was in der Chronik steht (P211).</summary>
-public enum Rekordart : byte { Erstbesteigung, NeueRoute, ErsteImWinter, ErsterAllein, ErsteOhneFlasche, ErsteFrau, ErsterAusDemLand, Schnellste, Ueberschreitung, Direttissima }
+public enum Chronikart : byte { Erstbesteigung, NeueRoute, ErsteImWinter, ErsterAllein, ErsteOhneFlasche, ErsteFrau, ErsterAusDemLand, Schnellste, Ueberschreitung, Direttissima }
 
 /// <param name="Wer">Alle Beteiligten nach Nummer. Leer bei allem vor 1963 von Leuten, die nicht im Bestand stehen, dann steht der Name in <paramref name="Name"/>.</param>
-public sealed record Chronikeintrag(DateOnly Tag, Rekordart Art, string Ziel, string Route, IReadOnlyList<int> Wer, string Name = "");
+public sealed record Chronikeintrag(DateOnly Tag, Chronikart Art, string Ziel, string Route, IReadOnlyList<int> Wer, string Name = "");
 
 /// <summary>Anschluss von Thema 7, Ruhm (WM6.1 bis WM6.5): Ansehen in der Szene, Ruhm in der Öffentlichkeit, Chronik, News und Karriereende.</summary>
 public interface IRuhm
@@ -31,7 +31,7 @@ public interface IRuhm
 }
 
 // Was Thema 7 meldet
-public sealed record Rekord(Chronikeintrag Eintrag) : Meldung;
+public sealed record RekordGeschafft(Chronikeintrag Eintrag) : Meldung;
 /// <param name="Ehrung">Kennung der Ehrung, etwa hall_of_fame.</param>
 public sealed record Geehrt(int Wer, string Ehrung) : Meldung;
 public sealed record KarriereGeaendert(int Wer, Karrierestand Alt, Karrierestand Neu) : Meldung;

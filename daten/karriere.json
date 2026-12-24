@@ -1,147 +1,42 @@
 {
- "quelle": "P77 (freie Tage, Abende, Tag teilen, Anhalten), P79 (Lohn), Ländernamen aus herkunft.json und lohn_und_leben.json",
+ "quelle": "P77 (freie Tage, Abende, Tag teilen, Anhalten), P79 (Lohn), Ländernamen wie in lohn_und_leben.json",
  "hinweis": "Grundlage für das Gerüst des World Mode. Kennungen der Berufe wie in kuerzel.json, CAMERA und CONSTRUCTION fehlten dort. Profi und ohne Arbeit haben jeden Tag frei (ANNAHME), Bergführer wie an Tagen, an denen sie führen",
  "laender": {
-  "GERMAN": {
-   "deutsch": "Deutschland",
-   "englisch": "Germany"
-  },
-  "AUSTRIAN": {
-   "deutsch": "Österreich",
-   "englisch": "Austria"
-  },
-  "SWISS": {
-   "deutsch": "Schweiz",
-   "englisch": "Switzerland"
-  },
-  "BRITISH": {
-   "deutsch": "Großbritannien",
-   "englisch": "United Kingdom"
-  },
-  "SPANISH": {
-   "deutsch": "Spanien",
-   "englisch": "Spain"
-  },
-  "FRENCH": {
-   "deutsch": "Frankreich",
-   "englisch": "France"
-  },
-  "ITALIAN": {
-   "deutsch": "Italien",
-   "englisch": "Italy"
-  },
-  "NORWEGIAN": {
-   "deutsch": "Norwegen",
-   "englisch": "Norway"
-  },
-  "SWEDISH": {
-   "deutsch": "Schweden",
-   "englisch": "Sweden"
-  },
-  "SLOVAK": {
-   "deutsch": "Slowakei",
-   "englisch": "Slovakia"
-  },
-  "SLOVENIAN": {
-   "deutsch": "Slowenien",
-   "englisch": "Slovenia"
-  },
-  "POLISH": {
-   "deutsch": "Polen",
-   "englisch": "Poland"
-  },
-  "CZECH": {
-   "deutsch": "Tschechien",
-   "englisch": "Czechia"
-  },
-  "RUSSIAN": {
-   "deutsch": "Russland",
-   "englisch": "Russia"
-  },
-  "KAZAKH": {
-   "deutsch": "Kasachstan",
-   "englisch": "Kazakhstan"
-  },
-  "GEORGIAN": {
-   "deutsch": "Georgien",
-   "englisch": "Georgia"
-  },
-  "KYRGYZ": {
-   "deutsch": "Kirgistan",
-   "englisch": "Kyrgyzstan"
-  },
-  "CHINESE": {
-   "deutsch": "China",
-   "englisch": "China"
-  },
-  "NEPALESE": {
-   "deutsch": "Nepal",
-   "englisch": "Nepal"
-  },
-  "PAKISTANI": {
-   "deutsch": "Pakistan",
-   "englisch": "Pakistan"
-  },
-  "INDIAN": {
-   "deutsch": "Indien",
-   "englisch": "India"
-  },
-  "JAPANESE": {
-   "deutsch": "Japan",
-   "englisch": "Japan"
-  },
-  "AUSTRALIAN": {
-   "deutsch": "Australien",
-   "englisch": "Australia"
-  },
-  "NEW_ZEALANDER": {
-   "deutsch": "Neuseeland",
-   "englisch": "New Zealand"
-  },
-  "AMERICAN": {
-   "deutsch": "USA",
-   "englisch": "USA"
-  },
-  "CANADIAN": {
-   "deutsch": "Kanada",
-   "englisch": "Canada"
-  },
-  "ARGENTINIAN": {
-   "deutsch": "Argentinien",
-   "englisch": "Argentina"
-  },
-  "CHILEAN": {
-   "deutsch": "Chile",
-   "englisch": "Chile"
-  },
-  "PERUVIAN": {
-   "deutsch": "Peru",
-   "englisch": "Peru"
-  },
-  "BOLIVIAN": {
-   "deutsch": "Bolivien",
-   "englisch": "Bolivia"
-  },
-  "ECUADORIAN": {
-   "deutsch": "Ecuador",
-   "englisch": "Ecuador"
-  },
-  "COLOMBIAN": {
-   "deutsch": "Kolumbien",
-   "englisch": "Colombia"
-  },
-  "KENYAN": {
-   "deutsch": "Kenia",
-   "englisch": "Kenya"
-  },
-  "SOUTH_AFRICAN": {
-   "deutsch": "Südafrika",
-   "englisch": "South Africa"
-  },
-  "SOUTH_KOREAN": {
-   "deutsch": "Südkorea",
-   "englisch": "South Korea"
-  }
+  "GERMAN": "Deutschland",
+  "AUSTRIAN": "Österreich",
+  "SWISS": "Schweiz",
+  "BRITISH": "Großbritannien",
+  "SPANISH": "Spanien",
+  "FRENCH": "Frankreich",
+  "ITALIAN": "Italien",
+  "NORWEGIAN": "Norwegen",
+  "SWEDISH": "Schweden",
+  "SLOVAK": "Slowakei",
+  "SLOVENIAN": "Slowenien",
+  "POLISH": "Polen",
+  "CZECH": "Tschechien",
+  "RUSSIAN": "Russland",
+  "KAZAKH": "Kasachstan",
+  "GEORGIAN": "Georgien",
+  "KYRGYZ": "Kirgistan",
+  "CHINESE": "China",
+  "NEPALESE": "Nepal",
+  "PAKISTANI": "Pakistan",
+  "INDIAN": "Indien",
+  "JAPANESE": "Japan",
+  "AUSTRALIAN": "Australien",
+  "NEW_ZEALANDER": "Neuseeland",
+  "AMERICAN": "USA",
+  "CANADIAN": "Kanada",
+  "ARGENTINIAN": "Argentinien",
+  "CHILEAN": "Chile",
+  "PERUVIAN": "Peru",
+  "BOLIVIAN": "Bolivien",
+  "ECUADORIAN": "Ecuador",
+  "COLOMBIAN": "Kolumbien",
+  "KENYAN": "Kenia",
+  "SOUTH_AFRICAN": "Südafrika",
+  "SOUTH_KOREAN": "Südkorea"
  },
  "berufe": {
   "UNEMPLOYED": {

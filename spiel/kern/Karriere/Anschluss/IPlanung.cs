@@ -9,10 +9,10 @@ public enum Bedeutung : byte { Hobby, SehrWichtig, Lebensinhalt }
 public sealed record Vorsatz(int Nr, string Berg);
 
 /// <summary>Warum jemand nicht mitkommt (P149, P235, P247).</summary>
-public enum Absagegrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene }
+public enum Neingrund : byte { Keiner, KeineZeit, KeinGeld, ZuSchwer, ZuLeicht, MagIhnNicht, Familie, Verletzt, AnderePlaene }
 
 /// <param name="Grund">Bei einem Ja immer Keiner.</param>
-public sealed record Zusage(bool Ja, Absagegrund Grund);
+public sealed record Zusage(bool Ja, Neingrund Grund);
 
 /// <summary>Anschluss von Thema 4, Planung (WM3.1 bis WM3.4): was jemand will, was er wann vorhat und mit wem er geht.</summary>
 public interface IPlanung
@@ -49,4 +49,4 @@ public sealed record ZielGesetzt(int Wer, Vorsatz Ziel) : Meldung;
 public sealed record TraumGeaendert(int Wer, Vorsatz? Alt, Vorsatz? Neu) : Meldung;
 public sealed record TraumErfuellt(int Wer, Vorsatz Traum) : Meldung;
 public sealed record Zugesagt(int Wer, int Fragt, string Ziel) : Meldung;
-public sealed record Abgesagt(int Wer, int Fragt, string Ziel, Absagegrund Grund) : Meldung;
+public sealed record Abgesagt(int Wer, int Fragt, string Ziel, Neingrund Grund) : Meldung;

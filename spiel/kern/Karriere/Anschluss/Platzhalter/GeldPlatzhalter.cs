@@ -36,7 +36,7 @@ public class GeldPlatzhalter : Thema, IGeld
         K.Kalender.Biete("arbeit", t => Bekomme(t.Wer, (int)Math.Round(Lohn(t.Wer) / ArbeitstageImMonat * t.Anteil), Einnahme.Lohn));
     }
 
-    protected override void Kommt(Person p)
+    protected override void Kommt(Mensch p)
     {
         string beruf = K.Regeln.Figuren.TryGetValue(p.Name, out var f) ? f.GetProperty("job_id").GetString()! : Wuerfel.Choices(_berufe.Beruf, _berufe.Gewicht)[0];
         _geld[p.Nummer] = new Geldstand { Beruf = beruf, Seit = K.Heute };
@@ -83,7 +83,7 @@ public class GeldPlatzhalter : Thema, IGeld
         int da = Konto(wer);
         if (da < betrag) return false;
         Buche(wer, da - betrag);
-        if (da == betrag && betrag > 0) { Melde(new GeldAus(wer)); if (wer == K.Spieler) K.Halte(Haltegrund.GeldAus, wer); }
+        if (da == betrag && betrag > 0) { Melde(new GeldAus(wer)); if (wer == K.Spieler) K.Halte(Anhaltegrund.GeldAus, wer); }
         return true;
     }
 

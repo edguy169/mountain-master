@@ -14,7 +14,7 @@ public enum Personenart : byte
 }
 
 /// <summary>Jemand in der Welt. Name, Können und Charakter stehen am Kletterer, alles andere hängen die Themen an.</summary>
-public sealed class Person
+public sealed class Mensch
 {
     public Kletterer Kletterer { get; }
     public int Nummer => Kletterer.Nummer;
@@ -25,7 +25,7 @@ public sealed class Person
     public DateOnly? Todestag { get; internal set; }
     public bool Lebt => Todestag is null;
 
-    internal Person(Kletterer k, Personenart art, DateOnly seit) => (Kletterer, Art, Seit) = (k, art, seit);
+    internal Mensch(Kletterer k, Personenart art, DateOnly seit) => (Kletterer, Art, Seit) = (k, art, seit);
 }
 
 /// <summary>
@@ -35,33 +35,33 @@ public sealed class Person
 public sealed class Bestand
 {
     private readonly Karrierewelt _k;
-    private readonly Dictionary<int, Person> _nachNummer = new();
-    private readonly List<Person> _lebende = new();
+    private readonly Dictionary<int, Mensch> _nachNummer = new();
+    private readonly List<Mensch> _lebende = new();
     internal const string GeburtstagArt = "geruest/geburtstag";
 
     internal Bestand(Karrierewelt k) => _k = k;
 
     /// <summary>Alle Lebenden nach ihrer Nummer. Nicht jeden Tag durchgehen, dafür gibt es Vormerkungen und <see cref="Geburtstag"/>.</summary>
-    public IReadOnlyList<Person> Lebende { get { Durchgaenge++; return _lebende; } }
+    public IReadOnlyList<Mensch> Lebende { get { Durchgaenge++; return _lebende; } }
     /// <summary>Wie viele leben, ohne sie durchzugehen.</summary>
     public int AnzahlLebende => _lebende.Count;
     /// <summary>Alle, die es je gab.</summary>
     public int Anzahl => _nachNummer.Count;
     /// <summary>Alle, auch die Toten, nach ihrer Nummer. Nur für Seiten, die jemanden suchen.</summary>
-    public IEnumerable<Person> Alle { get { Durchgaenge++; return _nachNummer.Values.OrderBy(p => p.Nummer); } }
+    public IEnumerable<Mensch> Alle { get { Durchgaenge++; return _nachNummer.Values.OrderBy(p => p.Nummer); } }
     /// <summary>Wie oft jemand die ganze Liste haben wollte. Eine Prüfung achtet darauf, dass es selten bleibt.</summary>
     public long Durchgaenge { get; private set; }
 
-    public Person this[int nummer] => _nachNummer.TryGetValue(nummer, out var p) ? p : throw new KeyNotFoundException($"Person {nummer} gehört nicht zur Welt");
-    public Person? Finde(int nummer) => _nachNummer.GetValueOrDefault(nummer);
+    public Mensch this[int nummer] => _nachNummer.TryGetValue(nummer, out var p) ? p : throw new KeyNotFoundException($"Person {nummer} gehört nicht zur Welt");
+    public Mensch? Finde(int nummer) => _nachNummer.GetValueOrDefault(nummer);
     public bool Lebt(int nummer) => Finde(nummer) is { Lebt: true };
     public int Alter(int nummer) { var p = this[nummer]; return p.Kletterer.Alter(p.Todestag ?? _k.Heute); }
 
     /// <summary>Nimmt jemanden in die Welt auf. Er muss schon in der Kartei stehen. Läuft die Welt, legen alle Themen gleich ihre Angaben an.</summary>
-    public Person Nimm(Kletterer k, Personenart art = Personenart.Kletterer)
+    public Mensch Nimm(Kletterer k, Personenart art = Personenart.Kletterer)
     {
         if (_k.Kern.Kartei.Finde(k.Nummer) != k) throw new ArgumentException($"{k.Name} steht nicht in der Kartei");
-        var p = new Person(k, art, _k.Heute);
+        var p = new Mensch(k, art, _k.Heute);
         Trage(p);
         MerkeGeburtstag(p);
         _k.NimmAuf(p);
@@ -71,7 +71,7 @@ public sealed class Bestand
     /// <summary>Aus einem Hochträger wird ein Bergsteiger (P165), aus einem Kletterer ein Organisator (P277).</summary>
     public void Wechsle(int nummer, Personenart art) => this[nummer].Art = art;
 
-    private void Trage(Person p)
+    private void Trage(Mensch p)
     {
         _nachNummer.Add(p.Nummer, p);
         if (!p.Lebt) return;
@@ -93,7 +93,7 @@ public sealed class Bestand
 
     // ---- Geburtstage (P343) ----------------------------------------------------------------------------------------------------
 
-    private void MerkeGeburtstag(Person p) => _k.Vormerkliste.Merke(NaechsterGeburtstag(p.Kletterer.Geburtstag, _k.Heute), GeburtstagArt, p.Nummer);
+    private void MerkeGeburtstag(Mensch p) => _k.Vormerkliste.Merke(NaechsterGeburtstag(p.Kletterer.Geburtstag, _k.Heute), GeburtstagArt, p.Nummer);
 
     /// <summary>Der nächste Geburtstag ab diesem Tag, der Tag selbst zählt mit. Wer am 29. Februar geboren ist, feiert sonst am 1. März.</summary>
     public static DateOnly NaechsterGeburtstag(DateOnly geboren, DateOnly ab)
@@ -132,7 +132,7 @@ public sealed class Bestand
         {
             var a = n!.AsArray();
             int nr = a[0]!.GetValue<int>();
-            Trage(new Person(_k.Kern.Kartei.Finde(nr) ?? throw new FormatException("Person " + nr), (Personenart)a[1]!.GetValue<int>(), DateOnly.FromDayNumber(a[2]!.GetValue<int>()))
+            Trage(new Mensch(_k.Kern.Kartei.Finde(nr) ?? throw new FormatException("Person " + nr), (Personenart)a[1]!.GetValue<int>(), DateOnly.FromDayNumber(a[2]!.GetValue<int>()))
             { Todestag = a.Count > 3 ? DateOnly.FromDayNumber(a[3]!.GetValue<int>()) : null });
         }
     }

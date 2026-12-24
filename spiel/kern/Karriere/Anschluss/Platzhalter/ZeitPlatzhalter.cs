@@ -61,7 +61,7 @@ public class ZeitPlatzhalter : Thema, IZeit
         {
             if (!K.Bestand.Lebt(w)) continue;
             double wurf = Wuerfel.Random();
-            if (wurf < tot) K.Leute.Stirbt(w, Todesursache.Absturz, f.Ziel);
+            if (wurf < tot) K.Leute.Stirbt(w, Todesart.AmBerg, f.Ziel, Todesursache.Sturz);
             else if (wurf < tot * 6) K.Leute.Verletze(w, K.Heute.AddDays(20 + (int)Wuerfel.RandRange(100)), 2);
         }
         if (K.Heute < f.BergBis) { Merke(Naechste(f), "zeit/etappe", 0, f.Nr); return; }

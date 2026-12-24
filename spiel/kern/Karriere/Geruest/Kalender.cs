@@ -11,7 +11,7 @@ public sealed record Tat(string Was, string Angabe = "");
 /// Was an einem Tag dran ist (P77). An einem Arbeitstag ist <see cref="Erste"/> der Abend und <see cref="Zweite"/> zählt nicht. An einem freien Tag gehört der ganze Tag
 /// der ersten Sache, mit einer zweiten zählt jede halb.
 /// </summary>
-public sealed record Belegung(Tat Erste, Tat? Zweite = null);
+public sealed record Tagesplan(Tat Erste, Tat? Zweite = null);
 
 /// <summary>So viel Zeit steckt heute in einer Sache.</summary>
 /// <param name="Anteil">1 für einen ganzen freien Tag, 0,5 für einen halben, sonst der Wert eines Abends im Beruf.</param>
@@ -21,10 +21,10 @@ public readonly record struct Tagesanteil(int Wer, DateOnly Tag, double Anteil, 
 public sealed record Termin(long Nr, DateOnly Tag, string Von, TextRef Text);
 
 /// <summary>Warum das Spiel beim Vorspulen anhält (P77). Termine, Fragen, der Berg und der eigene Tod halten immer, den Rest darf man abschalten.</summary>
-public enum Haltegrund : byte { Termin, Frage, AmBerg, Gestorben, Einladung, UnfallBeiFreunden, GeldAus, VerletzungVerheilt }
+public enum Anhaltegrund : byte { Termin, Frage, AmBerg, Gestorben, Einladung, UnfallBeiFreunden, GeldAus, VerletzungVerheilt }
 
 /// <param name="Wer">Um wen es geht, 0 bei niemand Bestimmtem.</param>
-public sealed record Halt(Haltegrund Grund, int Wer = 0, TextRef? Text = null);
+public sealed record Halt(Anhaltegrund Grund, int Wer = 0, TextRef? Text = null);
 
 /// <summary>Wie weit vorgespult wurde und warum das Spiel dort anhält. Ohne Grund ist das gewünschte Datum erreicht.</summary>
 public sealed record Vorlauf(DateOnly Von, DateOnly Bis, IReadOnlyList<Halt> Halte);
@@ -34,14 +34,14 @@ public sealed class Kalender
 {
     private readonly Karrierewelt _k;
     private readonly Dictionary<string, Action<Tagesanteil>> _taten = new(StringComparer.Ordinal);
-    private readonly Belegung[] _woche;
-    private readonly SortedDictionary<DateOnly, Belegung> _tage = new();
+    private readonly Tagesplan[] _woche;
+    private readonly SortedDictionary<DateOnly, Tagesplan> _tage = new();
     private readonly SortedDictionary<long, Termin> _termine = new();
-    private readonly HashSet<Haltegrund> _aus = new();
+    private readonly HashSet<Anhaltegrund> _aus = new();
     internal const string TerminArt = "geruest/termin";
 
     /// <summary>Diese Gründe lassen sich nicht abschalten.</summary>
-    public static readonly IReadOnlySet<Haltegrund> Immer = new HashSet<Haltegrund> { Haltegrund.Termin, Haltegrund.Frage, Haltegrund.AmBerg, Haltegrund.Gestorben };
+    public static readonly IReadOnlySet<Anhaltegrund> Immer = new HashSet<Anhaltegrund> { Anhaltegrund.Termin, Anhaltegrund.Frage, Anhaltegrund.AmBerg, Anhaltegrund.Gestorben };
 
     internal Kalender(Karrierewelt k) { _k = k; _woche = k.Regeln.Wochenplan.ToArray(); }
 
@@ -57,12 +57,12 @@ public sealed class Kalender
     public IReadOnlyCollection<string> Angebot => _taten.Keys;
 
     /// <summary>Der Wochenplan von Montag bis Sonntag. Er läuft weiter, bis man ihn ändert.</summary>
-    public IReadOnlyList<Belegung> Woche => _woche;
+    public IReadOnlyList<Tagesplan> Woche => _woche;
 
-    public void SetzeWochentag(DayOfWeek tag, Belegung b) { Pruefe(b); _woche[Stelle(tag)] = b; }
+    public void SetzeWochentag(DayOfWeek tag, Tagesplan b) { Pruefe(b); _woche[Stelle(tag)] = b; }
 
     /// <summary>Belegt einen einzelnen Tag anders. Ohne Angabe gilt wieder der Wochenplan.</summary>
-    public void SetzeTag(DateOnly tag, Belegung? b)
+    public void SetzeTag(DateOnly tag, Tagesplan? b)
     {
         if (tag < _k.Heute) throw new ArgumentException("Dieser Tag ist schon vorbei", nameof(tag));
         if (b is null) { _tage.Remove(tag); return; }
@@ -70,10 +70,10 @@ public sealed class Kalender
         _tage[tag] = b;
     }
 
-    public Belegung Am(DateOnly tag) => _tage.TryGetValue(tag, out var b) ? b : _woche[Stelle(tag.DayOfWeek)];
+    public Tagesplan Am(DateOnly tag) => _tage.TryGetValue(tag, out var b) ? b : _woche[Stelle(tag.DayOfWeek)];
     public bool Einzeln(DateOnly tag) => _tage.ContainsKey(tag);
 
-    private void Pruefe(Belegung b)
+    private void Pruefe(Tagesplan b)
     {
         foreach (var t in new[] { b.Erste, b.Zweite })
             if (t is not null && !_taten.ContainsKey(t.Was)) throw new ArgumentException("Das bietet niemand an: " + t.Was);
@@ -118,14 +118,14 @@ public sealed class Kalender
 
     internal void TerminIstDa(Vormerkung v)
     {
-        if (_termine.Remove(v.Nr, out var t)) _k.Halte(Haltegrund.Termin, 0, t.Text);
+        if (_termine.Remove(v.Nr, out var t)) _k.Halte(Anhaltegrund.Termin, 0, t.Text);
     }
 
     // ---- Anhalten -------------------------------------------------------------------------------------------------------------
 
-    public bool HaeltBei(Haltegrund g) => !_aus.Contains(g);
+    public bool HaeltBei(Anhaltegrund g) => !_aus.Contains(g);
 
-    public void SetzeHalt(Haltegrund g, bool an)
+    public void SetzeHalt(Anhaltegrund g, bool an)
     {
         if (Immer.Contains(g)) throw new ArgumentException("Das lässt sich nicht abschalten: " + g);
         if (an) _aus.Remove(g); else _aus.Add(g);
@@ -149,14 +149,14 @@ public sealed class Kalender
         foreach (var n in o["tage"]?.AsArray() ?? new JsonArray()) _tage[DateOnly.FromDayNumber(n![0]!.GetValue<int>())] = Lies(n[1]!);
         foreach (var n in o["termine"]?.AsArray() ?? new JsonArray())
             _termine[n![0]!.GetValue<long>()] = new Termin(n[0]!.GetValue<long>(), DateOnly.FromDayNumber(n[1]!.GetValue<int>()), n[2]!.GetValue<string>(), Textstand.Lies(n[3]!.AsArray()));
-        foreach (var n in o["aus"]?.AsArray() ?? new JsonArray()) if (Enum.TryParse<Haltegrund>(n!.GetValue<string>(), out var g)) _aus.Add(g);
+        foreach (var n in o["aus"]?.AsArray() ?? new JsonArray()) if (Enum.TryParse<Anhaltegrund>(n!.GetValue<string>(), out var g)) _aus.Add(g);
     }
 
-    private static JsonArray Schreibe(Belegung b) => b.Zweite is { } z ? new JsonArray(b.Erste.Was, b.Erste.Angabe, z.Was, z.Angabe) : new JsonArray(b.Erste.Was, b.Erste.Angabe);
-    private static Belegung Lies(JsonNode n)
+    private static JsonArray Schreibe(Tagesplan b) => b.Zweite is { } z ? new JsonArray(b.Erste.Was, b.Erste.Angabe, z.Was, z.Angabe) : new JsonArray(b.Erste.Was, b.Erste.Angabe);
+    private static Tagesplan Lies(JsonNode n)
     {
         var a = n.AsArray();
-        return new Belegung(new Tat(a[0]!.GetValue<string>(), a[1]!.GetValue<string>()), a.Count > 2 ? new Tat(a[2]!.GetValue<string>(), a[3]!.GetValue<string>()) : null);
+        return new Tagesplan(new Tat(a[0]!.GetValue<string>(), a[1]!.GetValue<string>()), a.Count > 2 ? new Tat(a[2]!.GetValue<string>(), a[3]!.GetValue<string>()) : null);
     }
 }
 

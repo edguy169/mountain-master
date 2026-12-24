@@ -202,7 +202,7 @@ public sealed class Fahrten
             case Fahrtstand.Hinreise:
                 f.Stand = Fahrtstand.AmBerg;
                 _k.Verteiler.Melde(new AmBergAngekommen(f));
-                if (_k.Seiten.SpieltAmBerg && _k.SpielerLebt && f.Leute.Contains(_k.Spieler)) _k.Halte(Haltegrund.AmBerg);
+                if (_k.Seiten.SpieltAmBerg && _k.SpielerLebt && f.Leute.Contains(_k.Spieler)) _k.Halte(Anhaltegrund.AmBerg);
                 else _k.Zeit.RechneBerg(f);
                 break;
             case Fahrtstand.Rueckreise:

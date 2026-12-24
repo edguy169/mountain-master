@@ -27,7 +27,7 @@ public sealed class Postkarten : Thema
         Faellig("beispiel/karte", v => { var z = _karten[v.Wer]; z.Zahl++; z.Zuletzt = (int)v.Zahl; });
     }
 
-    protected override void Kommt(Person p) => _karten[p.Nummer] = new Zaehler();
+    protected override void Kommt(Mensch p) => _karten[p.Nummer] = new Zaehler();
 
     protected override JsonObject Hebe(JsonObject teil, int von)
     {

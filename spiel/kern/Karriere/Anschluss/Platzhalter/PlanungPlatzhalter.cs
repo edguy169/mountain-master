@@ -20,12 +20,12 @@ public class PlanungPlatzhalter : Thema, IPlanung
         foreach (var l in K.Regeln.Daten["lebenstraum_1963"].GetProperty("leute").EnumerateArray()) if (l.GetProperty("nr").ValueKind == System.Text.Json.JsonValueKind.Number) _traeume[l.GetProperty("name").GetString()!] = l.GetProperty("nr").GetInt32();
         Faellig("planung/planen", v => { DenktNach(v.Wer, 183); Plane(v.Wer); });
         Auf<Gestorben>(m => { _plan.Entferne(m.Wer); _jeLand[K.Bestand[m.Wer].Kletterer.Land].Remove(m.Wer); });
-        K.Fragen.BeiAntwort("planung/mitkommen", (f, wahl) => Antworte(K.Spieler, f.Von, f.Angabe.Split('|')[0], f.Angabe.Split('|')[1], f.Zahl, new Zusage(wahl == 0, wahl == 0 ? Absagegrund.Keiner : Absagegrund.AnderePlaene)));
+        K.Fragen.BeiAntwort("planung/mitkommen", (f, wahl) => Antworte(K.Spieler, f.Von, f.Angabe.Split('|')[0], f.Angabe.Split('|')[1], f.Zahl, new Zusage(wahl == 0, wahl == 0 ? Neingrund.Keiner : Neingrund.AnderePlaene)));
     }
 
-    protected override void Kommt(Person p) { ZuLand(p); DenktNach(p.Nummer, 1 + (int)Wuerfel.RandRange(183)); }
+    protected override void Kommt(Mensch p) { ZuLand(p); DenktNach(p.Nummer, 1 + (int)Wuerfel.RandRange(183)); }
     protected override void Lies(JsonObject teil) { foreach (var p in K.Bestand.Lebende) ZuLand(p); }
-    private void ZuLand(Person p) { if (!_jeLand.TryGetValue(p.Kletterer.Land, out var l)) _jeLand[p.Kletterer.Land] = l = new(); l.Add(p.Nummer); }
+    private void ZuLand(Mensch p) { if (!_jeLand.TryGetValue(p.Kletterer.Land, out var l)) _jeLand[p.Kletterer.Land] = l = new(); l.Add(p.Nummer); }
 
     private void DenktNach(int wer, int tage)
     {
@@ -74,16 +74,16 @@ public class PlanungPlatzhalter : Thema, IPlanung
     public virtual IReadOnlyList<Vorsatz> Ziele(int wer) => Lebenstraum(wer) is { } t ? new[] { t } : Array.Empty<Vorsatz>();
 
     public virtual Zusage KaemeMit(int wer, int fragt, string ziel, DateOnly von, DateOnly bis) =>
-        !K.Leute.KannKlettern(wer) ? new(false, Absagegrund.Verletzt) : !K.Fahrten.Frei(wer, von, bis) ? new(false, Absagegrund.KeineZeit) :
-        K.Beziehungen.Sympathie(wer, fragt) < 40 ? new(false, Absagegrund.MagIhnNicht) : new(true, Absagegrund.Keiner);
+        !K.Leute.KannKlettern(wer) ? new(false, Neingrund.Verletzt) : !K.Fahrten.Frei(wer, von, bis) ? new(false, Neingrund.KeineZeit) :
+        K.Beziehungen.Sympathie(wer, fragt) < 40 ? new(false, Neingrund.MagIhnNicht) : new(true, Neingrund.Keiner);
 
     public virtual void Frage(int wer, int fragt, string ziel, DateOnly von, DateOnly bis, string antwort, long zahl)
     {
         var z = KaemeMit(wer, fragt, ziel, von, bis);
-        if (wer != K.Spieler || z.Grund is Absagegrund.Verletzt or Absagegrund.KeineZeit) { Antworte(wer, fragt, ziel, antwort, zahl, z); return; }
+        if (wer != K.Spieler || z.Grund is Neingrund.Verletzt or Neingrund.KeineZeit) { Antworte(wer, fragt, ziel, antwort, zahl, z); return; }
         var letzter = K.Heute.AddDays(Math.Clamp(von.DayNumber - K.Heute.DayNumber - 1, 0, 14));
         K.Fragen.Stelle("planung/mitkommen", TextRef.Von("karriere_planung.frage_mitkommen", ("wer", K.Bestand[fragt].Name), ("ziel", K.Regeln.Berge[ziel].Name)),
-            new[] { TextRef.Von("karriere_planung.antwort_ja"), TextRef.Von("karriere_planung.antwort_nein") }, z.Ja ? 0 : 1, 1, letzter, fragt, zahl, ziel + "|" + antwort, Haltegrund.Einladung);
+            new[] { TextRef.Von("karriere_planung.antwort_ja"), TextRef.Von("karriere_planung.antwort_nein") }, z.Ja ? 0 : 1, 1, letzter, fragt, zahl, ziel + "|" + antwort, Anhaltegrund.Einladung);
     }
 
     private void Antworte(int wer, int fragt, string ziel, string antwort, long zahl, Zusage z)

@@ -27,7 +27,7 @@ Alles liegt in `spiel/kern/Karriere/`. `Karrierewelt` (in den Themen kurz `K`) h
 | 4 Planung | Lebenstraum, Ziele, wie wichtig Klettern ist, Jahresplan, Route, wer mitkommt | Reise und Monate (1), Können (2), Familie (3), Genehmigung (5), Geld und Urlaub (6), Rekorde (7) | `ZielGesetzt`, `TraumGeaendert`, `TraumErfuellt`, `Zugesagt`, `Abgesagt` |
 | 5 Expeditionen | Einladungen, große Teams, Genehmigungen, Vereine, Staaten, Firmen, Hochträger, eingelagertes Material | Ansehen (7), Geld (6), Zusagen (4), Reise (1) | `Eingeladen`, `ExpeditionAngekuendigt`, `GenehmigungEntschieden`, `HochtraegerAufgestiegen` |
 | 6 Geld | Konto, Beruf, Arbeitstage, Urlaub, Wohnung, Ausrüstung, Geldgeber | Ansehen und Ruhm (7), Partner und Kinder (3), Wohnort (2) | `BerufGewechselt`, `GeldAus`, `VertragGeschlossen`, `VertragBeendet` |
-| 7 Ruhm | Ansehen, Ruhm, Lebenswerk, Chronik, wer wo der Erste war, News, Post, Bücher, aktiv oder Rente | hört fast alle Meldungen, Fahrten | `Rekord`, `Geehrt`, `KarriereGeaendert`, `BuchErschienen`, `PostDa` |
+| 7 Ruhm | Ansehen, Ruhm, Lebenswerk, Chronik, wer wo der Erste war, News, Post, Bücher, aktiv oder Rente | hört fast alle Meldungen, Fahrten | `RekordGeschafft`, `Geehrt`, `KarriereGeaendert`, `BuchErschienen`, `PostDa` |
 | 8 Seiten | nur, was gerade gezeigt wird | alle | nichts |
 
 ## Eine Person, viele Angaben
