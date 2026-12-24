@@ -114,7 +114,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
 - [x] Hohberghorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_HOHBERGHORN.json`
   - Aufstieg von der Bordierhütte über das Dirrujoch zum Hohbärghorn (`ROUTE_HOHBERGHORN_NADELGRAT_TRAVERSE_VIA_HOHBERGHORN`)
   - Nordwand von den Mischabelhütten über das Windjoch (`MM_NEU_HOHBERGHORN_NORDWAND_MISCHABELHUETTEN`)
-- [ ] Dürrenhorn / Dirruhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
+- [x] Dürrenhorn / Dirruhorn, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_DURRENHORN_DIRRUHORN.json`
   - Nadelgrat-Nordende über Galenjoch, Chli Dirruhorn und Selle (`ROUTE_DURRENHORN_DIRRUHORN_NADELGRAT_TRAVERSE_VIA_DURRENHORN`)
   - Firncouloir zum Dirrujoch und Aufstieg zum Dürrenhorn (`MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR`)
 - [x] Östliches Breithorn, `recherche/massiv_07/NEU_Walliser Alpen_Östliches Breithorn.json`

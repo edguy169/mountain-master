@@ -46,8 +46,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "III (Platte), sonst I bis II (Alpenverein)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -188,16 +188,19 @@
     "https://zermatt.swiss/p/dirruhorn-duerrenhorn-01tVj000005Dka6IAC",
     "https://www.zermatt.ch/en/Media/Attractions/Dirruhorn-Duerrenhorn",
     "https://en.wikipedia.org/wiki/D%C3%BCrrenhorn",
-    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989",
+    "https://de.wikipedia.org/wiki/Nadelgrat",
+    "https://www.summitpost.org/dirruhorn/658158"
    ],
-   "offen": "Nordende des Nadelgrats von der Bordierhütte über das Galenjoch und die Selle (Alpenverein: Bordierhütte bis Dirruhorn 6 Std., 1366 Hm Aufstieg und 217 Hm Abstieg; kurzer Abstieg auf den Riedgletscher, dann steil nach Südwesten zum Galenjoch (etwa 3300 m), über das Chli Dirruhorn (3889 m) im Grat mit Kletterei I bis II, die Schlüsselstelle des Nadelgrats ist eine mit III bewertete Platte kurz vor der Selle (3858 m), dann das Dirruhorn (4035 m); die Wegfindung im Dunkeln ist schwierig, Steinmänner markieren den Weg; SummitPost: auf der klassischen Nadelgrat-Überschreitung wird das Dürrenhorn vom Galenjoch zum Dirrujoch oder umgekehrt überschritten). Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Dürrenhorn, hier ist nur der Abschnitt bis zum Dürrenhorn aufgenommen, die Fortsetzung steht bei Hohberghorn, Stecknadelhorn und Nadelhorn. Erstbesteigung des Berges am 7. September 1879 durch Albert F. Mummery, William Penhall, Alexander Burgener und Ferdinand Imseng (zermatt.swiss), die Route steht nicht dabei, deshalb Jahr, Begeher und Rang dieser Route leer. Der Weg geht vom Chli Dirruhorn zur Selle runter (3889 auf 3858 m). Die Höhe der Spalten- und Firnhänge bei 2700 m (Alpenverein nennt 217 Hm Abstieg, davon etwa 31 m an der Selle, der Rest ist hier als Abstieg zum Gletscher gesetzt) und die Neigungen sind geschätzt, der Anstieg zum Galenjoch ist bei Alpenverein nur als steil beschrieben. Höhe 4035 m (Massivliste, Alpenverein, Bergwelten, zermatt.swiss), SummitPost 4034 m. Hütte 2886 m, Lage 46.14462 / 7.84989 (refuges.info, Luftbild).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordende des Nadelgrats von der Bordierhütte über das Galenjoch und die Selle (Alpenverein: Bordierhütte bis Dirruhorn 6 Std., 1366 Hm Aufstieg und 217 Hm Abstieg; kurzer Abstieg auf den Riedgletscher, dann steil nach Südwesten zum Galenjoch (etwa 3300 m), über das Chli Dirruhorn (3889 m) im Grat mit Kletterei I bis II, die Schlüsselstelle des Nadelgrats ist eine mit III bewertete Platte kurz vor der Selle (3858 m), dann das Dirruhorn (4035 m); die Wegfindung im Dunkeln ist schwierig, Steinmänner markieren den Weg; SummitPost: auf der klassischen Nadelgrat-Überschreitung wird das Dürrenhorn vom Galenjoch zum Dirrujoch oder umgekehrt überschritten). Die Platzhalter-ID spricht von der Nadelgrat-Überschreitung über das Dürrenhorn, hier ist nur der Abschnitt bis zum Dürrenhorn aufgenommen, die Fortsetzung steht bei Hohberghorn, Stecknadelhorn und Nadelhorn. Der Weg geht vom Chli Dirruhorn zur Selle runter (3889 auf 3858 m). Die Höhe der Spalten- und Firnhänge bei 2700 m (Alpenverein nennt 217 Hm Abstieg, davon etwa 31 m an der Selle, der Rest ist hier als Abstieg zum Gletscher gesetzt) und die Neigungen sind geschätzt, der Anstieg zum Galenjoch ist bei Alpenverein nur als steil beschrieben. Höhe 4035 m (Massivliste, Alpenverein, Bergwelten, zermatt.swiss), SummitPost 4034 m. Hütte 2886 m, Lage 46.14462 / 7.84989 (refuges.info, Luftbild).\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil Mazlam und Knubel 1916 bei der Überschreitung des Nadelgrats auch den Galengrat begingen und der Grat 1927 in Gegenrichtung vom Dürrenhorn aus begangen wurde. Die Erstbesteigung 1879 nahm ein Couloir zur Selle, deshalb kein Jahr.",
    "gesucht": [
     "Dürrenhorn Dirruhorn 4035 Nadelgrat Erstbesteigung Route Bordierhütte",
     "Abruf https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
     "Abruf https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
-    "Abruf https://zermatt.swiss/p/dirruhorn-duerrenhorn-01tVj000005Dka6IAC"
+    "Abruf https://zermatt.swiss/p/dirruhorn-duerrenhorn-01tVj000005Dka6IAC",
+    "Nadelgrat Stecknadelhorn Hohberghorn Dürrenhorn erste Gesamtüberschreitung 1916 Geschichte Erstbegehung Nadelgrat Jahr"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_DURRENHORN_DIRRUHORN_DIRRUJOCH_COULOIR",
@@ -206,8 +209,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "Eis bis 45 Grad (SummitPost), leichte Felsen (Bergwelten)",
    "grad_uiaa": "II",
    "wert_fels": 2,
@@ -324,16 +327,19 @@
     "https://www.alpenverein.de/artikel/klassiker-nadelgrat_e48cbd8f-6d34-4126-a43e-a6e08787ace7",
     "https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
     "https://www.summitpost.org/mountain/rock/658158/dirruhorn.html",
-    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989"
+    "https://www.refuges.info/point/2352/refuge-garde/cabane-Bordier/en/geo:46.14462,7.84989",
+    "https://de.wikipedia.org/wiki/Bordierh%C3%BCtte",
+    "https://www.summitpost.org/dirruhorn/658158"
    ],
-   "offen": "Aufstieg über das Firncouloir zum Dirrujoch (SummitPost, Nadelgrat-Seite: Bordierhütte bis Hohbergjoch/Dürrenjoch Eis bis 45 Grad, 4 h, 1040 Hm; Bergwelten: über den Riedgletscher zum Firncouloir unter dem Dirrujoch (3911 m), vor Sonnenaufgang oben sein wegen Steinschlag, ist das Couloir aper, ein Couloir weiter nördlich zur Selle als Alternative, dann leichte Felsen zum Dirruhorn; SummitPost-Dirruhorn: viele Partien nutzen die Nordost-Rinne des Dirrujochs oder deren rechte Seite; Bielefeldt, August 2000: Bordierhütte 3:35 Uhr, am Gletscher 3200 m um 4:35, Couloirfuß 3660 m um 6:30, Dürrenjoch (hier 3916 m) 7:25, Dürrenhorn 8:25 Uhr; Alpenverein im Gegenzug: Dirruhorn bis Dirrujoch etwa 30 Minuten, I bis II, ein kleiner Turm wird links umgangen). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr, Begeher und Rang leer. Dirrujoch 3911 m (Alpenverein, Bergwelten), Bielefeldt nennt 3916 m. Lagen der Zwischenpunkte und der Joche sind geschätzt, die Höhen 3200 m und 3660 m stehen bei Bielefeldt. Der Zustieg ist nach Alpenverein ein neuer, ausgeschilderter Weg nördlich des alten, ohne den Gletscher zu betreten, die Höhe des Gletscherrands (3200 m) nennt Bielefeldt für den alten Weg.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Aufstieg über das Firncouloir zum Dirrujoch (SummitPost, Nadelgrat-Seite: Bordierhütte bis Hohbergjoch/Dürrenjoch Eis bis 45 Grad, 4 h, 1040 Hm; Bergwelten: über den Riedgletscher zum Firncouloir unter dem Dirrujoch (3911 m), vor Sonnenaufgang oben sein wegen Steinschlag, ist das Couloir aper, ein Couloir weiter nördlich zur Selle als Alternative, dann leichte Felsen zum Dirruhorn; SummitPost-Dirruhorn: viele Partien nutzen die Nordost-Rinne des Dirrujochs oder deren rechte Seite; Bielefeldt, August 2000: Bordierhütte 3:35 Uhr, am Gletscher 3200 m um 4:35, Couloirfuß 3660 m um 6:30, Dürrenjoch (hier 3916 m) 7:25, Dürrenhorn 8:25 Uhr; Alpenverein im Gegenzug: Dirruhorn bis Dirrujoch etwa 30 Minuten, I bis II, ein kleiner Turm wird links umgangen). Dirrujoch 3911 m (Alpenverein, Bergwelten), Bielefeldt nennt 3916 m. Lagen der Zwischenpunkte und der Joche sind geschätzt, die Höhen 3200 m und 3660 m stehen bei Bielefeldt. Der Zustieg ist nach Alpenverein ein neuer, ausgeschilderter Weg nördlich des alten, ohne den Gletscher zu betreten, die Höhe des Gletscherrands (3200 m) nennt Bielefeldt für den alten Weg.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil dies der leichteste und lange übliche Zustieg von der Bordierhütte ist, die seit 1927 steht. Wer das Couloir zuerst ging, bleibt offen.",
    "gesucht": [
     "Dürrenhorn Dirruhorn 4035 Nadelgrat Erstbesteigung Route Bordierhütte",
     "Abruf https://www.bergwelten.com/t/b/44002",
     "Abruf https://bielefeldt.de/nadelgrate.htm",
-    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26"
+    "Abruf https://www.summitpost.org/show/mountain_link.pl/mountain_id/26",
+    "Bordierhütte 1927 Dirrujoch Couloir erste Überschreitung Dirrujoch Ried Gletscher Geschichte"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_DURRENHORN_DIRRUHORN_LEICHTESTER_WEG",
