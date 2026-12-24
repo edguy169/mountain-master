@@ -1,0 +1,1484 @@
+{
+ "ziel": "OBJ_TIEN_SHAN_ALA_ARCHA_KYRGYZ_ALA_TOO_SEMENOV_TIANSHANSKY_PEAK",
+ "name": "Semenov-Tianshansky Peak",
+ "hoehe": 4895,
+ "lat": 42.52028,
+ "lon": 74.57028,
+ "gestein": [
+  {
+   "was": "Nordwestwand",
+   "gestein": "nicht genannt",
+   "fest": "normal",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Semjonow-Tienschanski",
+   "lat": 42.52028,
+   "lon": 74.57028,
+   "z": 4895,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak"
+  },
+  {
+   "art": "lager",
+   "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+   "lat": 42.51694,
+   "lon": 74.55472,
+   "z": 3900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SEMENOV_TIANSHANSKY_PEAK_ALA_ARCHA_NORMAL_RIDGE_ROUTE",
+   "name": "Grat über den Pik Skrjabina (Schubin)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "Schubin und Gefährten",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "4B (russisch)",
+   "grad_uiaa": "IV+",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Skrjabina-Grats (4300 m)",
+     "lat": 42.526,
+     "lon": 74.564,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat beim Pik Skrjabina (4650 m)",
+     "lat": 42.5255,
+     "lon": 74.5705,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Firn zum Grat",
+     "von_z": 3900,
+     "bis_z": 4300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Aufstieg auf den Grat",
+     "von_z": 4300,
+     "bis_z": 4650,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Langer Grat zum Gipfel",
+     "von_z": 4650,
+     "bis_z": 4895,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak"
+   ],
+   "offen": "Linke Randlinie der Nordwestwand. Der alte Bestand nennt 1955 den Grat als Normalweg. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "ROUTE_SEMENOV_TIANSHANSKY_PEAK_NORTH_FACE_TECHNICAL_ROUTE",
+   "name": "Nordwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1960,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": true,
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "kein Grad gelesen",
+   "grad_uiaa": "geschätzt V",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwand (4200 m)",
+     "lat": 42.5248,
+     "lon": 74.564,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand auf 4600 m",
+     "lat": 42.5225,
+     "lon": 74.5685,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Eisflanke",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Eiswand",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Felsen unter dem Gipfel",
+     "von_z": 4600,
+     "bis_z": 4895,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://en.wikipedia.org/wiki/Semenov-Tian-Shansky_Peak"
+   ],
+   "offen": "Nur der Name ist belegt, aus dem alten Bestand. Abschnitte frei geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_JEWSJUKOW_1972",
+   "name": "Nordwestwand (Jewsjukow)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Jewsjukow und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A (russisch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand, Einstieg (4200 m)",
+     "lat": 42.5205,
+     "lon": 74.5635,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (4650 m)",
+     "lat": 42.5205,
+     "lon": 74.5672,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Gletscher zum Einstieg",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4650,
+     "bis_z": 4895,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://alpfederation.ru/mountainroute/3907/"
+   ],
+   "offen": "Wird auch als Abstieg benutzt. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_PLAKUSCHTSCHEW_1987",
+   "name": "Nordwestwand (Plakuschtschew)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "Plakuschtschew und Semjonow",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A, im eigenen Bericht 4A (russisch)",
+   "grad_uiaa": "III+",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand rechts, Einstieg (4200 m)",
+     "lat": 42.5188,
+     "lon": 74.5638,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rippe auf 4600 m",
+     "lat": 42.5195,
+     "lon": 74.5672,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Zum rechten Einstieg",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Rinne",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Rippe zum Gipfel",
+     "von_z": 4600,
+     "bis_z": 4895,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpfederation.ru/mountainroute/3907/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://alpfederation.ru/mountainroute/3907/"
+   ],
+   "offen": "Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_FEDOROW_WESTKULOIR",
+   "name": "Großes Kuloir der Westwand (Fedorow)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "A. Fedorow, Ju. Ljabin, D. Rutsch, A. Protopopow, Winter 2012/13",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B, auch 5A Winter (russisch)",
+   "grad_uiaa": "V, WI4",
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westkuloirs (4200 m)",
+     "lat": 42.5175,
+     "lon": 74.5645,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kuloir auf 4650 m",
+     "lat": 42.519,
+     "lon": 74.5682,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Zum Kuloir",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Randkluft",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Großes Kuloir",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 4650,
+     "bis_z": 4895,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://4sport.ua/articles?id=14244",
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+   ],
+   "offen": "Winterbegehung. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_GULLY_DASCHKEWITSCH",
+   "name": "Eiskamin der Westwand (Daschkewitsch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "S. Daschkewitsch, W. Semjonow, D. Tschischik, Winter 2012/13",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5A Winter (russisch)",
+   "grad_uiaa": "V, WI4, M3",
+   "wert_fels": 5,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand (4200 m)",
+     "lat": 42.516,
+     "lon": 74.565,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwischen den Pfeilern (4600 m)",
+     "lat": 42.518,
+     "lon": 74.568,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Zum Einstieg",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Schmaler vereister Kamin",
+     "von_z": 4200,
+     "bis_z": 4600,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 4600,
+     "bis_z": 4895,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://4sport.ua/articles?id=14244"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://4sport.ua/articles?id=14244",
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+   ],
+   "offen": "Kamin zwischen den Pfeilern Sacharow und Nikiforenko. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_AITKEN_POTOTSKI",
+   "name": "Nordwestwand (Aitken-Pototski)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2015,
+   "erstbegeher": "Mark Aitken, Alexej Pototski",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "4A (russisch), Alpine D",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand, Einstieg (4200 m)",
+     "lat": 42.5197,
+     "lon": 74.5636,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (4650 m)",
+     "lat": 42.5202,
+     "lon": 74.5674,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "120 m Anlauf um 30 Grad",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Steiler Firn und Eis bis 70 Grad",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Drei Felslängen, Rinne und Grat",
+     "von_z": 4650,
+     "bis_z": 4895,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+   ],
+   "offen": "Abstieg im Schneetreiben mit rund 12 Abseilstellen durch Eisbrüche. Verlauf geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_SUEDOSTGRAT",
+   "name": "Südostgrat aus dem Sattel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1987,
+   "erstbegeher": "Bericht von Gubaev",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "1. Sportklasse, keine genaue Kategorie gelesen",
+   "grad_uiaa": "geschätzt IV",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel südlich des Gipfels (4550 m)",
+     "lat": 42.5165,
+     "lon": 74.569,
+     "z": 4550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat auf 4700 m",
+     "lat": 42.5185,
+     "lon": 74.57,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58846159/materials"
+    },
+    {
+     "name": "Anstieg in den Sattel",
+     "von_z": 3900,
+     "bis_z": 4550,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58846159/materials"
+    },
+    {
+     "name": "Felsgrat 840 m im vierten Grad",
+     "von_z": 4550,
+     "bis_z": 4700,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58846159/materials"
+    },
+    {
+     "name": "Gipfelstück",
+     "von_z": 4700,
+     "bis_z": 4895,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/routes/58846159/materials"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitx.info/en/routes/58846159/materials",
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+   ],
+   "offen": "Als erste Begehung des Grats gemeldet. Verlauf geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_WESTWAND_DRITTE",
+   "name": "Dritte Westwand, rechter Teil",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "nicht gelesen",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5B Winter (russisch)",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der dritten Wand (4250 m)",
+     "lat": 42.5182,
+     "lon": 74.5645,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandausstieg (4700 m)",
+     "lat": 42.5195,
+     "lon": 74.5685,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778000"
+    },
+    {
+     "name": "Zur Wand",
+     "von_z": 3900,
+     "bis_z": 4250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778000"
+    },
+    {
+     "name": "Wandteil, 650 m",
+     "von_z": 4250,
+     "bis_z": 4700,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778000"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 4700,
+     "bis_z": 4895,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64778000"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64778000",
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+   ],
+   "offen": "Jahr und Mannschaft fehlen. 1000 Höhenmeter, davon 650 in der Wand. Verlauf geschätzt. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Jewsjukow-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Jewsjukow und Gefährten",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "3A (russisch)",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand, Einstieg (4200 m)",
+     "lat": 42.5205,
+     "lon": 74.5635,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (4650 m)",
+     "lat": 42.5205,
+     "lon": 74.5672,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Gletscher zum Einstieg",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Firnflanke",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 4650,
+     "bis_z": 4895,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://alpfederation.ru/mountainroute/3907/"
+   ],
+   "offen": "Niedrigster Grad am Berg. Russische Gesamtnote, UIAA geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ],
+   "gleich_wie": "MM_NEU_SEMJONOW_JEWSJUKOW_1972"
+  },
+  {
+   "id": "MM_NEU_SEMJONOW_ABSTIEG",
+   "name": "Abstieg: Jewsjukow-Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "üblicher Abstieg",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abklettern und Abseilen",
+   "grad_uiaa": "abseilen",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Ratsek am Ak-Sai (3300 m)",
+     "lat": 42.53111,
+     "lon": 74.52833,
+     "z": 3300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager auf dem Utschitel-Gletscher (3900 m)",
+     "lat": 42.51694,
+     "lon": 74.55472,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestwand, Einstieg (4200 m)",
+     "lat": 42.5205,
+     "lon": 74.5635,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneeschulter (4650 m)",
+     "lat": 42.5205,
+     "lon": 74.5672,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Semjonow-Tienschanski",
+     "lat": 42.52028,
+     "lon": 74.57028,
+     "z": 4895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Ratsek auf den Utschitel-Gletscher",
+     "von_z": 3300,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Gletscher zurück zum Lager",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Abklettern der Firnflanke",
+     "von_z": 4200,
+     "bis_z": 4650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf"
+    },
+    {
+     "name": "Abseilen vom Gipfel",
+     "von_z": 4650,
+     "bis_z": 4895,
+     "baustein": "Leichter Fels",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+     "abseilen": true,
+     "hoehe_m": 120
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201214310.pdf",
+    "https://alpfederation.ru/mountainroute/3907/"
+   ],
+   "offen": "Abseilhöhe geschätzt.",
+   "gesucht": [
+    "пик Семенова-Тян-Шанского 4895 Ала-Арча маршруты: по восточному гребню, северная стена, первовосхождение, категории, годы",
+    "Semenov Tian-Shansky peak Ala Archa route north face first ascent Evsyukov Plakushchev Fedorov",
+    "пик Семенова-Тяньшанского по северной стене 3А Евсюкова, по гребню через пик Скрябина Шубин 4Б"
+   ]
+  }
+ ]
+}
