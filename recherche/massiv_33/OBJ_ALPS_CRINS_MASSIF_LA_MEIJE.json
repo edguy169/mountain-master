@@ -1968,10 +1968,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Nordwand, Directissime des Potes",
-     "lat": 45.0095,
+     "name": "Mittelteil am Z",
+     "lat": 45.0096,
      "lon": 6.31228,
-     "z": 3567,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselstelle",
+     "lat": 45.0083,
+     "lon": 6.31228,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cheval Rouge",
+     "lat": 45.0077,
+     "lon": 6.31228,
+     "z": 3950,
      "genau": "geschätzt"
     },
     {
@@ -1984,49 +1998,179 @@
    ],
    "abschnitte": [
     {
-     "name": "Fels und Eis unten",
+     "name": "Randkluft und erste steile Eiswand",
      "von_z": 3150,
-     "bis_z": 3567,
-     "baustein": "Steile Wand",
-     "fels": 8,
-     "eis": 5,
-     "steil_grad": 85,
+     "bis_z": 3240,
+     "baustein": "Randkluft",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 75,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
     },
     {
-     "name": "Überhänge oben",
-     "von_z": 3567,
-     "bis_z": 3984,
-     "baustein": "Dach und Überhang",
-     "fels": 9,
-     "eis": 4,
-     "steil_grad": 95,
+     "name": "Couloir mit sehr schlechtem Fels, rund vier Längen",
+     "von_z": 3240,
+     "bis_z": 3400,
+     "baustein": "Rinne",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 65,
      "griffe": 2,
-     "haken": 2,
+     "haken": 1,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Steiles Eis, ab hier Eisgerät",
+     "von_z": 3400,
+     "bis_z": 3500,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Mittelteil mit Schwarzeis über das Z",
+     "von_z": 3500,
+     "bis_z": 3650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Verschneidung in der Schlussbastion",
+     "von_z": 3650,
+     "bis_z": 3730,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Der grüne Riss",
+     "von_z": 3730,
+     "bis_z": 3790,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Schlüsselstelle bei 3800 m (7a+, dann 7c und A2)",
+     "von_z": 3790,
+     "bis_z": 3850,
+     "baustein": "Dach und Überhang",
+     "fels": 9,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Vorletzte überhängende Länge",
+     "von_z": 3850,
+     "bis_z": 3900,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Letzte Länge zum Cheval Rouge",
+     "von_z": 3900,
+     "bis_z": 3950,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 3950,
+     "bis_z": 3984,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://lagoped.com/en/blogs/journal/alpinisme-voie-directissime-potes",
     "https://www.montblanclines.com/products/la-meije-face-nord",
     "https://doc.ensm.sports.gouv.fr/Default/doc/SYRACUSE/213247/face-nord-de-la-meije-premiere-solitaire-hivernale-de-la-directissime-des-potes-pour-victor-garcin"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije Directissime des Potes récit longueurs face nord 7c A2",
+    "Meije Directissime des Potes winter ascent Garcin line pitches",
+    "Meije Directissime des Potes Victor Garcin solo face nord passages rimaye dièdre"
    ],
-   "offen": "2005. 900 m, sehr selten wiederholt."
+   "offen": "900 m, sehr selten wiederholt. Höhen der Abschnitte geschätzt.",
+   "laenge_m": 900
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_PINUCHE",
@@ -2793,11 +2937,11 @@
     "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face sud \"Sauve qui pleut\" voie longueurs 1984 facette sud-ouest",
+    "\"Sauve qui pleut\" Meije south face route 1984",
+    "Meije parete sud via Sauve qui pleut relazione tiri"
    ],
-   "offen": "Nur Name und Grad belegt. Endet unter dem Gipfel.",
+   "offen": "Nur Name und Grad belegt. Endet unter dem Gipfel. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -2881,11 +3025,11 @@
     "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije \"Nous partirons dans l'ivresse\" topo longueurs 6a",
+    "\"Nous partirons dans l'ivresse\" Meije south face climb 450 m",
+    "Meije \"partirons dans l'ivresse\" sortie récit escalade face sud 1994"
    ],
-   "offen": "450 m, mit Bohrhaken. Endet unter dem Gipfel.",
+   "offen": "450 m, mit Bohrhaken. Endet unter dem Gipfel. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -2968,11 +3112,11 @@
     "https://www.thecrag.com/de/klettern/france/la-meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face sud voie des Marseillais 1966 topo longueurs",
+    "Meije south face \"voie des Marseillais\" 1966 route",
+    "Meije \"voie des Marseillais\" face sud récit cordée escalade"
    ],
-   "offen": "Juni 1966. 500 m. Endet unter dem Gipfel.",
+   "offen": "Juni 1966. 500 m. Endet unter dem Gipfel. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -3055,11 +3199,11 @@
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Grand Doigt Meije voie Gauci Giraud 1968 face sud-ouest",
+    "\"Gauci\" \"Giraud\" Grand Doigt Meije southwest face 1968 first ascent",
+    "Meije Grand Doigt parete sud-ovest via Gauci Giraud"
    ],
-   "offen": "Nur Name und Grad belegt. Juli 1968. Endet auf dem Grand Doigt.",
+   "offen": "Nur Name und Grad belegt. Juli 1968. Endet auf dem Grand Doigt. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -3143,11 +3287,11 @@
     "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije \"L'Horreur du bide\" voie face sud longueurs 6c",
+    "\"L'Horreur du bide\" Meije south face route 1987",
+    "Meije \"Horreur du bide\" escalade face sud 6c sortie récit longueurs 1987"
    ],
-   "offen": "600 m. Endet unter dem Gipfel.",
+   "offen": "600 m. Endet unter dem Gipfel. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -3230,11 +3374,11 @@
     "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije \"Reine de la nuit\" voie face sud 1994 escalade",
+    "Meije \"Reine de la nuit\" south face climbing route 6c 1994",
+    "Meije parete sud via \"Reine de la nuit\" arrampicata 6c"
    ],
-   "offen": "Nur Name und Grad belegt. Endet unter dem Gipfel.",
+   "offen": "Nur Name und Grad belegt. Endet unter dem Gipfel. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -3248,8 +3392,8 @@
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "ED, 7a",
-   "grad_uiaa": 9,
-   "wert_fels": 9,
+   "grad_uiaa": 8,
+   "wert_fels": 8,
    "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
@@ -3283,7 +3427,7 @@
      "von_z": 3150,
      "bis_z": 3567,
      "baustein": "Riss",
-     "fels": 9,
+     "fels": 8,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 2,
@@ -3314,14 +3458,15 @@
    "stufe": "B",
    "quellen": [
     "https://kairn.com/ascension-vue-de-mitchka-face-sud-de-la-meije/",
-    "https://montblanclines.com/product-page/la-meije-face-sud"
+    "https://montblanclines.com/product-page/la-meije-face-sud",
+    "https://www.lacrux.com/?p=68549"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face sud Mitchka voie 800 m 7a longueurs récit",
+    "Meije face sud Mitchka route 2009 ED 7a climbing topo pitches",
+    "Meije Südwand Kletterroute Mitchka 7a Seillängen"
    ],
-   "offen": "2001 bis 2009 eingerichtet. 800 m, 20 Seillängen."
+   "offen": "2001 bis 2009 eingerichtet. Eine Quelle nennt nur eine fast gerade Linie vom Gletscher zum Gipfel mit einem Biwakband. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_LA_MEIJE_COULOIR_DU_Z",
