@@ -2,7 +2,7 @@
 
 Fertig. Am King Swing lässt man sich jetzt ab und schwingt zur Eagle Ledge hinüber, statt durch glatten Fels zu klettern. Das gilt für den Spieler, für alle anderen Kletterer und für die Suche nach neuen Linien. Auf der Karte Yosemite liegt die Eagle Ledge links vom Boot Flake, und neun Routen haben ihre Pendel.
 
-**Eine Entscheidung ist wichtig, siehe Frage 1.** Vier Felder der neuen Linie gelten in der Karte als schlecht zu sichern. Weil am Gelände nichts geändert werden sollte, habe ich sie so gelassen. Dadurch kommen 1963 nur noch halb so viele starke Teams auf die Nose.
+**Nachtrag vom 25.12.2026:** Frage 1 ist mit ja entschieden und eingebaut, die vier Felder an der Nose haben jetzt gute Risse. Einzelheiten ganz unten. Alles dazwischen beschreibt den Stand davor.
 
 ## Beispiel vom King Swing
 
@@ -125,3 +125,10 @@ Zehn neue Prüfungen für das Pendeln, alle grün. Kartenprüfungen für Yosemit
 2. bis 5. gelten wie eingebaut.
 
 Die Pendel auf anderen Karten, die Grape Race und Mediterraneo stehen in `verfahren/SCHLUSSPRUEFUNG_KARTEN.md`.
+
+## Nachtrag: gute Risse an der Nose (25.12.2026)
+
+- **Karte:** Die Felder 49124 (vorher kaum Risse), 49168, 49238 und 49411 (vorher dünne) haben jetzt gute Risse. Sonst ist an keinem Feld etwas anders, auch Höhen und Schwierigkeit nicht.
+- **Neubau:** Lage, Wert und Grund stehen in `verfahren/konfig/massiv_09.json` unter `risse`. `verfahren/bau.py` setzt sie am Ende jedes Neubaus wieder, das kleine Werkzeug dazu ist `verfahren/risse.py`. Ein ganzer Neubau ist nicht gelaufen. Das Programm in `verfahren/programm` ist nicht geändert und liest `risse` nicht.
+- **Prüfungen:** Beide Kartenprüfungen ja, alle zehn Pendelprüfungen grün. Die Prüfung der genannten Routen stimmt bei der Nose wieder (Können 5, Gefahr 18 statt 38). Rot bleibt sie wegen der Japaner Direttissima und des Mittellegigrats am Eiger, die schon vor dem Auftrag PENDEL nicht stimmten.
+- **Vergleich:** Nicht neu gerechnet. Die Spalten „mit guten Rissen“ oben sind mit genau diesen vier Werten gemessen.

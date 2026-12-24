@@ -277,6 +277,7 @@ class Massiv:
         s.bauen_form();s.bauen_routen()
     def bauen_routen(s):
         s.routen_felder();s.waende_sperren()
+        if s.K.get('risse'):import risse;risse.setzen(s.F,s.K['risse'],s.lokal)      # von Hand festgelegte Risse, zuletzt
     def bauen_form(s):
         K=s.K;res=s.res;s.gelaende();s.W=[w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
