@@ -1,0 +1,1379 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE",
+ "name": "Kashimayari-ga-take",
+ "hoehe": 2889,
+ "lat": 36.62472,
+ "lon": 137.74694,
+ "gestein": [
+  {
+   "was": "Gipfel",
+   "gestein": "Porphyr (アダメロ斑岩)",
+   "fest": null,
+   "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+  },
+  {
+   "was": "Größter Teil des Bergs",
+   "gestein": "Hornblende Biotit Granit",
+   "fest": null,
+   "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Kashimayari-ga-take",
+   "lat": 36.62472,
+   "lon": 137.74694,
+   "z": 2889,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+  },
+  {
+   "art": "huette",
+   "name": "Tsumetaike Hütte",
+   "lat": 36.6095,
+   "lon": 137.7555,
+   "z": 1814,
+   "genau": "geschätzt",
+   "baujahr": 1929,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+  },
+  {
+   "art": "huette",
+   "name": "Kiretto Hütte",
+   "lat": 36.6382,
+   "lon": 137.7485,
+   "z": 2470,
+   "genau": "geschätzt",
+   "baujahr": 1932,
+   "lager": 3,
+   "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_AKAIWA",
+   "name": "Über den Akaiwa Grat (赤岩尾根)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Akaiwa Otanihara",
+     "lat": 36.6128,
+     "lon": 137.8,
+     "z": 1231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akaiwa Sattelgrund Nishisawa",
+     "lat": 36.6118,
+     "lon": 137.783,
+     "z": 1524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akaiwa Plateau Takachiho",
+     "lat": 36.6108,
+     "lon": 137.7683,
+     "z": 1533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akaiwa Joch Tsumetanokkoshi",
+     "lat": 36.6085,
+     "lon": 137.757,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akaiwa Huette Tsumetaike",
+     "lat": 36.6095,
+     "lon": 137.7555,
+     "z": 1814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Akaiwa Berg Nunobiki",
+     "lat": 36.6167,
+     "lon": 137.748,
+     "z": 2381,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forststraße und Waldweg",
+     "von_z": 1231,
+     "bis_z": 1524,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Steiler Grat Akaiwa",
+     "von_z": 1524,
+     "bis_z": 1533,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Querung unter dem Joch",
+     "von_z": 1533,
+     "bis_z": 1787,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Kurz hinab zur Hütte",
+     "von_z": 1787,
+     "bis_z": 1814,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Breiter Kamm",
+     "von_z": 1814,
+     "bis_z": 2381,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Schutt zum Südgipfel",
+     "von_z": 2381,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳",
+    "https://yamap.com/activities/49048860/article"
+   ],
+   "offen": "Üblicher Aufstieg von der Ostseite, auch im Winter. Alter nicht gefunden, vor_1963 angenommen. Am Joch geht es zur Hütte kurz runter. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (赤岩尾根)",
+    "Treffer der Websuche https://yamap.com/activities/49048860/article (鹿島槍ヶ岳 赤岩尾根)",
+    "Treffer der Websuche https://yamap.com/activities/49067805/article (赤岩尾根 日帰り)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Akaiwa Grat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Otanihara",
+     "lat": 36.6128,
+     "lon": 137.8,
+     "z": 1231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Sattelgrund Nishisawa",
+     "lat": 36.6118,
+     "lon": 137.783,
+     "z": 1524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Plateau Takachiho",
+     "lat": 36.6108,
+     "lon": 137.7683,
+     "z": 1533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Joch Tsumetanokkoshi",
+     "lat": 36.6085,
+     "lon": 137.757,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Huette Tsumetaike",
+     "lat": 36.6095,
+     "lon": 137.7555,
+     "z": 1814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Berg Nunobiki",
+     "lat": 36.6167,
+     "lon": 137.748,
+     "z": 2381,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forststraße und Waldweg",
+     "von_z": 1231,
+     "bis_z": 1524,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Steiler Grat Akaiwa",
+     "von_z": 1524,
+     "bis_z": 1533,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Querung unter dem Joch",
+     "von_z": 1533,
+     "bis_z": 1787,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Kurz hinab zur Hütte",
+     "von_z": 1787,
+     "bis_z": 1814,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Breiter Kamm",
+     "von_z": 1814,
+     "bis_z": 2381,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Schutt zum Südgipfel",
+     "von_z": 2381,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+   ],
+   "offen": "Gleiche Linie wie über den Akaiwa Grat. Der heute bequemere Kashiwabara Weg wurde erst 1967 angelegt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (柏原新道)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_KASHIMAYARI_GA_TAKE_AKAIWA"
+  },
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_ABSTIEG",
+   "name": "Abstieg über den Akaiwa Grat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Otanihara",
+     "lat": 36.6128,
+     "lon": 137.8,
+     "z": 1231,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Sattelgrund Nishisawa",
+     "lat": 36.6118,
+     "lon": 137.783,
+     "z": 1524,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Plateau Takachiho",
+     "lat": 36.6108,
+     "lon": 137.7683,
+     "z": 1533,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Joch Tsumetanokkoshi",
+     "lat": 36.6085,
+     "lon": 137.757,
+     "z": 1787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Huette Tsumetaike",
+     "lat": 36.6095,
+     "lon": 137.7555,
+     "z": 1814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Berg Nunobiki",
+     "lat": 36.6167,
+     "lon": 137.748,
+     "z": 2381,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Forststraße und Waldweg",
+     "von_z": 1231,
+     "bis_z": 1524,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Steiler Grat Akaiwa",
+     "von_z": 1524,
+     "bis_z": 1533,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Querung unter dem Joch",
+     "von_z": 1533,
+     "bis_z": 1787,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Kurz hinab zur Hütte",
+     "von_z": 1787,
+     "bis_z": 1814,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Breiter Kamm",
+     "von_z": 1814,
+     "bis_z": 2381,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Schutt zum Südgipfel",
+     "von_z": 2381,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳",
+    "https://yamap.com/activities/49067805/article"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Treffer der Websuche https://yamap.com/activities/49067805/article (赤岩尾根 下山)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_KASHIMAYARI_GA_TAKE_AKAIWA"
+  },
+  {
+   "id": "ROUTE_MX_KASHIMAYARI_GA_TAKE_EAST_RIDGE",
+   "name": "Ostgrat (東尾根)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1930,
+   "erstbegeher": [
+    "冠松次郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Alpiner Schneegrat mit Felsstufen",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ostgrat Einstieg Ostgrat",
+     "lat": 36.633,
+     "lon": 137.781,
+     "z": 1428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Kopf Ichinosawa",
+     "lat": 36.632,
+     "lon": 137.768,
+     "z": 1995,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Kopf Ninosawa",
+     "lat": 36.6315,
+     "lon": 137.761,
+     "z": 1944,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat erster Felsturm",
+     "lat": 36.63,
+     "lon": 137.7555,
+     "z": 2297,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Kopf Arasawa",
+     "lat": 36.6285,
+     "lon": 137.751,
+     "z": 2713,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Nordgipfel",
+     "lat": 36.6272,
+     "lon": 137.7478,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgrat Scharte",
+     "lat": 36.6258,
+     "lon": 137.7472,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Dickicht und steiler Waldrücken",
+     "von_z": 1428,
+     "bis_z": 1995,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Schmaler Schneegrat",
+     "von_z": 1995,
+     "bis_z": 1944,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Erster Felsturm",
+     "von_z": 1944,
+     "bis_z": 2297,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zweiter Felsturm, fast senkrecht",
+     "von_z": 2297,
+     "bis_z": 2713,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zum Nordgipfel",
+     "von_z": 2713,
+     "bis_z": 2842,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Grat in die Scharte",
+     "von_z": 2842,
+     "bis_z": 2842,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 2842,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳",
+    "https://yamap.com/activities/46736087/article",
+    "https://yamap.com/activities/1702044"
+   ],
+   "offen": "Winter- und Frühjahrsgrat. 1930 im August erstmals durch 冠松次郎. Die alten Daten nannten 1933 ohne Beleg. Hinter dem Nordgipfel geht es runter in die Scharte. Punkte und Höhen geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (東尾根)",
+    "Seite geöffnet https://yamap.com/activities/46736087/article (鹿島槍ヶ岳東尾根)",
+    "Treffer der Websuche https://yamap.com/activities/1702044 (一ノ沢の頭 第一岩峰)",
+    "Websuche: 鹿島槍ヶ岳東尾根 一ノ沢ノ頭 二ノ沢ノ頭 第一岩峰 第二岩峰 荒沢ノ頭 ルート解説"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "ROUTE_MX_KASHIMAYARI_GA_TAKE_SNOW_SEASON_ASCENT",
+   "name": "Erste Besteigung in der Schneezeit 1926",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1926,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "田辺和雄",
+    "塩川三千勝",
+    "石原巌"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [],
+   "abschnitte": [],
+   "ohne_linie": true,
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+   ],
+   "offen": "Im April 1926 durch Studenten der Ersten Oberschule. Welchen Weg sie nahmen, steht nicht in der Quelle (alte Daten: über Hachigatake, ohne Beleg), deshalb keine Linie.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (積雪期初登頂 1926)",
+    "Websuche: 鹿島槍ヶ岳 積雪期初登攀 1926年 第一高等学校旅行部 田辺和雄 ルート",
+    "Websuche: 鹿島槍 積雪期初登頂 大正15年 塩川三千勝 石原巌 田辺和雄 爺ヶ岳",
+    "Websuche: 鹿島槍ヶ岳 登山史 大正15年4月 一高旅行部 残雪期登頂",
+    "Websuche: Kashimayari first snow season ascent 1926 Japanese mountaineering history"
+   ]
+  },
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_YATSUMINE",
+   "name": "Von Norden über die Yatsumine Scharte (八峰キレット)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergweg mit Ketten",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kiretto Kiretto Huette",
+     "lat": 36.6382,
+     "lon": 137.7485,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Scharte Yatsumine",
+     "lat": 36.634,
+     "lon": 137.7478,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Nordgipfel",
+     "lat": 36.6272,
+     "lon": 137.7478,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kiretto Scharte Soji",
+     "lat": 36.6258,
+     "lon": 137.7472,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ketten und Leitern in der Scharte",
+     "von_z": 2470,
+     "bis_z": 2500,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Steiler Felsanstieg",
+     "von_z": 2500,
+     "bis_z": 2842,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zwischen den Gipfeln",
+     "von_z": 2842,
+     "bis_z": 2842,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 2842,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳",
+    "https://www.asahi-net.or.jp/~mv2s-kthr/kasima/schedule.htm"
+   ],
+   "offen": "Vom Goryu her, mit Ketten und Leitern, laut Quelle der schwerste Teil der Gratkette. Alter nicht gefunden, vor_1963 angenommen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (八峰キレット)",
+    "Treffer der Websuche https://www.asahi-net.or.jp/~mv2s-kthr/kasima/schedule.htm (キレット小屋 五竜岳 鹿島槍)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_HOKUHEKI",
+   "name": "Nordwand zum Nordgipfel (北壁)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1931,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nordwand Kar Kakunesato",
+     "lat": 36.6345,
+     "lon": 137.74,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Wandfuss",
+     "lat": 36.6295,
+     "lon": 137.745,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Nordgipfel",
+     "lat": 36.6272,
+     "lon": 137.7478,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwand Scharte Soji",
+     "lat": 36.6258,
+     "lon": 137.7472,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefeld zum Wandfuß",
+     "von_z": 2000,
+     "bis_z": 2350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Nordwand",
+     "von_z": 2350,
+     "bis_z": 2842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Grat in die Scharte",
+     "von_z": 2842,
+     "bis_z": 2842,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 2842,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+   ],
+   "offen": "1931 im Herbst stieg eine Gruppe der Universität Kyoto aus dem Kar Kakunesato zum Nordgipfel, 1935 erste Begehung der Nordwand durch 今西寿雄. Linie und Zwischenpunkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (北壁)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_ARASAWA",
+   "name": "Arasawa Innenwand (荒沢奥壁)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1936,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Arasawa Arasawa Talgrund",
+     "lat": 36.6255,
+     "lon": 137.76,
+     "z": 2498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arasawa Wandfuss",
+     "lat": 36.627,
+     "lon": 137.752,
+     "z": 2816,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arasawa Nordgipfel",
+     "lat": 36.6272,
+     "lon": 137.7478,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Arasawa Scharte Soji",
+     "lat": 36.6258,
+     "lon": 137.7472,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Talschlucht",
+     "von_z": 2498,
+     "bis_z": 2816,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Innenwand",
+     "von_z": 2816,
+     "bis_z": 2842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Grat in die Scharte",
+     "von_z": 2842,
+     "bis_z": 2842,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 2842,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+   ],
+   "offen": "1936 durch die Universität Tokyo Shoka. Verlauf in der Wand nicht beschrieben, Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (荒沢奥壁)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_KASHIMAYARI_GA_TAKE_TENGUONE",
+   "name": "Tengu Grat (天狗尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "ohne Gradangabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Tengu Arasawa Talmuendung",
+     "lat": 36.63,
+     "lon": 137.775,
+     "z": 1854,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Grat Mitte",
+     "lat": 36.6275,
+     "lon": 137.764,
+     "z": 2267,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Kopf Tengu",
+     "lat": 36.6265,
+     "lon": 137.755,
+     "z": 2628,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Nordgipfel",
+     "lat": 36.6272,
+     "lon": 137.7478,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tengu Scharte Soji",
+     "lat": 36.6258,
+     "lon": 137.7472,
+     "z": 2842,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.62472,
+     "lon": 137.74694,
+     "z": 2889,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Rücken",
+     "von_z": 1854,
+     "bis_z": 2267,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Schneegrat",
+     "von_z": 2267,
+     "bis_z": 2628,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Felsstufen zum Gipfel",
+     "von_z": 2628,
+     "bis_z": 2842,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Grat in die Scharte",
+     "von_z": 2842,
+     "bis_z": 2842,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    },
+    {
+     "name": "Zum Südgipfel",
+     "von_z": 2842,
+     "bis_z": 2889,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ja.wikipedia.org/wiki/鹿島槍ヶ岳"
+   ],
+   "offen": "Als Kletterroute genannt, Jahr, Grad und Verlauf nicht gefunden. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://ja.wikipedia.org/wiki/鹿島槍ヶ岳 (天狗尾根)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "endet_unter_gipfel": false
+  }
+ ],
+ "bemerkung_fehlend": "Nicht einzeln eingetragen sind Kama Grat (鎌尾根), Kitamata Tal (北俣本谷), Ushikubi Grat ohne Weg und die einzelnen Linien in der Nordwand (主稜, 正面ルンゼ, 中央ルンゼ, 蝶型岩壁)."
+}
