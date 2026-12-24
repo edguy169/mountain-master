@@ -65,9 +65,9 @@ Als Erstes das Programm aus `verfahren/landschaft/khumbu/` nach `verfahren/lands
 
 24.12.2026. Mont Blanc, Écrins, Tuolumne und die berichtigte Fränkische Schweiz sind angesehen. Alle Fragen in den Berichten g1, G3 und g6 gelten wie vorgeschlagen.
 
-# Nachtrag vom 24.12.2026, 17:40 Uhr, nicht mehr auf die Dolomiten warten
+# Vorbereitet, noch nicht freigegeben (24.12.2026)
 
-Das Dolomiten-Programm ist geschrieben und hochgeladen, offen ist nur noch die Abgabe der Karte 4.2. Deshalb beginnt jetzt:
+Die Reihenfolge bleibt: Dolomiten abgeben, dann das gemeinsame Bauprogramm (BP), dann die Kalkalpen (G10, G11). Wer das hier liest und den Auftrag schon bekommen hat, hält an und baut nichts.
 
 | Auftrag | Was | Chat |
 |---|---|---|
@@ -79,9 +79,8 @@ Das Dolomiten-Programm ist geschrieben und hochgeladen, offen ist nur noch die A
 
 ## G10 und G11, Kalkalpen
 
-- Kopie von `verfahren/landschaft/dolomiten/` nach `verfahren/landschaft/g10/` oder `g11/`, dazu die acht Punkte aus `verfahren/LISTE_KARTEN_WELT.md` („Das muss jede Kopie können“) nachsehen und übernehmen.
+- Gebaut wird mit dem gemeinsamen Programm in `verfahren/programm/`. Vorher die acht Punkte aus `verfahren/LISTE_KARTEN_WELT.md` („Das muss jede Kopie können“) nachsehen.
 - Zuerst die kleinste Karte mit einer berühmten Wand als Probe, beide Prüfungen, Bild ansehen, dann die anderen.
-- Vor jedem Bau einer weiteren Karte nachsehen, ob der Dolomiten-Chat sein Programm geändert hat, und Wichtiges übernehmen. Schon fertige Karten nur neu bauen, wenn sonst etwas sichtbar falsch wäre.
 - Kalk ist nicht überall Dolomit. Gelbe Wände und waagrechte Bänder nur, wo es sie gibt. Wetterstein, Kaiser und Alpstein haben oft geneigte Schichten und glatte Platten. Festigkeit je Gebirge, Belege oder Annahme in die Konfig.
 - Bessere Höhen: für Österreich, Bayern, die Schweiz, die Lombardei und Frankreich gibt es freie Laserdaten. Die französischen liest das Programm aus `landschaft/g1/`.
 - Die beiden Nachträge oben (Bergseiten, Hütten, Steinschlag) gelten von Anfang an.
