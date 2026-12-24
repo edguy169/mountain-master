@@ -1,0 +1,705 @@
+{
+ "ziel": "OBJ_PATAGONIA_TORRES_DEL_PAINE_CUERNO_PRINCIPAL",
+ "name": "Cuerno Principal",
+ "hoehe": 2600,
+ "lat": -51.00283,
+ "lon": -73.0109,
+ "gestein": [
+  {
+   "was": "Unterer Teil der Wand",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+  },
+  {
+   "was": "Gipfelkappe",
+   "gestein": "Dunkles metamorphes Gestein",
+   "fest": "brüchig",
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Cuerno Principal",
+   "lat": -51.00283,
+   "lon": -73.0109,
+   "z": 2600,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Westwand (Moräne im Valle del Francés)",
+   "lat": -51.003,
+   "lon": -73.023,
+   "z": 1950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Südwestseite",
+   "lat": -51.0075,
+   "lon": -73.016,
+   "z": 1900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+  }
+ ],
+ "bemerkung_orte": "Die Massivliste gibt 2600 m an. Die gelesenen Quellen nennen deutlich weniger, das AAJ 1969 rund 2110 m, SummitPost einen Wert um 2200 m und theCrag nennt für den Gipfel keine Höhe. Die Datei folgt der Massivliste. Dadurch liegen alle angesetzten Höhen am Wandfuß rund 400 bis 500 m über dem wirklichen Wert. Der Fuß der Westwand liegt mit 1950 m auf den 650 m der Arriba Quemando el Sol von der Liste aus gerechnet, der Fuß der Südwestseite mit 1900 m ist angesetzt. Lagen und Höhen sind nur geschätzt.",
+ "bemerkung_fehlend": "Die Quellen nennen kaum Längen und Grade. Die Zahl der bekannten Routen ist klein. Die Normalroute steht im AAJ 1969 und im AAJ 2024 mit verschiedenen Namen (Südwestgrat), die alte Kennung East Face Normal Route ist ihr zugeordnet. Die alte Kennung West Face ist der Arriba Quemando el Sol zugeordnet, die Kennung North Ridge ist nur ein Platzhalter. Wikipedia wurde nicht gelesen. Die Nachbargipfel Cuerno Norte und Cuerno Este haben eigene Routen (Kundalini, Norteado, Vacaciones Metamórficas) und gehören nicht zu dieser Datei.",
+ "routen": [
+  {
+   "id": "ROUTE_CUERNO_PRINCIPAL_EAST_FACE_NORMAL_ROUTE",
+   "name": "Normalroute 1968 (Südwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Eduardo García (Leiter), Raúl Aguilera, Osvaldo Latorre und Gastón Oyarzún (Chile), Beginn der Besteigung am 31. Januar 1968, Gipfel um 18.30 Uhr; die Briten unter Ian Clough gaben im gleichen Jahr nach einem gebrochenen Knöchel auf",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Meist IV sup (Welzenbach), 20 bis 30 m V und V+, eine Stelle A1, letzter Turm rund 300 Fuß (AAJ 1969)",
+   "grad_uiaa": "V+, A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normalroute 1968 (Südwestgrat)",
+     "lat": -51.0075,
+     "lon": -73.016,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Normalroute 1968 (Südwestgrat)",
+     "lat": -51.00517,
+     "lon": -73.01345,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cuerno Principal",
+     "lat": -51.00283,
+     "lon": -73.0109,
+     "z": 2600,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hauptteil des Südwestgrats, meist IV sup",
+     "von_z": 1900,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/"
+    },
+    {
+     "name": "Letzter Turm, rund 300 Fuß, V und V+, eine Stelle A1",
+     "von_z": 2510,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "https://publications.americanalpineclub.org/articles/13201216876",
+    "https://americanalpineclub.org/publications/aaj/south-america-chile-cuernos-del-paine-patagonia/"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chile-cuernos-del-paine-patagonia/"
+   ],
+   "offen": "Das AAJ 1969 nennt keine Wand oder Grat, das AAJ 2024 nennt die Route von 1968 die Normalroute am Südwestgrat über dunkles metamorphes Gestein. Die alte Kennung heißt East Face Normal Route, die Besteigung von 1962 am Fuß der Ostwand erreichte den Gipfel nicht. Der Eintrag teilt nach den Angaben in den Hauptteil IV sup und den letzten Turm (rund 90 m, V+ und A1). Länge und Höhe des Einstiegs sind angesetzt. Abstieg nach dem AAJ 1969 über dieselbe Route mit einem Biwak auf einem kleinen Absatz, am Fuß des Turms überraschte sie ein Sturm.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CUERNO_PRINCIPAL_WEST_FACE",
+   "name": "Arriba Quemando el Sol (Westwand, linker Pfeiler)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2023,
+   "erstbegeher": "Sebastian Pelletti und Javier Reyes (Chile), 6. Dezember 2023",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "650 m, 5.11- (AAJ 2024)",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Arriba Quemando el Sol (Westwand, linker Pfeiler)",
+     "lat": -51.003,
+     "lon": -73.023,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Arriba Quemando el Sol (Westwand, linker Pfeiler)",
+     "lat": -51.00292,
+     "lon": -73.01695,
+     "z": 2275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cuerno Principal",
+     "lat": -51.00283,
+     "lon": -73.0109,
+     "z": 2600,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganzer Pfeiler, Schulter und obere Längen der Route von 1968 (Gesamtgrad)",
+     "von_z": 1950,
+     "bis_z": 2600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "B",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Die alte Kennung heißt West Face und ist hier der einzigen beschriebenen Route an der Westwand zugeordnet. Die Route folgt dem langen, schattigen Pfeiler auf der linken Seite der Westwand, hat zehn Seillängen bis zur Pfeilerwand, quert von einer Seite des Bugs zur anderen und erreicht die Schulter. Es folgen rund 200 m leichtes Gehgelände und die letzten sieben losen, schlecht abzusichernden Längen auf der Route von 1968. Biwak unter einem Block auf der Moräne im Valle del Francés, Abstieg durch Abseilen über das metamorphe Gestein zur Schulter, zweites Biwak, dann die alte Route. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CUERNO_PRINCIPAL_JUNTO_A_VASQUEZ",
+   "name": "Junto a Vasquez (Südwestwand)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1998,
+   "erstbegeher": "Andrés Labarca und Claudio Retamal (Chile), 18. März 1998, ein Anlauf von 17 Stunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10d A2+, acht Längen (AAJ 1998)",
+   "grad_uiaa": "VII, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Junto a Vasquez (Südwestwand)",
+     "lat": -51.0055,
+     "lon": -73.01381,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Junto a Vasquez (Südwestwand)",
+     "lat": -51.00416,
+     "lon": -73.01236,
+     "z": 2400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Junto a Vasquez (Südwestwand)",
+     "lat": -51.00283,
+     "lon": -73.0109,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route in der Südwestwand (Gesamtgrad)",
+     "von_z": 2200,
+     "bis_z": 2600,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199827401/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199827401/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Ascents",
+    "https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://publications.americanalpineclub.org/articles/12199827401/South-America-Chilean-Patagonia-Torres-Del-Paine-Various-Ascents"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Das AAJ 1998 berichtet, die Seilschaft habe ausgezeichneten Fels gefunden. Das AAJ 2024 nennt die Route drei Pfeiler rechts der Arriba Quemando el Sol. Die Länge ist nicht genannt, der Einstieg ist aus den acht Längen angesetzt. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CUERNO_PRINCIPAL_SUEDWESTWAND_ITALIENER_1991",
+   "name": "Südwestwand (Nicolini, Destefani, Kerschbaumer und Spellini)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1991,
+   "erstbegeher": "Franco Nicolini, Romeo Destefani, Claudio Kerschbaumer und Felice Spellini (Italien), 6. November 1991, in acht Stunden",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Meist V, VI und VI+ UIAA (AAJ 1993)",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südwestwand (Nicolini, Destefani, Kerschbaumer und Spellini)",
+     "lat": -51.00617,
+     "lon": -73.01454,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Südwestwand (Nicolini, Destefani, Kerschbaumer und Spellini)",
+     "lat": -51.0045,
+     "lon": -73.01272,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster belegter Punkt Südwestwand (Nicolini, Destefani, Kerschbaumer und Spellini)",
+     "lat": -51.00283,
+     "lon": -73.0109,
+     "z": 2600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ganze Route in der Südwestwand (Gesamtgrad)",
+     "von_z": 2100,
+     "bis_z": 2600,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": "C",
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12199319702/South-America-ArgentineChilean-Patagonia-Cuerno-Principal-del-Paine-and-La-Hoja-1991"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12199319702/South-America-ArgentineChilean-Patagonia-Cuerno-Principal-del-Paine-and-La-Hoja-1991"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://publications.americanalpineclub.org/articles/12199319702/South-America-ArgentineChilean-Patagonia-Cuerno-Principal-del-Paine-and-La-Hoja-1991"
+   ],
+   "offen": "Die Quellen nennen keine Aufteilung, deshalb gibt es nur den einen Abschnitt mit dem Gesamtgrad. Der Name der Route ist nicht genannt. Länge und Höhe des Einstiegs sind angesetzt. Die Haken Angabe und die Höhen sind angesetzt. ",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CUERNO_PRINCIPAL_ATTEMPT_1962_OSTWAND",
+   "name": "Versuch 1962 (Ostwand und Westwand, Centro Andino Buenos Aires)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1962,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Versuch 1962 (Ostwand und Westwand, Centro Andino Buenos Aires)",
+     "lat": -51.0075,
+     "lon": -73.016,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Versuch 1962 (Ostwand und Westwand, Centro Andino Buenos Aires)",
+     "lat": -51.00617,
+     "lon": -73.01454,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt Versuch 1962 (Ostwand und Westwand, Centro Andino Buenos Aires)",
+     "lat": -51.00483,
+     "lon": -73.01309,
+     "z": 2300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1900,
+     "bis_z": 2300,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chile-cuernos-del-paine-patagonia/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-chile-cuernos-del-paine-patagonia/"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chile-cuernos-del-paine-patagonia/"
+   ],
+   "offen": "Nur der Name ist belegt. José Pagano, Norberto Sampietro, Carlos Bonfico und Bruno Capra stiegen im Januar 1962 von einem Lager am Fuß der Ostwand aus, drei Versuche an der Ostwand scheiterten am Gestrüpp, am Wind und am Regen, der letzte am 24. Januar von einem Hochlager an der Westwand nach sieben Stunden an einer Wolkendecke. Gipfel nicht erreicht. Der Eintrag zeigt nur angesetzte Höhen.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_CUERNO_PRINCIPAL_NORTH_RIDGE",
+   "name": "North Ridge (alter Eintrag, nicht belegt)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Nicht bekannt",
+   "grad_uiaa": "nicht hier",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg North Ridge (alter Eintrag, nicht belegt)",
+     "lat": -51.003,
+     "lon": -73.023,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte North Ridge (alter Eintrag, nicht belegt)",
+     "lat": -51.00296,
+     "lon": -73.02021,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt North Ridge (alter Eintrag, nicht belegt)",
+     "lat": -51.00292,
+     "lon": -73.01742,
+     "z": 2250,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Angesetzter Abschnitt, Verlauf nicht belegt",
+     "von_z": 1950,
+     "bis_z": 2250,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/"
+   ],
+   "offen": "Nur der Name ist belegt. Eine Route am Nordgrat fand sich in keiner gelesenen Quelle. Der Eintrag zeigt nur angesetzte Höhen.",
+   "vor_1963": null,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CUERNO_PRINCIPAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg über die Normalroute von 1968",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Eduardo García (Leiter), Raúl Aguilera, Osvaldo Latorre und Gastón Oyarzún (Chile), Beginn der Besteigung am 31. Januar 1968, Gipfel um 18.30 Uhr; die Briten unter Ian Clough gaben im gleichen Jahr nach einem gebrochenen Knöchel auf",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Meist IV sup (Welzenbach), 20 bis 30 m V und V+, eine Stelle A1, letzter Turm rund 300 Fuß (AAJ 1969)",
+   "grad_uiaa": "V+, A1",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Normalroute 1968 (Südwestgrat)",
+     "lat": -51.0075,
+     "lon": -73.016,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Normalroute 1968 (Südwestgrat)",
+     "lat": -51.00517,
+     "lon": -73.01345,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cuerno Principal",
+     "lat": -51.00283,
+     "lon": -73.0109,
+     "z": 2600,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hauptteil des Südwestgrats, meist IV sup",
+     "von_z": 1900,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/"
+    },
+    {
+     "name": "Letzter Turm, rund 300 Fuß, V und V+, eine Stelle A1",
+     "von_z": 2510,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/"
+   ],
+   "offen": "Die Normalroute ist die Route der ersten Besteigung und hat mit IV sup meist den niedrigsten Grad, die anderen Routen haben 5.10d bis 5.11- und Hakenhilfe. Dass sie die leichteste ist, ist ein Vergleich und keine Angabe einer Quelle. Wegpunkte und Abschnitte sind dieselben wie bei der Normalroute.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CUERNO_PRINCIPAL_EAST_FACE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CUERNO_PRINCIPAL_ABSTIEG",
+   "name": "Üblicher Abstieg über die Normalroute von 1968",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Chilenische Erstbesteiger, 1968, Abstieg auf derselben Route (AAJ 1969, AAJ 2024)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen über den Turm und Abstieg über den Südwestgrat",
+   "grad_uiaa": "Fels",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwestseite",
+     "lat": -51.0075,
+     "lon": -73.016,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Mitte",
+     "lat": -51.00517,
+     "lon": -73.01345,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": -51.00343,
+     "lon": -73.01156,
+     "z": 2510,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Cuerno Principal",
+     "lat": -51.00283,
+     "lon": -73.0109,
+     "z": 2600,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abstieg über den Südwestgrat, Absteigen und Abseilen in Fels",
+     "von_z": 1900,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/13201216876"
+    },
+    {
+     "name": "Abseilen über den Gipfelturm",
+     "von_z": 2510,
+     "bis_z": 2600,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+     "abseilen": true,
+     "hoehe_m": 90
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "gesucht": [
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876",
+    "Cuerno Principal Paine normal route 1968 first ascent Chilean students",
+    "Cuerno Principal west face southwest face routes Junto a Vasquez",
+    "Cuerno Principal Paine 1991 Italian southwest face",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://americanalpineclub.org/publications/aaj/south-america-chilean-and-argentine-patagonia-cuerno-principal-paine-group/",
+    "Abruf https://publications.americanalpineclub.org/articles/13201216876"
+   ],
+   "offen": "Das AAJ 1969 beschreibt ein Biwak auf einem kleinen Absatz beim Abstieg und einen Sturm am Fuß des Turms, das AAJ 2024 einen Abstieg der alten Route bei Sonnenaufgang. Die Wegpunkte stehen von unten nach oben, der Abstieg läuft in umgekehrter Richtung. Die Aufteilung ist angesetzt. Der Weg durch den Wald zu den Touristenwegen ist nicht aufgeführt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
