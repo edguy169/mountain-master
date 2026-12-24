@@ -121,6 +121,7 @@ public sealed partial class Bergtour
                 Unfallursache.Eisschlag => u.Folge == Unfallfolge.Heil ? "berg.eisschlag" : "berg.eis_trifft", Unfallursache.Lawine => "berg.lawine_trifft", Unfallursache.Spalte => "berg.in_der_spalte", _ => "berg.blitz",
             };
             Melde(g, was, was is "berg.steinschlag" or "berg.eisschlag" ? null : new[] { m.Nummer });
+            Verunglueckt?.Invoke(g, m, u);
             if (u.Ursache is Unfallursache.Lawine or Unfallursache.Steinschlag or Unfallursache.Eisschlag or Unfallursache.Spalte) foreach (var l in g.Leute) if (l.Karte is { } ka) { g.KartenNeu = true; ka.Passiert(g.Naechste.Glieder.Select(x => x.Feld).ToArray(), Wetter.TagNr(DateOnly.FromDateTime(g.Jetzt)), u.Ursache switch { Unfallursache.Lawine => Abgang.Lawine, Unfallursache.Steinschlag => Abgang.Steinschlag, Unfallursache.Spalte => Abgang.Spalte, _ => Abgang.Serac }, _welt.Regeln); }
             // Beinahe-Unfall: jeder gehaltene Sturz und alles, was auf dem eigenen Feld herunterkommt und einen nicht verletzt (P170)
             if (u.Folge == Unfallfolge.Heil && m.Lebt) danach.Add(() => Erlebe(g, m, Erlebnis.BeinaheAbgestuerzt));
@@ -168,7 +169,7 @@ public sealed partial class Bergtour
         bool Versuch(Spaltenweg weg, int nr = 0)
         {
             if (!m.Lebt || _bergung.Aussicht(weg, m.Geher, helfer.Length > 0 ? helfer.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Kraft))!.Geher : null, u.HoeheM, folge, wand, nr) is not var (c, h)) return false;
-            Ruhe(g, h, false); return m.Lebt && _w.Random() < c;
+            Ruhe(g, h, false); bool geht = m.Lebt && _w.Random() < c; if (!geht && m.Lebt) Melde(g, "berg.spalte_fest", new[] { m.Nummer }); return geht;
         }
         bool raus = seil && (helfer.Length >= 2 ? Versuch(Spaltenweg.MehrereZiehen) : Versuch(Spaltenweg.PartnerZieht) || Versuch(Spaltenweg.PartnerZieht) || Versuch(Spaltenweg.PartnerZieht));
         if (!raus && u.Gehalten) raus = Versuch(Spaltenweg.SelbstAmSeil);

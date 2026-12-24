@@ -197,13 +197,15 @@ public sealed partial class Bergtour
         if (sp >= 0 && Spielweise != Spielweise.Ueberspringen && b.Wahlen.Count > 1)
         {
             var ms = b.JePerson(); var w = new Wunsch[leute.Count]; for (int i = 0; i < w.Length; i++) w[i] = E.Will(b.Personen[i], ms[i], b.Grenzen[i], b.Personen, g.Abwaerts);
-            if (Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern)
+            if (Spielweise == Spielweise.Selbst || w[sp].Art != Wunschart.Gern || FragtTrotzdem(b, ms[sp][w[sp].Nr]))
             {
                 _offen = b; Frage = new Spielerfrage(g, lage, leute[sp], ms[sp], ms[sp].Select(m => E.Gefahr(b.Personen[sp], m, b.Personen)).ToArray(), b.Grenzen[sp], w[sp], leute.Select((l, i) => (l, w[i])).Where(x => !x.l.Spieler).ToArray()); return;
             }
         }
         Beschliesse(b, null);
     }
+    /// <summary>„Frag mich, wenn es gefährlich wird" fragt auch, wenn jemand verletzt ist, Hilfe braucht oder der Plan nicht mehr zu schaffen ist (Kapitel 4, Überspringen).</summary>
+    private static bool FragtTrotzdem(Lagebild b, Moeglichkeit will) => b.Lage is Lagenart.Not or Lagenart.Umkehrzeit || b.Lage == Lagenart.Koerper && b.Personen.Any(p => p.Verletzt > 0) || !b.G.Abwaerts && !will.ZumZiel;
     private Lagebild? _offen;
 
     /// <summary>Der Spieler hat gewählt, eine Nummer aus <see cref="Spielerfrage.Moeglich"/>. Danach einigt sich die Gruppe. Führt er sie nicht, kann es anders kommen, als er will.</summary>
@@ -272,6 +274,8 @@ public sealed partial class Bergtour
             default: Fuehre(g, b, plan); break;
         }
     }
+    /// <summary>Jeder einzelne Unfall mit dem, was in den Ereignissen nicht steht, etwa ob das Seil gehalten hat (für die Szenen, S5.1).</summary>
+    public Action<Berggruppe, Mitglied, Unfall>? Verunglueckt { get; set; }
     /// <summary>Wer mitlesen will, wie sie sich entscheiden, bekommt hier jede Beratung.</summary>
     public Action<Beratung>? Nachgesehen { get; set; }
     /// <summary>Sind sie zuletzt umgekehrt, weil sich einer weigerte und sie sich nicht teilen durften?</summary>
