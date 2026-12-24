@@ -18,7 +18,8 @@ Alle 21 Karten nachgesehen. Keine Höhenkachel fehlt auf Land, Lücken gibt es n
 
 ## Funde im Programm
 
-Bisher nichts.
+- **Naht in den Höhen der USA.** Auf dem Mount Jefferson läuft über den Whitewater Glacier eine gerade Stufe von 3 bis 30 m, weil dort zwei Messungen aneinanderstoßen. Keine Route kreuzt sie, sie sieht aber wie eine kleine Wand aus. Vorschlag: Nähte zwischen zwei Messungen weich überblenden und die Karte dann neu rechnen.
+- `neu.py` trägt bei Vulkanen außerhalb der Tropen den Block `vulkan` nicht immer ein, dann gelten die Werte für die Tropen. Bisher von Hand gesetzt.
 
 ## Fragen mit Vorschlag
 
