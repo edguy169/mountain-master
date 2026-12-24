@@ -1,0 +1,1170 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_SABRE_PEAK",
+ "name": "Sabre Peak",
+ "hoehe": 2162,
+ "lat": -44.74833,
+ "lon": 168.04611,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "Gabbronorit und Orthogneis",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Homer Hut",
+   "lat": -44.7645,
+   "lon": 168.0,
+   "z": 900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+  },
+  {
+   "art": "biwak",
+   "name": "Biwakplatz Sabre Marian Col",
+   "lat": -44.7487,
+   "lon": 168.0402,
+   "z": 1850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+  },
+  {
+   "art": "gipfel",
+   "name": "Sabre Peak",
+   "lat": -44.74833,
+   "lon": 168.04611,
+   "z": 2162,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SABRE_PEAK_NORTH_RIDGE_NORMAL_ROUTE",
+   "name": "East Ridge (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "Bryce Wood, Dal Ryan, Bill Gordon",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sabre Adelaide Col",
+     "lat": -44.7486,
+     "lon": 168.0505,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linksquerung und steile Länge auf den Grat",
+     "lat": -44.7492,
+     "lon": 168.0495,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Graterhebung",
+     "lat": -44.7486,
+     "lon": 168.048,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder neben dem Grat",
+     "lat": -44.7484,
+     "lon": 168.047,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung vom Col und steile Seillänge auf den Grat",
+     "von_z": 1890,
+     "bis_z": 1960,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Grat und Bänder daneben",
+     "von_z": 1960,
+     "bis_z": 2100,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2100,
+     "bis_z": 2162,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk",
+    "https://en.wikipedia.org/wiki/Sabre_Peak"
+   ],
+   "offen": "Die alte Liste nennt North Ridge als Normalweg. Die Quellen nennen als üblichen Weg den East Ridge, ein North Ridge kommt nicht vor, es gibt nur den North Buttress. Grad in keiner Quelle, Werte und Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Sabre Peak Darran Mountains North Buttress East Face routes first ascent Fiordland",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Sabre_Peak (East Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk (East Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_NORTH_BUTTRESS",
+   "name": "North Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Harold Jacobs, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 17",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des North Buttress, zweite Rinne von rechts",
+     "lat": -44.7436,
+     "lon": 168.0462,
+     "z": 1300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "lat": -44.745,
+     "lon": 168.0463,
+     "z": 1550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze steile Wand rechts",
+     "lat": -44.7462,
+     "lon": 168.0462,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler mit gegliedertem Fels",
+     "lat": -44.7473,
+     "lon": 168.0461,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1300,
+     "bis_z": 1600,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-buttress/north-buttress-standard-route"
+    },
+    {
+     "name": "Steile Wand rechts und Seillänge mit 16",
+     "von_z": 1600,
+     "bis_z": 1700,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-buttress/north-buttress-standard-route"
+    },
+    {
+     "name": "200 bis 300 m gegliederter Fels am Pfeiler",
+     "von_z": 1700,
+     "bis_z": 2070,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-buttress/north-buttress-standard-route"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2070,
+     "bis_z": 2162,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-buttress/north-buttress-standard-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sabre_Peak",
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-buttress/north-buttress-standard-route",
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-buttress/north-buttress-direct-start"
+   ],
+   "offen": "Erstbegehung 1968 laut Wikipedia. Die Seite zum Standardweg nennt eine Variante von 1982 mit Grad 17, deren Beschreibung nur das obere Stück umfasst. Unterer Teil und Punkte geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Sabre Peak Darran Mountains North Buttress East Face routes first ascent Fiordland",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Sabre_Peak (North Buttress)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SABRE_PEAK_EAST_FACE",
+   "name": "East Face (North East Face)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Murray Jones, Yvon Chouinard",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": -44.745,
+     "lon": 168.049,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordostwand",
+     "lat": -44.7462,
+     "lon": 168.048,
+     "z": 1820,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordostwand",
+     "lat": -44.7473,
+     "lon": 168.047,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1650,
+     "bis_z": 1820,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 1820,
+     "bis_z": 2000,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2000,
+     "bis_z": 2162,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sabre_Peak",
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+   ],
+   "offen": "Die alte Liste nennt East Face, die Quellen führen eine North East Face. Verlauf und Grad in keiner gelesenen Quelle, Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Sabre Peak Darran Mountains North Buttress East Face routes first ascent Fiordland",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Sabre_Peak (North East Face)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk (North East Face)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_TV_ROUTE",
+   "name": "TV Route",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Graeme Dingle, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 18",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Handriss, schräg nach links",
+     "lat": -44.7452,
+     "lon": 168.0478,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Bänder in Wandmitte",
+     "lat": -44.7462,
+     "lon": 168.0472,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Verschneidung vom rechten Bandende",
+     "lat": -44.747,
+     "lon": 168.047,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Handriss schräg nach links zu den Bändern",
+     "von_z": 1650,
+     "bis_z": 1800,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-east-face/tv-route"
+    },
+    {
+     "name": "Steile Verschneidung",
+     "von_z": 1800,
+     "bis_z": 1960,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-east-face/tv-route"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1960,
+     "bis_z": 2162,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-east-face/tv-route"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk/north-east-face/tv-route"
+   ],
+   "offen": "Januar 1971. Verlauf aus der Routenseite, Punkte und Höhen geschätzt. Ob sie mit der North East Face von 1971 aus Wikipedia übereinstimmt, ist offen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Sabre Peak Darran Mountains North Buttress East Face routes first ascent Fiordland"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_WEST_RIDGE",
+   "name": "West Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1959,
+   "erstbegeher": "Phil Houghton, Mike Gill",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Marian Sabre Col",
+     "lat": -44.7487,
+     "lon": 168.0402,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Stufe, Südseite",
+     "lat": -44.749,
+     "lon": 168.042,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweite Stufe",
+     "lat": -44.7487,
+     "lon": 168.044,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tiefe Scharte, nordseitig umgangen",
+     "lat": -44.7484,
+     "lon": 168.0452,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Stufe vom Col",
+     "von_z": 1850,
+     "bis_z": 1960,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Zweite Stufe, meist auf der Südseite",
+     "von_z": 1960,
+     "bis_z": 2080,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Scharte und Gipfelgrat",
+     "von_z": 2080,
+     "bis_z": 2162,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk",
+    "https://en.wikipedia.org/wiki/Sabre_Peak"
+   ],
+   "offen": "Grad in keiner Quelle, Werte und Punkte geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Sabre_Peak (West Ridge)",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk (West Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_SOUTH_EAST_FACE",
+   "name": "South East Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "Archie Simpson, Bill Stephenson, Peter Barry",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südostwand",
+     "lat": -44.7508,
+     "lon": 168.0498,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Südostwand",
+     "lat": -44.7498,
+     "lon": 168.0485,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südostwand",
+     "lat": -44.749,
+     "lon": 168.0472,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1700,
+     "bis_z": 1850,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 1850,
+     "bis_z": 2030,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 2030,
+     "bis_z": 2162,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sabre_Peak"
+   ],
+   "offen": "Belegt sind Wandseite, Jahr und Erstbegeher. Verlauf und Grad geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_SOUTH_FACE",
+   "name": "South Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1971,
+   "erstbegeher": "Allan Jones, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Südwand über Lake Marian",
+     "lat": -44.752,
+     "lon": 168.0458,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Südwand",
+     "lat": -44.7507,
+     "lon": 168.0458,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Südwand",
+     "lat": -44.7494,
+     "lon": 168.046,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1450,
+     "bis_z": 1700,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 1700,
+     "bis_z": 1980,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1980,
+     "bis_z": 2162,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sabre_Peak"
+   ],
+   "offen": "Belegt sind Wandseite, Jahr und Erstbegeher. Verlauf und Grad geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_NORTH_WEST_FACE",
+   "name": "North West Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1974,
+   "erstbegeher": "Bill Denz, Phil Herron, Murray Judge",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": -44.7458,
+     "lon": 168.0425,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwestwand",
+     "lat": -44.7468,
+     "lon": 168.0437,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordwestwand",
+     "lat": -44.7476,
+     "lon": 168.0448,
+     "z": 1980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 1600,
+     "bis_z": 1780,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Mittlerer Wandteil",
+     "von_z": 1780,
+     "bis_z": 1980,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1980,
+     "bis_z": 2162,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Sabre_Peak"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Sabre_Peak"
+   ],
+   "offen": "Belegt sind Wandseite, Jahr und Erstbegeher. Verlauf und Grad geschätzt.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (East Ridge)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1954,
+   "erstbegeher": "Bryce Wood, Dal Ryan, Bill Gordon",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sabre Adelaide Col",
+     "lat": -44.7486,
+     "lon": 168.0505,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linksquerung und steile Länge auf den Grat",
+     "lat": -44.7492,
+     "lon": 168.0495,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Graterhebung",
+     "lat": -44.7486,
+     "lon": 168.048,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder neben dem Grat",
+     "lat": -44.7484,
+     "lon": 168.047,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung vom Col und steile Seillänge auf den Grat",
+     "von_z": 1890,
+     "bis_z": 1960,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Grat und Bänder daneben",
+     "von_z": 1960,
+     "bis_z": 2100,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2100,
+     "bis_z": 2162,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk",
+    "https://en.wikipedia.org/wiki/Sabre_Peak"
+   ],
+   "offen": "Der East Ridge ist laut Führer auch der übliche Abstieg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk (leichtester Weg)"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_SABRE_PEAK_NORTH_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_SABRE_PEAK_ABSTIEG",
+   "name": "Abstieg über den East Ridge (Sommer)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sabre Adelaide Col",
+     "lat": -44.7486,
+     "lon": 168.0505,
+     "z": 1890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Linksquerung und steile Länge auf den Grat",
+     "lat": -44.7492,
+     "lon": 168.0495,
+     "z": 1940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Graterhebung",
+     "lat": -44.7486,
+     "lon": 168.048,
+     "z": 2030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder neben dem Grat",
+     "lat": -44.7484,
+     "lon": 168.047,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Sabre Peak",
+     "lat": -44.74833,
+     "lon": 168.04611,
+     "z": 2162,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung vom Col und steile Seillänge auf den Grat",
+     "von_z": 1890,
+     "bis_z": 1960,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Grat und Bänder daneben",
+     "von_z": 1960,
+     "bis_z": 2100,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 2100,
+     "bis_z": 2162,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk"
+   ],
+   "offen": "Vom Gipfel in die Nordostseite, rund 150 m Bändern folgen, zurück zum Grat oberhalb des großen Gratturms, zwei Abseilstellen zu je 60 m möglich.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/fiordland/darran-mountains/sabre-pk (Abstieg)"
+   ],
+   "gleich_wie": "ROUTE_SABRE_PEAK_NORTH_RIDGE_NORMAL_ROUTE"
+  }
+ ]
+}
