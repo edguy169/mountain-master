@@ -452,7 +452,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Shirouma-dake (2932 m), 0, `recherche/massiv_49/NEU_Hida-Gebirge_Shirouma-dake.json`
 - [ ] Tsurugi-dake (2999 m), 3, `recherche/massiv_50/OBJ_EAST_ASIA_OCEANIA_JAPAN_TSURUGI_DAKE.json`
 - [ ] Kashimayari-ga-take (2889 m), 2, `recherche/massiv_49/OBJ_EAST_ASIA_OCEANIA_JAPAN_KASHIMAYARI_GA_TAKE.json`
-- [ ] Goryū-dake (2814 m), 1, `recherche/massiv_49/OBJ_EAST_ASIA_OCEANIA_JAPAN_GORYU_DAKE.json`
+- [x] Goryū-dake (2814 m), 1, `recherche/massiv_49/OBJ_EAST_ASIA_OCEANIA_JAPAN_GORYU_DAKE.json`
 
 ### Stück 42.1 Tanigawa-Gebirge (2 Ziele, 3 Einträge)
 
