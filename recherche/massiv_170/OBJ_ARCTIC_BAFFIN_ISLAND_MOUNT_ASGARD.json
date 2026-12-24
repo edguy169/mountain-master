@@ -1,0 +1,2211 @@
+{
+ "ziel": "OBJ_ARCTIC_BAFFIN_ISLAND_MOUNT_ASGARD",
+ "name": "Mount Asgard",
+ "hoehe": 2015,
+ "lat": 66.6722,
+ "lon": -65.2744,
+ "gestein": [
+  {
+   "was": "beide Türme",
+   "gestein": "Granit und Gneis",
+   "fest": "fest",
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Nordturm",
+   "lat": 66.6721,
+   "lon": -65.2681,
+   "z": 2015,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+  },
+  {
+   "art": "gipfel",
+   "name": "Südturm",
+   "lat": 66.6712,
+   "lon": -65.2728,
+   "z": 2011,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://huberbuam.de/en/alpine-highlights/details/bavarian-direct.html"
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel zwischen den Türmen",
+   "lat": 66.6716,
+   "lon": -65.2704,
+   "z": 1780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_ASGARD_SCHWEIZER_ROUTE",
+   "name": "Schweizer Route über den Sattel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "J. Weber, J. Marmet, H. Röthlisberger, F. Schwarzenbach",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.8/5.9 A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Turnergletscher östlich",
+     "lat": 66.669,
+     "lon": -65.26,
+     "z": 1144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schnee- und Felsrippen",
+     "lat": 66.67,
+     "lon": -65.2655,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Türmen",
+     "lat": 66.6716,
+     "lon": -65.2704,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefelder und Rippen",
+     "von_z": 1144,
+     "bis_z": 1480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Hinauf zum Sattel",
+     "von_z": 1480,
+     "bis_z": 1780,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Vom Sattel auf den Nordturm",
+     "von_z": 1780,
+     "bis_z": 2015,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Asgard",
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+   ],
+   "offen": "Wikipedia nennt VI, im Kasten auch IV. Punkte am Gelände geschätzt, das Höhenmodell glättet die Türme. Am 13.07.1953.",
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (first ascent)",
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (Swiss route)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Swiss Route descent)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ASGARD_SUEDGRAT",
+   "name": "Südturm, Südgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1971,
+   "erstbegeher": "Doug Scott, Guy Lee, Rob Wood, Phil Koch",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Turnergletscher südlich",
+     "lat": 66.665,
+     "lon": -65.2745,
+     "z": 1367,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 66.6672,
+     "lon": -65.274,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südgrat",
+     "lat": 66.6694,
+     "lon": -65.2733,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Grat",
+     "von_z": 1367,
+     "bis_z": 1500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Unterer Gratteil",
+     "von_z": 1500,
+     "bis_z": 1760,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    },
+    {
+     "name": "Oberer Grat zum Südturm",
+     "von_z": 1760,
+     "bis_z": 2011,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/",
+    "https://en.wikipedia.org/wiki/Mount_Asgard"
+   ],
+   "offen": "1000 m Grat. Schwierigkeit und Punkte geschätzt. Wikipedia nennt weitere Teilnehmer (Clanky, Pavur, Kamisawa). Abstieg im Schneesturm.",
+   "gesucht": [
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (south ridge 1971)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (South Peak)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_NORTH_TOWER_SCOTT_ROUTE",
+   "name": "Nordturm, Scott Route am Ostpfeiler",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Doug Scott, Dennis Hennek, Paul Nunn, Paul Braithwaite",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11, 23 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem Ostpfeiler",
+     "lat": 66.67111,
+     "lon": -65.25889,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Ostpfeiler",
+     "lat": 66.6722,
+     "lon": -65.265,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Enger Kamin im Pfeiler",
+     "lat": 66.6721,
+     "lon": -65.2668,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1280,
+     "bis_z": 1500,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/117589297/north-tower?print=1"
+    },
+    {
+     "name": "Risse im unteren Pfeiler",
+     "von_z": 1500,
+     "bis_z": 1780,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Kamin und Ausstieg",
+     "von_z": 1780,
+     "bis_z": 2015,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/",
+    "https://core.ac.uk/download/322486073.pdf",
+    "https://www.mountainproject.com/area/117589297/north-tower?print=1"
+   ],
+   "offen": "Heute meist frei bis 5.11+, der Kamin ist oft nass. 2019 neue freie Ausstiegsvariante über drei Seillängen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (east pillar)",
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (Scott-Henneck East Buttress)",
+    "Seite geöffnet: https://www.mountainproject.com/area/117589297/north-tower?print=1 (Scott Route)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_NORTH_TOWER_PORTER_ROUTE",
+   "name": "Nordturm, Porter Route in der Nordwestwand",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1975,
+   "erstbegeher": "Charlie Porter, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VII 5.10+ A4, 40 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Karibugletscher unter der Nordwestwand",
+     "lat": 66.6748,
+     "lon": -65.2725,
+     "z": 1131,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 66.6736,
+     "lon": -65.2708,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte über den ersten Aufschwüngen",
+     "lat": 66.6728,
+     "lon": -65.2695,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 1131,
+     "bis_z": 1350,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    },
+    {
+     "name": "Lange Rissreihen",
+     "von_z": 1350,
+     "bis_z": 1680,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    },
+    {
+     "name": "Steile Schlusswand",
+     "von_z": 1680,
+     "bis_z": 2015,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/",
+    "https://www.patagonia.ca/story-19701.html",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "Technisch A4, frei bis 5.12 (2009 in einem Zug), 2009 auch Freiversuch von Houlding und anderen. Das kanadische Jahrbuch ordnet die Route auch dem Südturm zu, hier gilt der Nordturm. 1. bis 10.09.1975.",
+   "gesucht": [
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (Porter northwest face)",
+    "Seite geöffnet: https://www.patagonia.ca/story-19701.html (Porter Route)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Porter Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_DIRECT_WEST_FACE",
+   "name": "Südturm, Direkte Westwand 1987",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1987,
+   "erstbegeher": "John Bagley, John Barbella, Will McCarthey, Earl Redfern",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A4",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Paradegletscher unter der Westwand",
+     "lat": 66.67306,
+     "lon": -65.28667,
+     "z": 1132,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand",
+     "lat": 66.6712,
+     "lon": -65.2765,
+     "z": 1350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Platten in Wandmitte",
+     "lat": 66.6712,
+     "lon": -65.2745,
+     "z": 1680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1132,
+     "bis_z": 1350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Untere Westwand",
+     "von_z": 1350,
+     "bis_z": 1680,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Obere Risse",
+     "von_z": 1680,
+     "bis_z": 2011,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 87,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Asgard",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "800 m, im Juli 1987. Linie in der Wand geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (Direct West Face)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (west faces)",
+    "Asgard south face \"Italian route\" Baffin South Tower Italian expedition new route Asgard"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_NORTH_TOWER_HYPERBOREA",
+   "name": "Nordturm, Hyperborea",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1994,
+   "erstbegeher": "Noel Craine, Paul Pritchard, Steve Quinlan, Jordi Tosas",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.11+ A4+, 1000 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Turnergletscher unter der Westwand",
+     "lat": 66.6738,
+     "lon": -65.2745,
+     "z": 1271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhle am Wandfuß",
+     "lat": 66.6731,
+     "lon": -65.272,
+     "z": 1370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängezeltlager in Wandmitte",
+     "lat": 66.6725,
+     "lon": -65.2702,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anstieg zur Wand",
+     "von_z": 1271,
+     "bis_z": 1370,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    },
+    {
+     "name": "Roter und gelber Granit",
+     "von_z": 1370,
+     "bis_z": 1660,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    },
+    {
+     "name": "Obere Westwand",
+     "von_z": 1660,
+     "bis_z": 2015,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/",
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "Etwa 200 m links der Porter Route. Begonnen 29.06., oben 10.07.1994. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (Hyperborea)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Hyperborea)",
+    "Asgard Valkyrie Breemer Jarrett 1995 Inukshuk Burdet Zweiacker North Tower west face new route"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_ASGARD_VALKYRIE",
+   "name": "Nordturm, Valkyrie",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Chris Breemer, Brad Jarrett",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.7 A4+, 800 m",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter dem rechten Teil der Westwand",
+     "lat": 66.67444,
+     "lon": -65.27389,
+     "z": 1200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß rechts",
+     "lat": 66.6724,
+     "lon": -65.2722,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hängendes Lager",
+     "lat": 66.6721,
+     "lon": -65.2701,
+     "z": 1710,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1200,
+     "bis_z": 1420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 22,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+    },
+    {
+     "name": "Technische Risse",
+     "von_z": 1420,
+     "bis_z": 1710,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 1710,
+     "bis_z": 2015,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "Kapselstil ohne Fixseile am Rückweg, 12. bis 24.07.1995. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Valkyrie)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ASGARD_INUKSHUK",
+   "name": "Nordturm, Inukshuk an der rechten Kante",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1995,
+   "erstbegeher": "Denis Burdet, Cédric Choffat, Pierre Robert, Jean-Michel Zweiacker",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A3+, 800 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Sattelgletscher im Westen",
+     "lat": 66.67389,
+     "lon": -65.27667,
+     "z": 1270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der rechten Kante",
+     "lat": 66.6715,
+     "lon": -65.2718,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kantenabsatz",
+     "lat": 66.6717,
+     "lon": -65.2697,
+     "z": 1800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1270,
+     "bis_z": 1500,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+    },
+    {
+     "name": "Kante, unterer Teil",
+     "von_z": 1500,
+     "bis_z": 1800,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+    },
+    {
+     "name": "Kante zum höchsten Punkt",
+     "von_z": 1800,
+     "bis_z": 2015,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf"
+   ],
+   "offen": "Mit Fixseilen, Juli 1995. Linie an der rechten Umrisskante geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Inukshuk)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_BAVARIAN_DIRECT",
+   "name": "Südturm, Bavarian Direct",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1996,
+   "erstbegeher": "Christian Schlesener, Mane Reichelt, Luca Guscelli, Bernd Adler, Markus Bruckbauer, Tom Grad",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11- A3 (frei 5.13c)",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Paradegletscher südwestlich",
+     "lat": 66.67222,
+     "lon": -65.28889,
+     "z": 1119,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Südwestwand",
+     "lat": 66.6698,
+     "lon": -65.2757,
+     "z": 1340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in Wandmitte",
+     "lat": 66.6704,
+     "lon": -65.2744,
+     "z": 1660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1119,
+     "bis_z": 1340,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/bavarian-direct.html"
+    },
+    {
+     "name": "Steile Risswand",
+     "von_z": 1340,
+     "bis_z": 1660,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/bavarian-direct.html"
+    },
+    {
+     "name": "Schlüsselwand",
+     "von_z": 1660,
+     "bis_z": 2011,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://huberbuam.de/en/alpine-highlights/details/bavarian-direct.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://huberbuam.de/en/alpine-highlights/details/bavarian-direct.html",
+    "https://www.patagonia.ca/story-19701.html"
+   ],
+   "offen": "28 Seillängen, Wand 700 bis 800 m. Frei 2012 (5.13c, Huber und Walder), die Belgier kletterten 2009 alles bis auf einen Meter frei. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://huberbuam.de/en/alpine-highlights/details/bavarian-direct.html (first ascent 1996)",
+    "Seite geöffnet: https://www.patagonia.ca/story-19701.html (The Belgarian)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (South Peak)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ASGARD_POLAR_THIEVERY",
+   "name": "Nordturm, Polar Thievery",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Tom Fayle, Mark Klassen, Grant Statham",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11a, 400 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schneefelder unter der Südwestwand",
+     "lat": 66.67,
+     "lon": -65.2708,
+     "z": 1560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rechter Rand der Südwestwand",
+     "lat": 66.6708,
+     "lon": -65.2695,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Verschneidung oben",
+     "lat": 66.6715,
+     "lon": -65.2688,
+     "z": 1880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schnee und Platten",
+     "von_z": 1560,
+     "bis_z": 1700,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-auyuittuq-national-park-summit-lake-area-various-ascents/"
+    },
+    {
+     "name": "Risssystem",
+     "von_z": 1700,
+     "bis_z": 1880,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-auyuittuq-national-park-summit-lake-area-various-ascents/"
+    },
+    {
+     "name": "Verschneidung und Ausstieg",
+     "von_z": 1880,
+     "bis_z": 2015,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-auyuittuq-national-park-summit-lake-area-various-ascents/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-auyuittuq-national-park-summit-lake-area-various-ascents/",
+    "https://core.ac.uk/download/322486073.pdf"
+   ],
+   "offen": "Jahr des Berichts 1999, das Kletterjahr steht dort nicht (vermutlich Mai 1998). 2019 wohl zweite freie Begehung.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/north-america-canada-baffin-island-auyuittuq-national-park-summit-lake-area-various-ascents/ (Polar Thievery)",
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (Polar Thievery 400m)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ASGARD_OSTWAND_SOLO",
+   "name": "Südturm, Ostwand (Alleingang)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2003,
+   "erstbegeher": "Jim Beyer, allein",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.10 A2, 16 Seillängen",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostwand",
+     "lat": 66.66639,
+     "lon": -65.26667,
+     "z": 1199,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Ostwand",
+     "lat": 66.6692,
+     "lon": -65.2695,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Risse in Wandmitte",
+     "lat": 66.6702,
+     "lon": -65.2712,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1199,
+     "bis_z": 1420,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57901"
+    },
+    {
+     "name": "Gut sicherbare Risse",
+     "von_z": 1420,
+     "bis_z": 1720,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57901"
+    },
+    {
+     "name": "Offene Wandkletterei",
+     "von_z": 1720,
+     "bis_z": 2011,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "weite Hakenabstände",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57901"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinist.com/?p=57901"
+   ],
+   "offen": "Juli, Jahr aus Erscheinen Ende 2003 erschlossen. Ohne Namen. Linie geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://alpinist.com/?p=57901 (East Face)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_NORTH_TOWER_NORTHEAST_FACE_BRAZEAU_WALSH",
+   "name": "Nordturm, Nordostwand Brazeau und Walsh",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2009,
+   "erstbegeher": "Chris Brazeau, Jon Walsh",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher im Nordosten",
+     "lat": 66.675,
+     "lon": -65.26667,
+     "z": 1280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 66.6734,
+     "lon": -65.2652,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Nordostwand",
+     "lat": 66.6728,
+     "lon": -65.2668,
+     "z": 1760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1280,
+     "bis_z": 1500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Wandrisse",
+     "von_z": 1500,
+     "bis_z": 1760,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 1760,
+     "bis_z": 2015,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://core.ac.uk/download/322486073.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Asgard",
+    "https://gripped.com/?p=4451"
+   ],
+   "offen": "Quellen nennen 2009 eine Route von Brazeau und Walsh, Wand und Grad sind nicht belegt. Linie und Schwierigkeit ganz geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (Walsh/Brazeau 2009)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (routes)",
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/baffin-island-mount-asgard-success-for-papert-walsh-and-lavigne.html (Walsh)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_SOUTH_FACE_ROUTE",
+   "name": "Südturm, Südwand Walsh und Brazeau",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2009,
+   "erstbegeher": "Chris Brazeau, Jon Walsh",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südwand",
+     "lat": 66.66556,
+     "lon": -65.26778,
+     "z": 1230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwand",
+     "lat": 66.6686,
+     "lon": -65.2722,
+     "z": 1450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Trennung der Südwandrouten",
+     "lat": 66.6695,
+     "lon": -65.2724,
+     "z": 1600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1230,
+     "bis_z": 1450,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Gemeinsamer Einstieg",
+     "von_z": 1450,
+     "bis_z": 1600,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Obere Südwand",
+     "von_z": 1600,
+     "bis_z": 2011,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://core.ac.uk/download/322486073.pdf",
+    "https://www.ukclimbing.com/news/item.php?id=72047",
+    "https://gripped.com/?p=4451"
+   ],
+   "offen": "Teilt nach dem Bericht von 2019 die ersten eineinhalb Seillängen mit Never Laugh at Live Dragons und einer älteren italienischen Route (über diese ist sonst nichts bekannt). Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (Walsh/Brazeau 2009)",
+    "Jon Walsh Chris Brazeau 2009 Mount Asgard south face new free route Baffin",
+    "Asgard south face \"Italian route\" Baffin South Tower Italian expedition new route Asgard",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (South Peak)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_NORTH_TOWER_WHISKY_GONZALES",
+   "name": "Nordturm, Whisky Gonzales",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2009,
+   "erstbegeher": "Nicolas und Olivier Favresse",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11, 1200 m",
+   "grad_uiaa": "VII+",
+   "wert_fels": 7,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Turnergletscher unter dem Nordostpfeiler",
+     "lat": 66.67528,
+     "lon": -65.26778,
+     "z": 1206,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordostpfeilers",
+     "lat": 66.6739,
+     "lon": -65.2668,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rissspuren am Pfeiler",
+     "lat": 66.673,
+     "lon": -65.2678,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1206,
+     "bis_z": 1420,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 24,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.patagonia.ca/story-19701.html"
+    },
+    {
+     "name": "Fingerrisse",
+     "von_z": 1420,
+     "bis_z": 1750,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.patagonia.ca/story-19701.html"
+    },
+    {
+     "name": "Anhaltende Kletterei nach oben",
+     "von_z": 1750,
+     "bis_z": 2015,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 84,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.patagonia.ca/story-19701.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.patagonia.ca/story-19701.html",
+    "https://www.planetmountain.com/en/news/alpinism/asgard-baffin-island-expedition-success-for-favresse-villanueva-and-hanssens.html"
+   ],
+   "offen": "In einem Zug frei in etwa 24 Stunden. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.patagonia.ca/story-19701.html (Whisky Gonzales NE buttress)",
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (Favresse)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Asgard north tower)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_SENSORY_OVERLOAD",
+   "name": "Südturm, Sensory Overload",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2012,
+   "erstbegeher": "Ines Papert, Jon Walsh, Joshua Lavigne",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11+ A1, 1200 m, 29 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Nordwestwand",
+     "lat": 66.6738,
+     "lon": -65.2775,
+     "z": 1271,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordwestpfeilers",
+     "lat": 66.6724,
+     "lon": -65.2752,
+     "z": 1360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter einem Dach",
+     "lat": 66.6718,
+     "lon": -65.274,
+     "z": 1700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1271,
+     "bis_z": 1360,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/baffin-island-mount-asgard-success-for-papert-walsh-and-lavigne.html"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 1360,
+     "bis_z": 1700,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/baffin-island-mount-asgard-success-for-papert-walsh-and-lavigne.html"
+    },
+    {
+     "name": "Obere Wand mit eisigem Kamin",
+     "von_z": 1700,
+     "bis_z": 2011,
+     "baustein": "Kamin",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": "Eis im Kamin",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/climbing/baffin-island-mount-asgard-success-for-papert-walsh-and-lavigne.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/climbing/baffin-island-mount-asgard-success-for-papert-walsh-and-lavigne.html",
+    "https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/"
+   ],
+   "offen": "24. bis 26.07.2012 im Alpinstil, Abseilen über die Südseite. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://www.planetmountain.com/en/news/climbing/baffin-island-mount-asgard-success-for-papert-walsh-and-lavigne.html (NW face)",
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/ (Sensory Overload)",
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (South Tower)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_ASGARD_SOUTH_TOWER_RATATOSKR",
+   "name": "Südturm, Ratatoskr",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2017,
+   "erstbegeher": "Dmitry Golovchenko, Sergey Nilov",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "russisch 6B, VI A3, 1265 m",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher links der Nordwestwand",
+     "lat": 66.6744,
+     "lon": -65.2768,
+     "z": 1205,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler links",
+     "lat": 66.6731,
+     "lon": -65.2744,
+     "z": 1420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandlager unter der Steilwand",
+     "lat": 66.6722,
+     "lon": -65.2735,
+     "z": 1650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fuß des Pfeilers",
+     "von_z": 1205,
+     "bis_z": 1420,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/"
+    },
+    {
+     "name": "Brüchige Seillängen",
+     "von_z": 1420,
+     "bis_z": 1650,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/"
+    },
+    {
+     "name": "Steile obere Wand",
+     "von_z": 1650,
+     "bis_z": 2011,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/",
+    "https://explorersweb.com/russian-piolet-dx27or-2017-2017-12-06-84088/",
+    "https://alpfederation.ru/uploads/files/5a0c0acd3c7f3.pdf"
+   ],
+   "offen": "Russische Stufe in UIAA geschätzt, ebenso die Punkte. Der untere Teil deckt sich vielleicht mit Porter.",
+   "gesucht": [
+    "Seite geöffnet: https://americanalpineclub.org/publications/aaj/mt-asgard-ratatoskr/ (pillar left of Sensory Overload)",
+    "Ratatoskr Asgard Golovchenko Nilov 2017 South Tower northwest face 6B",
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (South Tower)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ASGARD_NEVER_LAUGH",
+   "name": "Südturm, Never Laugh at Live Dragons",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2019,
+   "erstbegeher": "Bronwyn Hodgins, Jacob Cook",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.10+, 600 m",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Caribou-Parade Zusammenfluss",
+     "lat": 66.66333,
+     "lon": -65.27,
+     "z": 1210,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Südwandriss",
+     "lat": 66.6684,
+     "lon": -65.2734,
+     "z": 1430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Langer Handriss",
+     "lat": 66.6697,
+     "lon": -65.2735,
+     "z": 1720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Südturms",
+     "lat": 66.6712,
+     "lon": -65.2728,
+     "z": 2011,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1210,
+     "bis_z": 1430,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Eckverschneidung",
+     "von_z": 1430,
+     "bis_z": 1720,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    },
+    {
+     "name": "Handriss zum höchsten Punkt",
+     "von_z": 1720,
+     "bis_z": 2011,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 83,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://core.ac.uk/download/322486073.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://core.ac.uk/download/322486073.pdf",
+    "https://www.thebmc.co.uk/News.aspx?id=8780"
+   ],
+   "offen": "Neun lange Seillängen in 20 Stunden, leichtester freier Weg am Südturm. Grad je nach Stelle im Bericht 5.10+ oder 5.11. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://core.ac.uk/download/322486073.pdf (Never Laugh)",
+    "Asgard Valkyrie Breemer Jarrett 1995 Inukshuk Burdet Zweiacker North Tower west face new route"
+   ]
+  },
+  {
+   "id": "MM_NEU_ASGARD_LOKIS_MISCHIEF",
+   "name": "Nordturm, Loki's Mischief in der Ostwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2023,
+   "erstbegeher": "Leo Houlding, Wilson Cutbirth, Waldo Etherington",
+   "vor_1963": false,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5.11+ R/A3, 1372 m, 29 Seillängen",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Ostwand des Nordturms",
+     "lat": 66.67083,
+     "lon": -65.25889,
+     "z": 1257,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte des unteren Ostpfeilers",
+     "lat": 66.6714,
+     "lon": -65.2652,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Anschluss an die Scott Route",
+     "lat": 66.6719,
+     "lon": -65.267,
+     "z": 1850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1257,
+     "bis_z": 1480,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=85303"
+    },
+    {
+     "name": "Neuland in kompaktem Fels",
+     "von_z": 1480,
+     "bis_z": 1850,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=85303"
+    },
+    {
+     "name": "Scott Route zum höchsten Punkt",
+     "von_z": 1850,
+     "bis_z": 2015,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=85303"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/?p=85303"
+   ],
+   "offen": "Sommer 2023, 12 neue Seillängen, Abseilen in 20 Längen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet: https://explorersweb.com/?p=85303 (Loki's Mischief)"
+   ]
+  },
+  {
+   "id": "MM_NEU_ASGARD_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Schweizer Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "J. Weber, J. Marmet, H. Röthlisberger, F. Schwarzenbach",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.8/5.9 A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Turnergletscher östlich",
+     "lat": 66.669,
+     "lon": -65.26,
+     "z": 1144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schnee- und Felsrippen",
+     "lat": 66.67,
+     "lon": -65.2655,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Türmen",
+     "lat": 66.6716,
+     "lon": -65.2704,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefelder und Rippen",
+     "von_z": 1144,
+     "bis_z": 1480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Hinauf zum Sattel",
+     "von_z": 1480,
+     "bis_z": 1780,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Vom Sattel auf den Nordturm",
+     "von_z": 1780,
+     "bis_z": 2015,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Asgard",
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+   ],
+   "offen": "Meistbegangener Weg nach Wikipedia.",
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (most-travelled)",
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (Swiss route)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (Swiss Route)"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_ASGARD_SCHWEIZER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ASGARD_ABSTIEG",
+   "name": "Abstieg über die Schweizer Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1953,
+   "erstbegeher": "J. Weber, J. Marmet, H. Röthlisberger, F. Schwarzenbach",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI 5.8/5.9 A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Turnergletscher östlich",
+     "lat": 66.669,
+     "lon": -65.26,
+     "z": 1144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schnee- und Felsrippen",
+     "lat": 66.67,
+     "lon": -65.2655,
+     "z": 1480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen den Türmen",
+     "lat": 66.6716,
+     "lon": -65.2704,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordturms",
+     "lat": 66.6721,
+     "lon": -65.2681,
+     "z": 2015,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schneefelder und Rippen",
+     "von_z": 1144,
+     "bis_z": 1480,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Hinauf zum Sattel",
+     "von_z": 1480,
+     "bis_z": 1780,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": null,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    },
+    {
+     "name": "Vom Sattel auf den Nordturm",
+     "von_z": 1780,
+     "bis_z": 2015,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Asgard"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Asgard",
+    "https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/"
+   ],
+   "offen": "Üblicher Abstieg, Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Seite geöffnet: https://en.wikipedia.org/wiki/Mount_Asgard (standard descent)",
+    "Seite geöffnet: https://alpineclubofcanada.ca/wp-content/uploads/2024/05/1996.pdf (descending the Swiss Route)",
+    "Seite geöffnet: https://explorersweb.com/great-tales-in-mountaineering-history-mount-asgard-1994/ (descended Swiss route)"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_ASGARD_SCHWEIZER_ROUTE"
+  }
+ ]
+}
