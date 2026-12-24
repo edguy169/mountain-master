@@ -61,7 +61,7 @@ public static class TourwertungTests
         var b = new Buehne(Ort.Eiger, 1966); var s = new Schreiber(b, new(1966, 7, 20), false, "Eiger", Nordwand, Freunde).Route(Nordwand, Zwei).Oben("Eiger", Zwei).Route(Westflanke, Zwei, ab: true);
         var e = b.W.Rechne(s.V); var l = e.Leute[0].Leistungen.Single(); var g = l.Gipfel.Single();
         Ist.Gleich(Nordwand, g.Weg, "die Route wird an den Feldern erkannt"); Ist.Wahr(!g.NeueRoute && g.Frei && g.Rekorde.Count == 0, "kein Rekord mehr"); Ist.Gleich(4, l.Rang, "in einem Zug"); Ist.Gleich(1.0, l.RangMal, "in den Alpen kein Zuschlag");
-        Ist.Gleich(5 + g.Rechnung.Gefahrstufen, l.Stufe, "Stelle und Gefahr"); Ist.Wahr(g.Rechnung.Gefahr is > .01 and < .06, "gefährlich auch für gute Leute");
+        Ist.Gleich(6 + g.Rechnung.Gefahrstufen, l.Stufe, "Stelle (Eis 6 im Wasserfallkamin, Konzept A1) und Gefahr"); Ist.Wahr(g.Rechnung.Gefahr is > .01 and < .06, "gefährlich auch für gute Leute");
         BewegungHilfe.Nahe(70 * b.R.StufeMal(l.Stufe), e.Leute[0].Ansehen, .01, "Berg mal Stufe"); Ist.Gleich(e.Leute[0].Ansehen, e.Leute[1].Ansehen, "unter Freunden bekommt jeder den ganzen Wert"); Ist.Gleich(0.0, e.Leute[0].Ruhm, "ohne Rekord kein Ruhm");
         var z = Tourbericht.Zeilen(e.Leute[0], b.R); Ist.Wahr(z.Count == 5 && z.Any(x => x.Wert.Schluessel == "wert.stil_alpin") && z.Any(x => x.Wert.Schluessel == "wert.frei"), "fünf Zeilen im Bericht");
     }

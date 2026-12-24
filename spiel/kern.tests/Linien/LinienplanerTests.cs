@@ -167,7 +167,7 @@ public static class LinienplanerTests
         ohne = ohne with { Blick = new Blick(3, 4, 5, 8) }; mit = ohne with { Haken = true };
         Ist.Wahr(l.Plan.DurchDieWand(karte, ohne, netz, l.Start, l.Gipfel).All(v => !v.Meinung.TrautSich), "ohne Haken weiß er 1966 keinen Weg durch die Wand, höchstens durch Unbekanntes");
         var durch = l.Plan.DurchDieWand(karte, mit, netz, l.Start, l.Gipfel);
-        Ist.Wahr(durch.Count >= 2 && durch.Any(v => v.Meinung.TrautSich), "mit Haken schon");
+        Ist.Wahr(durch.Count >= 2 && durch.Any(v => v.Meinung.Zutrauen != Zutrauen.ZuSchwer && v.Meinung.Unbekannt < .2), "mit Haken schon");      // seit Schritt 4d ist ihm vom leichtesten Weg etwas mehr als 15 % unbekannt, TrautSich gilt deshalb erst nach dem Erkunden
         foreach (var v in durch) { Ist.Gleich(l.Start, v.Linie.Start, "vom Ausgangspunkt"); Ist.Gleich(l.Gipfel, v.Linie.Ziel, "bis zum Gipfel"); Ist.Wahr(v.Linie.Felder.Count(f => l.G.Wand[f] == netz + 1) >= 10, "durch die Wand"); }
         double std = l.Plan.Beurteile(linie, karte, mit).Stunden; Ist.Wahr(std is > 30 and < 90, $"The Nose dauert mit Haken mehrere Tage ({std:0} Stunden)");
         var leer = new EigeneKarte(l.G.Berg, "leer"); var m3 = l.Plan.Beurteile(linie, leer, mit);

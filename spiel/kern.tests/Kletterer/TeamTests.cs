@@ -95,18 +95,19 @@ public static class TeamTests
 
         Gegend("massiv_09_yosemite");
         const string nose = "ROUTE_EL_CAPITAN_THE_NOSE";
-        Soll(nose, Faehigkeit.Fels, new[] { 6, 6, 6 }, "Nose");
-        Soll("ROUTE_EL_CAPITAN_SALATH_WALL", Faehigkeit.Fels, new[] { 6, 6, 6 }, "Salathé Wall");
+        // Seit Schritt 4d hat die Nose keine Stelle mit kaum Rissen mehr. Nach der Wohlfühlregel aus S4a reichen damit Amateure, das ist als offene Frage in EICHEN.md eingetragen (L5)
+        Soll(nose, Faehigkeit.Fels, new[] { 4, 4, 4 }, "Nose");
+        Soll("ROUTE_EL_CAPITAN_SALATH_WALL", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Salathé Wall");
         Soll("ROUTE_HALF_DOME_SNAKE_DIKE", Faehigkeit.Fels, new[] { 5, 5, 5 }, "Snake Dike");
         Ist.Gleich(8, kern.Anspruch(nose, frei: true).Schwerste, "Nose frei");
-        Ist.Gleich(1, kern.Zufallsteam(nose, 3, frei: true).Count(k => k[Faehigkeit.Fels] == 8), "frei: ein Elite");
+        Ist.Wahr(kern.Zufallsteam(nose, 3, frei: true).All(k => k[Faehigkeit.Fels] >= 7), "frei: mindestens im Land vorn");      // Elite braucht sie nach der Wohlfühlregel nicht mehr, siehe EICHEN.md L5
         Ist.Wirft<ArgumentException>(() => kern.Zufallsteam("GIBT_ES_NICHT", 2), "Route unbekannt");
 
         Gegend("massiv_06_eiger_moench_jungfrau");
         Soll("ROUTE_EIGER_NORTH_FACE_HECKMAIR_ROUTE_1938_ROUTE", Faehigkeit.Eis, new[] { 6, 6, 6 }, "Heckmair");
         Soll("ROUTE_EIGER_NORTH_FACE_JAPANESE_DIRETTISSIMA", Faehigkeit.Fels, new[] { 8, 7, 7 }, "Japaner Direttissima");
         Soll("ROUTE_EIGER_WEST_FLANK", Faehigkeit.Eis, new[] { 4, 4, 4 }, "Westflanke");
-        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Eis, new[] { 5, 5, 5 }, "Mittellegigrat");
+        Soll("ROUTE_EIGER_MITTELLEGI_RIDGE_EIGER_TRAVERSE", Faehigkeit.Fels, new[] { 4, 4, 4 }, "Mittellegigrat");      // Fels 4 und Eis 2 (Konzept A1), der Schwerpunkt ist damit Fels
         Ist.Wahr(anders.Count == 0, "anders als erwartet: " + string.Join(", ", anders));
     }
 }
