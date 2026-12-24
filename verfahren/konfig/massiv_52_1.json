@@ -1,0 +1,69 @@
+{
+ "nr": 56,
+ "name": "Neuseeländische Alpen, Mount Earnslaw",
+ "ordner": "massiv_56_neuseelaendische_alpen_mount_earnslaw",
+ "stueck": "52.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  56
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32759,
+ "hoehen": [
+  "neuseeland",
+  "neuseeland_8m",
+  "copernicus"
+ ],
+ "rgi": 18,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 1100,
+ "schneegrenze": 2100,
+ "hauptwind_grad": 268,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Schiefer",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Mount Earnslaw",
+   "lat": -44.6225,
+   "lon": 168.41028,
+   "z": 2830,
+   "id": "NEU|Neuseeländische Alpen|Mount Earnslaw",
+   "suche_m": 150
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a054": 3
+ },
+ "hinweise_hoehen": [
+  "Höhen: LINZ, New Zealand LiDAR 1m DEM, CC BY 4.0",
+  "Höhen: LINZ und Geographx, New Zealand Contour-Interpolated 8m DEM, CC BY 4.0",
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 1700,
+ "offen_punkte": [
+  "Gestein Schiefer, Baumgrenze 1100 m, Wiese bis 1700 m und Schneegrenze 2100 m sind geschätzt."
+ ],
+ "leichteste_frei_grund": {
+  "e01a054": "Die Route „West Face, South West Ridge (West Peak)“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a054": 3
+ }
+}
