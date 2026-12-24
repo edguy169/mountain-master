@@ -1,0 +1,320 @@
+{
+ "nr": 226,
+ "name": "Zion Canyon",
+ "ordner": "massiv_226_zion_canyon",
+ "stueck": "278.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  226
+ ],
+ "landschaft": "sierra",
+ "grenzen": null,
+ "epsg": 32612,
+ "hoehen": [
+  "usa_1m",
+  "usa"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 3300,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 236,
+ "grenze_ring": {
+  "kern_m": 2000,
+  "schliessen_m": 3000,
+  "weit_m": 5000
+ },
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 1,
+  "flaechen": [],
+  "gebiete": [
+   {
+    "gestein": "Sandstein und Schluffstein",
+    "fest": 2,
+    "z": [
+     1100,
+     1385
+    ]
+   }
+  ]
+ },
+ "gipfel": [
+  {
+   "name": "Great White Throne",
+   "lat": 37.260763,
+   "lon": -112.941114,
+   "z": 2056,
+   "id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_GREAT_WHITE_THRONE",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 36 m neben der Kartenliste"
+  },
+  {
+   "name": "Angels Landing",
+   "lat": 37.269304,
+   "lon": -112.947874,
+   "z": 1765,
+   "id": "OBJ_NORTH_AMERICA_COLORADO_PLATEAU_ZION_ANGELS_LANDING",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 16 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "zu_pruefen": [],
+ "laserscan": [
+  "USGS_one_meter_x32y413_UT_ZionNP_QL1_2016.tif",
+  "USGS_one_meter_x32y412_UT_ZionNP_QL1_2016.tif",
+  "USGS_one_meter_x32y413_UT_ZionNP_QL2_2016.tif",
+  "USGS_one_meter_x33y413_UT_ZionNP_QL2_2016.tif",
+  "USGS_one_meter_x32y414_UT_ZionNP_QL2_2016.tif",
+  "USGS_one_meter_x33y414_UT_ZionNP_QL2_2016.tif",
+  "USGS_one_meter_x32y412_UT_ZionNP_QL2_2016.tif",
+  "USGS_one_meter_x33y412_UT_ZionNP_QL2_2016.tif"
+ ],
+ "hoehen_name": "USGS 3DEP Laserscan mit 1 m (Zion 2016), auf 4 m gemittelt",
+ "hoehen_hinweis": "Höhen: U.S. Geological Survey, 3D Elevation Program (Laserscan 1 m)",
+ "wegpunkte_berichtigt": {
+  "MM_NEU_ANGELS_LANDING_LUCIFERS_LADDER|Gipfel Angels Landing": [
+   37.269304,
+   -112.947874,
+   1765,
+   "Ausstieg am Kettenweg"
+  ],
+  "MM_NEU_ANGELS_LANDING_ANGEL_HAIR|Gipfel Angels Landing": [
+   37.269304,
+   -112.947874,
+   1765,
+   "Ausstieg am Kettenweg"
+  ],
+  "MM_NEU_ANGELS_LANDING_BALL_AND_CHAIN|Gipfel Angels Landing": [
+   37.269304,
+   -112.947874,
+   1765,
+   "Ausstieg am Kettenweg"
+  ],
+  "MM_NEU_ANGELS_LANDING_DAYS_OF_NO_FUTURE|Gipfel Angels Landing": [
+   37.269304,
+   -112.947874,
+   1765,
+   "Ausstieg am Kettenweg"
+  ],
+  "MM_NEU_ANGELS_LANDING_SOUTH_OF_HEAVEN|Gipfel Angels Landing": [
+   37.269304,
+   -112.947874,
+   1765,
+   "Ausstieg am Kettenweg"
+  ]
+ },
+ "routen_korrektur": [
+  {
+   "route": "MM_NEU_ANGELS_LANDING_LUCIFERS_LADDER",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Wand endet am Kettenweg nordwestlich unter dem Gipfel."
+  },
+  {
+   "route": "MM_NEU_ANGELS_LANDING_ANGEL_HAIR",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Wand endet am Kettenweg nordwestlich unter dem Gipfel."
+  },
+  {
+   "route": "MM_NEU_ANGELS_LANDING_BALL_AND_CHAIN",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Wand endet am Kettenweg nordwestlich unter dem Gipfel."
+  },
+  {
+   "route": "MM_NEU_ANGELS_LANDING_DAYS_OF_NO_FUTURE",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Wand endet am Kettenweg nordwestlich unter dem Gipfel."
+  },
+  {
+   "route": "MM_NEU_ANGELS_LANDING_SOUTH_OF_HEAVEN",
+   "setze": {
+    "endet_unter_gipfel": true
+   },
+   "grund": "Die Wand endet am Kettenweg nordwestlich unter dem Gipfel."
+  },
+  {
+   "route": "MM_NEU_ANGELS_LANDING_DANCIN_WITH_THE_DEVIL",
+   "setze": {
+    "grad_original": "5.9 A2+",
+    "grad_uiaa": "7"
+   },
+   "grund": "Die Seillängen haben technische Stellen bis A2+ und C2 (openbeta.io), die Recherche nannte nur 5.9."
+  }
+ ],
+ "route_korrektur": [
+  {
+   "route": "MM_NEU_ANGELS_LANDING_DANCIN_WITH_THE_DEVIL",
+   "fels": 7,
+   "abschnitte": [
+    6,
+    7,
+    5
+   ],
+   "grund": ""
+  }
+ ],
+ "abschnitt_korrektur": [
+  {
+   "route": "MM_NEU_ANGELS_LANDING_DANCIN_WITH_THE_DEVIL",
+   "abschnitt": "Unterer Wandteil",
+   "setze": {
+    "haken": 1
+   },
+   "grund": ""
+  },
+  {
+   "route": "MM_NEU_ANGELS_LANDING_DANCIN_WITH_THE_DEVIL",
+   "abschnitt": "Wandmitte",
+   "setze": {
+    "haken": 2
+   },
+   "grund": ""
+  }
+ ],
+ "osm_ohne": [
+  "Angels Landing Trail"
+ ],
+ "orte_korrektur": {
+  "Südsattel des Great White Throne": {
+   "lat": 37.2538,
+   "lon": -112.941,
+   "z": 1807
+  },
+  "Grotto-Haltestelle": {
+   "lat": 37.25997,
+   "lon": -112.95153,
+   "z": 1312
+  },
+  "Scout Lookout": {
+   "lat": 37.27467,
+   "lon": -112.95075,
+   "z": 1623
+  }
+ },
+ "wegpunkte_neu": {
+  "MM_NEU_GREAT_WHITE_THRONE_OLD_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Fuß der Südwand",
+     37.2538,
+     -112.944,
+     1779
+    ],
+    [
+     "Südsattel",
+     37.2538,
+     -112.9412,
+     1807
+    ],
+    [
+     "Linke Seite der Südwand",
+     37.254684,
+     -112.940835,
+     1881
+    ],
+    [
+     "Büsche und Bäume in den Platten",
+     37.255216,
+     -112.940964,
+     1941
+    ],
+    [
+     "Rand der Hochfläche",
+     37.256202,
+     -112.941097,
+     1998
+    ],
+    [
+     "Gipfel Great White Throne",
+     37.260763,
+     -112.941114,
+     2056
+    ]
+   ],
+   "enden": [
+    1807,
+    1881,
+    1998
+   ]
+  },
+  "MM_NEU_GREAT_WHITE_THRONE_SOUTH_FACE_DIAGONAL": {
+   "punkte": [
+    [
+     "Fuß der Südwand",
+     37.254315,
+     -112.940276,
+     1822
+    ],
+    [
+     "Erste Rippe",
+     37.255048,
+     -112.939978,
+     1872
+    ],
+    [
+     "Mitte der Rampen",
+     37.255682,
+     -112.939553,
+     1920
+    ],
+    [
+     "Obere Platten",
+     37.25633,
+     -112.939187,
+     1960
+    ],
+    [
+     "Oberer Rand der Südwand",
+     37.256784,
+     -112.938965,
+     2001
+    ],
+    [
+     "Gipfel Great White Throne",
+     37.260763,
+     -112.941114,
+     2056
+    ]
+   ],
+   "enden": [
+    1872,
+    1920,
+    2001
+   ]
+  }
+ },
+ "wegpunkte_grund": "Nach Führertexten und den gemessenen Höhen.",
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {},
+ "offen_punkte": [
+  "Grenze: Das Stück ist mit 70 km² kleiner als in der Kartenliste geschätzt (126 km²). Es enthält beide Ziele mit allem Gelände dazwischen. Im Westen und Norden läuft die Grenze durch die Schluchten, im Osten über die flache Hochfläche.",
+  "Great White Throne: 2.056 m nach Wikipedia und Laserscan (https://en.wikipedia.org/wiki/Great_White_Throne_(mountain)). In der Kartenliste steht 2.063 m.",
+  "Gestein: Die Wände bestehen aus Navajo-Sandstein, Festigkeit normal ist geschätzt. Unter 1.385 m sind weichere Schichten aus Sandstein und Schluffstein angenommen, die Höhe dieser Grenze ist geschätzt.",
+  "Baumgrenze 3.300 m ist geschätzt und spielt hier keine Rolle, der höchste Punkt der Karte liegt weit darunter. Lawinen und dauerhaften Schnee gibt es nicht.",
+  "Angels Landing, Nordwand: Belegt ist die Reihenfolge Mostly American, Swiss American, Lowe Route, Civil Disobedience von links nach rechts, ganz rechts Ball and Chain, Days of No Future und South of Heaven. Der Abstand der Linien ist geschätzt, ebenso der Platz von Angel Hair und Lucifer's Ladder rechts der Lowe Route.",
+  "Empty Pages: Zur Lage wurde keine Quelle gefunden. Die Linie ist zwischen Archangel und Mostly American angenommen.",
+  "Lucifer's Ladder, Angel Hair, Ball and Chain, Days of No Future und South of Heaven enden oben auf dem Kettenweg und nicht auf dem Gipfel. Von dort geht man zu Fuß weiter.",
+  "Dancin' With The Devil: Die Recherche nennt nur 5.9 in der Südwand. Nach https://stg.openbeta.io/climb/10f28e03-dc5c-52fa-b425-065c62d714df/dancin-with-the-devil liegt sie in der Ostwand und hat technische Stellen bis A2+, deshalb der Wert 7.",
+  "Great White Throne, Nordwestwand: Kamin, Buschbänder und Last Chance Ledge sind nach der Beschreibung im Laserscan gesucht, die genaue Linie bleibt geschätzt.",
+  "Great White Throne, Südseite: Der Sattel und die Südwand lagen in der Recherche rund 600 m zu weit nördlich auf der Gipfelfläche. Die genaue Linie des Wegs von 1927 in den Platten ist geschätzt.",
+  "Wanderweg durch den Refrigerator Canyon: Die Schlucht ist nur wenige Meter breit, im 4-m-Gitter liegt der Weg dort teilweise in den steilen Feldern der Schluchtwand. Diese Felder haben den Wert 1 oder 2 statt 0.",
+  "Great White Throne, Südseite: Neben der Route von 1927 (5.7, Wert 5) bleibt im Modell ein Weg über Reibungsplatten von 45 bis 50 Grad mit dem Wert 4 offen. In echt ist kein leichterer Weg als 5.7 bekannt.",
+  "Virgin River: Die Ufer in der Landkarte bestehen aus vielen offenen Teilstücken. Sie wurden für diesen Bau von Hand zu einer Fläche zusammengesetzt, im Schnitt 24 m breit. Wer die Karte mit neu geladener Landkarte baut, muss das wiederholen, sonst wird der Fluss an vielen Stellen 100 m breit."
+ ]
+}
