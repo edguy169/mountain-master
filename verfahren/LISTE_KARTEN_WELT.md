@@ -100,7 +100,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 117.1 Cordillera Real, Illimani | 1 | 113 | Copernicus 30 m |
 | [x] | 118.1 Cordillera Real, Huayna Potosí | 3 | 280 | Copernicus 30 m |
 | [x] | 119.1 Cordillera Real, Illampu | 2 | 162 | Copernicus 30 m |
-| [ ] | 120.1 Principal Cordillera, Aconcagua | 1 | 113 | Copernicus 30 m |
+| [x] | 120.1 Principal Cordillera, Aconcagua | 1 | 113 | Copernicus 30 m |
 | [x] | 121.1 Principal Cordillera, Cerro Tupungato | 1 | 113 | Copernicus 30 m |
 | [ ] | 122.1 Principal Cordillera, Cerro Mercedario | 3 | 328 | Copernicus 30 m |
 | [ ] | 123.1 Principal Cordillera, Cerro Juncal | 2 | 369 | Copernicus 30 m |
