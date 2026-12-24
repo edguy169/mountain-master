@@ -43,10 +43,10 @@ public sealed partial class Fernblick
     private Feldlage[] Lage(Form m, DateOnly tag, double uhr)
     {
         int stunde = (int)Math.Floor(uhr), nr = Wetter.TagNr(tag), h = nr * 24 + stunde, ab = _welt.Schnee.Aenderung; foreach (var l in m.Lagen) if (l is not null && l.Stunde == h && l.Abgaenge == ab) return l.Feld;
-        var r = new Feldlage[m.N]; var p = _r.Punkte; Hoehenlage? o = null; int zuletzt = int.MinValue; Schneelage? genau = _welt.Schnee.AbgegangeneHaenge.Count > 0 ? _v.Schnee(tag, stunde) : null;
+        var ring = m.Lagen[m.LageStelle] ??= new Stundenlage { Feld = new Feldlage[m.N] }; var r = ring.Feld; ring.Stunde = int.MinValue; var p = _r.Punkte; Hoehenlage? o = null; int zuletzt = int.MinValue; Schneelage? genau = _welt.Schnee.AbgegangeneHaenge.Count > 0 ? _v.Schnee(tag, stunde) : null;
         for (int i = 0; i < r.Length; i++)
         {
-            int f = m.Feld[i], ri = _richtung[f]; if (_stufe[f] != zuletzt) { o = Hoehe(_stufe[f], tag, nr, stunde, f); zuletzt = _stufe[f]; } ref var x = ref r[i]; ref readonly var w = ref o!.W; double z = _g.Z[f];
+            int f = m.Feld[i], ri = _richtung[f]; if (_stufe[f] != zuletzt) { o = Hoehe(_stufe[f], tag, nr, stunde, f); zuletzt = _stufe[f]; } ref var x = ref r[i]; x = default; ref readonly var w = ref o!.W; double z = _g.Z[f];
             x.Tief = _welt.Schnee.Stufe(genau is not null && _g.LawinenHang[f] != 0 ? genau.Cm(f) : o.Schnee[3 * ri + (_steil[f] ? 1 : 0)]); bool firn = _firn[f], eis = _eis[f], aper = z < o.Grenze && x.Tief == Schneestufe.Keiner, fest = z >= o.Grenze && _fuerSchnee[f];
             x.Fels = _g.Fels[f]; x.An = _g.Eis[f] == 0 ? 0 : x.Fels == 0 ? 1 : _r.Eisanteil.Anteil(_g.AnteilEis[f] / 100.0, o.Eislage); x.Eis = x.Fels > 0 && x.An <= 0 ? (byte)0 : _g.Eis[f]; x.Fest = (byte)Math.Min(3, _g.Fest[f] + (x.Fels > 0 && o.Bruechig ? 1 : 0)); x.Vereist = w.Vereist && x.Fels > 0;
             x.Grad = w.Grad; x.Gefroren = w.Gefroren; x.Schlimm = w.Schlimm; x.Sturm = w.Sturm; x.Unsichtig = w.Nebel || w.Niederschlag || w.Sturm; x.Firn = firn && !aper; x.Weich = o.Weich[ri]; x.EisWeich = x.Firn ? x.Weich : w.Grad > 0;
@@ -56,7 +56,7 @@ public sealed partial class Fernblick
             if (x.Firn) { if (x.Weich) e += p.SchneeWeich; else if (x.Tief == Schneestufe.Keiner) { if (o.Bald[ri]) e += p.Bruchharsch; else x.Griffig = w.Gefroren; } } else e += (firn ? p.BlankeisStattFirn : 0) + (w.Grad > 0 ? p.EisWeich : 0);
             x.EisDazu = e;
         }
-        m.Lagen[m.LageStelle] = new Stundenlage { Stunde = h, Feld = r, Abgaenge = ab }; m.LageStelle = (m.LageStelle + 1) % m.Lagen.Length; return r;
+        ring.Stunde = h; ring.Abgaenge = ab; m.LageStelle = (m.LageStelle + 1) % m.Lagen.Length; return r;
     }
 
     private bool Schnee(int f, double neuschnee, Hoehenlage o) => neuschnee >= _gr.SchneeAb || _g.Z[f] >= o.Grenze;

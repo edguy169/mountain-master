@@ -127,9 +127,16 @@ public static class Vergleich
         for (int runde = 0; runde < runden; runde++)
         {
             var w = new Zufall("woche" + (Environment.GetEnvironmentVariable("MM_ZWEIMAL") is null ? runde : runde / 2)); var plan = Enumerable.Range(0, zahl).Select(i => { while (true) { int b = (int)w.RandRange(blaetter.Length); var rs = blaetter[b].Routen.Where(r => r.Felder.Length > 3 && !r.Versuch && r.Hoehenmeter < 2500).ToArray(); if (rs.Length == 0) continue; var r = rs[(int)w.RandRange(rs.Length)]; double hoch = r.Felder.Max(f => kerne[b].Gelaende!.Z[f]); if (hoch > 6500) continue; return (B: b, R: kerne[b].Gelaende!.Route(r.Id)!, Leute: Leute(haupt, r, hoch, i + runde * zahl, w, 1975), Tag: new DateOnly(1975, 7, 1).AddDays(7 * runde + (int)w.RandRange(7))); } }).OrderBy(x => x.Tag).ToArray();
-            uhr.Restart(); double beginn = 0; var l = new List<Ausgang>(); foreach (var x in plan) { var u = Stopwatch.StartNew(); var k = kerne[x.B]; var t = BeginneFern(k, x.Leute, x.R, x.Tag, Zielgewicht.Gross, new Zufall(x.Leute[0].Nummer)); beginn += u.Elapsed.TotalMilliseconds; t.Laufe(); l.Add(Werte(t)); BeendeFern(k, x.Leute); }
-            aus.WriteLine($"Woche {runde + 1}: {zahl} Touren in {uhr.Elapsed.TotalMilliseconds:0} ms, davon losgehen {beginn:0}; oben {l.Count(x => x.Oben)}, Tote {l.Sum(x => x.Tote)}, schwer {l.Sum(x => x.Schwer)}, im Schnitt {l.Average(x => x.Stunden):0.0} h");
+            var alle = new Ausgang[zahl]; double Lauf(int faeden)
+            {
+                var u = Stopwatch.StartNew(); System.Threading.Tasks.Parallel.ForEach(System.Collections.Concurrent.Partitioner.Create(Enumerable.Range(0, zahl).GroupBy(i => plan[i].B).OrderByDescending(g => g.Count()).ToArray(), true), new System.Threading.Tasks.ParallelOptions { MaxDegreeOfParallelism = faeden }, g =>
+                { foreach (int i in g) { var x = plan[i]; var k = kerne[x.B]; var t = BeginneFern(k, x.Leute, x.R, x.Tag, Zielgewicht.Gross, new Zufall(x.Leute[0].Nummer)); t.Laufe(); alle[i] = Werte(t); alle[i].Tour = null!; BeendeFern(k, x.Leute); } });
+                return u.Elapsed.TotalMilliseconds;
+            }
+            int faeden = int.Parse(Environment.GetEnvironmentVariable("MM_FAEDEN") ?? Environment.ProcessorCount.ToString()); var p0 = GC.GetTotalPauseDuration(); int g0 = GC.CollectionCount(0), g1 = GC.CollectionCount(1), g2 = GC.CollectionCount(2); long a0 = GC.GetTotalAllocatedBytes(); double ms = Lauf(faeden); string gc = $"Speicher {(GC.GetTotalAllocatedBytes() - a0) / 1024 / zahl} KB je Tour, aufgeräumt {GC.CollectionCount(0) - g0}/{GC.CollectionCount(1) - g1}/{GC.CollectionCount(2) - g2} mal {(GC.GetTotalPauseDuration() - p0).TotalMilliseconds:0} ms, mitgenommen {GC.GetGCMemoryInfo(GCKind.Any).PromotedBytes / 1e6:0} MB, belegt {GC.GetTotalMemory(true) / 1e6:0} MB"; var l = alle.ToList(); uhr.Reset();
+            aus.WriteLine($"Woche {runde + 1}: {zahl} Touren in {ms:0} ms mit {faeden} Fäden ({gc}); oben {l.Count(x => x.Oben)}, Tote {l.Sum(x => x.Tote)}, schwer {l.Sum(x => x.Schwer)}, im Schnitt {l.Average(x => x.Stunden):0.0} h");
         }
+        if (Environment.GetEnvironmentVariable("MM_WARTE") is { } warte) { GC.Collect(); Thread.Sleep(int.Parse(warte) * 1000); GC.KeepAlive(kerne); }
     }
 
     public static void Zeige(string nur, int zahl, TextWriter aus)

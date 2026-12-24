@@ -53,11 +53,10 @@ public sealed partial class Fernblick
     /// <summary>Ein Stück Weg, einmal nachgeschlagen.</summary>
     private sealed class Form
     {
-        public Stelle St = null!; public int N; public int[] Feld = null!; public double[] Laenge = null!, Hoch = null!; public byte Droht; public double HVon, HBis;
+        public Fernblick Von = null!; public Stelle St = null!; public int N; public readonly (long Kennung, int Epoche, Stellenblick? Blick)[] Merk = new (long, int, Stellenblick?)[8]; public int MerkStelle; public int[] Feld = null!; public double[] Laenge = null!, Hoch = null!; public byte Droht; public double HVon, HBis; public (double, double, double, bool) Verbrauch;
         public readonly Stundenlage?[] Lagen = new Stundenlage?[8]; public int LageStelle; public readonly Drohlage?[] Drohungen = new Drohlage?[12]; public int DrohStelle;
         public (double Anteil, double Haelt)[]? SteckEigen, SteckFremd; public double[]? Schlaegt; public int SteckStand = -1;
     }
-    private readonly Dictionary<Stelle, Form> _formen = new(ReferenceEqualityComparer.Instance);
     private int _hakenstand;
     /// <summary>Irgendwo kam ein Haken dazu, was wo steckt, wird neu nachgesehen.</summary>
     public void NeueHaken() => _hakenstand++;
@@ -66,17 +65,29 @@ public sealed partial class Fernblick
 
     private Form Von(Stelle st)
     {
-        if (_formen.TryGetValue(st, out var f)) return f;
-        if (_formen.Count > 60000) _formen.Clear();
-        int n = st.Glieder.Length; f = new Form { St = st, N = n, Feld = new int[n], Laenge = new double[n], Hoch = new double[n], HVon = _g.Z[st.FeldVon], HBis = _g.Z[st.FeldBis] };
+        if (st.Fern is Form f && ReferenceEquals(f.Von, this)) return f;
+        int n = st.Glieder.Length; f = n < _vorraetig.Length && _vorraetig[n] is { Count: > 0 } da ? da.Pop() : new Form { Von = this, N = n, Feld = new int[n], Laenge = new double[n], Hoch = new double[n] }; f.St = st; f.HVon = _g.Z[st.FeldVon]; f.HBis = _g.Z[st.FeldBis]; f.Droht = 0; f.SteckStand = -1; _benutzt.Add(f);
         for (int i = 0; i < n; i++) { var x = st.Glieder[i]; f.Feld[i] = x.Feld; f.Laenge[i] = x.LaengeM; f.Hoch[i] = x.Hoehenmeter; f.Droht |= _droht[x.Feld]; }
-        return _formen[st] = f;
+        f.Verbrauch = _k.VerbrauchAuf((f.HVon + f.HBis) / 2); st.Fern = f; return f;
+    }
+
+    // Was zu einem Stück gemerkt ist, gilt nur für ein paar Stunden. Ist eine Tour vorbei, geht es zurück in den Vorrat, sonst wüchse der Speicher mit jeder Woche
+    private readonly List<Form> _benutzt = new(); private readonly Stack<Form>?[] _vorraetig = new Stack<Form>?[40];
+    internal void Raeume(int abWieVielen = 250)
+    {
+        if (_benutzt.Count < abWieVielen) return;
+        foreach (var f in _benutzt)
+        {
+            f.St.Fern = null; f.St = null!; Array.Clear(f.Merk); foreach (var l in f.Lagen) if (l is not null) l.Stunde = int.MinValue; foreach (var d in f.Drohungen) if (d is not null) d.Stunde = int.MinValue; f.SteckEigen = f.SteckFremd = null; f.Schlaegt = null;
+            if (f.N < _vorraetig.Length && (_vorraetig[f.N] ??= new()) is var v && v.Count < 200) v.Push(f);
+        }
+        _benutzt.Clear(); if (_hoehen.Count > 400) _hoehen.Clear(); if (_plaetze.Count > 200) _plaetze.Clear();
     }
 
     private Drohlage Drohung(Form m, int tagNr, DateOnly tag, int stunde)
     {
         int h = tagNr * 24 + stunde, ab = _welt.Schnee.Aenderung; foreach (var l in m.Drohungen) if (l is not null && l.Stunde == h && l.Abgaenge == ab) return l;
-        var x = new Drohlage { Stunde = h, Abgaenge = ab, Werte = new Gefahrenwerte[m.N], Da = new bool[m.N] }; m.Drohungen[m.DrohStelle] = x; m.DrohStelle = (m.DrohStelle + 1) % m.Drohungen.Length; return x;
+        var x = m.Drohungen[m.DrohStelle] ??= new Drohlage { Werte = new Gefahrenwerte[m.N], Da = new bool[m.N] }; x.Stunde = h; x.Abgaenge = ab; Array.Clear(x.Da); m.DrohStelle = (m.DrohStelle + 1) % m.Drohungen.Length; return x;
     }
     private static readonly int[] Keiner = Array.Empty<int>();
     /// <summary>Was an diesem Glied in dieser Stunde wirklich droht. Steine, die andere über ihnen lostreten, gibt es fern nicht.</summary>
@@ -94,7 +105,7 @@ public sealed partial class Fernblick
         public Mitglied M = null!; public Geher G = null!; public Koerper K = null!;
         public readonly double[] Fels = new double[11], Kraft = new double[11], Eis = new double[11], Koennen = new double[10], EisGeraet = new double[11];
         public double Abzug, Eisen, Pickel, VereistDazu, HandDazu, GehZeit, KletterZeit, MischWeg, MischSchnee, Nerven, Greift;
-        public bool Heil, HatEisen, KannAbseilen, Flasche, KenntWeg, Steigklemmen, KlemmenAlt; public int Stempel;
+        public (double, double) Verbrauch; public bool Heil, HatEisen, KannAbseilen, Flasche, KenntWeg, Steigklemmen, KlemmenAlt; public int Stempel;
         // Woran man sieht, dass alles noch gilt
         private double _e, _v, _u, _h, _hu, _d, _a, _l; private int _n, _t, _s, _x; private long _leiden; private bool _f, _hand, _tot;
         public bool Gilt(Mitglied m)
@@ -123,38 +134,81 @@ public sealed partial class Fernblick
         bool eisen = x.HatEisen, pickel = a.Hat(Teil.Pickel) || eg is not null; x.VereistDazu = (eisen || Behelf(Teil.Steigeisen)) && (pickel || Behelf(Teil.Pickel)) ? Math.Max(p.VereistOhneEisen, p.Vereist + (eisen ? 0 : p.Notbehelf) + (pickel ? 0 : p.Notbehelf)) : p.VereistOhneEisen;
         x.HandDazu = k.HandschuhWeg ? ueb >= p.NotbehelfAb ? p.Notbehelf : p.TeilFehlt : 0; x.Greift = pickel ? Math.Max(0, x.Koennen[(int)Faehigkeit.Eis] - 5) * _r.Sichern.FaengtJePunkt : double.NaN;
         x.Abzug = k.Stellenabzug(0); double au = x.Koennen[(int)Faehigkeit.Ausdauer], ei = x.Koennen[(int)Faehigkeit.Eis], ori = x.Koennen[(int)Faehigkeit.Orientierung]; x.MischWeg = _r.GehMischung(au, ei, ori, false); x.MischSchnee = _r.GehMischung(au, ei, ori, true);
-        x.Steigklemmen = a.Hat(Teil.Steigklemmen); x.KlemmenAlt = a[Teil.Steigklemmen]?.Angeschlagen == true; x.Nerven = x.Koennen[(int)Faehigkeit.Nerven]; return x;
+        x.Steigklemmen = a.Hat(Teil.Steigklemmen); x.KlemmenAlt = a[Teil.Steigklemmen]?.Angeschlagen == true; x.Nerven = x.Koennen[(int)Faehigkeit.Nerven]; x.Verbrauch = _k.VerbrauchVon(k); return x;
     }
     private double Abzug(Kopf k, int feld) { double z = _g.Z[feld]; return z <= 6000 ? k.Abzug : k.K.Stellenabzug(z); }
 
     /// <summary>Etwas an der Ausrüstung oder am Wissen hat sich geändert, alles wird neu geschätzt.</summary>
-    public void Vergiss() { _gemerkt.Clear(); _koepfe.Clear(); NeueHaken(); _hakenZahl = -1; }
+    public void Vergiss() { _epoche++; _koepfe.Clear(); NeueHaken(); _hakenZahl = -1; }
 
     // ---- Die Aussicht an einer Stelle -----------------------------------------------------------------------------------------------------------------
 
-    private readonly Dictionary<(Stelle, long), Stellenblick?> _gemerkt = new();
+    private int _epoche = 1; private readonly Kopf[][] _seile = { new Kopf[1], new Kopf[1], new Kopf[2], new Kopf[3], new Kopf[4], new Kopf[5], new Kopf[6], new Kopf[7], new Kopf[8] };
+    private static long Mal(long h, long x) => unchecked((h ^ x) * 0x100000001B3L + (h >> 29));
+
+    /// <summary>Wer am Seil ist, einmal gelesen, und daraus der Anfang der Kennung, unter der sich ein Stück eine Aussicht merkt.</summary>
+    private (Kopf[] Koepfe, long Kennung) Seil(IReadOnlyList<Mitglied> seil, Technik technik, bool abwaerts, bool nachziehen, bool neuland)
+    {
+        int n = seil.Count; var k = n < _seile.Length ? _seile[n] : new Kopf[n]; long h = 1469598103934665603L; h = Mal(h, (int)technik * 8 + (abwaerts ? 1 : 0) + (nachziehen ? 2 : 0) + (neuland ? 4 : 0)); for (int i = 0; i < n; i++) { k[i] = Lies(seil[i]); h = Mal(h, k[i].Stempel); }
+        return (k, Mal(Mal(h, _hakenstand), _welt.Schnee.Aenderung));
+    }
 
     /// <summary>Wie <see cref="Vorausschau.Stelle"/>.</summary>
     public Stellenblick? Stelle(IReadOnlyList<Mitglied> seil, Stelle st, Technik technik, DateTime wann, bool abwaerts, Stellenlauf? lauf, bool nachziehen, bool neuland)
     {
-        int n = seil.Count; long h = (int)technik * 8 + (abwaerts ? 1 : 0) + (nachziehen ? 2 : 0) + (neuland ? 4 : 0); bool neu = lauf is { Versuche: > 0 } or { Verfehlt: not null } or { Fortschritt: > 0 };
-        var k = new Kopf[n]; for (int i = 0; i < n; i++) { k[i] = Lies(seil[i]); h = h * 1_000_003 + k[i].Stempel; }
+        var (k, h) = Seil(seil, technik, abwaerts, nachziehen, neuland); return Eine(seil, k, h, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
+    }
+
+    private Stellenblick? Eine(IReadOnlyList<Mitglied> seil, Kopf[] k, long h, Stelle st, Technik technik, DateTime wann, bool abwaerts, Stellenlauf? lauf, bool nachziehen, bool neuland)
+    {
+        bool neu = lauf is { Versuche: > 0 } or { Verfehlt: not null } or { Fortschritt: > 0 };
         if (Vergleicht is { } sieh)
         {
             var w = neu ? wann : DateTime.UnixEpoch.AddHours((int)((wann - DateTime.UnixEpoch).TotalHours / 2) * 2 + 1); var genau = _vor.RechneGenau(seil, st, technik, w, abwaerts, neu ? lauf : null, nachziehen, neuland); NeueHaken(); var ich = Rechne(seil, k, st, technik, w, abwaerts, neu ? lauf : null, nachziehen, neuland);
-            sieh(genau, ich, $"{technik} {(abwaerts ? "ab" : "auf")} Wert {st.Wert} {w:dd.MM. HH:mm} n {n} lauf {(neu ? lauf!.Verfehlt : null)}"); return genau;
+            sieh(genau, ich, $"{technik} {(abwaerts ? "ab" : "auf")} Wert {st.Wert} {w:dd.MM. HH:mm} n {seil.Count} lauf {(neu ? lauf!.Verfehlt : null)}"); return genau;
         }
         if (neu) return Rechne(seil, k, st, technik, wann, abwaerts, lauf, nachziehen, neuland);
-        int fach = (int)((wann - DateTime.UnixEpoch).TotalHours / 2); h = (h * 100_003 + fach) * 1_009 + Wissen(seil, Von(st)); h = (h * 100_003 + _hakenstand) * 100_003 + _welt.Schnee.Aenderung;
-        if (_gemerkt.TryGetValue((st, h), out var b)) return b; if (_gemerkt.Count > 20000) _gemerkt.Clear();
-        return _gemerkt[(st, h)] = Rechne(seil, k, st, technik, DateTime.UnixEpoch.AddHours(fach * 2 + 1), abwaerts, null, nachziehen, neuland);
+        var m = Von(st); long fach = (wann.Ticks - DateTime.UnixEpoch.Ticks) / (2 * TimeSpan.TicksPerHour); h = Mal(Mal(h, fach), Wissen(k, m));
+        for (int i = 0; i < m.Merk.Length; i++) if (m.Merk[i].Kennung == h && m.Merk[i].Epoche == _epoche) return m.Merk[i].Blick;
+        var b = Rechne(seil, k, st, technik, DateTime.UnixEpoch.AddTicks((fach * 2 + 1) * TimeSpan.TicksPerHour), abwaerts, null, nachziehen, neuland); m.Merk[m.MerkStelle] = (h, _epoche, b); m.MerkStelle = (m.MerkStelle + 1) % m.Merk.Length; return b;
+    }
+
+    /// <summary>Wie <see cref="Vorausschau.Strecke"/>. Beim Planen zählen nur Zeit und Kraft, was von außen droht, wird gar nicht erst gerechnet.</summary>
+    internal Streckenplan Strecke(IReadOnlyList<Mitglied> seil, Weg weg, DateTime wann, bool abwaerts, bool haken, bool nachziehen, bool neuland)
+    {
+        int m = weg.Stellen.Count, n = seil.Count; var h = new double[m + 1]; var e = new double[m + 1][]; e[m] = new double[n]; var t = haken ? Technik.Haken : Technik.Ueblich; var (k, kenn) = Seil(seil, t, abwaerts, nachziehen, neuland); kenn = Mal(kenn, 77); _nurZeit = true;
+        try
+        {
+            for (int i = m - 1; i >= 0; i--)
+            {
+                var s = Eine(seil, k, kenn, weg.Stellen[i], t, wann, abwaerts, null, nachziehen, neuland); e[i] = new double[n]; h[i] = h[i + 1] + (s?.Stunden ?? weg.Stellen[i].Minuten / 60); for (int j = 0; j < n; j++) e[i][j] = e[i + 1][j] + (s?.Energie[j] ?? weg.Stellen[i].Minuten / 60 * 5);
+            }
+        }
+        finally { _nurZeit = false; }
+        return new Streckenplan { Weg = weg, Wer = seil.Select(l => l.Nummer).ToArray(), StundenAb = h, EnergieAb = e };
+    }
+
+    /// <summary>Wie <see cref="Vorausschau.Stueck"/>. Wer am Seil ist, wird dabei nur einmal gelesen.</summary>
+    internal Stueckblick? Stueck(IReadOnlyList<Mitglied> seil, Weg weg, int von, Technik technik, DateTime jetzt, bool abwaerts, bool zelt, Stellenlauf? lauf, bool nachziehen, bool neuland, int hoechstens)
+    {
+        int n = seil.Count, haken = 0; bool gleich = false; var heil = new double[n]; Array.Fill(heil, 1); var energie = new double[n]; var summe = new double?[n]; double stunden = 0, sturz = 1, draussen = 1; int i = von; var (_, dunkel) = _vor.Hell(jetzt); bool warHell = jetzt < dunkel; var (k0, h) = Seil(seil, technik, abwaerts, nachziehen, neuland); var stellen = weg.Stellen;
+        for (; i < stellen.Count && i - von < hoechstens; i++)
+        {
+            var st = stellen[i]; var wann = jetzt.AddHours(stunden); var s = Eine(seil, k0, h, st, technik, wann, abwaerts, i == von ? lauf : null, nachziehen, neuland); if (s is null) return null;
+            if (i > von && warHell && wann.AddHours(s.Stunden) > dunkel) { bool sicher = _vor.SichererPlatz(seil, st.FeldVon, zelt, wann); if (sicher) break; k0 = Seil(seil, technik, abwaerts, nachziehen, neuland).Koepfe; }
+            stunden += s.Stunden; sturz *= 1 - s.Sturz; draussen *= 1 - s.Draussen; if (s.Wie.MitHaken) { haken++; gleich |= i == von; }
+            for (int k = 0; k < n; k++) { heil[k] *= 1 - s.Schlimm[k]; energie[k] += s.Energie[k]; if (s.Summe[k] is double x && !(summe[k] <= x)) summe[k] = x; }
+            if (st.Ort >= 0) { i++; break; }
+        }
+        var an = jetzt.AddHours(stunden); for (int k = 0; k < n; k++) heil[k] = 1 - heil[k]; int feld = stellen[Math.Min(i, stellen.Count) - 1].FeldBis;
+        return new Stueckblick(technik, von, i, stunden, an, heil, 1 - sturz, 1 - draussen, energie, summe, _vor.Erwartet(feld, jetzt, an, _vor.MerktStunden(seil)), _vor.Lage(feld, an).Dunkel && (warHell || an.Date == jetzt.Date && _vor.Lage(feld, jetzt).Dunkel), haken, gleich);
     }
 
     /// <summary>Was sie zusammen von den Gefahren dieses Stücks wissen, als Zahl. Ändert es sich, wird neu geschätzt, deshalb muss sonst nichts vergessen werden, wenn jemand etwas Neues sieht.</summary>
-    private int Wissen(IReadOnlyList<Mitglied> seil, Form m)
+    private int Wissen(Kopf[] k, Form m)
     {
-        if (m.Droht == 0) return 0; for (int i = 0; i < seil.Count; i++) if (seil[i].Karte is null) return 0; int h = 1;
-        foreach (int f in m.Feld) { if (_droht[f] == 0) continue; var u = Gefahrenart.Alle; bool eine = false; for (int i = 0; i < seil.Count; i++) { byte r = seil[i].Karte!.Roh(f); if (Welt.Wissen.Gefahr(r) == 0) continue; eine = true; u &= Welt.Wissen.Uebersehen(r); } h = h * 31 + (eine ? (int)u + 1 : 0); }
+        if (m.Droht == 0) return 0; for (int i = 0; i < k.Length; i++) if (k[i].M.Karte is null) return 0; int h = 1;
+        foreach (int f in m.Feld) { if (_droht[f] == 0) continue; var u = Gefahrenart.Alle; bool eine = false; for (int i = 0; i < k.Length; i++) { byte r = k[i].M.Karte!.Roh(f); if (Welt.Wissen.Gefahr(r) == 0) continue; eine = true; u &= Welt.Wissen.Uebersehen(r); } h = h * 31 + (eine ? (int)u + 1 : 0); }
         return h;
     }
     private double _hakenZahl = -1;
@@ -188,7 +242,7 @@ public sealed partial class Fernblick
         {
             Span<Spurstand> spur = m.N <= 64 ? stackalloc Spurstand[m.N] : new Spurstand[m.N]; spur.Clear(); if (spurDa) for (int i = 0; i < m.N; i++) if (l[i].Tief != Schneestufe.Keiner || (_droht[m.Feld[i]] & Spalten) != 0) spur[i] = _welt.Spuren.Stand(m.Feld[i], tag, uhr);
             double t = 0; for (int i = 0; i < n; i++) { last[i] = LastAnteil(k[i], m, l); if (last[i] > _r.LastHoechstens + 1e-9) return null; t = Math.Max(t, Gehzeit(k[i], m, l, gang, spur, last[i])); }
-            var wie = new Vorgehen { Abwaerts = abwaerts, Gangart = gang }; return Fertig(seil, k, m, l, wie, false, tag, uhr, t, 0, 1, null, 0, last, default, spur);
+            var wie = Wie(Seilart.OhneSeil, abwaerts, gang, false); return Fertig(seil, k, m, l, wie, false, tag, uhr, t, 0, 1, null, 0, last, default, spur);
         }
         // ---- Klettern
         Geraet? sg = Beste(k, Teil.Seil), fs = Beste(k, Teil.Felssicherung), eg = Beste(k, Teil.Eisgeraete); bool nach = nachziehen && Beste(k, Teil.Nachzug) is not null;
@@ -211,7 +265,7 @@ public sealed partial class Fernblick
             void Pruefe(Klettern e, Seilart art, ref Vorgehen? wa, ref Klettern? be, ref double zt, ref double stz)
             {
                 if (!e.Geht) return; double r = Schlimmster(e, n); bool gut = r < _spuertAb, bisher = wa is not null && stz < _spuertAb;
-                if (wa is null || gut && (!bisher || e.Stunden < zt) || !gut && !bisher && r < stz) (wa, be, zt, stz) = (new Vorgehen { Seil = art, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen }, e, e.Stunden, r);
+                if (wa is null || gut && (!bisher || e.Stunden < zt) || !gut && !bisher && r < stz) (wa, be, zt, stz) = (Wie(art, abwaerts, gang, nachziehen), e, e.Stunden, r);
             }
             if (technik != Technik.Gesichert || n < 2) { var e = Leer(); Frei(e, Seilart.OhneSeil, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.OhneSeil, ref wahl, ref beste, ref zeit, ref sturz); }
             if (n > 1 && technik != Technik.Gesichert && !(wahl is not null && sturz < _spuertAb)) { var e = Leer(); Frei(e, Seilart.Gleichzeitig, k, m, l, tag, uhr, summe, feld, last, abwaerts, gang, lauf, v, schon, spurGut, nach, false, sg, fs, eg); Pruefe(e, Seilart.Gleichzeitig, ref wahl, ref beste, ref zeit, ref sturz); }
@@ -225,15 +279,17 @@ public sealed partial class Fernblick
         if (abwaerts && !(wahl is not null && sturz < _spuertAb) && sg is not null && k.All(x => x.KannAbseilen))
         {
             var (t, fehler) = Abseilen(k, m, l, dunkel, sg); double f = 0; foreach (double x in fehler) f = Math.Max(f, x);
-            if (wahl is null || f < _spuertAb || f < sturz) { wahl = new Vorgehen { Abwaerts = true }; return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
+            if (wahl is null || f < _spuertAb || f < sturz) { wahl = Wie(Seilart.OhneSeil, true, Gangart.Normal, false); return Fertig(seil, k, m, l, wahl, true, tag, uhr, t, 0, 0, null, 0, lastEcht, fehler, default); }
         }
         if (wahl is null) return null;
         // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern
-        var su = new double?[n]; { int vorn = 0; var p = new double[n]; for (int i = 0; i < n; i++) { p[i] = (wahl.MitHaken ? SummeHaken(k[i], m, l, fs is not null, dunkel).Item1 : ohne[i]) - (schon ? 1 : 0); if (p[i] > p[vorn]) vorn = i; } for (int i = 0; i < n; i++) su[i] = i == vorn || wahl.Seil != Seilart.Gesichert && !wahl.MitHaken ? p[i] : k[i].Steigklemmen && !abwaerts ? null : p[i] + (wahl.Ziehen ? 2 : 1); }
+        var su = new double?[n]; { int vorn = 0; Span<double> p = stackalloc double[n]; for (int i = 0; i < n; i++) { p[i] = (wahl.MitHaken ? SummeHaken(k[i], m, l, fs is not null, dunkel).Item1 : ohne[i]) - (schon ? 1 : 0); if (p[i] > p[vorn]) vorn = i; } for (int i = 0; i < n; i++) su[i] = i == vorn || wahl.Seil != Seilart.Gesichert && !wahl.MitHaken ? p[i] : k[i].Steigklemmen && !abwaerts ? null : p[i] + (wahl.Ziehen ? 2 : 1); }
         for (int i = 0; i < n; i++) last[i] = nachziehen ? 0 : lastEcht[i];
         return Fertig(seil, k, m, l, wahl, false, tag, uhr, beste!.Stunden, beste.Fehl, beste.AmEnde, beste, beste.Vorn, last, default, default, su);
     }
 
+    private readonly Vorgehen?[] _wie = new Vorgehen?[64];
+    private Vorgehen Wie(Seilart art, bool ab, Gangart gang, bool nach) => _wie[(int)art * 16 + (ab ? 8 : 0) + (nach ? 4 : 0) + (int)gang] ??= new Vorgehen { Seil = art, Abwaerts = ab, Gangart = gang, Nachziehen = nach };
     private static double Schlimmster(Klettern e, int n) { double r = 0; for (int i = 0; i < n; i++) r = Math.Max(r, 1 - (1 - e.Sturz[i])); return r; }
     private static Geraet? Beste(Kopf[] k, string teil) { Geraet? b = null; foreach (var x in k) if (x.G.Ausstattung[teil] is { } g && (b is null || g.Modell.KaufbarAb > b.Modell.KaufbarAb || g.Modell.KaufbarAb == b.Modell.KaufbarAb && g.Zustand < b.Zustand)) b = g; return b; }
     private bool HatFels(Form m) { foreach (int f in m.Feld) if (_g.Fels[f] >= 3) return true; return false; }

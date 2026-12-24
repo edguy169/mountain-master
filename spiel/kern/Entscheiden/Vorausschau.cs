@@ -263,6 +263,7 @@ public sealed class Vorausschau
     /// <returns>null, wenn eine Stelle davon so nicht zu machen ist.</returns>
     public Stueckblick? Stueck(IReadOnlyList<Mitglied> seil, Weg weg, int von, Technik technik, DateTime jetzt, bool abwaerts, bool zelt, Stellenlauf? lauf = null, bool nachziehen = false, bool neuland = false, int hoechstens = 80)
     {
+        if (Schnell is { } fern) return fern.Stueck(seil, weg, von, technik, jetzt, abwaerts, zelt, lauf, nachziehen, neuland, hoechstens);
         int n = seil.Count, haken = 0; bool gleich = false; var heil = new double[n]; Array.Fill(heil, 1); var energie = new double[n]; var summe = new double?[n]; double stunden = 0, sturz = 1, draussen = 1; int i = von; var (_, dunkel) = Hell(jetzt); bool warHell = jetzt < dunkel;
         for (; i < weg.Stellen.Count && i - von < hoechstens; i++)
         {
@@ -282,6 +283,7 @@ public sealed class Vorausschau
     /// <summary>Was die ganze Strecke kostet, je Stelle. Wird beim Losgehen einmal gerechnet.</summary>
     public Streckenplan Strecke(IReadOnlyList<Mitglied> seil, Weg weg, DateTime wann, bool abwaerts, bool haken, bool nachziehen = false, bool neuland = false)
     {
+        if (Schnell is { } fern) return fern.Strecke(seil, weg, wann, abwaerts, haken, nachziehen, neuland);
         int m = weg.Stellen.Count, n = seil.Count; var h = new double[m + 1]; var e = new double[m + 1][]; e[m] = new double[n];
         for (int i = m - 1; i >= 0; i--)
         {

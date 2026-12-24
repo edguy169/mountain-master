@@ -11,6 +11,8 @@ public readonly record struct Rohglied(double LaengeM, double Hoehenmeter, int W
 /// <summary>Ein Stück Weg von rund 100 m (P105). Gewürfelt wird einmal je Versuch, an der schwersten Stelle darin.</summary>
 public sealed class Stelle
 {
+    /// <summary>Was die ferne Rechnung sich zu dieser Stelle gemerkt hat (WM-E). Sonst leer.</summary>
+    internal object? Fern;
     public required int Nr { get; init; }
     public required Glied[] Glieder { get; init; }
     public required double LaengeM { get; init; }

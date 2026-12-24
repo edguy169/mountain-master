@@ -188,16 +188,16 @@ public sealed partial class Fernblick
         public double Alles => Stein * Lawine * Serac * Spalte * Wechte * Blitz;
     }
 
-    private void Drohen(IReadOnlyList<Mitglied> seil, Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, double stunden, bool aus, int amSeil, Gangart gang, int vorn, double hinueber, ReadOnlySpan<Spurstand> spur, out Heil v, out Heil a)
+    private void Drohen(Kopf[] k, Form m, Feldlage[] l, DateOnly tag, double uhr, double stunden, bool aus, int amSeil, Gangart gang, int vorn, double hinueber, ReadOnlySpan<Spurstand> spur, out Heil v, out Heil a)
     {
-        v = Heil.Ganz; a = Heil.Ganz; if (m.Droht == 0) return; int n = k.Length, tagNr = Wetter.TagNr(tag); double ab = uhr, wirft = aus ? _stein.Schwer + _stein.Leicht * _gr.SteinLeichtFaellt : 0, L = m.St.LaengeM; bool wissen = true; for (int i = 0; i < n; i++) wissen &= seil[i].Karte is not null; Drohlage? d = null;
+        v = Heil.Ganz; a = Heil.Ganz; if (m.Droht == 0) return; int n = k.Length, tagNr = Wetter.TagNr(tag); double ab = uhr, wirft = aus ? _stein.Schwer + _stein.Leicht * _gr.SteinLeichtFaellt : 0, L = m.St.LaengeM; bool wissen = true; for (int i = 0; i < n; i++) wissen &= k[i].M.Karte is not null; Drohlage? d = null;
         for (int g = 0; g < m.N; g++)
         {
             int f = m.Feld[g]; double h = L > 0 ? stunden * m.Laenge[g] / L : 0, bis = ab + h; if (_droht[f] == 0) { ab = bis; continue; }
             double weg = m.Laenge[g] / 100 * hinueber; byte dr = _droht[f]; bool law = true, stein = true, serac = true, grauAlle = false, wechteDa = false;
             if (wissen)
             {
-                var u = Gefahrenart.Alle; bool eine = false; for (int i = 0; i < n; i++) { var ka = seil[i].Karte!; if (ka.Gefahr(f) == Wissensstufe.Grau) continue; eine = true; u &= ka.Uebersehen(f); } grauAlle = !eine; law = (u & Gefahrenart.Lawine) == 0; stein = (u & Gefahrenart.Steinschlag) == 0; serac = (u & Gefahrenart.Serac) == 0;
+                var u = Gefahrenart.Alle; bool eine = false; for (int i = 0; i < n; i++) { var ka = k[i].M.Karte!; if (ka.Gefahr(f) == Wissensstufe.Grau) continue; eine = true; u &= ka.Uebersehen(f); } grauAlle = !eine; law = (u & Gefahrenart.Lawine) == 0; stein = (u & Gefahrenart.Steinschlag) == 0; serac = (u & Gefahrenart.Serac) == 0;
             }
             bool schlecht = false, wechteFeld = (dr & Wechte) != 0 || _g.WechteMittel[f] > 0 || _g.WechteGross[f] > 0;
             bool spurGut = spur.Length > 0 && spur[g] == Spurstand.Gut;
@@ -246,15 +246,15 @@ public sealed partial class Fernblick
     internal double[] Bleiben(IReadOnlyList<Mitglied> leute, int feld, DateTime wann, double stunden)
     {
         int n = leute.Count; var heil = new double[n]; if (_droht[feld] == 0) return heil; Array.Fill(heil, 1);
-        if (!_plaetze.TryGetValue(feld, out var m)) { var st = new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, .01, 0) }, LaengeM = .01, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }; _plaetze[feld] = m = new Form { St = st, N = 1, Feld = new[] { feld }, Laenge = new[] { .01 }, Hoch = new double[1], HVon = _g.Z[feld], HBis = _g.Z[feld], Droht = _droht[feld] }; }
+        if (!_plaetze.TryGetValue(feld, out var m)) { var st = new Stelle { Nr = -1, Glieder = new[] { new Glied(feld, .01, 0) }, LaengeM = .01, Hoehenmeter = 0, Wert = 0, Gefahr = 0, Ort = -1, Minuten = 0 }; _plaetze[feld] = m = new Form { Von = this, St = st, N = 1, Feld = new[] { feld }, Laenge = new[] { .01 }, Hoch = new double[1], HVon = _g.Z[feld], HBis = _g.Z[feld], Droht = _droht[feld] }; }
         var k = new Kopf[n]; for (int i = 0; i < n; i++) k[i] = Lies(leute[i]);
-        for (double t = 0; t < stunden - 1e-9; t += 3) { var (tag, uhr) = Vorausschau.Zeit(wann.AddHours(t + Math.Min(1.5, (stunden - t) / 2))); Drohen(leute, k, m, Array.Empty<Feldlage>(), tag, uhr, Math.Min(3, stunden - t), false, 1, Gangart.Normal, 0, 1, default, out var v, out var a); for (int i = 0; i < n; i++) heil[i] *= i == 0 ? v.Alles : a.Alles; }
+        for (double t = 0; t < stunden - 1e-9; t += 3) { var (tag, uhr) = Vorausschau.Zeit(wann.AddHours(t + Math.Min(1.5, (stunden - t) / 2))); Drohen(k, m, Array.Empty<Feldlage>(), tag, uhr, Math.Min(3, stunden - t), false, 1, Gangart.Normal, 0, 1, default, out var v, out var a); for (int i = 0; i < n; i++) heil[i] *= i == 0 ? v.Alles : a.Alles; }
         for (int i = 0; i < n; i++) heil[i] = 1 - heil[i]; return heil;
     }
 
     private Stellenblick Fertig(IReadOnlyList<Mitglied> seil, Kopf[] k, Form m, Feldlage[] l, Vorgehen wie, bool abseilen, DateOnly tag, double uhr, double stunden, double fehl, double hinueber, Klettern? klettern, int vorn, ReadOnlySpan<double> last, double[]? fehler, ReadOnlySpan<Spurstand> spur, double?[]? summe = null)
     {
-        int n = k.Length; bool kl = m.St.Klettern; int amSeil = wie.Seil == Seilart.OhneSeil && !wie.MitHaken || Beste(k, Teil.Seil) is null ? 1 : n; Drohen(seil, k, m, l, tag, uhr, stunden, kl && !abseilen && !wie.MitHaken && wie.Seil == Seilart.OhneSeil, amSeil, wie.Gangart, vorn, hinueber, spur, out var v, out var a);
+        int n = k.Length; bool kl = m.St.Klettern; int amSeil = wie.Seil == Seilart.OhneSeil && !wie.MitHaken || Beste(k, Teil.Seil) is null ? 1 : n; Heil v = Heil.Ganz, a = v; if (!_nurZeit) Drohen(k, m, l, tag, uhr, stunden, kl && !abseilen && !wie.MitHaken && wie.Seil == Seilart.OhneSeil, amSeil, wie.Gangart, vorn, hinueber, spur, out v, out a);
         var schlimm = new double[n]; double draussen = 0, sturz = 0, max = double.NegativeInfinity; Bedrohung droht = default;
         for (int i = 0; i < n; i++)
         {
@@ -264,12 +264,14 @@ public sealed partial class Fernblick
         var energie = new double[n]; var (haupt, boden) = Boden(m, l); var art = abseilen ? Stueckart.Abseilen : kl ? Stueckart.Klettern : haupt > Schneestufe.Keiner ? Stueckart.Spuren : Stueckart.Gehen; bool gesichert = art == Stueckart.Klettern && (wie.MitHaken || wie.Seil == Seilart.Gesichert);
         for (int i = 0; i < n; i++)
         {
-            _stueck[i & 7] = new Stueck { Kletterer = k[i].G.Wer.Nummer, Tag = tag, Uhr = uhr, Stunden = stunden, FeldVon = m.St.FeldVon, FeldBis = m.St.FeldBis, HoeheVon = m.HVon, HoeheBis = m.HBis, Art = art, LaengeM = m.St.LaengeM, Wert = m.St.Wert, Boden = boden, Schnee = haupt, Gangart = wie.Gangart, PlatzInReihe = art == Stueckart.Spuren ? Math.Min(4, i + 1) : 0, LastAnteil = last[i], Gesichert = gesichert, MitHaken = wie.MitHaken };
-            energie[i] = _k.Kosten(k[i].K, _stueck[i & 7]) + fehl / n * 3;
+            int platz = art == Stueckart.Spuren ? Math.Min(4, i + 1) : 0;
+            energie[i] = (wie.Gangart == Gangart.Normal ? _k.KostenSchnell(m.Verbrauch, k[i].Verbrauch, k[i].Flasche, art, stunden, gesichert, wie.MitHaken, haupt, boden, platz, last[i])
+                : _k.Kosten(k[i].K, new Stueck { Kletterer = k[i].G.Wer.Nummer, Tag = tag, Uhr = uhr, Stunden = stunden, FeldVon = m.St.FeldVon, FeldBis = m.St.FeldBis, HoeheVon = m.HVon, HoeheBis = m.HBis, Art = art, LaengeM = m.St.LaengeM, Wert = m.St.Wert, Boden = boden, Schnee = haupt, Gangart = wie.Gangart, PlatzInReihe = platz, LastAnteil = last[i], Gesichert = gesichert, MitHaken = wie.MitHaken })) + fehl / n * 3;
         }
-        return new Stellenblick(wie, abseilen, stunden, fehl, schlimm, sturz, draussen, energie, summe ?? new double?[n]) { Droht = droht };
+        return new Stellenblick(wie, abseilen, stunden, fehl, schlimm, sturz, draussen, energie, summe ?? (n < OhneSumme.Length ? OhneSumme[n] : new double?[n])) { Droht = droht };
     }
-    private readonly Stueck[] _stueck = new Stueck[8];
+    private static readonly double?[][] OhneSumme = Enumerable.Range(0, 9).Select(n => new double?[n]).ToArray();        // wird nur gelesen
+    private bool _nurZeit;
 
     /// <summary>Boden und Schnee, wie sie auf dem längsten Teil des Wegs sind.</summary>
     private (Schneestufe, Untergrund) Boden(Form m, Feldlage[] l)

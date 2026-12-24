@@ -35,7 +35,7 @@ public sealed partial class Spielkern
     internal (Weg Auf, Weg Ab) Wege(Route r)
     {
         if (!ReferenceEquals(_wegeWelt, Welt)) { _wege.Clear(); _wegeWelt = Welt; }
-        return _wege.TryGetValue(r.Id, out var w) ? w : _wege[r.Id] = (Weg.Auf(Gelaende!, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht), Abstieg(r));
+        if (_wege.Count > 40) _wege.Clear(); return _wege.TryGetValue(r.Id, out var w) ? w : _wege[r.Id] = (Weg.Auf(Gelaende!, r, Unterwegs.Regeln, false, Welt!.Jahr.Steht), Abstieg(r));
     }
 
     /// <summary>
@@ -50,5 +50,5 @@ public sealed partial class Spielkern
         t.Beginne(g); return t;
     }
     /// <summary>Die Tour ist vorbei, ihre Leute sind hier nicht mehr zu Gast.</summary>
-    internal void BeendeFern(IReadOnlyList<Kletterer> leute) { foreach (var k in leute) { Kartei.Zurueck(k.Nummer); _koerper.Remove(k.Nummer); Welt?.Vergiss(k.Nummer); } Fernblick?.Vergiss(); }
+    internal void BeendeFern(IReadOnlyList<Kletterer> leute) { foreach (var k in leute) { Kartei.Zurueck(k.Nummer); _koerper.Remove(k.Nummer); Welt?.Vergiss(k.Nummer); } Fernblick?.Vergiss(); Fernblick?.Raeume(); }
 }
