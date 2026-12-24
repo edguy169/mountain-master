@@ -1,0 +1,1133 @@
+{
+ "ziel": "OBJ_ALPS_LECHTAL_ALPS_PARSEIERSPITZE",
+ "name": "Parseierspitze",
+ "hoehe": 3036,
+ "lat": 47.17427,
+ "lon": 10.47823,
+ "gestein": [
+  {
+   "was": "Gipfel",
+   "gestein": "Aptychenkalk",
+   "fest": "brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+  },
+  {
+   "was": "Unter dem Gipfel",
+   "gestein": "Mergel und Radiolarit",
+   "fest": "brüchig",
+   "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Parseierspitze",
+   "lat": 47.17427,
+   "lon": 10.47823,
+   "z": 3036,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Augsburger Hütte",
+   "lat": 47.1562,
+   "lon": 10.472,
+   "z": 2289,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+  },
+  {
+   "art": "huette",
+   "name": "Memminger Hütte",
+   "lat": 47.191,
+   "lon": 10.4721,
+   "z": 2242,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+  },
+  {
+   "art": "scharte",
+   "name": "Patrolscharte",
+   "lat": 47.174,
+   "lon": 10.483,
+   "z": 2846,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_LEICHTESTER_WEG",
+   "name": "Normalweg von der Augsburger Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Josef Anton Specht, Peter Siess",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "I, stellenweise II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Augsburger Hütte",
+     "lat": 47.1562,
+     "lon": 10.472,
+     "z": 2289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gasillschlucht",
+     "lat": 47.166,
+     "lon": 10.476,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar mit dem Grinner Ferner",
+     "lat": 47.171,
+     "lon": 10.4783,
+     "z": 2804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand",
+     "lat": 47.1725,
+     "lon": 10.4783,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch die Gasillschlucht",
+     "von_z": 2289,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Kar und Firnreste",
+     "von_z": 2600,
+     "bis_z": 2804,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Schutt zum Einstieg",
+     "von_z": 2804,
+     "bis_z": 2860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "rutsch",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Südwand, I bis II mit roten Punkten",
+     "von_z": 2860,
+     "bis_z": 3036,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Parseierspitze",
+    "https://summitpost.org/parseier-spitze/150333",
+    "https://austria-forum.org/af/AustriaWiki/Parseierspitze"
+   ],
+   "offen": "Gleich der Südostflanke.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau",
+   "gleich_wie": "ROUTE_PARSEIERSPITZE_SOUTHEAST_FLANK_VIA_GRINNER_FERNER"
+  },
+  {
+   "id": "ROUTE_PARSEIERSPITZE_SOUTHEAST_FLANK_VIA_GRINNER_FERNER",
+   "name": "Südostflanke über den Grinner Ferner",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Josef Anton Specht, Peter Siess",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "I, stellenweise II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Augsburger Hütte",
+     "lat": 47.1562,
+     "lon": 10.472,
+     "z": 2289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gasillschlucht",
+     "lat": 47.166,
+     "lon": 10.476,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar mit dem Grinner Ferner",
+     "lat": 47.171,
+     "lon": 10.4783,
+     "z": 2804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand",
+     "lat": 47.1725,
+     "lon": 10.4783,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch die Gasillschlucht",
+     "von_z": 2289,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Kar und Firnreste",
+     "von_z": 2600,
+     "bis_z": 2804,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Schutt zum Einstieg",
+     "von_z": 2804,
+     "bis_z": 2860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "rutsch",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Südwand, I bis II mit roten Punkten",
+     "von_z": 2860,
+     "bis_z": 3036,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Parseierspitze",
+    "https://summitpost.org/parseier-spitze/150333",
+    "https://austria-forum.org/af/AustriaWiki/Parseierspitze"
+   ],
+   "offen": "Erstbesteigung 23. August 1869. Einheimische waren vermutlich früher oben. Punkte geschätzt.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_ABSTIEG",
+   "name": "Abstieg über Südwand und Gasillschlucht",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "erstbegeher": "Josef Anton Specht, Peter Siess",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "I, stellenweise II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Augsburger Hütte",
+     "lat": 47.1562,
+     "lon": 10.472,
+     "z": 2289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg Gasillschlucht",
+     "lat": 47.166,
+     "lon": 10.476,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kar mit dem Grinner Ferner",
+     "lat": 47.171,
+     "lon": 10.4783,
+     "z": 2804,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand",
+     "lat": 47.1725,
+     "lon": 10.4783,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steig durch die Gasillschlucht",
+     "von_z": 2289,
+     "bis_z": 2600,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Kar und Firnreste",
+     "von_z": 2600,
+     "bis_z": 2804,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Schutt zum Einstieg",
+     "von_z": 2804,
+     "bis_z": 2860,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "rutsch",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Südwand, I bis II mit roten Punkten",
+     "von_z": 2860,
+     "bis_z": 3036,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Parseierspitze",
+    "https://summitpost.org/parseier-spitze/150333",
+    "https://austria-forum.org/af/AustriaWiki/Parseierspitze"
+   ],
+   "offen": "Gleich dem Normalweg.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau",
+   "gleich_wie": "ROUTE_PARSEIERSPITZE_SOUTHEAST_FLANK_VIA_GRINNER_FERNER"
+  },
+  {
+   "id": "ROUTE_PARSEIERSPITZE_EAST_RIDGE",
+   "name": "Ostgrat von der Patrolscharte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1875,
+   "erstbegeher": "laut SummitPost Hofmann und Klotz",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "oberer II und III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Augsburger Hütte",
+     "lat": 47.1562,
+     "lon": 10.472,
+     "z": 2289,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gatschkopf",
+     "lat": 47.173,
+     "lon": 10.4885,
+     "z": 2907,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat oberhalb der Patrolscharte",
+     "lat": 47.1742,
+     "lon": 10.4815,
+     "z": 2930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Gatschkopf",
+     "von_z": 2289,
+     "bis_z": 2907,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Abstieg zur Patrolscharte und unterer Grat, ausgesetzt",
+     "von_z": 2907,
+     "bis_z": 2930,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2930,
+     "bis_z": 3036,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Parseierspitze",
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "SummitPost nennt Gletscher und Ostgrat für 1875. Die Höhe fällt zwischen Gatschkopf und Scharte kurz ab, die Scharte ist deshalb nur als Lage eingetragen.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_PARSEIERSPITZE_LECHTAL_SIDE_HISTORIC_ROUTE",
+   "name": "Von der Lechtaler Seite (historischer Weg)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1875,
+   "erstbegeher": "Anselm Klotz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Memminger Hütte",
+     "lat": 47.191,
+     "lon": 10.4721,
+     "z": 2242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patroltal unter der Scharte",
+     "lat": 47.1805,
+     "lon": 10.475,
+     "z": 2527,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Patrolscharte",
+     "lat": 47.174,
+     "lon": 10.483,
+     "z": 2846,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Südwand",
+     "lat": 47.1725,
+     "lon": 10.4783,
+     "z": 2860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Spiehlerweg",
+     "von_z": 2242,
+     "bis_z": 2527,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Steiles Firnfeld zur Patrolscharte",
+     "von_z": 2527,
+     "bis_z": 2846,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "rutsch",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    },
+    {
+     "name": "Querung ins Kar",
+     "von_z": 2846,
+     "bis_z": 2860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    },
+    {
+     "name": "Südwand, I bis II mit roten Punkten",
+     "von_z": 2860,
+     "bis_z": 3036,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://de.wikipedia.org/wiki/Parseierspitze"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://de.wikipedia.org/wiki/Parseierspitze",
+    "https://austria-forum.org/af/AustriaWiki/Parseierspitze",
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "Der genaue Weg von 1875 ist nicht beschrieben. Eingetragen ist der heutige Weg von Norden.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "genau"
+  },
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_WESTWAND",
+   "name": "Westwand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1895,
+   "erstbegeher": "Dinkelmann, Staggl, Waldner",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "III",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand",
+     "lat": 47.1743,
+     "lon": 10.4735,
+     "z": 2651,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Westwand",
+     "lat": 47.1743,
+     "lon": 10.476,
+     "z": 2831,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2651,
+     "bis_z": 2831,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2831,
+     "bis_z": 3036,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "Jahr und Namen laut SummitPost. Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_SUEDGRAT",
+   "name": "Südgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III bis IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Südgrat",
+     "lat": 47.1715,
+     "lon": 10.479,
+     "z": 2787,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Südgrat",
+     "lat": 47.173,
+     "lon": 10.4787,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2787,
+     "bis_z": 2900,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2900,
+     "bis_z": 3036,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "Nur Name und Grad auf SummitPost genannt, Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_NORDGRAT",
+   "name": "Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordgrat",
+     "lat": 47.177,
+     "lon": 10.4783,
+     "z": 2766,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Nordgrat",
+     "lat": 47.1757,
+     "lon": 10.4783,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2766,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2850,
+     "bis_z": 3036,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "Nur Name und Grad auf SummitPost genannt, Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_WEISSER_TURM",
+   "name": "Weißer Turm und Gipfelturm über den Nordgrat",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Weißer Turm und Gipfelturm über den Nordgrat",
+     "lat": 47.1768,
+     "lon": 10.4781,
+     "z": 2770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Weißer Turm und Gipfelturm über den Nordgrat",
+     "lat": 47.1754,
+     "lon": 10.4782,
+     "z": 2880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2770,
+     "bis_z": 2880,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2880,
+     "bis_z": 3036,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "Nur Name und Grad auf SummitPost genannt, Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_PARSEIERSPITZE_NORDOSTWAND",
+   "name": "Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "IV",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordostwand",
+     "lat": 47.177,
+     "lon": 10.485,
+     "z": 2556,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Nordostwand",
+     "lat": 47.1755,
+     "lon": 10.4813,
+     "z": 2830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Parseierspitze",
+     "lat": 47.17427,
+     "lon": 10.47823,
+     "z": 3036,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2556,
+     "bis_z": 2830,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2830,
+     "bis_z": 3036,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 1,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/parseier-spitze/150333"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitpost.org/parseier-spitze/150333"
+   ],
+   "offen": "Nur Name und Grad auf SummitPost genannt, Verlauf und Punkte geschätzt.",
+   "gesucht": [
+    "Parseierspitze Nordwand Erstbegehung Ostgrat Südostflanke Grinner Ferner Erstbesteigung 1869 Specht Kletterrouten",
+    "Parseierspitze Nordwand Nordostwand Eiswand Erstbegehung Skitour Befahrung Kletterer",
+    "Parseierspitze Ostgrat Patrolscharte 1875 Anselm Klotz erste Begehung Lechtaler Seite Westwand 1895"
+   ],
+   "vor_1963": null
+  }
+ ],
+ "bemerkung_orte": "Baujahre der Hütten nicht gefunden."
+}

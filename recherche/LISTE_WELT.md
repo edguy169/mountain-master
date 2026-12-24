@@ -83,7 +83,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Trettachspitze (2595 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Trettachspitze.json`
 - [x] Hochvogel (2592 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Hochvogel.json`
 - [x] Höfats (2259 m), 0, `recherche/massiv_20/NEU_Allgäuer Alpen_Höfats.json`
-- [ ] Parseierspitze (3036 m), 3, `recherche/massiv_42/OBJ_ALPS_LECHTAL_ALPS_PARSEIERSPITZE.json`
+- [x] Parseierspitze (3036 m), 3, `recherche/massiv_42/OBJ_ALPS_LECHTAL_ALPS_PARSEIERSPITZE.json`
 
 ### Stück 19.1 Hohe Tauern, Hochalmspitze (1 Ziele, 2 Einträge)
 
