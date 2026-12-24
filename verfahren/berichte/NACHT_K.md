@@ -18,6 +18,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 184.1 | Fontainebleau | 370 | 12 | Beide Prüfungen ja. Blöcke nachgebaut, sie fehlen in den Höhen. Zuordnung der Blöcke und Kletterseite geschätzt, Oberkanten zackig. |
 | 177.1 | Arapiles und Grampians, Taipan Wall | 143 | 12 | Beide Prüfungen ja. Wand nachgebaut, keine feinen Höhen frei erreichbar. Das Gelände liegt rund 100 m höher als in der Recherche angegeben. |
 | 178.1 | Böhmisches Paradies | 642 | 9 | Beide Prüfungen ja. Recherche lag 1,3 bis 2 km daneben, Türme nach der Landkarte gesetzt (Kapelník 50,55216 / 15,17824). Routenlinien geschätzt. |
+| 175.1 | Adersbach und Teplitz | 748 | 12 | Beide Prüfungen ja. Recherche bis 900 m daneben. Orel, Martinská koruna, Goliáš und Kat fehlen in der Landkarte, Lage geschätzt. |
 
 ## Hängt
 

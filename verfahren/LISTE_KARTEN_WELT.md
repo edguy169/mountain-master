@@ -281,7 +281,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 191.1 Peak District | 3 | Felsen | Copernicus 30 m |
 | [ ] | 192.1 Peilstein | 1 | Felsen | Copernicus 30 m |
 | [ ] | 193.1 Pfälzer Felsenland | 3 | Felsen | Copernicus 30 m |
-| [ ] | 175.1 Adersbach und Teplitz | 1 | Felsen | Copernicus 30 m |
+| [x] | 175.1 Adersbach und Teplitz | 1 | Felsen | Copernicus 30 m |
 | [x] | 178.1 Böhmisches Paradies | 1 | Felsen | Copernicus 30 m |
 | [ ] | 168.1 Meteora | 1 | Felsen | Copernicus 30 m |
 | [ ] | 180.1 Cornwall | 2 | Felsen | Copernicus 30 m |
