@@ -39,7 +39,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Couloir Sud (Couloir Armand Charlet) vom Gletscher de Talèfre (`MM_NEU_AIGUILLE_DU_JARDIN_COULOIR_ARMAND_CHARLET`)
 - [x] Combin de Valsorey, `recherche/massiv_07/NEU_Walliser Alpen_Combin de Valsorey.json`
   - Meitin-Grat (Westgrat) von der Cabane de Valsorey (`MM_NEU_COMBIN_DE_VALSOREY_MEITIN_GRAT`)
-- [ ] Combin de la Tsessette, `recherche/massiv_07/NEU_Walliser Alpen_Combin de la Tsessette.json`
+- [x] Combin de la Tsessette, `recherche/massiv_07/NEU_Walliser Alpen_Combin de la Tsessette.json`
   - Überschreitung Valsorey, Grafeneire, Tsessette von der Cabane de Valsorey (`MM_NEU_COMBIN_DE_LA_TSESSETTE_UEBERSCHREITUNG_VON_DER_VALSOREY_HUETTE`)
 
 ## E (48 Routen)

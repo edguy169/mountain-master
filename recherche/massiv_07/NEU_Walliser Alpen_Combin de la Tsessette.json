@@ -67,10 +67,10 @@
    "art": "ROUTE",
    "wichtig": "A",
    "jahr": null,
-   "vor_1963": null,
+   "vor_1963": true,
    "erstbegeher": "nicht gelesen, die Erstbesteigung des Gipfels war am 21. Juli 1894 durch E.F.M. Benecke und H.A. Cohen (Wikipedia)",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "D- nach SAC (West-Ost-Überschreitung der Combin-Gipfel von der Valsorey-Hütte nach Mauvoisin, Normalroute), AD+ nach Gulliver für die ganze Tour, III+ am Meitin-Grat",
    "grad_uiaa": "Fels IV, Eis 50 Grad, geschätzt",
    "wert_fels": 4,
@@ -383,14 +383,17 @@
     "https://www.summitpost.org/grand-combin/150670",
     "https://en.wikipedia.org/wiki/Combin_de_la_Tsessette",
     "https://en.wikipedia.org/wiki/Grand_Combin",
-    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/GrandCombin-Hochtour.719.pdf"
+    "https://www.eui.eu/Documents/DepartmentsCentres/SPS/Profiles/Checkel/GrandCombin-Hochtour.719.pdf",
+    "https://www.sac-cas.ch/de/die-alpen/der-grand-combin-6231/"
    ],
    "gesucht": [
     "Combin de Valsorey 4184 normal route Grand Combin traverse Combin de Tsessette",
     "Combin de la Tsessette first ascent route Arête de Boussine Mauvoisin Cabane de Panossière",
-    "Combin de Valsorey première ascension Meitin arête histoire Grand Combin 1859 Deville Corridor"
+    "Combin de Valsorey première ascension Meitin arête histoire Grand Combin 1859 Deville Corridor",
+    "Grand Combin first traverse Valsorey Grafeneire Tsessette from Cabane de Valsorey first complete traverse three summits year",
+    "Grand Combin erste Überschreitung aller drei Gipfel Valsorey Grafeneire Tsessette Jahr traversée des trois Combins première"
    ],
-   "offen": "Die Quellen beschreiben die Tsessette nur als Teil der West-Ost-Überschreitung von der Valsorey-Hütte, die Zeit vom Gipfel der Valsorey zur Tsessette ist rund 1 Stunde 30 (Gulliver), vom Grafeneire sind es 30 Minuten. Die Linie bis zur Valsorey ist die des Meitin-Grats (siehe dort, Höhen und Wegpunkte geschätzt, belegt sind Hütte, Col du Meitin und die Höhen von 3670, 4000 und 4100 m). Für den Teil danach nennt Bergwelten nur die Höhen 4128 m (Sattel), 4314 m (Grafeneire) und rund 4150 m (Fuß der Mur de la Côte), die Höhe des Sattels vor der Tsessette (4070 m) ist aus den 80 Höhenmetern des Abstiegs geschätzt. Die Neigung der Mur de la Côte ist nirgends genannt, 50 Grad ist geschätzt (nur: steil, bei Eis schwierig, Abseilen an Eisschrauben möglich). Der Aufstieg geht von der Valsorey runter zum Sattel und von der Croissant-Seite zur Mur de la Côte, deshalb läuft die Höhe nicht nur aufwärts. Lage der Wegpunkte und Höhengitter: am Gipfel liest es 4127 m statt 4132 m, bei den anderen Gipfeln rund 40 m zu tief. Die Tsessette hat bei Wikipedia 4132 m, früher 4135 m, bei SummitPost 4141 m, bei Gulliver 4140 m."
+   "offen": "Die Quellen beschreiben die Tsessette nur als Teil der West-Ost-Überschreitung von der Valsorey-Hütte, die Zeit vom Gipfel der Valsorey zur Tsessette ist rund 1 Stunde 30 (Gulliver), vom Grafeneire sind es 30 Minuten. Die Linie bis zur Valsorey ist die des Meitin-Grats (siehe dort, Höhen und Wegpunkte geschätzt, belegt sind Hütte, Col du Meitin und die Höhen von 3670, 4000 und 4100 m). Für den Teil danach nennt Bergwelten nur die Höhen 4128 m (Sattel), 4314 m (Grafeneire) und rund 4150 m (Fuß der Mur de la Côte), die Höhe des Sattels vor der Tsessette (4070 m) ist aus den 80 Höhenmetern des Abstiegs geschätzt. Die Neigung der Mur de la Côte ist nirgends genannt, 50 Grad ist geschätzt (nur: steil, bei Eis schwierig, Abseilen an Eisschrauben möglich). Der Aufstieg geht von der Valsorey runter zum Sattel und von der Croissant-Seite zur Mur de la Côte, deshalb läuft die Höhe nicht nur aufwärts. Lage der Wegpunkte und Höhengitter: am Gipfel liest es 4127 m statt 4132 m, bei den anderen Gipfeln rund 40 m zu tief. Die Tsessette hat bei Wikipedia 4132 m, früher 4135 m, bei SummitPost 4141 m, bei Gulliver 4140 m. Nachtrag 1963. vor_1963 true als Einschätzung: Alle Teile waren früh begangen (Grafeneire 1859, Meitin-Grat 1884, Tsessette 1894). Wann die drei Gipfel zuerst in einem Zug überschritten wurden, ist nicht gefunden."
   },
   {
    "id": "MM_NEU_COMBIN_DE_LA_TSESSETTE_LEICHTESTER_WEG",
