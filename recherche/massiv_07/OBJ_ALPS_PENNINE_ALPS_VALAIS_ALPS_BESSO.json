@@ -46,8 +46,8 @@
    "wichtig": "A",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "F (Wikipedia, leichteste Route)",
    "grad_uiaa": "III",
    "wert_fels": 3,
@@ -141,16 +141,20 @@
     "https://www.summitpost.org/mountain/rock/152121/besso.html",
     "https://www.summitpost.org/route/160660/south-west-ridge.html",
     "https://summitpost.org/besso/climbers-log/152121",
-    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1"
+    "https://www.alpenverein.de/artikel/alpinwandern-zinal_9d6f9a78-8522-43de-a6af-c5919e6a8ed1",
+    "https://whympr.com/fr/summit/13939-besso-valais-w-alpes-pennines-w-suisse"
    ],
-   "offen": "Südflanke und Südostgrat (Voie des Dames, Damenweg) von der Cabane du Mountet. Wikipedia: leichteste Route Südflanke und Südostgrat, F; die Hütte Mountet (2886 m) für den Normalweg, bekannt als Ladies Route. SummitPost: die beiden Normalrouten folgen dem Südostgrat, die eine direkt, die andere tiefer und weniger ausgesetzt; viel loses Gestein weiter unten und in den Zustiegsrinnen, sonst ausgezeichneter Fels. Das Logbuch nennt den Abstieg des Südwestgrats über Südostgrat und Südflanke als „Chemin des Dames“, mit etwas Abklettern und einigen Abseilstellen. Der Alpenverein-Artikel nennt als Normalweg dagegen die Nordflanke ohne Gletscher (T6-, Kraxelgelände, Stellen bis II, über P. 2862, 8 bis 9 h hin und zurück nach Zinal). Dieser Widerspruch ist offen, hier ist die Linie der Wikipedia-Beschreibung. Erstbesteigung des Berges vermutlich um 1862 durch die Führer J. B. Épinay und J. Vianin (Wikipedia, SummitPost, mit Hinweisen auf frühere Besteigungen), keiner Linie zugeordnet, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1906 mit anderem Namen). Der Col bei 3188 m stammt vom Zustieg des SummitPost-Südwestgrats, Südflanke und Zwischenhöhe 3450 m sind geschätzt. Mountet 2886 m, Lage 46.06 / 7.65351 (refuges.info). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Südflanke und Südostgrat (Voie des Dames, Damenweg) von der Cabane du Mountet. Wikipedia: leichteste Route Südflanke und Südostgrat, F; die Hütte Mountet (2886 m) für den Normalweg, bekannt als Ladies Route. SummitPost: die beiden Normalrouten folgen dem Südostgrat, die eine direkt, die andere tiefer und weniger ausgesetzt; viel loses Gestein weiter unten und in den Zustiegsrinnen, sonst ausgezeichneter Fels. Das Logbuch nennt den Abstieg des Südwestgrats über Südostgrat und Südflanke als „Chemin des Dames“, mit etwas Abklettern und einigen Abseilstellen. Der Alpenverein-Artikel nennt als Normalweg dagegen die Nordflanke ohne Gletscher (T6-, Kraxelgelände, Stellen bis II, über P. 2862, 8 bis 9 h hin und zurück nach Zinal). Dieser Widerspruch ist offen, hier ist die Linie der Wikipedia-Beschreibung. Erstbesteigung des Berges vermutlich um 1862 durch die Führer J. B. Épinay und J. Vianin (Wikipedia, SummitPost, mit Hinweisen auf frühere Besteigungen), keiner Linie zugeordnet, deshalb Jahr und Begeher offen (die Platzhalterliste nennt 1906 mit anderem Namen). Der Col bei 3188 m stammt vom Zustieg des SummitPost-Südwestgrats, Südflanke und Zwischenhöhe 3450 m sind geschätzt. Mountet 2886 m, Lage 46.06 / 7.65351 (refuges.info). Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true, weil der Berg seit spätestens 1862 bestiegen ist (whympr nennt 1858) und dies der leichteste Weg ist. Welche Linie die ersten Besteiger nahmen, ist nicht gelesen, deshalb kein Jahr.",
    "gesucht": [
     "Besso 3668 Zinal Normalweg Südwestgrat Cabane de Zinal Erstbesteigung 1862 Route",
     "Besso Nordwestcouloir Nordwestpfeiler Nordnordwestgrat Voie des Dames Besso Mountet camptocamp",
     "Abruf https://en.wikipedia.org/wiki/Besso_(mountain)",
-    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html"
+    "Abruf https://www.summitpost.org/mountain/rock/152121/besso.html",
+    "Besso Voie des Dames première ascension arête sud-est 1862 Besso historique première féminine cabane Mountet",
+    "Besso Zinal première ascension 1862 Epiney Vianin itinéraire versant sud arête sud-est histoire",
+    "Besso Val d'Anniviers Damenweg Erstbesteigung Südflanke Führer Kurz Walliser Alpen Geschichte Besso 1862 Route"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "ROUTE_BESSO_SOUTHWEST_RIDGE_BLANC_DE_MOMING_TRAVERSE",
