@@ -4,6 +4,14 @@ import sys, os, json, time
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'verfahren', 'spiel'))
 import akklimatisieren_probe as A
 from zufall import Zufall
+class P(A.P):
+    """Wie die Vorlage, nur zählt das Glück der Tour auch beim Anpassen (Entscheidung vom 24.12.2026, S3.8). Die Vorlage selbst bleibt unverändert."""
+    def tag(s, schlaf, hoch=None):
+        alt = A.LUECKE; d = 1 - (1 - A.zw(alt, s.h)) ** (1 / 7)
+        A.LUECKE = {s.h: 1 - (1 - d * (2 - s.g)) ** 7}              # so holt die Vorlage je Tag genau d mal (2 - Glück) auf
+        try: super().tag(schlaf, hoch)
+        finally: A.LUECKE = alt
+A.P = P
 def z(x): return '%.6f' % x
 
 def lauf():

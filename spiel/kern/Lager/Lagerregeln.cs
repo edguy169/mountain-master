@@ -25,7 +25,7 @@ public sealed class Lagerregeln
     public double MaterialKg { get; }
     private readonly double _zeltFlach, _zeltSchnee, _zeltSteil, _hochSturm, _hochAb, _allein, _wieder, _flachlegen, _hoehleAbCm, _mauer, _matte, _matteAb, _ledge, _ledgeAb, _bohr;
     private readonly int _bohrZahl, _rissBis;
-    private readonly Tabelle _hoehle;
+    private readonly Tabelle _hoehle, _hoehleKlappt;
     internal readonly double SchutzMeter, SchutzHoehe;
     internal readonly double[] SchneeMal, Sturm, Orkan, Weht;
     internal readonly double AndererTag, SchneeStufe, BewohntMal, FlachMal, BesserMal, UeberlebenWeniger, SetztSich, Tauen, Regen, AbgedecktMal, FlascheJahr, SeilMal, BruchTage, FirnTage;
@@ -45,7 +45,7 @@ public sealed class Lagerregeln
         SchlafplatzKg = Z(d, "schlafplatz_kg"); RationKg = Z(d, "ration_kg"); MaterialKg = Z(d, "material_kg");
         var b = d.GetProperty("bauen"); var z = b.GetProperty("zelt_stunden");
         _zeltFlach = Z(z, "flach"); _zeltSchnee = Z(z, "schnee"); _zeltSteil = Z(z, "eis_oder_fels"); _hochSturm = Z(b, "hoch_oder_sturm_mal"); _hochAb = Z(b, "hoch_ab_m"); _allein = Z(b, "allein_mal"); _wieder = Z(b, "wieder_aufstellen_mal"); _flachlegen = Z(b, "flachlegen_stunden_je_zelt");
-        _hoehle = new Tabelle(b.GetProperty("schneehoehle_stunden")); _hoehleAbCm = Z(b, "schneehoehle_ab_cm"); _mauer = Z(b, "windmauer_stunden");
+        _hoehle = new Tabelle(b.GetProperty("schneehoehle_stunden")); _hoehleKlappt = new Tabelle(b.GetProperty("schneehoehle_klappt")); _hoehleAbCm = Z(b, "schneehoehle_ab_cm"); _mauer = Z(b, "windmauer_stunden");
         _matte = Z(b.GetProperty("haengematte"), "stunden"); _matteAb = Z(b.GetProperty("haengematte"), "ab_grad"); _ledge = Z(b.GetProperty("portaledge"), "stunden"); _ledgeAb = Z(b.GetProperty("portaledge"), "ab_grad"); _wandWeniger = Z(b, "schlafplatz_angeschlagen_weniger");
         _bohrZahl = b.GetProperty("bohrhaken").GetProperty("zahl").GetInt32(); _bohr = Z(b.GetProperty("bohrhaken"), "stunden"); _rissBis = b.GetProperty("haken_halten_bis_riss").GetInt32();
         var h = d.GetProperty("huette"); _huette = h.GetProperty("plaetze").GetInt32(); _schachtel = h.GetProperty("biwakschachtel").GetInt32(); _winterraum = h.GetProperty("winterraum").GetInt32();
@@ -100,10 +100,24 @@ public sealed class Lagerregeln
         return leute < 2 && (p.Was is Unterkunft.Zelt or Unterkunft.Portaledge or Unterkunft.PortaledgeSturm) ? t * _allein : t;
     }
 
+    /// <summary>Chance, dass die Schneehöhle etwas wird, zum Fragen vor dem Graben. Mit Überleben 2 sind es 60 %, mit 5 sind es 85 %, ab 8 klappt es immer.</summary>
+    public double SchneehoehleKlappt(double ueberleben) => _hoehleKlappt[ueberleben];
+
+    /// <summary>
+    /// Baut auf und sagt, wie lange es gedauert hat und ob es steht. Nur eine Schneehöhle kann misslingen, die Zeit ist dann trotzdem weg. Gewürfelt wird nur, wenn sie misslingen kann.
+    /// Den Körpern gibt die Stunden danach <see cref="Koerperregeln.Arbeite"/>.
+    /// </summary>
+    /// <param name="ueberleben">Von dem, der es am besten kann.</param>
+    public (double Stunden, bool Steht) Baue(Bauplatz p, int leute, double hoehe, bool sturm, double ueberleben, Zufall r, bool schonGestanden = false)
+    {
+        double chance = p.Was == Unterkunft.Schneehoehle ? SchneehoehleKlappt(ueberleben) : 1;
+        return (Baustunden(p, leute, hoehe, sturm, ueberleben, schonGestanden), chance >= 1 || r.Random() < chance);
+    }
+
     /// <summary>
     /// Wo man dann liegt und ob man dabei völlig durchnässt wird. In der Hängematte und im Portaledge ohne Sturmzelt passiert das bei Regen und Sturm.
     /// </summary>
-    /// <param name="kunstfaser">Einem Schlafsack aus Kunstfaser macht Nässe nichts aus.</param>
+    /// <param name="kunstfaser">Einem Schlafsack aus Kunstfaser macht Nässe nichts aus. Nass wird man darin trotzdem und ist es am Morgen noch.</param>
     /// <param name="zustand">Zustand von Zelt, Biwaksack oder Schlafplatz in der Wand.</param>
     public (Rastplatz Platz, bool Nass) Nacht(Unterkunft was, bool biwaksack, Schlafsack schlafsack, bool sturm, bool regen, Geraetezustand zustand = Geraetezustand.Gut, bool huetteVoll = false, bool kunstfaser = false)
     {
@@ -122,7 +136,7 @@ public sealed class Lagerregeln
             Unterkunft.Huette => huetteVoll ? Platzart.Basislager : Platzart.Huette,                          // Auf dem Boden erholt man sich wie im Zelt, warm ist es trotzdem
             _ => Platzart.OhneSchutz,
         };
-        return (new Rastplatz(art, sack, schlafsack, weniger), (sturm || regen) && !kunstfaser && (was is Unterkunft.Haengematte or Unterkunft.Portaledge));
+        return (new Rastplatz(art, sack, schlafsack, weniger, kunstfaser && schlafsack != Schlafsack.Keiner), (sturm || regen) && (was is Unterkunft.Haengematte or Unterkunft.Portaledge));
     }
 
     /// <summary>Plätze einer Hütte (P169). Ohne bekannte Zahl 40, eine Biwakschachtel 10, im Winter ist nur ein Raum mit 10 offen.</summary>

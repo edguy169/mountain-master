@@ -46,42 +46,55 @@ public sealed partial class Koerperregeln
     }
 
     /// <summary>Frostpunkte der Füße je Stunde, hier und jetzt. Null heißt, sie bleiben warm. Hände sammeln halb so viele, eine ohne Handschuh viermal so viele.</summary>
-    public double FrostJeStunde(Koerper k, Kaelteort ort, in Umgebung u, bool flasche, bool haende = false)
+    public double FrostJeStunde(Koerper k, Kaelteort ort, in Umgebung u, bool flasche, bool haende = false, bool trockenerSack = false)
     {
         int z = Zeile(u.Gefuehlt);
         double p = ort switch { Kaelteort.Unterwegs => _frostBewegung[z], Kaelteort.ImFreien => _frostFrei[z], Kaelteort.Biwaksack => _frostFrei[Math.Max(0, z - 1)], Kaelteort.Zelt => _frostZelt[z], _ => 0 };
         if (p == 0) return 0;
         if (u.Hoehe > _frostHochAb && !flasche) p *= _frostHoch;
         if (k.Energie < _erschoepftUnter) p *= _frostErschoepft;
-        if (u.Nass) p *= _frostNass;
+        if ((u.Nass || k.Durchnaesst) && !trockenerSack) p *= _frostNass;
         p *= k.Merkmale.Frost * k.FrostGlueck;
         if (haende) return p * _haende * (k.HandschuhWeg ? _handschuh : 1);
         return u.Tag.Year >= _kunststoffAb ? p * _kunststoff : p;
     }
 
     /// <summary>Wie schnell der ganze Körper auskühlt, je Stunde. Unter null wird er wärmer.</summary>
-    public double AuskuehlenJeStunde(Koerper k, Kaelteort ort, in Umgebung u)
+    public double AuskuehlenJeStunde(Koerper k, Kaelteort ort, in Umgebung u, bool trockenerSack = false)
     {
         double v = _kuehlt[(int)ort][Zeile(u.Gefuehlt)];
         if (v <= 0) return v;
         if (k.Energie < _erschoepftUnter) v *= _kuehltErschoepft;
-        if (u.Nass) v *= _kuehltNass;
+        if ((u.Nass || k.Durchnaesst) && !trockenerSack) v *= _kuehltNass;
         return v * k.Merkmale.Auskuehlen;
     }
 
-    private void Friere(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, List<Koerpermeldung>? m)
+    /// <summary>Kälte und Nässe über diese Stunden. Wird er mittendrin nass oder trocken, zählt jeder Teil für sich.</summary>
+    /// <param name="platz">Wo er rastet oder schläft, null unterwegs.</param>
+    private void Friere(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, List<Koerpermeldung>? m, Rastplatz? platz = null)
+    {
+        if (stunden <= 0 || k.Tot) return;
+        bool sack = platz?.Kunstfaser ?? false;
+        if (WirdNass(k, stunden, platz, u, m) is not { } bis) { FriereGleich(k, stunden, ort, u, flasche, sack, m); return; }
+        FriereGleich(k, bis, ort, u, flasche, sack, m);
+        k.Durchnaesst = !k.Durchnaesst;
+        if (k.Durchnaesst && !k.Tot) m?.Add(new(k.Wer.Nummer, Koerperereignis.Durchnaesst));
+        FriereGleich(k, stunden - bis, ort, u, flasche, sack, m);
+    }
+
+    private void FriereGleich(Koerper k, double stunden, Kaelteort ort, in Umgebung u, bool flasche, bool sack, List<Koerpermeldung>? m)
     {
         if (stunden <= 0 || k.Tot) return;
         // Warm werden die Füße im Zelt, in der Hütte und wo es nicht kälter als minus 10 Grad ist
         bool warm = ort is Kaelteort.Zelt or Kaelteort.Warm || Zeile(u.Gefuehlt) == 0;
-        double fuss = FrostJeStunde(k, ort, u, flasche), hand = FrostJeStunde(k, ort, u, flasche, true);
+        double fuss = FrostJeStunde(k, ort, u, flasche, false, sack), hand = FrostJeStunde(k, ort, u, flasche, true, sack);
         double vorFuss = k.FrostFuesse, vorHand = k.FrostHaende;
         k.FrostFuesse = Math.Max(0, vorFuss + stunden * (fuss > 0 ? fuss : warm ? -_warmJeStunde : 0));
         k.FrostHaende = Math.Max(0, vorHand + stunden * (hand > 0 ? hand : warm ? -_warmJeStunde : 0));
         Erfriert(k, Zustandsart.ErfroreneZehen, vorFuss, k.FrostFuesse, m);
         Erfriert(k, Zustandsart.ErfroreneFinger, vorHand, k.FrostHaende, m);
 
-        double vor = k.Unterkuehlung, je = AuskuehlenJeStunde(k, ort, u), neu = vor + je * stunden;
+        double vor = k.Unterkuehlung, je = AuskuehlenJeStunde(k, ort, u, sack), neu = vor + je * stunden;
         if (je > 0 && neu >= 100) k.StundenBei100 += stunden - (100 - vor) / je;
         else if (je == 0 && vor >= 100) k.StundenBei100 += stunden;
         k.Unterkuehlung = Math.Clamp(neu, 0, 100);

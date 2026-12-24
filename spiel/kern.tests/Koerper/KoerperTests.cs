@@ -154,6 +154,24 @@ public static class KoerperTests
             for (int i = 1; i < ist.Count; i++) Ist.Wahr(ist[i] <= ist[i - 1], "wer die Höhe besser verträgt, wird seltener krank");
             Ist.Gleich(0, ist[5], "mit Höhe 10 nie");
         }
+        // Zwei Zeilen der Tabelle mit den Wegen aus der Vorlage, ohne Flasche
+        foreach (var (name, vor, gipfel, soll, alles) in new[] { ("Normale Everest-Expedition", KoerperProbe.Echt[1].Vor, KoerperProbe.Echt[1].Gipfel, "90, 63, 33, fast nie, nie, nie", true), ("Vom Basislager in 4 Tagen auf 8.000 m", KoerperProbe.Echt[3].Vor, KoerperProbe.Echt[3].Gipfel[..4], "98, 88, 67, 8, fast nie, nie", false) })
+        {
+            var r = new Zufall(3); var ist = new List<int>();
+            foreach (int w in new[] { 1, 3, 5, 8, 9, 10 })
+            {
+                int krank = 0;
+                for (int i = 0; i < 1000; i++)
+                {
+                    var k = Neu(Mensch(5, hoehe: w), ("glueck_hoehe", Regeln.ZieheHoehenGlueck(w, r))); double hoechste = 0;
+                    foreach (double h in vor) { Regeln.TagNurHoehe(k, h, h, false); if (alles) hoechste = Math.Max(hoechste, k.Hoehenkrankheit); }
+                    foreach (double h in gipfel) { Regeln.TagNurHoehe(k, h, h, false); hoechste = Math.Max(hoechste, k.Hoehenkrankheit); }
+                    if (hoechste >= 24) krank++;
+                }
+                ist.Add((int)Math.Round(krank / 10.0));
+            }
+            Console.WriteLine($"       {name}: krank mit Höhe 1, 3, 5, 8, 9, 10 {string.Join(", ", ist)} % (Konzept {soll})");
+        }
     }
 
     private static double[] Anmarsch(int tage) => Enumerable.Range(0, tage).Select(i => 2800 + (5364 - 2800) * Math.Min(1, (i + 1.0) / (tage - 1))).ToArray();

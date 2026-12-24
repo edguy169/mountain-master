@@ -86,6 +86,7 @@ public sealed partial class Koerperregeln
         _zoegertUnter = Z(v, "zoegert_unter"); _zoegertZeit = Z(v, "zoegert_zeit"); _schlechterUnter = Z(v, "klettert_schlechter_unter"); _schlechter = Z(v, "klettert_schlechter");
 
         LiesKaelte(d.GetProperty("kaelte"));
+        LiesNaesse(d.GetProperty("naesse"));
         LiesHoehe(d.GetProperty("hoehe"));
         LiesKrankheiten(d, daten("schlaganfall"));
         LiesZustaende(d);
@@ -145,6 +146,7 @@ public sealed partial class Koerperregeln
         if (tag is { } t) Altert(k, t);
         k.HoehenGlueck = ZieheHoehenGlueck(k.Wer[Faehigkeit.Hoehe], r);
         k.FrostGlueck = r.Uniform(_frostGlueckVon, _frostGlueckBis);
+        k.Naesse = 0; k.Durchnaesst = false;
     }
 
     // ---- Energie ------------------------------------------------------------------------------------------------------------------------
@@ -270,7 +272,7 @@ public sealed partial class Koerperregeln
         if (platz.Kaelte is Kaelteort.ImFreien or Kaelteort.Biwaksack) plus -= _zusatz[u.Hoehe] * _zusatzSitzen * stunden;
         k.RastStunden += stunden;
         Nimm(k, -plus, m);
-        Friere(k, stunden, platz.Kaelte, u, mit, m);
+        Friere(k, stunden, platz.Kaelte, u, mit, m, platz);
         PruefeRettung(k, u.Hoehe, m);
         HaeltDurch(k, stunden, u.Hoehe, platz.Kaelte, true, m);
     }
@@ -298,7 +300,7 @@ public sealed partial class Koerperregeln
         k.RastStunden = 0;
         k.Aufputschmittel = 0;
         k.Schmerztabletten = 0;
-        Friere(k, stunden, platz.Kaelte, u, mit, m);
+        Friere(k, stunden, platz.Kaelte, u, mit, m, platz);
         PruefeRettung(k, u.Hoehe, m);
         HaeltDurch(k, stunden, u.Hoehe, platz.Kaelte, true, m);
     }
@@ -323,7 +325,7 @@ public sealed partial class Koerperregeln
         Nimm(k, reicht / 24 * FestsitzenKostet(k, platz, u.Hoehe, true) + (1 - reicht / 24) * FestsitzenKostet(k, platz, u.Hoehe, false), m);
         k.SchliefMitFlasche = reicht >= 12;
         k.RastStunden = 0; k.Aufputschmittel = 0; k.Schmerztabletten = 0;
-        Friere(k, 24, platz.Kaelte, u, mit, m);
+        Friere(k, 24, platz.Kaelte, u, mit, m, platz);
         HaeltDurch(k, 24, u.Hoehe, platz.Kaelte, true, m);
     }
 

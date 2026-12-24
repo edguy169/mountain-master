@@ -220,6 +220,9 @@ public static class Lagertexte
     private static readonly string[] Zahlen = { "lager.zahl_wenige", "lager.zahl_normal", "lager.zahl_viele" };
     private static readonly string[] Reserven = { "lager.reserve_knapp", "lager.reserve_normal", "lager.reserve_mit_spielraum" };
 
+    /// <summary>Die Schneehöhle ist nichts geworden, die Zeit ist weg.</summary>
+    public const string SchneehoehleMisslungen = "lager.schneehoehle_misslungen";
+
     public static string Schluessel(Unterkunft u) => Unterkuenfte[(int)u];
     public static string Schluessel(Windschutz w) => Plaetze[(int)w];
     public static string Schluessel(Bewegung.Geraetezustand z) => Zustaende[(int)z];

@@ -9,6 +9,7 @@
   "flachlegen_stunden_je_zelt": 0.5,
   "schneehoehle_stunden": {"2": 5, "5": 3, "8": 2},
   "schneehoehle_ab_cm": 150,
+  "schneehoehle_klappt": {"2": 0.6, "5": 0.85, "8": 1},
   "windmauer_stunden": 1,
   "haengematte": {"stunden": 0.5, "ab_grad": 60},
   "portaledge": {"stunden": 1, "ab_grad": 70},

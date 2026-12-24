@@ -37,6 +37,10 @@ public sealed partial class Koerper
     public double FrostFuesse { get; internal set; }
     /// <summary>Frostpunkte der Hände (P63), bei verlorenem Handschuh die der nackten Hand.</summary>
     public double FrostHaende { get; internal set; }
+    /// <summary>Wie nass er ist, 0 trocken bis 1 (P338). Zählen tut es erst, wenn er durchnässt ist.</summary>
+    public double Naesse { get; internal set; }
+    /// <summary>Völlig durchnässt, dann zählt die Kälte doppelt. Bleibt so, bis er wieder ganz trocken ist.</summary>
+    public bool Durchnaesst { get; internal set; }
     /// <summary>Handschuh verloren, bis er Ersatz hat.</summary>
     public bool HandschuhWeg { get; set; }
     /// <summary>Er ist erfroren und weiß es noch nicht, weil er nichts spürt.</summary>
@@ -120,6 +124,8 @@ public sealed partial class Koerper
         yield return ("kalt100", 0, () => StundenBei100, v => StundenBei100 = v);
         yield return ("fuesse", 0, () => FrostFuesse, v => FrostFuesse = v);
         yield return ("haende", 0, () => FrostHaende, v => FrostHaende = v);
+        yield return ("naesse", 0, () => Naesse, v => Naesse = v);
+        yield return ("durchnaesst", 0, () => Durchnaesst ? 1 : 0, v => Durchnaesst = v != 0);
         yield return ("handschuh_weg", 0, () => HandschuhWeg ? 1 : 0, v => HandschuhWeg = v != 0);
         yield return ("frost_unbemerkt", 0, () => FrostUnbemerkt ? 1 : 0, v => FrostUnbemerkt = v != 0);
         yield return ("angepasst", 2500, () => Anpassung, v => Anpassung = v);

@@ -4,7 +4,7 @@ using MountainMaster.Kern;
 
 namespace MountainMaster.Tests;
 
-/// <summary>Anpassung, Höhenkrankheit und Auszehrung wie in verfahren/spiel/akklimatisieren_probe.py, mit denselben Würfen (S3.3).</summary>
+/// <summary>Anpassung, Höhenkrankheit und Auszehrung wie in verfahren/spiel/akklimatisieren_probe.py, mit denselben Würfen (S3.3). Das Glück der Tour zählt auf beiden Seiten auch beim Anpassen (S3.8).</summary>
 public sealed class KoerperProbe : IProbe
 {
     public string Name => "koerper";
@@ -16,7 +16,7 @@ public sealed class KoerperProbe : IProbe
     private static List<double> Anmarsch(double bis, int tage) => Enumerable.Range(0, tage).Select(i => 2800 + (bis - 2800) * Math.Min(1, (i + 1.0) / (tage - 1))).ToList();
     private static IEnumerable<double> Mal(int n, params double[] l) => Enumerable.Range(0, n).SelectMany(_ => l);
 
-    private static readonly (string Name, double[] Vor, double[] Gipfel)[] Echt =
+    internal static readonly (string Name, double[] Vor, double[] Gipfel)[] Echt =
     {
         ("Everest 1953 (Hunt)", Anmarsch(4000, 16).Concat(Mal(3, 5500, 5500, 5500, 4000, 4000, 4000)).Concat(new double[] { 5000, 5460 }).Concat(Mal(4, 5460, 5460, 5900, 6200, 6460, 5460, 5460)).Concat(Mal(3, 5000)).Concat(new double[] { 5460, 6200, 6460 }).ToArray(), new double[] { 7000, 7300, 7900, 8500, 7900 }),
         ("Everest 2024 (IMG)", Anmarsch(5364, 10).Concat(Mal(3, 5364)).Concat(new double[] { 4900, 5300 }).Concat(Mal(5, 5364)).Concat(new double[] { 6065, 6065, 6400, 6400, 6065 }).Concat(Mal(5, 5364)).Concat(new double[] { 6400, 6400, 7200, 6400 }).Concat(Mal(5, 5364)).ToArray(), new double[] { 6400, 6400, 7200, 7900, 7900 }),

@@ -4,15 +4,21 @@ namespace MountainMaster.Kern;
 
 /// <summary>Was gerade auf den Körper wirkt.</summary>
 /// <param name="Gefuehlt">Temperatur mit Wind, sie zählt für die Kälte (P63).</param>
-/// <param name="Nass">Völlig durchnässt, etwa in der Hängematte im Sturm oder in der Daune bei Regen.</param>
-public readonly record struct Umgebung(DateOnly Tag, double Hoehe, double Grad, double Gefuehlt, bool Nass = false)
+/// <param name="Nass">Hier wird er sofort völlig durchnässt, in der Hängematte und im Portaledge ohne Sturmzelt bei Regen und Sturm.</param>
+/// <param name="Himmel">Was von oben kommt, danach wird er nass oder trocken (P338).</param>
+public readonly record struct Umgebung(DateOnly Tag, double Hoehe, double Grad, double Gefuehlt, bool Nass = false, Himmel Himmel = Himmel.Trueb)
 {
     public static Umgebung Aus(Wetter w, string zone, double hoehe, DateOnly tag, double stunde, bool nass = false)
     {
         var s = w.Um(zone, hoehe, tag, stunde);
-        return new Umgebung(tag, hoehe, s.Grad, s.Gefuehlt, nass);
+        // Bei Frost ist es gleich, ob die Sonne scheint, dann wird nach dem Tageslicht gar nicht erst gefragt
+        var himmel = s.RegenMm > 0 ? Himmel.Regen : s.SchneeCm > 0 ? Himmel.Schnee : s.Phase == Phase.Gut && s.Grad >= 0 && w.Hell(zone, tag) is var (von, bis) && stunde >= von && stunde < bis ? Himmel.Sonne : Himmel.Trueb;
+        return new Umgebung(tag, hoehe, s.Grad, s.Gefuehlt, nass, himmel);
     }
 }
+
+/// <summary>Was von oben kommt. Trüb heißt Wolken oder Nacht, aber trocken.</summary>
+public enum Himmel : byte { Trueb, Sonne, Regen, Schnee }
 
 /// <summary>Plätze zum Rasten und Schlafen mit ihrer Erholung (Kapitel "Was jede Fähigkeit am Berg macht" und P123).</summary>
 public enum Platzart : byte { ImSeil, OhneSchutz, Windmauer, Haengematte, Schneehoehle, Zelt, Portaledge, PortaledgeSturm, Huette, Basislager }
@@ -21,8 +27,15 @@ public enum Schlafsack : byte { Gut, Angeschlagen, Keiner }
 
 /// <summary>Wo und womit jemand rastet oder schläft.</summary>
 /// <param name="Weniger">So viel Energie bringt die Nacht weniger, weil der Schlafplatz in der Wand angeschlagen ist.</param>
-public readonly record struct Rastplatz(Platzart Art, bool Biwaksack = false, Schlafsack Schlafsack = Schlafsack.Gut, double Weniger = 0)
+/// <param name="Kunstfaser">Der Schlafsack ist aus Kunstfaser, darin macht Nässe nichts aus. Trocken wird man davon nicht.</param>
+public readonly record struct Rastplatz(Platzart Art, bool Biwaksack = false, Schlafsack Schlafsack = Schlafsack.Gut, double Weniger = 0, bool Kunstfaser = false)
 {
+    /// <summary>Liegt er im Freien? Dann zählt der Himmel, wenn es ums Nasswerden und Trocknen geht.</summary>
+    public bool ImFreien => Kaelte is not (Kaelteort.Warm or Kaelteort.Zelt);
+
+    /// <summary>Kommt der Regen durch? Ein Biwaksack hält ihn ab, in der Wand nicht (P123).</summary>
+    public bool RegnetHinein => ImFreien && (!Biwaksack || Art is Platzart.Haengematte or Platzart.Portaledge);
+
     /// <summary>Welche Spalte der Kältetabellen gilt.</summary>
     public Kaelteort Kaelte => Art switch
     {

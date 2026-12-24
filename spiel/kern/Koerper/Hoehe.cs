@@ -39,12 +39,14 @@ public sealed partial class Koerperregeln
     public double Vertraegt(Koerper k) => _vertraegt[k.Wer[Faehigkeit.Hoehe]];
 
     /// <summary>Wie hoch er nach diesem Tag angepasst ist, ohne etwas zu verändern.</summary>
+    /// <remarks>Das Glück der Tour zählt auch hier. Wer es schlecht verträgt, passt sich um denselben Teil langsamer an.</remarks>
     public double AnpassungNach(Koerper k, double schlaf, double hoch) => AnpassungNach(k, k.Anpassung, schlaf, hoch);
 
     private double AnpassungNach(Koerper k, double a, double schlaf, double hoch)
     {
         int h = k.Wer[Faehigkeit.Hoehe];
         double d = 1 - Math.Pow(1 - _luecke[h], 1.0 / 7), g = _grenze[h];
+        d *= 2 - k.HoehenGlueck;
         if (schlaf > a) a += Math.Min(g, schlaf) > a ? d * (Math.Min(g, schlaf) - a) : 0;
         else if (hoch > a) a += _nurOben * d * Math.Max(0, Math.Min(g, hoch) - a);
         if (schlaf < _untenM) a -= (a - _beginnM) * _untenAnteil / 7;

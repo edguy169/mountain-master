@@ -36,6 +36,21 @@ public static class LagerTests
     }
 
     [Pruefung]
+    public static void Eine_Schneehoehle_kann_misslingen()
+    {
+        var hoehle = new Bauplatz(Unterkunft.Schneehoehle, 3); var r = new Zufall(5); const int n = 20000;
+        foreach (var (u, chance, stunden) in new[] { (1, .6, 5.0), (2, .6, 5), (3, .6 + .25 / 3, 5 - 2 / 3.0), (5, .85, 3), (6, .9, 3 - 1 / 3.0), (8, 1, 2), (10, 1, 2) })
+        {
+            Nah(chance, L.SchneehoehleKlappt(u), 1e-9, $"Chance mit Überleben {u}"); int steht = 0;
+            for (int i = 0; i < n; i++) { var (h, ok) = L.Baue(hoehle, 2, 5000, false, u, r); if (ok) steht++; Nah(stunden, h, 1e-9, ok ? "Zeit" : "misslungen, die Zeit ist trotzdem weg"); }
+            Nah(chance, steht / (double)n, chance < 1 ? .012 : 0, $"gewürfelt mit Überleben {u}");
+        }
+        // Alles andere steht immer und verbraucht keinen Wurf
+        var (a, b) = (new Zufall(9), new Zufall(9)); foreach (var u in Enum.GetValues<Unterkunft>().Where(x => x != Unterkunft.Schneehoehle)) Ist.Wahr(L.Baue(new Bauplatz(u, 1), 2, 5000, true, 1, a).Steht, $"{u} steht immer"); Ist.Gleich(b.Random(), a.Random(), "kein Wurf verbraucht");
+        Ist.Wahr(KletterHilfe.Kern.Texte.Schluessel.Contains(Lagertexte.SchneehoehleMisslungen), "Text dazu");
+    }
+
+    [Pruefung]
     public static void Eine_Nacht_in_der_Wand()
     {
         (double Energie, double Frost) Nacht(Unterkunft u, bool sack = true, Schlafsack s = Schlafsack.Gut, bool sturm = false, Geraetezustand z = Geraetezustand.Gut, bool kunst = false)

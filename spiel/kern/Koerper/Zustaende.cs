@@ -54,7 +54,7 @@ public sealed class Leiden
 public readonly record struct Dauerschaden(Zustandsart Art, Stufe Stufe);
 
 /// <summary>Was der Körper meldet. Die Texte stehen unter koerper. in den Sprachdateien, siehe <see cref="Koerpermeldung.Text"/>.</summary>
-public enum Koerperereignis : byte { Verletzt, Taub, Erfroren, Unterkuehlt, Hoehenkrank, Oedem, OedemVorbei, Krank, Schlimmer, Geheilt, Dauerschaden, Erschoepft, Zusammengebrochen, FlascheLeer, Tot }
+public enum Koerperereignis : byte { Verletzt, Taub, Erfroren, Unterkuehlt, Hoehenkrank, Oedem, OedemVorbei, Krank, Schlimmer, Geheilt, Dauerschaden, Erschoepft, Zusammengebrochen, FlascheLeer, Tot, Durchnaesst }
 
 public readonly record struct Koerpermeldung(int Kletterer, Koerperereignis Was, Zustandsart? Zustand = null, Stufe Stufe = Stufe.Keine)
 {
@@ -85,7 +85,7 @@ public static class Koerpertexte
     {
         "koerper.verletzt", "koerper.taub", "koerper.erfroren", "koerper.unterkuehlt", "koerper.hoehenkrank", "koerper.oedem",
         "koerper.oedem_vorbei", "koerper.krank", "koerper.schlimmer", "koerper.geheilt", "koerper.dauerschaden", "koerper.erschoepft",
-        "koerper.zusammengebrochen", "koerper.flasche_leer", "koerper.tot",
+        "koerper.zusammengebrochen", "koerper.flasche_leer", "koerper.tot", "koerper.durchnaesst",
     };
 
     public static string Schluessel(Zustandsart z) => Zustaende[(int)z];

@@ -72,6 +72,10 @@
   "unterkuehlt_ab": [34, 60, 82],
   "tod_nach_stunden_bei_100": 3
  },
+ "naesse": {
+  "nach_stunden_regen": 2,
+  "trocken_nach_stunden": {"_": "Nach Überleben. Draußen bei Frost oder Regen trocknet nichts (P338)", "sonne": {"2": 5, "5": 4, "8": 3}, "huette_oder_tal": {"2": 7.5, "5": 6, "8": 4.5}, "zelt_oder_schneehoehle": {"2": 15, "5": 12, "8": 9}}
+ },
  "hoehe": {
   "beginn_m": 2500,
   "luecke_je_woche": {"1": 0.6, "3": 0.66, "5": 0.71, "8": 0.8, "10": 0.85},
@@ -208,6 +212,7 @@
  "annahme": [
   "energie.abseilen_je_stunde", "energie.hoehe unter 6.000 m", "energie.mehrverbrauch_nach_koennen für 8 und 10 aus den Worten", "erholung.platz.Biwaksack", "erholung.ohne_essen_mal", "erholung.schlaf_gestoert wirkt auf das, was eine Nacht weniger bringt",
   "kaelte Schuhe aus Kunststoff zählen nur für die Füße", "hunger.satt_macht_gut_je_tag", "durst.trinken_macht_gut_je_tag", "hitze.ganzer_tag_stunden", "hitze.hitzschlag_nach_tagen", "schneeblind.schwer_nach_stunden",
+  "naesse Halb nass trocknet in der halben Zeit", "naesse Draußen ohne Frost und ohne Sonne trocknet es wie im Zelt", "naesse Ein Biwaksack hält den Regen ab, in der Hängematte und im Portaledge nicht",
   "krankheiten.lungenentzuendung.oben_ab_m", "fortkommen Beinbruch leicht, Handgelenk leicht und sehr schwer, wo es die Stufe nicht gibt", "heilen.brueche"
  ]
 }

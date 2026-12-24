@@ -57,13 +57,7 @@ So ändert der Boden am Gipfeltag das Ergebnis (heil zurück, in Klammern das Ko
 | Verlassene Zelte, 1 und 4 Wochen, normal und ausgesetzt | höchstens 5 Punkte daneben | zum Beispiel 32, 38 und 31 % nach 4 Wochen |
 | Dasselbe an einem geschützten Platz, 4 und 8 Wochen, noch gut | 70 und 48 % | 46 und 5 %. Das Konzept zählt dort Schnee auf dem Zelt mit, die Prüfung nicht. Im Spiel drückt der Schnee mit |
 
-**Die Tabelle „So oft wird man krank“ passt nicht zu der Formel darüber.** Unsere Rechnung ist genau die Formel und dieselbe wie in der Vorlage.
-
-| Krank in Prozent, Höhe 1, 3, 5, 8, 9, 10 | Nach der Formel | Tabelle im Konzept |
-|---|---|---|
-| Everest-Basislager in 14 Tagen | 96, 6, 0, 0, 0, 0 | 83, 40, 9, 0, 0, 0 |
-| In 7 Tagen | 100, 92, 20, 0, 0, 0 | 97, 80, 49, fast 0, 0, 0 |
-| Direkt auf 5.300 m geflogen | 100, 100, 99, 10, 0, 0 | 100, 96, 86, 68, 36, 0 |
+Die Höhenkrankheit ist mit S3.8 neu gerechnet, die Tabelle steht ganz unten.
 
 **Zwei Everest-Tabellen im Konzept widersprechen sich.** Bei der Probe mit Lagern kommen mit 8 und 9 ohne Flasche 74 und 93 % heil zurück. Bei „Der Sprint braucht keine eigene Regel“ reicht die Kraft mit Lagern nur bei 25 und 65 %. Verglichen ist mit der ersten, wie im Auftrag.
 
@@ -96,6 +90,8 @@ Die Zeit wächst nur mit der Zahl der Leute. Während der Rechnung wird keine Da
 Aus `planen_probe.py` fehlt nur, wie sich eine Gruppe ohne Chef auf einen Plan einigt. Das braucht die Entscheidungen aus S4.1. Auch die Tage einer Expedition und damit die Wahl der Lagerzahl kommen aus dem Leiten (S4.2), die Regel dafür ist schon da.
 
 ## Fragen mit Vorschlag
+
+Alle acht sind am 24.12.2026 entschieden (`spiel/AUFTRAG_S3.md`, Abnahme). 1, 7 und 8 sind mit S3.8 eingebaut, 3 kommt mit S4.1, der Rest bleibt wie gebaut.
 
 Gebaut ist jeweils die Annahme, das Spiel läuft damit.
 
@@ -133,3 +129,51 @@ Alle stehen in den beiden Datendateien unter `annahme` oder im Code.
 
 - `spiel/kern/Koerper/` und `spiel/kern/Lager/`, Prüfungen in `spiel/kern.tests/Koerper/` und `spiel/kern.tests/Lager/`.
 - Nur diese Prüfungen: `kern.tests tests --filter Koerper` (oder `Kaelte`, `Verletzung`, `Everest`, `LagerTests`, `TagAmEiger`). Proben: `kern.tests proben --filter koerper` und `lager`.
+
+## Nachtrag S3.8, Nässe, Schneehöhle und Anpassung (24.12.2026)
+
+Punkte 1 bis 3 sind fertig. Punkt 4 (Angst, Trauer und Schreck) kommt mit S4.1.
+
+| Punkt | Was jetzt gilt | Geprüft mit |
+|---|---|---|
+| Durchnässt | Nach zwei Stunden Regen im Freien, in Hängematte und Portaledge ohne Sturmzelt bei Regen und Sturm sofort. Dann zählt die Kälte doppelt, bis er ganz trocken ist | Jeder Wert der Tabelle, dazu Überleben 1, 3 und 10. Mittendrin nass oder trocken, große und kleine Zeitschritte gleich |
+| Schneehöhle | Klappt mit Überleben 2 zu 60 %, mit 5 zu 85 %, ab 8 immer. Misslingt sie, ist die Zeit weg | Je 20.000 Würfe |
+| Anpassung | Wer die Höhe auf dieser Tour 20 % schlechter verträgt, passt sich auch 20 % langsamer an, und umgekehrt | Probe gegen die Vorlage mit derselben Änderung, alles gleich. Die Vorlage selbst ist unverändert |
+
+**So oft wird man krank**, in Prozent mit Höhe 1, 3, 5, 8, 9 und 10.
+
+| Tour | Vorher | Jetzt | Konzept |
+|---|---|---|---|
+| Everest-Basislager in 14 Tagen | 96, 6, 0, 0, 0, 0 | 86, 26, 2, 0, 0, 0 | 83, 40, 9, 0, 0, 0 |
+| Dasselbe in 7 Tagen | 100, 92, 20, 0, 0, 0 | 100, 85, 33, 0, 0, 0 | 97, 80, 49, fast 0, 0, 0 |
+| Direkt auf 5.300 m geflogen | 100, 100, 99, 10, 0, 0 | 100, 100, 96, 19, 0, 0 | 100, 96, 86, 68, 36, 0 |
+| Normale Everest-Expedition | nicht gerechnet | 100, 76, 19, 0, 0, 0 | 90, 63, 33, fast 0, 0, 0 |
+| Vom Basislager in 4 Tagen auf 8.000 m | nicht gerechnet | 100, 93, 45, 0, 0, 0 | 98, 88, 67, 8, fast 0, 0 |
+
+- **Näher dran, aber noch nicht gleich.** Mit Höhe 3 wird man noch etwas zu selten oder zu oft krank, mit Höhe 5 meist zu selten, und wer mit 8 oder 9 hinauffliegt, viel zu selten.
+- **Was helfen würde.** Ist das Glück der Tour anderthalbmal so weit gestreut (0,63 bis 1,53 statt 0,75 bis 1,35), liegen die meisten Werte höchstens 10 Punkte daneben. Daneben bleiben das Fliegen mit 8 und 9 und die vier Tage auf 8.000 m mit Höhe 5. Steht als B2 in `spiel/EICHEN.md`, gedreht ist nichts.
+- Bei den letzten beiden Touren stehen die Nächte nicht im Konzept, genommen sind die aus `akklimatisieren_probe.py`, ohne Flasche. Für den Kilimandscharo gibt es dort keinen Weg, er fehlt deshalb.
+- Die Everest-Tabelle oben ändert sich nicht.
+
+**Nässe im echten Wetter am Eiger.** Zehn Mal der Juli 1966 mit jeweils anderem Wetter, zehn Stunden am Tag draußen, die Nacht im Zelt. Durchnässt wird man auf 2.000 m an 56 % der Tage, auf 3.000 m an 39 % und auf 3.900 m an 2 %. Im Januar passiert es auf 2.000 m an 1 % der Tage, darüber nie, da schneit es. Mit Überleben 5 ist man am Morgen immer wieder trocken.
+
+**Tempo.** Vorher und nachher gleich schnell, auf demselben Rechner direkt nacheinander gemessen. Ein ganzer Tag am Eiger dauert für 100 Leute hier 125 bis 180 ms, ohne die Änderung 130 bis 160 ms. Der Rechner war heute rund dreimal so langsam wie bei der Messung oben, der damalige Stand braucht auf ihm auch 110 bis 130 ms.
+
+**Annahmen**
+
+- Wer nur eine Stunde im Regen war, ist halb nass. Das zählt noch nicht für die Kälte und ist in der halben Zeit wieder trocken.
+- Ein Biwaksack hält den Regen ab, in der Hängematte und im Portaledge nicht. Schneefall macht nicht nass, es trocknet dabei aber auch nichts.
+- Im Schlafsack aus Kunstfaser zählt die Nässe nicht. Am Morgen ist man trotzdem noch nass.
+- Das warme Basislager zählt beim Trocknen wie Hütte oder Tal. Eine neue Tour beginnt trocken.
+
+**Frage mit Vorschlag**
+
+| Nr. | Worum es im Spiel geht | Jetzt gebaut | Vorschlag |
+|---|---|---|---|
+| 9 | **Trocknen ohne Sonne.** Es ist bewölkt oder Nacht, aber ohne Regen und ohne Frost, und man ist draußen. Die Tabelle hat dafür keine Zeile | Es dauert so lange wie im Zelt (15, 12 und 9 Stunden) | So lassen |
+
+**Für die anderen Chats**
+
+- `Koerper.Durchnaesst` und `Koerper.Naesse` sagen, wie es steht, `Koerperregeln.TrockenNach`, wie lange das Trocknen hier dauert.
+- Ob es regnet oder die Sonne scheint, steht in `Umgebung.Himmel` und kommt mit `Umgebung.Aus` von selbst.
+- `Lagerregeln.SchneehoehleKlappt` sagt die Chance vorher, `Lagerregeln.Baue` würfelt.
