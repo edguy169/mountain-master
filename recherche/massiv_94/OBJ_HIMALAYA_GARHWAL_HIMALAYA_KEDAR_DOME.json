@@ -1,0 +1,804 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_KEDAR_DOME",
+ "name": "Kedar Dome",
+ "hoehe": 6831,
+ "lat": 30.81102,
+ "lon": 79.07711,
+ "gestein": [
+  {
+   "was": "Fuß der Ostwand",
+   "gestein": "Schiefer und Schutt",
+   "fest": "brüchig",
+   "quelle": "https://alpinist.com/?p=56913"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Kedar Dome",
+   "lat": 30.81102,
+   "lon": 79.07711,
+   "z": 6831,
+   "genau": "ca",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Kedarnath_(mountain)"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Basislager",
+   "lat": 30.82052,
+   "lon": 79.04816,
+   "z": 4740,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE",
+   "name": "Nordwestflanke (Normalweg, Schweizer 1947)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "Schweizer Expedition unter André Roch, 1947",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; flacher Schnee- und Gletscherweg",
+   "grad_uiaa": "Eis 35 Grad",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "firn",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 30.82052,
+     "lon": 79.04816,
+     "z": 4740,
+     "genau": "ca"
+    },
+    {
+     "name": "Lager 1 unter dem Rücken",
+     "lat": 30.81497,
+     "lon": 79.05816,
+     "z": 5240,
+     "genau": "ca"
+    },
+    {
+     "name": "Hang über Lager 1",
+     "lat": 30.81608,
+     "lon": 79.06788,
+     "z": 6000,
+     "genau": "ca"
+    },
+    {
+     "name": "Breiter Schlusshang",
+     "lat": 30.81413,
+     "lon": 79.07177,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kedar Dome",
+     "lat": 30.81102,
+     "lon": 79.07711,
+     "z": 6831,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherecke",
+     "von_z": 4740,
+     "bis_z": 5240,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Breiter Nordrücken",
+     "von_z": 5240,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Oberer Rücken mit Abbrüchen",
+     "von_z": 6000,
+     "bis_z": 6370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Breiter Schlusshang unter Eisbrüchen",
+     "von_z": 6370,
+     "bis_z": 6831,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kedarnath_(mountain)",
+    "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ%201986%2057-64%20Moran%20Gangotri.pdf"
+   ],
+   "offen": "Häufig begangen, auch mit Ski. Lage der Stellen geschätzt.",
+   "gesucht": [
+    "Kedar Dome 6831 climbing routes first ascent 1947 northwest east face history",
+    "Kedar Dome east face Hungarian 1989 OR Polish 1999 new route Fluder Golab Ozsvath",
+    "Abruf https://en.wikipedia.org/wiki/Kedarnath_(mountain)",
+    "Abruf https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_KEDAR_DOME_EAST_FACE",
+   "name": "Ostwand Mittelsporn (Ungarn 1989)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1989,
+   "erstbegeher": "Ungarische Expedition unter Attila Ozsváth, 1989",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "VI 5.10c A2, 1300 m Wand, endet bei 6200 m",
+   "grad_uiaa": "Fels 5.10c, A2",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostwand",
+     "lat": 30.80886,
+     "lon": 79.10122,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelsporn unterer Teil",
+     "lat": 30.81108,
+     "lon": 79.09483,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelsporn oberer Teil",
+     "lat": 30.80802,
+     "lon": 79.08594,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Felswand",
+     "lat": 30.80941,
+     "lon": 79.08399,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sporn",
+     "von_z": 4930,
+     "bis_z": 5400,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    },
+    {
+     "name": "Mittlerer Sporn",
+     "von_z": 5400,
+     "bis_z": 5900,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    },
+    {
+     "name": "Obere Wand mit technischen Längen",
+     "von_z": 5900,
+     "bis_z": 6200,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=56913",
+    "https://alpinist.com/?p=57274",
+    "https://en.wikipedia.org/wiki/Kedarnath_(mountain)"
+   ],
+   "offen": "Mit rund 850 m Fixseil. Abseilen am Ende der Felsschwierigkeiten ohne Gipfel. Im alten Stand 1965, belegt ist 1989.",
+   "gesucht": [
+    "Kedar Dome 6831 climbing routes first ascent 1947 northwest east face history",
+    "Kedar Dome east face Hungarian 1989 OR Polish 1999 new route Fluder Golab Ozsvath",
+    "Abruf https://alpinist.com/?p=56913",
+    "Abruf https://alpinist.com/?p=57274",
+    "Abruf https://www.climbing.de/news/emmett-parnell-climb-2000m-himalayan-route-38040.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KEDAR_DOME_MANI_STONE",
+   "name": "Mani Stone (Polen 1999)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1999,
+   "erstbegeher": "Fluder, Golab, Piecuch, 1999",
+   "rang_bis_1962": null,
+   "frei_bis_1962": false,
+   "grad_original": "VI 5.11d A3+ WI4, 1500 m, endet unter 6200 m",
+   "grad_uiaa": "Fels 5.11d, A3+, WI4",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostwand rechts",
+     "lat": 30.8033,
+     "lon": 79.09872,
+     "z": 4875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Wand unten",
+     "lat": 30.80358,
+     "lon": 79.09288,
+     "z": 5530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gelber Turm",
+     "lat": 30.8083,
+     "lon": 79.08649,
+     "z": 6100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Felswand",
+     "lat": 30.80941,
+     "lon": 79.08399,
+     "z": 6200,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4875,
+     "bis_z": 5530,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    },
+    {
+     "name": "Große Wand",
+     "von_z": 5530,
+     "bis_z": 6100,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57274"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6100,
+     "bis_z": 6200,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=57274"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=56913",
+    "https://alpinist.com/?p=57274"
+   ],
+   "offen": "Kapselstil mit vielen Fixseilen, kein Gipfel.",
+   "gesucht": [
+    "Kedar Dome 6831 climbing routes first ascent 1947 northwest east face history",
+    "Kedar Dome east face Hungarian 1989 OR Polish 1999 new route Fluder Golab Ozsvath",
+    "Abruf https://alpinist.com/?p=56913",
+    "Abruf https://alpinist.com/?p=57274"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KEDAR_DOME_SUEDOSTPFEILER",
+   "name": "Südostpfeiler (Emmett und Parnell 2006)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2006,
+   "erstbegeher": "Tim Emmett, Ian Parnell, Oktober 2006",
+   "rang_bis_1962": null,
+   "frei_bis_1962": true,
+   "grad_original": "VI 5.11c, 2000 m, alles frei und auf Anhieb",
+   "grad_uiaa": "Fels 5.11c",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rinne links in der Ostwand",
+     "lat": 30.8033,
+     "lon": 79.09872,
+     "z": 4875,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler unten",
+     "lat": 30.80358,
+     "lon": 79.09288,
+     "z": 5530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlüsselverschneidung",
+     "lat": 30.8083,
+     "lon": 79.08649,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg auf den Ostgrat",
+     "lat": 30.81052,
+     "lon": 79.07955,
+     "z": 6590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kedar Dome",
+     "lat": 30.81102,
+     "lon": 79.07711,
+     "z": 6831,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Brüchige Rinne aus Schiefer und Schutt",
+     "von_z": 4875,
+     "bis_z": 5530,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    },
+    {
+     "name": "Pfeiler mit leichteren Längen",
+     "von_z": 5530,
+     "bis_z": 6150,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    },
+    {
+     "name": "Steile Kopfwand mit Verschneidung",
+     "von_z": 6150,
+     "bis_z": 6590,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.climbing.de/news/emmett-parnell-climb-2000m-himalayan-route-38040.html"
+    },
+    {
+     "name": "Verwächteter Ostgrat",
+     "von_z": 6590,
+     "bis_z": 6831,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=56913"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=56913",
+    "https://alpinist.com/?p=57274",
+    "https://www.climbing.de/news/emmett-parnell-climb-2000m-himalayan-route-38040.html"
+   ],
+   "offen": "Reiner Alpinstil ohne Bohrer. Abstieg über den Normalweg.",
+   "gesucht": [
+    "Kedar Dome 6831 climbing routes first ascent 1947 northwest east face history",
+    "Kedar Dome east face Hungarian 1989 OR Polish 1999 new route Fluder Golab Ozsvath",
+    "Abruf https://alpinist.com/?p=56913",
+    "Abruf https://alpinist.com/?p=57274",
+    "Abruf https://www.climbing.de/news/emmett-parnell-climb-2000m-himalayan-route-38040.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_KEDAR_DOME_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "Schweizer Expedition unter André Roch, 1947",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; flacher Schnee- und Gletscherweg",
+   "grad_uiaa": "Eis 35 Grad",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "firn",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 30.82052,
+     "lon": 79.04816,
+     "z": 4740,
+     "genau": "ca"
+    },
+    {
+     "name": "Lager 1 unter dem Rücken",
+     "lat": 30.81497,
+     "lon": 79.05816,
+     "z": 5240,
+     "genau": "ca"
+    },
+    {
+     "name": "Hang über Lager 1",
+     "lat": 30.81608,
+     "lon": 79.06788,
+     "z": 6000,
+     "genau": "ca"
+    },
+    {
+     "name": "Breiter Schlusshang",
+     "lat": 30.81413,
+     "lon": 79.07177,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kedar Dome",
+     "lat": 30.81102,
+     "lon": 79.07711,
+     "z": 6831,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherecke",
+     "von_z": 4740,
+     "bis_z": 5240,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Breiter Nordrücken",
+     "von_z": 5240,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Oberer Rücken mit Abbrüchen",
+     "von_z": 6000,
+     "bis_z": 6370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Breiter Schlusshang unter Eisbrüchen",
+     "von_z": 6370,
+     "bis_z": 6831,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kedarnath_(mountain)",
+    "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ%201986%2057-64%20Moran%20Gangotri.pdf"
+   ],
+   "offen": "Normalweg.",
+   "gesucht": [
+    "Kedar Dome 6831 climbing routes first ascent 1947 northwest east face history",
+    "Kedar Dome east face Hungarian 1989 OR Polish 1999 new route Fluder Golab Ozsvath",
+    "Abruf https://en.wikipedia.org/wiki/Kedarnath_(mountain)",
+    "Abruf https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KEDAR_DOME_ABSTIEG",
+   "name": "Üblicher Abstieg: Nordwestflanke",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1947,
+   "erstbegeher": "Schweizer Expedition unter André Roch, 1947",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; flacher Schnee- und Gletscherweg",
+   "grad_uiaa": "Eis 35 Grad",
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "firn",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Basislager",
+     "lat": 30.82052,
+     "lon": 79.04816,
+     "z": 4740,
+     "genau": "ca"
+    },
+    {
+     "name": "Lager 1 unter dem Rücken",
+     "lat": 30.81497,
+     "lon": 79.05816,
+     "z": 5240,
+     "genau": "ca"
+    },
+    {
+     "name": "Hang über Lager 1",
+     "lat": 30.81608,
+     "lon": 79.06788,
+     "z": 6000,
+     "genau": "ca"
+    },
+    {
+     "name": "Breiter Schlusshang",
+     "lat": 30.81413,
+     "lon": 79.07177,
+     "z": 6370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Kedar Dome",
+     "lat": 30.81102,
+     "lon": 79.07711,
+     "z": 6831,
+     "genau": "ca"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moräne und Gletscherecke",
+     "von_z": 4740,
+     "bis_z": 5240,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Breiter Nordrücken",
+     "von_z": 5240,
+     "bis_z": 6000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Oberer Rücken mit Abbrüchen",
+     "von_z": 6000,
+     "bis_z": 6370,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    },
+    {
+     "name": "Breiter Schlusshang unter Eisbrüchen",
+     "von_z": 6370,
+     "bis_z": 6831,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Kedarnath_(mountain)",
+    "https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1986_files/AJ%201986%2057-64%20Moran%20Gangotri.pdf"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Kedar Dome 6831 climbing routes first ascent 1947 northwest east face history",
+    "Kedar Dome east face Hungarian 1989 OR Polish 1999 new route Fluder Golab Ozsvath",
+    "Abruf https://en.wikipedia.org/wiki/Kedarnath_(mountain)",
+    "Abruf https://www.himalayanclub.org/hj/51/8/british-ski-expedition-to-kedar-dome/"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_KEDAR_DOME_NORTHWEST_FLANK_NORMAL_ROUTE"
+  }
+ ]
+}

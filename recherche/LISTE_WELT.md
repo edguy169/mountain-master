@@ -183,7 +183,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Mana Peak (7272 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_MANA_PEAK.json`
 - [x] Chaukhamba I (7138 m), 3, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_CHAUKHAMBA_I.json`
 - [x] Abi Gamin (7355 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_ABI_GAMIN.json`
-- [ ] Kedar Dome (6831 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_KEDAR_DOME.json`
+- [x] Kedar Dome (6831 m), 2, `recherche/massiv_94/OBJ_HIMALAYA_GARHWAL_HIMALAYA_KEDAR_DOME.json`
 
 ### Stück 139.1 Himachal Himalaya, Indrasan (2 Ziele, 5 Einträge)
 
