@@ -549,7 +549,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 - [x] Trifelsfelsen, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Trifelsfelsen.json`
 - [x] Asselstein, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Asselstein.json`
-- [ ] Teufelstisch, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Teufelstisch.json`
+- [x] Teufelstisch, 0, `recherche/massiv_159/NEU_Pfälzer Felsenland_Teufelstisch.json`
 
 ### Stück 190.1 Nideggen in der Eifel (1 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
