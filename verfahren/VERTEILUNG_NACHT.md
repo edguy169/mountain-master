@@ -119,7 +119,7 @@ Freigegeben vom Auftraggeber. Zwölf Chats. **Welcher Chat welche Liste macht, i
 - [ ] 232.1 Southern Patagonian Icefield, Cerro Murallón, 507 km², Gipfel weit weg: Cerro Murallón 2,1 km
 - [x] 233.1 Southern Patagonian Icefield, Lautaro, 113 km²
 - [x] 234.1 Southern Patagonian Icefield, Cerro Mayo, 113 km²
-- [ ] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
+- [x] 252.1 Northern Patagonian Icefield, Monte San Lorenzo, 113 km²
 - [ ] 253.1 Northern Patagonian Icefield, Monte San Valentín, 113 km²
 - [ ] 211.1 Cordillera Darwin, Monte Sarmiento, 113 km²
 - [ ] 212.1 Cordillera Darwin, Monte Darwin, 113 km², Gipfel weit weg: Monte Darwin 15,6 km

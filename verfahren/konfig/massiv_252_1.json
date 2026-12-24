@@ -1,0 +1,661 @@
+{
+ "nr": 202,
+ "name": "Northern Patagonian Icefield, Monte San Lorenzo",
+ "ordner": "massiv_202_northern_patagonian_icefield_monte_san_lorenzo",
+ "stueck": "252.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  202
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32718,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": 17,
+ "halbkugel": "S",
+ "bild_monate": [
+  1,
+  2,
+  3
+ ],
+ "baumgrenze": 1200,
+ "schneegrenze": 1800,
+ "hauptwind_grad": 270,
+ "grenze_ring": {
+  "kern_m": 1500,
+  "schliessen_m": 3000,
+  "weit_m": 3000
+ },
+ "gestein": {
+  "standard": "Granodiorit",
+  "fest": 2,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Monte San Lorenzo",
+   "lat": -47.591267,
+   "lon": -72.3107,
+   "z": 3706,
+   "id": "OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO",
+   "suche_m": 150,
+   "lage": "auf die höchste Stelle der gemessenen Höhen gerückt, 41 m neben der Kartenliste"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": true,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "grob_rand": [
+  0.12,
+  0.16,
+  0.12,
+  0.16
+ ],
+ "orte_korrektur": {
+  "Refugio Toni Rohrer": {
+   "lat": -47.51812,
+   "lon": -72.31583,
+   "z": 1012
+  },
+  "Paso del Comedor": {
+   "lat": -47.54215,
+   "lon": -72.34834,
+   "z": 1971
+  },
+  "Hochlager am Fuß des Ostgrats": {
+   "lat": -47.5911,
+   "lon": -72.2812,
+   "z": 2018
+  },
+  "Nordgipfel": {
+   "lat": -47.58484,
+   "lon": -72.32536,
+   "z": 3534
+  },
+  "Südgipfel (Cumbre Buscaini)": {
+   "lat": -47.61376,
+   "lon": -72.33453,
+   "z": 3362
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_MONTE_SAN_LORENZO_ITALIAN_ROUTE_FIRST_ASCENT_LINE": {
+   "punkte": [
+    [
+     "Campamento De Agostini",
+     -47.51812,
+     -72.31583,
+     1012
+    ],
+    [
+     "Punkt auf 1146 m",
+     -47.53,
+     -72.322,
+     1146
+    ],
+    [
+     "Gletscherzunge Richtung Paso Comedor",
+     -47.547,
+     -72.33,
+     1547
+    ],
+    [
+     "Punkt auf 1912 m",
+     -47.5445,
+     -72.34,
+     1912
+    ],
+    [
+     "Paso del Comedor",
+     -47.54215,
+     -72.34834,
+     1971
+    ],
+    [
+     "Punkt auf 2076 m",
+     -47.549,
+     -72.352,
+     2076
+    ],
+    [
+     "Lager 1 oberhalb des Passes",
+     -47.5555,
+     -72.3485,
+     2231
+    ],
+    [
+     "Punkt auf 2035 m",
+     -47.562,
+     -72.3555,
+     2035
+    ],
+    [
+     "Oberer Calluqueo-Gletscher",
+     -47.5715,
+     -72.3535,
+     2081
+    ],
+    [
+     "Lager 2 am Eisbruch",
+     -47.5772,
+     -72.3455,
+     2558
+    ],
+    [
+     "Hombro Norte",
+     -47.574,
+     -72.332,
+     3150
+    ],
+    [
+     "Punkt auf 3164 m",
+     -47.5778,
+     -72.3298,
+     3164
+    ],
+    [
+     "Punkt auf 3256 m",
+     -47.5835,
+     -72.332,
+     3256
+    ],
+    [
+     "Plateau unter dem Nordgipfel",
+     -47.5895,
+     -72.3225,
+     3337
+    ],
+    [
+     "Gipfel Monte San Lorenzo",
+     -47.591267,
+     -72.3107,
+     3706
+    ]
+   ],
+   "enden": [
+    1547,
+    1971,
+    2231,
+    2081,
+    2558,
+    3150,
+    3337
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_NORDGRAT_CALVO": {
+   "punkte": [
+    [
+     "Campamento De Agostini",
+     -47.51812,
+     -72.31583,
+     1012
+    ],
+    [
+     "Punkt auf 1146 m",
+     -47.53,
+     -72.322,
+     1146
+    ],
+    [
+     "Fuß des Nordgrats",
+     -47.548,
+     -72.322,
+     1570
+    ],
+    [
+     "Punkt auf 2054 m",
+     -47.558,
+     -72.327,
+     2054
+    ],
+    [
+     "Unterer Nordgrat",
+     -47.5648,
+     -72.327,
+     2509
+    ],
+    [
+     "Punkt auf 3197 m",
+     -47.5705,
+     -72.328,
+     3197
+    ],
+    [
+     "Hombro Norte",
+     -47.574,
+     -72.332,
+     3150
+    ],
+    [
+     "Punkt auf 3164 m",
+     -47.5778,
+     -72.3298,
+     3164
+    ],
+    [
+     "Punkt auf 3256 m",
+     -47.5835,
+     -72.332,
+     3256
+    ],
+    [
+     "Plateau unter dem Nordgipfel",
+     -47.5895,
+     -72.3225,
+     3337
+    ],
+    [
+     "Gipfel Monte San Lorenzo",
+     -47.591267,
+     -72.3107,
+     3706
+    ]
+   ],
+   "enden": [
+    1570,
+    2509,
+    3150,
+    3337
+   ]
+  },
+  "ROUTE_MONTE_SAN_LORENZO_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Lagune im Osten",
+     -47.58,
+     -72.255,
+     1088
+    ],
+    [
+     "Hochlager am Fuß des Ostgrats",
+     -47.5911,
+     -72.2812,
+     2018
+    ],
+    [
+     "Unterer Ostgrat",
+     -47.5924,
+     -72.2889,
+     2404
+    ],
+    [
+     "Felsaufschwung",
+     -47.5936,
+     -72.2942,
+     2744
+    ],
+    [
+     "Mittlerer Ostgrat",
+     -47.5934,
+     -72.299,
+     2994
+    ],
+    [
+     "Oberer Ostgrat",
+     -47.5922,
+     -72.3036,
+     3197
+    ],
+    [
+     "Erster Schneepilz am Gipfelgrat",
+     -47.5915,
+     -72.3077,
+     3500
+    ],
+    [
+     "Gipfel Monte San Lorenzo",
+     -47.591267,
+     -72.3107,
+     3706
+    ]
+   ],
+   "enden": [
+    2018,
+    2404,
+    2744,
+    2994,
+    3197,
+    3500
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_NORDAFRICANA": {
+   "punkte": [
+    [
+     "Lagune im Osten",
+     -47.58,
+     -72.255,
+     1088
+    ],
+    [
+     "Fuß der Nordostwand",
+     -47.5848,
+     -72.2868,
+     1996
+    ],
+    [
+     "Bruchzone und Eisrampe",
+     -47.5878,
+     -72.2985,
+     2401
+    ],
+    [
+     "Zentrale Rinne",
+     -47.5892,
+     -72.3013,
+     2777
+    ],
+    [
+     "Eisfall in der Nordostwand",
+     -47.5903,
+     -72.3037,
+     3083
+    ],
+    [
+     "Anschluss an den Ostgrat",
+     -47.5917,
+     -72.3052,
+     3318
+    ],
+    [
+     "Schneepilz 100 m unter dem höchsten Punkt",
+     -47.5914,
+     -72.309,
+     3603
+    ]
+   ],
+   "enden": [
+    1996,
+    2777,
+    3083,
+    3318
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_CAFE_CORTADO": {
+   "punkte": [
+    [
+     "Gletscher unter der Nordwand",
+     -47.572,
+     -72.3,
+     2155
+    ],
+    [
+     "Eislängen unter der Rinne",
+     -47.579,
+     -72.308,
+     2522
+    ],
+    [
+     "Große Rinne",
+     -47.5851,
+     -72.3108,
+     3022
+    ],
+    [
+     "S-Rinne unter dem Eispilz",
+     -47.5876,
+     -72.3108,
+     3203
+    ],
+    [
+     "Ausstieg der Nordwand",
+     -47.5899,
+     -72.3108,
+     3545
+    ],
+    [
+     "Gipfel Monte San Lorenzo",
+     -47.591267,
+     -72.3107,
+     3706
+    ]
+   ],
+   "enden": [
+    2522,
+    3022,
+    3203,
+    3545
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_NO_FIESTA": {
+   "punkte": [
+    [
+     "Fuß der rechten Ostwand",
+     -47.59801,
+     -72.2926,
+     2028
+    ],
+    [
+     "Erster Eisfall",
+     -47.59649,
+     -72.29653,
+     2432
+    ],
+    [
+     "Querung zwischen den Seraks",
+     -47.5955,
+     -72.29907,
+     2714
+    ],
+    [
+     "Dritter Serak",
+     -47.59397,
+     -72.303,
+     3027
+    ],
+    [
+     "Umkehr am Ostgrat",
+     -47.5916,
+     -72.307,
+     3446
+    ]
+   ],
+   "enden": [
+    2432,
+    3027
+   ]
+  },
+  "ROUTE_MONTE_SAN_LORENZO_SOUTH_FACE": {
+   "punkte": [
+    [
+     "Lácteo-Gletscher",
+     -47.627,
+     -72.314,
+     1369
+    ],
+    [
+     "Gletscher unter der Südwand",
+     -47.637,
+     -72.3325,
+     1630
+    ],
+    [
+     "Umkehr unter dem Bergschrund",
+     -47.6368,
+     -72.3418,
+     2452
+    ]
+   ],
+   "enden": [
+    1630
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_BUSCAINI_METZELTIN": {
+   "punkte": [
+    [
+     "Gletscher südwestlich des Südgipfels",
+     -47.6535,
+     -72.361,
+     2323
+    ],
+    [
+     "Fuß der Südwand",
+     -47.649,
+     -72.361,
+     2723
+    ],
+    [
+     "Ausstieg auf die Hochfläche",
+     -47.6447,
+     -72.361,
+     3161
+    ],
+    [
+     "Punkt auf 3180 m",
+     -47.636,
+     -72.352,
+     3180
+    ],
+    [
+     "Punkt auf 3010 m",
+     -47.625,
+     -72.346,
+     3010
+    ],
+    [
+     "Westgrat",
+     -47.6135,
+     -72.343,
+     3143
+    ],
+    [
+     "Südgipfel (Cumbre Buscaini)",
+     -47.61376,
+     -72.33453,
+     3362
+    ]
+   ],
+   "enden": [
+    2723,
+    3161
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_LA_MILAGROSA": {
+   "punkte": [
+    [
+     "Lager am Fuß der Ostwand",
+     -47.6492,
+     -72.3405,
+     1605
+    ],
+    [
+     "Schnee und Eisrampe",
+     -47.6442,
+     -72.3466,
+     1921
+    ],
+    [
+     "Felsblöcke über der Rampe",
+     -47.6417,
+     -72.3516,
+     2593
+    ],
+    [
+     "Sattel unter dem Pilar",
+     -47.6401,
+     -72.3548,
+     2964
+    ],
+    [
+     "Pilar Sur, El Faro",
+     -47.63881,
+     -72.35535,
+     3182
+    ]
+   ],
+   "enden": [
+    1921,
+    2593,
+    2964
+   ]
+  },
+  "MM_NEU_OBJ_PATAGONIA_NORTHERN_PATAGONIAN_ICEFIELD_MONTE_SAN_LORENZO_SUEDGRAT": {
+   "punkte": [
+    [
+     "Calluqueo-Gletscher",
+     -47.598,
+     -72.385,
+     1635
+    ],
+    [
+     "Punkt auf 1733 m",
+     -47.606,
+     -72.372,
+     1733
+    ],
+    [
+     "Punkt auf 2204 m",
+     -47.613,
+     -72.366,
+     2204
+    ],
+    [
+     "Eisflanke zum Südgrat",
+     -47.6145,
+     -72.3595,
+     2472
+    ],
+    [
+     "Südgrat",
+     -47.6145,
+     -72.346,
+     3015
+    ],
+    [
+     "Unter dem Südgipfel",
+     -47.6122,
+     -72.3372,
+     3292
+    ],
+    [
+     "Punkt auf 3075 m",
+     -47.606,
+     -72.331,
+     3075
+    ],
+    [
+     "Sattel am Gipfelgrat",
+     -47.6005,
+     -72.3205,
+     3209
+    ],
+    [
+     "Punkt auf 3338 m",
+     -47.596,
+     -72.315,
+     3338
+    ],
+    [
+     "Gipfel Monte San Lorenzo",
+     -47.591267,
+     -72.3107,
+     3706
+    ]
+   ],
+   "enden": [
+    2472,
+    3015,
+    3209
+   ]
+  }
+ },
+ "wegpunkte_grund": "Lagen nach OpenStreetMap (Refugio Toni Rohrer, Paso del Comedor, Brecha de la Cornisa), nach den Beschreibungen (Summitpost, Pataclimb, AAJ, MEF-Bericht 2009) und nach dem Höhenmodell. Die Punkte der Recherche lagen bis 4 km daneben",
+ "offen_punkte": [
+  "Höhen nur aus Copernicus 30 m. Die Wände sind dadurch runder und flacher als in Wirklichkeit, der Eispilz am Gipfel fehlt.",
+  "Normalweg (De Agostini): Refugio Toni Rohrer, Paso del Comedor und Brecha de la Cornisa liegen nach OpenStreetMap. Lager 1 ist an die Brecha de la Cornisa gelegt, Lager 2, Hombro Norte und der Weg über die Hochfläche sind nach dem Gelände geschätzt.",
+  "Nordgrat (Calvo, de la Cruz): Nur die Nordwand des Grats über dem De-Agostini-Gletscher ist belegt, die Rinne und der Weiterweg zum Gipfel sind geschätzt.",
+  "Ostgrat und Nordostwand: Als Lagune im Osten gilt der See zwischen San Lorenzo und Cerro Hermoso (rund 1040 m, die Recherche nannte 1387 m). Die Punkte am Grat liegen auf der Gratschneide des Höhenmodells.",
+  "Südwand, Versuch 2009: Die Rinne zwischen Pilar Sur und Südgipfel ist nach dem Gelände gewählt, die Umkehrhöhe (2450 m) ist geschätzt. Der Zustieg beginnt auf dem Lácteo-Gletscher, das Basislager im Tal des Río Lácteo liegt außerhalb der Karte.",
+  "Südgipfel, Buscaini und Metzeltin: Belegt sind nur Südwand und Westgrat, rund 1700 m. Gelegt ist die Linie über die Gletscherzunge südlich des Pilar Sur auf die Hochfläche und von Westen auf den Südgipfel. Das ist eine Schätzung.",
+  "Südgrat: Nur kurz erwähnt. Die Lagune am Ende des Calluqueo-Gletschers liegt außerhalb der Karte, die Route beginnt auf dem Gletscher. Der Südgipfel wird knapp westlich unter dem höchsten Punkt gequert, im Osten bricht die Wand ab.",
+  "Baumgrenze 1200 m ist aus der Breitenlage geschätzt (Lenga-Wald in Aysén). Schneegrenze 1800 m und Granodiorit nach der Gletscherstudie von 2022, brüchig laut Berichten der Bergsteiger.",
+  "Die Karte ist mit 224 km² größer als in der Liste (113 km²), weil Hütte, Pässe und die Zustiege der Routen außerhalb des Kastens der Liste liegen."
+ ],
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
