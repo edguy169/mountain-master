@@ -3289,7 +3289,7 @@
     "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
     "https://de.wikipedia.org/wiki/Eiger-Nordwand"
    ],
-   "offen": "Jahr 1985 (10. bis 27. März, Winter, SAC-Artikel), Namen Lukeš, Pitelka, Šmíd (Alpinist), benannt nach Toni Hiebeler (SAC-Artikel). Grad 5.8- A3 und 80 Grad, 1400 m. Der Verlauf ist nicht beschrieben, A3 zählt 8. Lage links in der Wand angenommen (wie die anderen tschechischen Linien), Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Jahr 1985 (10. bis 27. März, Winter, SAC-Artikel), Namen Lukeš, Pitelka, Šmíd (Alpinist), benannt nach Toni Hiebeler (SAC-Artikel). Grad 5.8- A3 und 80 Grad, 1400 m. Der Verlauf ist nicht beschrieben, A3 zählt 8. Lage links in der Wand angenommen (wie die anderen tschechischen Linien), Höhen geschätzt. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Nacharbeit 3.2 hat nach einer Beschreibung gesucht und keine lesbare gefunden. Ein Buch von Roger Schäli (Passion Eiger) hat ein Kapitel \"18 harte Tage, Toni-Hiebeler-Gedächtnisweg 1985\", die gelesene Leseprobe enthält nur das Inhaltsverzeichnis. Alpinist nennt 1400 m und 80 Grad. Der Verlauf bleibt geschätzt, Stufe C.",
    "vor_1963": false
   },
   {
@@ -4663,9 +4663,10 @@
    "stufe": "C",
    "quellen": [
     "https://alpinist.com/?p=52536",
-    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/"
+    "https://www.sac-cas.ch/fr/les-alpes/laimant-de-pierre-150-ans-de-fascination-pour-leiger-18594/",
+    "https://www.planetmountain.com/en/news/alpinism/eiger-north-face-english-winter-attempt-of-russian-route.html"
    ],
-   "offen": "Jahr 2006, Winterbegehung 4. bis 17. Februar (SAC-Artikel), vier Namen (Alpinist), Vornamen fehlen. Grad 5.10- A5, A5 zählt 8. Der Verlauf ist nicht beschrieben, alle Zahlen sind geschätzt, wert_eis 5 ist Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Jahr 2006, Winterbegehung 4. bis 17. Februar (SAC-Artikel), vier Namen (Alpinist), Vornamen fehlen. Grad 5.10- A5, A5 zählt 8. Der Verlauf ist nicht beschrieben, alle Zahlen sind geschätzt, wert_eis 5 ist Annahme. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt. Nacharbeit 3.2 hat dazu gelesen (Planetmountain, Bericht über den englischen Versuch 2013). Die Route hat 52 Seillängen bis A5 und wurde im Winter 2006 von Dmitrienko, Arkhipov, Malygin und Tsyganov eröffnet. Sie nimmt eine gerade Linie zwischen der Harlin-Route und der Metanoia. Das passt zur bisherigen Lage zwischen beiden Linien, genauere Punkte nennt keine gelesene Seite. Der Verlauf bleibt deshalb geschätzt, Stufe C.",
    "vor_1963": false
   },
   {
@@ -5096,51 +5097,99 @@
    "verlauf": "gelaende",
    "wegpunkte": [
     {
-     "name": "Station Rotstock",
-     "lat": 46.5773,
-     "lon": 7.98189,
-     "z": 2530,
+     "name": "Einstieg an den Leitern",
+     "lat": 46.5785,
+     "lon": 7.983,
+     "z": 2400,
      "genau": "geschätzt"
     },
     {
-     "name": "Mitte des Klettersteigs",
-     "lat": 46.57765,
-     "lon": 7.98169,
-     "z": 2660,
+     "name": "Ehemalige Station Rotstock",
+     "lat": 46.5779,
+     "lon": 7.9845,
+     "z": 2520,
      "genau": "geschätzt"
     },
     {
-     "name": "Oben Klettersteig",
-     "lat": 46.578,
-     "lon": 7.98149,
-     "z": 2790,
+     "name": "Rinne zwischen Westgrat und Rotstock",
+     "lat": 46.5776,
+     "lon": 7.9857,
+     "z": 2590,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rotstocksattel",
+     "lat": 46.5774,
+     "lon": 7.9863,
+     "z": 2640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rotstock",
+     "lat": 46.5772,
+     "lon": 7.9866,
+     "z": 2662,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Eisenweg an der Westflanke",
-     "von_z": 2530,
-     "bis_z": 2790,
-     "baustein": "Leichter Fels",
+     "name": "Leitern und senkrechte Einstiegsstufe",
+     "von_z": 2400,
+     "bis_z": 2520,
+     "baustein": "Steile Wand",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rotstock-eiger-be-7440/via-ferrata/eiger-rotstock-via-ferrata-664"
+    },
+    {
+     "name": "Alter Steig in der Rinne",
+     "von_z": 2520,
+     "bis_z": 2640,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rotstock-eiger-be-7440/via-ferrata/eiger-rotstock-via-ferrata-664"
+    },
+    {
+     "name": "Sattel zum Gipfel",
+     "von_z": 2640,
+     "bis_z": 2662,
+     "baustein": "Leichter Fels",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 1,
      "haken": 0,
      "fest": "fest",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Eiger"
+     "quelle": "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rotstock-eiger-be-7440/via-ferrata/eiger-rotstock-via-ferrata-664"
     }
    ],
-   "stufe": "C",
+   "stufe": "A",
    "quellen": [
+    "https://summitpost.org/eiger-rotstock/739476",
+    "https://sac-cas.ch/en/huts-and-tours/sac-route-portal/rotstock-eiger-be-7440/via-ferrata/eiger-rotstock-via-ferrata-664",
     "https://de.wikipedia.org/wiki/Eiger",
     "https://alpinist.com/?p=52536"
    ],
-   "offen": "Seit 2000 begehbar (de.wikipedia), Alpinist nennt 1899 und 2000. Länge 260 m, 3 Stunden, PD. Die Höhe des Ausstiegs ist nicht angegeben, ich habe 2790 m aus 2530 m (Station Rotstock) und 260 m Länge gesetzt, das ist ein Rechenwert aus der Quelle und keine Messung. Die Linie ist nur ein Strich ab der Station, Lage geschätzt. Der Klettersteig ist kein Weg zum Gipfel. Alle Wegpunkt-Koordinaten sind geschätzt. Die Höhe jedes Punkts ist die gewollte Höhe und nicht die der Gitterzelle, die Lage ist so gewählt, dass sie zum Höhengitter (swissALTI3D 2 m) an der Wand passt. Steilheit, Griffe, Festigkeit und Gefahrenart der Abschnitte sind aus Grad und Beschreibung geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
+   "offen": "Nacharbeit 3.2 hat den Verlauf nach zwei gelesenen Seiten gesetzt. SAC-Routenportal, Eiger-Rotstock via ferrata, K2, T4+, 260 m Aufstieg, 1 Stunde 15 Minuten. Höhen laut Seite: Beginn der Eisenteile rund 2400 m, ehemalige Station Rotstock rund 2520 m, Sattel rund 2640 m, Gipfel 2662 m. Unten neue Leitern aus Aluminium, oben ein alter Steig mit gehauenen Stufen in der Schlucht zwischen Eiger-Westgrat und Rotstock, dann zurück über die Rinne zum Sattel und ein leichtes Stück zum Gipfel mit Kreuz. Die Schlüsselstelle ist die senkrechte Stufe gleich am Anfang. Geschichte laut SAC: 1899 bis 1903 ein gesicherter Weg von der damaligen Station Rotstock zum Rotstock, später aufgegeben, 1997 wiederentdeckt, um 2000 von Grindelwalder Führern mit Leitern und Seilen neu gesichert. SummitPost nennt rund sechs Leitern von je 4 bis 5 m am unteren Felsriegel von etwa 100 m. Die Linie nach dem Höhenraster, Punkte höchstens 17 m vom Raster. Die Lage der Koordinaten ist geschätzt, die SummitPost-Koordinate des Gipfels (46,57727 / 7,9838) liegt im Raster rund 100 m tiefer als 2662 m und wurde nicht benutzt. Ein Gipfel mit Normalweg ist der Rotstock nicht, der Eiger ist von hier nicht erreichbar. Alle Wegpunkt-Koordinaten sind geschätzt. Das Feld alle_tage bleibt leer, weil keine geöffnete Quelle eine Häufigkeit nennt.",
    "vor_1963": false
   },
   {
