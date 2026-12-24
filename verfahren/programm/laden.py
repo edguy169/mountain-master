@@ -178,7 +178,8 @@ def laden_karte(nr,was=('z','eis','bild','osm')):
         np.save(A+'eis.npy',e);print('Gletscher km²',km(e),flush=True)
         if K.get('tuerme'):import tuerme;tuerme.eis_setzen(nr)
     if 'osm' in was and not os.path.exists(A+'osm.json'):
-        geduldig(d);o=d.osm_alles(*B,teile=int(K.get('osm_teile',max(1,min(10,math.ceil(max(form)*res/12000))))),name='osm_%s%s.json'%(K['_schluessel'],probe()));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
+        # der Kasten steht im Dateinamen, sonst bliebe nach geänderter Grenze die alte Landkarte
+        geduldig(d);o=d.osm_alles(*B,teile=int(K.get('osm_teile',max(1,min(10,math.ceil(max(form)*res/12000))))),name='osm_%s%s_%s.json'%(K['_schluessel'],probe(),'_'.join('%.3f'%v for v in B)));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
     if K['gestein'].get('karte') and not os.path.exists(A+'gestein.npz'):import geologie;geologie.rechnen(nr)
 if __name__=='__main__':
     K=konfig(sys.argv[1])

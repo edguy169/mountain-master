@@ -370,7 +370,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 140.1 Himachal Himalaya, Hanuman Tibba | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 144.1 Kashmir Himalaya, Nun | 2 | 170 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 145.1 Kishtwar | 7 | 1355 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 199.1 Pamir-Alai | 2 | 233 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 199.1 Pamir-Alai | 2 | 233 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 207.1 Panmah Muztagh | 4 | 219 | HMA 8 m, Kachel 370 (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 219.1 High Hindu Kush, Noshaq | 21 | 1325 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 220.1 High Hindu Kush, Baba Tangi | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
@@ -389,7 +389,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 262.1 Gurans Himal, Saipal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 263.1 Meili Snow Mountains | 3 | 263 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 266.1 Trans-Alay Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 268.1 Yazgulem Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 268.1 Yazgulem Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 272.1 Gangdise / Kailash Range | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 288.1 Labuche / Lapche Kang Group | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 291.1 Nalakankar Himal | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |

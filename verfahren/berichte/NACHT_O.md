@@ -6,6 +6,8 @@ Läuft seit dem 24.12.2026, 22:31 Uhr. Eine Zeile je Karte, laufend ergänzt.
 |---|---|---|---|---|---|---|
 | 266.1 Lenin Peak | 413 km² (Liste 113) | 126.118 | 29, 2 | 13,8 | ja, ja | 70 von 92, bis 2,3 km |
 | 245.1 Ismoil Somoni | 606 km² (Liste 436) | 236.829 | 61, 6 | 31,4 | ja, ja | 222 von 305, bis 11,4 km (Pik Leningrad) |
+| 199.1 Pamir-Alai | 303 km² (Liste 233) | 135.201 | 35, 4 | 30,2 | ja, ja | 122 von 197, bis 33 km (Pik Slesova im falschen Tal) |
+| 268.1 Independence Peak | 198 km² (Liste 113) | 56.364 | 16, 4 | 9,4 | ja, ja | 28 von 71, bis 2,2 km |
 
 ## Höhen der NASA
 
@@ -35,6 +37,8 @@ Die ersten vier brauchen den Schlüssel also nicht und werden zuerst gebaut.
 - Agenten laufen mit Opus 5.6.
 - **266.1.** Größer als in der Liste, weil die belegten Überschreitungen und Südrouten den Platz brauchen. Schneegrenze (4.700 m) und Wiese (4.200 m) geschätzt. Der Normalweg geht vom Lager 3 in den Sattel, nicht über den höchsten Punkt der Rasdelnaja. Der Felsgendarm der Südwestrippe ist im 30-m-Gelände kaum zu sehen und hat nur ein Kletterfeld. Eine Meldung der Lageprüfung (Westrippe des Oktjabrski) ist angesehen und kein Fehler.
 - **245.1.** Größer als in der Liste, weil drei Überschreitungen außerhalb des Kastens beginnen, Kasten in `daten/karten.json` angepasst. Pik Chochlow, Iswestija, Clara Zetkin und Patriot sind im Gelände 108 bis 177 m niedriger als in der Landkarte und so gelassen. Genaue Linien in den Wänden und Gestein geschätzt. Drei Meldungen der Lageprüfung angesehen, sie meinen Nebengipfel und sind kein Fehler.
+- **199.1.** Pik Slesova stand in Liste und Recherche 33 km zu weit westlich, richtig ist 39.6114, 70.3066 (Landkarte und zwei Kletterseiten). Kartenliste und Kasten berichtigt, die Recherche nicht. Zwei Türme nachgeformt, weil sie in den Höhen fehlen, Form geschätzt. **Schwach:** Drei Linien der Wall of Dykes (The Last Laugh, Vivere la Vita, The Philosopher’s Stone) weichen in Wandmitte bis 100 m aus und kreuzen sich, auch nach drei Bauten. Die Einstiege am Pik Slesova liegen 100 bis 300 m zu hoch, die Routen sind dort zu kurz.
+- **268.1.** Größer wegen des Zustiegs von Süden. Gestein Granit und Baumgrenze geschätzt. Bei Kondakow, Staroselz, Studenin und Chazkewitsch ist nur die Bergseite belegt. Pik Tumanny ist nicht eindeutig (Landkarte 6.542 m, Gelände 6.460 m) und fehlt unter den Nebengipfeln.
 
 ## Hängt
 
@@ -45,3 +49,5 @@ Bisher nichts.
 Der Vorschlag ist jeweils schon umgesetzt.
 
 1. **221.1 teilen?** Ja, sonst würde eine Karte 97 km Leere umfassen.
+2. **Recherche zum Pik Slesova berichtigen?** Vorschlag: ja, eine Notiz mit der richtigen Lage. Die Karte stimmt schon, die Recherche ist unverändert.
+3. **199.1 in zwei Karten teilen, weil die Ziele 20 km auseinanderliegen?** Vorschlag: nein, dazwischen stehen bekannte Berge (Pik Alexander Blok, Piramidalny, Asan).
