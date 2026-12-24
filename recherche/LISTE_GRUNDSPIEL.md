@@ -214,7 +214,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 166.1 Tahquitz (1 Ziele, 10 Einträge)
 
-- [x] Tahquitz Rock (2351 m), 10, `recherche/massiv_132/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK.json`
+- [x] Tahquitz Rock (2438 m, Höhe berichtigt), 10, `recherche/massiv_132/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK.json`
 
 ## Stück 183.1 Eldorado Canyon und Flatirons (2 Ziele, 0 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 

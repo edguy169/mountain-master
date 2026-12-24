@@ -1,9 +1,9 @@
 {
  "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SAN_JACINTO_MOUNTAINS_TAHQUITZ_ROCK",
  "name": "Tahquitz Rock",
- "hoehe": 2351,
- "lat": 33.75982,
- "lon": -116.68473,
+ "hoehe": 2438,
+ "lat": 33.7602,
+ "lon": -116.6833,
  "gestein": [
   {
    "was": "Fels",
@@ -16,14 +16,14 @@
   {
    "art": "gipfel",
    "name": "Tahquitz Rock",
-   "lat": 33.75982,
-   "lon": -116.68473,
-   "z": 2351,
+   "lat": 33.7602,
+   "lon": -116.6833,
+   "z": 2438,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
-   "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
-   "bemerkung": "Höhe wie in der Liste. Das Raster steigt hinter dem Felsen weiter an."
+   "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+   "bemerkung": "Rund 8000 Fuß. Der höchste Punkt liegt ein Stück hinter der Kletterwand."
   },
   {
    "art": "markant",
@@ -76,93 +76,115 @@
      "lat": 33.7602,
      "lon": -116.6861,
      "z": 2185,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Kaminreihe",
-     "lat": 33.76005,
-     "lon": -116.6856,
-     "z": 2245,
-     "genau": "belegt"
+     "name": "Baum nach dem Quergang",
+     "lat": 33.76012,
+     "lon": -116.6857,
+     "z": 2230,
+     "genau": false
     },
     {
-     "name": "Oberer Baum",
-     "lat": 33.7599,
-     "lon": -116.68515,
-     "z": 2305,
-     "genau": "belegt"
+     "name": "Große Kiefer auf dem Band",
+     "lat": 33.75998,
+     "lon": -116.68525,
+     "z": 2290,
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Risse",
+     "name": "Leichte Platte und kaminartige Stellen, kurzer Quergang nach links zum Baum (rund 60 und 15 Fuß)",
      "von_z": 2185,
-     "bis_z": 2245,
-     "baustein": "Riss",
+     "bis_z": 2230,
+     "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/v/106814123"
+     "quelle": "https://summitpost.org/the-trough/159896"
     },
     {
-     "name": "Kamine",
-     "von_z": 2245,
-     "bis_z": 2305,
-     "baustein": "Kamin",
+     "name": "Enger Riss und ausgesetzte Plattenstelle nach rechts zur großen Kiefer",
+     "von_z": 2230,
+     "bis_z": 2290,
+     "baustein": "Riss",
      "fels": 4,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/v/106814123"
-    },
-    {
-     "name": "Ausstieg über Stufen",
-     "von_z": 2305,
-     "bis_z": 2351,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 4,
      "haken": 0,
-     "fest": "normal",
+     "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/v/106814123"
+     "quelle": "https://summitpost.org/the-trough/159896"
+    },
+    {
+     "name": "Leichtes Gelände zur nächsten Kiefer und über eine runde Platte aus der Wand",
+     "von_z": 2290,
+     "bis_z": 2348,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-trough/159896"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/v/106814123",
-    "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+    "https://en.Wikipedia.com/wiki/Tahquitz_Peak",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/the-trough/159896"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Eine der ersten Routen am Felsen, im August 1936 wenige Tage nach dem Fingertip Traverse begangen.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 400 Fuß Kletterei in 3 bis 4 Seillängen, danach Kraxelgelände.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz The Trough 5.4 route description pitches",
+    "Tahquitz The Trough 5.4 pitch by pitch trip report",
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -193,41 +215,55 @@
      "lat": 33.75965,
      "lon": -116.68615,
      "z": 2190,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Baum unter dem Überhang",
+     "lat": 33.75965,
+     "lon": -116.68605,
+     "z": 2215,
+     "genau": false
     },
     {
      "name": "Stand vor dem Quergang",
      "lat": 33.75965,
      "lon": -116.6857,
      "z": 2250,
-     "genau": "belegt"
+     "genau": false
     },
     {
      "name": "Lunch Ledge",
      "lat": 33.75972,
      "lon": -116.68535,
      "z": 2285,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung und Risse",
+     "name": "Rinne zu einem Baum unter einem Überhang (Kraxelgelände)",
      "von_z": 2190,
-     "bis_z": 2250,
-     "baustein": "Verschneidung",
+     "bis_z": 2215,
+     "baustein": "Rinne",
      "fels": 3,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -235,51 +271,82 @@
      "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
     },
     {
-     "name": "Quergang an den Fingerspitzen",
+     "name": "Links um den Überhang und rechtsgeneigte Verschneidung zum Anpressen",
+     "von_z": 2215,
+     "bis_z": 2250,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    },
+    {
+     "name": "Quergang an den Fingerspitzen, dann dem Riss nach links oben folgen",
      "von_z": 2250,
      "bis_z": 2285,
      "baustein": "Quergang",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 68,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
-    },
-    {
-     "name": "Platten zum Ausstieg",
-     "von_z": 2285,
-     "bis_z": 2351,
-     "baustein": "Platte",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 3,
-     "haken": 1,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    },
+    {
+     "name": "Von der Lunch Ledge rechts eine Rinne und Plattenstufen hinauf",
+     "von_z": 2285,
+     "bis_z": 2348,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1",
-    "https://www.mountainproject.com/forum/message/120653829"
+    "https://www.mountainproject.com/forum/message/120653829",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://www.ukclimbing.com/logbook/crags/tahquitz_rock-4927/fingertip_traverse-743310"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Als Datum der ersten Begehung steht einmal der 19. August, einmal der 19. September 1936.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 500 Fuß in 4 Seillängen. Als Datum der ersten Begehung steht einmal der 19. August, einmal der 19. September 1936.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz Fingertip Traverse 5.3 pitch by pitch description",
+    "Tahquitz Fingertip Traverse trip report pitches lieback traverse Lunch Ledge",
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -309,41 +376,55 @@
      "lat": 33.75955,
      "lon": -116.68612,
      "z": 2192,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Unter dem Bogen",
+     "name": "Band mit der großen Kiefer",
+     "lat": 33.75955,
+     "lon": -116.6859,
+     "z": 2235,
+     "genau": false
+    },
+    {
+     "name": "Hängender Stand unter dem Bogen",
      "lat": 33.75955,
      "lon": -116.68572,
-     "z": 2245,
-     "genau": "belegt"
+     "z": 2250,
+     "genau": false
     },
     {
      "name": "Lunch Ledge",
      "lat": 33.75972,
      "lon": -116.68535,
      "z": 2285,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Rote Verschneidung",
+     "name": "Rote Verschneidung, Anpressen und Spreizen, zum Band mit der Kiefer (über 40 m)",
      "von_z": 2192,
-     "bis_z": 2245,
+     "bis_z": 2235,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -351,51 +432,82 @@
      "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
     },
     {
-     "name": "Bogen, Gegendruck und Klemmen",
-     "von_z": 2245,
+     "name": "Durch große Blöcke (rund 40 Fuß), dann Wandquergang nach links unter den Bogen",
+     "von_z": 2235,
+     "bis_z": 2250,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
+    },
+    {
+     "name": "Unter dem Bogen Gegendruck und Klemmen, am Ende über den kleinen Überhang",
+     "von_z": 2250,
      "bis_z": 2285,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 3,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
-    },
-    {
-     "name": "Kopfwand und Reibungsplatte",
-     "von_z": 2285,
-     "bis_z": 2351,
-     "baustein": "Platte",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
+    },
+    {
+     "name": "Blockige orange Kopfwand, Wulst und Reibungsplatte mit Haken (5.4)",
+     "von_z": 2285,
+     "bis_z": 2348,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105798877/fingertrip"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105798877/fingertrip",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/fingertrip/160116"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Vier Seillängen.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 400 Fuß in 4 Seillängen.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz Fingertrip 5.7 pitches Lunch Ledge description",
+    "Tahquitz Fingertrip 5.7 trip report pitch arch Lunch Ledge",
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -438,10 +550,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -481,7 +600,7 @@
     {
      "name": "Platten zum Ausstieg",
      "von_z": 2285,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
@@ -493,12 +612,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Fingergrip_31309.html"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Fingergrip_31309.html",
-    "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1"
+    "https://www.mountainproject.com/route/105800087/fingertip-traverse?print=1",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Teilt den Anfang mit dem Fingertip Traverse. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
    "gesucht": [
@@ -525,7 +661,7 @@
    "frei_bis_1962": true,
    "grad_original": "YDS 5.9",
    "grad_uiaa": "VI",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -535,41 +671,48 @@
      "lat": 33.75935,
      "lon": -116.6854,
      "z": 2250,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Nische am ersten Stand",
+     "lat": 33.7594,
+     "lon": -116.68528,
+     "z": 2275,
+     "genau": false
     },
     {
      "name": "Unter dem Dach",
      "lat": 33.75945,
      "lon": -116.68515,
-     "z": 2295,
-     "genau": "belegt"
+     "z": 2300,
+     "genau": false
     },
     {
-     "name": "Ende der Verschneidung",
-     "lat": 33.75962,
-     "lon": -116.68495,
-     "z": 2330,
-     "genau": "belegt"
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Verschneidung mit Klemmrissen",
+     "name": "Schwere erste Züge zu einem Stand in einer kleinen Nische (5.9)",
      "von_z": 2250,
-     "bis_z": 2295,
+     "bis_z": 2275,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 85,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
@@ -577,51 +720,66 @@
      "quelle": "https://www.mountainproject.com/route/105794117/open-book"
     },
     {
-     "name": "Dach und breiter Riss",
-     "von_z": 2295,
-     "bis_z": 2330,
+     "name": "Anpressen an einem 4 Zoll breiten Riss, über 60 Fuß, bis zu einer kleinen Höhle (5.9)",
+     "von_z": 2275,
+     "bis_z": 2300,
      "baustein": "Riss",
-     "fels": 7,
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105794117/open-book"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 2330,
-     "bis_z": 2351,
-     "baustein": "Leichter Fels",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 85,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/105794117/open-book"
+    },
+    {
+     "name": "Über das Dach aus der Nische, linker Riss der Verschneidung, Platte und leichtes Dach (5.6)",
+     "von_z": 2300,
+     "bis_z": 2348,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105794117/open-book"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105794117/open-book",
-    "https://wikipedia.com/wiki/Open_Book_(Tahquitz)"
+    "https://wikipedia.com/wiki/Open_Book_(Tahquitz)",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://gripped.com/?p=37783"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1947 mit Holzkeilen, 1952 frei von Royal Robbins und Don Wilson, damals eine der ersten Stellen im Grad 5.9.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 490 Fuß, 3 Seillängen. 1947 mit Holzkeilen, 1952 frei von Royal Robbins und Don Wilson, damals eine der ersten Stellen im Grad 5.9.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz Open Book 5.9 pitch description roof",
+    "Tahquitz Open Book 5.9 pitches layback crack roof Robbins trip report",
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -664,10 +822,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -707,7 +872,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2295,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Platte",
      "fels": 5,
      "eis": 0,
@@ -719,11 +884,28 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/area/105788031"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Die Gebietsseite nennt die Route in ihrer Auswahl nicht. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
    "gesucht": [
@@ -774,10 +956,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -817,7 +1006,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2315,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
@@ -829,11 +1018,28 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/area/105788031"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Die Gebietsseite nennt die Route in ihrer Auswahl nicht. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
    "gesucht": [
@@ -860,7 +1066,7 @@
    "frei_bis_1962": false,
    "grad_original": "YDS 5.9, früher 5.8 A1",
    "grad_uiaa": "VI",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -870,116 +1076,161 @@
      "lat": 33.7607,
      "lon": -116.6859,
      "z": 2150,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Lange Verschneidung",
-     "lat": 33.76035,
-     "lon": -116.6855,
-     "z": 2225,
-     "genau": "belegt"
+     "name": "Stand nach der ersten Länge",
+     "lat": 33.7605,
+     "lon": -116.68565,
+     "z": 2188,
+     "genau": false
     },
     {
-     "name": "Kamin",
-     "lat": 33.7601,
-     "lon": -116.6851,
-     "z": 2295,
-     "genau": "belegt"
+     "name": "Unter dem Kamin",
+     "lat": 33.7603,
+     "lon": -116.6854,
+     "z": 2239,
+     "genau": false
     },
     {
-     "name": "Dach der letzten Länge",
+     "name": "Ausstieg aus dem Kamin",
+     "lat": 33.76015,
+     "lon": -116.68515,
+     "z": 2276,
+     "genau": false
+    },
+    {
+     "name": "Unter dem letzten Dach",
      "lat": 33.75995,
      "lon": -116.68485,
-     "z": 2335,
-     "genau": "belegt"
+     "z": 2320,
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Risse in flacherem Gelände",
+     "name": "Bänder und Risse, Reibungsstelle unter Überlappungen (rund 150 Fuß, 5.9)",
      "von_z": 2150,
-     "bis_z": 2225,
+     "bis_z": 2188,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Risse in der langen Verschneidung (rund 110 und 95 Fuß, 5.7 und 5.8)",
+     "von_z": 2188,
+     "bis_z": 2239,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 72,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
     },
     {
-     "name": "Handrisse",
-     "von_z": 2225,
-     "bis_z": 2295,
-     "baustein": "Riss",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 80,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "fest",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
-    },
-    {
-     "name": "Kaminausstieg",
-     "von_z": 2295,
-     "bis_z": 2335,
+     "name": "Kamin, der oben eng wird, mit sehr ausgesetztem Ausstieg (rund 150 Fuß, 5.9)",
+     "von_z": 2239,
+     "bis_z": 2276,
      "baustein": "Kamin",
-     "fels": 7,
-     "eis": 0,
-     "steil_grad": 85,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
-    },
-    {
-     "name": "Dach und Platten",
-     "von_z": 2335,
-     "bis_z": 2351,
-     "baustein": "Dach und Überhang",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 72,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Weiter über Risse und kleine Dächer (rund 100 Fuß und mehr, 5.8)",
+     "von_z": 2276,
+     "bis_z": 2320,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Nach links geneigte leichte Platten aus der Wand (5.2 bis 5.4)",
+     "von_z": 2320,
+     "bis_z": 2348,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 72,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105798191/whodunit",
-    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/whodunit/292860"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1957 mit etwas Hilfsmitteln, 1966 frei.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 800 Fuß, 6 bis 8 Seillängen. 1957 mit etwas Hilfsmitteln, 1966 frei.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz Whodunit 5.9 trip report pitches chimney finish Northwest Recess",
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully",
+    "Tahquitz Rock Lily Rock summit elevation 8,000 feet"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1022,10 +1273,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1065,7 +1323,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2320,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
@@ -1077,12 +1335,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/route/112807542/south-face?print=1"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://www.mountainproject.com/route/112807542/south-face?print=1",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Lage nach den Angaben von Nachbarrouten links an der Südwand bei den Ski Tracks. Jahr, Erstbegeher und Verlauf waren auf keiner gelesenen Seite zu finden, alles geschätzt.",
    "gesucht": [
@@ -1135,10 +1410,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1178,7 +1460,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2325,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
@@ -1190,12 +1472,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://publications.americanalpineclub.org/articles/13201214749"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://publications.americanalpineclub.org/articles/13201214749",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Route von Tom Higgins mit sechs Seillängen und weiten Abständen zwischen den Sicherungen. Spätestens 1964 begangen, genaues Jahr und Verlauf geschätzt.",
    "gesucht": [
@@ -1229,97 +1528,124 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Westwand",
-     "lat": 33.75975,
-     "lon": -116.6861,
-     "z": 2192,
-     "genau": "belegt"
-    },
-    {
-     "name": "Steile Risse",
-     "lat": 33.7598,
-     "lon": -116.68565,
+     "name": "Fuß der großen Verschneidung",
+     "lat": 33.75935,
+     "lon": -116.6854,
      "z": 2250,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Obere Wand",
-     "lat": 33.75985,
-     "lon": -116.68525,
-     "z": 2300,
-     "genau": "belegt"
+     "name": "Kleines Band rechts der Verschneidung",
+     "lat": 33.75945,
+     "lon": -116.6852,
+     "z": 2285,
+     "genau": false
+    },
+    {
+     "name": "Gute Schuppe",
+     "lat": 33.75955,
+     "lon": -116.6851,
+     "z": 2310,
+     "genau": false
+    },
+    {
+     "name": "Standhaken über der Verschneidung",
+     "lat": 33.75968,
+     "lon": -116.68492,
+     "z": 2338,
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Einstieg",
-     "von_z": 2192,
-     "bis_z": 2250,
+     "name": "Anfang wie Open Book, dann Quergang nach rechts in den Kamin und Riss in gegliederter Wand",
+     "von_z": 2250,
+     "bis_z": 2285,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mechanic-s-route/674403"
+    },
+    {
+     "name": "Riss an einem alten Haken vorbei, abschüssige Wandstelle, dünner Riss zur Schuppe",
+     "von_z": 2285,
+     "bis_z": 2310,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 78,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://angeles.sierraclub.org/node/1726"
+     "quelle": "https://summitpost.org/mechanic-s-route/674403"
     },
     {
-     "name": "Schlüsselseillänge",
-     "von_z": 2250,
-     "bis_z": 2300,
-     "baustein": "Riss",
-     "fels": 6,
+     "name": "Platten und ein Riss in den leichten Kamin oben am Open Book",
+     "von_z": 2310,
+     "bis_z": 2348,
+     "baustein": "Platte",
+     "fels": 5,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 2,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://angeles.sierraclub.org/node/1726"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 2300,
-     "bis_z": 2351,
-     "baustein": "Leichter Fels",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 78,
      "griffe": 3,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://angeles.sierraclub.org/node/1726"
+     "quelle": "https://summitpost.org/mechanic-s-route/674403"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://angeles.sierraclub.org/node/1726",
-    "https://publications.americanalpineclub.org/articles/12198434800/John-Dale-Mendenhall-1911-1983"
+    "https://publications.americanalpineclub.org/articles/12198434800/John-Dale-Mendenhall-1911-1983",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/mechanic-s-route/674403"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1938 von John Mendenhall erstmals frei, damals eine der schwersten Klettereien im Land. Verlauf geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 3 Seillängen. 1938 von John Mendenhall erstmals frei, damals eine der schwersten Klettereien im Land.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz Mechanic's Route 5.8 pitch description"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1365,10 +1691,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1408,7 +1741,7 @@
     {
      "name": "Platten zum Ausstieg",
      "von_z": 2285,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
@@ -1420,12 +1753,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/forum/message/120653829"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://www.mountainproject.com/forum/message/120653829",
-    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Erste Begehung mit Hilfsmitteln, einen Tag nach dem Fingertip Traverse. Partner laut einer Seite Andy Johnson, vielleicht ist Art Johnson gemeint.",
    "gesucht": [
@@ -1481,10 +1831,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1524,7 +1881,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2310,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
@@ -1536,12 +1893,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Verlauf geschätzt.",
    "gesucht": [
@@ -1598,10 +1972,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1641,7 +2022,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2300,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
@@ -1653,12 +2034,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1967 von Bob Kamps und Mark Powell erstmals frei.",
    "gesucht": [
@@ -1713,10 +2111,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1756,7 +2161,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2300,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 4,
      "eis": 0,
@@ -1768,12 +2173,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Drei bis vier Seillängen.",
    "gesucht": [
@@ -1811,41 +2233,55 @@
      "lat": 33.75945,
      "lon": -116.686,
      "z": 2200,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Bat Crack",
+     "name": "Stand über dem Bat Crack",
      "lat": 33.7595,
      "lon": -116.68565,
-     "z": 2245,
-     "genau": "belegt"
+     "z": 2235,
+     "genau": false
     },
     {
-     "name": "Über der Schuppe",
+     "name": "Stand nach dem Batwalk",
+     "lat": 33.75955,
+     "lon": -116.68545,
+     "z": 2265,
+     "genau": false
+    },
+    {
+     "name": "Stand über der Verschneidung",
      "lat": 33.75955,
      "lon": -116.6852,
      "z": 2300,
-     "genau": "belegt"
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Bat Crack",
+     "name": "Bat Crack, ein steiler Riss mit Bohrhaken (5.11a)",
      "von_z": 2200,
-     "bis_z": 2245,
+     "bis_z": 2235,
      "baustein": "Riss",
      "fels": 8,
      "eis": 0,
      "steil_grad": 90,
      "griffe": 2,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": true,
      "gefahr": null,
@@ -1853,51 +2289,81 @@
      "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
     },
     {
-     "name": "Dünne Wandstelle und Schuppe",
-     "von_z": 2245,
-     "bis_z": 2300,
-     "baustein": "Steile Wand",
+     "name": "Dünne Wandstelle, Schuppen und Quergang, der Batwalk (5.11a)",
+     "von_z": 2235,
+     "bis_z": 2265,
+     "baustein": "Quergang",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 88,
-     "griffe": 1,
-     "haken": 2,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
      "fest": "fest",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": null,
      "alle_tage": null,
      "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
     },
     {
-     "name": "Obere Längen",
-     "von_z": 2300,
-     "bis_z": 2351,
-     "baustein": "Riss",
-     "fels": 6,
+     "name": "Dünner, nach rechts geneigter Riss zu einer gebogenen Verschneidung (5.11a)",
+     "von_z": 2265,
+     "bis_z": 2300,
+     "baustein": "Verschneidung",
+     "fels": 8,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 1,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
      "fest": "fest",
-     "markant": false,
+     "markant": true,
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Schuppen und Risse durch die Überhänge aus der Wand (5.9)",
+     "von_z": 2300,
+     "bis_z": 2348,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://stephabegg.com/trip-reports/california/tahquitz-rock-2026/",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://www.mountainproject.com/route/105805108",
+    "https://hopefornourishment.blogspot.com/2011/10/vampire.html"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1959 technisch, 1973 frei.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 400 Fuß, 4 Seillängen. 1959 technisch, 1973 frei.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz The Vampire 5.11a pitches bat crack trip report"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -1940,10 +2406,17 @@
      "genau": "belegt"
     },
     {
-     "name": "Tahquitz Rock",
+     "name": "Ausstieg aus der Wand",
      "lat": 33.75982,
      "lon": -116.68473,
-     "z": 2351,
+     "z": 2348,
+     "genau": false
+    },
+    {
+     "name": "Tahquitz Rock",
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
@@ -1983,7 +2456,7 @@
     {
      "name": "Ausstieg",
      "von_z": 2315,
-     "bis_z": 2351,
+     "bis_z": 2348,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
@@ -1995,12 +2468,29 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.mountainproject.com/forum/message/120703116"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://www.mountainproject.com/forum/message/120703116",
-    "https://www.mountainproject.com/area/105788031"
+    "https://www.mountainproject.com/area/105788031",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Sechs Seillängen, beliebte lange leichte Route. Jahr und Erstbegeher nennt keine Seite.",
    "gesucht": [
@@ -2033,96 +2523,140 @@
    "linie_art": "wand",
    "wegpunkte": [
     {
-     "name": "Fuß der Nordwestseite",
-     "lat": 33.76045,
-     "lon": -116.68575,
-     "z": 2175,
-     "genau": "belegt"
+     "name": "Fuß des Kamins über Lunch Rock",
+     "lat": 33.75985,
+     "lon": -116.68605,
+     "z": 2190,
+     "genau": false
     },
     {
-     "name": "Große Terrasse",
-     "lat": 33.7603,
-     "lon": -116.6853,
-     "z": 2245,
-     "genau": "belegt"
+     "name": "Stand über dem Kamin",
+     "lat": 33.75985,
+     "lon": -116.68582,
+     "z": 2235,
+     "genau": false
     },
     {
-     "name": "Obere Platten",
-     "lat": 33.76005,
-     "lon": -116.68495,
-     "z": 2320,
-     "genau": "belegt"
+     "name": "Kleiner Baum in der Verschneidung",
+     "lat": 33.7598,
+     "lon": -116.6856,
+     "z": 2262,
+     "genau": false
+    },
+    {
+     "name": "Lunch Ledge",
+     "lat": 33.75972,
+     "lon": -116.68535,
+     "z": 2285,
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Unterer Teil",
-     "von_z": 2175,
-     "bis_z": 2245,
-     "baustein": "Leichter Fels",
+     "name": "Kamin und steile Wand in das Verschneidungssystem (über 50 m, 5.6)",
+     "von_z": 2190,
+     "bis_z": 2235,
+     "baustein": "Kamin",
      "fels": 5,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+     "quelle": "https://summitpost.org/angel-s-fright/159900"
     },
     {
-     "name": "Risse und Platten",
-     "von_z": 2245,
-     "bis_z": 2320,
-     "baustein": "Platte",
-     "fels": 5,
+     "name": "Der großen Verschneidung folgen zu einem kleinen Baum (5.4)",
+     "von_z": 2235,
+     "bis_z": 2262,
+     "baustein": "Verschneidung",
+     "fels": 4,
      "eis": 0,
      "steil_grad": 65,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
-    },
-    {
-     "name": "Ausstieg",
-     "von_z": 2320,
-     "bis_z": 2351,
-     "baustein": "Leichter Fels",
-     "fels": 3,
-     "eis": 0,
-     "steil_grad": 45,
-     "griffe": 3,
-     "haken": 1,
+     "griffe": 4,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+     "quelle": "https://summitpost.org/angel-s-fright/159900"
+    },
+    {
+     "name": "Verschneidung, dann ein Fingerriss rechts zur Lunch Ledge (5.5)",
+     "von_z": 2262,
+     "bis_z": 2285,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/angel-s-fright/159900"
+    },
+    {
+     "name": "Zwischen Blöcken und Büschen, schräger Riss und leichte Reibungsplatte (5.4)",
+     "von_z": 2285,
+     "bis_z": 2348,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/angel-s-fright/159900"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "C",
    "quellen": [
-    "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+    "https://en.Wikipedia.com/wiki/Tahquitz_Peak",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/angel-s-fright/159900",
+    "https://rockclimbing.com/routes/North_America/United_States/California/Riverside_County/Tahquitz_Rock/West_Face/Angel_s_Fright_5111.html"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. 1936 etwa einen Monat nach The Trough begangen. Verlauf geschätzt.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. 4 bis 5 Seillängen. 1936 etwa einen Monat nach The Trough begangen.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz Angel's Fright 5.6 route description pitches"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -2148,93 +2682,115 @@
      "lat": 33.7602,
      "lon": -116.6861,
      "z": 2185,
-     "genau": "belegt"
+     "genau": false
     },
     {
-     "name": "Kaminreihe",
-     "lat": 33.76005,
-     "lon": -116.6856,
-     "z": 2245,
-     "genau": "belegt"
+     "name": "Baum nach dem Quergang",
+     "lat": 33.76012,
+     "lon": -116.6857,
+     "z": 2230,
+     "genau": false
     },
     {
-     "name": "Oberer Baum",
-     "lat": 33.7599,
-     "lon": -116.68515,
-     "z": 2305,
-     "genau": "belegt"
+     "name": "Große Kiefer auf dem Band",
+     "lat": 33.75998,
+     "lon": -116.68525,
+     "z": 2290,
+     "genau": false
+    },
+    {
+     "name": "Ausstieg aus der Wand",
+     "lat": 33.75982,
+     "lon": -116.68473,
+     "z": 2348,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Risse",
+     "name": "Leichte Platte und kaminartige Stellen, kurzer Quergang nach links zum Baum (rund 60 und 15 Fuß)",
      "von_z": 2185,
-     "bis_z": 2245,
-     "baustein": "Riss",
+     "bis_z": 2230,
+     "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
-     "haken": 1,
+     "haken": 0,
      "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/v/106814123"
+     "quelle": "https://summitpost.org/the-trough/159896"
     },
     {
-     "name": "Kamine",
-     "von_z": 2245,
-     "bis_z": 2305,
-     "baustein": "Kamin",
+     "name": "Enger Riss und ausgesetzte Plattenstelle nach rechts zur großen Kiefer",
+     "von_z": 2230,
+     "bis_z": 2290,
+     "baustein": "Riss",
      "fels": 4,
      "eis": 0,
      "steil_grad": 65,
      "griffe": 4,
-     "haken": 1,
-     "fest": "fest",
-     "markant": true,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/v/106814123"
-    },
-    {
-     "name": "Ausstieg über Stufen",
-     "von_z": 2305,
-     "bis_z": 2351,
-     "baustein": "Leichter Fels",
-     "fels": 2,
-     "eis": 0,
-     "steil_grad": 40,
-     "griffe": 4,
      "haken": 0,
-     "fest": "normal",
+     "fest": "fest",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/v/106814123"
+     "quelle": "https://summitpost.org/the-trough/159896"
+    },
+    {
+     "name": "Leichtes Gelände zur nächsten Kiefer und über eine runde Platte aus der Wand",
+     "von_z": 2290,
+     "bis_z": 2348,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-trough/159896"
+    },
+    {
+     "name": "Kraxeln über Stufen und Blöcke zum höchsten Punkt (rund 90 Höhenmeter)",
+     "von_z": 2348,
+     "bis_z": 2438,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "fest",
+     "markant": null,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/tahquitz-rock-lily-rock/152259"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/v/106814123",
-    "https://en.Wikipedia.com/wiki/Tahquitz_Peak"
+    "https://en.Wikipedia.com/wiki/Tahquitz_Peak",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/the-trough/159896"
    ],
    "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Gleiche Linie wie The Trough.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz The Trough 5.4 route description pitches",
+    "Tahquitz The Trough 5.4 pitch by pitch trip report",
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
    "vor_1963": null,
    "gleich_wie": "ROUTE_TAHQUITZ_ROCK_THE_TROUGH"
@@ -2260,26 +2816,33 @@
      "lat": 33.7618,
      "lon": -116.6848,
      "z": 2175,
-     "genau": "belegt"
+     "genau": false
     },
     {
      "name": "Steile Schuttrinne",
      "lat": 33.761,
      "lon": -116.6841,
      "z": 2254,
-     "genau": "geschätzt"
+     "genau": false
+    },
+    {
+     "name": "Sattel südöstlich des Gipfels",
+     "lat": 33.7597,
+     "lon": -116.6826,
+     "z": 2400,
+     "genau": false
     },
     {
      "name": "Tahquitz Rock",
-     "lat": 33.75982,
-     "lon": -116.68473,
-     "z": 2351,
+     "lat": 33.7602,
+     "lon": -116.6833,
+     "z": 2438,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Nordrinne",
+     "name": "Untere Nordrinne (Gelände der Klasse 3)",
      "von_z": 2175,
      "bis_z": 2254,
      "baustein": "Rinne",
@@ -2292,38 +2855,52 @@
      "markant": false,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+     "quelle": "https://summitpost.org/north-gulley-ascent-descent/160184"
     },
     {
-     "name": "Stufen zum höchsten Punkt",
+     "name": "Weiter in der Nordrinne bis zum Sattel (rund 500 Fuß Kraxelei)",
      "von_z": 2254,
-     "bis_z": 2351,
+     "bis_z": 2400,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/north-gulley-ascent-descent/160184"
+    },
+    {
+     "name": "Vom Sattel nach Nordwesten über leichten Fels zum höchsten Punkt",
+     "von_z": 2400,
+     "bis_z": 2438,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 38,
      "griffe": 3,
      "haken": 0,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": false,
-     "gefahr": null,
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.mountainproject.com/route/105798191/whodunit"
+     "quelle": "https://hundredpeaks.org/guides/28a.htm"
     }
    ],
    "stufe": "B",
    "quellen": [
     "https://www.mountainproject.com/route/105798191/whodunit",
-    "https://www.mountainproject.com/forum/message/120703116"
+    "https://www.mountainproject.com/forum/message/120703116",
+    "https://summitpost.org/tahquitz-rock-lily-rock/152259",
+    "https://summitpost.org/north-gulley-ascent-descent/160184",
+    "https://hundredpeaks.org/guides/28a.htm"
    ],
-   "offen": "Wegpunkte auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg zu Fuß. Wegpunkte stehen in Aufstiegsrichtung.",
+   "offen": "Wegpunkte auf dem Höhenraster geschätzt. Üblicher Rückweg zu Fuß, hier in Aufstiegsrichtung. Daneben gibt es den Abstieg über die Friction Route an der Südseite.",
    "gesucht": [
-    "Tahquitz Rock classic routes first ascent years Trough Fingertrip Open Book Whodunit Mechanic's Route history",
-    "Tahquitz 1936 The Trough first ascent Jim Smith; Open Book Royal Robbins 1952; Jonah; Chingadera; The Swallow; The Blank first ascent",
-    "Tahquitz Fingergrip Swallow Blank Jonah Chingadera first ascent mountainproject FA",
-    "Tahquitz Mechanic's Route White Maiden's Walkway Angel's Fright Left Ski Track Fingertip Traverse first ascent year grade",
-    "\"Fingergrip\" Tahquitz 5.8 first ascent Wilts; \"The Swallow\" 5.10 Tahquitz FA; \"The Blank\" Tahquitz 5.10 FA",
-    "Tahquitz \"Chingadera\" 5.11 first free ascent \"Jonah\" route mountainproject"
+    "Tahquitz north side descent walk off Lunch Rock class 3 gully"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
