@@ -39,13 +39,18 @@ public enum Unfallursache : byte { Sturz, Steinschlag, Eisschlag, Lawine, Spalte
 /// <summary>Wie es ausging, so grob wie in den Tabellen des Konzepts. Welche Verletzung es genau wird, rechnet der Körper (S3.4).</summary>
 public enum Unfallfolge : byte { Heil, Leicht, Schwer, Tot }
 
+/// <summary>Was bei einem gehaltenen Sturz genau geschah, fürs Erzählen. Am Ausgang ändert es nichts.</summary>
+public enum Hergang : byte { Normal, WechteBricht, FixseilReisst, HakenReisst }
+
 /// <summary>Ein Sturz oder Treffer.</summary>
 /// <param name="HoeheM">Wie tief er gefallen ist, 0 wenn er nicht fiel.</param>
 /// <param name="Gehalten">Das Seil, der Partner oder er selbst hat ihn gehalten.</param>
 /// <param name="Stufe">Beim Blitz steht die Stufe schon fest: 1 leicht, 2 mittel, 3 schwer, 4 sehr schwer. Sonst null.</param>
 /// <param name="Stunde">Wie viele Stunden nach Beginn des Stücks es geschah.</param>
 /// <param name="InDerSpalte">Er liegt in einer Spalte und muss erst heraus (P113).</param>
-public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false);
+/// <param name="Lage">Wie er nach einer Lawine liegt (P72), sonst null.</param>
+/// <param name="Retter">Wer ihn aus der Lawine gegraben hat, null wenn niemand graben musste oder konnte.</param>
+public sealed record Unfall(Unfallursache Ursache, Unfallfolge Folge, double HoeheM, bool Gehalten, double Stunde = 0, int? Stufe = null, bool InDerSpalte = false, Hergang Hergang = Hergang.Normal, Gefahren.Verschuettung? Lage = null, int? Retter = null);
 
 /// <summary>
 /// Das Ergebnis einer Bewegung für einen Kletterer (Auftrag S3). S3a füllt es, S3b macht daraus Energie, Kälte und Verletzung.

@@ -8930,6 +8930,24 @@
    "leute": [],
    "werte": [],
    "person": []
+  },
+  {
+   "nr": 456,
+   "regel": [
+    "P323"
+   ],
+   "wo": "Am Berg",
+   "wann": "Am Fuß des Abstiegs, von dort geht es unten herum zurück zum Ausgangspunkt",
+   "auswahl": [],
+   "beispiel": "Unten bist du, nur auf der falschen Seite. Also außen herum",
+   "kennung": "berg.rueckweg",
+   "gruppe": "Gipfel und Abstieg",
+   "haeufig": false,
+   "leute": [],
+   "werte": [
+    "ort"
+   ],
+   "person": []
   }
  ]
 }

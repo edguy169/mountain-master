@@ -51,7 +51,9 @@ public sealed record Kletterplan(Geher Wer, bool Vorn, bool Wuerfelt, Punktstand
 /// <param name="Stunden">So lange dauert es, wenn es klappt.</param>
 /// <param name="HakenVerbraucht">So viele Haken bleiben stecken, die Bohrhaken mitgezählt.</param>
 /// <param name="NurSicherung">Davon die auf Strecken, die man frei klettert.</param>
-public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht, double Bohrhaken = 0, double NurSicherung = 0)
+/// <param name="GriffGehalten">Chance, dass einem unterwegs ein Griff ausbricht und er sich hält.</param>
+/// <param name="Sichert">Was der Vorsteiger zwischen sich und den Stand legt, null wenn er nicht so gesichert wird.</param>
+public sealed record Versuchsplan(Hindernis Hindernis, double Stunden, IReadOnlyList<Kletterplan> Leute, double HakenVerbraucht, double Bohrhaken = 0, double NurSicherung = 0, double GriffGehalten = 0, Zwischensicherung? Sichert = null)
 {
     public bool Geht => Hindernis == Hindernis.Keins;
     internal static Versuchsplan Nein(Hindernis h) => new(h, 0, Array.Empty<Kletterplan>(), 0);
@@ -103,6 +105,12 @@ public sealed record Ergebnis(Ausgang Ausgang, Hindernis Hindernis, double Stund
     public bool SeilKlemmt { get; init; }
     /// <summary>Verbrauchte Stücke Fixseil.</summary>
     public int FixseilStuecke { get; init; }
+    /// <summary>Wer vorstieg, null wenn sie nicht einer nach dem anderen klettern.</summary>
+    public int? Vorn { get; init; }
+    /// <summary>So viele Bohrhaken haben sie gesetzt, im Mittel gerechnet.</summary>
+    public double Bohrhaken { get; init; }
+    /// <summary>Wem ein Griff ausbrach, ohne dass er stürzte (P71).</summary>
+    public IReadOnlyList<int> Griffe { get; init; } = Array.Empty<int>();
 }
 
 /// <summary>Was jemandem an einer Stelle droht, als Chance und ohne Wurf. Jede Zahl heißt schwer verletzt oder tot, so zählt es beim Entscheiden (P170).</summary>

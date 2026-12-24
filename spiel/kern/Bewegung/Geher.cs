@@ -14,6 +14,8 @@ public sealed class Geraet
     public int? Gekauft { get; set; }
     /// <summary>Tag des letzten Einsatzes seit Weltbeginn. Schlechter wird es höchstens einmal am Tag, siehe <see cref="Abnutzung"/>.</summary>
     internal int BenutztAm { get; set; } = -1;
+    /// <summary>Ein Seil, von dem sie ein Stück abschneiden mussten (P125).</summary>
+    public bool Halb { get; set; }
     /// <summary>Zahlen des Modells, einmal ausgelesen.</summary>
     public Geraetewerte Werte { get; }
     public Geraet(Modell modell, Geraetezustand zustand = Geraetezustand.Gut) { Modell = modell; Zustand = zustand; Werte = new Geraetewerte(modell); }
@@ -78,7 +80,7 @@ public sealed class Ausstattung
     /// <summary>Aus dem Spielstand: Das war schon verloren.</summary>
     internal void MerkeVerloren(string teil) => _verloren.Add(teil);
     /// <summary>Ändert sich, sobald etwas dazukommt, fehlt oder schlechter wird.</summary>
-    internal int Stempel { get { int h = _verloren.Count * 7919; foreach (var (t, g) in _teile) h += t.GetHashCode(StringComparison.Ordinal) * ((int)g.Zustand + 1); return h; } }
+    internal int Stempel { get { int h = _verloren.Count * 7919; foreach (var (t, g) in _teile) h += t.GetHashCode(StringComparison.Ordinal) * ((int)g.Zustand + 1 + (g.Halb ? 7 : 0)); return h; } }
     /// <summary>Was unterwegs verloren ging.</summary>
     public IReadOnlyCollection<string> Verloren => _verloren;
     /// <summary>Hatte er es dabei, und es ist kaputt oder verloren?</summary>

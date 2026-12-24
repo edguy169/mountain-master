@@ -40,6 +40,8 @@ public sealed class Notfallregeln
     private readonly JsonElement _jahreswerte; private readonly Tabelle _irrtum;
 
     public double StundenAmTag { get; }
+    /// <summary>So lange packen die anderen, bevor sie das Lager verlassen (P192).</summary>
+    public double PackenTage { get; }
     public double SteilMJeStunde => _steil;
     public (double Von, double Bis) BergrettungStunden { get; }
     public (double Von, double Bis) SeltenTage { get; }
@@ -75,7 +77,7 @@ public sealed class Notfallregeln
         _nachNummer = W(g.GetProperty("nach_nummer")).ToDictionary(p => int.Parse(p.Key, System.Globalization.CultureInfo.InvariantCulture), p => p.Value); _nachLand = W(g.GetProperty("nach_land")); _angenommen = W(g.GetProperty("angenommen"));
         foreach (var m in daten("massivliste").EnumerateArray()) if (m.TryGetProperty("land", out var l) && l.ValueKind == JsonValueKind.String) _land[m.GetProperty("nr").GetInt32()] = l.GetString()!.Split(';')[0].Trim();
         var re = daten("rettung_regionen"); _jahre = Jahreswerte.Ganze(re.GetProperty("jahre")); _regionen = re.GetProperty("regionen").EnumerateObject().ToDictionary(p => p.Name, p => p.Value.EnumerateArray().Select(x => Stufe(x.GetString()!)).ToArray(), StringComparer.Ordinal);
-        var k = daten("wenn_es_schiefgeht"); var h = k.GetProperty("rettung_helfer"); _helfer = new[] { (int)Z(h, "flach"), (int)Z(h, "schnee"), (int)Z(h, "steil") }; _ueber7000Helfer = (int)Z(h, "ueber_7000_mehr"); _irrtum = new Tabelle(k.GetProperty("irrtum_fuehrung")); _jahreswerte = daten("werte_nach_jahr");
+        PackenTage = Z(daten("leiten").GetProperty("rueckmarsch"), "packen_tage"); var k = daten("wenn_es_schiefgeht"); var h = k.GetProperty("rettung_helfer"); _helfer = new[] { (int)Z(h, "flach"), (int)Z(h, "schnee"), (int)Z(h, "steil") }; _ueber7000Helfer = (int)Z(h, "ueber_7000_mehr"); _irrtum = new Tabelle(k.GetProperty("irrtum_fuehrung")); _jahreswerte = daten("werte_nach_jahr");
         Verschollen = new Verschollenregeln(daten("verschollen")); Heimweg = new Heimwegregeln(k.GetProperty("heimweg_allein"), k.GetProperty("verletzt_heim"));
         foreach (string region in _nachNummer.Values.Concat(_nachLand.Values).Concat(_angenommen.Values)) if (!_regionen.ContainsKey(region)) throw new InvalidDataException("Rettung, Region " + region);
     }

@@ -193,6 +193,10 @@ public static class TourwertungTests
         BewegungHilfe.Nahe(e.Von(1)!.Ansehen * 1.5, e.Von(2)!.Ansehen, .01, "erste Frau in der Eiger-Nordwand, in der Szene mal 1,5"); BewegungHilfe.Nahe(100 * 5 * .1, e.Von(2)!.Ruhm, .01, "draußen mal 5"); Ist.Gleich(0.0, e.Von(1)!.Ruhm, "ihr Partner hat davon nichts");
         var c = new Buehne(Ort.Eiger, 1966); c.Frauen.Add(2); var v2 = new Schreiber(c, new(1966, 7, 20), false, "Eiger", Nordwand, Freunde).Route(Nordwand, Zwei).Oben("Eiger", Zwei).V; Ist.Gleich(c.W.Rechne(v2).Von(1)!.Ansehen, c.W.Rechne(v2).Von(2)!.Ansehen, "nach 1964 nicht mehr");
         v2.Vorfaelle.Add(new(1, Vorfallart.Tot, 0, new(1966, 7, 21), 5)); BewegungHilfe.Nahe(100 * 2 * .1, c.W.Rechne(v2).Von(2)!.Ruhm, .01, "ein Unglück bringt Schlagzeilen"); BewegungHilfe.Nahe(70 * c.R.StufeMal(c.W.Rechne(v2).Beste!.Stufe), c.W.Rechne(v2).Von(1)!.Ansehen, .01, "wer oben war und stirbt, behält sein Ansehen");
+        // Für tot gehalten und zurück: feste 300 statt Berg mal 2, nur für ihn (S4.4b)
+        var d = new Buehne(Ort.Eiger, 1966); var v3 = new Schreiber(d, new(1966, 7, 20), false, "Eiger", Nordwand, Freunde).Route(Nordwand, Zwei).Oben("Eiger", Zwei).V; double ohne = d.W.Rechne(v3).Von(2)!.Ruhm, partner = d.W.Rechne(v3).Von(1)!.Ruhm;
+        v3.Vorfaelle.Add(new(2, Vorfallart.Vermisst, 0, new(1966, 7, 23), 5)); BewegungHilfe.Nahe(ohne + 300 * .1, d.W.Rechne(v3).Von(2)!.Ruhm, .01, "alle hielten ihn für tot, und er kommt zurück"); Ist.Gleich(partner, d.W.Rechne(v3).Von(1)!.Ruhm, "sein Partner hat davon nichts");
+        v3.Vorfaelle.Add(new(2, Vorfallart.Gerettet, 0, new(1966, 7, 24), 5)); BewegungHilfe.Nahe(ohne + 300 * .1, d.W.Rechne(v3).Von(2)!.Ruhm, .01, "statt Berg mal 2, nicht dazu"); v3.Vorfaelle.Add(new(2, Vorfallart.Tot, 0, new(1966, 7, 22), 5)); Ist.Wahr(d.W.Rechne(v3).Von(2)!.Ruhm < 300 * .1, "wer wirklich tot ist, kommt nicht zurück");
     }
 
     [Pruefung]

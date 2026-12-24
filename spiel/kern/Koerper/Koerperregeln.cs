@@ -33,6 +33,8 @@ public sealed partial class Koerperregeln
     // Auszehrung
     private readonly double[] _zehrAb, _zehr, _festAb, _fest;
     private readonly double _zehrFlasche, _zehrNie, _festHoehle;
+    /// <summary>So oft wacht man nachts rechtzeitig auf, wenn man normal schläft.</summary>
+    internal double RechtzeitigWach { get; }
     private readonly Tabelle _zehrKoennen;
     private readonly double[] _zurueckAb, _zurueck;
     // Klettern
@@ -74,7 +76,7 @@ public sealed partial class Koerperregeln
         _alterKraft = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("Kraft")); _alterAusdauer = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("Ausdauer"));
         _alterWand = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("SteileWand")); _alterTritt = new Tabelle(d.GetProperty("alter_hoechstens").GetProperty("Frontzacken"));
         _dauerJahre = Z(d.GetProperty("alter_hoechstens"), "je_dauerschaden_jahre"); _dauerJahreBis = Z(d.GetProperty("alter_hoechstens"), "dauerschaden_hoechstens_jahre");
-        double merktLeicht = Z(r.GetProperty("merkt_gefahr_mal"), "leicht"), merktTief = Z(r.GetProperty("merkt_gefahr_mal"), "tief");
+        double merktLeicht = Z(r.GetProperty("merkt_gefahr_mal"), "leicht"), merktTief = Z(r.GetProperty("merkt_gefahr_mal"), "tief"); RechtzeitigWach = Z(r.GetProperty("merkt_gefahr_mal"), "rechtzeitig_wach");
 
         var a = d.GetProperty("auszehrung");
         (_zehrAb, _zehr) = Reihe(a.GetProperty("je_woche_ab_m")); (_festAb, _fest) = Reihe(a.GetProperty("festsitzen_je_tag_ab_m")); (_zurueckAb, _zurueck) = Reihe(a.GetProperty("zurueck_je_woche"));

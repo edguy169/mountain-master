@@ -41,7 +41,7 @@
   "alter": {"35": 1, "45": 0.92, "55": 0.83, "65": 0.74, "70": 0.7, "75": 0.66, "80": 0.62},
   "schnell_langsam": 0.12,
   "schlaf_gestoert": 0.15,
-  "merkt_gefahr_mal": {"_": "Leichter und tiefer Schlaf (P15)", "leicht": 1.2, "tief": 0.78}
+  "merkt_gefahr_mal": {"_": "Leichter und tiefer Schlaf (P15). So oft wacht man normal rechtzeitig auf, entschieden am 24.12.2026 (S4.4b)", "leicht": 1.2, "tief": 0.78, "rechtzeitig_wach": 0.5}
  },
  "alter_hoechstens": {
   "Kraft": {"35": 10, "45": 9.9, "55": 9.5, "65": 8.9, "70": 8.5, "75": 8, "80": 7.6},

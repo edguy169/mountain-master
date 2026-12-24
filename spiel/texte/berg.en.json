@@ -2733,6 +2733,12 @@
   "9": {"leute": "gruppe", "text": "You shake hands at {ort}, rather formally, as if you had just sold each other a horse."},
   "10": {"zeit": ["nacht"], "leute": "gruppe", "text": "You come stumbling in to {ort} in the dark. Somebody has left a light on."}
  },
+ "berg.rueckweg": {
+  "1": "This is the bottom, but it is the wrong bottom. Your things are at {ort}, so you walk round.",
+  "2": "The mountain is done. The path back to {ort} is not. Nobody ever puts that part in a story.",
+  "3": "From here it is only walking. {ort} is round the corner, and it is a very large corner.",
+  "4": {"leute": "gruppe", "text": "You trot along one behind the other, back to {ort}. Everybody is thinking about food."}
+ },
  "berg.zurueck_ohne": {
   "1": "You are back at {ort}. You are fewer than when you left.",
   "2": "{ort}. Somebody comes to meet you and counts. You see it in the eyes.",

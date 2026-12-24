@@ -69,7 +69,8 @@ public sealed partial class Bergtour
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
-        foreach (var l in g.Leute) if (l.Koerper.Sauerstoff.Summe > 0 && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
+        foreach (var l in g.Leute) if (l.HatLuft && (l.Flaschenplan == Flaschenplan.AmGipfeltag && g.Gipfeltag || l.Flaschenplan == Flaschenplan.AbHoehe && _g.Z[g.Feld] >= l.FlascheAbM)) Flasche(g, l);
+        if (Erzaehlt(g) && !g.NurHinunter) g.Gedacht = Gedacht?.Invoke(g);
         SchautErst?.Invoke(this, g); if (g.Lebende.Any()) Melde(g, "berg.aufbruch", null, new object[] { OrtAn(g.Feld), Uhr(g) });
     }
 
@@ -117,7 +118,7 @@ public sealed partial class Bergtour
         if ((g.Jetzt - g.Beginn).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
         if (Rettung is not null && NotfallSchritt(g, leute)) return;
         if (g.Stelle >= g.Weg.Stellen.Count) { Angekommen(g, leute); return; }
-        foreach (var l in leute) Gemuet.Wirkt(l.Koerper, l.Gemuet, g.Jetzt);
+        VergleicheMitGedacht(g); foreach (var l in leute) Gemuet.Wirkt(l.Koerper, l.Gemuet, g.Jetzt);
         // Wer gar keine Kraft mehr hat, sinkt zusammen, und alle bleiben bei ihm
         if (leute.Any(l => l.Koerper.Energie <= 1)) { if (++g.Zusammengebrochen > 6) { Hilfe(g, leute.First(l => l.Koerper.Energie <= 1)); return; } Ruhe(g, 8, true); return; }
         if (leute.FirstOrDefault(l => l.Hilflos) is { } liegt) { Hilfe(g, liegt); return; }
@@ -128,9 +129,9 @@ public sealed partial class Bergtour
         if (neu || g.KartenNeu) { V.Vergiss(); g.KartenNeu = false; }
         if (g.Verirrt && !g.VerirrtGemerkt && _w.Random() < _welt.Regeln.Erkennt(leute.Max(l => l.Koerper.Koennen(Faehigkeit.Orientierung))))
         {
-            g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
+            g.VerirrtGemerkt = true; g.NeuEntscheiden = true; g.Anlass = Lagenart.Verirrt; Melde(g, g.Abwaerts && !g.Umgekehrt ? "berg.falsch_abgestiegen" : "berg.verirrt", new[] { leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Orientierung))!.Nummer });
         }
-        foreach (var l in leute) if (!l.Koerper.Flasche && l.Flaschenplan == Flaschenplan.AbHoehe && l.Koerper.Sauerstoff.Summe > 0 && _g.Z[g.Feld] >= l.FlascheAbM) Flasche(g, l);
+        foreach (var l in leute) if (!l.Koerper.Flasche && l.Flaschenplan == Flaschenplan.AbHoehe && l.HatLuft && _g.Z[g.Feld] >= l.FlascheAbM) Flasche(g, l);
         if (Anlass(g, leute) is { } lage) { g.NeuEntscheiden = false; Entscheide(g, leute, lage); return; }
         Gehe(g, leute);
     }
@@ -169,7 +170,7 @@ public sealed partial class Bergtour
 
     private void Hilfe(Berggruppe g, Mitglied wer, Kern.Notfall.Notart art = Kern.Notfall.Notart.Liegt) { if (Rettung is not null) { BeginneNot(g, wer, art); return; } Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); g.Hilflos = wer.Nummer; g.Stand = Gruppenstand.BrauchtHilfe; }
 
-    private void Flasche(Berggruppe g, Mitglied l) { l.Koerper.Flasche = true; Melde(g, "berg.flasche_an", new[] { l.Nummer }); }
+    private void Flasche(Berggruppe g, Mitglied l) { l.Koerper.Flasche = true; Melde(g, "berg.flasche_an", new[] { l.Nummer }); Atemgeraet(g, l); }
 
     private void Angekommen(Berggruppe g, List<Mitglied> leute)
     {
@@ -177,7 +178,8 @@ public sealed partial class Bergtour
         if (g.NurHin && !g.Abwaerts || g.NurHinunter) { g.Stand = Gruppenstand.AmZiel; if (!g.Abwaerts) g.ObenUm = g.Jetzt; Melde(g, "berg.lager_erreicht", null, new object[] { OrtAn(feld), Uhr(g) }); foreach (var l in leute) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); return; }
         if (g.Abwaerts)
         {
-            g.Stand = Gruppenstand.Unten; Melde(g, "berg.zurueck", null, new object[] { OrtAn(feld) });
+            GehenZurueck(g, leute); leute = g.Lebende.ToList(); if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; } if (Rueckweg(feld) is not null) feld = g.Daheim = Verlauf.Ausgangspunkt;
+            g.Stand = Gruppenstand.Unten; Melde(g, "berg.zurueck", null, new object[] { OrtAn(feld) }); if (g.GlaubtenSeit is { } seit) KommtWieder(g, seit);
             foreach (var l in leute)
             {
                 Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt); Gemuet.Erlebt(l.Koerper, l.Gemuet, l.Wesen, Erlebnis.SicherZurueck, g.Jetzt, _w, sicher: true);
@@ -193,6 +195,7 @@ public sealed partial class Bergtour
         // Bleiben kostet nur Zeit, sie gehen gleich hinunter (P170)
         g.Abwaerts = true; g.Weg = g.Ab; g.Stelle = 0; g.Seile.Clear(); g.Technik = Technik.Ueblich; g.NeuEntscheiden = true; g.Anlass = Lagenart.Gipfel; g.GefragtAn = -1;
         if (wand) Melde(g, "berg.abseilen"); else Melde(g, "berg.abstieg_beginnt", null, new object[] { OrtAn(feld), Uhr(g) });
+        if (ort >= 0 && NaechsterGipfel(g.Ab, 0, ort) is >= 0 and var weiter) Melde(g, "berg.ueberschreitung", null, new object[] { weiter });
         if (g.SchautOben) Spaehe(g);
     }
 

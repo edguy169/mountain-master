@@ -21,6 +21,10 @@ public enum HilfeAussicht : byte { Gut, Gering, Keine }
 public sealed class Entscheidungsregeln
 {
     public double Grundgefahr { get; }
+    /// <summary>Chance je Tag im Einsatz, dass das Atemgerät ausfällt, und je Punkt Überleben, es zu flicken (P170).</summary>
+    public double GeraetKaputt(int jahr) => jahr <= 1979 ? _geraet.Bis : _geraet.Danach;
+    public double GeraetFlicken { get; }
+    private readonly (double Bis, double Danach) _geraet;
     public double JePunktZuSchwer { get; }
     public double JeFehlversuch { get; }
     public double ZuSchwerAb { get; }
@@ -97,6 +101,7 @@ public sealed class Entscheidungsregeln
             return ((int)Math.Round(fe * 1000), an);
         }).ToArray();
         var v = d.GetProperty("suche_verirrt"); _verirrt = Namen(v, "grund", "orientierung", "bekannt", "stunde"); _verirrtWetter = Namen(v.GetProperty("wetter"), Wetternamen); _verirrtNacht = Z(v, "nacht");
+        GeraetFlicken = Z(d, "sauerstoffgeraet_flicken_je_punkt_ueberleben"); v = d.GetProperty("sauerstoffgeraet_kaputt_je_tag"); _geraet = (Z(v, "bis_1979"), Z(v, "danach"));
         v = d.GetProperty("suche_vermisst"); _vermisst = Namen(v, "grund", "orientierung", "ueberleben", "ort_bekannt", "stunde", "stunden_max", "chance_min", "chance_max"); _vermisstWetter = Namen(v.GetProperty("wetter"), Wetternamen);
     }
 

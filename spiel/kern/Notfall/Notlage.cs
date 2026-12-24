@@ -117,7 +117,7 @@ public sealed class Notlage
     internal List<int> AuchDrin { get; } = new();
     /// <summary>Wer aus anderen Lagern oder Teams unterwegs ist, um zu helfen.</summary>
     internal List<(DateTime Da, int[] Wer)> Kommen { get; } = new();
-    internal bool Entschieden, Einsatz; internal DateTime Wieder; internal double Irrtum; internal int BisStelle = int.MaxValue, Stelle = -1; internal double TiefeM; internal bool Probiert; internal DateTime TruppWieder; internal Nothandlung? Wahl; internal bool Geholfen, TruppWartet;
+    internal bool Entschieden, Einsatz; internal DateTime Wieder; internal double Irrtum; internal int BisStelle = int.MaxValue, Stelle = -1; internal double TiefeM; internal bool Probiert; internal DateTime TruppWieder; internal Nothandlung? Wahl; internal bool Geholfen, TruppWartet, FlugWartet;
     internal int[] Trupp = Array.Empty<int>();
 
     internal JsonObject Speichern()
@@ -125,14 +125,14 @@ public sealed class Notlage
         static JsonNode? Z(DateTime? t) => t is { } x ? JsonValue.Create(x) : null;
         return new()
         {
-            ["wer"] = Wer, ["art"] = (int)Art, ["seit"] = Seit, ["ja"] = new JsonArray(Versorgt, Unterwegs, Entschieden, Einsatz, Probiert, Geholfen, TruppWartet), ["zeiten"] = new JsonArray(Z(Gemeldet), Z(HubschrauberAb), Z(AmFussAb), Z(TruppOben), Wieder, TruppWieder), ["zahlen"] = new JsonArray(Retter, Fluege, RetterVerletzt, BisStelle, Stelle, Wahl is { } wa ? (int)wa : -1), ["irrtum"] = Irrtum, ["tiefe"] = TiefeM,
+            ["wer"] = Wer, ["art"] = (int)Art, ["seit"] = Seit, ["ja"] = new JsonArray(Versorgt, Unterwegs, Entschieden, Einsatz, Probiert, Geholfen, TruppWartet, FlugWartet), ["zeiten"] = new JsonArray(Z(Gemeldet), Z(HubschrauberAb), Z(AmFussAb), Z(TruppOben), Wieder, TruppWieder), ["zahlen"] = new JsonArray(Retter, Fluege, RetterVerletzt, BisStelle, Stelle, Wahl is { } wa ? (int)wa : -1), ["irrtum"] = Irrtum, ["tiefe"] = TiefeM,
             ["trupp"] = new JsonArray(Trupp.Select(x => (JsonNode?)x).ToArray()), ["drin"] = new JsonArray(AuchDrin.Select(x => (JsonNode?)x).ToArray()), ["boten"] = new JsonArray(Boten.Select(x => (JsonNode?)x).ToArray()), ["kommen"] = new JsonArray(Kommen.Select(k => (JsonNode?)new JsonObject { ["da"] = k.Da, ["wer"] = new JsonArray(k.Wer.Select(x => (JsonNode?)x).ToArray()) }).ToArray()),
         };
     }
     internal static Notlage Laden(JsonObject o)
     {
         var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray(); var t = o["zeiten"]!.AsArray().Select(x => x?.GetValue<DateTime>()).ToArray(); var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); static int[] L(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray();
-        var r = new Notlage { Wer = o["wer"]!.GetValue<int>(), Art = (Notart)o["art"]!.GetValue<int>(), Seit = o["seit"]!.GetValue<DateTime>(), Versorgt = j[0], Unterwegs = j[1], Entschieden = j[2], Einsatz = j[3], Probiert = j[4], Geholfen = j[5], TruppWartet = j[6], Gemeldet = t[0], HubschrauberAb = t[1], AmFussAb = t[2], TruppOben = t[3], Wieder = t[4]!.Value, TruppWieder = t[5]!.Value, Retter = z[0], Fluege = z[1], RetterVerletzt = z[2], BisStelle = z[3], Stelle = z[4], Wahl = z[5] < 0 ? null : (Nothandlung)z[5], Irrtum = o["irrtum"]!.GetValue<double>(), TiefeM = o["tiefe"]!.GetValue<double>(), Trupp = L(o["trupp"]) };
+        var r = new Notlage { Wer = o["wer"]!.GetValue<int>(), Art = (Notart)o["art"]!.GetValue<int>(), Seit = o["seit"]!.GetValue<DateTime>(), Versorgt = j[0], Unterwegs = j[1], Entschieden = j[2], Einsatz = j[3], Probiert = j[4], Geholfen = j[5], TruppWartet = j[6], FlugWartet = j.Length > 7 && j[7], Gemeldet = t[0], HubschrauberAb = t[1], AmFussAb = t[2], TruppOben = t[3], Wieder = t[4]!.Value, TruppWieder = t[5]!.Value, Retter = z[0], Fluege = z[1], RetterVerletzt = z[2], BisStelle = z[3], Stelle = z[4], Wahl = z[5] < 0 ? null : (Nothandlung)z[5], Irrtum = o["irrtum"]!.GetValue<double>(), TiefeM = o["tiefe"]!.GetValue<double>(), Trupp = L(o["trupp"]) };
         r.Boten.AddRange(L(o["boten"])); r.AuchDrin.AddRange(L(o["drin"])); foreach (var k in o["kommen"]!.AsArray()) r.Kommen.Add((k!["da"]!.GetValue<DateTime>(), L(k["wer"]))); return r;
     }
 }

@@ -72,7 +72,7 @@ public sealed partial class Unterwegs
         var stand = Enumerable.Range(0, leute.Count).Select(S).ToArray();
         if (wie.Gangart == Gangart.Vorsichtig && stand.Any(s => s.Summe < _r.VorsichtigAb)) return Versuchsplan.Nein(Hindernis.NichtVorsichtig);
         var plaene = new Kletterplan[leute.Count];
-        double griff = wie.MitHaken ? 0 : st.Glieder.Where(g => _g.Fels[g.Feld] >= 3).Sum(g => _r.GriffBricht(Rechnung.Festigkeit(g.Feld, tag), g.LaengeM)) * (1 - _r.GriffHaelt(wie.Gangart));
+        double bricht = wie.MitHaken ? 0 : st.Glieder.Where(g => _g.Fels[g.Feld] >= 3).Sum(g => _r.GriffBricht(Rechnung.Festigkeit(g.Feld, tag), g.LaengeM)), griff = bricht * (1 - _r.GriffHaelt(wie.Gangart)), haelt = bricht - griff;
         double Zeit(int i, Punktstand s) => Rechnung.KletterStunden(leute[i], st, s, art, tag, uhr, wie.Abwaerts, wie.Gangart, spur, last[i]);
 
         if (art == Seilart.OhneSeil)
@@ -86,7 +86,7 @@ public sealed partial class Unterwegs
                 plaene[i] = new Kletterplan(leute[i], false, true, s, p, q + (1 - p - q) * _r.AbsturzOhneSeil(wert), griff, Sicherung.FaelltOhneSeil(leute[i], st, s.Feld, lauf?.UeberBoden ?? 1000, tag, uhr), false, last[i]);
                 if (lauf?.IstOben(leute[i]) != true) t = Math.Max(t, Zeit(i, s));
             }
-            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0);
+            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0, GriffGehalten: haelt);
         }
 
         if (Ausstattung.Beste(leute, Teil.Seil) is not { } seil) return Versuchsplan.Nein(Hindernis.KeinSeil);
@@ -101,7 +101,7 @@ public sealed partial class Unterwegs
                 plaene[i] = new Kletterplan(leute[i], false, er, stand[i], er ? _r.Klappt(stand[i].Summe, wie.Gangart) : 1, er ? _r.Sturz(stand[i].Summe, wie.Gangart) : 0, er ? griff : 0,
                     er ? Sicherung.FaelltGleichzeitig(leute, leute[i], leute[i == 0 ? 1 : 0], stand[i].Feld, tag, uhr) : Sturzausgang.Nichts, true, last[i]);
             }
-            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0);
+            return new Versuchsplan(Hindernis.Keins, t + um, plaene, 0, GriffGehalten: haelt);
         }
 
         // Einer klettert, einer sichert. Der Bessere geht vor, beim Abklettern kommt er zuletzt
@@ -165,7 +165,7 @@ public sealed partial class Unterwegs
         else if (leute.Count > 2) stunden *= _r.ZuDrittMal;
         if (nach) { var n = Ausstattung.Beste(leute, Teil.Nachzug)!; stunden *= n.Angeschlagen ? _r.NachzugAltZeit : n.Werte.Zeit; }
         if (wie.Ziehen && !quer) stunden += _r.ZiehenStunden * (leute.Count - 1);
-        return new Versuchsplan(Hindernis.Keins, stunden + um, plaene, haken + bohr, bohr, sicherung);
+        return new Versuchsplan(Hindernis.Keins, stunden + um, plaene, haken + bohr, bohr, sicherung, haelt, z);
     }
 
     private Versuchsplan AmFixseil(IReadOnlyList<Geher> leute, Stelle st, Vorgehen wie, DateOnly tag, double uhr, double[] last)

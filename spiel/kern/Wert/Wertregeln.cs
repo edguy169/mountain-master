@@ -27,7 +27,7 @@ public sealed class Wertregeln
     public readonly double LaengeVollM;
     public readonly int Winter, Winter8000, Gescheitert, GescheitertAb, FremdesFixseil;
     public readonly double[] Berg, Route, OhneSauerstoff, WinterMal, WinterRoute, RangBerg, RangRoute, Rang;
-    public readonly double Zeit, ZeitHoechstens, Direttissima, Drama, FreiJeBegehung, FreiBergMehr, FrauRuhm, FrauGipfel, FrauWand, LandRuhm;
+    public readonly double Zeit, ZeitHoechstens, Direttissima, Drama, TotGeglaubt, FreiJeBegehung, FreiBergMehr, FrauRuhm, FrauGipfel, FrauWand, LandRuhm;
     private readonly double[] _freiErster, _freiWieder;
     public readonly double RangAbM; public readonly int RangRekordAb, BelagerungAb;
     public readonly double LeiterUndChef, Chef, Oben, LeiterUnten, Unten, OhneChef;
@@ -58,7 +58,7 @@ public sealed class Wertregeln
         Winter = (int)Z(u, "winter"); Winter8000 = (int)Z(u, "winter_ab_8000"); Gescheitert = (int)Z(u, "gescheitert"); GescheitertAb = (int)Z(u, "gescheitert_ab_versuchen"); FremdesFixseil = (int)Z(u, "fremdes_fixseil");
         var r = d.GetProperty("rekorde");
         Berg = L(r, "berg"); Route = L(r, "route"); OhneSauerstoff = L(r, "ohne_sauerstoff"); WinterMal = L(r, "winter"); WinterRoute = L(r, "winter_route"); RangBerg = L(r, "rang_berg"); RangRoute = L(r, "rang_route");
-        Zeit = Z(r, "zeit"); ZeitHoechstens = Z(r, "zeit_hoechstens"); Direttissima = Z(r, "direttissima"); Drama = Z(r, "drama"); FreiJeBegehung = Z(r, "frei_je_begehung"); FreiBergMehr = Z(r, "frei_berg_mehr"); LandRuhm = Z(r, "erster_aus_dem_land_ruhm");
+        Zeit = Z(r, "zeit"); ZeitHoechstens = Z(r, "zeit_hoechstens"); Direttissima = Z(r, "direttissima"); Drama = Z(r, "drama"); TotGeglaubt = Z(r, "tot_geglaubt"); FreiJeBegehung = Z(r, "frei_je_begehung"); FreiBergMehr = Z(r, "frei_berg_mehr"); LandRuhm = Z(r, "erster_aus_dem_land_ruhm");
         _freiErster = L(r.GetProperty("frei_route"), "erster"); _freiWieder = L(r.GetProperty("frei_route"), "wiederholung");
         var f = r.GetProperty("erste_frau"); FrauRuhm = Z(f, "ruhm"); FrauGipfel = Z(f, "szene_gipfel"); FrauWand = Z(f, "szene_wand");
         var g = d.GetProperty("rang"); Rang = L(g, "zuschlag"); RangAbM = Z(g, "zuschlag_bis_rang_4_erst_ab_m"); RangRekordAb = (int)Z(g, "rekord_ab"); BelagerungAb = (int)Z(g, "belagerung_ab_hochtraegern");

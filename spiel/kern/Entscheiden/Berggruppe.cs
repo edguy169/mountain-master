@@ -31,6 +31,8 @@ public sealed class Seilschaft
     public bool Drueber { get; internal set; }
     /// <summary>Fehlversuche an dieser Stelle, seit sie es so versuchen.</summary>
     public int Fehlversuche { get; internal set; }
+    /// <summary>Wer an diesem Seil zuletzt vorstieg.</summary>
+    internal int? Vorn;
 }
 
 /// <summary>Alles, was zusammen unterwegs ist (P170, Aufteilen). Sie kann aus mehreren Seilschaften bestehen.</summary>
@@ -126,12 +128,22 @@ public sealed class Berggruppe
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
+    // ---- Fürs Erzählen (S4.4b) ----
+    /// <summary>Siehe <see cref="Bergtour.Gedacht"/>.</summary>
+    internal int[]? Gedacht; internal int GedachtAn = -1, SackgasseAn = -1; internal bool KeinZurueck, SpurWeg;
+    /// <summary>Wieder am Ausgangspunkt, dann steht hier dessen Feld, sonst -1.</summary>
+    internal int Daheim = -1;
+    /// <summary>Hier steht ihre Schneehöhle, und hier hat es mit einer nicht geklappt, sonst -1.</summary>
+    internal int Hoehle = -1, HoehleMisslang = -1;
+    /// <summary>Sie kommen zurück, nachdem man die Suche aufgegeben hatte, und zwar in diesem Augenblick.</summary>
+    internal DateTime? GlaubtenSeit;
+
     /// <summary>Hat das Wissen von jemandem zugenommen, muss neu geschätzt werden.</summary>
     internal bool KartenNeu;
 
     public IEnumerable<Mitglied> Lebende => Leute.Where(l => l.Lebt);
     public Stelle Naechste => Weg.Stellen[Math.Min(Stelle, Weg.Stellen.Count - 1)];
-    public int Feld => Stelle < Weg.Stellen.Count ? Weg.Stellen[Stelle].FeldVon : Weg.Stellen[^1].FeldBis;
+    public int Feld => Daheim >= 0 ? Daheim : Stelle < Weg.Stellen.Count ? Weg.Stellen[Stelle].FeldVon : Weg.Stellen[^1].FeldBis;
     public Streckenplan Plan => !Abwaerts ? PlanAuf! : Umgekehrt ? PlanZurueck! : PlanAb!;
     /// <summary>Anteil der geplanten Zeit bis zum Ziel, der schon hinter ihnen liegt.</summary>
     public double Geschafft => Abwaerts ? 1 : PlanAuf is null || PlanAuf.Stunden <= 0 ? 0 : 1 - PlanAuf.StundenAb[Stelle] / PlanAuf.Stunden;

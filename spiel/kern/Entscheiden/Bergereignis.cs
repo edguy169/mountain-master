@@ -96,6 +96,16 @@ public static class Bergereignisse
         new("berg.eis_weich", Ereignisgruppe.Weg, false, Keine, Keine, "Das Eis ist zu warm und hält schlecht"),
         new("berg.fels_bruechig", Ereignisgruppe.Weg, false, Keine, Keine, "Der Fels ist brüchig"),
         new("berg.eis_hart", Ereignisgruppe.Weg, false, Keine, Keine, "Das Eis ist sehr kalt und splittert"),
+        new("berg.stelle_schwerer_als_gedacht", Ereignisgruppe.Weg, true, Keine, Keine, "Vor Ort zeigt sich, dass die Stelle schwerer ist, als man dachte"),
+        new("berg.stelle_leichter_als_gedacht", Ereignisgruppe.Weg, false, Keine, Keine, "Vor Ort zeigt sich, dass die Stelle leichter ist, als man dachte"),
+        new("berg.andere_steigt_vor", Ereignisgruppe.Weg, false, new[] { "wer" }, Keine, "Ein anderer übernimmt den Vorstieg"),
+        new("berg.ziehen", Ereignisgruppe.Weg, false, new[] { "wer", "wen" }, Keine, "Einer zieht den anderen am Seil über eine Stelle"),
+        new("berg.bohrhaken", Ereignisgruppe.Weg, false, Keine, Keine, "Man setzt einen Bohrhaken, weil sonst nichts hält"),
+        new("berg.kein_zurueck", Ereignisgruppe.Weg, false, Keine, Keine, "Hinter einem liegt ein Stück, über das man kaum wieder zurückkommt"),
+        new("berg.sackgasse", Ereignisgruppe.Weg, false, Keine, Keine, "Die gedachte Linie geht hier nicht weiter"),
+        new("berg.spur_weg", Ereignisgruppe.Weg, false, Keine, Keine, "Die Spur ist zugeschneit oder verweht"),
+        new("berg.ueberschreitung", Ereignisgruppe.Weg, false, Keine, new[] { "ort" }, "Man geht vom einen Gipfel weiter zum nächsten"),
+        new("berg.rueckweg", Ereignisgruppe.Weg, false, Keine, new[] { "ort" }, "Am Fuß des Abstiegs. Sie gehen unten herum dorthin zurück, wo sie losgingen (P323)"),
 
         // Seil
         new("berg.sturz_gehalten", Ereignisgruppe.Seil, false, new[] { "wer", "wen" }, Keine, "Er stürzt, das Seil oder der Partner hält. wen ist, wer sichert"),
@@ -112,6 +122,9 @@ public static class Bergereignisse
         new("berg.teil_geflickt", Ereignisgruppe.Seil, false, new[] { "wer" }, new[] { "teil" }, "Er hat es geflickt"),
         new("berg.abklettern", Ereignisgruppe.Seil, false, Keine, Keine, "Man klettert eine schwere Stelle hinunter"),
         new("berg.teil_alt", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Ein Teil ist angeschlagen, hält aber noch"),
+        new("berg.haken_reisst", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Beim Sturz reißen ein oder mehrere Haken aus, der nächste hält"),
+        new("berg.seil_kuerzer", Ereignisgruppe.Seil, false, Keine, Keine, "Man musste das Seil abschneiden und hat nur noch einen Teil davon"),
+        new("berg.flicken_misslingt", Ereignisgruppe.Seil, false, new[] { "wer" }, Keine, "Das Flicken klappt nicht"),
 
         // Wetter
         new("berg.wetter_kippt", Ereignisgruppe.Wetter, true, new[] { "wer" }, Keine, "Er merkt, dass das Wetter umschlägt"),
@@ -133,6 +146,7 @@ public static class Bergereignisse
         new("berg.dunkel_weiter", Ereignisgruppe.Wetter, false, Keine, Keine, "Man geht oder klettert im Dunkeln weiter"),
         new("berg.vorhersage_falsch", Ereignisgruppe.Wetter, false, Keine, Keine, "Das Wetter ist anders, als es vorhergesagt war"),
         new("berg.vorhersage_schlecht", Ereignisgruppe.Wetter, false, Keine, Keine, "Die Vorhersage kündigt schlechtes Wetter an"),
+        new("berg.blitz_nah", Ereignisgruppe.Wetter, false, Keine, Keine, "Auf dem Grat oder Gipfel schlägt der Blitz ganz in der Nähe ein"),
 
         // Gefahr
         new("berg.steinschlag_voraus", Ereignisgruppe.Gefahr, false, new[] { "wer" }, Keine, "Er erkennt Steinschlag auf dem Weg vor ihnen"),
@@ -189,6 +203,9 @@ public static class Bergereignisse
         new("berg.wunde_entzuendet", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Eine offene Wunde hat sich entzündet"),
         new("berg.tiefer_besser", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Weiter unten lässt die Höhenkrankheit oder das Ödem nach"),
         new("berg.wird_schlimmer", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Eine Verletzung oder Krankheit wird schlimmer"),
+        new("berg.medizin", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Jemand bekommt Medizin gegen ein Ödem"),
+        new("berg.fuesse_waermen", Ereignisgruppe.Koerper, false, new[] { "wer", "wen" }, Keine, "Einer wärmt dem anderen die Füße oder Hände"),
+        new("berg.alte_verletzung", Ereignisgruppe.Koerper, false, new[] { "wer" }, Keine, "Eine alte Verletzung bricht wieder auf"),
 
         // Kopf
         new("berg.schreck", Ereignisgruppe.Kopf, false, new[] { "wer" }, Keine, "Er erschrickt und muss sich sammeln (P129)"),
@@ -228,6 +245,7 @@ public static class Bergereignisse
         new("berg.streit", Ereignisgruppe.Entscheidung, false, new[] { "wer", "wen" }, Keine, "Es kracht zwischen zweien"),
         new("berg.umkehrzeit_ausgemacht", Ereignisgruppe.Entscheidung, false, Keine, new[] { "uhr" }, "Man macht vor dem Gipfeltag eine Uhrzeit zum Umkehren aus"),
         new("berg.einig", Ereignisgruppe.Entscheidung, false, Keine, Keine, "Nach verschiedenen Meinungen ist man sich einig"),
+        new("berg.will_seil", Ereignisgruppe.Entscheidung, false, new[] { "wer" }, Keine, "Jemand will ans Seil"),
 
         // Lager
         new("berg.lager_steht", Ereignisgruppe.Lager, true, Keine, new[] { "ort" }, "Ein Lager ist aufgebaut"),
@@ -249,6 +267,7 @@ public static class Bergereignisse
         new("berg.morgen", Ereignisgruppe.Lager, true, Keine, Keine, "Der Morgen nach einer Nacht am Berg"),
         new("berg.vorrat_leer", Ereignisgruppe.Lager, false, Keine, Keine, "Es ist nichts mehr zu essen da"),
         new("berg.windmauer", Ereignisgruppe.Lager, false, Keine, Keine, "Man baut eine Mauer aus Schnee gegen den Wind"),
+        new("berg.winterraum", Ereignisgruppe.Lager, false, Keine, Keine, "Die Hütte ist zu, nur der Winterraum ist offen"),
 
         // Leiten
         new("berg.plan_steht", Ereignisgruppe.Leiten, false, new[] { "wer" }, Keine, "Der Leiter sagt, wie es weitergeht"),
@@ -316,7 +335,10 @@ public static class Bergereignisse
         new("berg.teilen_erlaubt", Ereignisgruppe.Andere, false, Keine, Keine, "Man darf Seile, Spur oder Lager einer anderen Gruppe benutzen"),
         new("berg.ueberholt", Ereignisgruppe.Andere, false, Keine, Keine, "Man geht an einer langsameren Gruppe vorbei"),
         new("berg.warnung_rufen", Ereignisgruppe.Gefahr, false, new[] { "wer" }, Keine, "Leute aus einem anderen Team warnen vor etwas weiter oben"),
+        new("berg.lawine_obenauf", Ereignisgruppe.Gefahr, false, new[] { "wer" }, Keine, "Die Lawine steht, und derjenige liegt obenauf oder schaut noch heraus"),
+        new("berg.graben", Ereignisgruppe.Gefahr, false, Keine, Keine, "Man sucht und gräbt nach einem Verschütteten"),
         new("berg.zusammen_frage", Ereignisgruppe.Andere, false, new[] { "wer" }, Keine, "Eine andere Gruppe fragt, ob man zusammen weitergeht"),
+        new("berg.toter_gefunden", Ereignisgruppe.Andere, false, Keine, Keine, "Man findet jemanden, der vor Jahren verschwunden ist"),
 
         // Not
         new("berg.braucht_hilfe", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Er kommt nicht mehr allein hinunter"),
@@ -339,6 +361,16 @@ public static class Bergereignisse
         new("berg.notruf_gehoert", Ereignisgruppe.Not, false, Keine, Keine, "Man hört Rufe oder sieht ein Notsignal"),
         new("berg.hilfe_angeboten", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Jemand meldet sich, um einen Verletzten hinunterzubringen oder zu suchen"),
         new("berg.hilfe_verweigert", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Jemand traut sich nicht zu helfen"),
+        new("berg.keine_hilfe", Ereignisgruppe.Not, false, Keine, Keine, "Von außen kann oder wird niemand kommen"),
+        new("berg.hubschrauber_wartet", Ereignisgruppe.Not, false, Keine, Keine, "Der Hubschrauber kann bei diesem Wetter oder bei Nacht nicht fliegen"),
+        new("berg.hubschrauber_da", Ereignisgruppe.Not, false, Keine, Keine, "Der Hubschrauber kommt"),
+        new("berg.suche_nichts", Ereignisgruppe.Not, false, new[] { "wen" }, Keine, "Die Suche hat nichts gebracht"),
+        new("berg.suche_aufgegeben", Ereignisgruppe.Not, false, new[] { "wen" }, Keine, "Die Suche wird aufgegeben, der Gesuchte gilt als verschwunden"),
+        new("berg.haelt_durch", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Ein Verletzter oder Kranker hält noch durch"),
+        new("berg.leeres_lager", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Man kommt allein zurück, und die anderen sind schon fort"),
+        new("berg.noch_jemand_da", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Man kommt nach langem Fehlen zurück, und die anderen sind noch da"),
+        new("berg.todgeglaubter_zurueck", Ereignisgruppe.Not, false, new[] { "wer" }, Keine, "Jemand, den alle für tot hielten, kommt zurück"),
+        new("berg.unfall_gehoert", Ereignisgruppe.Not, false, Keine, Keine, "Man erfährt über Funk oder von anderen, dass am Berg etwas passiert ist"),
 
         // Gipfel
         new("berg.gipfel_nah", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Es fehlt nicht mehr viel"),
@@ -354,6 +386,7 @@ public static class Bergereignisse
         new("berg.andere_waren_hier", Ereignisgruppe.Gipfel, false, Keine, Keine, "Oben findet man Zeichen, dass schon andere hier waren"),
         new("berg.abstieg_lang", Ereignisgruppe.Gipfel, true, Keine, Keine, "Der Abstieg zieht sich"),
         new("berg.zurueck_ohne", Ereignisgruppe.Gipfel, false, Keine, new[] { "ort" }, "Man kommt zurück, und nicht alle sind dabei"),
+        new("berg.anderer_abstieg", Ereignisgruppe.Gipfel, false, Keine, Keine, "Man nimmt einen anderen Weg hinunter als geplant"),
     };
 
     private static readonly Dictionary<string, Ereignisart> NachKennung = Alle.ToDictionary(e => e.Kennung, StringComparer.Ordinal);

@@ -55,7 +55,7 @@ public sealed partial class Bergtour
             n.Wieder = Morgen(g); if (n.Entschieden && n.Gemeldet is null) { n.Probiert = true; n.Stelle = g.Stelle; g.OhneFortschritt = 36; g.NeuEntscheiden = true; foreach (var s in g.Seile) s.Fehlversuche = 0; return false; }
             n.Entschieden = true;
         }
-        else if (n.Art != Notart.SitzenFest && (!n.Entschieden || g.Jetzt >= n.Wieder)) { if (!EntscheideNot(g, n, opfer)) return true; if (n.Unterwegs || g.Not is null) return true; }
+        else if (n.Art != Notart.SitzenFest && (!n.Entschieden || g.Jetzt >= n.Wieder)) { if (n.Entschieden && opfer.Koerper.EntscheidetMit && g.Lebende.Count() > 1) Melde(g, "berg.haelt_durch", new[] { opfer.Nummer }); if (!EntscheideNot(g, n, opfer)) return true; if (n.Unterwegs || g.Not is null) return true; }
         Ruhe(g, WarteStunden(g, n), true); return true;
     }
 
@@ -118,8 +118,8 @@ public sealed partial class Bergtour
     private bool Versorge(Berggruppe g, Mitglied opfer)
     {
         var wer = g.Lebende.Where(l => l.Koerper.EntscheidetMit).OrderByDescending(l => l.Koerper.Koennen(Faehigkeit.Ueberleben)).ThenBy(l => l == opfer).FirstOrDefault(); double h = 0; if (wer is null) return false; int jahr = g.Jetzt.Year;
-        foreach (var was in new[] { Behandlung.Hoehenmedizin, Behandlung.Verbinden, Behandlung.Schienen }) for (int i = 0; i < 4; i++) { var v = _k.Versorge(was, wer.Koerper, opfer.Koerper, jahr, g.Medizin); if (!v.Geht) break; g.Medizin -= v.Medizin; h += v.Stunden; if (was == Behandlung.Hoehenmedizin) break; }
-        if (!opfer.Koerper.Flasche && opfer.Koerper.Sauerstoff.Summe > 0 && (_g.Z[g.Feld] > 7000 || Koerperregeln.HatOedem(opfer.Koerper))) Flasche(g, opfer);
+        foreach (var was in new[] { Behandlung.Hoehenmedizin, Behandlung.Verbinden, Behandlung.Schienen }) for (int i = 0; i < 4; i++) { var v = _k.Versorge(was, wer.Koerper, opfer.Koerper, jahr, g.Medizin); if (!v.Geht) break; g.Medizin -= v.Medizin; h += v.Stunden; if (was == Behandlung.Hoehenmedizin) { Melde(g, "berg.medizin", new[] { opfer.Nummer }); break; } }
+        if (!opfer.Koerper.Flasche && opfer.HatLuft && (_g.Z[g.Feld] > 7000 || Koerperregeln.HatOedem(opfer.Koerper))) Flasche(g, opfer);
         if (h <= 0) return false; if (wer != opfer) Melde(g, "berg.versorgt", new[] { wer.Nummer, opfer.Nummer }); Ruhe(g, h, false); return true;
     }
 
@@ -142,14 +142,17 @@ public sealed partial class Bergtour
         if (Funkt(g) && jemand && HoertWer(g))
         {
             for (int i = 0; i < Leiten.Funkversuche; i++) if (_w.Random() < _welt.Jahr.FunkspruchKommtDurch) { n.Gemeldet = g.Jetzt; break; }
-            if (n.Gemeldet is null) Melde(g, "berg.funk_stumm"); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }); (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); n.Entschieden = false; return; }
+            if (n.Gemeldet is null) Melde(g, "berg.funk_stumm"); else { var wer = Helfer(g, n).FirstOrDefault() ?? g.Lebende.First(l => l.Koerper.EntscheidetMit); Melde(g, "berg.hilfe_gerufen", new[] { wer.Nummer }); (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); n.Entschieden = false; HoerenDavon(g, null); return; }
         }
         foreach (int nr in n.Boten)
         {
             var b = Gruppen[nr]; if (b.Stand is not (Gruppenstand.Unten or Gruppenstand.AmZiel or Gruppenstand.Gerettet) || !b.Lebende.Any()) continue; var da = b.Jetzt.AddDays(Leiten.Krise.MeldungTage(false, Rettung!.GehtageBisTelefon)); if (g.Jetzt < da) continue;
-            n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); Melde(b, "berg.hilfe_gerufen", new[] { b.Lebende.First().Nummer }); n.Entschieden = false; return;
+            n.Gemeldet = g.Jetzt; (g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt); Melde(b, "berg.hilfe_gerufen", new[] { b.Lebende.First().Nummer }); n.Entschieden = false; HoerenDavon(g, b); return;
         }
     }
+
+    /// <summary>Wer aus derselben Tour ein Funkgerät hat oder unten ist, erfährt, dass oben etwas passiert ist (P54, P178).</summary>
+    private void HoerenDavon(Berggruppe g, Berggruppe? bote) { foreach (var x in Gruppen) if (!ReferenceEquals(x, g) && !ReferenceEquals(x, bote) && x.Lebende.Any() && (x.Funk && x.Stand == Gruppenstand.Unterwegs || x.Stand is Gruppenstand.Unten or Gruppenstand.AmZiel)) Melde(x, "berg.unfall_gehoert"); }
 
     /// <summary>Die Nachricht ist da. Je nach Gegend und Jahr macht sich jemand auf den Weg, dazu wer sonst am Berg ist und es sich traut.</summary>
     private void Schicke(Berggruppe g, Notlage n)
@@ -163,7 +166,7 @@ public sealed partial class Bergtour
             case Rettungsstufe.Bergrettung: n.AmFussAb = n.HubschrauberAb = ab.AddHours(U(r.Regeln.BergrettungStunden)); break;
         }
         if (d.AmFuss) { n.Trupp = new int[r.Regeln.TruppLeute]; for (int i = 0; i < n.Trupp.Length; i++) n.Trupp[i] = _w.Choice(i == 0 ? r.Regeln.LeiterPunkte : r.Regeln.TruppPunkte); }
-        Sage(d.Stufe switch { Rettungsstufe.Niemand => "notfall.niemand_kommt", Rettungsstufe.ZuFuss => "notfall.freiwillige_kommen", Rettungsstufe.Bergrettung => "notfall.bergrettung_kommt", _ => "notfall.hubschrauber_kommt" }, g);
+        if (d.Stufe == Rettungsstufe.Niemand) Melde(g, "berg.keine_hilfe"); else Sage(d.Stufe switch { Rettungsstufe.ZuFuss => "notfall.freiwillige_kommen", Rettungsstufe.Bergrettung => "notfall.bergrettung_kommt", _ => "notfall.hubschrauber_kommt" }, g);
         var opfer = g.Leute.First(l => l.Nummer == n.Wer); FrageAndere(g, n, opfer);
     }
 
@@ -200,10 +203,11 @@ public sealed partial class Bergtour
     /// <summary>Der Hubschrauber fliegt nur bei Tag und passendem Wetter, nur bis zu seiner Höhe, und wo er nicht am Seil holen kann, muss er landen können.</summary>
     private bool HubschrauberHolt(Berggruppe g, Notlage n, Mitglied opfer)
     {
-        if (n.HubschrauberAb is not { } ab || g.Jetzt < ab || !KannHolen(g.Feld) || n.Art == Notart.InDerSpalte && !Rettung!.Dienst.AmSeil || !Notfallregeln.Fliegt(V.Lage(g.Feld, g.Jetzt))) return false;
+        if (n.HubschrauberAb is not { } ab || g.Jetzt < ab || !KannHolen(g.Feld) || n.Art == Notart.InDerSpalte && !Rettung!.Dienst.AmSeil) return false;
+        if (!Notfallregeln.Fliegt(V.Lage(g.Feld, g.Jetzt))) { if (!n.FlugWartet) Melde(g, "berg.hubschrauber_wartet"); n.FlugWartet = true; return false; }
         // Wer nicht mehr weiterkommt, fliegt mit. Sitzen alle fest, werden alle geholt. ANNAHME: zwei Leute je Flug, ein Flug dauert eine halbe Stunde
         var wer = n.Art == Notart.SitzenFest ? g.Lebende.ToList() : Opfer(g, n).Where(l => l.Lebt).ToList(); int fluege = (wer.Count + 1) / 2; n.Fluege += fluege; Ruhe(g, .5 * fluege, false); wer.RemoveAll(l => !l.Lebt); if (wer.Count == 0) return true;
-        Melde(g, "berg.rettung_da"); Sage("notfall.abgeholt", g, opfer.Nummer); InSicherheit(g, n, wer); return true;
+        Melde(g, "berg.hubschrauber_da"); Sage("notfall.abgeholt", g, opfer.Nummer); InSicherheit(g, n, wer); return true;
     }
     private bool KannHolen(int feld) => Rettung!.Regeln.KannHolen(Rettung.Dienst, _g.Z[feld], _g.Steil[feld]);
 

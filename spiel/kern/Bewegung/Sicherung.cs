@@ -122,6 +122,18 @@ public sealed class Sicherung
         }
     }
 
+    /// <summary>Er wurde gehalten, und so ging es aus. Wie wahrscheinlich ist es, dass dabei mindestens ein Teil ausgerissen ist? Dieselbe Rechnung wie <see cref="Faellt"/>.</summary>
+    public double WarHakenGerissen(Zwischensicherung z, Geraet seil, double kraftPartner, Unfallfolge folge)
+    {
+        var w = seil.Werte.Sturz; double alle = 0, gerissen = 0, partner = Math.Clamp((kraftPartner - S.KraftAb) * S.KraftJePunkt, 0, 1);
+        for (int k = 0; k <= z.Teile; k++) { double r = 1.0 / (z.Teile + 1); for (int j = 0; j < k; j++) { Halt(r * z.Haelt, j); r *= 1 - z.Haelt; } Halt(r * (z.StandHaelt + (1 - z.StandHaelt) * partner), k); }
+        return alle <= 0 ? 0 : gerissen / alle;
+        void Halt(double p, int n)
+        {
+            double m = Math.Pow(S.JeAusgerissen, n), t = Math.Min(1, w[3] * m), s = Math.Min(1 - t, w[2] * m), rest = 1 - t - s, l = rest * w[1] / (w[0] + w[1]); double x = p * (folge switch { Unfallfolge.Tot => t, Unfallfolge.Schwer => s, Unfallfolge.Leicht => l, _ => rest - l }); alle += x; if (n > 0) gerissen += x;
+        }
+    }
+
     /// <summary>Fängt er sich im Firn selbst (P99)? Im weichen zur Hälfte, im harten kaum, in Fels und Eis nie.</summary>
     public double FaengtSich(Geher wer, int feld, DateOnly tag, double uhr)
     {

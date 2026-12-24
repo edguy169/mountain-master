@@ -399,6 +399,8 @@ public sealed class Tourwertung
         var team = v.Teilnehmer.Where(t => t.Rolle is Tourrolle.Teilnehmer or Tourrolle.Leiter or Tourrolle.Gast).ToArray();
         var geschafft = team.ToDictionary(t => t.Kletterer, t => Leistungen(v, t.Kletterer));
         bool drama = v.Vorfaelle.Any(x => x.Art is Vorfallart.Tot or Vorfallart.SehrSchwer or Vorfallart.Gerettet);
+        // Wen alle für tot hielten und wer trotzdem zurückkommt, der bekommt dafür feste 300 statt Berg mal 2, und die gehören ihm allein (P191)
+        var zurueck = v.Vorfaelle.Where(x => x.Art == Vorfallart.Vermisst).Select(x => x.Kletterer).Where(k => v.Vorfaelle.All(x => x.Kletterer != k || x.Art != Vorfallart.Tot)).ToHashSet(); double Dazu(int k) => zurueck.Contains(k) ? _r.TotGeglaubt * _r.NurSchlagzeile : 0; bool Drama(int k) => drama && !zurueck.Contains(k);
         // Was die anderen aus dem Team abbekommen, ist die beste Leistung derer, die oben waren
         var beste = geschafft.Values.SelectMany(x => x).Select(x => x.Leistung).OrderByDescending(x => x.Wert(_r)).FirstOrDefault();
         var hoch = beste is null ? HoechsterPunkt(v) : null;
@@ -410,15 +412,15 @@ public sealed class Tourwertung
             {
                 var mit = l.Select(x => (x.Leistung, Rolle: x.Wo.Select(z => RolleOben(v, t, z)).MinBy(r => -Anteil(r)))).Select(x => (x.Leistung, x.Rolle, Punkte: x.Leistung.Wert(_r) * Anteil(x.Rolle))).OrderByDescending(x => x.Punkte).ToArray();
                 double ansehen = 0, ruhm = 0;
-                for (int i = 0; i < mit.Length; i++) { ansehen += mit[i].Punkte * Math.Pow(_r.WeitereMal, i); ruhm += mit[i].Leistung.RuhmPunkte(_r, drama) * Anteil(mit[i].Rolle) * _r.NurSchlagzeile; }
-                aus.Add(new(t.Kletterer, mit[0].Rolle, Anteil(mit[0].Rolle), mit.Select(x => x.Leistung).ToArray(), ansehen, ruhm));
+                for (int i = 0; i < mit.Length; i++) { ansehen += mit[i].Punkte * Math.Pow(_r.WeitereMal, i); ruhm += mit[i].Leistung.RuhmPunkte(_r, Drama(t.Kletterer)) * Anteil(mit[i].Rolle) * _r.NurSchlagzeile; }
+                aus.Add(new(t.Kletterer, mit[0].Rolle, Anteil(mit[0].Rolle), mit.Select(x => x.Leistung).ToArray(), ansehen, ruhm + Dazu(t.Kletterer)));
                 continue;
             }
             var rolle = v.Expedition && t.Rolle == Tourrolle.Leiter ? Rolle.LeiterUnten : Rolle.Unten;
-            if (beste is not null) aus.Add(new(t.Kletterer, rolle, Anteil(rolle), new[] { beste }, beste.Wert(_r) * Anteil(rolle), beste.RuhmPunkte(_r, drama) * Anteil(rolle) * _r.NurSchlagzeile));
+            if (beste is not null) aus.Add(new(t.Kletterer, rolle, Anteil(rolle), new[] { beste }, beste.Wert(_r) * Anteil(rolle), beste.RuhmPunkte(_r, Drama(t.Kletterer)) * Anteil(rolle) * _r.NurSchlagzeile + Dazu(t.Kletterer)));
             else
             {
-                double ruhm = drama && v.Zielgipfel is int zg ? Buch.Gipfel(zg).Ruhm * _r.Drama * _r.NurSchlagzeile : 0;
+                double ruhm = Dazu(t.Kletterer) + (Drama(t.Kletterer) && v.Zielgipfel is int zg ? Buch.Gipfel(zg).Ruhm * _r.Drama * _r.NurSchlagzeile : 0);
                 if (hoch is null) { aus.Add(new(t.Kletterer, rolle, 0, Array.Empty<Leistung>(), 0, ruhm)); continue; }
                 // Die Gruppe, die am höchsten war, zählt als Gipfelteam
                 if (v.HoechsterPunkt(t.Kletterer) is double h && h >= hoch.Value.Hoehe - 1) rolle = v.Expedition ? t.Rolle == Tourrolle.Leiter ? Rolle.LeiterUndChef : Rolle.Oben : Rolle.OhneChefOben;

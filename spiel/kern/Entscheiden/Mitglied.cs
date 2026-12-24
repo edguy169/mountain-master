@@ -21,6 +21,10 @@ public sealed class Mitglied
     public Flaschenplan Flaschenplan { get; set; }
     /// <summary>Bei <see cref="Flaschenplan.AbHoehe"/>: ab dieser Höhe, also von einem bestimmten Lager an.</summary>
     public double FlascheAbM { get; set; } = 7000;
+    /// <summary>Sein Atemgerät ist kaputt und nicht zu flicken (P170). Dann hilft auch eine volle Flasche nicht.</summary>
+    public bool GeraetKaputt { get; internal set; }
+    /// <summary>Hat er Sauerstoff, den er auch nehmen kann?</summary>
+    public bool HatLuft => !GeraetKaputt && Koerper.Sauerstoff.Summe > 0;
     /// <summary>Tagesrationen, die er noch hat.</summary>
     public double Rationen { get; set; } = 3;
     /// <summary>Mit Familie nimmt er weniger in Kauf, 0,7 bis 1 (P269).</summary>

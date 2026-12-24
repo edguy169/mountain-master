@@ -45,6 +45,8 @@ public sealed partial class Koerper
     /// Am Tag zählt es nicht.
     /// </summary>
     public double MerktNachtsGefahrMal => Merkmale.MerktGefahr;
+    /// <summary>Chance, dass er nachts rechtzeitig aufwacht, wenn ein Hang abgeht oder das Zelt nachgibt: 50 %, mit leichtem Schlaf 60 %, mit tiefem 39 %.</summary>
+    public double WachtRechtzeitigAuf => Math.Min(1, Regeln.RechtzeitigWach * MerktNachtsGefahrMal);
     /// <summary>Hände oder Füße taub. Dann fällt nach einem Fehlversuch öfter etwas herunter.</summary>
     public bool TaubeHaende => FrostHaende >= Regeln.TaubAb;
     public bool TaubeFuesse => FrostFuesse >= Regeln.TaubAb;

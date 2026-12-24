@@ -197,6 +197,8 @@ public sealed class Vorausschau
                 if (technik != Technik.Gesichert || n < 2) Pruefe(new Vorgehen { Seil = Seilart.OhneSeil, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 if (n > 1 && technik != Technik.Gesichert && !(wie is not null && sturz < _spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gleichzeitig, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
                 if (n > 1 && !(wie is not null && sturz < _spuertAb)) Pruefe(new Vorgehen { Seil = Seilart.Gesichert, Abwaerts = abwaerts, Gangart = gang, Nachziehen = nachziehen });
+                // Den Zweiten zu ziehen kostet 20 Minuten (P45). ANNAHME: Sie tun es, wenn sie dadurch im Mittel schneller oben sind
+                if (wie is { Seil: Seilart.Gesichert } && !abwaerts && n > 1 && b!.AmEnde < 1 - 1e-9 && U.FrageNurKlettern(leute, st, wie with { Ziehen = true }, tag, uhr, lauf) is { Hindernis: Hindernis.Keins } g && g.Stunden * b.AmEnde < b.Stunden * g.AmEnde) (wie, b) = (wie with { Ziehen = true }, g);
             }
             if (abwaerts && !(wie is not null && sturz < _spuertAb) && Ausstattung.Beste(leute, Teil.Seil) is not null && leute.All(l => l.Koerper.KannAbseilen))
             {
@@ -220,7 +222,7 @@ public sealed class Vorausschau
             int vorn = 0; var p = new double[n]; bool eigene = Ausstattung.Beste(leute, Teil.Felssicherung) is not null;
             for (int i = 0; i < n; i++) { p[i] = (wie.MitHaken ? U.Rechnung.MitHaken(leute[i], st, tag, uhr, eigene) : U.Rechnung.Summe(leute[i], st, tag, uhr, abwaerts)).Summe - (lauf?.Verfehlt == true ? 1 : 0); if (p[i] > p[vorn]) vorn = i; }
             // Die anderen gehen am Seil von oben und haben einen Punkt mehr, mit Steigklemmen müssen sie gar nicht klettern
-            for (int i = 0; i < n; i++) summe[i] = i == vorn || wie.Seil != Seilart.Gesichert && !wie.MitHaken ? p[i] : leute[i].Ausstattung.Hat(Teil.Steigklemmen) && !abwaerts ? null : p[i] + 1;
+            for (int i = 0; i < n; i++) summe[i] = i == vorn || wie.Seil != Seilart.Gesichert && !wie.MitHaken ? p[i] : leute[i].Ausstattung.Hat(Teil.Steigklemmen) && !abwaerts ? null : p[i] + (wie.Ziehen ? 2 : 1);
         }
         return new Stellenblick(wie, seilen, b.Stunden, b.Fehlversuche, schlimm, sturz, draussen, energie, summe) { Droht = b.JeKletterer.MaxBy(x => x.Schlimm) };
     }

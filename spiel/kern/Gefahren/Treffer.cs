@@ -42,9 +42,9 @@ public sealed class Treffer
 
     /// <summary>Überlebt er die Verschüttung? Ist niemand da, kommt er nur aus flachem Schnee manchmal allein heraus.</summary>
     /// <param name="wegMinuten">So lange brauchen die Helfer, bis sie da sind.</param>
-    public double Ueberlebt(Verschuettung lage, int helfer, string? suchgeraet, double wegMinuten = 0)
+    public double Ueberlebt(Verschuettung lage, int helfer, string? suchgeraet, double wegMinuten = 0, bool wach = true)
     {
-        double allein = R.AlleinHeraus[(int)lage];
+        double allein = wach || R.AlleinHeraus[(int)lage] >= 1 ? R.AlleinHeraus[(int)lage] : 0;
         if (allein >= 1 || helfer <= 0) return allein;
         return Math.Max(allein, R.Lebt(wegMinuten + R.Graben(suchgeraet, helfer, lage == Verschuettung.Tief)));
     }
