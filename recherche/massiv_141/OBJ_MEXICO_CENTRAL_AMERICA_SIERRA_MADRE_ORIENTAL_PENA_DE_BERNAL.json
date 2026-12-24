@@ -1,0 +1,3126 @@
+{
+ "ziel": "OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_MADRE_ORIENTAL_PENA_DE_BERNAL",
+ "name": "Peña de Bernal",
+ "hoehe": 2510,
+ "lat": 20.74966,
+ "lon": -99.94564,
+ "offen": "Kurze Sportrouten und Boulder mit nur einer Länge sind nicht eingetragen. Alle Höhen in der Wand sind aus den Routenlängen geschätzt, das Geländemodell zeigt den Felsen nicht richtig. Laut Mountain Project war die Südseite und der Gipfel behördlich gesperrt.",
+ "gestein": [
+  {
+   "was": "ganzer Felsen",
+   "gestein": "Dazit",
+   "fest": "fest",
+   "quelle": "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+  }
+ ],
+ "orte": [
+  {
+   "art": "markant",
+   "name": "Chichidho, Zugang zur West und Nordseite",
+   "lat": 20.7549,
+   "lon": -99.94881,
+   "z": 2100,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+  },
+  {
+   "art": "markant",
+   "name": "Kapelle am Ostfuß",
+   "lat": 20.7492,
+   "lon": -99.9445,
+   "z": 2350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://carbono-14.webnode.mx/products/pena-bernal/"
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel Peña de Bernal",
+   "lat": 20.74966,
+   "lon": -99.94564,
+   "z": 2510,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": false,
+   "quelle": "https://es.wikipedia.org/wiki/Pe%C3%B1a_de_Bernal"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_PENA_DE_BERNAL_BERNAL_SUMMIT_SCRAMBLE_VIA_FERRATA_LINE",
+   "name": "Normalweg mit Eisenklammern",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1923,
+   "erstbegeher": "Club de Exploraciones de México unter Otis McAllister",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "Klettersteig mit Eisenklammern",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg von Bernal",
+     "lat": 20.74515,
+     "lon": -99.93991,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelle am Ostfuß",
+     "lat": 20.7492,
+     "lon": -99.9445,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Platten",
+     "lat": 20.74935,
+     "lon": -99.9449,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 20.74955,
+     "lon": -99.94535,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zur Kapelle",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Glatter Fels",
+     "von_z": 2350,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Fast senkrechte 60 Meter mit Eisenklammern",
+     "von_z": 2420,
+     "bis_z": 2485,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2485,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal rutas de escalada en roca vías nombres grado primera ascensión historia",
+    "Peña de Bernal Filo Noroccidental ruta multilargos descripción primera ascensión cima monolito historia primeros escaladores",
+    "Peña de Bernal historia primer ascenso a la cima alpinistas año escaladores pioneros Vía del Cristo ferrata colocada"
+   ],
+   "quellen": [
+    "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/",
+    "https://carbono-14.webnode.mx/products/pena-bernal/",
+    "https://www.mexicoclimbing.mx/es/post/historia-de-la-escalada-deportiva-en-el-salto"
+   ],
+   "offen": "Erste belegte Besteigung 1923 dort, wo heute die Klammern sind. Die Klammern stammen wohl aus den 1950ern. Linie geschätzt. Laut Mountain Project war der Weg behördlich gesperrt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_PENA_DE_BERNAL_CLASSIC_ROCK_FACE_ROUTE",
+   "name": "La Bernalina",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": null,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Bernalina Wand",
+     "lat": 20.74901,
+     "lon": -99.9464,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bernalina, Stand 1",
+     "lat": 20.7491,
+     "lon": -99.94629,
+     "z": 2312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bernalina, Stand 2",
+     "lat": 20.7492,
+     "lon": -99.94618,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bernalina, Stand 3",
+     "lat": 20.74929,
+     "lon": -99.94607,
+     "z": 2378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bernalina, Stand 4",
+     "lat": 20.74938,
+     "lon": -99.94597,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bernalina, Stand 5",
+     "lat": 20.74947,
+     "lon": -99.94586,
+     "z": 2428,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bernalina, Stand 6",
+     "lat": 20.74957,
+     "lon": -99.94575,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2290,
+     "bis_z": 2312,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2312,
+     "bis_z": 2335,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Dritte Länge, 50 Meter",
+     "von_z": 2335,
+     "bis_z": 2378,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2378,
+     "bis_z": 2410,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Gehgelände auf dem Band, fünfte Länge",
+     "von_z": 2410,
+     "bis_z": 2428,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Sechste Länge, viele Haken",
+     "von_z": 2428,
+     "bis_z": 2470,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Letzte leichte Länge",
+     "von_z": 2470,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal rutas de escalada en roca vías nombres grado primera ascensión historia",
+    "Peña de Bernal climbing routes Mountain Project theCrag multipitch Bernalina Gondwana first ascent",
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250",
+    "https://www.mountainproject.com/area/106121301/pena-de-bernal",
+    "https://summitpost.org/bernalina/157860"
+   ],
+   "offen": "In der alten Liste als Classic Rock Face Route geführt, hier der Bernalina zugeordnet. Erstbegeher und Jahr unbekannt. Mountain Project nennt 5.7, theCrag 5.9."
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_VIA_DEL_PADRE",
+   "name": "Vía del Padre",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Vía del Padre",
+     "lat": 20.74895,
+     "lon": -99.94625,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vía del Padre, Stand 1",
+     "lat": 20.74902,
+     "lon": -99.94619,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vía del Padre, Stand 2",
+     "lat": 20.7491,
+     "lon": -99.94612,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vía del Padre, Stand 3",
+     "lat": 20.74918,
+     "lon": -99.94606,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Vía del Padre",
+     "lat": 20.74925,
+     "lon": -99.946,
+     "z": 2430,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kleine Tritte, erste Länge",
+     "von_z": 2290,
+     "bis_z": 2320,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+    },
+    {
+     "name": "Zweite Länge mit kleinen Tritten",
+     "von_z": 2320,
+     "bis_z": 2355,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2355,
+     "bis_z": 2390,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2390,
+     "bis_z": 2430,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+   ],
+   "offen": "Rechts neben der Bernalina. Wo sie endet, steht nicht da. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_HORIZONTE_DE_ESTRELLAS",
+   "name": "Horizonte de Estrellas",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Horizonte de Estrellas",
+     "lat": 20.7489,
+     "lon": -99.9461,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Horizonte, Stand 1",
+     "lat": 20.74897,
+     "lon": -99.94605,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Horizonte, Stand 2",
+     "lat": 20.74905,
+     "lon": -99.946,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Horizonte, Stand 3",
+     "lat": 20.74912,
+     "lon": -99.94595,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende von Horizonte de Estrellas",
+     "lat": 20.7492,
+     "lon": -99.9459,
+     "z": 2425,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2290,
+     "bis_z": 2325,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/121863795/bernalina-wall"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2325,
+     "bis_z": 2360,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/121863795/bernalina-wall"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2360,
+     "bis_z": 2395,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/121863795/bernalina-wall"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2395,
+     "bis_z": 2425,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/area/121863795/bernalina-wall"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/area/121863795/bernalina-wall"
+   ],
+   "offen": "Nur Name, Grad und vier Längen belegt. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_ASUNTOS_EXTERIORES",
+   "name": "Asuntos Exteriores",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Asuntos Exteriores",
+     "lat": 20.7488,
+     "lon": -99.94595,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Asuntos, Stand 1",
+     "lat": 20.74889,
+     "lon": -99.94591,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Asuntos, Stand 2",
+     "lat": 20.74898,
+     "lon": -99.94587,
+     "z": 2360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Asuntos, Stand 3",
+     "lat": 20.74907,
+     "lon": -99.94583,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Asuntos, Stand 4",
+     "lat": 20.74916,
+     "lon": -99.94579,
+     "z": 2425,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende von Asuntos Exteriores",
+     "lat": 20.74925,
+     "lon": -99.94575,
+     "z": 2460,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2290,
+     "bis_z": 2330,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/664460409"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2330,
+     "bis_z": 2360,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/664460409"
+    },
+    {
+     "name": "Weite Hakenabstände",
+     "von_z": 2360,
+     "bis_z": 2395,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/664460409"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2395,
+     "bis_z": 2425,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/664460409"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2425,
+     "bis_z": 2460,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/664460409"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal climbing routes Mountain Project theCrag multipitch Bernalina Gondwana first ascent",
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/664460409",
+    "https://www.mountainproject.com/route/109904521/asuntos-exteriores"
+   ],
+   "offen": "theCrag nennt fünf Längen und 5.10a, Mountain Project vier Längen und 5.9. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_LAS_PLACAS_ROSAS",
+   "name": "Las Placas Rosas, El camino del Yiyo",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Las Placas Rosas",
+     "lat": 20.74892,
+     "lon": -99.94632,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Placas Rosas, Stand 1",
+     "lat": 20.74898,
+     "lon": -99.94626,
+     "z": 2308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Placas Rosas, Stand 2",
+     "lat": 20.74904,
+     "lon": -99.94621,
+     "z": 2328,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Placas Rosas",
+     "lat": 20.7491,
+     "lon": -99.94615,
+     "z": 2350,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwerster Anfang, 20 Meter",
+     "von_z": 2290,
+     "bis_z": 2308,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Zweite Länge, 25 Meter",
+     "von_z": 2308,
+     "bis_z": 2328,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2328,
+     "bis_z": 2350,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal climbing routes Mountain Project theCrag multipitch Bernalina Gondwana first ascent"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/263420250",
+    "https://www.thecrag.com/en/climbing/mexico/area/301001517/routes/with-grade/YDS:5.10a:5.10a"
+   ],
+   "offen": "Mehrseillängenroute an der Bernalina Wand, nur die ersten zwei Längen belegt. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_FILO_SUROESTE",
+   "name": "Filo Suroeste",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10b",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Obere Rampe am schwarzen Streifen",
+     "lat": 20.74877,
+     "lon": -99.9467,
+     "z": 2290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Suroeste, Stand 1",
+     "lat": 20.74892,
+     "lon": -99.94652,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Suroeste, Stand 2",
+     "lat": 20.74907,
+     "lon": -99.94635,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Suroeste, Stand 3",
+     "lat": 20.74921,
+     "lon": -99.94617,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Suroeste, Stand 4",
+     "lat": 20.74936,
+     "lon": -99.94599,
+     "z": 2435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Filo Suroeste, Stand 5",
+     "lat": 20.74951,
+     "lon": -99.94582,
+     "z": 2475,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge, 5.9",
+     "von_z": 2290,
+     "bis_z": 2330,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546"
+    },
+    {
+     "name": "Schwerste Länge, 5.10b",
+     "von_z": 2330,
+     "bis_z": 2370,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2370,
+     "bis_z": 2405,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546"
+    },
+    {
+     "name": "Leichtes Stück",
+     "von_z": 2405,
+     "bis_z": 2435,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2435,
+     "bis_z": 2475,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 2475,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal climbing routes Mountain Project theCrag multipitch Bernalina Gondwana first ascent",
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/264075546",
+    "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+   ],
+   "offen": "Start oben an der Rampe links vom schwarzen Streifen. Dass sie bis zum höchsten Punkt führt, ist angenommen. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_FILO_NOROCCIDENTAL",
+   "name": "Filo Noroccidental",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "erstbegeher": "Club de Exploraciones de México",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10a",
+   "grad_uiaa": "VI+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Westwand",
+     "lat": 20.75002,
+     "lon": -99.94672,
+     "z": 2200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der ersten Länge am Filo",
+     "lat": 20.75,
+     "lon": -99.9466,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der zweiten Länge am Filo",
+     "lat": 20.74995,
+     "lon": -99.94645,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Gratkante",
+     "lat": 20.7499,
+     "lon": -99.9463,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am ausgesetzten Grat",
+     "lat": 20.74985,
+     "lon": -99.9461,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausgesetzte Schneide",
+     "lat": 20.7498,
+     "lon": -99.94595,
+     "z": 2440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vor der letzten Länge",
+     "lat": 20.74975,
+     "lon": -99.9458,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platte mit winzigen Tritten, schräg rechts",
+     "von_z": 2200,
+     "bis_z": 2240,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    },
+    {
+     "name": "Zweite Länge, links vor dem Band",
+     "von_z": 2240,
+     "bis_z": 2280,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    },
+    {
+     "name": "Stand am Gratfuß",
+     "von_z": 2280,
+     "bis_z": 2320,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    },
+    {
+     "name": "Hinüber zur Kante",
+     "von_z": 2320,
+     "bis_z": 2380,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    },
+    {
+     "name": "Lange Länge an der Kante",
+     "von_z": 2380,
+     "bis_z": 2440,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    },
+    {
+     "name": "Fast ohne Haken über die Schneide",
+     "von_z": 2440,
+     "bis_z": 2480,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    },
+    {
+     "name": "Letzte Länge wie die Bernalina",
+     "von_z": 2480,
+     "bis_z": 2510,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Peña de Bernal Filo Noroccidental ruta multilargos descripción primera ascensión cima monolito historia primeros escaladores",
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción"
+   ],
+   "quellen": [
+    "https://www.magzter.com/stories/Sports/Sport-Life-Mxico/Pea-de-Bernal-Manantial-de-vida-para-escaladores",
+    "https://www.mountainproject.com/route/112483686/filo-noroccidental",
+    "https://gunksapps.com/news/BernalReport.html"
+   ],
+   "offen": "Eröffnet im Oktober 1963. Länge und Zahl der Seillängen schwanken je Quelle zwischen 6 und 10. Linie geschätzt.",
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_ALAS_DEL_VIENTO",
+   "name": "Alas del Viento",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Jerry Daniels, Annette Daniels",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10b",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg im Chichi Tal",
+     "lat": 20.7506,
+     "lon": -99.9472,
+     "z": 2130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, unterer Teil",
+     "lat": 20.7504,
+     "lon": -99.947,
+     "z": 2170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sporn, Pfeiler",
+     "lat": 20.7502,
+     "lon": -99.94685,
+     "z": 2220,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der zweiten Länge am Filo",
+     "lat": 20.74995,
+     "lon": -99.94645,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am ausgesetzten Grat",
+     "lat": 20.74985,
+     "lon": -99.9461,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vor der letzten Länge",
+     "lat": 20.74975,
+     "lon": -99.9458,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten am Sporn",
+     "von_z": 2130,
+     "bis_z": 2170,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind"
+    },
+    {
+     "name": "Vierte Länge, drei Meter schwer",
+     "von_z": 2170,
+     "bis_z": 2220,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind"
+    },
+    {
+     "name": "Pfeiler und Kanten",
+     "von_z": 2220,
+     "bis_z": 2280,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind"
+    },
+    {
+     "name": "Anschluss an den Filo",
+     "von_z": 2280,
+     "bis_z": 2380,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind"
+    },
+    {
+     "name": "Steile ausgesetzte Schneide",
+     "von_z": 2380,
+     "bis_z": 2480,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 2480,
+     "bis_z": 2510,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind"
+    }
+   ],
+   "stufe": "B",
+   "gesucht": [
+    "Alas del Viento Wings of the Wind Gondwana Peña de Bernal cara oeste multilargo primera ascensión equipada por"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/121877397/alas-del-viento-wings-of-the-wind",
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+   ],
+   "offen": "Sieben Längen am Sporn, dann ab Ende der zweiten Länge des Filo Noroccidental noch sechs. Jahr unbekannt. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_CADENA_NEBULAR",
+   "name": "Cadena Nebular",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Santiago Vaca, Rodrigo Ramos",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11c",
+   "grad_uiaa": "VII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg oberhalb des Filo Zustiegs",
+     "lat": 20.74975,
+     "lon": -99.94678,
+     "z": 2230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der ersten Platte",
+     "lat": 20.74972,
+     "lon": -99.9466,
+     "z": 2270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Platten",
+     "lat": 20.7497,
+     "lon": -99.9464,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steile Stelle der Cadena",
+     "lat": 20.74968,
+     "lon": -99.94615,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vor der letzten Länge",
+     "lat": 20.74975,
+     "lon": -99.9458,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Platte mit guten Griffen",
+     "von_z": 2230,
+     "bis_z": 2270,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700"
+    },
+    {
+     "name": "Mittlere Längen",
+     "von_z": 2270,
+     "bis_z": 2320,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700"
+    },
+    {
+     "name": "Schwerste Länge",
+     "von_z": 2320,
+     "bis_z": 2380,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700"
+    },
+    {
+     "name": "Obere Längen",
+     "von_z": 2380,
+     "bis_z": 2480,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700"
+    },
+    {
+     "name": "Letzte Länge des Filo Noroccidental",
+     "von_z": 2480,
+     "bis_z": 2510,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal nueva ruta 2016 Mathias Holger Carlos Mac García multilargo Cadena Nebular Santiago Vaca"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/es/escalar/mexico/bernal-qro/route/2322092700",
+    "https://freeman.la/cadena-nebular-nuevo-multilargo-pena-bernal/"
+   ],
+   "offen": "Jahr auf den gelesenen Seiten nicht genannt. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_GONDWANA",
+   "name": "Gondwana",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.12a A0",
+   "grad_uiaa": "VIII+",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Gondwana",
+     "lat": 20.75012,
+     "lon": -99.94665,
+     "z": 2240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gondwana, Stand 1",
+     "lat": 20.75007,
+     "lon": -99.94658,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gondwana, Stand 2",
+     "lat": 20.75003,
+     "lon": -99.94652,
+     "z": 2315,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gondwana, Stand 3",
+     "lat": 20.74998,
+     "lon": -99.94645,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gondwana, Stand 4",
+     "lat": 20.74994,
+     "lon": -99.94638,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gondwana, Stand 5",
+     "lat": 20.74989,
+     "lon": -99.94632,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende von Gondwana",
+     "lat": 20.74985,
+     "lon": -99.94625,
+     "z": 2450,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge 5.11",
+     "von_z": 2240,
+     "bis_z": 2280,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116540580/gondwana"
+    },
+    {
+     "name": "Zweite Länge 5.10",
+     "von_z": 2280,
+     "bis_z": 2315,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116540580/gondwana"
+    },
+    {
+     "name": "Dritte Länge 5.10, bemoost",
+     "von_z": 2315,
+     "bis_z": 2350,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116540580/gondwana"
+    },
+    {
+     "name": "Vierte Länge mit Hakenhilfe",
+     "von_z": 2350,
+     "bis_z": 2385,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116540580/gondwana"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2385,
+     "bis_z": 2420,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116540580/gondwana"
+    },
+    {
+     "name": "Sechste Länge",
+     "von_z": 2420,
+     "bis_z": 2450,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/116540580/gondwana"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal climbing routes Mountain Project theCrag multipitch Bernalina Gondwana first ascent",
+    "Alas del Viento Wings of the Wind Gondwana Peña de Bernal cara oeste multilargo primera ascensión equipada por"
+   ],
+   "quellen": [
+    "https://www.mountainproject.com/route/116540580/gondwana"
+   ],
+   "offen": "Wo die Route endet, steht nicht da. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_KING_KONG",
+   "name": "King Kong, la bestia electromecánica",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": "Carlos García, Mathias Holger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10b",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg King Kong",
+     "lat": 20.75075,
+     "lon": -99.9459,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 1",
+     "lat": 20.75067,
+     "lon": -99.94588,
+     "z": 2275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 2",
+     "lat": 20.75059,
+     "lon": -99.94585,
+     "z": 2300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 3",
+     "lat": 20.75051,
+     "lon": -99.94582,
+     "z": 2330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 4",
+     "lat": 20.75042,
+     "lon": -99.9458,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 5",
+     "lat": 20.75034,
+     "lon": -99.94577,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 6",
+     "lat": 20.75026,
+     "lon": -99.94575,
+     "z": 2405,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Kong, Stand 7",
+     "lat": 20.75018,
+     "lon": -99.94572,
+     "z": 2435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende King Kong",
+     "lat": 20.7501,
+     "lon": -99.9457,
+     "z": 2465,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2250,
+     "bis_z": 2275,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2275,
+     "bis_z": 2300,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2300,
+     "bis_z": 2330,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2330,
+     "bis_z": 2355,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2355,
+     "bis_z": 2380,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Sechste Länge",
+     "von_z": 2380,
+     "bis_z": 2405,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Siebte Länge",
+     "von_z": 2405,
+     "bis_z": 2435,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    },
+    {
+     "name": "Ausstiegslänge",
+     "von_z": 2435,
+     "bis_z": 2465,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal topo Vía del Padre Bernalina Filo Suroeste Asuntos Exteriores King Kong Las Placas Rosas largos grado descripción",
+    "Peña de Bernal nueva ruta 2016 Mathias Holger Carlos Mac García multilargo Cadena Nebular Santiago Vaca"
+   ],
+   "quellen": [
+    "https://mextrotter.com/en/sights/climbing-on-the-pena-de-bernal/",
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/",
+    "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+   ],
+   "offen": "Eingerichtet im Winter 2015/16. Wo sie endet, steht nicht da. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_ESPOLON_CENTRAL",
+   "name": "Espolón Central",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2017,
+   "erstbegeher": "Santiago Vaca, Rodrigo Ramos",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.9",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Espolón Central",
+     "lat": 20.75075,
+     "lon": -99.9456,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espolón Central, Stand 1",
+     "lat": 20.75066,
+     "lon": -99.94561,
+     "z": 2275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espolón Central, Stand 2",
+     "lat": 20.75056,
+     "lon": -99.94563,
+     "z": 2305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espolón Central, Stand 3",
+     "lat": 20.75047,
+     "lon": -99.94564,
+     "z": 2335,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espolón Central, Stand 4",
+     "lat": 20.75038,
+     "lon": -99.94566,
+     "z": 2365,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espolón Central, Stand 5",
+     "lat": 20.75029,
+     "lon": -99.94567,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Espolón Central, Stand 6",
+     "lat": 20.75019,
+     "lon": -99.94569,
+     "z": 2430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Espolón Central",
+     "lat": 20.7501,
+     "lon": -99.9457,
+     "z": 2460,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge 5.9",
+     "von_z": 2250,
+     "bis_z": 2275,
+     "baustein": "Felsgrat",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2275,
+     "bis_z": 2305,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2305,
+     "bis_z": 2335,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2335,
+     "bis_z": 2365,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    },
+    {
+     "name": "Fünfte Länge 5.9",
+     "von_z": 2365,
+     "bis_z": 2395,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    },
+    {
+     "name": "Sechste Länge",
+     "von_z": 2395,
+     "bis_z": 2430,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    },
+    {
+     "name": "Letzte Länge",
+     "von_z": 2430,
+     "bis_z": 2460,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal vía multilargo Gondwana Cadena Nebular Espolón Central El Día del Cactus apertura equipadores año grado largos"
+   ],
+   "quellen": [
+    "https://www.thecrag.com/fr/grimper/mexico/area/301001517/routes/with-grade/YDS:5.9:5.9",
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+   ],
+   "offen": "Eingerichtet am 17. September 2017. Linie geschätzt.",
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_EL_DIA_DEL_CACTUS",
+   "name": "El Día del Cactus",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.12a/b",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Día del Cactus",
+     "lat": 20.75075,
+     "lon": -99.9453,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 1",
+     "lat": 20.75067,
+     "lon": -99.94535,
+     "z": 2265,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 2",
+     "lat": 20.75059,
+     "lon": -99.9454,
+     "z": 2295,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 3",
+     "lat": 20.75051,
+     "lon": -99.94545,
+     "z": 2325,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 4",
+     "lat": 20.75042,
+     "lon": -99.9455,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 5",
+     "lat": 20.75034,
+     "lon": -99.94555,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 6",
+     "lat": 20.75026,
+     "lon": -99.9456,
+     "z": 2410,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Día del Cactus, Stand 7",
+     "lat": 20.75018,
+     "lon": -99.94565,
+     "z": 2435,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Día del Cactus",
+     "lat": 20.7501,
+     "lon": -99.9457,
+     "z": 2465,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstieg 5.5",
+     "von_z": 2250,
+     "bis_z": 2265,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Schlüssellänge 5.12",
+     "von_z": 2265,
+     "bis_z": 2295,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2295,
+     "bis_z": 2325,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2325,
+     "bis_z": 2350,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2350,
+     "bis_z": 2380,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Sechste Länge 5.11",
+     "von_z": 2380,
+     "bis_z": 2410,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Siebte Länge",
+     "von_z": 2410,
+     "bis_z": 2435,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    },
+    {
+     "name": "Achte Länge",
+     "von_z": 2435,
+     "bis_z": 2465,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://thecrag.com/routes/at/301001517/with-gear-style/sport/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal vía multilargo Gondwana Cadena Nebular Espolón Central El Día del Cactus apertura equipadores año grado largos"
+   ],
+   "quellen": [
+    "https://thecrag.com/routes/at/301001517/with-gear-style/sport/",
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+   ],
+   "offen": "Erstbegeher und Jahr nicht eindeutig zu lesen. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_GODZILLA",
+   "name": "Godzilla",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.10d",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Godzilla",
+     "lat": 20.75075,
+     "lon": -99.9462,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Godzilla, Stand 1",
+     "lat": 20.75059,
+     "lon": -99.94608,
+     "z": 2285,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Godzilla, Stand 2",
+     "lat": 20.75042,
+     "lon": -99.94595,
+     "z": 2320,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Godzilla, Stand 3",
+     "lat": 20.75026,
+     "lon": -99.94582,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Godzilla",
+     "lat": 20.7501,
+     "lon": -99.9457,
+     "z": 2385,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2250,
+     "bis_z": 2285,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2285,
+     "bis_z": 2320,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2320,
+     "bis_z": 2350,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2350,
+     "bis_z": 2385,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal vía multilargo Gondwana Cadena Nebular Espolón Central El Día del Cactus apertura equipadores año grado largos"
+   ],
+   "quellen": [
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/",
+    "https://www.mountainproject.com/area/106121301/pena-de-bernal"
+   ],
+   "offen": "Vier Längen, 134 Meter. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_METEORO_PEGASO",
+   "name": "Meteoro Pegaso",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11d",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Meteoro Pegaso",
+     "lat": 20.75075,
+     "lon": -99.94505,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meteoro Pegaso, Stand 1",
+     "lat": 20.75062,
+     "lon": -99.94518,
+     "z": 2280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meteoro Pegaso, Stand 2",
+     "lat": 20.75049,
+     "lon": -99.94531,
+     "z": 2312,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meteoro Pegaso, Stand 3",
+     "lat": 20.75036,
+     "lon": -99.94544,
+     "z": 2345,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Meteoro Pegaso, Stand 4",
+     "lat": 20.75023,
+     "lon": -99.94557,
+     "z": 2378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Meteoro Pegaso",
+     "lat": 20.7501,
+     "lon": -99.9457,
+     "z": 2405,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2250,
+     "bis_z": 2280,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2280,
+     "bis_z": 2312,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2312,
+     "bis_z": 2345,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2345,
+     "bis_z": 2378,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2378,
+     "bis_z": 2405,
+     "baustein": "Leichter Fels",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal vía multilargo Gondwana Cadena Nebular Espolón Central El Día del Cactus apertura equipadores año grado largos"
+   ],
+   "quellen": [
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/",
+    "https://www.thecrag.com/de/klettern/mexico/bernal-qro/gpx"
+   ],
+   "offen": "Nur Name, Grad, Länge und Zahl der Längen belegt. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_TIERRA_DE_CUERVOS",
+   "name": "Tierra de Cuervos",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": false,
+   "grad_original": "5.11d",
+   "grad_uiaa": "VIII-",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Tierra de Cuervos",
+     "lat": 20.75075,
+     "lon": -99.9448,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tierra de Cuervos, Stand 1",
+     "lat": 20.75062,
+     "lon": -99.94498,
+     "z": 2275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tierra de Cuervos, Stand 2",
+     "lat": 20.75049,
+     "lon": -99.94516,
+     "z": 2305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tierra de Cuervos, Stand 3",
+     "lat": 20.75036,
+     "lon": -99.94534,
+     "z": 2340,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tierra de Cuervos, Stand 4",
+     "lat": 20.75023,
+     "lon": -99.94552,
+     "z": 2370,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Tierra de Cuervos",
+     "lat": 20.7501,
+     "lon": -99.9457,
+     "z": 2400,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Erste Länge",
+     "von_z": 2250,
+     "bis_z": 2275,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Zweite Länge",
+     "von_z": 2275,
+     "bis_z": 2305,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Dritte Länge",
+     "von_z": 2305,
+     "bis_z": 2340,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Vierte Länge",
+     "von_z": 2340,
+     "bis_z": 2370,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    },
+    {
+     "name": "Fünfte Länge",
+     "von_z": 2370,
+     "bis_z": 2400,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 4,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [
+    "Peña de Bernal vía multilargo Gondwana Cadena Nebular Espolón Central El Día del Cactus apertura equipadores año grado largos"
+   ],
+   "quellen": [
+    "https://www.outdooractive.com/en/climbingspot/crag/chichi-dho-eco-park/307899420/",
+    "https://www.thecrag.com/de/klettern/mexico/bernal-qro/gpx"
+   ],
+   "offen": "Nur Name, Grad, Länge und Zahl der Längen belegt. Linie geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "Klettersteig mit Eisenklammern",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg von Bernal",
+     "lat": 20.74515,
+     "lon": -99.93991,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelle am Ostfuß",
+     "lat": 20.7492,
+     "lon": -99.9445,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Platten",
+     "lat": 20.74935,
+     "lon": -99.9449,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 20.74955,
+     "lon": -99.94535,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zur Kapelle",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Glatter Fels",
+     "von_z": 2350,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Fast senkrechte 60 Meter mit Eisenklammern",
+     "von_z": 2420,
+     "bis_z": 2485,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2485,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/",
+    "https://carbono-14.webnode.mx/products/pena-bernal/",
+    "https://www.mexicoclimbing.mx/es/post/historia-de-la-escalada-deportiva-en-el-salto"
+   ],
+   "offen": "Wie der Normalweg.",
+   "gleich_wie": "ROUTE_PENA_DE_BERNAL_BERNAL_SUMMIT_SCRAMBLE_VIA_FERRATA_LINE"
+  },
+  {
+   "id": "MM_NEU_PENA_DE_BERNAL_ABSTIEG",
+   "name": "Abstieg",
+   "art": "ABSTIEG",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "vor_1963": true,
+   "grad_original": "Klettersteig mit Eisenklammern",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Aufstieg von Bernal",
+     "lat": 20.74515,
+     "lon": -99.93991,
+     "z": 2100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kapelle am Ostfuß",
+     "lat": 20.7492,
+     "lon": -99.9445,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Platten",
+     "lat": 20.74935,
+     "lon": -99.9449,
+     "z": 2420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgipfel",
+     "lat": 20.74955,
+     "lon": -99.94535,
+     "z": 2485,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Peña de Bernal",
+     "lat": 20.74966,
+     "lon": -99.94564,
+     "z": 2510,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wanderweg zur Kapelle",
+     "von_z": 2100,
+     "bis_z": 2350,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Glatter Fels",
+     "von_z": 2350,
+     "bis_z": 2420,
+     "baustein": "Platte",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Fast senkrechte 60 Meter mit Eisenklammern",
+     "von_z": 2420,
+     "bis_z": 2485,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 2485,
+     "bis_z": 2510,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/"
+    }
+   ],
+   "stufe": "C",
+   "gesucht": [],
+   "quellen": [
+    "https://rockclimbing-mexico.jimdofree.com/guiadas-a-pe%C3%B1a-de-bernal/",
+    "https://carbono-14.webnode.mx/products/pena-bernal/",
+    "https://www.mexicoclimbing.mx/es/post/historia-de-la-escalada-deportiva-en-el-salto"
+   ],
+   "offen": "Wie der Normalweg.",
+   "gleich_wie": "ROUTE_PENA_DE_BERNAL_BERNAL_SUMMIT_SCRAMBLE_VIA_FERRATA_LINE"
+  }
+ ]
+}

@@ -701,7 +701,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 174.1 Sierra Madre Oriental (1 Ziele, 2 Einträge)
 
-- [ ] Peña de Bernal (2510 m), 2, `recherche/massiv_141/OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_MADRE_ORIENTAL_PENA_DE_BERNAL.json`
+- [x] Peña de Bernal (2510 m), 2, `recherche/massiv_141/OBJ_MEXICO_CENTRAL_AMERICA_SIERRA_MADRE_ORIENTAL_PENA_DE_BERNAL.json`
 
 ### Stück 161.1 Devils Tower (1 Ziele, 14 Einträge)
 
