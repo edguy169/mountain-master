@@ -63,3 +63,7 @@ Am Everest gibt es dadurch deutlich weniger zu lesen, denn übrig ist nur, was e
 ## Prüfungen
 
 Ein Gesamtlauf auf dem neuesten Stand. Er brach einmal ab, weil der Speicher hier nicht reichte, der Rest lief danach Gruppe für Gruppe weiter. 602 Prüfungen, 593 in Ordnung, 9 rot, keine davon durch diese Korrekturen.
+
+## Abnahme durch den Betreuer (24.12.2026)
+
+Angenommen, die sechs neuen Prüfungen sind auch hier grün. Alle vier Fragen gelten wie vorgeschlagen. Die neun roten Prüfungen nach den neuen Wetterwerten macht FIX-W, die Prüfung der Textschlüssel macht WM-E. Die Übergabe an S6 steht in `spiel/AUFTRAG_S6.md`.

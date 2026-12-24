@@ -60,3 +60,5 @@ Frage 6 im Bericht ist anders entschieden als vorgeschlagen. **Einzelne Touren (
 - Im Speicher ist immer nur einer geladen. Die Karriere läuft nicht im Hintergrund mit, wenn man eine Tour spielt. Wechselt man, wird der andere vorher gespeichert.
 - Eine Tour innerhalb der Karriere läuft über denselben Kern am Berg, gehört aber zur Karriere und zu ihrem Spielstand.
 - Alte Spielstände des Prototyps gelten als Tour und laden weiter.
+
+**Aus FIX-5c (24.12.2026):** Die Prüfung der Textschlüssel ist seit `1affe45` rot, sie hält `felder.mmf` und `nachbarn.mmn` für Schlüssel ohne Text.
