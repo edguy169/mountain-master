@@ -15,6 +15,9 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | 267.1 | Mount Sanford und Mount Wrangell | 608 | 107.926 | 7, 4 | 21 | ja, ja | keine, Linien hat das Programm gelegt | Höhen ArcticDEM, Sanford 4.947 statt 4.949 m, Wrangell 4.320 statt 4.317 m. Andesit. Die Ostgrenze läuft gerade über die Eiskuppel des Wrangell, siehe Frage 3 |
 | 240.1 | Walker Citadel und Polar Sun Spire | 133, davon 63 Meer | 41.099 | 7, 2 | 11,6 | ja, ja | Kartenliste lag 21 und 15 km daneben, berichtigt. Drei Nordwandrouten von Hand unter den Turm gelegt | Polar Sun Spire 1.376 statt 1.401 m, Walker Citadel 1.357 m, dafür gibt es drei verschiedene Angaben |
 | 206.1 | Mount Vancouver | 317 | 88.369 | 6, 2 | 12,3 | ja, ja | Kartenliste lag 2,7 km daneben auf dem Good Neighbor Peak, berichtigt | Höhen ArcticDEM, Gipfel 4.798 statt 4.812 m. Schiefer geschätzt, Linien hat das Programm gelegt |
+| 241.1 | Scott Island towers | 127, davon 92 Meer | 17.154 | 5, 1 | 4,5 | ja, ja | Gipfel auf den Ships Prow gesetzt, 6,9 km neben der Recherche, vier Routen von Hand dorthin gelegt | Höhe dort gemessen 425 m, die Recherche nennt 650 m, siehe Frage 4 |
+| 270.1 | Barbeau Peak | 82 | 4.625 | 5, 2 | 1,4 | ja, ja | Nordgrat lag auf der Ostseite, drei Routen von Hand gesetzt | Gipfel im Modell 2.586 statt 2.616 m. Fast nur flaches Eis, die Grenze läuft im Ring darüber |
+| 271.1 | Commonwealth Mountain | 73 | 7.231 | 1, 2 | 1,6 | ja, ja | keine | Gipfel gemessen 2.275 statt 2.225 m, gebaut ist der Messwert, siehe Frage 5. Eine Route läuft in Stufen über große Eisfelder |
 
 ## Hängt
 
@@ -30,6 +33,7 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 | `lagen.py gipfel` bricht ab, wenn Gipfel der Landkarte nur teils eine Höhe haben | Gipfel von Hand geprüft | behoben |
 | `lagen.py rechnen` überdeckt von Hand gesetzte Punkte ohne Meldung | gesetzte Lagen gehen verloren | wird umgangen, steht als Hinweis im Auftrag der Agenten |
 | Das Meer ist im ArcticDEM unruhig und wurde Wald und Wiese | falscher Boden in Fjorden | behoben, große Flächen unter 3 m sind jetzt Meer |
+| Ein sehr weiter Ring (`grenze_ring`, `weit_m` 4500) wächst über das Höhengitter hinaus | Randfelder fehlen, die Prüfung sagt nein | nicht geändert, bis 3500 geht es |
 | Für Baffin und Ellesmere fehlten die Gletscherdaten | Karten ohne Eis | die richtigen Gletscherdaten sind eingetragen |
 
 ## Fragen mit Vorschlag
@@ -37,3 +41,5 @@ Angefangen am 24.12.2026 um 22:20 Uhr. Eine Zeile je fertiger Karte.
 1. **Eigenes Stück für Agdlerussakasit?** Der Berg mit der Thumbnail-Wand steht weit weg von den anderen vier. Vorschlag: ein eigenes kleines Stück anlegen, seine Lage vorher am Höhenmodell prüfen.
 2. **Höhe des Ketil?** Die Liste sagt 1.715 m, Landkarten nennen 2.003 m, gemessen sind 1.747 m. Gebaut ist der Messwert, die Soll-Höhe der Karte ist dafür auf 1.747 gesetzt. Vorschlag: so lassen.
 3. **Mount Wrangell breiter bauen?** Die Karte endet im Osten gerade auf der flachen Eiskuppel, rund 2 km neben dem Gipfel. Vorschlag: so lassen, dort gibt es keine Route.
+4. **Wo steht der Turm auf Scott Island?** In der Landkarte heißt der Felsbug im Nordosten Ships Prow, so nennt ihn auch die Recherche bei drei Routen. Er ist aber nur 425 m hoch statt 650 m. Am Ort der Recherche steht eine 700 m hohe Wand. Gebaut ist der Bug. Vorschlag: so lassen und die Lage tagsüber im Netz nachschlagen.
+5. **Höhe des Commonwealth Mountain?** Vorschlag: den Messwert 2.275 m lassen, eine zweite Messung fehlt.
