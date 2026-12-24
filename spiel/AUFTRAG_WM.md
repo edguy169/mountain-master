@@ -46,3 +46,7 @@ Entschieden vom Auftraggeber (P345). Konzept: P93, P116, P117, P122, P167, P219,
 9. **Tempo.** 300 ferne Touren in einer Woche unter 0,5 Sekunden, keine Datei während der Rechnung, alle Blätter beim Start zusammen unter 1 Sekunde geladen, Größe je Blatt im Bericht.
 
 Ordner `spiel/kern/Karriere/Fern/`, Prüfungen `spiel/kern.tests/Karriere/Fern/`. Das Gerüst (WM-G) entsteht gleichzeitig in `kern/Karriere/`, Anschlüsse dort benutzen und Wünsche in `spiel/WM_ANFRAGEN.md` eintragen. Bericht `spiel/BERICHT_WM_E.md`.
+
+## Abnahme WM-G (24.12.2026)
+
+Das Gerüst ist angenommen. Die sechs Fragen gelten wie vorgeschlagen. Getrennte Spielstände für Karriere und einzelne Touren baut Thema 8. Die acht Themen starten nach den Korrekturen aus RED 2.
