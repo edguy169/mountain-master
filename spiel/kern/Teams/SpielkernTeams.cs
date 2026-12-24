@@ -29,11 +29,21 @@ public sealed partial class Spielkern
         Gemeinschaft?.Schluss(); _hobby = hobby; var x = Gemeinschaft = NeueGemeinschaft(Wuerfel); x.Heute = tag;
         SpielerDazu(); if (hobby) Andrang.LegeSpuren(tag); NeuerTagAmBerg(tag); return x;
     }
-    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt };
+    private Gemeinschaft NeueGemeinschaft(Zufall wurf) => new(Teamregeln, Vorausschau, Entscheidung, Leiterregeln, Erzaehlregeln, Expeditionsplaner.Hoehe, wurf) { Umweg = Umweg, Namenloser = kunde => Namenlos(kunde).Nummer, Firmenberg = Firmenberg, Fort = Fort, KenntSich = Beziehungen.Kennt, Winter = tag => Wertregeln.IstWinter(tag, Welt!.Wetter.Zone(Welt.Zone).Breite) };
     /// <summary>Beginnt oder endet die Tour des Spielers, etwa mit jeder Etappe einer Expedition, gilt ab da die neue.</summary>
     private void SpielerDazu()
     {
-        var x = Gemeinschaft!; var t = Bergtour is { Gruppen.Count: > 0 } b ? b : null; if (!ReferenceEquals(x.Spieler?.Tour, t)) x.SetzeSpieler(t is null ? null : Spielerteam(t));
+        var x = Gemeinschaft!; var t = Bergtour is { Gruppen.Count: > 0 } b ? b : null; if (!ReferenceEquals(x.Spieler?.Tour, t)) x.SetzeSpieler(t is null ? null : Spielerteam(t)); if (Expedition is { } e) MitNachbarn(e);
+    }
+    /// <summary>Steht nebenan noch ein Basislager, kann man dort vorbeischauen. Beide erzählen, was sie über den Berg wissen, so viel jeder dem anderen gönnt (P119, P238).</summary>
+    private void MitNachbarn(Expedition e)
+    {
+        e.AndereDa = _ => Gemeinschaft?.Nachbarn(e).Any() == true;
+        e.BesucheAndere = (_, gast) =>
+        {
+            if (Gemeinschaft is not { } x || x.Nachbarn(e).FirstOrDefault() is not { } t) return false; var wirt = t.Sprecher(); var wann = e.Heute.ToDateTime(new TimeOnly(12, 0)); var ich = x.Teams.FirstOrDefault(o => ReferenceEquals(o.Expedition, e)); bool rivalen = ich is not null && x.SindKonkurrenten(ich, t);
+            Erzaehle(wirt, gast.M, wann, rivalen, true); Erzaehle(gast.M, wirt, wann, rivalen, true); return true;
+        };
     }
     /// <summary>
     /// Ein Schritt am Berg, der eigenen Tour oder eines anderen Teams, je nachdem, wessen Uhr am weitesten zurück ist. Falsch, wenn niemand mehr unterwegs ist, die Zeit um ist oder der Spieler gefragt wird. Um Mitternacht kommt der neue Tag von selbst.
@@ -143,7 +153,7 @@ public sealed partial class Spielkern
     {
         var x = Gemeinschaft ?? throw new InvalidOperationException("Erst BeginneMitAnderen"); var r = Gelaende!.Route(route) ?? throw new ArgumentException("Diese Route gibt es hier nicht: " + route); var linie = Linien.Linie.Aus(r); if (PlaneExpedition(leiter, leute, hochtraeger, linie, tag, flaschen) is not { } v) return null; var karte = v.Karte;
         BeginneTour(leute.Select(l => l.Nummer), karte.Feld(0), tag); var e = new Expedition(Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, v.Plan, leute.Select(l => new Expeditionsteilnehmer(l) { Hochtraeger = hochtraeger.Contains(l.Nummer) }), leiter, tag, tage, karte.Feld(0), l => FeldVon(karte, l), Wuerfel) { Gipfelhoehe = Gelaende.Z[linie.Ziel] };
-        return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Expedition = e, Karte = karte, Linie = linie, Ziel = r.Ziel, Route = route, Will = will, TageUebrig = tage });
+        MitNachbarn(e); return x.Nimm(new Team { Nr = x.NaechsteNr, Art = Teamart.Eigen, Expedition = e, Karte = karte, Linie = linie, Ziel = r.Ziel, Route = route, Will = will, TageUebrig = tage });
     }
 
     // ---- Firmen (P166) ----------------------------------------------------------------------------------------------------------------------------------------
@@ -183,7 +193,7 @@ public sealed partial class Spielkern
             {
                 var linie = Linien.Linie.Aus(Gelaende!.Route(route)!); var karte = Karte(linie.Weg(Gelaende, Unterwegs.Regeln, false, Welt!.Jahr.Steht), e["stellen"]!.AsArray().Select(n => n!.GetValue<int>()).ToArray());
                 return (Leiten.Expedition.Laden(e, Expeditionsplaner, Koerperregeln, Gemuetsregeln, Basislagerregeln, karte, wuerfel, m => Entscheiden.Bergtour.LadeMitglied(m, (nr, a) => Geher(nr, a), Eigenschaften, Welt)), karte, linie);
-            }); foreach (var t in x.Teams) Beziehungen.Verbinde(t.Leute.ToArray()); Gemeinschaft = x;
+            }); foreach (var t in x.Teams) { Beziehungen.Verbinde(t.Leute.ToArray()); if (t.Expedition is { } e) MitNachbarn(e); } Gemeinschaft = x;
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException)
         { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }

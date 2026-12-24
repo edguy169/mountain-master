@@ -25,7 +25,9 @@
   "rufweite_m": 300,
   "_rufweite": "ANNAHME: so weit wie in P104 alles aus der Nähe zu sehen ist",
   "vorlassen_unter_tempo": 0.8,
-  "_vorlassen": "P170"
+  "_vorlassen": "P170",
+  "besuch_m": 1000,
+  "_besuch": "ANNAHME: so weit auseinander stehen Basislager, deren Leute sich besuchen (P119)"
  },
  "fern": {
   "ab_m": 5000,

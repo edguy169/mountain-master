@@ -17,6 +17,8 @@ public sealed class Teamregeln
     private readonly Dictionary<string, int[]> _guteMonate = new(StringComparer.Ordinal);
     // Begegnen
     public double RufweiteM { get; } public double VorlassenUnter { get; }
+    /// <summary>So weit auseinander stehen Basislager, deren Leute sich besuchen.</summary>
+    public double BesuchM { get; }
     /// <summary>So weit vom Spieler wird nur noch in ganzen Etappen gerechnet.</summary>
     public double FernAbM { get; }
     public Konkurrenz Konkurrenz { get; }
@@ -40,7 +42,7 @@ public sealed class Teamregeln
         }
         (_jahre, _malJeJahr) = Jahreswerte.Tabelle(los.GetProperty("mal_je_jahr"));
         foreach (var k in daten["reisezeit"].GetProperty("klima").EnumerateObject()) { var m = k.Value.GetProperty("gute_monate").EnumerateArray().Select(x => x.GetInt32()).ToArray(); foreach (var z in k.Value.GetProperty("zonen").EnumerateArray()) _guteMonate[z.GetString()!] = m; }
-        var b = d.GetProperty("begegnen"); RufweiteM = Z(b, "rufweite_m"); VorlassenUnter = Z(b, "vorlassen_unter_tempo"); FernAbM = Z(d.GetProperty("fern"), "ab_m");
+        var b = d.GetProperty("begegnen"); RufweiteM = Z(b, "rufweite_m"); VorlassenUnter = Z(b, "vorlassen_unter_tempo"); BesuchM = Z(b, "besuch_m"); FernAbM = Z(d.GetProperty("fern"), "ab_m");
         Konkurrenz = new Konkurrenz(daten["am_selben_berg"]); Firmen = new Firmenregeln(daten["firmen_am_berg"], d.GetProperty("firmen"), daten["jahreszeiten"]);
     }
 

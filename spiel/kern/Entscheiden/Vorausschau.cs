@@ -87,6 +87,8 @@ public sealed class Vorausschau
     public Func<IReadOnlyList<Mitglied>, Stelle, bool>? DarfAnsSeil { get; set; }
     /// <summary>Steht hier ein fremdes Zelt, in dem sie schlafen dürfen (P180)?</summary>
     public Func<IReadOnlyList<Mitglied>, int, bool>? FremdesZelt { get; set; }
+    /// <summary>Haben andere in dieser Hütte schon alle Plätze (P169)? Dann bleibt der Boden.</summary>
+    public Func<IReadOnlyList<Mitglied>, int, DateTime, bool>? HuetteVoll { get; set; }
 
     /// <summary>Wo und wie sie an diesem Feld die Nacht verbringen könnten, das Beste, wofür sie etwas dabeihaben.</summary>
     public (Unterkunft Was, Rastplatz[] Plaetze, double Baustunden, bool Nass) Nachtlager(IReadOnlyList<Mitglied> leute, int feld, bool zelt, DateTime jetzt)
@@ -107,11 +109,11 @@ public sealed class Vorausschau
             }
             if (!gefunden) b = new Bauplatz(_g.Steil[feld] >= 60 && a.Hat(Teil.Seil) ? Unterkunft.ImSeil : Unterkunft.OhneSchutz, 0);
         }
-        bool nass = false;
+        bool nass = false, voll = huette && HuetteVoll?.Invoke(leute, feld, jetzt) == true;
         for (int i = 0; i < n; i++)
         {
             var aus = leute[i].Geher.Ausstattung; var sack = aus["schlafsack"];
-            (platz[i], bool x) = L.Nacht(b.Was, aus.Hat("biwaksack"), sack is null ? Schlafsack.Keiner : sack.Angeschlagen ? Schlafsack.Angeschlagen : Schlafsack.Gut, w.Sturm, w.Niederschlag, b.Was is Unterkunft.Haengematte or Unterkunft.Portaledge or Unterkunft.PortaledgeSturm ? a["schlafplatz"]!.Zustand : Geraetezustand.Gut, kunstfaser: sack?.Modell.Id == "kunstfaser"); nass |= x;
+            (platz[i], bool x) = L.Nacht(b.Was, aus.Hat("biwaksack"), sack is null ? Schlafsack.Keiner : sack.Angeschlagen ? Schlafsack.Angeschlagen : Schlafsack.Gut, w.Sturm, w.Niederschlag, b.Was is Unterkunft.Haengematte or Unterkunft.Portaledge or Unterkunft.PortaledgeSturm ? a["schlafplatz"]!.Zustand : Geraetezustand.Gut, huetteVoll: voll, kunstfaser: sack?.Modell.Id == "kunstfaser"); nass |= x;
         }
         return (b.Was, platz, L.Baustunden(b, n, _g.Z[feld], w.Sturm, leute.Max(l => l.Koerper.Koennen(Faehigkeit.Ueberleben))), nass);
     }

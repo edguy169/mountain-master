@@ -39,10 +39,10 @@ public sealed partial class Gemeinschaft
     public Gemeinschaft(Teamregeln r, Vorausschau v, Entscheidung e, Leiterregeln l, Erzaehlregeln erzaehlt, Akklimatisierungsplaner hoehe, Zufall w)
     {
         R = r; V = v; E = e; L = l; Reden = erzaehlt; Hoehe = hoehe; _w = w; _u = v.U; _welt = _u.Welt; _g = _welt.Gelaende;
-        _u.Losgetreten = Losgetreten; v.DarfAnsSeil = DarfAnsSeil; v.FremdesZelt = FremdesZelt;
+        _u.Losgetreten = Losgetreten; v.DarfAnsSeil = DarfAnsSeil; v.FremdesZelt = FremdesZelt; v.HuetteVoll = HuetteVoll;
     }
     /// <summary>Niemand sonst ist mehr da.</summary>
-    internal void Schluss() { if (_u.Losgetreten == Losgetreten) _u.Losgetreten = null; V.DarfAnsSeil = null; V.FremdesZelt = null; foreach (var t in Teams) Loest(t); }
+    internal void Schluss() { if (_u.Losgetreten == Losgetreten) _u.Losgetreten = null; V.DarfAnsSeil = null; V.FremdesZelt = null; V.HuetteVoll = null; foreach (var t in Teams) Loest(t); }
     private static void Loest(Team t) { foreach (var l in t.Leute) l.Steht = null; if (t.Tour is { } x) { x.Besetzt = null; x.SeilVon = null; x.Rettung?.Andere.RemoveAll(a => a is Teamhelfer); } }
 
     /// <summary>Ein Team ist jetzt am Berg.</summary>
@@ -124,7 +124,7 @@ public sealed partial class Gemeinschaft
     private void Rechne(Team t, Berggruppe g, bool nah)
     {
         var tour = t.Tour!; int stuecke = tour.Verlauf.Stuecke.Count, meldungen = tour.Ereignisse.Count, stelle = g.Stelle, haken = _u.Fixseile.Anzahl; var weg = g.Weg; var beginn = g.Jetzt; double plan = stelle < weg.Stellen.Count ? (g.Plan.StundenAb[stelle] - g.Plan.StundenAb[stelle + 1]) / Math.Max(20, weg.Stellen[stelle].LaengeM) * 100 : 0; _reserviert = null;
-        if (t == Spieler) UeberIhnen(t, g); tour.Schritt();
+        if (t == Spieler) UeberIhnen(t, g); tour.Schritt(); if (t == Spieler) AltesLager(t, g);
         Merke(t, g, tour, stuecke, beginn, plan); if (_u.Fixseile.Anzahl != haken) MerkeSeile(t);
         for (int i = meldungen; i < tour.Ereignisse.Count; i++) Gefahr(t, g, weg, stelle, tour.Ereignisse[i]);
         foreach (var x in tour.Gruppen) if (!_teamVon.ContainsKey(x.Leute.Count > 0 ? x.Leute[0].Nummer : 0)) foreach (var l in x.Leute) _teamVon[l.Nummer] = t;

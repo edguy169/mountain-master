@@ -287,6 +287,8 @@ public static class Bergereignisse
         new("berg.andere_gesehen", Ereignisgruppe.Andere, false, Keine, Keine, "Man sieht andere Leute am Berg"),
         new("berg.andere_kommen_herunter", Ereignisgruppe.Andere, false, new[] { "wer" }, Keine, "Eine Gruppe kommt von oben und erzählt, wie es dort ist"),
         new("berg.andere_waren_zuerst", Ereignisgruppe.Andere, false, Keine, Keine, "Eine andere Gruppe war zuerst oben"),
+        new("berg.huette_voll", Ereignisgruppe.Lager, false, Keine, Keine, "Die Hütte ist voll, sie schlafen auf dem Boden (P169)"),
+        new("berg.lager_verlassen", Ereignisgruppe.Lager, false, Keine, Keine, "Sie finden ein altes Lager von anderen (P118)"),
         new("berg.engstelle", Ereignisgruppe.Andere, false, Keine, Keine, "An einer Engstelle muss man auf eine andere Gruppe warten"),
         new("berg.teilen_abgelehnt", Ereignisgruppe.Andere, false, Keine, Keine, "Eine andere Gruppe erlaubt nicht, dass man ihre Seile oder ihr Lager benutzt"),
         new("berg.teilen_erlaubt", Ereignisgruppe.Andere, false, Keine, Keine, "Man darf Seile, Spur oder Lager einer anderen Gruppe benutzen"),

@@ -31,9 +31,32 @@ public sealed partial class Gemeinschaft
     {
         if (leute.Count == 0 || !_teamVon.TryGetValue(leute[0].Nummer, out var t)) return false;
         foreach (var b in Teams)
-            if (b.Expedition is { } x && b != t) for (int i = 0; i < x.Lager.Count; i++) if (x.Lager[i].Feld == feld && x.Lager[i].Steht && x.Schlafplaetze(i) - x.Da.Count(l => l.Wo == i) >= leute.Count && (InNot(leute) || Darf(b, t))) return true;
+            if (b.Expedition is { } x && b != t) for (int i = 0; i < x.Lager.Count; i++) if (x.Lager[i].Feld == feld && x.Lager[i].Steht && x.Schlafplaetze(i) - x.Da.Count(l => l.Wo == i) >= leute.Count && (!b.AmBerg || InNot(leute) || Darf(b, t))) return true;          // ist die Expedition zu Ende, darf sich jeder bedienen (P118)
         return false;
     }
+
+    /// <summary>Sie kommen an ein Lager, dessen Leute längst fort sind. Gemeldet wird jedes nur einmal.</summary>
+    private void AltesLager(Team t, Berggruppe g)
+    {
+        if (g.Stand != Gruppenstand.Unterwegs) return; foreach (var b in Teams) if (b != t && b.Expedition is { } x && !b.AmBerg) for (int i = 1; i < x.Lager.Count; i++) if (x.Lager[i].Steht && x.Lager[i].Feld == g.Feld && _gesehen.Add((-1000 - b.Nr * 100 - i, int.MaxValue))) t.Tour!.Melde(g, "berg.lager_verlassen");
+    }
+
+    /// <summary>Wie viele Plätze eine Hütte im Winter hat, weiß nur, wer weiß, wann Winter ist.</summary>
+    internal Func<DateOnly, bool>? Winter;
+    /// <summary>Weggeschickt wird niemand, aber wer später kommt und keinen Platz mehr bekommt, schläft auf dem Boden (P169). ANNAHME: Reicht es nicht für die ganze Gruppe, liegen alle auf dem Boden.</summary>
+    private bool HuetteVoll(IReadOnlyList<Mitglied> leute, int feld, DateTime wann)
+    {
+        if (leute.Count == 0) return false; Berggruppe? ich = null; DateTime Da(Berggruppe g) => _wo.TryGetValue(g, out var b) ? b.Bis : g.Beginn; int schon = 0; var dort = new List<(DateTime Da, int Nr, int Leute)>();
+        foreach (var t in Teams) if (t.Tour is { } tour) foreach (var g in tour.Gruppen) { if (g.Stand != Gruppenstand.Unterwegs || g.Leute.Count == 0) continue; if (g.Leute.Contains(leute[0])) ich = g; else if (Ort(g, wann) == feld && g.Beginn <= wann) dort.Add((Da(g), t.Nr, g.Lebende.Count())); }
+        if (dort.Count == 0) return false; var meine = ich is null ? wann : Da(ich); int nr = _teamVon.TryGetValue(leute[0].Nummer, out var m) ? m.Nr : 0; foreach (var d in dort) if ((d.Da, d.Nr).CompareTo((meine, nr)) < 0) schon += d.Leute;
+        string name = ""; foreach (int o in _g.OrteAmFeld(feld)) if (_g.Orte[o].Art == "huette") name = _g.Orte[o].Name; bool schachtel = name.Contains("biwak", StringComparison.OrdinalIgnoreCase) || name.Contains("bivacco", StringComparison.OrdinalIgnoreCase) || name.Contains("bivouac", StringComparison.OrdinalIgnoreCase);
+        return schon + leute.Count > V.L.Huettenplaetze(null, schachtel, Winter?.Invoke(DateOnly.FromDateTime(wann)) == true);
+    }
+
+    // ---- Besuch im Basislager (P119) --------------------------------------------------------------------------------------------------------------------
+
+    /// <summary>Expeditionen, deren Basislager gleich nebenan steht.</summary>
+    internal IEnumerable<Team> Nachbarn(Expedition x) { foreach (var t in Teams) if (t.Expedition is { } o && !ReferenceEquals(o, x) && t.AmBerg && Abstand(o.Lager[0].Feld, x.Lager[0].Feld) <= R.BesuchM) yield return t; }
 
     /// <summary>Dürfen sie? Gefragt wird einmal, zuerst ohne Gegenleistung, dann erzählt man, was man über den Berg weiß.</summary>
     private bool Darf(Team von, Team wer)

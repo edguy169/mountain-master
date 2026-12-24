@@ -50,6 +50,12 @@ public static class EverestTeamsTests
             Ist.Gleich(darf, k.Vorausschau.DarfAnsSeil!(wir, mitSeil[0]), $"bei Sympathie {sympathie} an die Seile"); Ist.Gleich(darf, k.Vorausschau.FremdesZelt!(wir, frei[0].l.Feld), $"bei Sympathie {sympathie} in die Zelte"); Ist.Wahr(!k.Vorausschau.FremdesZelt!(wir, mitSeil[0].FeldVon == frei[0].l.Feld ? weg.Stellen[0].FeldVon : mitSeil[0].FeldVon), "wo kein Lager steht, ist auch kein Zelt");
             if (!darf) { k.Koerperregeln.Verletze(wir[0].Koerper, Zustandsart.Beinbruch, Stufe.Schwer); Ist.Wahr(k.Vorausschau.FremdesZelt!(wir, frei[0].l.Feld) && k.Vorausschau.DarfAnsSeil!(wir, mitSeil[0]), "in Not fragt keiner"); }
         }
+        // Nebenan steht noch ein Basislager, man kann sich besuchen und erzählt sich etwas
+        Ist.Gleich(Lagergrund.NiemandDa, e.KannHeute(ihre[0].Nummer, Tagwerk.Besuchen), "bisher ist kein anderes Basislager da"); var zweite = Bergleute(k, 4, 6, x.Heute, Neutral); var ex2 = k.LegeExpeditionAn(zweite[0].Nummer, zweite, new HashSet<int>(), Sued, x.Heute, 40); Ist.Wahr(ex2 is not null && ex2.Expedition!.AndereDa!(x.Heute), "die beiden sind Nachbarn"); k.Beziehungen.Setze(ihre[0].Nummer, zweite[1].Nummer, 80, 80);
+        var felder = weg.Stellen.SelectMany(z => z.Glieder).Select(z => z.Feld).ToArray(); int Weiss(Mitglied m) => felder.Sum(f => (int)m.Karte!.Schwierigkeit(f) + (int)m.Karte.Gefahr(f)); int vorher = Weiss(zweite[1]); Ist.Wahr(ex2!.Expedition!.BesucheAndere!(ex2.Expedition, ex2.Expedition.Leute[1]), "er geht hinüber"); Console.WriteLine($"       nach dem Besuch weiß er {Weiss(zweite[1])} statt {vorher}"); Ist.Wahr(Weiss(zweite[1]) >= vorher, "schlauer oder gleich");
+        // Ist die Expedition zu Ende, darf sich jeder bedienen (P118)
+        while (ex.AmBerg && tage++ < 120) k.NeuerTagAmBerg(x.Heute.AddDays(1)); var rest = e.Lager.Select((l, i) => (l, i)).Where(q => q.i > 0 && q.l.Steht && e.Schlafplaetze(q.i) >= 2).ToArray(); Ist.Wahr(!ex.AmBerg, "sie ist zu Ende"); Console.WriteLine($"       zu Ende nach {tage} Tagen, {rest.Length} Lager blieben stehen");
+        if (rest.Length > 0) { var fremd = Bergleute(k, 2, 7, x.Heute, Neutral); foreach (var m in fremd) k.Beziehungen.Setze(ihre[0].Nummer, m.Nummer, 5, 5); var t = k.LegeTeamAn(fremd.Select(m => m.Nummer).ToArray(), Sued, x.Heute); Ist.Wahr(k.Vorausschau.FremdesZelt!(t.Leute.ToArray(), rest[0].l.Feld), "auch wen der Leiter nicht mochte"); Ist.Wahr(k.Vorausschau.DarfAnsSeil!(t.Leute.ToArray(), mitSeil[0]), "und die Seile auch"); }
     }
 
     [Pruefung]

@@ -201,7 +201,7 @@ public sealed partial class Bergtour
             {
                 var l = leute[i]; int vorher = Verletzt(l.Koerper); foreach (var x in e.Stuecke[i].Unfaelle) _k.Verunglueckt(l.Koerper, x, _w, Meldungen, l.Geher.Ausstattung.Hat(Bewegung.Teil.Helm));
                 if (l.Lebt) { if (schlaf) _k.Schlafe(l.Koerper, h, plaetze[i], u, _w, Meldungen); else _k.Raste(l.Koerper, h, plaetze[i], u, _w, Meldungen); }
-                if (schlaf) NutztNachts?.Invoke(l.Geher, was, tag);
+                if (schlaf) NutztNachts?.Invoke(l.Geher, was, tag); if (schlaf && i == 0 && was == Unterkunft.Huette && V.HuetteVoll?.Invoke(leute, feld, g.Jetzt) == true) Melde(g, "berg.huette_voll");
                 if (was is Unterkunft.Huette or Unterkunft.Zelt) Gemuet.InSicherheit(l.Koerper, l.Gemuet, g.Jetzt);
                 Unfaelle(g, l, e.Stuecke[i].Unfaelle, vorher, danach);
             }
