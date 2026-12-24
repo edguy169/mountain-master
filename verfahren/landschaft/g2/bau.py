@@ -315,7 +315,7 @@ class Massiv:
         for k_ in ('fels','eis','griffe','haken','lager'):F[k_][m]=0
         if m:print('Steile Stücke Wanderweg bleiben Weg',len(m),flush=True)
     def bauen_routen(s):
-        s.steile_wege();s.eisbruch();s.routen_felder();s.waende_sperren()
+        s.gipfel_orte();s.steile_wege();s.eisbruch();s.routen_felder();s.waende_sperren()
     def bauen_form(s):
         K=s.K;res=s.res;s.gelaende();s.W=[w for w in (s.wand(W,i) for i,W in enumerate(K.get('waende',[]))) if w]
         # Wandmaske auf dem Gelaendegitter: was ein Wandnetz abdeckt, gehoert dessen Feldern
@@ -1300,6 +1300,10 @@ class Massiv:
                 F['art'][i]=1;F['fels'][i]=0;F['baustein'][i]=0;F['griffe'][i]=0;F['haken'][i]=0;F['steil'][i]=min(F['steil'][i],35);F['steil_leicht'][i]=min(F['steil_leicht'][i],F['steil'][i])
         hk=(F['fels']>=6)&(F['art']==2)&(F['haken']==0);F['haken'][hk]=np.select([F['griffe'][hk]<=2,F['griffe'][hk]==3,F['griffe'][hk]==4],[1,2,3],4)
         F['fels'][(F['art']!=2)]=0;F['eis'][(F['art']!=2)]=0;s.F=F
+        s.gipfel_orte()
+    def gipfel_orte(s):
+        """Gipfel aus der Konfig als Orte. Auch beim Neurechnen der Routen allein, damit ein berichtigter Gipfelpunkt gilt"""
+        K=s.K;res=s.res;s.orte=[o for o in s.orte if o.get('quelle')!='Massivliste']
         for gp in s.K.get('gipfel',[]):
             x,y=s.lokal(gp['lat'],gp['lon']);i,j=int(round(y/res)),int(round(x/res));her='belegt'
             if not(0<=i<s.ny and 0<=j<s.nx) or s.aus[i,j]:continue      # liegt in einer anderen Einheit

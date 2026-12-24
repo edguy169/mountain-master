@@ -36,3 +36,4 @@ Ausgangspunkt ist `verfahren/` vom 24.12.2026 (Stand nach Schritt 4c). „Allgem
 | `wegpunkte.py`, Konfig `wegpunkte_richtung` | Ein Wegpunkt kommt auf die Seite, die der Name der Route nennt, auf seine Höhe, bei Graten auf den Grat | die Recherche legt viele Punkte auf die gerade Linie zwischen Hütte und Gipfel | ja |
 | `laden.py`, `steinschlag` | Steinschlag aus der Recherche gilt nur bei brüchigem Fels, in Rinnen oder wo er eigens beschrieben ist | Nachtrag vom 24.12.2026 | ja |
 | `nachbar_anpassen.py` (neu) | Wird ein Nachbarstück erst später fertig, gilt seine Grenze, Lücken werden geschlossen, die Höhen gehen über 150 m weich in seine über | Mont Blanc (3.1) wurde fertig, als 3.4 schon gebaut war | ja |
+| `bau.py`, `gipfel_orte` | Gipfelpunkte werden auch beim Neurechnen der Routen allein neu gesetzt | berichtigte Gipfel blieben sonst am alten Platz | ja |
