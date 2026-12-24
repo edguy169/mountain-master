@@ -1,0 +1,1249 @@
+{
+ "ziel": "OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K6",
+ "name": "K6",
+ "hoehe": 7282,
+ "lat": 35.41833,
+ "lon": 76.55167,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_K6_SOUTHEAST_SPUR_FIRST_ASCENT_ROUTE",
+   "name": "Südostgrat (Österreicher 1970)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Eduard Koblmüller, Gerhard Haberl, Gerd Pressl, Dietmar Entlesberger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5b A2",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lachit-Gletscher",
+     "lat": 35.40484,
+     "lon": 76.58034,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostflanke",
+     "lat": 35.40455,
+     "lon": 76.56586,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südostgrat",
+     "lat": 35.40642,
+     "lon": 76.55944,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1970",
+     "lat": 35.41099,
+     "lon": 76.55587,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 35.41638,
+     "lon": 76.55305,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel K6",
+     "lat": 35.41833,
+     "lon": 76.55167,
+     "z": 7282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5150,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südostflanke",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 6450,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Felsturm am Gipfel",
+     "von_z": 7050,
+     "bis_z": 7282,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/",
+    "https://en.wikipedia.org/wiki/K6_(mountain)",
+    "https://mountainfieldguide.com/baltistan-peak-k6/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ 1970 Austrians Camp 3 6600 5b A2",
+    "Seite geöffnet https://en.wikipedia.org/wiki/K6_(mountain) first ascent southeast ridge Nangmah",
+    "Seite geöffnet https://mountainfieldguide.com/baltistan-peak-k6/ southeast ridge summit tower",
+    "K6 7282 history Southeast ridge 1970; K6 West 2013 Raphael Slawinski Ian Welsted northwest; 2015 Zerain southwest ridge; K6 Central 2020 Kristoffer Szilas Jeff Wright west face"
+   ],
+   "offen": "Gipfel am 17.7.1970. Im Gipfelfels eine Stelle 5b mit künstlicher Hilfe A2 über 7000 m. Die alte Liste nennt 1980, das ist falsch. Zwischen Lager und Gipfel geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_K6_NORTHWEST_FACE_HOUSEANDERSON",
+   "name": "Nordwestwand und Westgrat zum K6 West (Slawinski und Welsted 2013)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2013,
+   "erstbegeher": "Raphael Slawinski, Ian Welsted",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "WI4+ M6+",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unter dem Eisbruch (Charakusa)",
+     "lat": 35.44776,
+     "lon": 76.52045,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund Nordwestwand",
+     "lat": 35.43913,
+     "lon": 76.52434,
+     "z": 5400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak unter dem Felsdach",
+     "lat": 35.43336,
+     "lon": 76.52778,
+     "z": 5950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Die Rinne",
+     "lat": 35.43075,
+     "lon": 76.52998,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte am Westgrat",
+     "lat": 35.42545,
+     "lon": 76.5322,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "K6 West",
+     "lat": 35.4244,
+     "lon": 76.537,
+     "z": 7040,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisbruch und enges Tal",
+     "von_z": 5000,
+     "bis_z": 5400,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212961.pdf"
+    },
+    {
+     "name": "Steile Eisfelder",
+     "von_z": 5400,
+     "bis_z": 5950,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212961.pdf"
+    },
+    {
+     "name": "Eisfelder mit senkrechten Stufen",
+     "von_z": 5950,
+     "bis_z": 6300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212961.pdf"
+    },
+    {
+     "name": "Dünne überhängende Rinne, Schlüsselstelle",
+     "von_z": 6300,
+     "bis_z": 6750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 6,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212961.pdf"
+    },
+    {
+     "name": "Westgrat",
+     "von_z": 6750,
+     "bis_z": 7040,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "http://publications.americanalpineclub.org/articles/13201212961.pdf"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "http://publications.americanalpineclub.org/articles/13201212961.pdf",
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/",
+    "https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/",
+    "https://mountainfieldguide.com/baltistan-peak-k6/"
+   ],
+   "gesucht": [
+    "Seite geöffnet http://publications.americanalpineclub.org/articles/13201212961.pdf 2013 northwest face gash bivouacs WI4+ M6+",
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ 2003-2007 House 2013 first ascent",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/ K6 West 2013 northeast face",
+    "K6 7282 history Southeast ridge 1970; K6 West 2013 Raphael Slawinski Ian Welsted northwest; 2015 Zerain southwest ridge; K6 Central 2020 Kristoffer Szilas Jeff Wright west face"
+   ],
+   "offen": "25. bis 30.7.2013, erste Begehung des K6 West. Eine Quelle nennt Nordostwand. Die alte Liste nennt 1985, das ist falsch. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_K6_WEST_FACE_WEST_RIDGE",
+   "name": "Südwestgrat zum K6 West (Bennett und Zimmerman 2015)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2015,
+   "erstbegeher": "Scott Bennett, Graham Zimmerman",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "M6 90°",
+   "grad_uiaa": 6,
+   "wert_fels": 6,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "West-Nangmah-Gletscher",
+     "lat": 35.40779,
+     "lon": 76.51091,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehänge unter dem Südwestgrat",
+     "lat": 35.41237,
+     "lon": 76.52371,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat erreicht",
+     "lat": 35.41862,
+     "lon": 76.52855,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Grat",
+     "lat": 35.42079,
+     "lon": 76.53208,
+     "z": 6640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "K6 West",
+     "lat": 35.4244,
+     "lon": 76.537,
+     "z": 7040,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg unter der Hidden-Scharte",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/"
+    },
+    {
+     "name": "Schneehänge",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/"
+    },
+    {
+     "name": "Mixed zum Grat",
+     "von_z": 6450,
+     "bis_z": 6640,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/"
+    },
+    {
+     "name": "Kamin, Eis und Tiefschnee",
+     "von_z": 6640,
+     "bis_z": 7040,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/",
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/",
+    "https://mountainfieldguide.com/baltistan-peak-k6/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/return-to-the-karakoram/ 2015 southwest ridge M6 rappels",
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ 2015 final camp 6500",
+    "Seite geöffnet https://mountainfieldguide.com/baltistan-peak-k6/ 2015 southwest ridge",
+    "K6 7282 history Southeast ridge 1970; K6 West 2013 Raphael Slawinski Ian Welsted northwest; 2015 Zerain southwest ridge; K6 Central 2020 Kristoffer Szilas Jeff Wright west face"
+   ],
+   "offen": "18. bis 21.8.2015, 1800 m, M6 und 90 Grad. Die alte Liste nennt 1980, das ist falsch. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "ROUTE_K6_WEST_FACE_TO_SOUTHWEST_RIDGE_K6_CENTRAL",
+   "name": "Westwand, Südwestgrat und K6 West zum K6 Central (Wright 2020)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2020,
+   "erstbegeher": "Priti Wright, Jeff Wright",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "West-Nangmah-Gletscher unter der Westwand",
+     "lat": 35.4219,
+     "lon": 76.51514,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westwand",
+     "lat": 35.42161,
+     "lon": 76.52421,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak auf dem Südwestgrat",
+     "lat": 35.42103,
+     "lon": 76.52983,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "K6 West",
+     "lat": 35.4244,
+     "lon": 76.537,
+     "z": 7040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke zum K6 Central",
+     "lat": 35.4222,
+     "lon": 76.5403,
+     "z": 6850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "K6 Central",
+     "lat": 35.4196,
+     "lon": 76.544,
+     "z": 7100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher und Wandfuß",
+     "von_z": 5700,
+     "bis_z": 6150,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Eisige Westwand",
+     "von_z": 6150,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südwestgrat",
+     "von_z": 6600,
+     "bis_z": 7040,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Abstieg in die Senke",
+     "von_z": 7040,
+     "bis_z": 6850,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Grat zum Mittelgipfel",
+     "von_z": 6850,
+     "bis_z": 7100,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mountainfieldguide.com/baltistan-peak-k6/",
+    "https://alpinist.com/newswire/priti-and-jeff-wright-complete-the-first-ascent-of-k6-central-7100m/",
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+   ],
+   "gesucht": [
+    "west face 5700 to 6600 bivy SW ridge 70 degree ice (Suchtreffer alpinist.com Wright K6 Central)",
+    "Seite geöffnet https://mountainfieldguide.com/baltistan-peak-k6/ October 9 2020 K6 Central",
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ K6 Central unclimbed history",
+    "K6 7282 history Southeast ridge 1970; K6 West 2013 Raphael Slawinski Ian Welsted northwest; 2015 Zerain southwest ridge; K6 Central 2020 Kristoffer Szilas Jeff Wright west face"
+   ],
+   "offen": "Erste Begehung des K6 Central am 9.10.2020. Westwand etwa 900 m mit rund 70 Grad hartem Eis. Vom K6 West geht es erst runter, dann zum Mittelgipfel. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_K6_WEST_JAPAN_2013",
+   "name": "Nordwestwand (Japaner 2013, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 2013,
+   "erstbegeher": "Kenshi Imai, Kimihiro Miyagi, Kenro Nakajima (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Bergschrund Nordwest",
+     "lat": 35.44233,
+     "lon": 76.52674,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Nordwestwand",
+     "lat": 35.43722,
+     "lon": 76.52898,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Steilaufschwung",
+     "lat": 35.43355,
+     "lon": 76.52998,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 2013",
+     "lat": 35.43042,
+     "lon": 76.53122,
+     "z": 6300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 5300,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Eisfelder",
+     "von_z": 5700,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Steile Stufen",
+     "von_z": 6000,
+     "bis_z": 6300,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/",
+    "http://publications.americanalpineclub.org/articles/13201212961.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ 2013 Japanese 6300 storm",
+    "Seite geöffnet http://publications.americanalpineclub.org/articles/13201212961.pdf Japanese trio 6450"
+   ],
+   "offen": "Im Sturm umgekehrt, Höhe je nach Quelle 6300 oder 6450 m. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_K6_WEST_ITALIEN_1969",
+   "name": "Westflanke (Italiener 1969, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1969,
+   "erstbegeher": "Italienische Expedition unter Luigi Barbuscia (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Westseite 1969",
+     "lat": 35.42952,
+     "lon": 76.51355,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke unten",
+     "lat": 35.42615,
+     "lon": 76.5217,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westflanke oben",
+     "lat": 35.42503,
+     "lon": 76.52821,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 1969",
+     "lat": 35.4244,
+     "lon": 76.53369,
+     "z": 6850,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5500,
+     "bis_z": 6000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Untere Westflanke",
+     "von_z": 6000,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Obere Westflanke",
+     "von_z": 6500,
+     "bis_z": 6850,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ 1969 Italian west face 6850"
+   ],
+   "offen": "Zwei Leute erreichten etwa 6850 m am K6 West. Linie geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_K6_UEBER_KAPURA_1975",
+   "name": "Über den Kapura von Norden (Japaner 1975, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1975,
+   "erstbegeher": "Toyama Sanyu-kai unter Shoko Saegi (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Kapura-Zustieg von Norden",
+     "lat": 35.44,
+     "lon": 76.56,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter am Kapura",
+     "lat": 35.429,
+     "lon": 76.565,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verbindungsgrat",
+     "lat": 35.4245,
+     "lon": 76.554,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt 1975",
+     "lat": 35.421,
+     "lon": 76.5465,
+     "z": 6900,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flanke zum Kapura",
+     "von_z": 5200,
+     "bis_z": 6300,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Gratübergang",
+     "von_z": 6300,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 6500,
+     "bis_z": 6900,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://alpinevagabonds.com/an-abridged-history-of-k6/ 1975 Japanese Kapura 6900"
+   ],
+   "offen": "Etwa 6900 m. Welcher K6-Gipfel das Ziel war, ist nicht sicher. Zwischen den Punkten geht es real auch runter. Linie ganz geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_K6_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostgrat (Österreicher 1970))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Eduard Koblmüller, Gerhard Haberl, Gerd Pressl, Dietmar Entlesberger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5b A2",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lachit-Gletscher",
+     "lat": 35.40484,
+     "lon": 76.58034,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostflanke",
+     "lat": 35.40455,
+     "lon": 76.56586,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südostgrat",
+     "lat": 35.40642,
+     "lon": 76.55944,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1970",
+     "lat": 35.41099,
+     "lon": 76.55587,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 35.41638,
+     "lon": 76.55305,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel K6",
+     "lat": 35.41833,
+     "lon": 76.55167,
+     "z": 7282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5150,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südostflanke",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 6450,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Felsturm am Gipfel",
+     "von_z": 7050,
+     "bis_z": 7282,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/",
+    "https://en.wikipedia.org/wiki/K6_(mountain)",
+    "https://mountainfieldguide.com/baltistan-peak-k6/"
+   ],
+   "gesucht": [],
+   "offen": "Einzige Begehung des Hauptgipfels, damit auch der leichteste bekannte Weg.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_K6_SOUTHEAST_SPUR_FIRST_ASCENT_ROUTE"
+  },
+  {
+   "id": "MM_NEU_K6_ABSTIEG",
+   "name": "Üblicher Abstieg (Südostgrat (Österreicher 1970))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1970,
+   "erstbegeher": "Eduard Koblmüller, Gerhard Haberl, Gerd Pressl, Dietmar Entlesberger",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "5b A2",
+   "grad_uiaa": null,
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lachit-Gletscher",
+     "lat": 35.40484,
+     "lon": 76.58034,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südostflanke",
+     "lat": 35.40455,
+     "lon": 76.56586,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südostgrat",
+     "lat": 35.40642,
+     "lon": 76.55944,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 1970",
+     "lat": 35.41099,
+     "lon": 76.55587,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Gipfelturms",
+     "lat": 35.41638,
+     "lon": 76.55305,
+     "z": 7050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel K6",
+     "lat": 35.41833,
+     "lon": 76.55167,
+     "z": 7282,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 5150,
+     "bis_z": 5900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südostflanke",
+     "von_z": 5900,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Schulter",
+     "von_z": 6450,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 6600,
+     "bis_z": 7050,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    },
+    {
+     "name": "Felsturm am Gipfel",
+     "von_z": 7050,
+     "bis_z": 7282,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinevagabonds.com/an-abridged-history-of-k6/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://alpinevagabonds.com/an-abridged-history-of-k6/",
+    "https://en.wikipedia.org/wiki/K6_(mountain)",
+    "https://mountainfieldguide.com/baltistan-peak-k6/"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf der Aufstiegslinie angenommen, geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_K6_SOUTHEAST_SPUR_FIRST_ASCENT_ROUTE"
+  }
+ ]
+}

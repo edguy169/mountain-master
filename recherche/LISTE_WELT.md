@@ -1090,7 +1090,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 2.3 Masherbrum Mountains, K7 (2 Ziele, 10 Einträge)
 
 - [ ] K7 (6934 m), 6, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K7.json`
-- [ ] K6 (7282 m), 4, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K6.json`
+- [x] K6 (7282 m), 4, `recherche/massiv_167/OBJ_KARAKORAM_MASHERBRUM_MOUNTAINS_K6.json`
 
 ### Stück 2.4 Siachen Muztagh, Saltoro Kangri (7 Ziele, 11 Einträge)
 
