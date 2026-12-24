@@ -9,7 +9,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Überschreitung West nach Ost über beide Klettersteige (`ROUTE_KESSELKOGEL_WESTEAST_KESSELKOGEL_TRAVERSE`)
 - [x] Cima della Vezzana, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_CIMA_DELLA_VEZZANA.json`
   - Ostroute durch die Valle Strut mit der Ferrata Gabitta d'Ignoti (`ROUTE_CIMA_DELLA_VEZZANA_VAL_STRUT_EAST_ROUTE`)
-- [ ] Piz Boè, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_PIZ_BOE.json`
+- [x] Piz Boè, `recherche/massiv_08/OBJ_ALPS_DOLOMITES_PIZ_BOE.json`
   - Via Attrezzata Cesare Piazzetta durch die Südwand (`ROUTE_PIZ_BO_PIAZZETTA_VIA_FERRATA_SOUTH_FACE`)
 
 ## D2 (15 Routen)

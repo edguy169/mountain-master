@@ -255,8 +255,8 @@
    "name": "Via Attrezzata Cesare Piazzetta durch die Südwand",
    "art": "ROUTE",
    "wichtig": "A",
-   "jahr": null,
-   "erstbegeher": "Nicht belegt, den Erbauer der Ferrata und das Jahr der Einrichtung nennt keine gelesene Quelle",
+   "jahr": 1982,
+   "erstbegeher": "Angelegt von Gilberto Salvatore mit den Fiamme Gialle aus Moena und der CAI-Sektion San Polo di Piave",
    "rang_bis_1962": null,
    "frei_bis_1962": null,
    "grad_original": "Klettersteig D (hoehenrausch, bergfex), D/E (via-ferrata.de), sehr schwierig (planetmountain), Einstieg bei 2640 bis 2670 m, rund 300 m Klettersteig, 900 Höhenmeter, 4 bis 6 Stunden",
@@ -451,9 +451,11 @@
     "https://www.planetmountain.com/en/routes/via-ferrata-cesare-piazzetta-piz-boe.html",
     "https://www.bergfex.at/sommer/trentino/touren/klettersteig/572045,via-ferrata-cesare-piazzetta/",
     "https://mountainproject.com/route/111378422/ferrata-cesare-piazzetta",
-    "https://www.ukclimbing.com/logbook/crags/piz_boe-21066/cesare_piazetta_vf-42103"
+    "https://www.ukclimbing.com/logbook/crags/piz_boe-21066/cesare_piazetta_vf-42103",
+    "https://www.cailivinallongo-colle.it/via-ferrata-piazzetta/",
+    "https://www.ferrate365.it/vie-ferrate/ferrata-cesare-piazzetta-piz-boe/"
    ],
-   "offen": "Belegt sind der Verlauf mit den Höhen (Leiter 2685 m, erstes Band 2695 m, Hängebrücke 2715 m, Band 2780 m, alte Markierungen 2830 m, Inschrift 2920 m), der Einstieg bei 2640 m (via-ferrata.de) oder 2670 m (hoehenrausch), der Grad und die Zeiten. Die Lage der Punkte ist geschätzt, die Zwischenhöhe 3040 m zur Einmündung in den Weg 638 ist verteilt. Planetmountain nennt rund 300 m Ferrata und 900 m Aufstieg (nur als Suchtreffer gelesen). Das Jahr der Einrichtung des Klettersteigs und sein Erbauer nennt keine gelesene Seite, auch nicht nach vier Suchen. Der Eintrag der Liste nennt 1982, das stammt aus keiner Quelle und ist nicht übernommen, die Route bleibt ohne Jahr und ohne Angabe, ob sie vor 1963 bestand. Ein Rezensent hält den unteren Teil für unterbewertet (via-ferrata.de)",
+   "offen": "Belegt sind der Verlauf mit den Höhen (Leiter 2685 m, erstes Band 2695 m, Hängebrücke 2715 m, Band 2780 m, alte Markierungen 2830 m, Inschrift 2920 m), der Einstieg bei 2640 m (via-ferrata.de) oder 2670 m (hoehenrausch), der Grad und die Zeiten. Die Lage der Punkte ist geschätzt, die Zwischenhöhe 3040 m zur Einmündung in den Weg 638 ist verteilt. Planetmountain nennt rund 300 m Ferrata und 900 m Aufstieg (nur als Suchtreffer gelesen). Ein Rezensent hält den unteren Teil für unterbewertet (via-ferrata.de) Nachtrag 1963. Der Klettersteig wurde 1982 eingeweiht, die Idee und der Bau stammen von Gilberto Salvatore (https://www.cailivinallongo-colle.it/via-ferrata-piazzetta/).",
    "gesucht": [
     "Piz Boè Normalweg Pordoijoch Boèhütte Klettersteig Brigata Tridentina Piazzetta Erstbesteigung 1864 Schwierigkeit",
     "Piz Boè Sellagruppe Erstbesteigung Besteigungsgeschichte Südwand Kletterrouten Piz Boè Wand Route Erstbegeher",
@@ -463,9 +465,11 @@
     "Treffer https://www.planetmountain.com/en/routes/via-ferrata-cesare-piazzetta-piz-boe.html",
     "Treffer https://www.bergfex.at/sommer/trentino/touren/klettersteig/572045,via-ferrata-cesare-piazzetta/",
     "Treffer https://mountainproject.com/route/111378422/ferrata-cesare-piazzetta",
-    "Treffer https://www.ukclimbing.com/logbook/crags/piz_boe-21066/cesare_piazetta_vf-42103"
+    "Treffer https://www.ukclimbing.com/logbook/crags/piz_boe-21066/cesare_piazetta_vf-42103",
+    "Ferrata Cesare Piazzetta Piz Boè realizzata nel 1982 inaugurata guide alpine alpini"
    ],
-   "vor_1963": null
+   "vor_1963": false,
+   "jahr_genau": "belegt"
   },
   {
    "id": "MM_NEU_PIZ_BOE_LEICHTESTER_WEG",
