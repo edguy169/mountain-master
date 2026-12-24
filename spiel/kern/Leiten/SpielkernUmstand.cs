@@ -36,13 +36,20 @@ public sealed partial class Spielkern
     /// <summary>Der Gipfel, an dem die Linie endet, -1, wenn sie in der Wand aufhört.</summary>
     private int GipfelAuf(Linie linie) => Gelaende!.OrteAmFeld(linie.Ziel).FirstOrDefault(o => Gelaende.Orte[o].Art == "gipfel", -1);
 
+    /// <summary>Rivalen, Zuschauer und der Block im Kopf, für die Expedition des Spielers und für jedes andere Team mit Lagern.</summary>
+    private Expedition MitUmstaenden(Expedition x)
+    {
+        x.GiltAlsUnmoeglich = (e, ohne) => LinieVon(e) is { } l && GiltAlsUnmoeglich(l, e.Heute, ohne, e.Plan.Lager.Count == 0 && e.Leute.All(t => !t.Hochtraeger), false); x.GlaubeVertrauenAb = Glaube.VertrauenAb; x.RivaleDa = e => RivalenVon(e).Any(); x.RivaleVorne = RivaleIstVorne; x.ZuschauerBei = SiehtJemandZu; return x;
+    }
+    private Linie? LinieVon(Expedition x) => TeamVon(x) is { Linie: { } l } && !ReferenceEquals(x, Expedition) ? l : _expeditionslinie;
+    private Expeditionskarte? KarteVon(Expedition x) => TeamVon(x) is { Karte: { } k } && !ReferenceEquals(x, Expedition) ? k : _expeditionskarte;
     private Team? TeamVon(Expedition x) => Gemeinschaft?.Teams.FirstOrDefault(t => ReferenceEquals(t.Expedition, x));
     /// <summary>Alle anderen am Berg. Die Etappe des Spielers gehört zu seiner Expedition.</summary>
     private IEnumerable<Team> AndereAmBerg(Expedition x) => Gemeinschaft is not { } alle ? Array.Empty<Team>() : alle.Teams.Where(t => t.AmBerg && !ReferenceEquals(t.Expedition, x) && !(t.Art == Teamart.Spieler && ReferenceEquals(x, Expedition)));
     /// <summary>ANNAHME: Steht nirgends, was das eigene Team will, will es bei einem Rekord als Erstes hinauf und sonst nur hinauf.</summary>
     private IEnumerable<Team> RivalenVon(Expedition x)
     {
-        if (_expeditionslinie is not { } linie) return Array.Empty<Team>(); var ich = TeamVon(x); string ziel = ich?.Ziel ?? linie.Route?.Ziel ?? (GipfelAuf(linie) is >= 0 and var ort && Tourwertung.Buch.Gipfel(ort) is var berg ? berg.Id.Length > 0 ? berg.Id : berg.Name : ""); var will = ich?.Will ?? (x.Rekord ? Zielart.AlsErster : Zielart.Hinauf);
+        if (LinieVon(x) is not { } linie) return Array.Empty<Team>(); var ich = TeamVon(x); string ziel = ich?.Ziel ?? linie.Route?.Ziel ?? (GipfelAuf(linie) is >= 0 and var ort && Tourwertung.Buch.Gipfel(ort) is var berg ? berg.Id.Length > 0 ? berg.Id : berg.Name : ""); var will = ich?.Will ?? (x.Rekord ? Zielart.AlsErster : Zielart.Hinauf);
         return AndereAmBerg(x).Where(t => t.Ziel == ziel && Konkurrenz.Konkurrenten(will, t.Will, x.Chef.M.Wer.Land == t.Sprecher().Wer.Land));
     }
     private static IEnumerable<int> Felder(Team t) => t.Expedition is { } e ? e.Da.Select(l => e.Lager[Math.Min(l.Wo, e.Letztes)].Feld).Distinct() : t.Tour!.Gruppen.Where(g => g.Stand is Gruppenstand.Unterwegs or Gruppenstand.BeiAnderen && g.Lebende.Any()).Select(g => g.Feld);
@@ -50,7 +57,7 @@ public sealed partial class Spielkern
     /// <summary>ANNAHME: Gerechnet wird in ganzen Etappen, also zählt, wen man vom Lager unten oder oben sieht. In Rufweite zählt er auch bei Nebel.</summary>
     private bool SiehtJemandZu(Expedition x, int von)
     {
-        if (Gemeinschaft is not { } alle || _expeditionskarte is not { } karte) return false; var g = Gelaende!; var w = Welt!; var hier = new[] { karte.Feld(Math.Min(von, karte.Lager.Length - 1)), karte.Feld(Math.Min(von + 1, karte.Lager.Length - 1)) };
+        if (Gemeinschaft is not { } alle || KarteVon(x) is not { } karte) return false; var g = Gelaende!; var w = Welt!; var hier = new[] { karte.Feld(Math.Min(von, karte.Lager.Length - 1)), karte.Feld(Math.Min(von + 1, karte.Lager.Length - 1)) };
         foreach (int f in AndereAmBerg(x).SelectMany(Felder)) foreach (int a in hier)
         {
             double dx = g.X[a] - g.X[f], dy = g.Y[a] - g.Y[f], dz = g.Z[a] - g.Z[f], weit = Math.Sqrt(dx * dx + dy * dy + dz * dz); if (weit <= alle.R.RufweiteM) return true;
