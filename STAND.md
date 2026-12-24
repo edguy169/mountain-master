@@ -149,13 +149,14 @@ Nummer und Name aus `daten/karten.json` (304 Gebiete, 320 Stücke, P312). In Kla
 
 ## M2 Sächsische Schweiz, Zwischenstand (24.12.2026)
 
-Noch kein Ziel abgehakt. `recherche/massiv_47/` hat Falkenstein (24 Einträge) und Teufelsturm (8 Einträge). Das Prüfprogramm meldet dort 9 Fehler, weil bei 9 Routen erst eine Internetseite etwas hergab und je zwei Suchen fehlen.
+Fertig und abgehakt sind Falkenstein (24 Einträge), Teufelsturm (8 Einträge) und Lokomotive (5 Einträge) in `recherche/massiv_47/`. Viele Verläufe sind geschätzt. Der Nordweg am Falkenstein bleibt auf Entscheidung des Auftraggebers ohne Linie, dafür lässt das Prüfprogramm `ohne_linie` bei Stufe C zu.
 
-Offen sind Höllenhund, Lokomotive, Rauschenstein, Barbarine, Bloßstock und Schrammsteine. Schon gefunden:
+Offen sind Schrammsteine, Bloßstock, Höllenhund, Barbarine und Rauschenstein. Schon gefunden:
 
-- teufelsturm.de sperrt automatisches Lesen. Die Gebietsseiten von theCrag kamen beim Öffnen nur als Startseite an, als Suchtreffer sind sie teils lesbar.
-- https://lezec.cz/fotos/clanky24/Meisterwege.pdf hat schwere Wege mit Name, Erstbegehern, Datum und Grad für Höllenhund, Lokomotive, Bloßstock und die Schrammsteine.
+- teufelsturm.de sperrt automatisches Lesen. Die Gebietsseiten von theCrag kamen beim Öffnen nur als Startseite an, einzelne Routenseiten und Suchtreffer sind lesbar.
+- https://lezec.cz/fotos/clanky24/Meisterwege.pdf hat schwere Wege mit Name, Erstbegehern, Datum und Grad für Höllenhund, Bloßstock und die Schrammsteine.
+- Schrammtorwächter Nordwand VIIIb, 13.9.1936 Häntzschel und Gefährten: https://www.thecrag.com/zh_hans/climbing/germany/sachsische-schweiz/schrammsteine/route/224179461
+- Dreifingerturm Südriss VIIb 1906 Fehrmann: https://en.wikipedia.com/wiki/Rudolf_Fehrmann
 - https://trek.zone/en/germany/places/340672/blossstock (Wenzelweg 1899, Fehrmannweg 1906, Gipfelstürmerweg 1911)
-- https://wikiwand.com/en/articles/Lokomotive und https://wikipedia.com/wiki/Lokomotive (Dom 1886, Esse 7.6.1903, Lokomotivüberfall V)
 - https://www.wikipedia.org/wiki/Barbarine (19.9.1905 Fehrmann und Perry-Smith, seit 1975 gesperrt)
 - Zum Rauschenstein selbst noch keine Route gefunden.

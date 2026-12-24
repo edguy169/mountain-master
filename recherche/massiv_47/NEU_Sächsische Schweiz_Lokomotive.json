@@ -1,0 +1,501 @@
+{
+ "ziel": "NEU|Sächsische Schweiz|Lokomotive",
+ "name": "Lokomotive",
+ "hoehe": 256,
+ "lat": 50.96658,
+ "lon": 14.08351,
+ "gestein": [
+  {
+   "was": "ganzer Fels",
+   "gestein": "Sandstein (Elbsandstein)",
+   "fest": "normal",
+   "quelle": "https://wikipedia.com/wiki/Lokomotive"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Gipfel Lokomotive-Esse",
+   "lat": 50.96658,
+   "lon": 14.08351,
+   "z": 256,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://wikipedia.com/wiki/Lokomotive"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_LOKOMOTIVE_DOM_ERSTWEG",
+   "name": "Weg der Erstbesteigung am Dom",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1886,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Friedrich Hartmann, Robert Kappmeier",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.96658,
+     "lon": 14.08386,
+     "z": 226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kesselgrat",
+     "lat": 50.96658,
+     "lon": 14.08369,
+     "z": 244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lokomotive-Dom",
+     "lat": 50.96658,
+     "lon": 14.08351,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Kesselgrat",
+     "von_z": 226,
+     "bis_z": 244,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Vom Grat auf den Dom",
+     "von_z": 244,
+     "bis_z": 256,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://wikipedia.com/wiki/Lokomotive",
+    "https://wikiwand.com/en/articles/Lokomotive"
+   ],
+   "offen": "Belegt sind Jahr und Erstbesteiger des Doms, nicht der Name, der Grad und der Verlauf. Gipfelhöhe 256 m (Esse, laut bergfex) auch für den Dom angenommen, Wandfuß, Lage, Abschnitte geschätzt.",
+   "gesucht": [
+    "Lokomotive Rathen Kletterfelsen Dom Esse Alter Weg Kletterwege Grad Verlauf",
+    "Lokomotive Dom Hartmann Kappmeier 1886 Esse Nordwand Hans Michael 1947 Rathen klettern"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_LOKOMOTIVE_UBERFALL",
+   "name": "Überfall zur Esse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1903,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Albert Kunze, Oliver Perry-Smith, H. Simon",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Südseite",
+     "lat": 50.96633,
+     "lon": 14.08351,
+     "z": 226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Überfall zwischen Dom und Esse",
+     "lat": 50.96646,
+     "lon": 14.08351,
+     "z": 245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lokomotive-Esse",
+     "lat": 50.96658,
+     "lon": 14.08351,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Überfall",
+     "von_z": 226,
+     "bis_z": 245,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Überfall über die Kluft",
+     "von_z": 245,
+     "bis_z": 247,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Wand zum Gipfel der Esse",
+     "von_z": 247,
+     "bis_z": 256,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/114398014/uberfall",
+    "https://wikipedia.com/wiki/Lokomotive",
+    "https://deutsche-digitale-bibliothek.de/item/ZLVQ7WZMBPALBD4EK7UZ4E4JW6YRKRXC?lang=en"
+   ],
+   "offen": "Erste Besteigung der Esse am 7.6.1903. Belegt ist der Überfall vom Nachbarfels, der Rest des Verlaufs ist geschätzt. Gipfelhöhe 256 m (Esse, laut bergfex) auch für den Dom angenommen, Wandfuß, Lage, Abschnitte geschätzt.",
+   "gesucht": [
+    "Lokomotive Rathen Kletterfelsen Dom Esse Alter Weg Kletterwege Grad Verlauf",
+    "Lokomotive-Esse Kunze Perry-Smith 1903 \"Lokomotivüberfall\" Kletterweg Beschreibung",
+    "Lokomotive Dom Hartmann Kappmeier 1886 Esse Nordwand Hans Michael 1947 Rathen klettern"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_LOKOMOTIVE_ESSE_NORDWAND",
+   "name": "Esse Nord(ost)wand",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1947,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Hans Michael",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "VIIIa",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Nordostseite",
+     "lat": 50.96676,
+     "lon": 14.08376,
+     "z": 226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte der Esse",
+     "lat": 50.96667,
+     "lon": 14.08364,
+     "z": 242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lokomotive-Esse",
+     "lat": 50.96658,
+     "lon": 14.08351,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordostwand",
+     "von_z": 226,
+     "bis_z": 242,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Obere Nordostwand",
+     "von_z": 242,
+     "bis_z": 256,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://lezec.cz/fotos/clanky24/Meisterwege.pdf"
+   ],
+   "offen": "Nur in einer Liste belegt (31.8.1947). Verlauf nicht gelesen. Gipfelhöhe 256 m (Esse, laut bergfex) auch für den Dom angenommen, Wandfuß, Lage, Abschnitte geschätzt.",
+   "gesucht": [
+    "Lokomotive Rathen Kletterfelsen Dom Esse Alter Weg Kletterwege Grad Verlauf",
+    "Lokomotive Dom Hartmann Kappmeier 1886 Esse Nordwand Hans Michael 1947 Rathen klettern"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  },
+  {
+   "id": "MM_NEU_LOKOMOTIVE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Dom)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1886,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Friedrich Hartmann, Robert Kappmeier",
+   "vor_1963": true,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.96658,
+     "lon": 14.08386,
+     "z": 226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kesselgrat",
+     "lat": 50.96658,
+     "lon": 14.08369,
+     "z": 244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lokomotive-Dom",
+     "lat": 50.96658,
+     "lon": 14.08351,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Kesselgrat",
+     "von_z": 226,
+     "bis_z": 244,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Vom Grat auf den Dom",
+     "von_z": 244,
+     "bis_z": 256,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://wikipedia.com/wiki/Lokomotive",
+    "https://wikiwand.com/en/articles/Lokomotive"
+   ],
+   "offen": "Annahme, dass der Weg der Erstbesteigung am Dom der leichteste ist. Keine gelesene Quelle sagt das.",
+   "gesucht": [
+    "Lokomotive Rathen Kletterfelsen Dom Esse Alter Weg Kletterwege Grad Verlauf",
+    "Lokomotive Dom Hartmann Kappmeier 1886 Esse Nordwand Hans Michael 1947 Rathen klettern"
+   ],
+   "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ],
+   "gleich_wie": "MM_NEU_LOKOMOTIVE_DOM_ERSTWEG"
+  },
+  {
+   "id": "MM_NEU_LOKOMOTIVE_ABSTIEG",
+   "name": "Abseilen vom Dom",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": "unbekannt",
+   "vor_1963": true,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Abseilen",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß Ostseite",
+     "lat": 50.96658,
+     "lon": 14.08386,
+     "z": 226,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kesselgrat",
+     "lat": 50.96658,
+     "lon": 14.08369,
+     "z": 244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Lokomotive-Dom",
+     "lat": 50.96658,
+     "lon": 14.08351,
+     "z": 256,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Abseilstrecke",
+     "von_z": 226,
+     "bis_z": 244,
+     "baustein": "Kamin",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 18
+    },
+    {
+     "name": "Obere Abseilstrecke",
+     "von_z": 244,
+     "bis_z": 256,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null,
+     "abseilen": true,
+     "hoehe_m": 12
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://wikipedia.com/wiki/Lokomotive"
+   ],
+   "offen": "Wird von oben nach unten begangen. Abstieg nicht belegt, ganz geschätzt.",
+   "gesucht": [
+    "Lokomotive Rathen Kletterfelsen Dom Esse Alter Weg Kletterwege Grad Verlauf",
+    "Lokomotive Dom Hartmann Kappmeier 1886 Esse Nordwand Hans Michael 1947 Rathen klettern"
+   ],
+   "sicherung": "Abseilen an vorhandenen Abseilösen.",
+   "sicherung_quellen": [
+    "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
+    "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
+   ]
+  }
+ ]
+}

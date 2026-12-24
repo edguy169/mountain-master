@@ -103,7 +103,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 38.1 Sächsische Schweiz (8 Ziele, 18 Einträge) Klettergarten: die bekanntesten Routen je Fels, höchstens zehn (P319).
 
 - [ ] Höllenhund, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Höllenhund.json`
-- [ ] Lokomotive, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Lokomotive.json`
+- [x] Lokomotive, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Lokomotive.json`
 - [ ] Rauschenstein, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Rauschenstein.json`
 - [ ] Barbarine, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Barbarine.json`
 - [ ] Bloßstock, 0, `recherche/massiv_47/NEU_Sächsische Schweiz_Bloßstock.json`
