@@ -129,3 +129,7 @@ Bevor alle Karten starten, zeigt ein Chat, dass Programm und Anleitung reichen: 
 - Geht etwas im Programm nicht oder steht es nicht in der Anleitung: aufschreiben. Kleine Fehler im Programm behebt der Chat selbst (nicht die Agenten), mit Probe am Eiger, und lädt sie sofort hoch.
 - Messen: Zeit je Karte von Anfang bis hochgeladen, Handarbeit und Rechenzeit getrennt, Speicher, Abbrüche.
 - Bericht `verfahren/berichte/PROBE.md`: Ergebnis je Karte, was hakte, was in der Anleitung fehlt, wie viele Karten ein Chat in einer Nacht schafft.
+
+# Abnahme Himalaya, erster Teil (24.12.2026)
+
+Rolwaling und Cho Oyu, K2, Broad Peak und Gasherbrum, Nanga Parbat, Annapurna und Dhaulagiri sind angesehen, beide Prüfungen ja. Fragen wie vorgeschlagen. Für das gemeinsame Programm nachziehen: Feldformen an Kachelgrenzen im Bau so messen wie in der Prüfung, `formtest.py` (zu schmale Felder), beides in `landschaft/khumbu/`.
