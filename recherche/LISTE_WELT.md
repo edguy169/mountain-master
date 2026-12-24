@@ -971,7 +971,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 210.1 Kilimanjaro (2 Ziele, 10 Einträge)
 
-- [ ] Kilimanjaro (5895 m), 9, `recherche/massiv_171/OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_KILIMANJARO.json`
+- [x] Kilimanjaro (5895 m), 9, `recherche/massiv_171/OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_KILIMANJARO.json`
 - [ ] Mawenzi (5149 m), 1, `recherche/massiv_171/OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_MAWENZI.json`
 
 ### Stück 257.1 Ndoto Mountains (1 Ziele, 5 Einträge)

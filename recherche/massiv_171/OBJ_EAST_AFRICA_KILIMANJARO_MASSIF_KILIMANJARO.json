@@ -1,0 +1,3892 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_KILIMANJARO_MASSIF_KILIMANJARO",
+ "name": "Kilimanjaro",
+ "hoehe": 5895,
+ "lat": -3.0764,
+ "lon": 37.354,
+ "gestein": [
+  {
+   "was": "Kibo-Flanken",
+   "gestein": "Lava und Asche, Phonolith und Trachyt",
+   "fest": "brüchig",
+   "quelle": "https://explorersweb.com/can-you-still-ice-climb-on-kilimanjaro-no/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Uhuru Peak",
+   "lat": -3.0764,
+   "lon": 37.354,
+   "z": 5895,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "huette",
+   "name": "Mandara-Hütte",
+   "lat": -3.176,
+   "lon": 37.512,
+   "z": 2700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "huette",
+   "name": "Horombo-Hütte",
+   "lat": -3.1395,
+   "lon": 37.4389,
+   "z": 3720,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 2,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "huette",
+   "name": "Kibo-Hütte",
+   "lat": -3.0818,
+   "lon": 37.3894,
+   "z": 4720,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "lager",
+   "name": "Barranco-Lager",
+   "lat": -3.0941,
+   "lon": 37.3295,
+   "z": 3900,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 3,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "lager",
+   "name": "Barafu-Lager",
+   "lat": -3.0995,
+   "lon": 37.378,
+   "z": 4673,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 4,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "lager",
+   "name": "Arrow-Glacier-Lager",
+   "lat": -3.0727,
+   "lon": 37.3356,
+   "z": 4871,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": 4,
+   "quelle": "https://en.wikipedia.org/wiki/Western_Breach"
+  },
+  {
+   "art": "markant",
+   "name": "Lava Tower",
+   "lat": -3.0684,
+   "lon": 37.3266,
+   "z": 4600,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "markant",
+   "name": "Gillman's Point",
+   "lat": -3.0744,
+   "lon": 37.3683,
+   "z": 5685,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  },
+  {
+   "art": "markant",
+   "name": "Stella Point",
+   "lat": -3.0782,
+   "lon": 37.3626,
+   "z": 5749,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_KILIMANJARO_MARANGU_ROUTE",
+   "name": "Marangu-Weg (Hüttenweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Marangu Gate",
+     "lat": -3.24,
+     "lon": 37.517,
+     "z": 1843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mandara-Hütte",
+     "lat": -3.176,
+     "lon": 37.512,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Horombo-Hütte",
+     "lat": -3.1395,
+     "lon": 37.4389,
+     "z": 3720,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kibo-Hütte",
+     "lat": -3.0818,
+     "lon": 37.3894,
+     "z": 4720,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hans-Meyer-Höhle",
+     "lat": -3.077,
+     "lon": 37.3748,
+     "z": 5237,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gillman's Point",
+     "lat": -3.0744,
+     "lon": 37.3683,
+     "z": 5685,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Regenwald",
+     "von_z": 1843,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+    },
+    {
+     "name": "Moorland zur Horombo-Hütte",
+     "von_z": 2700,
+     "bis_z": 3720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+    },
+    {
+     "name": "Über den Sattel",
+     "von_z": 3720,
+     "bis_z": 4720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+    },
+    {
+     "name": "Schuttserpentinen",
+     "von_z": 4720,
+     "bis_z": 5237,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Steiler Schutt und Blöcke zum Gillman-Punkt",
+     "von_z": 5237,
+     "bis_z": 5685,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand",
+     "von_z": 5685,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro",
+    "https://summitpost.org/marangu-route/159626"
+   ],
+   "gesucht": [
+    "Kilimanjaro Marangu route history Bismarck Hut Peters Hut built description",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Marangu Hütten und Höhen)",
+    "summitpost Marangu Route aus den Suchtreffern"
+   ],
+   "offen": "Gilt als ältester Weg, ein Jahr der ersten Begehung in genau dieser Linie ist nicht belegt. Hütten gab es schon in deutscher Zeit.",
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_MACHAME_ROUTE",
+   "name": "Machame-Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit Kraxelstelle",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Machame Gate",
+     "lat": -3.173,
+     "lon": 37.239,
+     "z": 1822,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Machame-Lager",
+     "lat": -3.0953,
+     "lon": 37.2662,
+     "z": 2835,
+     "genau": "belegt"
+    },
+    {
+     "name": "Shira-2-Lager",
+     "lat": -3.0545,
+     "lon": 37.2762,
+     "z": 3850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lava Tower",
+     "lat": -3.0684,
+     "lon": 37.3266,
+     "z": 4600,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kopf der Barranco-Wand",
+     "lat": -3.092,
+     "lon": 37.336,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karanga-Lager",
+     "lat": -3.1122,
+     "lon": 37.3545,
+     "z": 3995,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barafu-Lager",
+     "lat": -3.0995,
+     "lon": 37.378,
+     "z": 4673,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1822,
+     "bis_z": 2835,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 16,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Rücken zum Shira-Plateau",
+     "von_z": 2835,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Zum Lava Tower",
+     "von_z": 3850,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Abstieg ins Barranco",
+     "von_z": 4600,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Barranco-Wand, leichte Kraxelei",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Querung über Rücken und Täler",
+     "von_z": 4200,
+     "bis_z": 3995,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Ins Barafu-Lager",
+     "von_z": 3995,
+     "bis_z": 4673,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Vom Barafu-Lager steil über Schutt zum Stella Point",
+     "von_z": 4673,
+     "bis_z": 5749,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 5749,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+   ],
+   "gesucht": [
+    "Kilimanjaro Machame route Barranco Wall Karanga Barafu description altitudes",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Machame zweitbeliebtester Weg)",
+    "sygic Führer Machame Lagerhöhen aus den Suchtreffern"
+   ],
+   "offen": "Erste Begehung nicht belegt. 1957 begann eine Überschreitung in Machame. Vom Lava Tower geht es runter ins Barranco.",
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_LEMOSHO_ROUTE",
+   "name": "Lemosho-Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit Kraxelstelle",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lemosho Glades",
+     "lat": -3.03,
+     "lon": 37.15,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shira-1-Lager",
+     "lat": -3.05,
+     "lon": 37.23,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shira-2-Lager",
+     "lat": -3.0545,
+     "lon": 37.2762,
+     "z": 3850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lava Tower",
+     "lat": -3.0684,
+     "lon": 37.3266,
+     "z": 4600,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kopf der Barranco-Wand",
+     "lat": -3.092,
+     "lon": 37.336,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karanga-Lager",
+     "lat": -3.1122,
+     "lon": 37.3545,
+     "z": 3995,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barafu-Lager",
+     "lat": -3.0995,
+     "lon": 37.378,
+     "z": 4673,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Regenwald zum Lager am großen Baum",
+     "von_z": 2385,
+     "bis_z": 2650,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Heide zum Shira-Kamm",
+     "von_z": 2650,
+     "bis_z": 3505,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 13,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Quer über das Shira-Plateau",
+     "von_z": 3505,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Zum Lava Tower",
+     "von_z": 3850,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Abstieg ins Barranco",
+     "von_z": 4600,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Barranco-Wand, leichte Kraxelei",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Querung über Rücken und Täler",
+     "von_z": 4200,
+     "bis_z": 3995,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Ins Barafu-Lager",
+     "von_z": 3995,
+     "bis_z": 4673,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Vom Barafu-Lager steil über Schutt zum Stella Point",
+     "von_z": 4673,
+     "bis_z": 5749,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 5749,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://altezzatravel.com/climbing-kilimanjaro/routes/lemosho"
+   ],
+   "gesucht": [
+    "Kilimanjaro Lemosho route Londorossi Shira ridge when opened",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Lemosho über Barafu)",
+    "altezzatravel Lemosho Seite aus den Suchtreffern"
+   ],
+   "offen": "Neuerer Weg, Jahr der Eröffnung nicht belegt. Am Ende des dritten Tages geht es vom Lava Tower runter.",
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_SHIRA_ROUTE",
+   "name": "Shira-Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg mit Kraxelstelle",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Morum Barrier",
+     "lat": -3.045,
+     "lon": 37.22,
+     "z": 3414,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shira-1-Lager",
+     "lat": -3.05,
+     "lon": 37.23,
+     "z": 3505,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shira-2-Lager",
+     "lat": -3.0545,
+     "lon": 37.2762,
+     "z": 3850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lava Tower",
+     "lat": -3.0684,
+     "lon": 37.3266,
+     "z": 4600,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kopf der Barranco-Wand",
+     "lat": -3.092,
+     "lon": 37.336,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karanga-Lager",
+     "lat": -3.1122,
+     "lon": 37.3545,
+     "z": 3995,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barafu-Lager",
+     "lat": -3.0995,
+     "lon": 37.378,
+     "z": 4673,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Fahrweg, Moor und Plateau",
+     "von_z": 3414,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 6,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Zum Lava Tower",
+     "von_z": 3850,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 13,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Abstieg ins Barranco",
+     "von_z": 4600,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Barranco-Wand, leichte Kraxelei",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Querung über Rücken und Täler",
+     "von_z": 4200,
+     "bis_z": 3995,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Ins Barafu-Lager",
+     "von_z": 3995,
+     "bis_z": 4673,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Vom Barafu-Lager steil über Schutt zum Stella Point",
+     "von_z": 4673,
+     "bis_z": 5749,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 5749,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://www.climbmountkilimanjaro.com/?p=6938"
+   ],
+   "gesucht": [
+    "Kilimanjaro Shira route Morum barrier description history",
+    "climbmountkilimanjaro Shira Plateau Route aus den Suchtreffern",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Shira als eigener Weg geführt)"
+   ],
+   "offen": "Erster westlicher Zugang, Jahr nicht belegt. Start auf rund 3.400 m, vom Lava Tower geht es runter.",
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_RONGAI_ROUTE",
+   "name": "Rongai-Weg von Norden",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Rongai Gate (Nalemoru)",
+     "lat": -2.95,
+     "lon": 37.485,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Simba-Lager",
+     "lat": -2.984,
+     "lon": 37.4483,
+     "z": 2671,
+     "genau": "belegt"
+    },
+    {
+     "name": "Second-Cave-Lager",
+     "lat": -3.0169,
+     "lon": 37.4173,
+     "z": 3450,
+     "genau": "belegt"
+    },
+    {
+     "name": "Third-Cave-Lager",
+     "lat": -3.0445,
+     "lon": 37.4108,
+     "z": 3800,
+     "genau": "belegt"
+    },
+    {
+     "name": "School-Hut",
+     "lat": -3.0682,
+     "lon": 37.3863,
+     "z": 4800,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hans-Meyer-Höhle",
+     "lat": -3.077,
+     "lon": 37.3748,
+     "z": 5237,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gillman's Point",
+     "lat": -3.0744,
+     "lon": 37.3683,
+     "z": 5685,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wald",
+     "von_z": 1950,
+     "bis_z": 2671,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Heide zu den Höhlenlagern",
+     "von_z": 2671,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Schuttwüste zur School Hut",
+     "von_z": 3800,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 16,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Querung zur Höhle",
+     "von_z": 4800,
+     "bis_z": 5237,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Steilschutt zum Gillman-Punkt",
+     "von_z": 5237,
+     "bis_z": 5685,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand",
+     "von_z": 5685,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://www.climbmountkilimanjaro.com/?p=5108"
+   ],
+   "gesucht": [
+    "Kilimanjaro Rongai route Nalemoru Kikelewa School Hut history",
+    "climbmountkilimanjaro Rongai Route aus den Suchtreffern",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Rongai leichtester Zeltweg)"
+   ],
+   "offen": "Einziger Weg von Norden, Jahr nicht belegt. Manche gehen über den Mawenzi Tarn.",
+   "vor_1963": null
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_NORTHERN_CIRCUIT",
+   "name": "Nordrunde (Northern Circuit)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Lemosho Glades",
+     "lat": -3.03,
+     "lon": 37.15,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shira-2-Lager",
+     "lat": -3.0545,
+     "lon": 37.2762,
+     "z": 3850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lava Tower",
+     "lat": -3.0684,
+     "lon": 37.3266,
+     "z": 4600,
+     "genau": "belegt"
+    },
+    {
+     "name": "Moir-Hut",
+     "lat": -3.042,
+     "lon": 37.308,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pofu-Lager",
+     "lat": -3.0202,
+     "lon": 37.3684,
+     "z": 4033,
+     "genau": "belegt"
+    },
+    {
+     "name": "Third-Cave-Lager",
+     "lat": -3.0445,
+     "lon": 37.4108,
+     "z": 3800,
+     "genau": "belegt"
+    },
+    {
+     "name": "School-Hut",
+     "lat": -3.0682,
+     "lon": 37.3863,
+     "z": 4800,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gillman's Point",
+     "lat": -3.0744,
+     "lon": 37.3683,
+     "z": 5685,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Lemosho-Zustieg",
+     "von_z": 2385,
+     "bis_z": 3850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Zum Lava Tower",
+     "von_z": 3850,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Abstieg zur Moir-Hut",
+     "von_z": 4600,
+     "bis_z": 4200,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Lange Querung im Norden",
+     "von_z": 4200,
+     "bis_z": 3800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Zur School Hut",
+     "von_z": 3800,
+     "bis_z": 4800,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 16,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Nachtaufstieg zum Gillman-Punkt",
+     "von_z": 4800,
+     "bis_z": 5685,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 33,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand",
+     "von_z": 5685,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://www.summitpost.org/kilimanjaro/150202"
+   ],
+   "gesucht": [
+    "Kilimanjaro Northern Circuit Moir Hut Pofu Third Cave route",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Nordrunde neuester Weg)",
+    "summitpost Kilimanjaro Northern Circuit aus den Suchtreffern"
+   ],
+   "offen": "Neuester Weg, gab es vor 1963 nicht, Jahr der Eröffnung nicht belegt. Vom Lava Tower geht es runter und lange quer.",
+   "vor_1963": false
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_UMBWE_ROUTE",
+   "name": "Umbwe-Weg",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1959,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Anton Nelson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "steiler Wanderweg",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Umbwe Gate",
+     "lat": -3.19,
+     "lon": 37.295,
+     "z": 1721,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umbwe-Höhlenlager",
+     "lat": -3.1276,
+     "lon": 37.3113,
+     "z": 2850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kopf der Barranco-Wand",
+     "lat": -3.092,
+     "lon": 37.336,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Karanga-Lager",
+     "lat": -3.1122,
+     "lon": 37.3545,
+     "z": 3995,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barafu-Lager",
+     "lat": -3.0995,
+     "lon": 37.378,
+     "z": 4673,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Waldrücken",
+     "von_z": 1721,
+     "bis_z": 2850,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ntz.info/gen/n00295.html"
+    },
+    {
+     "name": "Scharfer Rücken zum Barranco",
+     "von_z": 2850,
+     "bis_z": 3900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 26,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ntz.info/gen/n00295.html"
+    },
+    {
+     "name": "Barranco-Wand, leichte Kraxelei",
+     "von_z": 3900,
+     "bis_z": 4200,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Querung über Rücken und Täler",
+     "von_z": 4200,
+     "bis_z": 3995,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Ins Barafu-Lager",
+     "von_z": 3995,
+     "bis_z": 4673,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Vom Barafu-Lager steil über Schutt zum Stella Point",
+     "von_z": 4673,
+     "bis_z": 5749,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 5749,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://ntz.info/gen/n00295.html",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf",
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+   ],
+   "gesucht": [
+    "Kilimanjaro Umbwe route Anton Nelson pioneered Barranco",
+    "Seite geöffnet https://ntz.info/gen/n00295.html (Nelson 1959)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf (neuer Zustieg von Umbwe)"
+   ],
+   "offen": "Laut ntz.info 1959 zuerst von Anton Nelson begangen, das Alpine Journal 1963 nennt den Kilimanjaro Mountain Club als Eröffner. Hinter der Barranco-Wand geht es kurz runter.",
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_WESTERN_BREACH_VARIANT",
+   "name": "Western Breach (Weg durch die Westbresche)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1912,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": [
+    "Fritz Klute",
+    "Eduard Oehler"
+   ],
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 3 bis 4",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Shira-2-Lager",
+     "lat": -3.0545,
+     "lon": 37.2762,
+     "z": 3850,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lava Tower",
+     "lat": -3.0684,
+     "lon": 37.3266,
+     "z": 4600,
+     "genau": "belegt"
+    },
+    {
+     "name": "Arrow-Glacier-Lager",
+     "lat": -3.0727,
+     "lon": 37.3356,
+     "z": 4871,
+     "genau": "belegt"
+    },
+    {
+     "name": "Steile Bänder in der Bresche",
+     "lat": -3.072,
+     "lon": 37.342,
+     "z": 5124,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Crater Camp",
+     "lat": -3.0715,
+     "lon": 37.349,
+     "z": 5731,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Lava Tower",
+     "von_z": 3850,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Western_Breach"
+    },
+    {
+     "name": "Zum Arrow-Glacier-Lager",
+     "von_z": 4600,
+     "bis_z": 4871,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Western_Breach"
+    },
+    {
+     "name": "Schutt in der Bresche",
+     "von_z": 4871,
+     "bis_z": 5124,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Western_Breach"
+    },
+    {
+     "name": "Kraxelei über Felsbänder",
+     "von_z": 5124,
+     "bis_z": 5731,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 40,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Western_Breach"
+    },
+    {
+     "name": "Über den Krater zum Gipfel",
+     "von_z": 5731,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Western_Breach"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Western_Breach",
+    "https://alpinist.com/?p=47379",
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Kilimanjaro Western Breach Arrow Glacier route first ascent rockfall",
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Western Breach I+)",
+    "alpinist.com Bericht zu Klute und Oehler aus den Suchtreffern",
+    "Wikipedia Western Breach YDS 3 und 4 aus den Suchtreffern"
+   ],
+   "offen": "1912 gingen Klute und Oehler hier hinunter. Wer die Bresche zuerst im Aufstieg nahm, ist nicht belegt. 2006 nach tödlichem Steinschlag gesperrt.",
+   "vor_1963": true
+  },
+  {
+   "id": "ROUTE_KILIMANJARO_KIBO_EAST_FACE_HISTORIC_OPEN_PROJECT_1950S",
+   "name": "Kibo-Ostwand (offenes Projekt der 1950er)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht begangen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kibo-Hütte",
+     "lat": -3.0818,
+     "lon": 37.3894,
+     "z": 4720,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Ostflanke",
+     "lat": -3.075,
+     "lon": 37.385,
+     "z": 4814,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlere Ostflanke",
+     "lat": -3.075,
+     "lon": 37.375,
+     "z": 5244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Kraterrand",
+     "lat": -3.076,
+     "lon": 37.37,
+     "z": 5550,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4720,
+     "bis_z": 4814,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1957_files/AJ62 1957 98-112 Rawlinson Crescendo.pdf"
+    },
+    {
+     "name": "Schutt und Lavabänder",
+     "von_z": 4814,
+     "bis_z": 5244,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 38,
+     "griffe": "klein",
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1957_files/AJ62 1957 98-112 Rawlinson Crescendo.pdf"
+    },
+    {
+     "name": "Steile Eis- und Lavastufen",
+     "von_z": 5244,
+     "bis_z": 5550,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1957_files/AJ62 1957 98-112 Rawlinson Crescendo.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1957_files/AJ62 1957 98-112 Rawlinson Crescendo.pdf",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf"
+   ],
+   "gesucht": [
+    "Kibo east face unclimbed Kilimanjaro 1950s attempt climbers",
+    "Alpine Journal East African notes Kilimanjaro new route south face glaciers 1950s 1960s Kibo Arrow Glacier Western Breach first ascent",
+    "Meyer Klute Oehler 1912 Drygalski Glacier western route aus den Suchtreffern",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1957_files/AJ62 1957 98-112 Rawlinson Crescendo.pdf (Ostseite unbestiegen)",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf (keine Ostrouten genannt)"
+   ],
+   "offen": "Nur der Name ist belegt. Das Alpine Journal nennt die Ostseite 1957 unbestiegen. Linie und Umkehrpunkt sind geschätzt, ein Versuch mit Namen ist nicht belegt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_MEYER_1889",
+   "name": "Erstbesteigung über Lavarippe und Ratzel-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1889,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Hans Meyer",
+    "Ludwig Purtscheller"
+   ],
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Eisflanke mit Stufen",
+   "grad_uiaa": "II",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Vorgeschobenes Lager",
+     "lat": -3.099,
+     "lon": 37.385,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lavahöhle im Südosttal",
+     "lat": -3.095,
+     "lon": 37.375,
+     "z": 4578,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ratzel-Gletscher",
+     "lat": -3.085,
+     "lon": 37.368,
+     "z": 5307,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand",
+     "lat": -3.081,
+     "lon": 37.364,
+     "z": 5626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über die Lavarippe",
+     "von_z": 4300,
+     "bis_z": 4578,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf"
+    },
+    {
+     "name": "Steiler Eiswulst auf den Gletscher",
+     "von_z": 4578,
+     "bis_z": 5307,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf"
+    },
+    {
+     "name": "Zerrissene Gletscherfläche",
+     "von_z": 5307,
+     "bis_z": 5626,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf"
+    },
+    {
+     "name": "Entlang des Kraterrands",
+     "von_z": 5626,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf",
+    "https://www.climbmountkilimanjaro.com/about-the-mountain/history/kilimanjaro-conquered/"
+   ],
+   "gesucht": [
+    "Meyer Purtscheller 1889 Kibo route lava cave camp Ratzel Glacier Hans Meyer Notch October 3 October 6 ascent description",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1989-90_files/AJ 1989 170-174 Temple Kilimanjaro.pdf (Versuch 3. Oktober und Gipfel 6. Oktober)",
+    "climbmountkilimanjaro Lagerhöhen aus den Suchtreffern"
+   ],
+   "offen": "Am 6. Oktober 1889 erreicht, Yohani Kinyala Lauwo führte. Wegpunkte geschätzt, Gletscher heute fast verschwunden.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_DRYGALSKI_1912",
+   "name": "Drygalski-Gletscher von Westen (Klute und Oehler)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Fritz Klute",
+    "Eduard Oehler"
+   ],
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "Gletscher",
+   "grad_uiaa": "II",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Shira-Seite unter dem Gletscher",
+     "lat": -3.06,
+     "lon": 37.33,
+     "z": 4795,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Drygalski-Gletscher",
+     "lat": -3.065,
+     "lon": 37.34,
+     "z": 5310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand West",
+     "lat": -3.0715,
+     "lon": 37.349,
+     "z": 5639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt zum Eis",
+     "von_z": 4795,
+     "bis_z": 5310,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=47379"
+    },
+    {
+     "name": "Gletscher zum Krater",
+     "von_z": 5310,
+     "bis_z": 5639,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=47379"
+    },
+    {
+     "name": "Krater zum Gipfel",
+     "von_z": 5639,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpinist.com/?p=47379"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://alpinist.com/?p=47379",
+    "https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro",
+    "https://webarchive.library.unt.edu/web/20170125014228/https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (Klute Oehler 1912)",
+    "Meyer Klute Oehler 1912 Drygalski Glacier western route aus den Suchtreffern",
+    "Kersten Glacier Kilimanjaro first ascent Austrian route 1960s Messner; Western Breach first ascent Oehler Klute 1912 descent; Little Penck Glacier first ascent"
+   ],
+   "offen": "Dritte Besteigung des Kibo und erste von Westen. Linie geschätzt, der Gletscher ist verschwunden.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_DECKEN_1938",
+   "name": "Decken-Gletscher (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1938,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Fritz Eisenmann",
+    "Karl Schnackig"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "East African Grade III",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Decken-Gletschers",
+     "lat": -3.095,
+     "lon": 37.362,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinnen",
+     "lat": -3.088,
+     "lon": 37.36,
+     "z": 5170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Steilstufe",
+     "lat": -3.081,
+     "lon": 37.358,
+     "z": 5792,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schmale Firnfelder und Eisrinnen",
+     "von_z": 4650,
+     "bis_z": 5170,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": "klein",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Gletscher mit Spalten",
+     "von_z": 5170,
+     "bis_z": 5792,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 5792,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://ewpnet.com/kclimbin.htm",
+    "https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (12. Januar 1938 Eisenmann Schnackig)",
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Decken Gletscher Grad III)",
+    "Kilimanjaro Heim Glacier first ascent 1957 Nelson Cooke Goodall; Decken Glacier 1938; Kersten Glacier 1964; Breach Wall routes American Alpine Journal"
+   ],
+   "offen": "12. Januar 1938. Verlauf grob aus dem Führertext, Wegpunkte geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_HEIM_1957",
+   "name": "Heim-Gletscher (Südwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1957,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Anton Nelson",
+    "John Cooke",
+    "David Goodall"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "East African Grade III+",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Biwakblock",
+     "lat": -3.088,
+     "lon": 37.342,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Window Buttress",
+     "lat": -3.0845,
+     "lon": 37.3465,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Heim-Gletscher",
+     "lat": -3.08,
+     "lon": 37.3505,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Barranco zum Biwak",
+     "von_z": 3900,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainering.blogspot.com/2008/04/climbing-routes-on-kilimanjaro.html"
+    },
+    {
+     "name": "Unterer Gletscher und Pfeiler",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": "klein",
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mountainering.blogspot.com/2008/04/climbing-routes-on-kilimanjaro.html"
+    },
+    {
+     "name": "Steiler Knick",
+     "von_z": 5200,
+     "bis_z": 5650,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://mountainering.blogspot.com/2008/04/climbing-routes-on-kilimanjaro.html"
+    },
+    {
+     "name": "Oberer Gletscher links haltend",
+     "von_z": 5650,
+     "bis_z": 5895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainering.blogspot.com/2008/04/climbing-routes-on-kilimanjaro.html",
+    "https://ewpnet.com/kclimbin.htm",
+    "https://ntz.info/gen/n02518.html"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mountainering.blogspot.com/2008/04/climbing-routes-on-kilimanjaro.html (Heim Gletscher III+ 12 Stunden)",
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Window Buttress Biwak)",
+    "ntz.info Heim Glacier 1957 aus den Suchtreffern",
+    "Kilimanjaro ice climbing routes history Heim Glacier Kersten Glacier Breach Wall Decken Glacier first ascent list"
+   ],
+   "offen": "Wegpunkte geschätzt. Durch den Eisschwund ist der untere Teil heute steiler oder nicht mehr kletterbar.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_KERSTEN_1962",
+   "name": "Kersten-Gletscher (Österreicher-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Walter Welsch",
+    "Leo Herncarek"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "bis V+, Steileis",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des unteren Felspfeilers",
+     "lat": -3.096,
+     "lon": 37.355,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über dem Pfeiler",
+     "lat": -3.09,
+     "lon": 37.355,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kersten-Gletscher",
+     "lat": -3.085,
+     "lon": 37.356,
+     "z": 5457,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg am Kraterrand",
+     "lat": -3.08,
+     "lon": 37.356,
+     "z": 5830,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kombinierter Unterbau",
+     "von_z": 4650,
+     "bis_z": 4950,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": "klein",
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf"
+    },
+    {
+     "name": "Gletscherhang",
+     "von_z": 4950,
+     "bis_z": 5457,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf"
+    },
+    {
+     "name": "Obere Eisflanke",
+     "von_z": 5457,
+     "bis_z": 5830,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 46,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 5830,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf",
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1963_files/AJ 1963 325-328 Campbell East African Notes.pdf (September 1962 Welsch Herncarek)",
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Kersten Grad III+)",
+    "Alpine Journal East African notes Kilimanjaro new route south face glaciers 1950s 1960s Kibo Arrow Glacier Western Breach first ascent"
+   ],
+   "offen": "Im September 1962 mit zwei Biwaks, etwa 1.200 m Kletterei. Wegpunkte geschätzt.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_KERSTEN_DIREKT",
+   "name": "Neue direkte Route am Kersten-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "John Cleare",
+    "Bill O'Connor",
+    "Ian Howell"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Direkte",
+     "lat": -3.0955,
+     "lon": 37.353,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Wand",
+     "lat": -3.087,
+     "lon": 37.354,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 4700,
+     "bis_z": 5300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 58,
+     "griffe": "klein",
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 5300,
+     "bis_z": 5895,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf (new direct Kersten)"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr fehlt, gemeldet 1977. Linie geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_KERSTEN_FATTI",
+   "name": "Route zwischen Direkter und Österreicher-Route am Kersten",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Paul Fatti",
+    "John Moss"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg",
+     "lat": -3.0958,
+     "lon": 37.354,
+     "z": 4680,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Kersten",
+     "lat": -3.084,
+     "lon": 37.355,
+     "z": 5540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsstufe und Eis",
+     "von_z": 4680,
+     "bis_z": 5540,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 5540,
+     "bis_z": 5895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1977_files/AJ 1977 235-236 Connor Africa.pdf (Fatti Moss Kersten)"
+   ],
+   "offen": "Nur der Name ist belegt. Jahr und Linie fehlen.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_BREACH_WALL_1978",
+   "name": "Breach Wall Direct (Eiszapfen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Reinhold Messner",
+    "Konrad Renzler"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "East African VI, WI 5",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 7,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Arrow-Glacier-Lager",
+     "lat": -3.0727,
+     "lon": 37.3356,
+     "z": 4871,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Breach Wall",
+     "lat": -3.0825,
+     "lon": 37.34,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Balletto-Eisfeld",
+     "lat": -3.08,
+     "lon": 37.344,
+     "z": 5150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eiszapfen",
+     "lat": -3.0785,
+     "lon": 37.347,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Diamond-Gletscher",
+     "lat": -3.0775,
+     "lon": 37.3495,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Wandfuß",
+     "von_z": 4871,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-breach-wall-direct-route/4462"
+    },
+    {
+     "name": "Eisfall und vereiste Felsen",
+     "von_z": 4600,
+     "bis_z": 5150,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 62,
+     "griffe": "klein",
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-breach-wall-direct-route/4462"
+    },
+    {
+     "name": "Balletto-Eisfeld",
+     "von_z": 5150,
+     "bis_z": 5450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-breach-wall-direct-route/4462"
+    },
+    {
+     "name": "Freistehender Eiszapfen, rund 90 m",
+     "von_z": 5450,
+     "bis_z": 5540,
+     "baustein": "Raueis und Eispilz",
+     "fels": 0,
+     "eis": 7,
+     "steil_grad": 90,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-breach-wall-direct-route/4462"
+    },
+    {
+     "name": "Diamond-Gletscher zum Gipfel",
+     "von_z": 5540,
+     "bis_z": 5895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/the-breach-wall-direct-route/4462"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/the-breach-wall-direct-route/4462",
+    "https://explorersweb.com/can-you-still-ice-climb-on-kilimanjaro-no/",
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "summitpost Breach Wall Direct Route aus den Suchtreffern",
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Breach Wall Grad VI)",
+    "Seite geöffnet https://altezzatravel.com/articles/historic-climbs-on-kilimanjaro (Messner Renzler 1978)",
+    "Kilimanjaro ice climbing routes history Heim Glacier Kersten Glacier Breach Wall Decken Glacier first ascent list"
+   ],
+   "offen": "31. Januar 1978 in 12 Stunden. Vom Arrow-Lager geht es zuerst runter zum Wandfuß. Heute wegen Eisschwund nicht mehr kletterbar.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_LOERTSCHER_BREACH",
+   "name": "Breach Wall zur Breach-Wall-Spitze (Lörtscher und Meyer)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Fritz Lörtscher",
+    "Joseph Meyer"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "mittelschwer, Fels und Eis",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Barranco-Gletscher",
+     "lat": -3.088,
+     "lon": 37.334,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wand links der Bresche",
+     "lat": -3.08,
+     "lon": 37.342,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Furtwängler-Spitze",
+     "lat": -3.075,
+     "lon": 37.3495,
+     "z": 5730,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kombiniertes Gelände",
+     "von_z": 4350,
+     "bis_z": 5100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+    },
+    {
+     "name": "Ausstieg zu den Vorgipfeln",
+     "von_z": 5100,
+     "bis_z": 5730,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": "gut",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf (Breach Wall Lortscher)"
+   ],
+   "offen": "Verlauf nur grob belegt, Jahr fehlt, gedruckt 1973. Acht Stunden vom Lager, endet unter dem höchsten Punkt. Wegpunkte geschätzt.",
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_LOERTSCHER_DIAMOND",
+   "name": "Großer Barranco- und Diamond-Gletscher (Lörtscher allein)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Fritz Lörtscher"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II bis IV, zwei Seillängen V",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Lager beim Barranco-Gletscher",
+     "lat": -3.088,
+     "lon": 37.334,
+     "z": 4350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Großer Barranco-Gletscher",
+     "lat": -3.083,
+     "lon": 37.338,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Diamond-Gletscher",
+     "lat": -3.0785,
+     "lon": 37.345,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Über den Gletscher",
+     "von_z": 4350,
+     "bis_z": 4850,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+    },
+    {
+     "name": "Verwitterter Fels",
+     "von_z": 4850,
+     "bis_z": 5450,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": "klein",
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+    },
+    {
+     "name": "Gletscher links aufwärts und Steilfels",
+     "von_z": 5450,
+     "bis_z": 5895,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1973_files/AJ 1973 234-237 Kemp Africa.pdf (Alleingang Diamond)"
+   ],
+   "offen": "Alleingang mit Biwak im Schneesturm, 30 Stunden. Jahr fehlt, gedruckt 1973. Wegpunkte geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_OEHLER_RUECKEN",
+   "name": "Oehler-Rücken von Nordwesten",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "East African I+",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Moir-Hut",
+     "lat": -3.042,
+     "lon": 37.308,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ravenstein",
+     "lat": -3.058,
+     "lon": 37.34,
+     "z": 5504,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand Nordwest",
+     "lat": -3.065,
+     "lon": 37.35,
+     "z": 5740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schutt und Rücken",
+     "von_z": 4200,
+     "bis_z": 5504,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Ausgesetzte Gletscherquerung",
+     "von_z": 5504,
+     "bis_z": 5740,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Krater zum Gipfel",
+     "von_z": 5740,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Oehler Ridge I+)"
+   ],
+   "offen": "Erste Begehung nicht belegt. Harte Wanderung, mit Eispickel. Linie geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_GREAT_PENCK",
+   "name": "Großer Penck-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zunge des Penck-Gletschers",
+     "lat": -3.08,
+     "lon": 37.33,
+     "z": 4478,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kraterrand West",
+     "lat": -3.0715,
+     "lon": 37.349,
+     "z": 5639,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zur Gletscherzunge",
+     "von_z": 3900,
+     "bis_z": 4478,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Langer Gletscher",
+     "von_z": 4478,
+     "bis_z": 5639,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Krater zum Gipfel",
+     "von_z": 5639,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 22,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Great Penck Glacier)"
+   ],
+   "offen": "Nur der Name ist belegt. Schwer zugänglich, heute zerfallen.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_LITTLE_PENCK",
+   "name": "Kleiner Penck-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "East African III",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Barranco-Lager",
+     "lat": -3.0941,
+     "lon": 37.3295,
+     "z": 3900,
+     "genau": "belegt"
+    },
+    {
+     "name": "Rinnen am Little Penck",
+     "lat": -3.0795,
+     "lon": 37.336,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe Ravenstein",
+     "lat": -3.07,
+     "lon": 37.342,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zu den Rinnen",
+     "von_z": 3900,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Eisrinnen und Wulste",
+     "von_z": 4700,
+     "bis_z": 5000,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": "klein",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Flacher Gletscher",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Rechts hinaus und zum Gipfel",
+     "von_z": 5450,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Little Penck Glacier III)"
+   ],
+   "offen": "Erste Begehung nicht belegt. Verlauf grob aus dem Führer, Wegpunkte geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_CREDNER",
+   "name": "Credner-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Moir-Hut",
+     "lat": -3.042,
+     "lon": 37.308,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Credner-Gletscher",
+     "lat": -3.056,
+     "lon": 37.346,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Eis",
+     "von_z": 4200,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    },
+    {
+     "name": "Gletscher, oben links um die Eiswände",
+     "von_z": 5300,
+     "bis_z": 5895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 34,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://ewpnet.com/kclimbin.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://ewpnet.com/kclimbin.htm"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://ewpnet.com/kclimbin.htm (Credner Glacier)"
+   ],
+   "offen": "Nur der Name ist belegt. Linie geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_LITTLE_BREACH",
+   "name": "Little-Breach-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "leichter Gletscher",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Arrow-Glacier-Lager",
+     "lat": -3.0727,
+     "lon": 37.3356,
+     "z": 4871,
+     "genau": "belegt"
+    },
+    {
+     "name": "Little-Breach-Gletscher",
+     "lat": -3.0735,
+     "lon": 37.344,
+     "z": 5300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum Gletscher",
+     "von_z": 4871,
+     "bis_z": 5300,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    },
+    {
+     "name": "Gletscherrinne mit Steigeisen",
+     "von_z": 5300,
+     "bis_z": 5895,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1972_files/AJ 1972 80-85 Howell Africa.pdf (Little Breach glacier)"
+   ],
+   "offen": "Nur der Name ist belegt, begangen um 1971 von der Gruppe um Howell. Linie geschätzt.",
+   "vor_1963": false
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Marangu-Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Marangu Gate",
+     "lat": -3.24,
+     "lon": 37.517,
+     "z": 1843,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mandara-Hütte",
+     "lat": -3.176,
+     "lon": 37.512,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Horombo-Hütte",
+     "lat": -3.1395,
+     "lon": 37.4389,
+     "z": 3720,
+     "genau": "belegt"
+    },
+    {
+     "name": "Kibo-Hütte",
+     "lat": -3.0818,
+     "lon": 37.3894,
+     "z": 4720,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hans-Meyer-Höhle",
+     "lat": -3.077,
+     "lon": 37.3748,
+     "z": 5237,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gillman's Point",
+     "lat": -3.0744,
+     "lon": 37.3683,
+     "z": 5685,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Regenwald",
+     "von_z": 1843,
+     "bis_z": 2700,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 8,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+    },
+    {
+     "name": "Moorland zur Horombo-Hütte",
+     "von_z": 2700,
+     "bis_z": 3720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+    },
+    {
+     "name": "Über den Sattel",
+     "von_z": 3720,
+     "bis_z": 4720,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 10,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro"
+    },
+    {
+     "name": "Schuttserpentinen",
+     "von_z": 4720,
+     "bis_z": 5237,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Steiler Schutt und Blöcke zum Gillman-Punkt",
+     "von_z": 5237,
+     "bis_z": 5685,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 34,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand",
+     "von_z": 5685,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes",
+    "https://guides.travel.sygic.com/production/en/Mount_Kilimanjaro",
+    "https://summitpost.org/marangu-route/159626"
+   ],
+   "gesucht": [
+    "Kilimanjaro Marangu route history Bismarck Hut Peters Hut built description",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Marangu Hütten und Höhen)",
+    "summitpost Marangu Route aus den Suchtreffern"
+   ],
+   "offen": "Gleiche Linie wie der Marangu-Weg.",
+   "vor_1963": null,
+   "gleich_wie": "ROUTE_KILIMANJARO_MARANGU_ROUTE"
+  },
+  {
+   "id": "MM_NEU_KILIMANJARO_ABSTIEG",
+   "name": "Üblicher Abstieg (Mweka-Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Wanderweg",
+   "grad_uiaa": "I",
+   "wert_fels": 0,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Mweka Gate",
+     "lat": -3.235,
+     "lon": 37.348,
+     "z": 1640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mweka-Lager",
+     "lat": -3.1563,
+     "lon": 37.3672,
+     "z": 3100,
+     "genau": "belegt"
+    },
+    {
+     "name": "Barafu-Lager",
+     "lat": -3.0995,
+     "lon": 37.378,
+     "z": 4673,
+     "genau": "belegt"
+    },
+    {
+     "name": "Stella Point",
+     "lat": -3.0782,
+     "lon": 37.3626,
+     "z": 5749,
+     "genau": "belegt"
+    },
+    {
+     "name": "Uhuru Peak",
+     "lat": -3.0764,
+     "lon": 37.354,
+     "z": 5895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Regenwald",
+     "von_z": 1640,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 14,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Heide und Schutt",
+     "von_z": 3100,
+     "bis_z": 4673,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 18,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Vom Barafu-Lager steil über Schutt zum Stella Point",
+     "von_z": 4673,
+     "bis_z": 5749,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    },
+    {
+     "name": "Kraterrand zum Gipfel",
+     "von_z": 5749,
+     "bis_z": 5895,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Kilimanjaro_climbing_routes (Mweka nur Abstieg)",
+    "Kilimanjaro Mweka Trail College of African Wildlife Management"
+   ],
+   "offen": "Hier von unten nach oben gezeichnet, begangen wird er abwärts. Jahr der Anlage nicht belegt.",
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ]
+}
