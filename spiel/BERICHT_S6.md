@@ -34,9 +34,9 @@ Man spielt jetzt eine ganze Tour vom Start bis zum Bericht. Beispielwerte gibt e
 
 | Prüfung | Ergebnis |
 |---|---|
-| 200 ganze Touren über die Oberfläche mit zufälligen Entscheidungen, in Chrome, vier Läufe zu je 50 | alle vier grün, 4.233 Schritte, 65 mal zugemacht und wieder geladen, je rund 6 Minuten, kein Abbruch, keine Sackgasse |
-| Weitere 800 ganze Touren ohne Fenster, nur über die Seiten | Die ersten 580 fanden vier echte Fehler, alle behoben (siehe unten). Die letzten 220 auf dem fertigen Stand ohne Fehler, 126 mal geladen |
-| Gesamtlauf aller Prüfungen und Proben | 493 in Ordnung, 0 rot, rund 13 Minuten. Danach nur noch kleine Änderungen, dafür die Prüfungen der Seiten, Szenen und Texte einzeln |
+| 200 ganze Touren über die Oberfläche mit zufälligen Entscheidungen, in Chrome, vier Läufe zu je 50 | alle vier grün auf dem fertigen Stand, 4.029 Schritte, 73 mal zugemacht und wieder geladen, je rund 7 Minuten, kein Abbruch, keine Sackgasse |
+| Weitere 840 ganze Touren ohne Fenster, nur über die Seiten | Die ersten 580 fanden vier echte Fehler, alle behoben (siehe unten). Die letzten 260 ohne Fehler, 158 mal geladen |
+| Gesamtlauf aller Prüfungen und Proben | 493 in Ordnung, 0 rot, rund 13 Minuten. Danach noch Fehler behoben, dafür Seiten, Szenen, Notfall, Teams und Texte einzeln noch einmal, 107 grün und 2 rot aus anderen Paketen (siehe Offen) |
 | Jede Seite in beiden Größen, Englisch und Deutsch, mit echten Werten | nichts abgeschnitten, nichts übereinander |
 | Speichern und Laden, Rückfragen, Speichern geht schief | grün |
 | Kein Beispielwert mehr | der Ordner ist weg, die Probe sucht nach fehlenden Texten und leeren Lücken |
@@ -51,9 +51,11 @@ Rechner mit zwei Kernen, ohne Grafikkarte. Gemessen ist deshalb alles außer dem
 | Eiger als erste Gegend | 8,3 s | 4,7 s | 5 s |
 | Everest als erste Gegend | neu | 3,8 s | 5 s |
 | Yosemite als erste Gegend | | 2,1 s | 5 s |
-| Nächste Szene am Berg | | Mitte 47 bis 57 ms, 98 von 100 unter 1 s, längste 3,5 s | 1 s |
-| Seite wechseln | | Mitte 30 bis 45 ms, längster 142 ms | 0,2 s |
+| Nächste Szene am Berg | | Mitte 59 bis 69 ms, 98 von 100 unter 1 s, längste 4,2 s | 1 s |
+| Seite wechseln | | Mitte 28 bis 30 ms, längster 132 ms | 0,2 s |
 | Eine Woche warten in den Alpen | 4 s | unter 0,5 s | |
+
+**Der Eiger liegt an der Grenze, nicht sicher darunter.** Am Nachmittag waren es 4,7 Sekunden. Beim Nachmessen in der Nacht lief der Rechner langsamer, da waren es 5,1 bis 6,6 (Everest 4,0 bis 5,8, Yosemite 2,1 bis 3,4). Der Stand vom Nachmittag brauchte in derselben Stunde 6,2 bis 7,9, langsamer geworden ist also nichts. Browser, Kern und die Grafik, die hier der Prozessor mitrechnet, teilen sich dabei zwei Kerne, der Kern allein braucht 1,8. Ob es auf einem normalen PC unter 5 bleibt, zeigt erst der Lauf unter Windows.
 
 **Woran der Eiger lag.** Die Hälfte der Zeit im Kern ging dafür weg, auszurechnen, was man von welcher Route aus sieht, für die Bilder vom Berg. Das geht jetzt mit denselben Ergebnissen in weniger als der halben Zeit (300.000 Blicke und alle Bilder verglichen, kein Unterschied).
 
@@ -71,6 +73,7 @@ Rechner mit zwei Kernen, ohne Grafikkarte. Gemessen ist deshalb alles außer dem
 - Half man einem anderen Team, war die eigene Tour sofort zu Ende, und auf einer Expedition blieb das Spiel stehen. Jetzt geht man mit, bis die anderen unten sind, und gehört danach wieder zur eigenen Tour.
 - Die Tagesmeldung im Basislager erzählte den Weg der anderen, als wäre man selbst dabei gewesen („You are at Camp 2“). Jetzt steht dort nur, was man selbst erlebt oder im eigenen Lager mitbekommen hat.
 - „Who does what today?“ ragte bei vielen Leuten aus der Seite, und auf der Zeichnung vom Berg lagen Schilder und Knopf auf der Linie.
+- Sagte jemand aus einer fremden Gruppe etwas und ging die Gruppe heim, fehlten danach sein Gesicht und sein Name. Jetzt bleibt er bis zum Ende der Tour bekannt.
 - Jede Tagesmeldung stand manchmal zwei Tage lang da, und auf Etappen hieß es „to the top“, obwohl es nur bis zum nächsten Lager geht.
 - Schilder in der 3D-Ansicht trugen im englischen Spiel deutsche Namen.
 - Beim neuen Kletterer schoben die neuen Gruppen Likes, Never does und Favorite areas die Knöpfe aus dem Bild. Die Liste lässt sich jetzt blättern.
@@ -100,11 +103,12 @@ Rechner mit zwei Kernen, ohne Grafikkarte. Gemessen ist deshalb alles außer dem
 
 ## Offen aus S6.4
 
-- Der Lauf des Fensters unter Windows.
+- Der Lauf des Fensters unter Windows, dabei auch die Ladezeit am Eiger messen.
 - Einzelne Szenen dauern länger als 1 Sekunde, etwa 1 bis 2 von 100. Die Zeit geht in die Rechnung der anderen Gruppen und in lange Etappen, die man überspringt (S4a, S4d).
 - „Let X suggest“ für eine eigene Linie braucht in großen Wänden bis 5 Sekunden (S2).
 - Die schweren Tage der anderen Teams (S4d) sind noch nicht dabei, die Seiten brauchen dafür nichts Neues.
-- Prüfung der Sprachdateien meldet einen Hinweis zu `texte/abenteuer.en.json`, das gehört zum laufenden Stand von S8.
+- Zwei Prüfungen anderer Pakete sind auf dem neuesten Stand rot. `TeamsMiteinanderTests.Gespeichert_und_geladen_geht_es_genauso_weiter` will mindestens einmal speichern, während zwei Teams an einem Seil gehen, und seit FIX-5 kommt das in ihren Zufallszahlen nicht mehr vor. Das Laden selbst stimmt dort. `AbenteuertexteTests.Jedes_Ereignis_bekommt_einen_Satz` fehlt ein Satz zu `berg.zelt_freunde` (S8).
+- Der Nachtrag aus FIX-5b (Rollen im Team vergeben, Frage im Sturm) ist laut Auftrag nach S6.4 dran.
 
 # Ältere Abschnitte (S6.0 bis S6.3)
 
