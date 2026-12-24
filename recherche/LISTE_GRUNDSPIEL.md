@@ -60,7 +60,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 - [x] Zugspitze (2962 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ZUGSPITZE.json`
 - [x] Oberreintalturm (2014 m), 6, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_OBERREINTALTURM.json`
 - [x] Hochwanner (2744 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_HOCHWANNER.json`
-- [ ] Alpspitze (2628 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ALPSPITZE.json`
+- [x] Alpspitze (2628 m), 3, `recherche/massiv_16/OBJ_ALPS_WETTERSTEIN_MOUNTAINS_ALPSPITZE.json`
 
 ## Stück 15.1 Kaisergebirge (5 Ziele, 54 Einträge)
 
