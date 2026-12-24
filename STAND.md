@@ -62,7 +62,7 @@ Ab Schritt 4 gilt die Regel für Nebengipfel (P215, `REGELN.md` Abschnitt 3). Im
 
 **Was zum Prototyp gehört (24.12.2026, vom Auftraggeber).** Alles außer dem World Mode, also auch Abenteuer und der ganze Expeditionsmodus. Neu im Coding-Plan v8 sind S4.7 (Anmarsch und Basislager), S4.8 (Hochträger, Speichermodi, Abnutzung) und S8 (Abenteuer). Die übrigen 20 Abenteuerkarten sind freigegeben, Auftrag in `verfahren/AUFTRAG_ABENTEUERKARTEN.md`.
 
-**Karten der übrigen Abenteuer (S8.3, 24.12.2026).** 19 von 20 sind fertig und liegen in `mountain-master-maps/abenteuer_KURZ/`, alle melden `FERTIG: ja`. Es fehlt noch die Antarktis von Küste zu Küste. Konfig je Karte in `verfahren/landschaft/suedpol/konfig/`, ein Bild je Karte in `beispielbilder/muster_KURZ/`.
+**Karten der übrigen Abenteuer (S8.3) fertig (24.12.2026).** Alle 20 liegen in `mountain-master-maps/abenteuer_KURZ/`, zusammen 30 MB, alle melden `FERTIG: ja`. Bericht mit drei Fragen in `verfahren/landschaft/suedpol/BERICHT_ABENTEUERKARTEN.md`, alle Karten auf einem Blatt in `beispielbilder/abenteuer/Alle_Abenteuerkarten_v1.jpg`. Offen bleibt, dass Spiel und Ansicht Abenteuerkarten noch nicht laden können.
 
 **Musterkarte Südpol fertig, geprüft und angenommen (24.12.2026).** Grobe Reliefkarte mit Route, 1.130 km, 1,5 MB, liegt in `mountain-master-maps/abenteuer_suedpol/`. Eigene Prüfung für Abenteuer meldet `FERTIG: ja`, Format in `FORMAT.md` (Abschnitt Abenteuer), Programm für alle 21 Abenteuer und Bericht mit drei Fragen in `verfahren/landschaft/suedpol/`. Offen: Spiel und Ansicht können Abenteuerkarten noch nicht laden und müssen Einträge mit der Art „Abenteuer“ in `index.json` bis dahin überspringen.
 

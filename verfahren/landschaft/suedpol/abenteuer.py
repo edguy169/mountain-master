@@ -35,6 +35,7 @@ def rahmen():
     """Gitter und Kacheln: ein Streifen links und rechts der Route, dazu 15 km um jede Station"""
     from scipy.spatial import cKDTree
     b=K.get('breite_km',100)*1000;b=min(b,max(15000,500*R['laenge_km']));P=np.array(HIN.transform(*grossweg([wp_lage(q) for q in R['wegpunkte']],2000).T)).T
+    if K.get('spur_im_rahmen'):P=np.vstack([P,np.array(HIN.transform([q['lon'] for q in K['spur']['punkte']],[q['lat'] for q in K['spur']['punkte']])).T])      # Umweg, der weit neben der Geraden liegt
     T=np.array(HIN.transform([s['lon'] for s in R['stationen']],[s['lat'] for s in R['stationen']])).T.reshape(-1,2);k=KA*RES
     alles=np.vstack([P-b,P+b]+([T-15000,T+15000] if len(T) else []));x0,y0=np.floor(alles.min(0)/k)*k;x1,y1=np.ceil(alles.max(0)/k)*k;nc,nr=int(round((x1-x0)/k)),int(round((y1-y0)/k))
     c,r=np.meshgrid(np.arange(nc),np.arange(nr));m=np.c_[x0+(c.ravel()+.5)*k,y1-(r.ravel()+.5)*k];ok=cKDTree(P).query(m)[0]<b+k*.5

@@ -1,9 +1,10 @@
 # Bauprogramm für Abenteuerkarten
 
-Baut die grobe Reliefkarte eines Abenteuers (P331). Zuerst für den Südpol, gedacht für alle 21.
+Baut die grobe Reliefkarte eines Abenteuers (P331). Für alle 21.
 
     pip install rasterio pyproj scipy matplotlib opencv-python-headless requests
     python3 abenteuer.py suedpol          # rund 6 Minuten, 1,5 GB Speicher
+    python3 abenteuer.py suedpol neu      # nur Route und Ausgabe, wenn das Gelände schon da ist
     python3 pruefen_karte.py suedpol --selbst
     python3 pruefen_karte.py suedpol
     python3 bilder.py suedpol
@@ -41,6 +42,13 @@ Eine Datei `konfig/KURZ.json` anlegen. Pflicht sind `nr`, `welle`, `kurz`, `ziel
 | `stellen` | Einzelne belegte Stellen mit eigener Gefahr |
 | `stationen` | Baujahr und Ende, wenn sie in der Recherche fehlen |
 | `landmarken` | Namen auf der Karte |
+| `erste_vermerk` | Warum es keinen Ersten gibt (dann ist `erste` leer) |
+| `einrasten` | Wegpunkte auf die nächste Stelle setzen, deren Höhe passt (`umkreis_km`, `boden`, `z`, `spiel`) |
+| `hoehe_nach_gelaende` | Wegpunkte, deren Lage stimmt, die geschätzte Höhe aber nicht |
+| `km_nach_linie`, `abschnitt_grenzen` | Kilometer neu verteilen, wenn Wegpunkte falsch lagen, oder einzelne Grenzen verschieben |
+| `folge`, `fluesse`, `osm_wege` | Abschnitte, die einem Fluss (`ufer`) oder einem Weg (`weg`) folgen, und welche das sind |
+| `suchbreite_km`, `streifen_km`, `spur_im_rahmen` | Sehr lange Wege: breit suchen, schmal speichern, Umwege in den Rahmen nehmen |
+| `steil_grenzen`, `ohne_namen` | Ab wie viel Grad ohne Messung Spalten gelten, Namen, die nicht auf die Karte sollen |
 | `offen`, `bild_raum` | Text für `offen.md`, Ausschnitt für das räumliche Bild |
 
-Ausprobiert, aber nicht gespeichert: Ténéré (Wüste, besteht die Prüfung, 0,9 MB), Nordpol (Packeis, besteht sie, 0,3 MB) und Südgeorgien mit 100 m statt 500 m (läuft durch, die Prüfung findet dort fünf Fehler, siehe `BERICHT.md`).
+Alle 21 Abenteuer sind damit gebaut, siehe `BERICHT.md` (Südpol) und `BERICHT_ABENTEUERKARTEN.md` (die übrigen 20). `python3 gesamtbild.py` legt alle Bilder auf ein Blatt.
