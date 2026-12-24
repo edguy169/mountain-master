@@ -197,8 +197,8 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 ## Stück 33.1 High Sierra, Temple Crag (4 Ziele, 20 Einträge)
 
 - [x] Temple Crag (3957 m), 7, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_TEMPLE_CRAG.json`
-- [ ] Mount Sill (4316 m), 6, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_SILL.json`
-- [ ] North Palisade (4343 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_NORTH_PALISADE.json`
+- [x] Mount Sill (4316 m), 6, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_MOUNT_SILL.json`
+- [x] North Palisade (4343 m), 4, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_NORTH_PALISADE.json`
 - [ ] Thunderbolt Peak (4268 m), 3, `recherche/massiv_38/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_THUNDERBOLT_PEAK.json`
 
 ## Stück 34.1 High Sierra, Mount Whitney (3 Ziele, 11 Einträge)
