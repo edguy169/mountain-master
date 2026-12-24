@@ -214,14 +214,14 @@
  "einheit_km2": 170,
  "wegpunkte_berichtigt": {
   "Sama (Samagaon)": [
-   28.59451,
-   84.63607,
-   3673
+   28.58621,
+   84.64178,
+   3519
   ],
   "Basislager 1956 am Ende des Manaslugletschers": [
-   28.59271,
-   84.62098,
-   3840
+   28.59889,
+   84.6236,
+   3863
   ],
   "Lager 1 über dem Eisbruch": [
    28.58457,
@@ -277,6 +277,11 @@
    28.41427,
    84.71214,
    4507
+  ],
+  "Lager 1 am Manaslugletscher": [
+   28.5949,
+   84.60202,
+   4798
   ]
  },
  "orte_zusatz": [],
@@ -328,6 +333,60 @@
      28.41345,
      84.65327,
      6723
+    ]
+   ]
+  },
+  {
+   "von": "Sama (Samagaon)",
+   "nach": "Basislager 1956 am Ende des Manaslugletschers",
+   "punkte": [
+    [
+     "Weg über Sama",
+     28.59873,
+     84.64017,
+     3584
+    ],
+    [
+     "Weg am Birendra-See",
+     28.60143,
+     84.635,
+     3654
+    ],
+    [
+     "Weg am Hang",
+     28.60224,
+     84.62946,
+     3728
+    ]
+   ]
+  },
+  {
+   "von": "Basislager 1956 am Ende des Manaslugletschers",
+   "nach": "Lager 1 am Manaslugletscher",
+   "punkte": [
+    [
+     "Weg zum Lager 1, a",
+     28.59919,
+     84.62012,
+     4040
+    ],
+    [
+     "Weg zum Lager 1, b",
+     28.59843,
+     84.61288,
+     4258
+    ],
+    [
+     "Weg zum Lager 1, c",
+     28.59577,
+     84.61039,
+     4435
+    ],
+    [
+     "Weg zum Lager 1, d",
+     28.5958,
+     84.6067,
+     4640
     ]
    ]
   }
