@@ -11,6 +11,8 @@ Begonnen am 24.12.2026 um 22:35 Uhr. Eine Zeile je fertiger Karte, laufend ergä
 ## Alte Karten berichtigt
 - **6.1 Fitz Roy und Cerro Torre, Version 3.** Die Prüfregel hatte 8 falsche Bergseiten gemeldet. Zehn Routen stehen jetzt in der richtigen Wand (auch einige, die nur auf Prüfen standen). Fünf Meldungen bleiben, vier davon sind Routen, die vor dem Gipfel enden, die Prüfung misst dort den Zustieg. Bei der Travesía Cresta Sur fehlt das Stück vom Gipfel nach Süden. Beide Prüfungen ja.
 
+- **13.1 Torres del Paine.** Keine Funde der Prüfregel. Bei beiden Karten kamen die Höhen als ganze Dateien (Copernicus), es fehlten keine Kacheln.
+
 ## Hängt
 <!--HAENGT-->
 
