@@ -735,7 +735,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 149.1 Victorian Alps (1 Ziele, 5 Einträge)
 
-- [ ] Mount Feathertop (1922 m), 5, `recherche/massiv_115/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_FEATHERTOP.json`
+- [x] Mount Feathertop (1922 m), 5, `recherche/massiv_115/OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_MOUNT_FEATHERTOP.json`
 
 ### Stück 104.1 Snowy Mountains (1 Ziele, 3 Einträge)
 
