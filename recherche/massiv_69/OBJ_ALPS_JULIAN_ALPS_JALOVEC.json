@@ -1,0 +1,1067 @@
+{
+ "ziel": "OBJ_ALPS_JULIAN_ALPS_JALOVEC",
+ "name": "Jalovec",
+ "hoehe": 2645,
+ "lat": 46.42156,
+ "lon": 13.68003,
+ "gestein": [
+  {
+   "was": "Nordostwand",
+   "gestein": "Kalk",
+   "fest": "brüchig",
+   "quelle": "https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Dom v Tamarju",
+   "lat": 46.45,
+   "lon": 13.694,
+   "z": 1108,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+  },
+  {
+   "art": "huette",
+   "name": "Zavetišče pod Špičkom",
+   "lat": 46.4085,
+   "lon": 13.686,
+   "z": 2064,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+  },
+  {
+   "art": "scharte",
+   "name": "Kotovo sedlo",
+   "lat": 46.42967,
+   "lon": 13.68202,
+   "z": 2138,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  },
+  {
+   "art": "scharte",
+   "name": "Jalovška škrbina",
+   "lat": 46.42197,
+   "lon": 13.68684,
+   "z": 2126,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.openstreetmap.org"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_JALOVEC_JEZERCA_SOUTH_SOUTHEAST_NORMAL_ROUTE",
+   "name": "Von Süden über Jezerca (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1878,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Karl Blodig",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "I bis II",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Koča pri izviru Soče",
+     "lat": 46.405,
+     "lon": 13.705,
+     "z": 886,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zavetišče pod Špičkom",
+     "lat": 46.4085,
+     "lon": 13.686,
+     "z": 2064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veliki Ozebnik",
+     "lat": 46.41602,
+     "lon": 13.67941,
+     "z": 2480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Na Jezercih",
+     "lat": 46.41873,
+     "lon": 13.68035,
+     "z": 2390,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Hang zur Hütte",
+     "von_z": 886,
+     "bis_z": 2064,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Gesicherter Weg auf das Veliki Ozebnik",
+     "von_z": 2064,
+     "bis_z": 2480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Runter nach Jezerca",
+     "von_z": 2480,
+     "bis_z": 2390,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Gesicherter Gipfelaufschwung",
+     "von_z": 2390,
+     "bis_z": 2645,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/jalovec-2/",
+    "https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://gore-ljudje.net/novosti/jalovec-2/ (čez Veliki Ozebnik in Na Jezercih)",
+    "Seite geöffnet: https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog (Blodig pod Jezerci 1878)",
+    "Jalovec Kugyjeva grapa, čez Jezerca, Kotovo sedlo, severna stena Aschenbrennerjeva smer prvi plezalci"
+   ],
+   "offen": "1878 stieg Karl Blodig aus der Trenta durch die Wand unter den Jezerci auf. Linie nach dem heutigen gesicherten Weg geschätzt, mit einem Stück runter nach Jezerca."
+  },
+  {
+   "id": "ROUTE_JALOVEC_KUGY_COULOIR",
+   "name": "Kugy-Rinne (durch das Ozebnik)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1884,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Andrej Komac, Julius Kugy",
+   "rang_bis_1962": 1,
+   "frei_bis_1962": null,
+   "grad_original": "bis 40 Grad Firn",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Dom v Tamarju",
+     "lat": 46.45,
+     "lon": 13.694,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Ozebnik",
+     "lat": 46.425,
+     "lon": 13.6845,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vratca v Ozebnik",
+     "lat": 46.41977,
+     "lon": 13.68284,
+     "z": 2327,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tamar zur Rinne",
+     "von_z": 1108,
+     "bis_z": 2000,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 28,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Steile Schneerinne",
+     "von_z": 2000,
+     "bis_z": 2327,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Steinschlag",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Über Jezerca und den Gipfelaufschwung",
+     "von_z": 2327,
+     "bis_z": 2645,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog",
+    "https://gore-ljudje.net/novosti/jalovec-2/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog (Ozebnik couloir 7 Sep 1884)",
+    "Seite geöffnet: https://gore-ljudje.net/novosti/jalovec-2/ (čez Ozebnik)",
+    "Jalovec Kugyjeva grapa, čez Jezerca, Kotovo sedlo, severna stena Aschenbrennerjeva smer prvi plezalci"
+   ],
+   "offen": "Am 7. September 1884. 300 Meter Rinne bis 40 Grad. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_JALOVEC_HORNOVA_SMER",
+   "name": "Nordostwand: Hornova smer (Horn-Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1909,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ferdinand Horn",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "IV/III",
+   "grad_uiaa": "IV",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Dom v Tamarju",
+     "lat": 46.45,
+     "lon": 13.694,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Horn-Route",
+     "lat": 46.423,
+     "lon": 13.6825,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kegljišče",
+     "lat": 46.4223,
+     "lon": 13.6815,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Horn-Kamin mit Fenster",
+     "lat": 46.4218,
+     "lon": 13.6808,
+     "z": 2530,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tamar unter die Wand",
+     "von_z": 1108,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://primorskestene.com/?action=viewRout&action_id=232&id=1318&lang=sl&mod=catalog"
+    },
+    {
+     "name": "Unterer Wandteil bis Kegljišče",
+     "von_z": 2180,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://primorskestene.com/?action=viewRout&action_id=232&id=1318&lang=sl&mod=catalog"
+    },
+    {
+     "name": "Schlüsselstelle und Horn-Kamin",
+     "von_z": 2350,
+     "bis_z": 2530,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blog.gotrek.si/sl/2015/07/20/jalovec-hornova-smer-v-ii-iii-400-200-m/"
+    },
+    {
+     "name": "Durch das Fenster auf das Dach und zum Gipfel",
+     "von_z": 2530,
+     "bis_z": 2645,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://blog.gotrek.si/sl/2015/07/20/jalovec-hornova-smer-v-ii-iii-400-200-m/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://primorskestene.com/?action=viewRout&action_id=232&id=1318&lang=sl&mod=catalog",
+    "https://blog.gotrek.si/sl/2015/07/20/jalovec-hornova-smer-v-ii-iii-400-200-m/",
+    "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+   ],
+   "gesucht": [
+    "Suchtreffer gelesen: https://primorskestene.com/?action=viewRout&action_id=232&id=1318&lang=sl&mod=catalog (Hornova smer 1.8.1909)",
+    "Suchtreffer gelesen: https://blog.gotrek.si/sl/2015/07/20/jalovec-hornova-smer-v-ii-iii-400-200-m/ (Hornova smer Gotrek)",
+    "slovenskestene Jalovec severovzhodna stena Hornova smer, Comicijeva smer, raz Jalovca ocena dolžina prvi plezalci"
+   ],
+   "offen": "370 bis 400 Meter, am 1. August 1909. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_JALOVEC_SV_RAZ",
+   "name": "Nordostgrat: Raz Jalovca (Ogrin-Omersa)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1932,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Franc Ogrin, Igor Omersa",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "VI+/IV bis V+",
+   "grad_uiaa": "VI+",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Dom v Tamarju",
+     "lat": 46.45,
+     "lon": 13.694,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg am Nordostgrat",
+     "lat": 46.4231,
+     "lon": 13.6824,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kegljišče am Grat",
+     "lat": 46.4224,
+     "lon": 13.6814,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Loch in der Nordwand",
+     "lat": 46.422,
+     "lon": 13.6806,
+     "z": 2480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tamar unter die Wand",
+     "von_z": 1108,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog"
+    },
+    {
+     "name": "Wie die Horn-Route bis Kegljišče",
+     "von_z": 2180,
+     "bis_z": 2350,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog"
+    },
+    {
+     "name": "Grat und Ausweichen in die Nordwand",
+     "von_z": 2350,
+     "bis_z": 2480,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog"
+    },
+    {
+     "name": "Über Platten zurück auf den Grat und zum Gipfel",
+     "von_z": 2480,
+     "bis_z": 2645,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog",
+    "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog (SV Raz)",
+    "Seite geöffnet: https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/ (Ogrin Omersa 1932)",
+    "slovenskestene Jalovec severovzhodna stena Hornova smer, Comicijeva smer, raz Jalovca ocena dolžina prvi plezalci"
+   ],
+   "offen": "370 Meter, am 4. September 1932, 5 bis 7 Stunden. Seit einem Felssturz 2004 brüchig. Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_JALOVEC_COMICIJEV_RAZ",
+   "name": "Nordostgrat: Comicijev raz (Comici)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Emilio Comici, Ida Mally, Ana Escher, Jože Lipovec",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "V+",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Dom v Tamarju",
+     "lat": 46.45,
+     "lon": 13.694,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg der Comici-Route",
+     "lat": 46.4232,
+     "lon": 13.6823,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nische in der Nordwand",
+     "lat": 46.4222,
+     "lon": 13.6806,
+     "z": 2460,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstiegsüberhang",
+     "lat": 46.4218,
+     "lon": 13.6803,
+     "z": 2580,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tamar unter die Wand",
+     "von_z": 1108,
+     "bis_z": 2180,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+    },
+    {
+     "name": "Wie Ogrin und Omersa bis zur Nische",
+     "von_z": 2180,
+     "bis_z": 2460,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+    },
+    {
+     "name": "Platten zurück zum Grat",
+     "von_z": 2460,
+     "bis_z": 2580,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+    },
+    {
+     "name": "Überhang unter dem Gipfel",
+     "von_z": 2580,
+     "bis_z": 2645,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/",
+    "https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://gore-ljudje.net/novosti/alpinisticna-smer-raz-jalovca/ (Comici 1934)",
+    "Seite geöffnet: https://primorskestene.com/?action=viewRout&action_id=232&id=1327&lang=sl&mod=catalog (Comicijev raz V+)",
+    "slovenskestene Jalovec severovzhodna stena Hornova smer, Comicijeva smer, raz Jalovca ocena dolžina prvi plezalci"
+   ],
+   "offen": "Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_JALOVEC_NORDWESTGRAT",
+   "name": "Nordwestgrat über den Mali Jalovec",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1900,
+   "jahr_genau": "belegt",
+   "erstbegeher": "A. von Radio-Radus, Heinrich Pfannl, Thomas Maischberger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Dom v Tamarju",
+     "lat": 46.45,
+     "lon": 13.694,
+     "z": 1108,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veliki kot",
+     "lat": 46.429,
+     "lon": 13.678,
+     "z": 1900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mali Jalovec",
+     "lat": 46.42269,
+     "lon": 13.6784,
+     "z": 2574,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aus dem Tamar unter die Wand",
+     "von_z": 1108,
+     "bis_z": 1900,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog"
+    },
+    {
+     "name": "Unterer Nordwestgrat",
+     "von_z": 1900,
+     "bis_z": 2574,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog"
+    },
+    {
+     "name": "Weiter zum Hauptgipfel",
+     "von_z": 2574,
+     "bis_z": 2645,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog"
+   ],
+   "gesucht": [
+    "Seite geöffnet: https://www.primorskestene.com/?action=view&action_id=28&lang=en&language=en&mod=catalog (northwest ridge 4 Jun 1900)",
+    "Jalovec Kugyjeva grapa, čez Jezerca, Kotovo sedlo, severna stena Aschenbrennerjeva smer prvi plezalci",
+    "slovenskestene Jalovec severovzhodna stena Hornova smer, Comicijeva smer, raz Jalovca ocena dolžina prvi plezalci"
+   ],
+   "offen": "Am 4. Juni 1900 zum Hauptgipfel. Grad nicht gefunden, Linie geschätzt."
+  },
+  {
+   "id": "MM_NEU_JALOVEC_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Süden",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "anspruchsvoll, gesichert",
+   "grad_uiaa": "II",
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Koča pri izviru Soče",
+     "lat": 46.405,
+     "lon": 13.705,
+     "z": 886,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zavetišče pod Špičkom",
+     "lat": 46.4085,
+     "lon": 13.686,
+     "z": 2064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veliki Ozebnik",
+     "lat": 46.41602,
+     "lon": 13.67941,
+     "z": 2480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Na Jezercih",
+     "lat": 46.41873,
+     "lon": 13.68035,
+     "z": 2390,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Hang zur Hütte",
+     "von_z": 886,
+     "bis_z": 2064,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Gesicherter Weg auf das Veliki Ozebnik",
+     "von_z": 2064,
+     "bis_z": 2480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Runter nach Jezerca",
+     "von_z": 2480,
+     "bis_z": 2390,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Gesicherter Gipfelaufschwung",
+     "von_z": 2390,
+     "bis_z": 2645,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/jalovec-2/"
+   ],
+   "gesucht": [],
+   "offen": "Gleich wie der Südweg, mit einem Stück runter nach Jezerca.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_JALOVEC_JEZERCA_SOUTH_SOUTHEAST_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_JALOVEC_ABSTIEG",
+   "name": "Abstieg nach Süden zum Zavetišče pod Špičkom",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "vor_1963": null,
+   "wegpunkte": [
+    {
+     "name": "Koča pri izviru Soče",
+     "lat": 46.405,
+     "lon": 13.705,
+     "z": 886,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zavetišče pod Špičkom",
+     "lat": 46.4085,
+     "lon": 13.686,
+     "z": 2064,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Veliki Ozebnik",
+     "lat": 46.41602,
+     "lon": 13.67941,
+     "z": 2480,
+     "genau": "belegt"
+    },
+    {
+     "name": "Na Jezercih",
+     "lat": 46.41873,
+     "lon": 13.68035,
+     "z": 2390,
+     "genau": "belegt"
+    },
+    {
+     "name": "Jalovec",
+     "lat": 46.42156,
+     "lon": 13.68003,
+     "z": 2645,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Hang zur Hütte",
+     "von_z": 886,
+     "bis_z": 2064,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 32,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Gesicherter Weg auf das Veliki Ozebnik",
+     "von_z": 2064,
+     "bis_z": 2480,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Runter nach Jezerca",
+     "von_z": 2480,
+     "bis_z": 2390,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    },
+    {
+     "name": "Gesicherter Gipfelaufschwung",
+     "von_z": 2390,
+     "bis_z": 2645,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": "Absturz",
+     "alle_tage": null,
+     "quelle": "https://gore-ljudje.net/novosti/jalovec-2/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://gore-ljudje.net/novosti/jalovec-2/"
+   ],
+   "gesucht": [],
+   "offen": "Üblicher Rückweg, mit einem Stück wieder hinauf am Veliki Ozebnik und dann runter.",
+   "verlauf": "gelaende",
+   "gleich_wie": "ROUTE_JALOVEC_JEZERCA_SOUTH_SOUTHEAST_NORMAL_ROUTE"
+  }
+ ]
+}
