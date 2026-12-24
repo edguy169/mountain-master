@@ -1304,5 +1304,16 @@
  },
  "leichteste_frei_netz": {
   "e07a087": 4
- }
+ },
+ "offen_gefahren": [
+  "- **Spalten** sind überall aus der gemessenen Fließgeschwindigkeit der Gletscher gerechnet.",
+  "- **Gletscherstand.** Die Umrisse stammen aus dem weltweiten Verzeichnis (um 2003), das Eis ist heute kleiner. Das Satellitenbild ist neuer, an den Zungen kann deshalb Fels zu sehen sein, wo die Karte Eis hat."
+ ],
+ "offen_punkte": [
+  "- **Größe.** Das Stück ist größer als die Regel von 1.600 km². Glockner, Venediger, Hochgall und die Zillertaler Alpen liegen weit auseinander, kleiner ginge es nur mit einer Teilung in zwei Karten. Weggelassen sind schon die Lasörlinggruppe und der Rücken nördlich vom Hochtenn, dort liegt kein Ziel.",
+  "- **Höhen.** Österreich hat neuere Messungen (Laserscan auf 1 m), Südtirol ältere (um 2005, auf 2,5 m). An der Staatsgrenze gehen beide auf 200 m weich ineinander über, eine Stufe ist nicht messbar. Auf den Südtiroler Gletschern liegt das Eis deshalb höher als heute.",
+  "- **Gestein** kommt aus einer groben Weltkarte der Geologie. Den Gipfelaufbau des Großglockners und einige bekannte Berge hat die Konfig von Hand, mit Quelle.",
+  "- **Vergleichsrouten.** Stüdlgrat (Fels 4) und Pallavicinirinne (Fels 3, Eis 4) haben die Werte aus der Vergleichstabelle im Konzept.",
+  "- **Weg nach dem Gelände.** Die Route durch die Nordwand des Hochfeilers steigt vom Furtschaglhaus erst rund 270 m ab, weil der Gletscherbach dort quert."
+ ]
 }
