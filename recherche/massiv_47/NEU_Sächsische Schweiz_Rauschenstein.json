@@ -319,24 +319,94 @@
    "frei_bis_1962": true,
    "grad_original": "VIIb (VIIIa)",
    "grad_uiaa": "VI",
-   "wert_fels": null,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Fuß des Stollepfeilers",
+     "lat": 50.90184,
+     "lon": 14.22984,
+     "z": 355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeilerkopf",
+     "lat": 50.90192,
+     "lon": 14.22974,
+     "z": 385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rauschenstein",
+     "lat": 50.90202,
+     "lon": 14.22962,
+     "z": 406,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Einstiegsvariante",
+     "von_z": 355,
+     "bis_z": 368,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Pfeiler",
+     "von_z": 368,
+     "bis_z": 385,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Wand zum Gipfel",
+     "von_z": 385,
+     "bis_z": 406,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
    "stufe": "C",
    "quellen": [
     "http://www.on-sight.de/gebiete/schmilka.html"
    ],
-   "offen": "Jahr und Erstbegeher nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "offen": "Belegt sind nur der Pfeiler und der Grad. Seite, Linie und Höhen sind ganz geschätzt. Jahr und Erstbegeher nicht gefunden.",
    "gesucht": [],
    "sicherung": "Sächsische Regeln: gesichert wird nur mit Knotenschlingen und vorhandenen Ringen, keine Klemmkeile oder Klemmgeräte, kein Magnesia, Fels nur trocken.",
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_RAUSCHENSTEIN_GONDAKANTE",
@@ -351,18 +421,73 @@
    "frei_bis_1962": true,
    "grad_original": "VIIIa",
    "grad_uiaa": "VII-",
-   "wert_fels": null,
+   "wert_fels": 7,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
-   "wegpunkte": [],
-   "abschnitte": [],
+   "wegpunkte": [
+    {
+     "name": "Fuß der Gondakante",
+     "lat": 50.90217,
+     "lon": 14.22937,
+     "z": 350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante in halber Höhe",
+     "lat": 50.9021,
+     "lon": 14.2295,
+     "z": 378,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Rauschenstein",
+     "lat": 50.90202,
+     "lon": 14.22962,
+     "z": 406,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Kantenteil",
+     "von_z": 350,
+     "bis_z": 378,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    },
+    {
+     "name": "Oberer Kantenteil",
+     "von_z": 378,
+     "bis_z": 406,
+     "baustein": "Felsgrat",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": null
+    }
+   ],
    "stufe": "C",
    "quellen": [
     "https://sandsteinmeister.de/leistungsklasse-3/256-rauschenstein-neuberweg-auch-mit-ev-oder-av",
     "http://www.on-sight.de/gebiete/schmilka.html"
    ],
-   "offen": "Jahr und Erstbegeher nicht gefunden. Kein Verlauf gefunden, deshalb ohne Linie.",
+   "offen": "Belegt sind nur die Kante und der Grad. Seite, Linie und Höhen sind ganz geschätzt. Jahr und Erstbegeher nicht gefunden.",
    "gesucht": [
     "Rauschenstein Schmilka Hexentanz Gondakante Neuberweg Erstbegehung Jahr Bernd Arnold Gonda Neuber"
    ],
@@ -370,8 +495,7 @@
    "sicherung_quellen": [
     "https://www.saechsische-schweiz.de/urlaub/aktivurlaub/klettern?type=1773135491",
     "https://www.alpenverein.de/artikel/saechsisches-bergsteigen-immaterielles-kulturerbe_61cd80f7-2a3e-46f5-8289-8003301aaa82"
-   ],
-   "ohne_linie": true
+   ]
   },
   {
    "id": "MM_NEU_RAUSCHENSTEIN_SCHOENE_WAND",
