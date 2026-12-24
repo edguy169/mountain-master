@@ -27,6 +27,7 @@ Bisher keine.
 - 155.1 Warrumbungles: Einstiege am Crater Bluff und Belougery Spire, nur die Cornerstone Rib ist belegt.
 - 97.1 Mount Kenya: genaue Spitze des Batian (die Landkarte hat dort keinen Punkt) und die Größe des Lewisgletschers, im Archiv ist er größer als heute.
 - 237.1 Rwenzori: Form des Alexandra Peak, in den groben Höhen fehlt er. Er ist geschätzt nachgeformt und wirkt zu spitz.
+- 214.1 Roraima: Höhe von Wandfuß und Hang im Norden und Osten. Die freien Höhen zeigen das Plateau 440 m zu niedrig, es ist nach Satellitenbild und bekannten Höhen geformt.
 
 ## Alte Karte Wadi Rum
 
