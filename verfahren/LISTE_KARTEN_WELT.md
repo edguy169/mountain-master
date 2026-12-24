@@ -239,7 +239,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 65.1 Pyrenäen, Aneto | 3 | 317 | IGN Frankreich 1 bis 5 m |
 | [x] | 66.1 Pyrenäen, Mallos de Riglos | 1 | 113 | IGN Frankreich 1 bis 5 m |
 | [x] | 67.1 Katalonische Berge, Pedraforca | 1 | 113 | Copernicus 30 m |
-| [ ] | 68.1 Katalonische Berge, Montserrat | 1 | 113 | Copernicus 30 m |
+| [x] | 68.1 Katalonische Berge, Montserrat | 1 | 113 | Copernicus 30 m |
 | [ ] | 69.1 Picos de Europa | 2 | 147 | Copernicus 30 m |
 | [ ] | 153.1 Sierra Nevada | 1 | 113 | Copernicus 30 m |
 | [ ] | 154.1 Korsika | 1 | 113 | IGN Frankreich 1 bis 5 m |
