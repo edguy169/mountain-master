@@ -1,0 +1,426 @@
+{
+ "nr": 68,
+ "name": "Hohe Tatra",
+ "ordner": "massiv_68_hohe_tatra",
+ "stueck": "61.1",
+ "art": "Massiv",
+ "welle": 3,
+ "recherche": [
+  68
+ ],
+ "landschaft": "alpen",
+ "grenzen": null,
+ "epsg": 32634,
+ "hoehen": [
+  "slowakei",
+  "polen",
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "N",
+ "bild_monate": [
+  7,
+  8,
+  9
+ ],
+ "baumgrenze": 1550,
+ "schneegrenze": 2700,
+ "hauptwind_grad": 289,
+ "gestein": {
+  "standard": "Granit",
+  "fest": 0,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Gerlachovský štít",
+   "lat": 49.163995,
+   "lon": 20.134074,
+   "z": 2655,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GERLACHOVSKY_STIT",
+   "suche_m": 30
+  },
+  {
+   "name": "Lomnický štít",
+   "lat": 49.195144,
+   "lon": 20.213003,
+   "z": 2634,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LOMNICKY_STIT",
+   "suche_m": 30
+  },
+  {
+   "name": "Ľadový štít",
+   "lat": 49.198532,
+   "lon": 20.18275,
+   "z": 2627,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_LADOVY_STIT",
+   "suche_m": 30
+  },
+  {
+   "name": "Vysoká",
+   "lat": 49.173084,
+   "lon": 20.093579,
+   "z": 2547,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_VYSOKA",
+   "suche_m": 30
+  },
+  {
+   "name": "Malý Kežmarský štít",
+   "lat": 49.200637,
+   "lon": 20.220465,
+   "z": 2513,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MALY_KEZMARSKY_STIT",
+   "suche_m": 30
+  },
+  {
+   "name": "Gánok",
+   "lat": 49.174289,
+   "lon": 20.103847,
+   "z": 2462,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_GANOK",
+   "suche_m": 30
+  },
+  {
+   "name": "Zamarła Turnia",
+   "lat": 49.219433,
+   "lon": 20.02448,
+   "z": 2179,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_ZAMARA_TURNIA",
+   "suche_m": 30
+  },
+  {
+   "name": "Jastrabia veža",
+   "lat": 49.211629,
+   "lon": 20.20972,
+   "z": 2137,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_JASTRABIA_VEZA",
+   "suche_m": 30
+  },
+  {
+   "name": "Mnich",
+   "lat": 49.192519,
+   "lon": 20.054862,
+   "z": 2068,
+   "id": "OBJ_EUROPE_OUTSIDE_ALPS_HIGH_TATRAS_MNICH",
+   "suche_m": 30
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {
+  "e01a097": 4,
+  "e03a061": 3
+ },
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "grenze_punkte": [
+  {
+   "name": "Tri studničky",
+   "lat": 49.1395,
+   "lon": 19.964,
+   "art": "tal"
+  },
+  {
+   "name": "Kôprová dolina",
+   "lat": 49.1643,
+   "lon": 19.9622,
+   "art": "tal"
+  },
+  {
+   "name": "Hlinská dolina, ústie",
+   "lat": 49.19115,
+   "lon": 20.00497,
+   "art": "tal"
+  },
+  {
+   "name": "Závory",
+   "lat": 49.20467,
+   "lon": 20.0076,
+   "art": "pass"
+  },
+  {
+   "name": "Zadná Tichá",
+   "lat": 49.2074,
+   "lon": 19.9967,
+   "art": "tal"
+  },
+  {
+   "name": "Sucha Przełęcz",
+   "lat": 49.23099,
+   "lon": 19.98304,
+   "art": "pass"
+  },
+  {
+   "name": "Dolina Kasprowa",
+   "lat": 49.2519,
+   "lon": 19.9798,
+   "art": "tal"
+  },
+  {
+   "name": "Kuźnice",
+   "lat": 49.27,
+   "lon": 19.9806,
+   "art": "tal"
+  },
+  {
+   "name": "Dolina Jaworzynka",
+   "lat": 49.2639,
+   "lon": 19.9837,
+   "art": "tal"
+  },
+  {
+   "name": "Przełęcz między Kopami",
+   "lat": 49.25491,
+   "lon": 20.00329,
+   "art": "pass"
+  },
+  {
+   "name": "Psia Trawka",
+   "lat": 49.2697,
+   "lon": 20.0366,
+   "art": "tal"
+  },
+  {
+   "name": "Waksmundzka Przełęcz",
+   "lat": 49.25552,
+   "lon": 20.06603,
+   "art": "pass"
+  },
+  {
+   "name": "Lysá Poľana",
+   "lat": 49.2633,
+   "lon": 20.1148,
+   "art": "tal"
+  },
+  {
+   "name": "Tatranská Javorina",
+   "lat": 49.2665,
+   "lon": 20.1405,
+   "art": "tal"
+  },
+  {
+   "name": "Zadné Meďodoly, Eingang",
+   "lat": 49.2506,
+   "lon": 20.155,
+   "art": "tal"
+  },
+  {
+   "name": "Zadné Meďodoly",
+   "lat": 49.2356,
+   "lon": 20.184,
+   "art": "tal"
+  },
+  {
+   "name": "Kopské sedlo",
+   "lat": 49.22936,
+   "lon": 20.22016,
+   "art": "pass"
+  },
+  {
+   "name": "Šalviový prameň",
+   "lat": 49.2051,
+   "lon": 20.2642,
+   "art": "tal"
+  },
+  {
+   "name": "Biela voda",
+   "lat": 49.188,
+   "lon": 20.292,
+   "art": "tal"
+  },
+  {
+   "name": "Tatranské Matliare",
+   "lat": 49.1765,
+   "lon": 20.2928,
+   "art": "tal"
+  },
+  {
+   "name": "Tatranská Lomnica",
+   "lat": 49.166,
+   "lon": 20.269,
+   "art": "tal"
+  },
+  {
+   "name": "Tatranská Lesná",
+   "lat": 49.1505,
+   "lon": 20.2495,
+   "art": "tal"
+  },
+  {
+   "name": "Starý Smokovec",
+   "lat": 49.1391,
+   "lon": 20.2228,
+   "art": "tal"
+  },
+  {
+   "name": "Tatranské Zruby",
+   "lat": 49.129,
+   "lon": 20.1986,
+   "art": "tal"
+  },
+  {
+   "name": "Tatranská Polianka",
+   "lat": 49.1233,
+   "lon": 20.1864,
+   "art": "tal"
+  },
+  {
+   "name": "Nová Polianka",
+   "lat": 49.1194,
+   "lon": 20.1525,
+   "art": "tal"
+  },
+  {
+   "name": "Vyšné Hágy",
+   "lat": 49.1188,
+   "lon": 20.1233,
+   "art": "tal"
+  },
+  {
+   "name": "Štrbské Pleso",
+   "lat": 49.1183,
+   "lon": 20.0632,
+   "art": "tal"
+  },
+  {
+   "name": "Cesta slobody, Biely Váh",
+   "lat": 49.1245,
+   "lon": 20.04,
+   "art": "tal"
+  },
+  {
+   "name": "Cesta slobody unter dem Jamské pleso",
+   "lat": 49.1285,
+   "lon": 20.015,
+   "art": "tal"
+  },
+  {
+   "name": "Cesta slobody vor Tri studničky",
+   "lat": 49.133,
+   "lon": 19.988,
+   "art": "tal"
+  }
+ ],
+ "orte_korrektur": {
+  "Sliezsky dom": {
+   "lat": 49.15598,
+   "lon": 20.15658,
+   "z": 1670
+  },
+  "Tetmajerovo sedlo": {
+   "lat": 49.1653,
+   "lon": 20.1321,
+   "z": 2563
+  },
+  "Berghotel Popradské Pleso": {
+   "lat": 49.155,
+   "lon": 20.07991,
+   "z": 1507
+  },
+  "Gankova štrbina": {
+   "lat": 49.17329,
+   "lon": 20.10508,
+   "z": 2384
+  },
+  "Galéria Ganku": {
+   "lat": 49.17587,
+   "lon": 20.10209,
+   "z": 2278
+  },
+  "Chata pri Zelenom plese": {
+   "lat": 49.21013,
+   "lon": 20.22114,
+   "z": 1550
+  },
+  "Jastrabie sedlo": {
+   "lat": 49.21183,
+   "lon": 20.20879,
+   "z": 2098
+  },
+  "Téryho chata": {
+   "lat": 49.19004,
+   "lon": 20.19897,
+   "z": 2016
+  },
+  "Ľadová priehyba": {
+   "lat": 49.20085,
+   "lon": 20.18421,
+   "z": 2508
+  },
+  "Ľadová štrbina": {
+   "lat": 49.19676,
+   "lon": 20.18259,
+   "z": 2579
+  },
+  "Lomnické sedlo": {
+   "lat": 49.1894,
+   "lon": 20.21654,
+   "z": 2190
+  },
+  "Nemecký rebrík": {
+   "lat": 49.20264,
+   "lon": 20.22014,
+   "z": 2113
+  },
+  "Schronisko przy Morskim Oku": {
+   "lat": 49.20146,
+   "lon": 20.07128,
+   "z": 1406
+  },
+  "Chata pod Rysmi": {
+   "lat": 49.1746,
+   "lon": 20.08699,
+   "z": 2243
+  },
+  "Dračie sedlo": {
+   "lat": 49.16887,
+   "lon": 20.09376,
+   "z": 2229
+  },
+  "Sedlo Váha": {
+   "lat": 49.17602,
+   "lon": 20.08987,
+   "z": 2337
+  },
+  "Schronisko Murowaniec": {
+   "lat": 49.24341,
+   "lon": 20.0072,
+   "z": 1499
+  },
+  "Schutzhaus in der Dolina Pięciu Stawów": {
+   "lat": 49.21363,
+   "lon": 20.04873,
+   "z": 1671
+  },
+  "Zmarzła Przełęcz": {
+   "lat": 49.21964,
+   "lon": 20.02308,
+   "z": 2122
+  },
+  "Mnichowa Przełączka Wyżnia": {
+   "lat": 49.192293,
+   "lon": 20.05466,
+   "z": 2039
+  },
+  "Ušaté sedlo": {
+   "lat": 49.202459,
+   "lon": 20.217142,
+   "z": 2106
+  }
+ },
+ "wegpunkte_grund": "aus dem Gelände gesetzt, in OpenStreetMap nicht eingetragen, geschätzt",
+ "leichteste_frei_grund": {
+  "e01a097": "Die Route „Stanisławski-Weg über die Gerlachovská veža“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 4. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)",
+  "e03a061": "Die Route „Nordwestkante über die Ušatá veža“ führt von unten bis oben durch diese Wand, ihre schwerste Stelle darin ist 3. Sie beginnt weit vor der Wand und hat dort weniger als die Hälfte ihrer Felder, deshalb zählt die Prüfung sie nicht von selbst als Route in der Wand. (aus den echten Routen, stueck.py wandwerte)"
+ },
+ "leichteste_frei_netz": {
+  "e01a097": 4,
+  "e03a061": 3
+ },
+ "gipfel_feld_m": 30,
+ "offen_punkte": [
+  "Lage der Wandrouten (Gerlach West- und Ostwand, Lomnický Westwand, Malý Kežmarský Nordwand, Galéria Ganku, Vysoká, Jastrabia veža, Zamarła Turnia Südwand) vom Gipfel aus auf die Höhen der Recherche gesetzt, im Einzelnen geschätzt. Später nachsehen.",
+  "Höhen der polnischen Seite über die Kacheln von Mapterhorn (Laserscan GUGiK), Lizenzangabe dort später nachsehen."
+ ]
+}

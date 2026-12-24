@@ -243,14 +243,14 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [x] 17.1 Allgäuer und Lechtaler Alpen, 581 km²
 - [x] 22.1 Hochschwab, 113 km²
 - [x] 37.1 Totes Gebirge, 138 km²
-- [ ] 62.1 Julische Alpen, 299 km²
+- [x] 62.1 Julische Alpen, 299 km²
 - [x] 63.1 Steiner Alpen, 183 km²
 - [ ] 19.1 Hohe Tauern, Hochalmspitze, 113 km²
 - [ ] 35.1 Rätikon, 145 km²
 - [ ] 36.1 Silvretta, 113 km²
 - [ ] 3.6 Urner Alpen, Wendenstöcke, 575 km²
 - [ ] 31.1 Cottische Alpen, 342 km²
-- [ ] 61.1 Hohe Tatra, 342 km²
+- [x] 61.1 Hohe Tatra, 342 km²
 - [ ] 146.1 Southern Carpathians, Coștila, 113 km²
 - [ ] 147.1 Southern Carpathians, Moldoveanu, 113 km²
 - [ ] 258.1 Pirin, 178 km²

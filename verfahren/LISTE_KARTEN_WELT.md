@@ -217,14 +217,14 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [x] | 17.1 Allgäuer und Lechtaler Alpen | 6 | 581 | Copernicus 30 m |
 | [x] | 22.1 Hochschwab | 1 | 113 | Copernicus 30 m |
 | [x] | 37.1 Totes Gebirge | 2 | 138 | Copernicus 30 m |
-| [ ] | 62.1 Julische Alpen | 3 | 299 | Copernicus 30 m |
+| [x] | 62.1 Julische Alpen | 3 | 299 | Copernicus 30 m |
 | [x] | 63.1 Steiner Alpen | 3 | 183 | Copernicus 30 m |
 | [ ] | 19.1 Hohe Tauern, Hochalmspitze | 1 | 113 | Copernicus 30 m |
 | [ ] | 35.1 Rätikon | 2 | 145 | swissALTI3D 2 m, jenseits der Grenze Copernicus 30 m |
 | [ ] | 36.1 Silvretta | 1 | 113 | swissALTI3D 2 m, jenseits der Grenze Copernicus 30 m |
 | [ ] | 3.6 Urner Alpen, Wendenstöcke | 5 | 575 | swissALTI3D 2 m, jenseits der Grenze Copernicus 30 m |
 | [ ] | 31.1 Cottische Alpen | 2 | 342 | IGN Frankreich 1 bis 5 m |
-| [ ] | 61.1 Hohe Tatra | 9 | 342 | Copernicus 30 m |
+| [x] | 61.1 Hohe Tatra | 9 | 342 | Copernicus 30 m |
 | [ ] | 146.1 Southern Carpathians, Coștila | 1 | 113 | Copernicus 30 m |
 | [ ] | 147.1 Southern Carpathians, Moldoveanu | 1 | 113 | Copernicus 30 m |
 | [ ] | 258.1 Pirin | 2 | 178 | Copernicus 30 m |
