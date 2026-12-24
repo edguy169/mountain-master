@@ -54,6 +54,11 @@
    "werte": [-5, 0],
    "denkt": "zu"
   },
+  "MachtEinfachWeiter": {
+   "werte": [0, -5],
+   "denkt": "wer",
+   "_": "Stirbt jemand im Team, verliert ein Abgebrühter bei den Mitfühlenden (P297, dieselbe Zahl wie in eigenschaften_wirkung.json)"
+  },
   "SchlechtGefuehrt": {
    "werte": [-8, -6],
    "denkt": "wer"

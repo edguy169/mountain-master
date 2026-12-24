@@ -13,17 +13,18 @@ public sealed partial class Spielkern
 
     private const string BeziehungenImStand = "beziehungen", MarschImStand = "marsch";
     private Beziehungen? _beziehungen; private Beziehungsregeln? _beziehungsregeln; private Marschregeln? _marschregeln; private Datenbestand? _marschregelnAus;
-    private void LadeMarschregeln() { var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_beziehungsregeln is not null && ReferenceEquals(d, _marschregelnAus)) return; (_beziehungsregeln, _marschregeln, _marschregelnAus) = (new Beziehungsregeln(d["beziehungen"]), new Marschregeln(d["expedition"], d["anmarsch"]), d); }
+    private void LadeMarschregeln() { var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_beziehungsregeln is not null && ReferenceEquals(d, _marschregelnAus)) return; (_beziehungsregeln, _marschregeln, _marschregelnAus) = (new Beziehungsregeln(d["beziehungen"], d["eigenschaften_wirkung"]), new Marschregeln(d["expedition"], d["anmarsch"]), d); }
     public Beziehungsregeln Beziehungsregeln { get { LadeMarschregeln(); return _beziehungsregeln!; } }
     public Marschregeln Marschregeln { get { LadeMarschregeln(); return _marschregeln!; } }
     /// <summary>Wer wem vertraut und wen mag. Gilt über alle Touren hinweg.</summary>
-    public Beziehungen Beziehungen => _beziehungen ??= new Beziehungen(Beziehungsregeln);
+    public Beziehungen Beziehungen => _beziehungen ??= Kennt(new Beziehungen(Beziehungsregeln));
+    private Beziehungen Kennt(Beziehungen b) { b.WesenVon = nr => Kartei.Alle.FirstOrDefault(k => k.Nummer == nr) is { } k ? Wesenszuege.Von(k, Eigenschaften) : Wesen.Keines; return b; }
 
     private void SpeichereBeziehungen(JsonObject stand) { if (_beziehungen?.Speichern() is { Count: > 0 } l) stand[BeziehungenImStand] = new JsonObject { ["liste"] = l }; }
     /// <summary>Vor der Tour laden. Ältere Spielstände haben keine, dann steht alles bei 50.</summary>
     private void LadeBeziehungen(JsonObject stand)
     {
-        try { _beziehungen = stand[BeziehungenImStand] is JsonObject o ? Leiten.Beziehungen.Laden(o["liste"]!.AsArray(), Beziehungsregeln) : null; }
+        try { _beziehungen = stand[BeziehungenImStand] is JsonObject o ? Kennt(Leiten.Beziehungen.Laden(o["liste"]!.AsArray(), Beziehungsregeln)) : null; }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or ArgumentException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }
 
@@ -115,6 +116,8 @@ public sealed partial class Spielkern
     private void SchwererTag(Berggruppe g, Tourlage lage)
     {
         if (Bergtour is not { } t) return; if (t.Verlauf.Expedition) { Expedition?.SchwererTagUnterwegs(lage, Dabei(g).Select(l => l.Nummer)); return; }
+        // Wer abgebrüht ist und nach einem Todesfall einfach weitermacht, verliert bei den Mitfühlenden (P297)
+        if (lage == Tourlage.VerletztOderTot) foreach (var tot in g.Leute.Where(l => !l.Lebt)) if (t.Zusammenhalt.NeuerToter(tot.Nummer)) foreach (var a in Dabei(g).Where(l => l.Wesen.Hat(Wesen.Abgebrueht))) foreach (var m in Dabei(g).Where(l => l != a && l.Wesen.Hat(Wesen.Mitfuehlend))) Trage(t, m.Nummer, a.Nummer, Folgeart.MachtEinfachWeiter, 1);
         t.Zusammenhalt.Schwer(lage, Dabei(g), Beziehungsregeln, Wuerfel, (a, b, art, mal) => Trage(t, a, b, art, mal), (k, wer) => t.Melde(g, k, wer));
     }
     /// <summary>Auf einer Expedition zählt das schon die Einteilung in Trupps.</summary>

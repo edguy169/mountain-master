@@ -177,6 +177,7 @@ public sealed partial class Expedition
         bool muede = t.M.Koerper.Energie < Basislager.AusruhenUnter || t.Pause > 0 || t.M.Koerper.Hoehenkrankheit >= P.Hoehe.Kopfweh; if (muede) return A(Tagwerk.Ruhen);
         if (zuFlicken > 0 && t.Wo == 0) { zuFlicken--; return A(Tagwerk.Flicken); }
         if (L.DarfTrainieren(Jetzt(t), HoeheVon(t.Wo), t.M.Koerper.Hoehenkrankheit) && t.M.Wesen.Hat(Wesen.Ehrgeizig | Wesen.Diszipliniert)) return A(Tagwerk.Trainieren);
+        if (t.M.Wesen.Hat(Wesen.Bescheiden) && MitWem(t, Tagwerk.StreitKlaeren) is > 0 and var st) return A(Tagwerk.StreitKlaeren, st);          // Bescheidene gehen von selbst hin
         if (t.M.Wesen.Hat(Wesen.Gesellig)) { if (MitWem(t, Tagwerk.Reden) is > 0 and var m) return A(Tagwerk.Reden, m); if (KannHeute(t.Nummer, Tagwerk.Besuchen) == Lagergrund.Geht) return A(Tagwerk.Besuchen); }
         return A(Tagwerk.Ruhen);
     }
@@ -211,8 +212,12 @@ public sealed partial class Expedition
         }
         return false;
     }
-    /// <summary>Die Entschuldigung nimmt der andere ab Vertrauen 40 an. Sonst kann man es nach einer Woche wieder versuchen. Stolze entschuldigen sich nur bei engen Freunden (P297).</summary>
-    private void Vertrage(Expeditionsteilnehmer a, Expeditionsteilnehmer b) { if (Jetzt(b).Vertrauen(Jetzt(a)) < Basislager.StreitVertrauenAb) { Melde("berg.entschuldigung_abgelehnt", 19, a.Wo, new[] { a.Nummer, b.Nummer }); return; } Zusammenhalt.Vertragen(a.Nummer, b.Nummer); Folge(a.Nummer, b.Nummer, Folgeart.StreitGeklaert); Melde("berg.vertragen", 19, a.Wo, new[] { a.Nummer, b.Nummer }); }
+    /// <summary>Die Entschuldigung nimmt der andere ab Vertrauen 40 an. Sonst kann man es nach einer Woche wieder versuchen. Stolze entschuldigen sich nur bei engen Freunden, Bescheidene immer (P297). Tut es der eine nicht, tut es vielleicht der andere. Der Spieler hat es sich schon selbst überlegt.</summary>
+    private void Vertrage(Expeditionsteilnehmer a, Expeditionsteilnehmer b)
+    {
+        bool Will(Expeditionsteilnehmer x, Expeditionsteilnehmer y) => Beziehungsregeln.EntschuldigtSich(x.M.Wesen, Jetzt(x).Sympathie(Jetzt(y))); if (!a.M.Spieler && (!Will(a, b) || b.M.Wesen.Hat(Wesen.Bescheiden) && !a.M.Wesen.Hat(Wesen.Bescheiden))) { if (b.M.Spieler || !Will(b, a)) { if (!Will(a, b)) return; } else (a, b) = (b, a); }
+        if (Jetzt(b).Vertrauen(Jetzt(a)) < Basislager.StreitVertrauenAb) { Melde("berg.entschuldigung_abgelehnt", 19, a.Wo, new[] { a.Nummer, b.Nummer }); return; } Zusammenhalt.Vertragen(a.Nummer, b.Nummer); Folge(a.Nummer, b.Nummer, Folgeart.StreitGeklaert); Melde("berg.vertragen", 19, a.Wo, new[] { a.Nummer, b.Nummer });
+    }
 
     /// <summary>Wer nur Mitglied ist, darf heimgehen, wenn der Weg nicht zu weit ist (P78, P181). Ohne guten Grund zählt es wie egoistisch gehandelt.</summary>
     public (bool Ja, Heimgrund Grund) GehHeim(int wer, bool begleitung = false)
@@ -260,7 +265,7 @@ public sealed partial class Expedition
     /// <summary>Was jetzt schon ansteht, bevor der nächste Tag beginnt: eine Frage, ein Auftrag für den Spieler oder das Ende.</summary>
     public IReadOnlyList<Haltegrund> StehtAn()
     {
-        var r = new List<Haltegrund>(); if (Stand != Expeditionsstand.Laeuft) { r.Add(Haltegrund.Ende); return r; } if (LagerFrage is not null) r.Add(Haltegrund.Frage);
+        var r = new List<Haltegrund>(); if (Stand != Expeditionsstand.Laeuft) { r.Add(Haltegrund.Ende); return r; } if (LagerFrage is not null || Sturmfrage is not null && _sturmGefragt != TagNr) r.Add(Haltegrund.Frage);
         if (Da.FirstOrDefault(x => x.M.Spieler) is { } ich && Vorschlag().FirstOrDefault(a => a.Wer == ich.Nummer) is { Wer: > 0, Frei: false } a && (a.Nach != a.Von || a.Was is Tagwerk.Runde || ich.Nummer != Leiter && a.Was is not (Tagwerk.Ruhen or Tagwerk.Frei))) r.Add(Haltegrund.Auftrag); return r;
     }
     /// <summary>
@@ -271,12 +276,12 @@ public sealed partial class Expedition
     {
         for (int tage = 0; ; tage++)
         {
-            var an = StehtAn(); if (an.Count > 0 && !(tage == 0 && auftragAnnehmen && an.All(g => g == Haltegrund.Auftrag)) || tage >= hoechstens) return (an, tage);
+            var an = StehtAn(); if (an.Count > 0 && !(tage == 0 && auftragAnnehmen && an.All(g => g == Haltegrund.Auftrag)) || tage >= hoechstens) { if (an.Contains(Haltegrund.Frage)) _sturmGefragt = TagNr; return (an, tage); }
             var v = Merke(); if (TagRechnen is { } rechnen) rechnen(); else Tag(); var r = new List<Haltegrund>(); var n = Merke();
             if (n.Tote > v.Tote) r.Add(Haltegrund.Todesfall); if (n.LagerDa < v.LagerDa) r.Add(Haltegrund.LagerWeg); if (n.Not.Any(x => !v.Not.Contains(x)) || Notruf?.Invoke(Heute) == true) r.Add(Haltegrund.Notruf); if (n.Krank.Any(x => !v.Krank.Contains(x))) r.Add(Haltegrund.JemandKrank);
             if (n.GutesWetter && !v.GutesWetter) r.Add(Haltegrund.GutesWetter); if (Da.Any(x => x.Wo == 0 && v.Wo[x.Nummer] > 0 && x != Hier) && Hier.Wo == 0) r.Add(Haltegrund.GruppeZurueck); if (n.EssenKnapp && !v.EssenKnapp) r.Add(Haltegrund.EssenKnapp);
             if (Nachgerechnet is { Reicht: false } nr && nr.Tag == TagNr && Hier.Nummer == Leiter && Stand == Expeditionsstand.Laeuft) r.Add(Haltegrund.ZeitReichtNicht);
-            if (r.Count > 0) { r.AddRange(StehtAn().Where(g => !r.Contains(g))); return (r, tage + 1); }
+            if (r.Count > 0) { r.AddRange(StehtAn().Where(g => !r.Contains(g))); if (r.Contains(Haltegrund.Frage)) _sturmGefragt = TagNr; return (r, tage + 1); }
         }
     }
     /// <summary>So wird ein Tag gerechnet, wenn der Spielkern noch etwas dazu tut, etwa Notfälle und das Speichern (P72, P325).</summary>

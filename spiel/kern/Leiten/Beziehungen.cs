@@ -18,8 +18,14 @@ public sealed class Beziehungsregeln
     private readonly double[] _passtChance, _sonstChance; private readonly double _nochEinmal, _streitlustig, _halb, _gelassen, _stolz, _ueber;
     public double Grundwert { get; } public double DabeiMal { get; } public double GehoertMal { get; } public double UnschuldigAb { get; } public double NachTodBleibt { get; }
 
-    public Beziehungsregeln(JsonElement d)
+    private readonly double _vertraut, _misstraut, _treu;
+    /// <summary>Ab dieser Sympathie entschuldigt sich auch ein Stolzer (P297).</summary>
+    public const double EngerFreundAb = 68;
+
+    /// <param name="wesen">Was einzelne Eigenschaften zusätzlich bewirken (P297, daten/eigenschaften_wirkung.json).</param>
+    public Beziehungsregeln(JsonElement d, JsonElement wesen)
     {
+        _vertraut = wesen.GetProperty("vertrauensvoll").GetProperty("vertrauen_fremder_start").GetDouble(); _misstraut = wesen.GetProperty("misstrauisch").GetProperty("vertrauen_fremder_start").GetDouble(); _treu = wesen.GetProperty("treu").GetProperty("wort_gebrochen_gegen_ihn_mal").GetDouble();
         static double Z(JsonElement o, string n) => o.GetProperty(n).GetDouble(); static double[] L(JsonElement o) => o.EnumerateArray().Select(x => x.GetDouble()).ToArray();
         static (Wesen, Wesen) Paar(string s) { var t = s.Split('+'); var a = Wesenszuege.NachName(t[0]); var b = Wesenszuege.NachName(t[1]); if (a == Wesen.Keines || b == Wesen.Keines) throw new InvalidDataException("Eigenschaft in " + s); return (a, b); }
         Grundwert = Z(d, "grundwert"); _ueber = Z(d, "vertrauen_hoechstens_ueber_sympathie"); DabeiMal = Z(d, "dabei_mal"); GehoertMal = Z(d, "gehoert_mal"); UnschuldigAb = Z(d, "glaubt_unschuldig_ab_vertrauen");
@@ -32,6 +38,12 @@ public sealed class Beziehungsregeln
     }
 
     public (double Vertrauen, double Sympathie, Denkt Wer) Werte(Folgeart art) { var a = _folgen[art]; return (a.Vertrauen, a.Sympathie, a.Wer); }
+    /// <summary>So viel vertraut er einem, den er noch nicht kennt.</summary>
+    public double Fremden(Wesen wer) => wer.Hat(Wesen.Vertrauensvoll) ? _vertraut : wer.Hat(Wesen.Misstrauisch) ? _misstraut : Grundwert;
+    /// <summary>Einem Treuen sein Wort zu brechen zählt doppelt.</summary>
+    public double Mal(Folgeart art, Wesen wer) => art is Folgeart.AbspracheGebrochen or Folgeart.AbspracheGebrochenGutGegangen && wer.Hat(Wesen.Treu) ? _treu : 1;
+    /// <summary>Entschuldigt er sich bei jemandem, den er so sehr mag? Stolze tun das nur bei engen Freunden, Bescheidene immer.</summary>
+    public static bool EntschuldigtSich(Wesen wer, double sympathie) => wer.Hat(Wesen.Bescheiden) || !wer.Hat(Wesen.Stolz) || sympathie >= EngerFreundAb;
     /// <summary>Wen man nicht mag, dem vertraut man auch nicht weit.</summary>
     public double Gedeckelt(double vertrauen, double sympathie) => Math.Clamp(Math.Min(vertrauen, sympathie + _ueber), 0, 100);
     /// <summary>Wie oft diese beiden bei diesem Anlass zusammenwachsen oder sich zerstreiten.</summary>
@@ -47,7 +59,7 @@ public sealed class Beziehungsregeln
 }
 
 /// <summary>
-/// Wer wem wie sehr vertraut und wen mag, jede Richtung für sich, 0 bis 100 (P130). Gespeichert wird nur, was nicht mehr bei 50 steht.
+/// Wer wem wie sehr vertraut und wen mag, jede Richtung für sich, 0 bis 100 (P130). Gespeichert wird nur, was sich seit dem Kennenlernen geändert hat. Vorher steht alles bei 50, nur Vertrauensvolle beginnen bei 60 und Misstrauische bei 40 Vertrauen (P297).
 /// </summary>
 public sealed class Beziehungen
 {
@@ -56,7 +68,12 @@ public sealed class Beziehungen
     public Beziehungsregeln R { get; }
     public Beziehungen(Beziehungsregeln regeln) { R = regeln; }
 
-    private Stand S(int wer, int zu) => _s.TryGetValue((wer, zu), out var s) ? s : new(R.Grundwert, R.Grundwert, 0);
+    /// <summary>Wie jemand ist, den hier noch keiner vorgestellt hat.</summary>
+    public Func<int, Wesen>? WesenVon { get; set; }
+    private readonly Dictionary<int, Wesen> _wesen = new();
+    private Wesen W(int nr) { if (_wesen.TryGetValue(nr, out var w)) return w; return WesenVon is null ? Wesen.Keines : _wesen[nr] = WesenVon(nr); }
+
+    private Stand S(int wer, int zu) => _s.TryGetValue((wer, zu), out var s) ? s : new(R.Fremden(W(wer)), R.Grundwert, 0);
     public bool Kennt(int wer, int zu) => _s.ContainsKey((wer, zu));
     public double Vertrauen(int wer, int zu) => S(wer, zu).Vertrauen;
     public double Sympathie(int wer, int zu) => S(wer, zu).Sympathie;
@@ -72,7 +89,8 @@ public sealed class Beziehungen
     public void Trage(in Beziehungsfolge f, double mal = 1)
     {
         var (v, s, wer) = R.Werte(f.Art); double bleibt = f.Art == Folgeart.SchlechtGefuehrtTot ? R.NachTodBleibt : 0;
-        if (wer != Beziehungsregeln.Denkt.Zu) Aendere(f.Wer, f.Zu, v * mal, s * mal, bleibt); if (wer != Beziehungsregeln.Denkt.Wer) Aendere(f.Zu, f.Wer, v * mal, s * mal, bleibt);
+        var art = f.Art; void Denkt(int a, int b) { double m = mal * R.Mal(art, W(a)); Aendere(a, b, v * m, s * m, bleibt); }
+        if (wer != Beziehungsregeln.Denkt.Zu) Denkt(f.Wer, f.Zu); if (wer != Beziehungsregeln.Denkt.Wer) Denkt(f.Zu, f.Wer);
     }
     /// <summary>Tage vergehen. Sympathie unter 50 steigt langsam wieder, Vertrauen muss man sich verdienen.</summary>
     public void Vergeht(double tage, Func<int, Wesen> wesen)
@@ -85,6 +103,7 @@ public sealed class Beziehungen
     /// </summary>
     public void Verbinde(IReadOnlyList<Mitglied> leute)
     {
+        foreach (var a in leute) _wesen[a.Nummer] = a.Wesen;
         foreach (var a in leute)
         {
             if (a.Vertraut is not null || a.Mag is not null) foreach (var b in leute) if (a != b && !Kennt(a.Nummer, b.Nummer) && (a.Vertraut?.Invoke(b.Nummer) ?? 50, a.Mag?.Invoke(b.Nummer) ?? 50) is var (v, m) && (v != 50 || m != 50)) Setze(a.Nummer, b.Nummer, v, m);

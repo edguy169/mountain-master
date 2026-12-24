@@ -16,6 +16,10 @@ public sealed class Zusammenhalt
     public int Streit(int a, int b) => _streit.GetValueOrDefault(Paar(a, b));
     public void Vertragen(int a, int b) => _streit.Remove(Paar(a, b));
 
+    private readonly SortedSet<int> _tote = new();
+    /// <summary>Um diesen Toten ging es auf dieser Tour noch nicht.</summary>
+    public bool NeuerToter(int nummer) => _tote.Add(nummer);
+
     /// <summary>Ein schwerer Tag: Jedes Paar, das ihn zum ersten Mal erlebt, wächst zusammen, zerstreitet sich, oder es bleibt, wie es ist.</summary>
     /// <param name="folge">Wer mit wem, was, und wie stark es zählt.</param>
     public void Schwer(Tourlage lage, IEnumerable<Mitglied> wer, Beziehungsregeln r, Zufall w, Action<int, int, Folgeart, double> folge, Action<string, int[]> melde)
@@ -38,10 +42,10 @@ public sealed class Zusammenhalt
     }
 
     private static JsonArray Feld(Dictionary<(int, int), int> d) => new(d.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key.Item1, x.Key.Item2, x.Value)).ToArray());
-    public JsonObject? Speichern() => _streit.Count + _tage.Count + _hatte.Sum(h => h.Count) == 0 ? null : new() { ["streit"] = Feld(_streit), ["tage"] = Feld(_tage), ["woche"] = _woche.DayNumber, ["hatte"] = new JsonArray(_hatte.Select(h => (JsonNode?)new JsonArray(h.Order().Select(n => (JsonNode?)n).ToArray())).ToArray()) };
+    public JsonObject? Speichern() => _streit.Count + _tage.Count + _hatte.Sum(h => h.Count) + _tote.Count == 0 ? null : new() { ["streit"] = Feld(_streit), ["tage"] = Feld(_tage), ["woche"] = _woche.DayNumber, ["hatte"] = new JsonArray(_hatte.Select(h => (JsonNode?)new JsonArray(h.Order().Select(n => (JsonNode?)n).ToArray())).ToArray()), ["tote"] = new JsonArray(_tote.Select(n => (JsonNode?)n).ToArray()) };
     public void Laden(JsonObject? o)
     {
         if (o is null) return; static void In(JsonNode? n, Dictionary<(int, int), int> d) { foreach (var x in n!.AsArray()) d[(x![0]!.GetValue<int>(), x[1]!.GetValue<int>())] = x[2]!.GetValue<int>(); }
-        In(o["streit"], _streit); In(o["tage"], _tage); _woche = DateOnly.FromDayNumber(o["woche"]!.GetValue<int>()); var h = o["hatte"]!.AsArray(); for (int i = 0; i < h.Count; i++) foreach (var n in h[i]!.AsArray()) _hatte[i].Add(n!.GetValue<int>());
+        In(o["streit"], _streit); In(o["tage"], _tage); _woche = DateOnly.FromDayNumber(o["woche"]!.GetValue<int>()); var h = o["hatte"]!.AsArray(); for (int i = 0; i < h.Count; i++) foreach (var n in h[i]!.AsArray()) _hatte[i].Add(n!.GetValue<int>()); if (o["tote"] is JsonArray to) foreach (var n in to) _tote.Add(n!.GetValue<int>());
     }
 }

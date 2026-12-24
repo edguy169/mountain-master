@@ -25,6 +25,8 @@ public enum Folgeart : byte
     PlatzBekommen, Geholfen, AufgabeZugetraut, AufgabeErledigt, EtappenzielGeschafft, ZielGeschafft, GrossesGeschafft, Zusammengewachsen, SchwererStreit, SchlechtGefuehrtLeicht, SchlechtGefuehrtSchwer, SchlechtGefuehrtFastTot, SchlechtGefuehrtTot,
     /// <summary>An mindestens drei Tagen einer Woche im selben Trupp.</summary>
     GutZusammengearbeitet,
+    /// <summary>Jemand im Team ist gestorben, und der Abgebrühte macht einfach weiter. Das nehmen ihm die Mitfühlenden übel (P297).</summary>
+    MachtEinfachWeiter,
 }
 /// <param name="Wer">Wer es getan oder erlebt hat. Wer von beiden danach anders denkt, steht je Anlass in den Regeln.</param>
 /// <param name="Mal">Weniger als 1, wenn einer nur dabei war.</param>
@@ -48,6 +50,8 @@ public sealed class Expeditionsteilnehmer
     public int Wo { get; internal set; }
     /// <summary>So viele Tage Pause hat er noch.</summary>
     public int Pause { get; internal set; }
+    /// <summary>Ein enger Freund ist gestorben. Vor diesem Tag geht er nicht wieder hinauf (P178).</summary>
+    public int TrauertBis { get; internal set; }
     public int Lasten { get; internal set; }
     /// <summary>Runden zum Anpassen, die er schon hinter sich hat.</summary>
     public int Runden { get; internal set; }
@@ -90,13 +94,13 @@ public sealed class Expeditionsteilnehmer
 
     internal JsonObject Speichern(Func<Mitglied, JsonObject> mitglied) => new()
     {
-        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen), ["krank"] = KrankGestern, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung),
+        ["m"] = mitglied(M), ["ht"] = Hochtraeger, ["versprochen"] = Versprochen, ["zahlen"] = new JsonArray((int)Rolle, Trupp, Wo, Pause, Lasten, Runden, (int)Heute, ZuletztGeredet, RundeZiel, RundeNaechte, Mitgearbeitet, OhneEssen), ["krank"] = KrankGestern, ["trauert"] = TrauertBis, ["ja"] = new JsonArray(WarOben, Heim, BleibtUnten, Bekannt, Enttaeuscht, Schwieg, ArztVonBeruf, RatUebergangen, OhneAusruestung),
         ["liste"] = new JsonArray(Dauerliste.Select(d => (JsonNode?)(int)d).ToArray()), ["lager"] = new JsonArray(Trainingstage, Schreibtage), ["gemeldet"] = new JsonArray(GemeldetWo, GemeldetAm, ZuletztGedrueckt, Gepflegt), ["kommt"] = KommtAm?.DayNumber, ["erkundet"] = Erkundet is { } e ? new JsonArray(e.Feld, e.Hoehe, e.Stunden, e.Tag, e.Geschaut ? 1 : 0, e.Dort ? 1 : 0) : null,
     };
     internal static Expeditionsteilnehmer Laden(JsonObject o, Func<JsonObject, Mitglied> mitglied)
     {
         var z = o["zahlen"]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); var j = o["ja"]!.AsArray().Select(x => x!.GetValue<bool>()).ToArray();
-        var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5] };
+        var x = new Expeditionsteilnehmer(mitglied(o["m"]!.AsObject())) { ArztVonBeruf = j.Length > 6 && j[6], RatUebergangen = j.Length > 7 && j[7], OhneAusruestung = j.Length > 8 && j[8], Hochtraeger = o["ht"]!.GetValue<bool>(), Versprochen = o["versprochen"]!.GetValue<bool>(), Rolle = (Bergaufgabe)z[0], Trupp = z[1], Wo = z[2], Pause = z[3], Lasten = z[4], Runden = z[5], Heute = (Tagwerk)z[6], ZuletztGeredet = z[7], RundeZiel = z[8], RundeNaechte = z[9], Mitgearbeitet = z[10], OhneEssen = z[11], KrankGestern = o["krank"]!.GetValue<double>(), WarOben = j[0], Heim = j[1], BleibtUnten = j[2], Bekannt = j[3], Enttaeuscht = j[4], Schwieg = j[5], TrauertBis = o["trauert"]?.GetValue<int>() ?? 0 };
         if (o["liste"] is JsonArray li) x.Dauerliste.AddRange(li.Select(d => (Tagwerk)d!.GetValue<int>())); if (o["lager"] is JsonArray la) (x.Trainingstage, x.Schreibtage) = (la[0]!.GetValue<double>(), la[1]!.GetValue<double>());
         if (o["gemeldet"] is JsonArray ge) (x.GemeldetWo, x.GemeldetAm, x.ZuletztGedrueckt, x.Gepflegt) = (ge[0]!.GetValue<int>(), ge[1]!.GetValue<int>(), ge[2]!.GetValue<int>(), ge[3]!.GetValue<int>()); if (o["kommt"] is { } ka) x.KommtAm = DateOnly.FromDayNumber(ka.GetValue<int>()); if (o["erkundet"] is JsonArray er) x.Erkundet = new(er[0]!.GetValue<int>(), er[1]!.GetValue<double>(), er[2]!.GetValue<double>(), er[3]!.GetValue<int>(), er[4]!.GetValue<int>() == 1, er[5]!.GetValue<int>() == 1); return x;
     }
@@ -133,7 +137,8 @@ public sealed class Expeditionslager
 /// <param name="Tot">Wie viele davon es nicht überleben, 0 bis 1.</param>
 /// <param name="Schwerste">Der schwerste Wert.</param>
 /// <param name="Steil">Anteil der Zeit, in dem man am Fixseil klettert statt zu gehen.</param>
-public readonly record struct Etappenblick(double Stunden, double StundenHinunter, double Chance, double Tot, double Schwerste, bool Eis, Bewegung.Unfallursache Ursache, double Steil = 0);
+/// <param name="Gefroren">So viele der Stunden hinauf sind es bis hinter die letzte Stelle, die gefroren sein sollte, also Eisbruch und Lawinenhänge (P176). 0, wenn es keine gibt.</param>
+public readonly record struct Etappenblick(double Stunden, double StundenHinunter, double Chance, double Tot, double Schwerste, bool Eis, Bewegung.Unfallursache Ursache, double Steil = 0, double Gefroren = 0);
 
 /// <summary>Was die Expedition vom Berg und vom Wetter braucht.</summary>
 public interface IExpeditionsberg
@@ -164,7 +169,8 @@ public interface IExpeditionsberg
     Zeltstand? Zelte(int feld, DateOnly tag) => null;
     /// <summary>Eine Nacht für die Zelte dort (P118). Gibt den Stand davor und danach.</summary>
     /// <param name="flach">Der Letzte hat sie flachgelegt.</param>
-    (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach) => (null, null);
+    /// <param name="gesichert">Es geht jemand hinaus und spannt nach.</param>
+    (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true) => (null, null);
     bool FlickeZelt(int feld, double ueberleben) => false;
     /// <summary>Wie die Fixseile zu diesem Lager aussehen: Sind welche beschädigt, sind welche weg oder begraben (P99)?</summary>
     (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag) => (false, false);

@@ -93,13 +93,30 @@ public sealed partial class Expedition
                 if (vor.SchneeCm > VerschneitAbCm) Melde("berg.lager_verschneit", 14, i, werte: new[] { Ort(i) }); double h = P.Lager.Regeln.FreilegenStunden(vor.SchneeCm, 1, hier.Length, l.Hoehe); if (!double.IsInfinity(h)) foreach (var x in hier) K.Arbeite(x.M.Koerper, Math.Min(4, h), Berg.Luft(l.Hoehe, Heute, 15), _w, Meldungen);
             }
             bool flach = false; if (hier.Length == 0 && Da.Any(x => morgens.GetValueOrDefault(x.Nummer) == i && x.Wo != i) && Berg.Vorhersage(Heute, 3, Chef.M.Koerper.Koennen(Faehigkeit.Risiko)).Contains(Phase.Sturm)) { flach = true; Melde("berg.zelte_flachgelegt", 8, i, werte: new[] { Ort(i) }); }
-            var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach); if (neu is not { } n || alt is not { } a) continue;
+            var sichert = sturm ? WerSichert(l, hier) : null; var (alt, neu) = Berg.Nacht(l.Feld, Heute, hier.Select(x => x.M.Koerper).ToArray(), flach, !sturm || sichert is not null); if (neu is not { } n || alt is not { } a) continue;
             if (n.Angeschlagen > a.Angeschlagen) Melde("berg.zelt_beschaedigt", 3, i); if (n.Kaputt > a.Kaputt) { Melde("berg.zelt_kaputt", 3, i, werte: new[] { Ort(i) }); GibtNach(l, hier, a.Brauchbar, n.Kaputt - a.Kaputt); l.MaterialKg = Math.Max(0, l.MaterialKg - 2 * P.Lager.Regeln.SchlafplatzKg * (n.Kaputt - a.Kaputt)); }
-            else if (sturm && hier.Length > 0 && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { hier.MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben))!.Nummer });
+            else if (sichert is not null && Berg.Wetter(Heute.AddDays(-1)) != Phase.Sturm && n.Angeschlagen == a.Angeschlagen) Melde("berg.zelt_gesichert", 22, i, new[] { sichert.Nummer });
             if (n.Brauchbar == 0 && a.Brauchbar > 0) { l.Steht = false; _zerstoert.Add(i); Melde("berg.lager_weg", 4, i, werte: new[] { Ort(i) }); foreach (var x in hier) x.Wo = i - 1; }
             else if (n.Angeschlagen > 0 && hier.Where(x => x.Heute is Tagwerk.Ruhen or Tagwerk.Frei).MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben)) is { } fl && P.Lager.Regeln.KannFlicken(fl.M.Koerper.Koennen(Faehigkeit.Ueberleben))) Berg.FlickeZelt(l.Feld, fl.M.Koerper.Koennen(Faehigkeit.Ueberleben));
         }
     }
+    /// <summary>
+    /// Im Sturm geht einer hinaus und spannt nach, der Beste, der noch Kraft hat. Der Spieler entscheidet das für sich selbst (P118). Bleibt er drinnen, geht ein anderer, und wenn keiner kann, bleibt es den Zelten überlassen.
+    /// ANNAHME: Es kostet je Zelt eine halbe Stunde Arbeit. Unter 20 Energie oder ab einer mittleren Verletzung geht keiner mehr hinaus.
+    /// </summary>
+    private Expeditionsteilnehmer? WerSichert(Expeditionslager l, Expeditionsteilnehmer[] hier)
+    {
+        if (hier.Length == 0) return null; Expeditionsteilnehmer? wer = hier.FirstOrDefault(x => x.M.Spieler && _sturmAntwort == true) ?? hier.Where(x => KannHinaus(x) && !(x.M.Spieler && _sturmAntwort == false)).MaxBy(x => x.M.Koerper.Koennen(Faehigkeit.Ueberleben));
+        if (wer is not null) { K.Arbeite(wer.M.Koerper, Math.Min(3, .5 * ((hier.Length + 1) / 2)), Berg.Luft(l.Hoehe, Heute, 22), _w, Meldungen); if (!wer.M.Lebt) { Tot(wer, Todesgrund.Krankheit, 22, hier); return null; } } return wer;
+    }
+    private static bool KannHinaus(Expeditionsteilnehmer x) => x.M.Lebt && x.M.Koerper.Energie >= 20 && x.M.Koerper.EntscheidetMit && Koerperregeln.Schlimmste(x.M.Koerper) < Stufe.Mittel;
+    private bool? _sturmAntwort; private int _sturmGefragt = -1;
+    /// <summary>
+    /// Heute ist Sturm, und der Spieler sitzt in diesem Lager im Zelt: Geht er hinaus und sichert, oder wartet er drinnen ab? null, wenn es nichts zu fragen gibt. Antwortet er nicht, hält es seine Figur wie alle anderen.
+    /// </summary>
+    public int? Sturmfrage => Stand == Expeditionsstand.Laeuft && _sturmAntwort is null && Berg.Wetter(Heute) == Phase.Sturm && Da.FirstOrDefault(x => x.M.Spieler) is { Wo: > 0 } ich && Lager[ich.Wo].Steht && KannHinaus(ich) ? ich.Wo : null;
+    /// <summary>Er geht hinaus und sichert die Zelte, oder er bleibt drinnen. Gilt für heute.</summary>
+    public void AntworteSturm(bool hinaus) { if (Sturmfrage is not null) _sturmAntwort = hinaus; }
     /// <summary>
     /// Mitten in der Nacht geben Zelte nach. Wer rechtzeitig aufwacht, 50 %, mit leichtem Schlaf 60 %, mit tiefem 39 % (P15), zieht sich an und kommt bei den anderen unter. Wer weiterschläft, liegt bis zum Morgen in den Resten.
     /// ANNAHME: Es trifft die zweite Hälfte der Nacht, und jeder wacht für sich auf.
@@ -130,10 +147,10 @@ public sealed partial class Expedition
         if (!a.Frei && a.Was is not (Tagwerk.Ruhen or Tagwerk.Frei) && (!_gestern.TryGetValue(ich.Nummer, out var g) || g != (a.Was, a.Nach))) Melde("berg.auftrag", 7, ich.Wo, new[] { Leiter, ich.Nummer }, new[] { Ort(a.Nach) }); _gestern[ich.Nummer] = (a.Was, a.Nach);
     }
 
-    private JsonNode SpeichereNot() => new JsonObject { ["vermisst"] = new JsonArray(Leute.Where(x => x.Vermisst is not null).Select(x => (JsonNode?)new JsonArray(x.Nummer, x.Vermisst!.Von, x.Vermisst.Seit, x.Vermisst.Aufgegeben ? 1 : 0)).ToArray()), ["stumm"] = new JsonArray(_stumm.Order().Select(x => (JsonNode?)x).ToArray()), ["zurueck"] = new JsonArray(ZurueckVomTod.Select(x => (JsonNode?)x).ToArray()), ["gebrochen"] = new JsonArray(_gebrochen.Order().Select(x => (JsonNode?)x).ToArray()), ["gestern"] = new JsonArray(_gestern.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key, (int)x.Value.Was, x.Value.Nach)).ToArray()) };
+    private JsonNode SpeichereNot() => new JsonObject { ["vermisst"] = new JsonArray(Leute.Where(x => x.Vermisst is not null).Select(x => (JsonNode?)new JsonArray(x.Nummer, x.Vermisst!.Von, x.Vermisst.Seit, x.Vermisst.Aufgegeben ? 1 : 0)).ToArray()), ["stumm"] = new JsonArray(_stumm.Order().Select(x => (JsonNode?)x).ToArray()), ["zurueck"] = new JsonArray(ZurueckVomTod.Select(x => (JsonNode?)x).ToArray()), ["sturm"] = _sturmAntwort, ["sturm_gefragt"] = _sturmGefragt, ["gebrochen"] = new JsonArray(_gebrochen.Order().Select(x => (JsonNode?)x).ToArray()), ["gestern"] = new JsonArray(_gestern.OrderBy(x => x.Key).Select(x => (JsonNode?)new JsonArray(x.Key, (int)x.Value.Was, x.Value.Nach)).ToArray()) };
     private void LadeNot(JsonObject? o)
     {
         if (o is null) return; static int[] Z(JsonNode? n) => n!.AsArray().Select(x => x!.GetValue<int>()).ToArray(); foreach (var v in o["vermisst"]!.AsArray()) { var z = Z(v); Von(z[0]).Vermisst = new(z[1], z[2], z[3] == 1); }
-        foreach (int n in Z(o["stumm"])) _stumm.Add(n); ZurueckVomTod.AddRange(Z(o["zurueck"])); _gebrochen.UnionWith(Z(o["gebrochen"])); foreach (var v in o["gestern"]!.AsArray()) { var z = Z(v); _gestern[z[0]] = ((Tagwerk)z[1], z[2]); }
+        _sturmAntwort = o["sturm"]?.GetValue<bool>(); _sturmGefragt = o["sturm_gefragt"]?.GetValue<int>() ?? -1; foreach (int n in Z(o["stumm"])) _stumm.Add(n); ZurueckVomTod.AddRange(Z(o["zurueck"])); _gebrochen.UnionWith(Z(o["gebrochen"])); foreach (var v in o["gestern"]!.AsArray()) { var z = Z(v); _gestern[z[0]] = ((Tagwerk)z[1], z[2]); }
     }
 }

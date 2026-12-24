@@ -36,6 +36,8 @@ public sealed class Lager
     public bool Abgedeckt { get; set; }
     /// <summary>Eine Stange macht es leichter zu finden.</summary>
     public bool Stange { get; set; }
+    /// <summary>Es sind Leute da, aber heute Nacht geht keiner hinaus und spannt nach (P118). Dann bringt es den Zelten nichts, dass sie bewohnt sind.</summary>
+    internal bool KeinerSichert { get; set; }
     /// <summary>Lawine, Eisschlag, Wechte oder Gletscher, nichts ist mehr da.</summary>
     public bool Weg { get; internal set; }
     /// <summary>Wer den Platz kennt: wer da war, davon hörte oder den Bericht gelesen hat.</summary>
@@ -258,7 +260,7 @@ public sealed class Lagerbuch
             }
             // Je 50 cm Last bricht jedes Zelt um eine Stufe ein, flachgelegt nicht
             int last = l.Flachgelegt || bewohnt ? 0 : (int)Math.Floor(l.SchneeCm / Regeln.SchneeStufe) - (int)Math.Floor(vor / Regeln.SchneeStufe);
-            double p = Regeln.ZeltSchlechter(schutz, wind, _welt.Jahr.Jahr, l.Flachgelegt, bewohnt, l.Ueberleben);
+            double p = Regeln.ZeltSchlechter(schutz, wind, _welt.Jahr.Jahr, l.Flachgelegt, bewohnt && !l.KeinerSichert, l.Ueberleben);
             for (int z = 0; z < l._zelte.Count; z++)
             {
                 if (last > 0) l._zelte[z] = (Geraetezustand)Math.Min(2, (int)l._zelte[z] + last);

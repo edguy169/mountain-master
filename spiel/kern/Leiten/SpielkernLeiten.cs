@@ -48,12 +48,13 @@ public sealed partial class Spielkern
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
     }
 
+    private static readonly Person _gewoehnlich = new(Enumerable.Repeat(5.0, 10).ToArray());
     /// <summary>Zwei gewöhnliche Leute mit Ausdauer 5, die an der schwersten Stelle nicht scheitern. Ihre Zeiten sind die der Etappen.</summary>
     private Expeditionskarte Karte(Weg weg, IReadOnlyList<int>? lager = null, Linie? linie = null)
     {
         int schwer = Math.Clamp(weg.Stellen.Max(s => s.Wert), 5, 10); var teile = new[] { Teil.Seil, Teil.Steigeisen, Teil.Pickel, Teil.Eisgeraete, Teil.Helm, Teil.Felssicherung, Teil.Steigklemmen, Teil.Trittleitern };
         Mitglied[] Zwei(int ab, bool luft) => Enumerable.Range(ab, 2).Select(i => { var kl = new Kletterer { Nummer = -100 - i, Geburtstag = new DateOnly(Welt!.Jahr.Jahr - 28, 1, 1), Koennen = Enumerable.Range(0, 10).Select(f => (Faehigkeit)f is Faehigkeit.Fels or Faehigkeit.Eis ? (byte)schwer : (byte)5).ToArray() }; var ko = new Koerper(kl, Koerperregeln); if (luft) { ko.Sauerstoff.Lade(); ko.Flasche = true; } return new Mitglied(new Geher(kl, ko, Ausstattung.Neueste(Welt!.Jahr, teile)) { KenntWeg = true }, Wesen.Keines); }).ToArray();
-        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
+        return new Expeditionskarte(Vorausschau, weg, Zwei(0, false), Zwei(2, true), lager) { Aufbruch = (h, gefroren) => Math.Max(0, Leiterregeln.Aufbruch(_gewoehnlich, h, gefroren) ?? 0), Buch = () => Lagerbuch, Aussichten = linie is null ? null : (m, tag) => Aussicht(m, linie, linie.Start, tag) };
     }
 
     // ---- Die laufende Expedition ---------------------------------------------------------------------------------------------------------------------
@@ -101,7 +102,7 @@ public sealed partial class Spielkern
         var x = Expedition ?? throw new InvalidOperationException("Es läuft keine Expedition"); auftraege ??= x.Vorschlag(); _etappe = null; _etappenauftrag = null;
         if (x.Da.FirstOrDefault(l => l.M.Spieler) is not { } ich || auftraege.FirstOrDefault(a => a.Wer == ich.Nummer) is not { Wer: > 0 } a || a.Nach == a.Von) return null; bool zurueck = a.Was is Tagwerk.LastenTragen or Tagwerk.WegVorbereiten or Tagwerk.SeilePruefen or Tagwerk.Gipfelgang; int von = Math.Min(a.Von, a.Nach), bis = Math.Max(a.Von, a.Nach);
         var mit = auftraege.Where(b => b.Was == a.Was && b.Von == a.Von && b.Nach == a.Nach && b.Gruppe == a.Gruppe).Select(b => x.Von(b.Wer)).Where(l => l.Da).ToArray(); var f = _expeditionskarte!.Felder(von, bis, a.Was == Tagwerk.WegVorbereiten ? (x.Lager[bis].Weg + 1) / x.P.Aufbau.Wegtage(x.Berg.Etappe(von, x.Heute, false).Stunden) : 1); if (f.Length < 2) return null; var regeln = Unterwegs.Regeln;
-        var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : 7;
+        var auf = Weg.Ueber(Gelaende!, f, regeln, Welt!.Jahr.Steht, "expedition"); var ab = Weg.Ueber(Gelaende!, f.Reverse().ToArray(), regeln, Welt.Jahr.Steht, "expedition"); double los = a.Was == Tagwerk.Gipfelgang ? Math.Max(0, Leiterregeln.Aufbruch(x.Jetzt(mit[0]), auf.Stellen.Sum(s => s.Minuten) / 60) ?? 3) : x.Aufbruch(mit, a.Von, a.Nach, zurueck ? .8 : .5);
         var t = NeueTour(new Tourverlauf { Gegend = Welt.Gelaende.Ordner, Beginn = x.Heute, BeginnUhr = los, Ausgangspunkt = f[0], Expedition = true }); var fuehrer = Leiterregeln.Gruppenfuehrer(mit.Select(x.Jetzt).ToArray(), auf.Stellen.Max(s => s.Wert), x.Jetzt(x.Chef)).Nummer;
         var g = new Berggruppe { Auf = auf, Ab = ab, Art = Gruppenart.Expedition, Auftrag = true, Leiter = x.Jetzt(x.Chef), Beginn = x.Heute.ToDateTime(TimeOnly.MinValue).AddHours(los), Fuehrer = mit.First(l => l.Nummer == fuehrer).M, Gipfeltag = a.Was == Tagwerk.Gipfelgang, NurHin = !zurueck && a.Nach > a.Von, NurHinunter = a.Nach < a.Von, Neuland = x.Neuland && x.Gipfel.Count == 0 };
         // Funk haben sie, wenn die Expedition welchen hat. ANNAHME: Aus dem Lager nehmen sie je Kopf eine Einheit Medizin mit, der Rest kommt zurück

@@ -41,19 +41,36 @@ public sealed class Expeditionskarte : IExpeditionsberg
     public Etappenblick Etappe(int von, DateOnly tag, bool flasche)
     {
         if (tag != _tag) { _heute.Clear(); _tag = tag; } von = Math.Min(von, Lager.Length - 2); if (_heute.TryGetValue((von, flasche), out var b)) return b; bool gipfel = von == Lager.Length - 2;
-        double auf = 0, ab = 0, steil = 0, heil = 1, tot = 0, summe = 0, wert = 0; var ursache = new double[6]; int schwerste = 0; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0));
-        for (int i = Lager[von]; i < Lager[von + 1]; i++)
+        double auf = 0, ab = 0, steil = 0, heil = 1, tot = 0, summe = 0, wert = 0; var ursache = new double[6]; int schwerste = 0, n = Lager[von + 1] - Lager[von]; var wer = flasche ? _mitLuft : _wer; var wann = tag.ToDateTime(new TimeOnly(9, 0)); var eis = new List<(double Bis, double Droht)>(n); var hin = new (double Std, Bedrohung? Droht)[n]; var her = new (double Std, Bedrohung? Droht)[n];
+        for (int i = 0; i < n; i++)
         {
-            var st = Hinauf.Stellen[i]; double std = Zeit(wer, st, wann, false, !gipfel, out var h), zur = Zeit(_wer, Hinunter.Stellen[Hinunter.Stellen.Count - 1 - i], wann, true, !gipfel, out var r); auf += std; ab += zur; if (st.Klettern) steil += std; if (st.Wert > wert) (wert, schwerste) = (st.Wert, i);
+            var st = Hinauf.Stellen[Lager[von] + i]; hin[i].Std = Zeit(wer, st, wann, false, !gipfel, out hin[i].Droht); her[i].Std = Zeit(_wer, Zurueck(Lager[von] + i), wann, true, !gipfel, out her[i].Droht); auf += hin[i].Std; ab += her[i].Std; if (st.Klettern) steil += hin[i].Std; if (st.Wert > wert) (wert, schwerste) = (st.Wert, Lager[von] + i); eis.Add((auf, hin[i].Droht is { } o ? 1 - (1 - o.Serac) * (1 - o.Lawine) : 0));
+        }
+        double gefroren = GefrorenBis(eis);
+        // Zwischen den Lagern zählt, was zu der Uhrzeit abgeht, zu der sie dort sind: Los geht es nach P176, hinunter gleich danach. Die Gehzeit bleibt die vom Vormittag
+        if (!gipfel && Aufbruch?.Invoke(auf, gefroren) is { } los)
+        {
+            double uhr = los; bool Anders(double h) => (int)Math.Floor(h / 2) != 4; for (int i = 0; i < n; i++) { double h = uhr + hin[i].Std / 2; if (Anders(h)) Zeit(wer, Hinauf.Stellen[Lager[von] + i], tag.ToDateTime(TimeOnly.MinValue).AddHours(h), false, true, out hin[i].Droht); uhr += hin[i].Std; }
+            for (int i = n - 1; i >= 0; i--) { double h = uhr + her[i].Std / 2; if (Anders(h)) Zeit(_wer, Zurueck(Lager[von] + i), tag.ToDateTime(TimeOnly.MinValue).AddHours(h), true, true, out her[i].Droht); uhr += her[i].Std; }
+        }
+        for (int i = 0; i < n; i++)
+        {
             // ANNAHME: Zwischen den Lagern liegen an den Kletterstellen Fixseile (P98), dort zählt der eigene Sturz nicht. Über dem letzten Lager zählt er ganz
-            foreach (var x in new[] { h, r }) if (x is { } d)
+            foreach (var x in new[] { hin[i].Droht, her[i].Droht }) if (x is { } d)
             {
-                double sturz = gipfel || !st.Klettern ? d.Sturz : 0; var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { ursache[k] += teile[k]; hier *= 1 - teile[k]; } hier = 1 - hier; heil *= 1 - hier; summe += hier; tot += d.Schlimm <= 0 ? 0 : hier * Math.Min(1, d.Tot / d.Schlimm);
+                double sturz = gipfel || !Hinauf.Stellen[Lager[von] + i].Klettern ? d.Sturz : 0; var teile = new[] { sturz, d.Stein, d.Serac, d.Lawine, d.Spalte, d.Blitz }; double hier = 1; for (int k = 0; k < 6; k++) { ursache[k] += teile[k]; hier *= 1 - teile[k]; } hier = 1 - hier; heil *= 1 - hier; summe += hier; tot += d.Schlimm <= 0 ? 0 : hier * Math.Min(1, d.Tot / d.Schlimm);
             }
         }
         int u = 0; for (int k = 1; k < 6; k++) if (ursache[k] > ursache[u]) u = k; int f = Hinauf.Stellen.Count == 0 ? 0 : Hinauf.Stellen[schwerste].FeldVon;
-        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf);
+        return _heute[(von, flasche)] = new(Math.Max(.1, auf), Math.Max(.05, ab), 1 - heil, summe <= 0 ? .5 : Math.Clamp(tot / summe, 0, 1), wert, _g.Fels[f] == 0, (Unfallursache)u, auf <= 0 ? 0 : steil / auf, gefroren);
     }
+    private Stelle Zurueck(int i) => Hinunter.Stellen[Hinunter.Stellen.Count - 1 - i];
+    /// <summary>Wann einer mit gewöhnlicher Reserve losgeht, aus den Gehstunden und denen, die gefroren sein sollten. Ohne geht es um 9 Uhr.</summary>
+    public Func<double, double, double>? Aufbruch { get; init; }
+    /// <summary>
+    /// Gehstunden bis hinter die letzte Stelle, die gefroren sein sollte (P176). ANNAHME: Das gilt für eine Etappe, auf der Eisschlag und Lawinen zusammen 0,3 % ausmachen, ab da würde man auch über Funk warnen (P243). Dahinter liegt, was weniger als ein Zehntel davon beiträgt.
+    /// </summary>
+    private static double GefrorenBis(List<(double Bis, double Droht)> stellen) { double ganz = stellen.Sum(s => s.Droht); if (ganz < .003) return 0; double bis = 0; foreach (var s in stellen) if (s.Droht >= .1 * ganz) bis = s.Bis; return bis > 0 ? bis : stellen[^1].Bis; }
     /// <param name="seil">Hängen an den Kletterstellen Fixseile? Dann zählt die Zeit am Seil.</param>
     private double Zeit(IReadOnlyList<Mitglied> wer, Stelle st, DateTime wann, bool ab, bool seil, out Bedrohung? droht)
     {
@@ -86,11 +103,11 @@ public sealed class Expeditionskarte : IExpeditionsberg
     private Kern.Lager? Eigenes(int feld, DateOnly tag) { if (Buch is null) return null; foreach (var l in Buch().An(feld, tag)) if (l.Besitzer == Besitzer && l.TourLaeuft) return l; return null; }
     private static Zeltstand Als(Kern.Lager l) => new(l.Zelte.Count(z => z == Geraetezustand.Angeschlagen), l.Zelte.Count(z => z == Geraetezustand.Kaputt), l.BrauchbareZelte, l.SchneeCm, l.Weg);
     public Zeltstand? Zelte(int feld, DateOnly tag) => Eigenes(feld, tag) is { } l ? Als(l) : null;
-    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach)
+    public (Zeltstand? Vorher, Zeltstand? Danach) Nacht(int feld, DateOnly tag, IReadOnlyCollection<Koerper> bewohner, bool flach, bool gesichert = true)
     {
         if (Buch is null) return (null, null); var b = Buch(); int braucht = Math.Max(1, (bewohner.Count + 1) / 2); var l = Eigenes(feld, tag) ?? b.Baue(feld, Besitzer, tag, braucht);
         if (bewohner.Count > 0) { if (l.BrauchbareZelte < braucht) b.StelleZeltAuf(l, tag, braucht - l.BrauchbareZelte); b.ZiehEin(l, tag, bewohner); } else if (l.Bewohner > 0 || flach) b.ZiehAus(l, tag, flach);
-        var vor = Als(l); b.HoleNach(l, tag.AddDays(1)); return (vor, Als(l));
+        var vor = Als(l); l.KeinerSichert = !gesichert; b.HoleNach(l, tag.AddDays(1)); l.KeinerSichert = false; return (vor, Als(l));
     }
     public bool FlickeZelt(int feld, double ueberleben) { if (Buch is null) return false; foreach (var l in Buch().Alle) if (l.Feld == feld && l.Besitzer == Besitzer && l.TourLaeuft) for (int i = 0; i < l.Zelte.Count; i++) if (l.Zelte[i] == Geraetezustand.Angeschlagen) return Buch().Flicke(l, i, ueberleben); return false; }
     public (bool Beschaedigt, bool Weg) Seile(int lager, DateOnly tag)

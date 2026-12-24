@@ -211,7 +211,9 @@ public sealed class Leiterregeln
 
     /// <summary>Volle Flaschen samt Reserve.</summary>
     /// <param name="leute">Je Person Stunden Steigen und Nächte mit Flasche.</param>
-    public int Flaschen(Person planer, IEnumerable<(double Stunden, double Naechte)> leute) => (int)Math.Ceiling(leute.Sum(x => x.Stunden * _o2Steigen + x.Naechte * _o2Stunden * _o2Schlaf) * (1 + Reserve(planer)) / _o2Flasche);
+    public int Flaschen(Person planer, IEnumerable<(double Stunden, double Naechte)> leute) => Flaschen(Reserve(planer), leute);
+    /// <param name="reserve">Was überall draufkommt, 0,1, 0,3 oder 0,5.</param>
+    public int Flaschen(double reserve, IEnumerable<(double Stunden, double Naechte)> leute) => (int)Math.Ceiling(leute.Sum(x => x.Stunden * _o2Steigen + x.Naechte * _o2Stunden * _o2Schlaf) * (1 + reserve) / _o2Flasche);
 
     // ---- Warten und Gipfel (P177) -----------------------------------------------------------------------------------------------------------------
 

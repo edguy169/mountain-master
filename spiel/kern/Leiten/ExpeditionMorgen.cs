@@ -75,7 +75,11 @@ public sealed partial class Expedition
     private void NachUnglueck()
     {
         var tote = _tote.ToArray(); _tote.Clear(); _unglueck = TagNr - _letztesUnglueck <= Krise.UnglueckZaehltTage ? _unglueck + 1 : 1; _letztesUnglueck = TagNr; var grund = tote.Any(t => t.Grund == Todesgrund.Route) ? Todesgrund.Route : tote[0].Grund;
-        _pauseBis = Math.Max(_pauseBis, TagNr + (int)Krise.Pause(_unglueck)); Melde("berg.pause_nach_tod", 9, 0); var chef = Jetzt(Chef); int schwerste = NaechstesLager <= Letztes ? NaechstesLager - 1 : Letztes; var b = Berg.Etappe(schwerste, Heute, false); if (Angriff is { } a) a.Zurueck = true;
+        _pauseBis = Math.Max(_pauseBis, TagNr + (int)Krise.Pause(_unglueck)); Melde("berg.pause_nach_tod", 9, 0);
+        // Enge Freunde brauchen zwei Tage mehr (P178), und Abgebrühte, die einfach weitermachen, verlieren bei den Mitfühlenden (P297)
+        foreach (var x in Da) if (tote.Any(t => x.M.Naehe(t.Wer) == Naehe.Eng)) x.TrauertBis = Math.Max(x.TrauertBis, TagNr + (int)Krise.Pause(_unglueck, true));
+        foreach (var _ in tote) foreach (var kalt in Da.Where(x => x.M.Wesen.Hat(Wesen.Abgebrueht)).ToArray()) foreach (var m in Da.Where(x => x != kalt && x.M.Wesen.Hat(Wesen.Mitfuehlend))) Folge(m.Nummer, kalt.Nummer, Folgeart.MachtEinfachWeiter);
+        var chef = Jetzt(Chef); int schwerste = NaechstesLager <= Letztes ? NaechstesLager - 1 : Letztes; var b = Berg.Etappe(schwerste, Heute, false); if (Angriff is { } a) a.Zurueck = true;
         (NachTodAntwort Was, double) Frag(Expeditionsteilnehmer x) { var p = Jetzt(x); return Krise.NachTod(p, x.Hochtraeger ? Zielgewicht.Normal : x.M.Ziel, tote.Max(t => x.M.Naehe(t.Wer)), grund, tote.Length, E.Gefahr(p, Sicht(b, p, 2, x.Rolle != Bergaufgabe.WegVorbereiten)), new[] { chef }, chef, true, x.Hochtraeger, x.Hochtraeger, _unglueck, x.Hochtraeger ? null : Umstand(x, schwerste)); }
         if (!Chef.M.Spieler && Frag(Chef).Was != NachTodAntwort.MachtWeiter) { Schluss(Expeditionsstand.NachUnglueckSchluss); return; }
         int gefragt = 0, weg = 0; var ht = Da.Where(x => x.Hochtraeger).ToArray();
@@ -125,7 +129,7 @@ public sealed partial class Expedition
     private void GehtEsLos()
     {
         if (!Bereit || TagNr < _naechsterAngriff || TagNr < _pauseBis || SelbstEinteilen && Chef.M.Spieler) return; var weg = GipfelWeg; int rest = weg.Length + 3; var b = Berg.Etappe(Letztes, Heute, Plan.Flaschen); var chef = Jetzt(Chef);
-        var kl = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.Wo <= Plan.Gross + 1 && x.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh && L.MachtNochMit(Jetzt(x), chef) == Mitmachen.MachtMit).ToList(); var fertig = kl.Where(x => !BrauchtRunde(x) && x.M.Koerper.Energie >= 60).ToList();
+        var kl = Da.Where(x => !x.Hochtraeger && !x.WarOben && !x.BleibtUnten && x.TrauertBis <= TagNr && x.Wo <= Plan.Gross + 1 && x.M.Koerper.Hoehenkrankheit < P.Hoehe.Kopfweh && L.MachtNochMit(Jetzt(x), chef) == Mitmachen.MachtMit).ToList(); var fertig = kl.Where(x => !BrauchtRunde(x) && x.M.Koerper.Energie >= 60).ToList();
         if (fertig.Count < 2) { if (TageUebrig > rest + 4 && kl.Count >= 2) return; fertig = kl; }                     // noch nicht angepasst, aber es ist noch Zeit
         var vh = Berg.Vorhersage(Heute, 8, chef[Faehigkeit.Risiko]); var start = L.Start(chef, vh, weg.Length, TageUebrig, rest); if (start == Gipfelstart.Warten) return; if (start == Gipfelstart.ZuSpaet) { Schluss(Leute.Any(l => l.WarOben) ? Expeditionsstand.Fertig : Expeditionsstand.ZeitVorbei); return; }
         var anw = fertig.Select(x => Als(x, b)).ToArray(); int leitet = fertig.FindIndex(x => x.Nummer == Leiter); var reihe = P.Gipfel.Reihenfolge(chef, anw, leitet, b.Eis, NurDieExpedition); int helfer = Da.Count() >= 8 ? 2 : 0;

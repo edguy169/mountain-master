@@ -71,7 +71,7 @@ public static class ExpeditionTests
         public IEnumerable<int> Zerstoert(DateOnly tag, IReadOnlyList<Expeditionslager> lager, Zufall w) { for (int i = 1; i < lager.Count; i++) if (tag.DayNumber - _von.DayNumber == Weg && i == Math.Min(3, lager.Count - 1) || Wetter(tag) == Phase.Sturm && lager[i].Hoehe > 6800 && w.Random() < .01) yield return i; }
     }
 
-    public static readonly Lazy<Beziehungsregeln> Bezregeln = new(() => new Beziehungsregeln(JahrTests.Daten["beziehungen"]));
+    public static readonly Lazy<Beziehungsregeln> Bezregeln = new(() => new Beziehungsregeln(JahrTests.Daten["beziehungen"], JahrTests.Daten["eigenschaften_wirkung"]));
     private static readonly Lazy<Kern.Welt.Ausruestung> Markt = new(() => new Kern.Welt.Ausruestung(JahrTests.Daten["ausruestung"]));
     /// <summary>Alles neu gekauft, wie es das 1963 gab.</summary>
     public static Ausstattung Sachen(IEnumerable<string> teile) { var a = new Ausstattung(); foreach (string t in teile) if (Markt.Value.Teil(t).Modelle.Where(m => m.KaufbarAb <= 1963).MaxBy(m => m.KaufbarAb) is { } m) a[t] = new Geraet(m) { Gekauft = 1963 }; return a; }
