@@ -18,14 +18,20 @@ def berichtigt(K,L):
     """wegpunkte_korrektur und abschnitt_korrektur aus der Konfig, je mit Grund. Die Recherche selbst bleibt, wie sie ist"""
     for D in L:
         for r in D['routen']:
+            N=K.get('wegpunkte_neu',{}).get(r['id'])
+            if N:      # setzen.py: Lage neu bestimmt, Abschnitte enden an den Hoehen dieser Punkte
+                r['wegpunkte']=[dict(name=n,lat=la,lon=lo,z=z,genau='geschätzt') for n,la,lo,z in N['punkte']];ab=r['abschnitte'];von=N['punkte'][0][3]
+                if N['enden']:
+                    for a,b in zip(ab,N['enden']+[N['punkte'][-1][3]]):a['von_z']=von;a['bis_z']=b;von=b
+                r['offen']=((r.get('offen') or '')+' '+K.get('wegpunkte_grund','')).strip()
             for k in K.get('wegpunkte_korrektur',{}).get(r['id'],[]):
                 if k.get('neu'):r['wegpunkte'].insert(k['nach']+1,dict(name=k['name'],lat=k['lat'],lon=k['lon'],z=k['z'],genau='geschätzt'))
                 elif k.get('weg'):r['wegpunkte']=[p for p in r['wegpunkte'] if p['name']!=k['name']]
                 else:
                     p=next(p for p in r['wegpunkte'] if p['name']==k['name']);p.update({a:k[a] for a in ('lat','lon','z') if a in k});p['genau']='geschätzt'
-                r['offen']=(r.get('offen') or '')+' '+k['grund']
+                r['offen']=((r.get('offen') or '')+' '+k['grund']).strip()
             for k in K.get('abschnitt_korrektur',{}).get(r['id'],[]):
-                a=next(a for a in r['abschnitte'] if a['name']==k['name']);a.update({q:v for q,v in k.items() if q not in ('name','grund')});r['offen']=(r.get('offen') or '')+' '+k['grund']
+                a=next(a for a in r['abschnitte'] if a['name']==k['name']);a.update({q:v for q,v in k.items() if q not in ('name','grund')});r['offen']=((r.get('offen') or '')+' '+k['grund']).strip()
             for q,v in K.get('routen_korrektur',{}).get(r['id'],{}).items():
                 if q=='grund':r['offen']=(r.get('offen') or '')+' '+v
                 else:r[q]=v
@@ -110,6 +116,14 @@ def laden_stueck(nr,was=('z','eis','bild','osm')):
         except Exception as e_:print('Bild geht nicht',repr(e_)[:300],flush=True)
     if 'osm' in was and not os.path.exists(A+'osm.json'):
         try:
+            import time,types,requests as rq      # der OSM-Dienst bremst mit 429: warten und noch einmal, sonst fehlen ganze Kacheln
+            def holen(*a,**k_):
+                for v in range(12):
+                    r=rq.get(*a,**k_)
+                    if r.status_code!=429:return r
+                    time.sleep(30)
+                return r
+            d.requests=types.SimpleNamespace(get=holen,post=rq.post,RequestException=rq.RequestException)
             o=d.osm_alles(*B,name='osm_%02d.json'%int(nr));json.dump(o,open(A+'osm.json','w'),default=str);print('OSM',{k_:len(v) for k_,v in o.items()},flush=True)
         except Exception as e_:print('OSM geht nicht',repr(e_)[:300],flush=True)
 if __name__=='__main__':

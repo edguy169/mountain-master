@@ -36,8 +36,8 @@
  "gipfel": [
   {
    "name": "Gran Paradiso",
-   "lat": 45.5185,
-   "lon": 7.26716,
+   "lat": 45.517814,
+   "lon": 7.267175,
    "z": 4061,
    "id": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO"
   }
@@ -61,5 +61,1162 @@
    "grund": "zwischen Gran Paradiso und Valsavarenche, über ihm liegt die Hütte Vittorio Emanuele"
   }
  ],
- "hoehen_hinweis": "Höhen: Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta, CC BY 4.0, auf 5 m umgerechnet; Regione Piemonte, Ripresa aerea ICE 2009-2011, DTM 5, CC BY 4.0"
+ "hoehen_hinweis": "Höhen: Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta, CC BY 4.0, auf 5 m umgerechnet; Regione Piemonte, Ripresa aerea ICE 2009-2011, DTM 5, CC BY 4.0",
+ "wegpunkte_grund": "Die Lage der Wegpunkte ist nach dem Höhenmodell, dem Satellitenbild und der Beschreibung neu gesetzt, die geschätzten Koordinaten der Recherche lagen teils mehrere hundert Meter daneben.",
+ "orte_korrektur": {
+  "Rifugio Vittorio Emanuele II": {
+   "lat": 45.512876,
+   "lon": 7.230417,
+   "z": 2732
+  },
+  "Rifugio Chabod": {
+   "lat": 45.540272,
+   "lon": 7.238895,
+   "z": 2710
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_GRAN_PARADISO_NORMAL_VITTORIO_EMANUELE_II": {
+   "punkte": [
+    [
+     "Rifugio Vittorio Emanuele II",
+     45.512876,
+     7.230417,
+     2727
+    ],
+    [
+     "Punkt auf 2800 m",
+     45.515349,
+     7.233156,
+     2800
+    ],
+    [
+     "Punkt auf 2887 m",
+     45.517548,
+     7.235648,
+     2887
+    ],
+    [
+     "Gletscherende",
+     45.517537,
+     7.24077,
+     3025
+    ],
+    [
+     "Punkt auf 3275 m",
+     45.516735,
+     7.247197,
+     3275
+    ],
+    [
+     "Verflachung auf 3400 m",
+     45.517103,
+     7.253587,
+     3463
+    ],
+    [
+     "Punkt auf 3675 m",
+     45.515013,
+     7.258133,
+     3675
+    ],
+    [
+     "Schiena d'Asino",
+     45.513491,
+     7.262853,
+     3766
+    ],
+    [
+     "Punkt auf 3819 m",
+     45.512822,
+     7.264986,
+     3819
+    ],
+    [
+     "Bei der Becca di Moncorvé",
+     45.51271,
+     7.266526,
+     3837
+    ],
+    [
+     "Punkt auf 3919 m",
+     45.513899,
+     7.267769,
+     3919
+    ],
+    [
+     "Randkluft Gipfelhang",
+     45.515439,
+     7.268426,
+     3970
+    ],
+    [
+     "Punkt auf 3995 m",
+     45.516427,
+     7.268268,
+     3995
+    ],
+    [
+     "Madonna",
+     45.517188,
+     7.268027,
+     4042
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3025,
+    3463,
+    3766,
+    3837,
+    3970,
+    3995
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_NORMAL_CHABOD_LAVECIAU": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2801 m",
+     45.536509,
+     7.245301,
+     2801
+    ],
+    [
+     "Punkt auf 3037 m",
+     45.532989,
+     7.250534,
+     3037
+    ],
+    [
+     "Rücken auf 3100 m",
+     45.529433,
+     7.253461,
+     3117
+    ],
+    [
+     "Sattel auf 3300 m",
+     45.524696,
+     7.255657,
+     3258
+    ],
+    [
+     "Punkt auf 3337 m",
+     45.520906,
+     7.255006,
+     3337
+    ],
+    [
+     "Punkt auf 3558 m",
+     45.517502,
+     7.256135,
+     3558
+    ],
+    [
+     "Punkt auf 3675 m",
+     45.515013,
+     7.258133,
+     3675
+    ],
+    [
+     "Schiena d'Asino",
+     45.513491,
+     7.262853,
+     3766
+    ],
+    [
+     "Punkt auf 3819 m",
+     45.512822,
+     7.264986,
+     3819
+    ],
+    [
+     "Bei der Becca di Moncorvé",
+     45.51271,
+     7.266526,
+     3837
+    ],
+    [
+     "Punkt auf 3919 m",
+     45.513899,
+     7.267769,
+     3919
+    ],
+    [
+     "Randkluft Gipfelhang",
+     45.515439,
+     7.268426,
+     3970
+    ],
+    [
+     "Punkt auf 3995 m",
+     45.516427,
+     7.268268,
+     3995
+    ],
+    [
+     "Madonna",
+     45.517188,
+     7.268027,
+     4042
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3117,
+    3258,
+    3766,
+    3837,
+    3970,
+    3995
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_NNE_RIDGE_INTEGRAL": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2885 m",
+     45.535668,
+     7.24917,
+     2885
+    ],
+    [
+     "Punkt auf 3145 m",
+     45.533716,
+     7.256915,
+     3145
+    ],
+    [
+     "Punkt auf 3345 m",
+     45.532257,
+     7.261571,
+     3345
+    ],
+    [
+     "Colle di Montandayné",
+     45.531148,
+     7.267983,
+     3713
+    ],
+    [
+     "Punkt auf 3791 m",
+     45.529552,
+     7.267161,
+     3791
+    ],
+    [
+     "Punta Vaccarone",
+     45.52796,
+     7.26607,
+     3875
+    ],
+    [
+     "Punta Farrar",
+     45.527086,
+     7.26602,
+     3905
+    ],
+    [
+     "Punkt auf 3867 m",
+     45.525943,
+     7.266631,
+     3867
+    ],
+    [
+     "Punta Frassy",
+     45.524903,
+     7.266894,
+     3916
+    ],
+    [
+     "Colle del Piccolo Paradiso",
+     45.522609,
+     7.268731,
+     3867
+    ],
+    [
+     "Piccolo Paradiso",
+     45.521546,
+     7.268687,
+     3916
+    ],
+    [
+     "Felsturm vor dem Gipfel",
+     45.520111,
+     7.267835,
+     3934
+    ],
+    [
+     "Punkt auf 3991 m",
+     45.519287,
+     7.266964,
+     3991
+    ],
+    [
+     "Punkt auf 4024 m",
+     45.518566,
+     7.266858,
+     4024
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3345,
+    3713,
+    3875,
+    3916,
+    3934
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_NW_FACE_CRETIER_BON_CHABOD_1930": {
+   "punkte": [
+    [
+     "Rifugio Vittorio Emanuele II",
+     45.512876,
+     7.230417,
+     2727
+    ],
+    [
+     "Punkt auf 2800 m",
+     45.515349,
+     7.233156,
+     2800
+    ],
+    [
+     "Punkt auf 2887 m",
+     45.517548,
+     7.235648,
+     2887
+    ],
+    [
+     "Moncorvé Rücken",
+     45.517596,
+     7.244609,
+     3122
+    ],
+    [
+     "Punkt auf 3453 m",
+     45.517733,
+     7.253567,
+     3453
+    ],
+    [
+     "Punkt auf 3438 m",
+     45.519867,
+     7.257727,
+     3438
+    ],
+    [
+     "Fuss des Westrückens",
+     45.521793,
+     7.2601,
+     3449
+    ],
+    [
+     "Punkt auf 3474 m",
+     45.521989,
+     7.261119,
+     3474
+    ],
+    [
+     "Unterer Buckel",
+     45.522186,
+     7.262265,
+     3508
+    ],
+    [
+     "Beginn der Felsrippe",
+     45.521932,
+     7.263297,
+     3560
+    ],
+    [
+     "Punkt auf 3653 m",
+     45.521228,
+     7.264343,
+     3653
+    ],
+    [
+     "Punkt auf 3761 m",
+     45.520612,
+     7.265258,
+     3761
+    ],
+    [
+     "Oberer Buckel",
+     45.519996,
+     7.266174,
+     3900
+    ],
+    [
+     "Punkt auf 3982 m",
+     45.519375,
+     7.266833,
+     3982
+    ],
+    [
+     "Punkt auf 4024 m",
+     45.518566,
+     7.266858,
+     4024
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3122,
+    3449,
+    3474,
+    3508,
+    3560,
+    3761,
+    3900,
+    3982
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_NW_FACE_BERTOLONE_CAPPA_GIORDA_1958": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2801 m",
+     45.536509,
+     7.245301,
+     2801
+    ],
+    [
+     "Punkt auf 3117 m",
+     45.529433,
+     7.253461,
+     3117
+    ],
+    [
+     "Punkt auf 3301 m",
+     45.523636,
+     7.25697,
+     3301
+    ],
+    [
+     "Wandfuss",
+     45.521879,
+     7.259842,
+     3432
+    ],
+    [
+     "Beginn der Hauptwand",
+     45.521449,
+     7.261135,
+     3521
+    ],
+    [
+     "Obere Randkluft",
+     45.520747,
+     7.262309,
+     3635
+    ],
+    [
+     "Punkt auf 3659 m",
+     45.520616,
+     7.262569,
+     3659
+    ],
+    [
+     "Punkt auf 3828 m",
+     45.519784,
+     7.264132,
+     3828
+    ],
+    [
+     "Grat über der Wand",
+     45.519172,
+     7.265303,
+     3939
+    ],
+    [
+     "Punkt auf 4027 m",
+     45.518654,
+     7.266727,
+     4027
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3432,
+    3521,
+    3635,
+    3659,
+    3828,
+    3939,
+    4027
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_NW_FACE_WESTERN_SPUR_ADAMI_CERESA_1935": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2801 m",
+     45.536509,
+     7.245301,
+     2801
+    ],
+    [
+     "Punkt auf 3117 m",
+     45.529433,
+     7.253461,
+     3117
+    ],
+    [
+     "Punkt auf 3292 m",
+     45.52318,
+     7.2566,
+     3292
+    ],
+    [
+     "Randkluft rechts",
+     45.521146,
+     7.258968,
+     3444
+    ],
+    [
+     "Punkt auf 3485 m",
+     45.520927,
+     7.259359,
+     3485
+    ],
+    [
+     "Fuss der Rippe",
+     45.520536,
+     7.260267,
+     3568
+    ],
+    [
+     "Kleine Rippe",
+     45.519836,
+     7.261569,
+     3684
+    ],
+    [
+     "Westgrat",
+     45.51918,
+     7.26287,
+     3802
+    ],
+    [
+     "Punkt auf 3986 m",
+     45.518912,
+     7.265951,
+     3986
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3444,
+    3485,
+    3568,
+    3684,
+    3802
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_NW_FACE_SUPERDIRECT_MANERA_ROSSETTI_1978": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2801 m",
+     45.536509,
+     7.245301,
+     2801
+    ],
+    [
+     "Punkt auf 3117 m",
+     45.529433,
+     7.253461,
+     3117
+    ],
+    [
+     "Punkt auf 3324 m",
+     45.524099,
+     7.257852,
+     3324
+    ],
+    [
+     "Wandfuss",
+     45.522079,
+     7.261116,
+     3469
+    ],
+    [
+     "Erste Eisstufe",
+     45.521381,
+     7.262546,
+     3576
+    ],
+    [
+     "Punkt auf 3676 m",
+     45.520766,
+     7.263589,
+     3676
+    ],
+    [
+     "Zweite Eisstufe",
+     45.520154,
+     7.26476,
+     3792
+    ],
+    [
+     "Punkt auf 3910 m",
+     45.51954,
+     7.265804,
+     3910
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3469,
+    3576,
+    3676,
+    3792,
+    3910
+   ]
+  },
+  "MM_NEU_GRAN_PARADISO_DIEMBERGER_DIRETTA": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2801 m",
+     45.536509,
+     7.245301,
+     2801
+    ],
+    [
+     "Punkt auf 3117 m",
+     45.529433,
+     7.253461,
+     3117
+    ],
+    [
+     "Punkt auf 3298 m",
+     45.523276,
+     7.256981,
+     3298
+    ],
+    [
+     "Wandfuss",
+     45.521516,
+     7.259597,
+     3444
+    ],
+    [
+     "Am Wandrand",
+     45.520645,
+     7.261544,
+     3606
+    ],
+    [
+     "Unter dem oberen Buckel",
+     45.519771,
+     7.263236,
+     3810
+    ],
+    [
+     "Punkt auf 3887 m",
+     45.519294,
+     7.264403,
+     3887
+    ],
+    [
+     "Punkt auf 4010 m",
+     45.518828,
+     7.266338,
+     4010
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3444,
+    3606,
+    3810,
+    3887
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_WNW_RIDGE_1884": {
+   "punkte": [
+    [
+     "Rifugio Chabod",
+     45.540272,
+     7.238895,
+     2709
+    ],
+    [
+     "Punkt auf 2801 m",
+     45.536509,
+     7.245301,
+     2801
+    ],
+    [
+     "Punkt auf 3117 m",
+     45.529433,
+     7.253461,
+     3117
+    ],
+    [
+     "Punkt auf 3283 m",
+     45.523167,
+     7.255704,
+     3283
+    ],
+    [
+     "Fuss des Westrückens",
+     45.521048,
+     7.258459,
+     3405
+    ],
+    [
+     "Punkt auf 3491 m",
+     45.520432,
+     7.259374,
+     3491
+    ],
+    [
+     "Einstieg",
+     45.51955,
+     7.260554,
+     3592
+    ],
+    [
+     "Punkt auf 3718 m",
+     45.518938,
+     7.261725,
+     3718
+    ],
+    [
+     "Zweite Schulter",
+     45.519012,
+     7.263643,
+     3865
+    ],
+    [
+     "Punkt auf 3986 m",
+     45.518912,
+     7.265951,
+     3986
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3405,
+    3592,
+    3718,
+    3865
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_WSW_CANNE_D_ORGANO_1967": {
+   "punkte": [
+    [
+     "Rifugio Vittorio Emanuele II",
+     45.512876,
+     7.230417,
+     2727
+    ],
+    [
+     "Punkt auf 2800 m",
+     45.515349,
+     7.233156,
+     2800
+    ],
+    [
+     "Punkt auf 2887 m",
+     45.517548,
+     7.235648,
+     2887
+    ],
+    [
+     "Punkt auf 3122 m",
+     45.517596,
+     7.244609,
+     3122
+    ],
+    [
+     "Punkt auf 3460 m",
+     45.517283,
+     7.253581,
+     3460
+    ],
+    [
+     "Punkt auf 3561 m",
+     45.517451,
+     7.258698,
+     3561
+    ],
+    [
+     "Oberes Gletscherplateau",
+     45.517676,
+     7.261636,
+     3623
+    ],
+    [
+     "Punkt auf 3755 m",
+     45.518236,
+     7.262899,
+     3755
+    ],
+    [
+     "Orgelpfeifen Mitte",
+     45.518656,
+     7.26391,
+     3841
+    ],
+    [
+     "Punkt auf 3991 m",
+     45.518822,
+     7.265954,
+     3991
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3623,
+    3841
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_EAST_FACE_FRASSY_JEANTET_1869": {
+   "punkte": [
+    [
+     "Ghiacciaio della Tribolazione",
+     45.526765,
+     7.285303,
+     3278
+    ],
+    [
+     "Obere Gletscherebene",
+     45.52379,
+     7.27899,
+     3519
+    ],
+    [
+     "Punkt auf 3554 m",
+     45.521653,
+     7.274574,
+     3554
+    ],
+    [
+     "Randkluft Ostwand",
+     45.519797,
+     7.270917,
+     3663
+    ],
+    [
+     "Punkt auf 3685 m",
+     45.519703,
+     7.2706,
+     3685
+    ],
+    [
+     "Rand des Hangs",
+     45.519326,
+     7.269523,
+     3791
+    ],
+    [
+     "Punkt auf 3961 m",
+     45.517869,
+     7.268416,
+     3961
+    ],
+    [
+     "Ausstieg zum Grat",
+     45.517503,
+     7.267979,
+     4024
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3519,
+    3663,
+    3685,
+    3791,
+    4024
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_EAST_FACE_MILLS_ZURBRIGGEN_TRUFFER_1889": {
+   "punkte": [
+    [
+     "Ghiacciaio della Tribolazione",
+     45.526765,
+     7.285303,
+     3278
+    ],
+    [
+     "Obere Gletscherebene",
+     45.52379,
+     7.27899,
+     3519
+    ],
+    [
+     "Punkt auf 3560 m",
+     45.520763,
+     7.275241,
+     3560
+    ],
+    [
+     "Randkluft Ostwand",
+     45.518901,
+     7.271137,
+     3665
+    ],
+    [
+     "Punkt auf 3679 m",
+     45.51885,
+     7.270754,
+     3679
+    ],
+    [
+     "Unter dem grossen Sérac",
+     45.518644,
+     7.269032,
+     3873
+    ],
+    [
+     "Über dem Sérac",
+     45.518669,
+     7.267751,
+     3954
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3519,
+    3665,
+    3679,
+    3873,
+    3954
+   ]
+  },
+  "ROUTE_GRAN_PARADISO_EAST_FACE_TRUC_TRUC_SARTORI_1976": {
+   "punkte": [
+    [
+     "Ghiacciaio della Tribolazione",
+     45.526765,
+     7.285303,
+     3278
+    ],
+    [
+     "Punkt auf 3508 m",
+     45.52397,
+     7.278985,
+     3508
+    ],
+    [
+     "Randkluft Truc Sporn",
+     45.52161,
+     7.271758,
+     3596
+    ],
+    [
+     "Punkt auf 3705 m",
+     45.521053,
+     7.270623,
+     3705
+    ],
+    [
+     "Wandmitte Truc Sporn",
+     45.520584,
+     7.269357,
+     3823
+    ],
+    [
+     "Punkt auf 3906 m",
+     45.520208,
+     7.268344,
+     3906
+    ],
+    [
+     "Punkt auf 3945 m",
+     45.519565,
+     7.267467,
+     3945
+    ],
+    [
+     "Punkt auf 4018 m",
+     45.518656,
+     7.266855,
+     4018
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3596,
+    3823
+   ]
+  },
+  "MM_NEU_GRAN_PARADISO_OSTRINNE": {
+   "punkte": [
+    [
+     "Ghiacciaio della Tribolazione",
+     45.526765,
+     7.285303,
+     3278
+    ],
+    [
+     "Punkt auf 3537 m",
+     45.52307,
+     7.279012,
+     3537
+    ],
+    [
+     "Punkt auf 3606 m",
+     45.518504,
+     7.27467,
+     3606
+    ],
+    [
+     "Unter der Ostwand",
+     45.516486,
+     7.272171,
+     3767
+    ],
+    [
+     "Fuss der Rinne",
+     45.515392,
+     7.271244,
+     3848
+    ],
+    [
+     "Punkt auf 3928 m",
+     45.515193,
+     7.270034,
+     3928
+    ],
+    [
+     "Finestra del Roc",
+     45.51513,
+     7.269422,
+     3995
+    ],
+    [
+     "Punkt auf 3983 m",
+     45.515444,
+     7.268746,
+     3983
+    ],
+    [
+     "Punkt auf 3995 m",
+     45.516427,
+     7.268268,
+     3995
+    ],
+    [
+     "Madonna",
+     45.517188,
+     7.268027,
+     4042
+    ],
+    [
+     "Gipfel Gran Paradiso",
+     45.517814,
+     7.267175,
+     4056
+    ]
+   ],
+   "enden": [
+    3767,
+    3848,
+    3928,
+    3995
+   ]
+  }
+ }
 }

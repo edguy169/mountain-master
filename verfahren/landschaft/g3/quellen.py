@@ -19,19 +19,18 @@ def piemont(B,epsg,ziel,form,res):
     return _raster(lambda b,w,h:'https://geomap.reteunitaria.piemonte.it/ws/taims/rp-01/taimsdtmwcs/wcs_ice_2009_2011_dtm?service=WCS&version=1.0.0&request=GetCoverage&coverage=DTM&CRS=EPSG:32632&BBOX=%f,%f,%f,%f&WIDTH=%d&HEIGHT=%d&FORMAT=image/tiff'%(*b,w,h),32632,B,epsg,ziel,form,res,5,1000,lambda a:(a<-50)|(a>4900)|(a==0))
 def aosta(B,epsg,ziel,form,res):
     """Regione Autonoma Valle d'Aosta, DTM 2005/2008 aus Laserdaten, 2 m, orthometrisch, UTM 32 ED50 (EPSG 23032), CC BY 4.0. Eine grosse Datei, wird einmal geladen"""
-    import glob,zipfile
-    o=os.path.join(d.O,'vda_dtm0508');
-    if not os.path.isdir(o):
-        f=d.holen('https://geoprodotti.regione.vda.it/download/DTM0508_002/DTM0508_002_UNICO.zip','vda_dtm0508.zip')
-        with zipfile.ZipFile(f) as z:
-            assert all(not (n.startswith('/') or '..' in n) for n in z.namelist());z.extractall(o)
-    L=[x for x in glob.glob(o+'/**/*',recursive=True) if x.lower().endswith(('.tif','.asc','.img','.flt'))];z=np.full(form,np.nan,'f4');x0,y1=ziel[2],ziel[5]
-    for p in L:
-        with rasterio.open(p) as s:
-            b=transform_bounds('EPSG:4326','EPSG:23032',B[1],B[0],B[3],B[2],densify_pts=21);w=rasterio.windows.from_bounds(*b,s.transform).round_offsets().round_lengths()
-            try:w=w.intersection(rasterio.windows.Window(0,0,s.width,s.height))
-            except rasterio.errors.WindowError:continue
-            a=s.read(1,window=w).astype('f4');a[(a<100)|(a>4900)]=np.nan;b_=d.auf(a,'EPSG:23032',s.window_transform(w),ziel,epsg,form,np.nan,Resampling.average);m=np.isnan(z)&np.isfinite(b_);z[m]=b_[m]
+    import subprocess
+    f=d.holen('https://geoprodotti.regione.vda.it/download/DTM0508_002/DTM0508_002_UNICO.zip','vda_dtm0508.zip')
+    p=subprocess.Popen(['unzip','-p',f,'DTM0508_002_UNICO.ASC'],stdout=subprocess.PIPE,bufsize=1<<24);k={}
+    for _ in range(6):
+        w=p.stdout.readline().split();k[w[0].decode().lower()]=float(w[1].replace(b',',b'.'))
+    c=k['cellsize'];nx,ny=int(k['ncols']),int(k['nrows']);x0,y1=k['xllcorner'],k['yllcorner']+ny*c;q=transform_bounds('EPSG:4326','EPSG:23032',B[1],B[0],B[3],B[2],densify_pts=21)
+    r0,r1=max(0,int((y1-q[3])/c)),min(ny,int((y1-q[1])/c)+1);c0,c1=max(0,int((q[0]-x0)/c)),min(nx,int((q[2]-x0)/c)+1);a=np.full((r1-r0,c1-c0),np.nan,'f4')      # nur der Ausschnitt, Zeile fuer Zeile aus dem Archiv
+    for r in range(r1):
+        l=p.stdout.readline()
+        if r>=r0:a[r-r0]=np.array(l.replace(b',',b'.').split(),dtype='f4')[c0:c1]
+    p.kill();a[(a<100)|(a>4900)]=np.nan
+    z=d.auf(a,'EPSG:23032',rasterio.transform.from_origin(x0+c0*c,y1-r0*c,c,c),ziel,epsg,form,np.nan,Resampling.average)
     return z
 QUELLE={'ign_lidar':ign_lidar,'piemont':piemont,'aosta':aosta,'schweiz':laender.schweiz,'frankreich':laender.frankreich,'italien':laender.italien}
 def verbinden(z,a,res,name,weit=300.):

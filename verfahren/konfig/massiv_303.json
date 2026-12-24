@@ -90,5 +90,152 @@
   0.14,
   0.13,
   0.05
- ]
+ ],
+ "wegpunkte_korrektur": {
+  "ROUTE_DOLDENHORN_EAST_RIDGE": [
+   {
+    "name": "Fründenjoch",
+    "lat": 46.47226,
+    "lon": 7.74961,
+    "z": 3005,
+    "grund": "Das Fründenjoch liegt im Höhenmodell an der tiefsten Stelle des Grats bei 3.005 m, die Punkte des Ostgrats lagen in der Südwand und stehen jetzt auf dem Grat."
+   },
+   {
+    "name": "Punkt 3484 am Ostgrat",
+    "lat": 46.47047,
+    "lon": 7.73967,
+    "z": 3474,
+    "grund": ""
+   },
+   {
+    "neu": true,
+    "nach": 1,
+    "name": "Ostgrat",
+    "lat": 46.47056,
+    "lon": 7.74555,
+    "z": 3396,
+    "grund": ""
+   }
+  ],
+  "ROUTE_BLUEEMLISALPHORN_SOUTHWEST_RIDGE": [
+   {
+    "name": "Hohtürli-Seite, Fuß der Südwestseite",
+    "lat": 46.48149,
+    "lon": 7.76535,
+    "z": 3242,
+    "grund": "Die geschätzte Linie lag in der Westflanke und steht jetzt auf dem Grat, der im Höhenmodell vom Gipfel nach Südwesten zieht."
+   },
+   {
+    "name": "Südwestgrat",
+    "lat": 46.48558,
+    "lon": 7.77081,
+    "z": 3474,
+    "grund": ""
+   }
+  ],
+  "ROUTE_BLUEEMLISALPHORN_NORTHEAST_RIDGE_VIA_MORGENHORN_AND_WYSSI_FRAU": [
+   {
+    "name": "Gipfel Morgenhorn",
+    "lat": 46.49517,
+    "lon": 7.79226,
+    "z": 3619,
+    "grund": "Morgenhorn und Wyssi Frau stehen jetzt auf ihren Gipfeln im Höhenmodell, die Punkte lagen rund 150 m daneben."
+   },
+   {
+    "name": "Punkt 3608 am Grat",
+    "lat": 46.49414,
+    "lon": 7.78981,
+    "z": 3604,
+    "grund": ""
+   },
+   {
+    "name": "Gipfel Wyssi Frau",
+    "lat": 46.4917,
+    "lon": 7.78315,
+    "z": 3648,
+    "grund": ""
+   },
+   {
+    "neu": true,
+    "nach": 3,
+    "name": "Tiefste Stelle zwischen Morgenhorn und Wyssi Frau",
+    "lat": 46.49337,
+    "lon": 7.78685,
+    "z": 3578,
+    "grund": ""
+   },
+   {
+    "neu": true,
+    "nach": 5,
+    "name": "Sattel zwischen Wyssi Frau und Blüemlisalphorn",
+    "lat": 46.49042,
+    "lon": 7.77967,
+    "z": 3529,
+    "grund": ""
+   },
+   {
+    "neu": true,
+    "nach": 6,
+    "name": "Nordostgrat",
+    "lat": 46.48974,
+    "lon": 7.77558,
+    "z": 3568,
+    "grund": ""
+   }
+  ]
+ },
+ "abschnitt_korrektur": {
+  "ROUTE_DOLDENHORN_EAST_RIDGE": [
+   {
+    "name": "Fründengletscher bis zum Fründenjoch, im Osten halten, um die Spalten zu meiden",
+    "bis_z": 3005,
+    "grund": ""
+   },
+   {
+    "name": "Ostgrat, schwierige Felskletterei bis Punkt 3484",
+    "von_z": 3005,
+    "bis_z": 3474,
+    "grund": ""
+   },
+   {
+    "name": "Schnee- oder Eisgrat bis zum Gipfel",
+    "von_z": 3474,
+    "grund": ""
+   }
+  ],
+  "ROUTE_BLUEEMLISALPHORN_SOUTHWEST_RIDGE": [
+   {
+    "name": "Zugang von der Hütte über Geröll und Gletscher zum Fuß der Südwestseite",
+    "bis_z": 3242,
+    "grund": ""
+   },
+   {
+    "name": "Südwestgrat, brüchiger Fels, Linie nur dem Namen nach",
+    "von_z": 3242,
+    "bis_z": 3474,
+    "grund": ""
+   },
+   {
+    "name": "Gipfelaufbau",
+    "von_z": 3474,
+    "grund": ""
+   }
+  ]
+ },
+ "orte_korrektur": {
+  "Fründenjoch": {
+   "lat": 46.47226,
+   "lon": 7.74961,
+   "z": 3005
+  },
+  "Gipfel Morgenhorn": {
+   "lat": 46.49517,
+   "lon": 7.79226
+  },
+  "Gipfel Wyssi Frau": {
+   "lat": 46.4917,
+   "lon": 7.78315
+  }
+ },
+ "einheit_prom": 130
 }

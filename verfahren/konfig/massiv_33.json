@@ -35,50 +35,50 @@
  "gipfel": [
   {
    "name": "Barre des Écrins",
-   "lat": 44.92216,
-   "lon": 6.35955,
+   "lat": 44.922156,
+   "lon": 6.359547,
    "z": 4102,
    "id": "OBJ_ALPS_ECRINS_MASSIF_BARRE_DES_ECRINS"
   },
   {
    "name": "Dôme de Neige des Écrins",
-   "lat": 44.92431,
-   "lon": 6.35354,
+   "lat": 44.924313,
+   "lon": 6.353543,
    "z": 4015,
    "id": "NEU|Écrins|Dôme de Neige des Écrins"
   },
   {
    "name": "La Meije",
-   "lat": 45.00749,
-   "lon": 6.31228,
+   "lat": 45.004825,
+   "lon": 6.308432,
    "z": 3984,
    "id": "OBJ_ALPS_CRINS_MASSIF_LA_MEIJE"
   },
   {
    "name": "Ailefroide",
-   "lat": 44.885,
-   "lon": 6.35611,
+   "lat": 44.884697,
+   "lon": 6.355957,
    "z": 3954,
    "id": "NEU|Écrins|Ailefroide"
   },
   {
    "name": "Mont Pelvoux",
-   "lat": 44.89806,
-   "lon": 6.39333,
+   "lat": 44.897283,
+   "lon": 6.395959,
    "z": 3946,
    "id": "NEU|Écrins|Mont Pelvoux"
   },
   {
    "name": "Les Bans",
-   "lat": 44.84833,
-   "lon": 6.33611,
+   "lat": 44.848499,
+   "lon": 6.336178,
    "z": 3669,
    "id": "NEU|Écrins|Les Bans"
   },
   {
    "name": "Aiguille Dibona",
-   "lat": 44.9625,
-   "lon": 6.24278,
+   "lat": 44.962864,
+   "lon": 6.24308,
    "z": 3131,
    "id": "NEU|Écrins|Aiguille Dibona"
   }
@@ -94,5 +94,4024 @@
   0.16
  ],
  "grenze_prom": 400,
- "hoehen_hinweis": "Höhen: IGN (LiDAR HD, RGE ALTI), Licence Ouverte Etalab 2.0"
+ "hoehen_hinweis": "Höhen: IGN (LiDAR HD, RGE ALTI), Licence Ouverte Etalab 2.0",
+ "wegpunkte_neu": {
+  "MM_NEU_AIGUILLE_DIBONA_ARETE_NORD": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Punkt auf 2739 m",
+     44.960297,
+     6.24229,
+     2739
+    ],
+    [
+     "Punkt auf 2914 m",
+     44.962172,
+     6.24163,
+     2914
+    ],
+    [
+     "Nordfuss der Dibona",
+     44.963264,
+     6.242148,
+     3030
+    ],
+    [
+     "Nordgratabsatz",
+     44.96332,
+     6.242957,
+     3088
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    3030,
+    3082,
+    3099
+   ]
+  },
+  "MM_NEU_AIGUILLE_DIBONA_MADIER_SUED": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Einstieg Südwand Dibona",
+     44.961422,
+     6.243377,
+     2785
+    ],
+    [
+     "Platte im Tunnel der Madier",
+     44.961628,
+     6.243342,
+     2859
+    ],
+    [
+     "Ausstieg der großen Verschneidung",
+     44.961897,
+     6.243291,
+     2952
+    ],
+    [
+     "Boell Band an der Madier",
+     44.962121,
+     6.243255,
+     3013
+    ],
+    [
+     "Quergang am Madier Riss",
+     44.962254,
+     6.243185,
+     3034
+    ],
+    [
+     "Stofer Rillen",
+     44.962434,
+     6.243151,
+     3074
+    ],
+    [
+     "Gratschneide der Madier",
+     44.962585,
+     6.243106,
+     3095
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    2785,
+    2824,
+    2859,
+    2952,
+    3013,
+    3034,
+    3054,
+    3074,
+    3085,
+    3095,
+    3108
+   ]
+  },
+  "MM_NEU_AIGUILLE_DIBONA_MADIER_OST": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Einstieg Ostwand",
+     44.962151,
+     6.244484,
+     2830
+    ],
+    [
+     "Mitte Ostwand",
+     44.962583,
+     6.243766,
+     2943
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    2830,
+    2850,
+    2870,
+    2890,
+    2910,
+    2930,
+    2955,
+    2987,
+    3020,
+    3053,
+    3086
+   ]
+  },
+  "MM_NEU_AIGUILLE_DIBONA_VOIE_DES_SAVOYARDS": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Einstieg Savoyards",
+     44.961389,
+     6.24277,
+     2806
+    ],
+    [
+     "Mitte Savoyards",
+     44.961977,
+     6.242869,
+     2947
+    ],
+    [
+     "Punkt auf 3045 m",
+     44.962564,
+     6.242968,
+     3045
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    2806,
+    2848,
+    2913,
+    2934,
+    2961,
+    3029,
+    3079,
+    3103
+   ]
+  },
+  "MM_NEU_AIGUILLE_DIBONA_BERTHET_BOELL_STOFER": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Einstieg Südwand Dibona",
+     44.961487,
+     6.243831,
+     2783
+    ],
+    [
+     "Stand hinter dem Tunnel",
+     44.961665,
+     6.243771,
+     2821
+    ],
+    [
+     "Grat rechts der Wand",
+     44.961844,
+     6.243712,
+     2887
+    ],
+    [
+     "Rechtes Ende des Boell Bands",
+     44.961967,
+     6.243605,
+     2939
+    ],
+    [
+     "Fuß des leichten Couloirs",
+     44.962171,
+     6.243468,
+     2989
+    ],
+    [
+     "Ausstieg des Couloirs",
+     44.962394,
+     6.243369,
+     3022
+    ],
+    [
+     "Kamin unter dem Gipfelturm",
+     44.962499,
+     6.24325,
+     3065
+    ],
+    [
+     "Grat unter dem Gipfel",
+     44.962631,
+     6.243142,
+     3097
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    2783,
+    2808,
+    2821,
+    2860,
+    2887,
+    2989,
+    3022,
+    3065,
+    3097
+   ]
+  },
+  "MM_NEU_AIGUILLE_DIBONA_VOIE_LIVANOS": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Fuss des Südwestgrats",
+     44.96129,
+     6.242395,
+     2852
+    ],
+    [
+     "Turm im Südwestgrat",
+     44.962017,
+     6.24269,
+     2930
+    ],
+    [
+     "Punkt auf 3002 m",
+     44.962561,
+     6.242841,
+     3002
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    2852,
+    2871,
+    2891,
+    2911,
+    2930,
+    2991,
+    3051
+   ]
+  },
+  "MM_NEU_AIGUILLE_DIBONA_VISITE_OBLIGATOIRE": {
+   "punkte": [
+    [
+     "Refuge du Soreiller",
+     44.960558,
+     6.243786,
+     2719
+    ],
+    [
+     "Einstieg Südwand Dibona",
+     44.961396,
+     6.243074,
+     2798
+    ],
+    [
+     "Mitte Visite Obligatoire",
+     44.962026,
+     6.243069,
+     2991
+    ],
+    [
+     "Punkt auf 3062 m",
+     44.962521,
+     6.243046,
+     3062
+    ],
+    [
+     "Gipfel Aiguille Dibona",
+     44.962864,
+     6.24308,
+     3119
+    ]
+   ],
+   "enden": [
+    2798,
+    2825,
+    2852,
+    2878,
+    2905,
+    2932,
+    2959,
+    2987,
+    3007,
+    3025,
+    3044,
+    3063,
+    3082,
+    3100
+   ]
+  },
+  "MM_NEU_AILEFROIDE_SUEDSEITE": {
+   "punkte": [
+    [
+     "Refuge du Sélé",
+     44.873428,
+     6.39044,
+     2508
+    ],
+    [
+     "Punkt auf 2638 m",
+     44.874496,
+     6.379326,
+     2638
+    ],
+    [
+     "Punkt auf 2833 m",
+     44.875224,
+     6.367899,
+     2833
+    ],
+    [
+     "Mulde unter der Südwand",
+     44.875423,
+     6.360927,
+     2915
+    ],
+    [
+     "Punkt auf 3218 m",
+     44.878001,
+     6.355618,
+     3218
+    ],
+    [
+     "Flacher Punkt am Sporn",
+     44.878717,
+     6.355458,
+     3278
+    ],
+    [
+     "Geröllzone am Sporn",
+     44.879991,
+     6.356033,
+     3390
+    ],
+    [
+     "Fuss des Schneebuckels",
+     44.881447,
+     6.356726,
+     3539
+    ],
+    [
+     "Punkt auf 3684 m",
+     44.882625,
+     6.357052,
+     3684
+    ],
+    [
+     "Punkt auf 3826 m",
+     44.883695,
+     6.356623,
+     3826
+    ],
+    [
+     "Gipfel Ailefroide",
+     44.884697,
+     6.355957,
+     3948
+    ]
+   ],
+   "enden": [
+    2915,
+    3094,
+    3188,
+    3278,
+    3390,
+    3446,
+    3480,
+    3539,
+    3594,
+    3701,
+    3822,
+    3902
+   ]
+  },
+  "MM_NEU_AILEFROIDE_DEVIES_GERVASUTTI": {
+   "punkte": [
+    [
+     "Refuge Temple Écrins",
+     44.904388,
+     6.332519,
+     2411
+    ],
+    [
+     "Punkt auf 2464 m",
+     44.89736,
+     6.336492,
+     2464
+    ],
+    [
+     "Punkt auf 2471 m",
+     44.890734,
+     6.341864,
+     2471
+    ],
+    [
+     "Fuss des Pfeilers",
+     44.887722,
+     6.347828,
+     2823
+    ],
+    [
+     "Pfeilerbrèche",
+     44.886102,
+     6.351701,
+     3326
+    ],
+    [
+     "Gipfel Ailefroide",
+     44.884697,
+     6.355957,
+     3948
+    ]
+   ],
+   "enden": [
+    2823,
+    3326
+   ]
+  },
+  "MM_NEU_AILEFROIDE_ARETE_DE_COSTE_ROUGE": {
+   "punkte": [
+    [
+     "Glacier Noir unter der Ailefroide",
+     44.896179,
+     6.363143,
+     2920
+    ],
+    [
+     "Col de Coste Rouge",
+     44.89453,
+     6.358039,
+     3188
+    ],
+    [
+     "Punkt auf 3319 m",
+     44.892929,
+     6.358074,
+     3319
+    ],
+    [
+     "Coste Rouge Grat",
+     44.891032,
+     6.358566,
+     3497
+    ],
+    [
+     "Punkt auf 3663 m",
+     44.889045,
+     6.358277,
+     3663
+    ],
+    [
+     "Punkt auf 3807 m",
+     44.887612,
+     6.358609,
+     3807
+    ],
+    [
+     "Ailefroide Zentralspitze",
+     44.88799,
+     6.359364,
+     3921
+    ],
+    [
+     "Punkt auf 3894 m",
+     44.887333,
+     6.358622,
+     3894
+    ],
+    [
+     "Punkt auf 3845 m",
+     44.886338,
+     6.358021,
+     3845
+    ],
+    [
+     "Gipfel Ailefroide",
+     44.884697,
+     6.355957,
+     3948
+    ]
+   ],
+   "enden": [
+    3188,
+    3497,
+    3921
+   ]
+  },
+  "MM_NEU_AILEFROIDE_NORDWAND_FOURASTIER": {
+   "punkte": [
+    [
+     "Glacier Noir unter der Ailefroide",
+     44.896179,
+     6.363143,
+     2920
+    ],
+    [
+     "Randkluft Nordwand Fourastier",
+     44.89253,
+     6.364956,
+     3031
+    ],
+    [
+     "Mixedband Fourastier",
+     44.890557,
+     6.3653,
+     3359
+    ],
+    [
+     "Punkt auf 3655 m",
+     44.889002,
+     6.364231,
+     3655
+    ],
+    [
+     "Punkt auf 3802 m",
+     44.888439,
+     6.363244,
+     3802
+    ],
+    [
+     "Pointe Fourastier",
+     44.888082,
+     6.362576,
+     3887
+    ]
+   ],
+   "enden": [
+    3177,
+    3323,
+    3507,
+    3610,
+    3803
+   ]
+  },
+  "MM_NEU_AILEFROIDE_TRAVERSE_DER_GRATE": {
+   "punkte": [
+    [
+     "Refuge du Sélé",
+     44.873428,
+     6.39044,
+     2508
+    ],
+    [
+     "Punkt auf 2638 m",
+     44.874496,
+     6.379326,
+     2638
+    ],
+    [
+     "Punkt auf 2833 m",
+     44.875224,
+     6.367899,
+     2833
+    ],
+    [
+     "Punkt auf 3322 m",
+     44.879963,
+     6.362618,
+     3322
+    ],
+    [
+     "Punkt auf 3516 m",
+     44.884982,
+     6.365554,
+     3516
+    ],
+    [
+     "Ailefroide Ostspitze",
+     44.888071,
+     6.368744,
+     3843
+    ],
+    [
+     "Brèche zwischen Ost und Zentralspitze",
+     44.887874,
+     6.366055,
+     3788
+    ],
+    [
+     "Pointe Fourastier",
+     44.888082,
+     6.362576,
+     3887
+    ],
+    [
+     "Ailefroide Zentralspitze",
+     44.88799,
+     6.359364,
+     3921
+    ],
+    [
+     "Punkt auf 3894 m",
+     44.887333,
+     6.358622,
+     3894
+    ],
+    [
+     "Punkt auf 3845 m",
+     44.886338,
+     6.358021,
+     3845
+    ],
+    [
+     "Gipfel Ailefroide",
+     44.884697,
+     6.355957,
+     3948
+    ]
+   ],
+   "enden": [
+    3843,
+    3788,
+    3921
+   ]
+  },
+  "MM_NEU_AILEFROIDE_NORDOST_HAENGEGLETSCHER": {
+   "punkte": [
+    [
+     "Glacier Noir unter der Ailefroide",
+     44.896179,
+     6.363143,
+     2920
+    ],
+    [
+     "Punkt auf 3111 m",
+     44.892274,
+     6.361675,
+     3111
+    ],
+    [
+     "Unter dem Hängegletscher",
+     44.890995,
+     6.360847,
+     3440
+    ],
+    [
+     "Hängegletscher Ailefroide",
+     44.889544,
+     6.360407,
+     3635
+    ],
+    [
+     "Ailefroide Zentralspitze",
+     44.88799,
+     6.359364,
+     3921
+    ]
+   ],
+   "enden": [
+    3440,
+    3635
+   ]
+  },
+  "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_VERSANT_NORD": {
+   "punkte": [
+    [
+     "Refuge des Écrins",
+     44.947348,
+     6.383173,
+     3172
+    ],
+    [
+     "Punkt auf 3166 m",
+     44.941404,
+     6.37248,
+     3166
+    ],
+    [
+     "Punkt auf 3239 m",
+     44.936312,
+     6.366375,
+     3239
+    ],
+    [
+     "Einstieg in den Lawinenhang",
+     44.932642,
+     6.363375,
+     3261
+    ],
+    [
+     "Punkt auf 3494 m",
+     44.929596,
+     6.360093,
+     3494
+    ],
+    [
+     "Punkt auf 3655 m",
+     44.927171,
+     6.360331,
+     3655
+    ],
+    [
+     "Unter Punkt 3791",
+     44.92489,
+     6.359041,
+     3811
+    ],
+    [
+     "Punkt auf 3925 m",
+     44.923848,
+     6.356808,
+     3925
+    ],
+    [
+     "Brèche Lory",
+     44.923562,
+     6.355339,
+     3975
+    ],
+    [
+     "Punkt auf 3998 m",
+     44.923973,
+     6.354395,
+     3998
+    ],
+    [
+     "Gipfel Dôme de Neige des Écrins",
+     44.924313,
+     6.353543,
+     4011
+    ]
+   ],
+   "enden": [
+    3261,
+    3597,
+    3811,
+    3975
+   ]
+  },
+  "MM_NEU_DOME_DE_NEIGE_DES_ECRINS_SUEDSEITE_BRECHE_LORY": {
+   "punkte": [
+    [
+     "Refuge Temple Écrins",
+     44.904388,
+     6.332519,
+     2411
+    ],
+    [
+     "Punkt auf 2809 m",
+     44.910967,
+     6.340931,
+     2809
+    ],
+    [
+     "Punkt auf 3159 m",
+     44.914531,
+     6.347101,
+     3159
+    ],
+    [
+     "Punkt auf 3433 m",
+     44.918373,
+     6.349711,
+     3433
+    ],
+    [
+     "Punkt auf 3605 m",
+     44.920593,
+     6.35227,
+     3605
+    ],
+    [
+     "Südfuss der Brèche Lory",
+     44.921542,
+     6.35438,
+     3696
+    ],
+    [
+     "Punkt auf 3794 m",
+     44.922638,
+     6.35509,
+     3794
+    ],
+    [
+     "Brèche Lory",
+     44.923562,
+     6.355339,
+     3975
+    ],
+    [
+     "Punkt auf 3998 m",
+     44.923973,
+     6.354395,
+     3998
+    ],
+    [
+     "Gipfel Dôme de Neige des Écrins",
+     44.924313,
+     6.353543,
+     4011
+    ]
+   ],
+   "enden": [
+    3696,
+    3975
+   ]
+  },
+  "MM_NEU_LES_BANS_ARETE_ENE": {
+   "punkte": [
+    [
+     "Refuge de la Pilatte",
+     44.870003,
+     6.331868,
+     2576
+    ],
+    [
+     "Punkt auf 2531 m",
+     44.863565,
+     6.334888,
+     2531
+    ],
+    [
+     "Punkt auf 2776 m",
+     44.858737,
+     6.340173,
+     2776
+    ],
+    [
+     "Punkt auf 3085 m",
+     44.85383,
+     6.342044,
+     3085
+    ],
+    [
+     "Col Est des Bans",
+     44.849188,
+     6.342195,
+     3372
+    ],
+    [
+     "Col Ouest des Bans",
+     44.848954,
+     6.339485,
+     3391
+    ],
+    [
+     "Deutliche Scharte im Grat",
+     44.848817,
+     6.337466,
+     3527
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    2805,
+    3165,
+    3372,
+    3391,
+    3451,
+    3474,
+    3527
+   ]
+  },
+  "MM_NEU_LES_BANS_SUEDWESTWAND_REYNIER": {
+   "punkte": [
+    [
+     "Entre les Aigues Westfuss",
+     44.842947,
+     6.31939,
+     2557
+    ],
+    [
+     "Punkt auf 2937 m",
+     44.845553,
+     6.326861,
+     2937
+    ],
+    [
+     "Mitte Südwestwand",
+     44.8475,
+     6.333098,
+     3300
+    ],
+    [
+     "Punkt auf 3493 m",
+     44.848077,
+     6.334716,
+     3493
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    3300
+   ]
+  },
+  "MM_NEU_LES_BANS_VERSANT_SE_ARETE_SUD": {
+   "punkte": [
+    [
+     "Glacier des Bans Südostfuss",
+     44.844402,
+     6.343111,
+     2864
+    ],
+    [
+     "Punkt auf 3109 m",
+     44.846768,
+     6.340345,
+     3109
+    ],
+    [
+     "Mittelsporn der Bans",
+     44.846901,
+     6.338314,
+     3227
+    ],
+    [
+     "Südgrat der Bans",
+     44.847573,
+     6.336258,
+     3625
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    3227,
+    3625
+   ]
+  },
+  "MM_NEU_LES_BANS_PILIER_NE": {
+   "punkte": [
+    [
+     "Refuge de la Pilatte",
+     44.870003,
+     6.331868,
+     2576
+    ],
+    [
+     "Punkt auf 2531 m",
+     44.863565,
+     6.334888,
+     2531
+    ],
+    [
+     "Punkt auf 2776 m",
+     44.858737,
+     6.340173,
+     2776
+    ],
+    [
+     "Punkt auf 3165 m",
+     44.852572,
+     6.338306,
+     3165
+    ],
+    [
+     "Fuss des Nordostpfeilers",
+     44.8512,
+     6.337357,
+     3272
+    ],
+    [
+     "Turm im Pfeiler",
+     44.850376,
+     6.336762,
+     3427
+    ],
+    [
+     "Punkt auf 3584 m",
+     44.849552,
+     6.336167,
+     3584
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    3272,
+    3379,
+    3408,
+    3448,
+    3532,
+    3595,
+    3652
+   ]
+  },
+  "MM_NEU_LES_BANS_PICARD_VERNET": {
+   "punkte": [
+    [
+     "Refuge des Bans",
+     44.8344,
+     6.3612,
+     2084
+    ],
+    [
+     "Punkt auf 2864 m",
+     44.844402,
+     6.343111,
+     2864
+    ],
+    [
+     "Einstieg Picard Vernet",
+     44.847208,
+     6.339882,
+     3141
+    ],
+    [
+     "Brèche Carrée",
+     44.847809,
+     6.338652,
+     3277
+    ],
+    [
+     "Névé Oval",
+     44.848277,
+     6.337491,
+     3538
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    3141,
+    3165,
+    3182,
+    3277,
+    3381,
+    3444,
+    3562
+   ]
+  },
+  "MM_NEU_LES_BANS_COULOIR_NORD": {
+   "punkte": [
+    [
+     "Refuge de la Pilatte",
+     44.870003,
+     6.331868,
+     2576
+    ],
+    [
+     "Punkt auf 2531 m",
+     44.863565,
+     6.334888,
+     2531
+    ],
+    [
+     "Punkt auf 2776 m",
+     44.858737,
+     6.340173,
+     2776
+    ],
+    [
+     "Punkt auf 3172 m",
+     44.853059,
+     6.336005,
+     3172
+    ],
+    [
+     "Randkluft Nordcouloir",
+     44.85175,
+     6.333914,
+     3327
+    ],
+    [
+     "Mitte Nordcouloir",
+     44.850844,
+     6.333703,
+     3486
+    ],
+    [
+     "Punkt auf 3603 m",
+     44.850137,
+     6.334242,
+     3603
+    ],
+    [
+     "Nordgipfel Les Bans",
+     44.849472,
+     6.335437,
+     3666
+    ]
+   ],
+   "enden": [
+    3327,
+    3486,
+    3605
+   ]
+  },
+  "MM_NEU_LES_BANS_VOIE_DIRECTE_1963": {
+   "punkte": [
+    [
+     "Glacier des Bans Südostfuss",
+     44.844402,
+     6.343111,
+     2864
+    ],
+    [
+     "Einstieg Direkte",
+     44.84737,
+     6.339115,
+     3184
+    ],
+    [
+     "Mitte Direkte",
+     44.847971,
+     6.337885,
+     3503
+    ],
+    [
+     "Punkt auf 3609 m",
+     44.848577,
+     6.336845,
+     3609
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    3184,
+    3211,
+    3272,
+    3350,
+    3403,
+    3458,
+    3509,
+    3528,
+    3553,
+    3580,
+    3602
+   ]
+  },
+  "MM_NEU_LES_BANS_OUVREZ_LES_BANS": {
+   "punkte": [
+    [
+     "Entre les Aigues Westfuss",
+     44.842947,
+     6.31939,
+     2557
+    ],
+    [
+     "Punkt auf 2937 m",
+     44.845553,
+     6.326861,
+     2937
+    ],
+    [
+     "Einstieg Ouvrez",
+     44.846597,
+     6.333013,
+     3311
+    ],
+    [
+     "Schulter Südwest",
+     44.847265,
+     6.334627,
+     3469
+    ],
+    [
+     "Punkt auf 3574 m",
+     44.848185,
+     6.335471,
+     3574
+    ],
+    [
+     "Gipfel Les Bans",
+     44.848499,
+     6.336178,
+     3667
+    ]
+   ],
+   "enden": [
+    3311,
+    3469
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_COULOIR_COOLIDGE": {
+   "punkte": [
+    [
+     "Refuge du Pelvoux",
+     44.882666,
+     6.405545,
+     2701
+    ],
+    [
+     "Punkt auf 2829 m",
+     44.884952,
+     6.403543,
+     2829
+    ],
+    [
+     "Punkt auf 3141 m",
+     44.886621,
+     6.39777,
+     3141
+    ],
+    [
+     "Sattel unter der Bosse de Sialouze",
+     44.888339,
+     6.394147,
+     3237
+    ],
+    [
+     "Fuss des Couloir Coolidge",
+     44.890268,
+     6.395832,
+     3341
+    ],
+    [
+     "Punkt auf 3500 m",
+     44.892625,
+     6.396549,
+     3500
+    ],
+    [
+     "Punkt auf 3724 m",
+     44.894432,
+     6.396847,
+     3724
+    ],
+    [
+     "Plateau des Pelvoux",
+     44.8958,
+     6.397609,
+     3842
+    ],
+    [
+     "Punkt auf 3878 m",
+     44.89678,
+     6.397185,
+     3878
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    2915,
+    3130,
+    3237,
+    3341,
+    3842
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_GLACIER_DES_VIOLETTES": {
+   "punkte": [
+    [
+     "Weiler Ailefroide",
+     44.8842,
+     6.4447,
+     1507
+    ],
+    [
+     "Névé Pélissier",
+     44.900656,
+     6.421202,
+     2763
+    ],
+    [
+     "Punkt auf 2980 m",
+     44.902329,
+     6.415554,
+     2980
+    ],
+    [
+     "Punkt auf 3100 m",
+     44.903049,
+     6.411595,
+     3100
+    ],
+    [
+     "Punkt auf 3277 m",
+     44.901724,
+     6.408741,
+     3277
+    ],
+    [
+     "Glacier des Violettes",
+     44.900515,
+     6.407022,
+     3483
+    ],
+    [
+     "Punkt auf 3633 m",
+     44.897637,
+     6.407152,
+     3633
+    ],
+    [
+     "Punkt auf 3764 m",
+     44.896179,
+     6.402405,
+     3764
+    ],
+    [
+     "Punkt auf 3867 m",
+     44.896812,
+     6.398576,
+     3867
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    2470,
+    2927,
+    2979,
+    3123,
+    3303,
+    3339,
+    3483,
+    3734,
+    3901
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_ROCHERS_ROUGES": {
+   "punkte": [
+    [
+     "Refuge du Pelvoux",
+     44.882666,
+     6.405545,
+     2701
+    ],
+    [
+     "Punkt auf 2829 m",
+     44.884952,
+     6.403543,
+     2829
+    ],
+    [
+     "Punkt auf 3108 m",
+     44.887088,
+     6.398509,
+     3108
+    ],
+    [
+     "Einstieg Rochers Rouges",
+     44.889241,
+     6.398158,
+     3294
+    ],
+    [
+     "Rochers Rouges",
+     44.891335,
+     6.399203,
+     3511
+    ],
+    [
+     "Punkt auf 3715 m",
+     44.893415,
+     6.399616,
+     3715
+    ],
+    [
+     "Punkt auf 3826 m",
+     44.894682,
+     6.399939,
+     3826
+    ],
+    [
+     "Plateau des Pelvoux",
+     44.89566,
+     6.399388,
+     3826
+    ],
+    [
+     "Punkt auf 3876 m",
+     44.896783,
+     6.397311,
+     3876
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    3294,
+    3435,
+    3478,
+    3651,
+    3826
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_ARETE_NORD": {
+   "punkte": [
+    [
+     "Glacier Noir unter dem Pelvoux",
+     44.904674,
+     6.388088,
+     2736
+    ],
+    [
+     "Fuss des Nordgrats",
+     44.902739,
+     6.390076,
+     2893
+    ],
+    [
+     "Punkt auf 3091 m",
+     44.901039,
+     6.390533,
+     3091
+    ],
+    [
+     "Mitte Nordgrat",
+     44.899354,
+     6.391622,
+     3331
+    ],
+    [
+     "Punkt auf 3571 m",
+     44.897944,
+     6.392953,
+     3571
+    ],
+    [
+     "Punkt auf 3895 m",
+     44.897436,
+     6.394369,
+     3895
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    2893,
+    2957,
+    3196,
+    3251,
+    3315,
+    3454,
+    3576,
+    3662,
+    3760,
+    3821
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_ARETE_DE_LA_MOMIE": {
+   "punkte": [
+    [
+     "Glacier Noir unter dem Pelvoux",
+     44.905376,
+     6.391223,
+     2807
+    ],
+    [
+     "Fuss der Momie",
+     44.906623,
+     6.394587,
+     2856
+    ],
+    [
+     "Punkt auf 3080 m",
+     44.90595,
+     6.396644,
+     3080
+    ],
+    [
+     "Punkt auf 3272 m",
+     44.904641,
+     6.398476,
+     3272
+    ],
+    [
+     "Punkt auf 3461 m",
+     44.903603,
+     6.400297,
+     3461
+    ],
+    [
+     "Schulter der Momie",
+     44.902013,
+     6.401635,
+     3706
+    ],
+    [
+     "Punkt auf 3838 m",
+     44.900208,
+     6.401463,
+     3838
+    ],
+    [
+     "Pyramide Durand",
+     44.898707,
+     6.400758,
+     3929
+    ],
+    [
+     "Punkt auf 3853 m",
+     44.897351,
+     6.398552,
+     3853
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    2856,
+    3002,
+    3220,
+    3402,
+    3548,
+    3657,
+    3706,
+    3929
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_ARETE_DES_VIOLETTES": {
+   "punkte": [
+    [
+     "Glacier Noir unter dem Pelvoux",
+     44.909755,
+     6.405593,
+     2718
+    ],
+    [
+     "Fuss des Violettes Grats",
+     44.907613,
+     6.40645,
+     2962
+    ],
+    [
+     "Violettes Gratturm",
+     44.905244,
+     6.405163,
+     3203
+    ],
+    [
+     "Punkt auf 3711 m",
+     44.902848,
+     6.402737,
+     3711
+    ],
+    [
+     "Punkt auf 3840 m",
+     44.900211,
+     6.40159,
+     3840
+    ],
+    [
+     "Punkt auf 3929 m",
+     44.898707,
+     6.400758,
+     3929
+    ],
+    [
+     "Punkt auf 3853 m",
+     44.897351,
+     6.398552,
+     3853
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    2962,
+    3203
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_COULOIR_PELAS_VERNEY": {
+   "punkte": [
+    [
+     "Glacier Noir unter der Pélas Verney Rinne",
+     44.914567,
+     6.419312,
+     1894
+    ],
+    [
+     "Fuss des Pélas Verney",
+     44.911797,
+     6.416269,
+     2333
+    ],
+    [
+     "Mitte Pélas Verney",
+     44.910112,
+     6.413431,
+     2600
+    ],
+    [
+     "Brèche Victor Chaud",
+     44.907781,
+     6.409862,
+     3001
+    ]
+   ],
+   "enden": [
+    2333,
+    2600,
+    2962
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_NORDWAND_GINEL_PINARD": {
+   "punkte": [
+    [
+     "Glacier Noir unter dem Pelvoux",
+     44.904703,
+     6.389354,
+     2784
+    ],
+    [
+     "Randkluft Pelvoux Nordwand",
+     44.901407,
+     6.394823,
+     3098
+    ],
+    [
+     "Mitte Nordwand",
+     44.899713,
+     6.395532,
+     3405
+    ],
+    [
+     "Punkt auf 3807 m",
+     44.898196,
+     6.396108,
+     3807
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    3098,
+    3190,
+    3313,
+    3465,
+    3644
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_PENTE_CENTRALE": {
+   "punkte": [
+    [
+     "Glacier Noir unter dem Pelvoux",
+     44.904689,
+     6.388721,
+     2759
+    ],
+    [
+     "Fuss der Pente Centrale",
+     44.900737,
+     6.39308,
+     3144
+    ],
+    [
+     "Mitte Pente Centrale",
+     44.899226,
+     6.393908,
+     3435
+    ],
+    [
+     "Punkt auf 3818 m",
+     44.89799,
+     6.394977,
+     3818
+    ],
+    [
+     "Gipfel Mont Pelvoux",
+     44.897283,
+     6.395959,
+     3939
+    ]
+   ],
+   "enden": [
+    3144,
+    3435
+   ]
+  },
+  "MM_NEU_MONT_PELVOUX_COULOIR_VICTOR_CHAUD": {
+   "punkte": [
+    [
+     "Glacier Noir unter dem Pelvoux",
+     44.904631,
+     6.417857,
+     2794
+    ],
+    [
+     "Fuss des Couloir Chaud",
+     44.902097,
+     6.413284,
+     3072
+    ],
+    [
+     "Enge im Couloir Chaud",
+     44.900006,
+     6.412365,
+     3275
+    ],
+    [
+     "Trois Dents du Pelvoux",
+     44.897561,
+     6.410537,
+     3674
+    ]
+   ],
+   "enden": [
+    3072,
+    3275
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_NORMAL_NORTH_SLOPE_WEST_RIDGE": {
+   "punkte": [
+    [
+     "Refuge des Écrins",
+     44.947348,
+     6.383173,
+     3172
+    ],
+    [
+     "Punkt auf 3166 m",
+     44.941404,
+     6.37248,
+     3166
+    ],
+    [
+     "Punkt auf 3239 m",
+     44.936312,
+     6.366375,
+     3239
+    ],
+    [
+     "Punkt auf 3261 m",
+     44.932642,
+     6.363375,
+     3261
+    ],
+    [
+     "Glacier Blanc",
+     44.929776,
+     6.360085,
+     3486
+    ],
+    [
+     "Punkt auf 3655 m",
+     44.927171,
+     6.360331,
+     3655
+    ],
+    [
+     "Unter der Randkluft",
+     44.92489,
+     6.359041,
+     3811
+    ],
+    [
+     "Punkt auf 3925 m",
+     44.923848,
+     6.356808,
+     3925
+    ],
+    [
+     "Brèche Lory",
+     44.923562,
+     6.355339,
+     3975
+    ],
+    [
+     "Pic Lory",
+     44.922266,
+     6.357667,
+     4083
+    ],
+    [
+     "Punkt auf 4084 m",
+     44.922178,
+     6.358532,
+     4084
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3486,
+    3811,
+    3945,
+    3975,
+    3984,
+    4083
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_WHYMPER_COULOIR_EAST_RIDGE_1864": {
+   "punkte": [
+    [
+     "Refuge des Écrins",
+     44.947348,
+     6.383173,
+     3172
+    ],
+    [
+     "Punkt auf 3166 m",
+     44.941404,
+     6.37248,
+     3166
+    ],
+    [
+     "Punkt auf 3239 m",
+     44.936312,
+     6.366375,
+     3239
+    ],
+    [
+     "Punkt auf 3261 m",
+     44.932642,
+     6.363375,
+     3261
+    ],
+    [
+     "Punkt auf 3486 m",
+     44.929776,
+     6.360085,
+     3486
+    ],
+    [
+     "Punkt auf 3648 m",
+     44.927182,
+     6.360837,
+     3648
+    ],
+    [
+     "Unter der Nordwand",
+     44.92476,
+     6.361201,
+     3812
+    ],
+    [
+     "Fuß des Couloirs",
+     44.924039,
+     6.361171,
+     3863
+    ],
+    [
+     "Sattel im Ostgrat",
+     44.923052,
+     6.36128,
+     4001
+    ],
+    [
+     "Punkt auf 4050 m",
+     44.922537,
+     6.360416,
+     4050
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3589,
+    3812,
+    3863,
+    4001
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_COOLIDGE_DIRECT_1870": {
+   "punkte": [
+    [
+     "Refuge des Écrins",
+     44.947348,
+     6.383173,
+     3172
+    ],
+    [
+     "Punkt auf 3166 m",
+     44.941404,
+     6.37248,
+     3166
+    ],
+    [
+     "Punkt auf 3239 m",
+     44.936312,
+     6.366375,
+     3239
+    ],
+    [
+     "Punkt auf 3261 m",
+     44.932642,
+     6.363375,
+     3261
+    ],
+    [
+     "Punkt auf 3486 m",
+     44.929776,
+     6.360085,
+     3486
+    ],
+    [
+     "Unter dem Gipfel auf dem Gletscher",
+     44.927168,
+     6.360204,
+     3657
+    ],
+    [
+     "Punkt auf 3804 m",
+     44.924899,
+     6.359421,
+     3804
+    ],
+    [
+     "Randkluft",
+     44.923459,
+     6.359424,
+     3934
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3657,
+    3910,
+    3934,
+    4090
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_PETITE_TRAVERSEE_E_W": {
+   "punkte": [
+    [
+     "Refuge des Écrins",
+     44.947348,
+     6.383173,
+     3172
+    ],
+    [
+     "Punkt auf 3166 m",
+     44.941404,
+     6.37248,
+     3166
+    ],
+    [
+     "Punkt auf 3239 m",
+     44.936312,
+     6.366375,
+     3239
+    ],
+    [
+     "Punkt auf 3261 m",
+     44.932642,
+     6.363375,
+     3261
+    ],
+    [
+     "Punkt auf 3486 m",
+     44.929776,
+     6.360085,
+     3486
+    ],
+    [
+     "Punkt auf 3642 m",
+     44.927191,
+     6.361217,
+     3642
+    ],
+    [
+     "Abzweig vom Normalweg",
+     44.925515,
+     6.362687,
+     3766
+    ],
+    [
+     "Schneeschulter über der Brèche des Écrins",
+     44.925179,
+     6.363717,
+     3806
+    ],
+    [
+     "Mittleres Bollwerk",
+     44.924259,
+     6.362872,
+     3881
+    ],
+    [
+     "Punkt auf 3979 m",
+     44.92333,
+     6.361647,
+     3979
+    ],
+    [
+     "Punkt auf 4046 m",
+     44.922585,
+     6.360541,
+     4046
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3577,
+    3766,
+    3806,
+    3881,
+    3911,
+    3955
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_BARRE_NOIRE_COULOIR_EAST_RIDGE": {
+   "punkte": [
+    [
+     "Refuge des Écrins",
+     44.947348,
+     6.383173,
+     3172
+    ],
+    [
+     "Punkt auf 3166 m",
+     44.941404,
+     6.37248,
+     3166
+    ],
+    [
+     "Randklüfte unter dem Couloir",
+     44.93215,
+     6.369354,
+     3241
+    ],
+    [
+     "Punkt auf 3549 m",
+     44.930056,
+     6.368309,
+     3549
+    ],
+    [
+     "Plateau unter der Barre Noire",
+     44.92825,
+     6.368075,
+     3678
+    ],
+    [
+     "Punkt auf 3683 m",
+     44.926772,
+     6.366431,
+     3683
+    ],
+    [
+     "Punkt auf 3756 m",
+     44.925654,
+     6.364835,
+     3756
+    ],
+    [
+     "Punkt auf 3815 m",
+     44.925086,
+     6.363594,
+     3815
+    ],
+    [
+     "Punkt auf 3898 m",
+     44.924076,
+     6.362753,
+     3898
+    ],
+    [
+     "Nordostgrat",
+     44.923471,
+     6.361894,
+     3960
+    ],
+    [
+     "Punkt auf 4046 m",
+     44.922585,
+     6.360541,
+     4046
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3241,
+    3303,
+    3678,
+    3863,
+    3871,
+    3960,
+    4082
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_SOUTH_RIDGE_DUHAMEL_GASPARD_1880": {
+   "punkte": [
+    [
+     "Refuge Temple Écrins",
+     44.904388,
+     6.332519,
+     2411
+    ],
+    [
+     "Punkt auf 2809 m",
+     44.910967,
+     6.340931,
+     2809
+    ],
+    [
+     "Punkt auf 3185 m",
+     44.913841,
+     6.348399,
+     3185
+    ],
+    [
+     "Punkt auf 3375 m",
+     44.915922,
+     6.352738,
+     3375
+    ],
+    [
+     "Col des Avalanches",
+     44.917371,
+     6.356979,
+     3378
+    ],
+    [
+     "Punkt auf 3542 m",
+     44.918633,
+     6.357048,
+     3542
+    ],
+    [
+     "Punkt auf 3790 m",
+     44.91979,
+     6.356488,
+     3790
+    ],
+    [
+     "Südwestflanke",
+     44.920788,
+     6.356822,
+     3921
+    ],
+    [
+     "Scharte rechts vom Pic Lory",
+     44.922039,
+     6.358348,
+     4058
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    2935,
+    3378,
+    3440,
+    3786,
+    3861,
+    3921,
+    4058
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_ARETE_ROUGE_1926": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Einstieg Arête Rouge",
+     44.918423,
+     6.367447,
+     2730
+    ],
+    [
+     "Weiße Verschneidung",
+     44.919218,
+     6.366777,
+     2846
+    ],
+    [
+     "Langer steiler Abschnitt",
+     44.92001,
+     6.36598,
+     3059
+    ],
+    [
+     "Schuttzone",
+     44.921138,
+     6.364155,
+     3299
+    ],
+    [
+     "Punkt auf 3709 m",
+     44.921987,
+     6.361962,
+     3709
+    ],
+    [
+     "Punkt auf 3969 m",
+     44.922318,
+     6.36068,
+     3969
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    2730,
+    2753,
+    2846,
+    2860,
+    3059,
+    3299,
+    3357,
+    3481,
+    3595,
+    3754,
+    3811,
+    3868,
+    3919,
+    3953,
+    3973,
+    3982
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_DIAGONALE_FRENDO_HERAUD_1941": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Einstieg Diagonale mit direktem Ausstieg (Frendo und Héraud)",
+     44.917486,
+     6.365842,
+     2743
+    ],
+    [
+     "Wandmitte Diagonale mit direktem Ausstieg (Frendo und Héraud)",
+     44.920026,
+     6.362812,
+     3229
+    ],
+    [
+     "Punkt auf 3793 m",
+     44.921607,
+     6.361092,
+     3793
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    2743,
+    3229
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_SOUTH_PILLAR_FRANCO_1944": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Einstieg Südpfeiler",
+     44.915971,
+     6.362618,
+     2974
+    ],
+    [
+     "Fuß der Tête Rouge",
+     44.917734,
+     6.361016,
+     3185
+    ],
+    [
+     "Scharte zwischen Tête Rouge und Tour Grise",
+     44.918355,
+     6.360608,
+     3286
+    ],
+    [
+     "Ende der Bastion",
+     44.920052,
+     6.360023,
+     3557
+    ],
+    [
+     "Punkt auf 4009 m",
+     44.921215,
+     6.359717,
+     4009
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    2974,
+    2993,
+    3142,
+    3185,
+    3286,
+    3313,
+    3367,
+    3376,
+    3431,
+    3485,
+    3512,
+    3539,
+    3557
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_GAMMA_1992": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Einstieg Voie Gamma",
+     44.916639,
+     6.364234,
+     2820
+    ],
+    [
+     "Wandmitte Voie Gamma",
+     44.919014,
+     6.361845,
+     3153
+    ],
+    [
+     "Punkt auf 3824 m",
+     44.921053,
+     6.360484,
+     3824
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    2820,
+    2837,
+    2884,
+    2906,
+    3153
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_GABARROU_MARSIGNY_1980": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Punkt auf 3013 m",
+     44.914718,
+     6.362928,
+     3013
+    ],
+    [
+     "Fuß der Nebenrinne",
+     44.916084,
+     6.359698,
+     3238
+    ],
+    [
+     "Fuß der Eisrinne",
+     44.917307,
+     6.358122,
+     3303
+    ],
+    [
+     "Ausstieg der Eisrinne",
+     44.918382,
+     6.357883,
+     3453
+    ],
+    [
+     "Punkt auf 3852 m",
+     44.920371,
+     6.358235,
+     3852
+    ],
+    [
+     "Rinne neben dem Pic Lory",
+     44.92173,
+     6.358616,
+     4019
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3238,
+    3303,
+    3353,
+    3403,
+    3453,
+    3628,
+    3823,
+    4019
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_COUP_DE_BARRE_2012": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Wandfuß Coup de Barre",
+     44.915591,
+     6.361748,
+     3083
+    ],
+    [
+     "Wandmitte Coup de Barre",
+     44.918065,
+     6.359734,
+     3374
+    ],
+    [
+     "Punkt auf 3853 m",
+     44.92058,
+     6.359492,
+     3853
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3083,
+    3763
+   ]
+  },
+  "ROUTE_BARRE_DES_ECRINS_REYNIER_1893_ATTEMPT_LINE": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Wandfuß der Route Reynier",
+     44.919531,
+     6.368663,
+     2725
+    ],
+    [
+     "Schräge Terrasse",
+     44.921904,
+     6.366147,
+     3327
+    ],
+    [
+     "Schneeschulter",
+     44.922435,
+     6.365743,
+     3369
+    ],
+    [
+     "Turm mit hellem Band",
+     44.92374,
+     6.363782,
+     3602
+    ],
+    [
+     "Ostgrat",
+     44.924307,
+     6.362996,
+     3877
+    ]
+   ],
+   "enden": [
+    2725,
+    3031,
+    3327,
+    3352,
+    3369,
+    3439,
+    3470,
+    3501,
+    3563,
+    3602
+   ]
+  },
+  "MM_NEU_BARRE_DES_ECRINS_OR_EN_BARRE": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Punkt auf 3142 m",
+     44.914869,
+     6.361654,
+     3142
+    ],
+    [
+     "Einstieg L'Or en Barre",
+     44.916967,
+     6.358961,
+     3230
+    ],
+    [
+     "Wandmitte L'Or en Barre",
+     44.918849,
+     6.358621,
+     3534
+    ],
+    [
+     "Punkt auf 3942 m",
+     44.921018,
+     6.358965,
+     3942
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3230,
+    3534
+   ]
+  },
+  "MM_NEU_BARRE_DES_ECRINS_LA_BARRETASSE": {
+   "punkte": [
+    [
+     "Balmes de François Blanc",
+     44.915845,
+     6.380614,
+     2423
+    ],
+    [
+     "Punkt auf 2486 m",
+     44.915715,
+     6.374918,
+     2486
+    ],
+    [
+     "Einstieg La Barretasse",
+     44.915214,
+     6.361005,
+     3182
+    ],
+    [
+     "Punkt auf 3412 m",
+     44.917875,
+     6.3593,
+     3412
+    ],
+    [
+     "Wandmitte La Barretasse",
+     44.919311,
+     6.359107,
+     3627
+    ],
+    [
+     "Ausstiegsrampe",
+     44.920845,
+     6.35929,
+     3946
+    ],
+    [
+     "Gipfel Barre des Écrins",
+     44.922156,
+     6.359547,
+     4098
+    ]
+   ],
+   "enden": [
+    3182,
+    3627,
+    3946
+   ]
+  },
+  "ROUTE_LA_MEIJE_PROMONTOIRE_NORMAL_ROUTE_TO_GRAND_PIC": {
+   "punkte": [
+    [
+     "Refuge du Promontoire",
+     44.998485,
+     6.303388,
+     3091
+    ],
+    [
+     "Brèche du Crapaud",
+     44.999482,
+     6.303658,
+     3195
+    ],
+    [
+     "Punkt auf 3258 m",
+     45.000293,
+     6.303684,
+     3258
+    ],
+    [
+     "Punkt auf 3381 m",
+     45.001463,
+     6.303692,
+     3381
+    ],
+    [
+     "Pyramide Duhamel",
+     45.002365,
+     6.303777,
+     3435
+    ],
+    [
+     "Punkt auf 3529 m",
+     45.002924,
+     6.304575,
+     3529
+    ],
+    [
+     "Glacier Carré",
+     45.003252,
+     6.305131,
+     3649
+    ],
+    [
+     "Punkt auf 3712 m",
+     45.00394,
+     6.305669,
+     3712
+    ],
+    [
+     "Brèche du Glacier Carré",
+     45.004544,
+     6.306466,
+     3802
+    ],
+    [
+     "Punkt auf 3852 m",
+     45.004702,
+     6.30741,
+     3852
+    ],
+    [
+     "Punkt auf 3915 m",
+     45.004893,
+     6.307909,
+     3915
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3195,
+    3296,
+    3373,
+    3435,
+    3491,
+    3525,
+    3581,
+    3649,
+    3802,
+    3918,
+    3957
+   ]
+  },
+  "ROUTE_LA_MEIJE_MEIJE_TRAVERSE_EAST_TO_WEST": {
+   "punkte": [
+    [
+     "Refuge de l'Aigle",
+     45.011246,
+     6.324616,
+     3439
+    ],
+    [
+     "Punkt auf 3554 m",
+     45.008177,
+     6.321206,
+     3554
+    ],
+    [
+     "Punkt auf 3678 m",
+     45.006484,
+     6.318113,
+     3678
+    ],
+    [
+     "Randkluft unter dem Doigt de Dieu",
+     45.004707,
+     6.315277,
+     3833
+    ],
+    [
+     "Punkt auf 3921 m",
+     45.004063,
+     6.314673,
+     3921
+    ],
+    [
+     "Doigt de Dieu",
+     45.003901,
+     6.314325,
+     3966
+    ],
+    [
+     "Punkt auf 3913 m",
+     45.004033,
+     6.313405,
+     3913
+    ],
+    [
+     "Punkt auf 3929 m",
+     45.004512,
+     6.311606,
+     3929
+    ],
+    [
+     "Punkt auf 3898 m",
+     45.004731,
+     6.310581,
+     3898
+    ],
+    [
+     "Brèche Zsigmondy",
+     45.005083,
+     6.309448,
+     3870
+    ],
+    [
+     "Punkt auf 3910 m",
+     45.005027,
+     6.308981,
+     3910
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3833,
+    3921,
+    3966,
+    3913,
+    3898,
+    3870,
+    3910
+   ]
+  },
+  "ROUTE_LA_MEIJE_WEST_RIDGE_AR_TE_DE_LA_BR_CHE": {
+   "punkte": [
+    [
+     "Refuge du Promontoire",
+     44.998485,
+     6.303388,
+     3091
+    ],
+    [
+     "Punkt auf 3085 m",
+     45.00005,
+     6.301031,
+     3085
+    ],
+    [
+     "Punkt auf 3189 m",
+     45.002283,
+     6.300291,
+     3189
+    ],
+    [
+     "Brèche de la Meije",
+     45.003928,
+     6.29944,
+     3345
+    ],
+    [
+     "Punkt auf 3432 m",
+     45.004321,
+     6.30083,
+     3432
+    ],
+    [
+     "Petit Doigt de l'Épaule",
+     45.004197,
+     6.302041,
+     3504
+    ],
+    [
+     "Fuss des Grand Doigt",
+     45.003662,
+     6.303399,
+     3608
+    ],
+    [
+     "Punkt auf 3731 m",
+     45.004099,
+     6.304774,
+     3731
+    ],
+    [
+     "Punkt auf 3820 m",
+     45.004537,
+     6.306149,
+     3820
+    ],
+    [
+     "Punkt auf 3859 m",
+     45.004791,
+     6.307406,
+     3859
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3345,
+    3422,
+    3504,
+    3608,
+    3739
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_COULOIR_GRAVELOTTE": {
+   "punkte": [
+    [
+     "Randkluft unter dem Couloir Gravelotte",
+     45.007072,
+     6.312502,
+     3482
+    ],
+    [
+     "Punkt auf 3594 m",
+     45.006509,
+     6.311513,
+     3594
+    ],
+    [
+     "Punkt auf 3761 m",
+     45.005852,
+     6.310402,
+     3761
+    ],
+    [
+     "Ende des Eises",
+     45.005379,
+     6.309409,
+     3841
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3841
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_DIRECT_WINTER_LINE": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Direkte Winterlinie",
+     45.007219,
+     6.305389,
+     3234
+    ],
+    [
+     "Wandmitte Nordwand, Direkte Winterlinie",
+     45.005847,
+     6.306341,
+     3595
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3595
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_BIJUDUVAL": {
+   "punkte": [
+    [
+     "Refuge de l'Aigle",
+     45.011246,
+     6.324616,
+     3439
+    ],
+    [
+     "Punkt auf 3446 m",
+     45.009121,
+     6.323065,
+     3446
+    ],
+    [
+     "Randkluft unter der Nordwand",
+     45.006813,
+     6.320635,
+     3621
+    ],
+    [
+     "Punkt auf 3679 m",
+     45.005168,
+     6.31957,
+     3679
+    ],
+    [
+     "Gipfel Meije Orientale",
+     45.003758,
+     6.318938,
+     3880
+    ]
+   ],
+   "enden": [
+    3621
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_FACE_N_DES_ARETES": {
+   "punkte": [
+    [
+     "Einstieg Nordwand der Grate (Face N des Arêtes)",
+     45.007183,
+     6.313385,
+     3526
+    ],
+    [
+     "Wandmitte Nordwand der Grate (Face N des Arêtes)",
+     45.005912,
+     6.312937,
+     3695
+    ],
+    [
+     "Ausstieg Nordwand der Grate (Face N des Arêtes)",
+     45.004327,
+     6.312503,
+     3925
+    ]
+   ],
+   "enden": [
+    3695
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_EPERON_NNE_DU_GRAND_PIC": {
+   "punkte": [
+    [
+     "Einstieg Nordnordostsporn des Grand Pic",
+     45.007444,
+     6.309185,
+     3310
+    ],
+    [
+     "Punkt auf 3370 m",
+     45.006991,
+     6.309079,
+     3370
+    ],
+    [
+     "Wandmitte Nordnordostsporn des Grand Pic",
+     45.006269,
+     6.308986,
+     3541
+    ],
+    [
+     "Punkt auf 3859 m",
+     45.005452,
+     6.308707,
+     3859
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3541
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_SALSA_POUR_TROIS_ETOILES": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Salsa pour Trois Étoiles",
+     45.007423,
+     6.308298,
+     3283
+    ],
+    [
+     "Punkt auf 3360 m",
+     45.006973,
+     6.308319,
+     3360
+    ],
+    [
+     "Wandmitte Nordwand, Salsa pour Trois Étoiles",
+     45.006254,
+     6.308353,
+     3560
+    ],
+    [
+     "Punkt auf 3792 m",
+     45.005443,
+     6.308327,
+     3792
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3560
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_ETE_BLIZZARD": {
+   "punkte": [
+    [
+     "Randkluft am Fuss der Nordwand",
+     45.007359,
+     6.307476,
+     3273
+    ],
+    [
+     "Abzweig vom Z",
+     45.006329,
+     6.307715,
+     3521
+    ],
+    [
+     "Beginn des Nordsporns",
+     45.005524,
+     6.307943,
+     3733
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3521,
+    3733
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_AUDOUBERT": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Voie Audoubert",
+     45.006966,
+     6.304195,
+     3196
+    ],
+    [
+     "Punkt auf 3309 m",
+     45.006437,
+     6.304664,
+     3309
+    ],
+    [
+     "Wandmitte Nordwand, Voie Audoubert",
+     45.005553,
+     6.30534,
+     3571
+    ],
+    [
+     "Punkt auf 3780 m",
+     45.005049,
+     6.306886,
+     3780
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3571
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_DIRECTISSIME_DES_POTES": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Directissime des Potes",
+     45.007115,
+     6.304759,
+     3207
+    ],
+    [
+     "Mittelteil am Z",
+     45.005835,
+     6.305834,
+     3594
+    ],
+    [
+     "Schlüsselstelle",
+     45.005232,
+     6.307005,
+     3763
+    ],
+    [
+     "Cheval Rouge",
+     45.004836,
+     6.307404,
+     3862
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3307,
+    3483,
+    3594,
+    3678,
+    3724,
+    3757,
+    3796,
+    3829,
+    3862
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_PINUCHE": {
+   "punkte": [
+    [
+     "Einstieg Nordwestwand, Voie Pinuche",
+     45.006497,
+     6.303392,
+     3207
+    ],
+    [
+     "Punkt auf 3364 m",
+     45.00588,
+     6.303929,
+     3364
+    ],
+    [
+     "Wandmitte Nordwestwand, Voie Pinuche",
+     45.005175,
+     6.304596,
+     3595
+    ],
+    [
+     "Punkt auf 3782 m",
+     45.004672,
+     6.306143,
+     3782
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3595
+   ]
+  },
+  "ROUTE_LA_MEIJE_NORTH_FACE_PILIER_NW_DU_GRAND_DOIGT": {
+   "punkte": [
+    [
+     "Einstieg Nordwestpfeiler des Grand Doigt",
+     45.005764,
+     6.302856,
+     3251
+    ],
+    [
+     "Wandmitte Nordwestpfeiler des Grand Doigt",
+     45.004796,
+     6.303789,
+     3523
+    ],
+    [
+     "Ausstieg Nordwestpfeiler des Grand Doigt",
+     45.003816,
+     6.304216,
+     3655
+    ]
+   ],
+   "enden": [
+    3523
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_TO_BR_CHE_DIBONA_ROUTE": {
+   "punkte": [
+    [
+     "Einstieg Südwand, Voie Mayer-Dibona",
+     45.001605,
+     6.309712,
+     3204
+    ],
+    [
+     "Punkt auf 3370 m",
+     45.002411,
+     6.309548,
+     3370
+    ],
+    [
+     "Wandmitte Südwand, Voie Mayer-Dibona",
+     45.003218,
+     6.309383,
+     3512
+    ],
+    [
+     "Punkt auf 3788 m",
+     45.004748,
+     6.309375,
+     3788
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3512
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_DIRECT_ALLAIN_LEININGER": {
+   "punkte": [
+    [
+     "Refuge du Promontoire",
+     44.998485,
+     6.303388,
+     3091
+    ],
+    [
+     "Punkt auf 3023 m",
+     44.99942,
+     6.304866,
+     3023
+    ],
+    [
+     "Einstieg am Sockel",
+     45.001452,
+     6.307055,
+     3219
+    ],
+    [
+     "Punkt auf 3326 m",
+     45.002172,
+     6.307021,
+     3326
+    ],
+    [
+     "Cheminée verte",
+     45.002903,
+     6.307494,
+     3482
+    ],
+    [
+     "Biwakbänder am Glacier Carré",
+     45.003434,
+     6.307089,
+     3674
+    ],
+    [
+     "Punkt auf 3836 m",
+     45.004165,
+     6.307562,
+     3836
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3219,
+    3288,
+    3371,
+    3482,
+    3538,
+    3674,
+    3766
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_CENTRAL_PIC": {
+   "punkte": [
+    [
+     "Einstieg Südwand des Doigt de Dieu",
+     45.001635,
+     6.312883,
+     3241
+    ],
+    [
+     "Schneeband",
+     45.002639,
+     6.31347,
+     3513
+    ],
+    [
+     "Fuss des Pfeilers zur Scharte",
+     45.00337,
+     6.313944,
+     3683
+    ],
+    [
+     "Gipfel Doigt de Dieu",
+     45.003901,
+     6.314325,
+     3966
+    ]
+   ],
+   "enden": [
+    3328,
+    3445,
+    3513,
+    3554,
+    3595,
+    3648,
+    3683,
+    3852,
+    3915
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_SAUVE_QUI_PLEUT": {
+   "punkte": [
+    [
+     "Einstieg Südwestfacette, Sauve qui Pleut",
+     45.00171,
+     6.302704,
+     3199
+    ],
+    [
+     "Wandmitte Südwestfacette, Sauve qui Pleut",
+     45.001899,
+     6.303101,
+     3303
+    ],
+    [
+     "Ausstieg Südwestfacette, Sauve qui Pleut",
+     45.002088,
+     6.303472,
+     3428
+    ]
+   ],
+   "enden": [
+    3303
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_NOUS_PARTIRONS_DANS_LIVRESSE": {
+   "punkte": [
+    [
+     "Einstieg Südwestfacette, Nous partirons dans l'Ivresse",
+     45.002424,
+     6.302442,
+     3232
+    ],
+    [
+     "Wandmitte Südwestfacette, Nous partirons dans l'Ivresse",
+     45.002664,
+     6.303065,
+     3367
+    ],
+    [
+     "Ausstieg Südwestfacette, Nous partirons dans l'Ivresse",
+     45.00277,
+     6.303758,
+     3461
+    ]
+   ],
+   "enden": [
+    3367
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_LA_VOIE_DES_MARSEILLAIS": {
+   "punkte": [
+    [
+     "Einstieg Südwestfacette, Voie des Marseillais",
+     45.002691,
+     6.302328,
+     3246
+    ],
+    [
+     "Wandmitte Südwestfacette, Voie des Marseillais",
+     45.002977,
+     6.302987,
+     3403
+    ],
+    [
+     "Ausstieg Südwestfacette, Voie des Marseillais",
+     45.003083,
+     6.303679,
+     3561
+    ]
+   ],
+   "enden": [
+    3403
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTHWEST_FACE_VOIE_GAUCIGIRAUD_DU_GRAND_DOIGT": {
+   "punkte": [
+    [
+     "Einstieg Südwestwand des Grand Doigt, Gauci und Giraud",
+     45.003218,
+     6.30177,
+     3298
+    ],
+    [
+     "Wandmitte Südwestwand des Grand Doigt, Gauci und Giraud",
+     45.003509,
+     6.302644,
+     3480
+    ],
+    [
+     "Ausstieg Südwestwand des Grand Doigt, Gauci und Giraud",
+     45.003599,
+     6.303402,
+     3619
+    ]
+   ],
+   "enden": [
+    3480
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_LHORREUR_DU_BIDE": {
+   "punkte": [
+    [
+     "Einstieg Südwestfacette, L'Horreur du Bide",
+     45.002938,
+     6.3021,
+     3253
+    ],
+    [
+     "Wandmitte Südwestfacette, L'Horreur du Bide",
+     45.003263,
+     6.30291,
+     3440
+    ],
+    [
+     "Ausstieg Südwestfacette, L'Horreur du Bide",
+     45.003353,
+     6.303667,
+     3617
+    ]
+   ],
+   "enden": [
+    3440
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_REINE_DE_LA_NUIT": {
+   "punkte": [
+    [
+     "Einstieg Südwestfacette, Reine de la Nuit",
+     45.002067,
+     6.302585,
+     3215
+    ],
+    [
+     "Wandmitte Südwestfacette, Reine de la Nuit",
+     45.002277,
+     6.303083,
+     3326
+    ],
+    [
+     "Ausstieg Südwestfacette, Reine de la Nuit",
+     45.002451,
+     6.303582,
+     3418
+    ]
+   ],
+   "enden": [
+    3326
+   ]
+  },
+  "ROUTE_LA_MEIJE_SOUTH_FACE_MITCHKA": {
+   "punkte": [
+    [
+     "Einstieg Südwand, Mitchka",
+     45.001797,
+     6.308308,
+     3214
+    ],
+    [
+     "Punkt auf 3349 m",
+     45.002382,
+     6.30828,
+     3349
+    ],
+    [
+     "Wandmitte Südwand, Mitchka",
+     45.003011,
+     6.308251,
+     3477
+    ],
+    [
+     "Punkt auf 3820 m",
+     45.004003,
+     6.308331,
+     3820
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3477
+   ]
+  },
+  "MM_NEU_LA_MEIJE_COULOIR_DU_Z": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Couloir du Z",
+     45.007288,
+     6.310208,
+     3335
+    ],
+    [
+     "Punkt auf 3494 m",
+     45.00653,
+     6.308593,
+     3494
+    ],
+    [
+     "Wandmitte Nordwand, Couloir du Z",
+     45.006008,
+     6.309379,
+     3618
+    ],
+    [
+     "Punkt auf 3790 m",
+     45.005661,
+     6.309903,
+     3790
+    ],
+    [
+     "Ausstieg Nordwand, Couloir du Z",
+     45.004982,
+     6.309745,
+     3883
+    ]
+   ],
+   "enden": [
+    3618
+   ]
+  },
+  "MM_NEU_LA_MEIJE_NORDWAND_HISTORISCH": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Voie Historique",
+     45.007281,
+     6.306084,
+     3246
+    ],
+    [
+     "Punkt auf 3359 m",
+     45.006659,
+     6.30643,
+     3359
+    ],
+    [
+     "Wandmitte Nordwand, Voie Historique",
+     45.00595,
+     6.306908,
+     3589
+    ],
+    [
+     "Punkt auf 3755 m",
+     45.00516,
+     6.307769,
+     3755
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3589
+   ]
+  },
+  "MM_NEU_LA_MEIJE_NORDWAND_DIRETTE": {
+   "punkte": [
+    [
+     "Randkluft unter der direkten Nordwand",
+     45.007342,
+     6.306779,
+     3239
+    ],
+    [
+     "Beginn des Z",
+     45.006585,
+     6.307132,
+     3393
+    ],
+    [
+     "Biwak de la Vigie",
+     45.005874,
+     6.307482,
+     3617
+    ],
+    [
+     "Punkt auf 3803 m",
+     45.005255,
+     6.307955,
+     3803
+    ],
+    [
+     "Gipfel La Meije (Grand Pic)",
+     45.004825,
+     6.308432,
+     3980
+    ]
+   ],
+   "enden": [
+    3270,
+    3362,
+    3393,
+    3423,
+    3617,
+    3853,
+    3882,
+    3901
+   ]
+  },
+  "MM_NEU_LA_MEIJE_COULOIR_DES_CORRIDORS": {
+   "punkte": [
+    [
+     "Einstieg Nordwand, Couloir des Corridors",
+     45.008838,
+     6.311023,
+     3307
+    ],
+    [
+     "Punkt auf 3514 m",
+     45.007369,
+     6.31363,
+     3514
+    ],
+    [
+     "Wandmitte Nordwand, Couloir des Corridors",
+     45.005612,
+     6.315489,
+     3782
+    ],
+    [
+     "Punkt auf 3780 m",
+     45.004395,
+     6.317322,
+     3780
+    ],
+    [
+     "Ausstieg Nordwand, Couloir des Corridors",
+     45.003753,
+     6.318748,
+     3883
+    ]
+   ],
+   "enden": [
+    3782
+   ]
+  },
+  "MM_NEU_LA_MEIJE_BASTION_CENTRAL": {
+   "punkte": [
+    [
+     "Einstieg Südwand, Bastion Central",
+     45.001611,
+     6.311869,
+     3229
+    ],
+    [
+     "Wandmitte Südwand, Bastion Central",
+     45.002735,
+     6.311816,
+     3521
+    ],
+    [
+     "Ausstieg Südwand, Bastion Central",
+     45.003901,
+     6.311635,
+     3750
+    ]
+   ],
+   "enden": [
+    3521
+   ]
+  },
+  "MM_NEU_LA_MEIJE_LES_GRIMPEURS_SE_CACHENT": {
+   "punkte": [
+    [
+     "Einstieg Südwand, Les Grimpeurs se cachent pour ouvrir",
+     45.001541,
+     6.310794,
+     3227
+    ],
+    [
+     "Wandmitte Südwand, Les Grimpeurs se cachent pour ouvrir",
+     45.0028,
+     6.310735,
+     3481
+    ],
+    [
+     "Ausstieg Südwand, Les Grimpeurs se cachent pour ouvrir",
+     45.003877,
+     6.310621,
+     3668
+    ]
+   ],
+   "enden": [
+    3481
+   ]
+  },
+  "MM_NEU_LA_MEIJE_DOSSIER_DU_FAUTEUIL": {
+   "punkte": [
+    [
+     "Einstieg Südwand, Le Dossier du Fauteuil",
+     45.001117,
+     6.306183,
+     3158
+    ],
+    [
+     "Wandmitte Südwand, Le Dossier du Fauteuil",
+     45.002601,
+     6.306113,
+     3391
+    ],
+    [
+     "Ausstieg Südwand, Le Dossier du Fauteuil",
+     45.003272,
+     6.305955,
+     3652
+    ]
+   ],
+   "enden": [
+    3391
+   ]
+  }
+ },
+ "wegpunkte_grund": "Die Lage der Wegpunkte ist nach dem Höhenmodell, den Namen der Landkarte und der Beschreibung neu gesetzt, die geschätzten Koordinaten der Recherche lagen teils mehrere hundert Meter daneben.",
+ "orte_korrektur": {
+  "Balmes de François Blanc": {
+   "lat": 44.915845,
+   "lon": 6.380614,
+   "z": 2445
+  },
+  "Refuge du Soreiller": {
+   "lat": 44.960558,
+   "lon": 6.243786,
+   "z": 2719
+  },
+  "Refuge du Sélé": {
+   "lat": 44.873428,
+   "lon": 6.39044,
+   "z": 2511
+  },
+  "Refuge Temple Écrins": {
+   "lat": 44.904388,
+   "lon": 6.332519,
+   "z": 2410
+  },
+  "Refuge des Écrins": {
+   "lat": 44.947348,
+   "lon": 6.383173,
+   "z": 3170
+  },
+  "Refuge de la Pilatte": {
+   "lat": 44.870003,
+   "lon": 6.331868,
+   "z": 2577
+  },
+  "Refuge du Pelvoux": {
+   "lat": 44.882666,
+   "lon": 6.405545,
+   "z": 2700
+  },
+  "Refuge du Promontoire": {
+   "lat": 44.998485,
+   "lon": 6.303388,
+   "z": 3092
+  },
+  "Refuge de l'Aigle": {
+   "lat": 45.011246,
+   "lon": 6.324616,
+   "z": 3440
+  }
+ }
 }

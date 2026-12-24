@@ -60,7 +60,7 @@ def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,
         hoch=~freih&(M['H']>HOCH-12);lang=~frei&~hoch&(M['W']>=BREIT+1)&(M['L']/M['W']>LANG-.25);eng=~frei&~hoch&~lang&((M['W']<BREIT+.5)|(M['L']/M['W']>LANG-.25))
         if not teilen:hoch[:]=False;lang[:]=False;eng=~frei&((M['W']<BREIT+.15)|(M['L']/M['W']>LANG-.03))      # beim reinen Zusammenlegen fast genau die Grenze der Pruefung, sonst wird ein fertiges Feld wieder angefasst
         if not(hoch.any() or lang.any() or eng.any()) or r==runden-1:
-            e_,h_=verstoss(M,frei,freih);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True);return n
+            e_,h_=verstoss(M,frei,freih);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True) if n>2000 else None;return n
         if (hoch.any() or lang.any()) and (r%2==0 or not eng.any()):        # quer teilen (abwechselnd mit dem Zusammenlegen): zu hohe nach der Hoehe, zu lange entlang ihrer Laengsachse
             k=np.ones(n,np.int64);k[hoch]=np.maximum(np.ceil(M['H'][hoch]/(HOCH-25)),np.ceil(M['H'][hoch]/((LANG-.6)*np.maximum(M['W'][hoch],BREIT))));k[lang]=np.ceil(M['L'][lang]/((LANG-.6)*M['W'][lang]));b=np.zeros(len(l),np.int64)
             zz=Z[g];h_=hoch[l];lh=l[h_];ah=np.hypot(M['ax'][lh,0],M['ax'][lh,1])>.3;seite=(np.where(ah,(X[g][h_]-M['m'][lh,0])*M['ax'][lh,0]+(Y[g][h_]-M['m'][lh,1])*M['ax'][lh,1],X[g][h_]-M['m'][lh,0])>0)&(M['W'][lh]>=2.2*BREIT)&(M['W'][lh]>=M['H'][lh]/k[lh]/1.2)      # laengs nur halbieren, wenn die Haelften nicht zu schmal werden
@@ -94,7 +94,7 @@ def formen(lab,X,Y,Z,area,steil,freipix,rv=None,punkte=(),runden=44,teilen=True,
         qa=a[erst];warte=(key[o][erst]>=1e7)&(M['W'][qa]>=BREIT+1);ziel[qa[warte]]=qa[warte]
         if (ziel==np.arange(n)).all():
             if teilen and (hoch.any() or lang.any()) and r%2==1:continue
-            e_,h_=verstoss(M,frei,freih);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True);return n
+            e_,h_=verstoss(M,frei,freih);print('   Form nach',r,'Runden: Felder',n,'zu schmal',int(e_.sum()),'zu hoch',int(h_.sum()),flush=True) if n>2000 else None;return n
         gegen=(ziel[ziel]==np.arange(n))&(ziel!=np.arange(n))&(np.arange(n)<ziel);ziel[gegen]=np.flatnonzero(gegen)
         for _ in range(12):ziel=ziel[ziel]
         um=(ziel[l]!=l)&(cls[ziel[l]]>0)&(cls[ziel[l]]!=2)&~(((cls[ziel[l]]==1)&(st[l]>55))|((cls[ziel[l]]==3)&(st[l]>45)))&(steil[g]<np.where(cls[ziel[l]]==1,58,50))      # nur Punkte, die selbst flach genug sind
