@@ -2601,7 +2601,15 @@
   "44": {"person": "du", "ursache": ["durst"], "text": "You dream of a river. You do not wake up from it."},
   "45": {"person": "du", "ursache": ["lungenentzuendung"], "text": "The fever carries you off, somewhere green. You do not come back."},
   "46": {"person": "du", "ursache": ["verletzung"], "text": "It no longer hurts. You know what that means, and you do not mind much."},
-  "47": {"person": "du", "ursache": ["verletzung"], "text": "You have held out for a long time. Now you let go."}
+  "47": {"person": "du", "ursache": ["verletzung"], "text": "You have held out for a long time. Now you let go."},
+  "48": {"person": "er", "ursache": ["ertrunken"], "text": "The water has taken {wer}. You run along the bank for a long way, and the water is faster."},
+  "49": {"person": "er", "ursache": ["ertrunken"], "text": "You find {wer} further down, caught on a branch. The river goes on talking."},
+  "50": {"person": "du", "ursache": ["ertrunken"], "text": "The cold goes straight through you, and then it carries you. There is no bottom, and soon there is no top."},
+  "51": {"person": "du", "ursache": ["ertrunken"], "text": "You reach for the bank, and it is not there any more. The water is louder than you are."},
+  "52": {"person": "er", "ursache": ["angriff"], "text": "It was over in a moment. {wer} is dead, and everything around you is perfectly quiet."},
+  "53": {"person": "er", "ursache": ["angriff"], "text": "You tie the bandage and tie it again. {wer} does not need it any more."},
+  "54": {"person": "du", "ursache": ["angriff"], "text": "You did not see it until it was there. It was not even angry."},
+  "55": {"person": "du", "ursache": ["angriff"], "text": "So that is how it ends, on an ordinary day, with the pot still on the fire."}
  },
  "berg.seilschaft_tot": {
   "1": "None of them is coming back. There were so many boots outside the tent this morning.",

@@ -15,12 +15,13 @@ public sealed partial class Abenteuer
     private Abenteuertat? Entscheide(Abenteuergruppe g, Abenteuertat? wunsch, bool antwort)
     {
         if (g.HilfeAb is not null) return Abenteuertat.Warten; if (g.InSpalte.Count > 0) { if (g.InSpalte.Keys.Any(n => g.Von(n).Lebt)) RufeHilfe(g, g.InSpalte.Keys.First(), true); return Abenteuertat.Warten; }
+        if (WartetAufHirten(g)) return Abenteuertat.Warten;
         if (Not(g, wunsch, antwort) is not var (offen, tat)) return null; if (offen) return tat;
         var plan = Plan(g); if (g.WasserBis is not null) return plan; int knapp = Knapp(g); if (knapp > g.Knapp) (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Ausruestung); if (knapp > 0 && TagNr - g.GefragtAm >= U.R.DorfAlle) (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Ausruestung);     // solange es nicht reicht, jede Woche neu
         g.Knapp = knapp; if (knapp > 0 && !g.KnappGemeldet) { g.KnappGemeldet = true; Melde(g, WasserReicht(g) ? "berg.vorrat_knapp" : "abenteuer.wasser_knapp"); } if (Wueste && g.Wasser <= 0 && !g.WasserGemeldet) { g.WasserGemeldet = true; Melde(g, "abenteuer.wasser_leer"); (g.NeuEntscheiden, g.Anlass) = (true, Lagenart.Ausruestung); }
         if (wunsch == plan || wunsch is Abenteuertat.Weiter && plan is Abenteuertat.Umkehren or Abenteuertat.Weiter) { if (!antwort && !g.NeuEntscheiden) wunsch = null; }
-        // Reicht das Wasser nicht, geht es zurück zum letzten Brunnen, wenn der näher ist. Ein Spieler sagt es selbst
-        if (wunsch is null && !g.Lebende.Any(l => l.Spieler && l.Koerper.EntscheidetMit) && !WasserReicht(g) && KannZumWasser(g)) { ZumWasser(g); return Plan(g); }
+        // Reicht das Wasser nicht, geht es zum nächsten Wasser, auch zurück zum letzten Brunnen, wenn der näher ist. Ein Spieler sagt es selbst
+        if (wunsch is null && !g.Lebende.Any(l => l.Spieler && l.Koerper.EntscheidetMit) && !WasserReicht(g)) { if (KannZumWasser(g)) { ZumWasser(g); return Plan(g); } if (Math.Abs(g.LetzterBrunnenKm - g.Km) > 1e-6 && TageBis(g, NaechsterBrunnen(g)) <= TageZurueck(g)) { g.NeuEntscheiden = false; return Plan(g); } }
         if (!g.NeuEntscheiden && wunsch is null) return plan;
         return Berate(g, plan, wunsch, antwort);
     }
@@ -29,7 +30,7 @@ public sealed partial class Abenteuer
     private Abenteuertat Plan(Abenteuergruppe g)
     {
         // ANNAHME: Im Sturm geht nur weiter, wer nichts mehr zu trinken hat, denn Liegenbleiben ist dann der sichere Tod
-        if (Heutiges(g).Sturm && !Verdurstet(g)) return Abenteuertat.Aussitzen; bool durst = Wueste && WasserTage(g) < TageBis(g, NaechsterBrunnen(g)) + 1; var weiter = g.GibtAuf ? Abenteuertat.Umkehren : Abenteuertat.Weiter;
+        if (Heutiges(g).Sturm && !Verdurstet(g)) return Abenteuertat.Aussitzen; bool durst = Wueste && (WasserTage(g) < TageBis(g, NaechsterBrunnen(g)) + 1 || g.Kamele > 0 && g.KameleOhne > 0 && g.KameleOhne + TageBis(g, NaechsterBrunnen(g)) >= Gr.KamelOhneWasser - 1); var weiter = g.GibtAuf ? Abenteuertat.Umkehren : Abenteuertat.Weiter;
         if (!durst && g.SeitPause >= U.R.PauseAlle - 1) return Abenteuertat.Pause; if (!durst && g.Lebende.Any(l => l.Koerper.Energie < U.R.EnergieMindestens + 10 && !g.Mitgenommen.Contains(l.Nummer))) return Abenteuertat.Pause;
         // Wer Kopfweh von der Höhe hat, steigt nicht weiter hinauf (P171)
         double morgen = Karte.Hoehe(Math.Clamp(g.Km + g.Richtung * 20, 0, Karte.LaengeKm)); if (!durst && morgen > Karte.Hoehe(g.Km) + 50 && g.Lebende.Any(l => l.Koerper.Hoehenkrankheit >= U.L.NichtHoeherAb)) return Abenteuertat.Pause; return weiter;
@@ -50,9 +51,11 @@ public sealed partial class Abenteuer
         finally { (g.Richtung, g.AufgebenBis) = (r, auf); }
     }
     private static double OhneWasser(Abenteuergruppe g) { double t = 1; foreach (var l in g.Lebende) t = Math.Min(t, 1 - l.Koerper.Durst); return Math.Max(0, t); }
-    private double TageZurueck(Abenteuergruppe g) => TageBis(g, g.LetzterBrunnenKm);
-    private bool KannZumWasser(Abenteuergruppe g) => Math.Abs(g.LetzterBrunnenKm - g.Km) > 1e-6 && (g.LetzterBrunnenKm - g.Km) * g.Richtung < 0 && TageZurueck(g) is var t && t < TageBis(g, NaechsterBrunnen(g)) && t <= WasserTage(g) + OhneWasser(g) + 1;
-    private void ZumWasser(Abenteuergruppe g) { g.WasserBis = g.LetzterBrunnenKm; g.Richtung = -g.Richtung; g.NeuEntscheiden = false; }
+    /// <summary>Das nächste Wasser in der anderen Richtung. Wer aufgegeben hat und umkehrt, findet es auch vor sich, wenn der Brunnen dort näher ist.</summary>
+    private double Hinten(Abenteuergruppe g) { var auf = g.AufgebenBis; try { g.AufgebenBis = null; g.Richtung = -g.Richtung; return NaechsterBrunnen(g); } finally { g.Richtung = -g.Richtung; g.AufgebenBis = auf; } }
+    private double TageZurueck(Abenteuergruppe g) => TageBis(g, Hinten(g));
+    private bool KannZumWasser(Abenteuergruppe g) => Math.Abs(g.LetzterBrunnenKm - g.Km) > 1e-6 && Math.Abs(Hinten(g) - g.Km) > 1e-6 && TageZurueck(g) is var t && t < TageBis(g, NaechsterBrunnen(g)) && t <= WasserTage(g) + OhneWasser(g) + 1;
+    private void ZumWasser(Abenteuergruppe g) { g.WasserBis = Hinten(g); g.Richtung = -g.Richtung; g.NeuEntscheiden = false; }
     /// <summary>So viele Tagesrationen dürfen jedem noch fehlen.</summary>
     private double Fehlen(Abenteuergruppe g) { double f = U.K.HungerSchwerAb; foreach (var l in g.Lebende) f = Math.Min(f, U.K.HungerSchwerAb - l.Koerper.Hunger); return Math.Max(0, f); }
     private bool WasserReicht(Abenteuergruppe g) => !Wueste || WasserTage(g) + OhneWasser(g) >= TageBis(g, NaechsterBrunnen(g));
@@ -71,7 +74,7 @@ public sealed partial class Abenteuer
     private Abenteuertat? Berate(Abenteuergruppe g, Abenteuertat plan, Abenteuertat? wunsch, bool antwort)
     {
         var leute = g.Lebende.Where(l => l.Koerper.EntscheidetMit).ToList(); if (leute.Count == 0) { g.NeuEntscheiden = false; return Abenteuertat.Pause; } var w = Heutiges(g); var ps = leute.Select(l => l.Jetzt(Morgen)).ToArray(); int n = leute.Count; bool keine = !Dienst.Hubschrauber, hilfe = KannRufen(g, false);
-        var taten = new List<Abenteuertat>(); var je = new List<Moeglichkeit[]>(); var tage = new List<double>(); int gehen = Geher(g).Count(); double risiko = SpaltenChance(g, 20, gehen), risikoAllein = gehen > 1 ? SpaltenChance(g, 20, 1) : risiko;
+        var taten = new List<Abenteuertat>(); var je = new List<Moeglichkeit[]>(); var tage = new List<double>(); int gehen = Geher(g).Count(); double risiko = Risiko(g, 20, gehen), risikoAllein = gehen > 1 ? Risiko(g, 20, 1) : risiko;
         void Dazu(Abenteuertat t, double d, Moeglichkeit m) { taten.Add(t); tage.Add(d); je.Add(Enumerable.Repeat(m with { Stunden = d * 24, KeineRettung = keine }, n).ToArray()); }
         bool spielerDabei = leute.Any(l => l.Spieler); var aus = Ausgang(g); var hin = Reicht(g, true, Karte.LaengeKm); var wetter = plan == Abenteuertat.Aussitzen ? Bergwetter.Gut : w.Grob;            // im Sturm geht niemand los, sie warten auf besseres Wetter
         if (!g.GibtAuf)

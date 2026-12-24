@@ -22,7 +22,7 @@ public enum Kann : byte { Selbst, NurGestuetzt, GehtNicht }
 public readonly record struct Fortkommen(Kann Kann, double Zeit);
 
 /// <summary>Woran jemand gestorben ist.</summary>
-public enum Todesursache : byte { Keine, Sturz, Steinschlag, Eisschlag, Lawine, Spalte, Blitz, Kaelte, Oedem, Hunger, Durst, Lungenentzuendung, Verletzung }
+public enum Todesursache : byte { Keine, Sturz, Steinschlag, Eisschlag, Lawine, Spalte, Blitz, Kaelte, Oedem, Hunger, Durst, Lungenentzuendung, Verletzung, Ertrunken, Angriff }
 
 /// <summary>
 /// Eine Verletzung oder Krankheit, die heilen muss. Was sie kostet, wird jeden Tag gleichmäßig weniger (P121).
@@ -79,7 +79,7 @@ public static class Koerpertexte
     {
         "koerper.tod_keine", "koerper.tod_sturz", "koerper.tod_steinschlag", "koerper.tod_eisschlag", "koerper.tod_lawine", "koerper.tod_spalte",
         "koerper.tod_blitz", "koerper.tod_kaelte", "koerper.tod_oedem", "koerper.tod_hunger", "koerper.tod_durst", "koerper.tod_lungenentzuendung",
-        "koerper.tod_verletzung",
+        "koerper.tod_verletzung", "koerper.tod_ertrunken", "koerper.tod_angriff",
     };
     private static readonly string[] Ereignisse =
     {

@@ -6,7 +6,8 @@ namespace MountainMaster.Kern.Abenteuer;
 /// <summary>Eine Gefahr in einem Abschnitt, so wie sie in route.json steht.</summary>
 /// <param name="Art">Kürzel, etwa spalten oder wind.</param>
 /// <param name="Stufe">1 leicht bis 3 schwer.</param>
-public sealed record Abschnittsgefahr(string Art, int Stufe);
+/// <param name="Text">Wortlaut der Recherche, etwa Eisbären.</param>
+public sealed record Abschnittsgefahr(string Art, int Stufe, string Text);
 
 /// <summary>Ein Abschnitt der Route mit gleichem Boden.</summary>
 /// <param name="Boden">Wortlaut der Recherche, danach geht das Tempo.</param>
@@ -69,7 +70,7 @@ public sealed class Abenteuerkarte
         var l = new List<Abschnitt>(); foreach (var a in r.GetProperty("abschnitte").EnumerateArray())
         {
             double von = a.GetProperty("von_km").GetDouble(), bis = a.GetProperty("bis_km").GetDouble(); if (von >= LaengeKm - 1e-6) break;
-            l.Add(new(l.Count, a.GetProperty("name").GetString()!, von, Math.Min(bis, LaengeKm), a.GetProperty("boden").GetString()!, a.GetProperty("aufstieg_m").GetDouble(), a.GetProperty("abstieg_m").GetDouble(), a.GetProperty("gefahren").EnumerateArray().Select(g => new Abschnittsgefahr(g.GetProperty("art").GetString()!, g.GetProperty("stufe").GetInt32())).ToArray()));
+            l.Add(new(l.Count, a.GetProperty("name").GetString()!, von, Math.Min(bis, LaengeKm), a.GetProperty("boden").GetString()!, a.GetProperty("aufstieg_m").GetDouble(), a.GetProperty("abstieg_m").GetDouble(), a.GetProperty("gefahren").EnumerateArray().Select(g => new Abschnittsgefahr(g.GetProperty("art").GetString()!, g.GetProperty("stufe").GetInt32(), T(g, "text") ?? "")).ToArray()));
         }
         Abschnitte = l; if (l.Count == 0 || l[0].Von != 0 || Math.Abs(l[^1].Bis - LaengeKm) > .6) throw new InvalidDataException("abschnitte"); _abschnitt = new int[n]; for (int i = 0, a = 0; i < n; i++) { while (a < l.Count - 1 && _km[i] >= l[a].Bis - 1e-9) a++; _abschnitt[i] = a; }
         var o = new List<(string Name, string Art, double Km, int? Ab, int? Bis, double Abstand)>(); foreach (var w in r.GetProperty("wegpunkte").EnumerateArray()) o.Add((w.GetProperty("name").GetString()!, w.GetProperty("art").GetString()!, w.GetProperty("km").GetDouble(), J(w, "ab_jahr"), null, 0));

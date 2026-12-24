@@ -38,7 +38,7 @@ public enum Gangart : byte { Normal, Schnell, Vorsichtig }
 public enum Ziehen : byte { Nein, Zieht, WirdGezogen }
 
 /// <summary>Woher eine Verletzung kommt. Die ersten fünf sind die Spalten der Tabelle "Welche Verletzung es wird", in derselben Reihenfolge.</summary>
-public enum Unfallursache : byte { Sturz, Steinschlag, Eisschlag, Lawine, Spalte, Blitz }
+public enum Unfallursache : byte { Sturz, Steinschlag, Eisschlag, Lawine, Spalte, Blitz, Wasser, Angriff }
 
 /// <summary>Wie es ausging, so grob wie in den Tabellen des Konzepts. Welche Verletzung es genau wird, rechnet der Körper (S3.4).</summary>
 public enum Unfallfolge : byte { Heil, Leicht, Schwer, Tot }

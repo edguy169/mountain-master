@@ -5,7 +5,7 @@ using MountainMaster.Kern.Entscheiden;
 namespace MountainMaster.Kern.Abenteuer;
 
 /// <summary>
-/// Etwas hat sich geändert, dann gibt es eine Szene (P39). Kennungen mit berg. stehen in der festen Liste am Berg und haben dort schon Sätze, die mit abenteuer. gibt es nur hier, ihre Sätze fehlen noch.
+/// Etwas hat sich geändert, dann gibt es eine Szene (P39). Kennungen mit berg. stehen in der festen Liste am Berg und haben dort schon Sätze, die mit abenteuer. gibt es nur hier.
 /// </summary>
 /// <param name="Beteiligte">Nummern in der Kartei, in der Reihenfolge der Liste.</param>
 /// <param name="Werte">In der Reihenfolge der Liste. ort ist die Nummer aus <see cref="Abenteuerkarte.Orte"/> oder -1, dann zählt nur der Kilometer.</param>
@@ -23,11 +23,11 @@ public sealed record Abenteuerereignis(string Kennung, DateOnly Tag, double Uhr,
     internal static Abenteuerereignis Laden(JsonNode n) { var a = n.AsArray(); return new(a[0]!.GetValue<string>(), DateOnly.FromDayNumber(a[1]!.GetValue<int>()), a[2]!.GetValue<double>(), a[3]!.GetValue<double>(), a[4]!.GetValue<int>(), a[5]!.AsArray().Select(x => x!.GetValue<int>()).ToArray(), a[6]!.AsArray().Select(x => x!.GetValueKind() == System.Text.Json.JsonValueKind.String ? (object)x.GetValue<string>() : x.GetValue<double>()).ToArray()) { Zustand = a.Count > 7 && a[7] is { } z ? (Zustandsart)z.GetValue<int>() : null }; }
 }
 
-/// <summary>Ereignisse, die es am Berg nicht gibt. Die Sätze dazu fehlen noch, <see cref="Alle"/> ist zugleich die Liste für den Bericht S8.</summary>
+/// <summary>Ereignisse, die es am Berg nicht gibt. Die Sätze dazu stehen in spiel/texte/abenteuer.en.json (S8.1b).</summary>
 public static class Abenteuerereignisse
 {
     /// <param name="Leute">Lücken für Beteiligte.</param>
-    /// <param name="Werte">Lücken für Werte: ort, km, tage, zahl.</param>
+    /// <param name="Werte">Lücken für Werte: ort, km, tage, zahl. begegnung ist keine Lücke, sondern das Wort aus gefahr_regeln, nach dem sich der Satz richtet.</param>
     /// <param name="Anlass">Wann es kommt, kein Text für den Spieler.</param>
     public sealed record Art(string Kennung, bool Haeufig, IReadOnlyList<string> Leute, IReadOnlyList<string> Werte, string Anlass);
     private static readonly string[] Keine = Array.Empty<string>();
@@ -57,6 +57,34 @@ public static class Abenteuerereignisse
         new("abenteuer.letzter_tag", false, Keine, Keine, "Heute können sie ankommen"),
         new("abenteuer.ziel", false, Keine, new[] { "ort", "tage" }, "Sie sind am Ziel"),
         new("abenteuer.erste", false, Keine, new[] { "ort" }, "Sie sind die Ersten, die das je geschafft haben"),
+        // Die elf Gefahren (S8.1b)
+        new("abenteuer.fluss", false, Keine, Keine, "Ein Fluss liegt quer im Weg"),
+        new("abenteuer.wildwasser", false, Keine, Keine, "Reißendes Wasser liegt im Weg"),
+        new("abenteuer.rinne", false, Keine, Keine, "Offenes Wasser zwischen den Schollen"),
+        new("abenteuer.furt", false, Keine, Keine, "Sie finden eine gute Stelle über den Fluss"),
+        new("abenteuer.feste_stelle", false, Keine, Keine, "Sie finden eine Stelle, an der das Eis trägt"),
+        new("abenteuer.fluss_umweg", false, Keine, Keine, "Sie gehen am Fluss entlang, bis es besser geht, das kostet rund einen Tag"),
+        new("abenteuer.fluss_durch", false, Keine, Keine, "Sie gehen hindurch, alle sind nass und heil"),
+        new("abenteuer.mitgerissen", false, new[] { "wer" }, Keine, "Das Wasser reißt ihn mit"),
+        new("abenteuer.rinne_umweg", false, Keine, Keine, "Sie gehen um das offene Wasser herum"),
+        new("abenteuer.rinne_drueber", false, Keine, Keine, "Sie gehen über das dünne Eis, und es hält"),
+        new("abenteuer.eingebrochen", false, new[] { "wer" }, Keine, "Er bricht durch das Eis ins Wasser"),
+        new("abenteuer.drift_zurueck", false, Keine, new[] { "km" }, "Das Eis hat sie in der Nacht zurückgetrieben"),
+        new("abenteuer.drift_vor", false, Keine, new[] { "km" }, "Das Eis hat sie in der Nacht nach vorn getrieben"),
+        new("abenteuer.steil", false, Keine, Keine, "Ein steiles Stück, es geht gut"),
+        new("abenteuer.abgerutscht", false, new[] { "wer" }, Keine, "Er rutscht an einer steilen Stelle ab"),
+        new("abenteuer.eis_am_weg", false, Keine, Keine, "Der Weg ist vereist, es geht gut"),
+        new("abenteuer.ausgerutscht", false, new[] { "wer" }, Keine, "Er rutscht auf dem Eis aus und fällt"),
+        new("abenteuer.tier", true, Keine, new[] { "begegnung" }, "Sie sehen ein Tier, und nichts passiert"),
+        new("abenteuer.tier_greift_an", false, new[] { "wer" }, new[] { "begegnung" }, "Ein Tier greift ihn an oder beißt ihn"),
+        new("abenteuer.menschen", true, Keine, new[] { "begegnung" }, "Leute mit Waffen, und nichts passiert"),
+        new("abenteuer.ueberfall", false, Keine, new[] { "begegnung" }, "Sie werden ausgeraubt und verlieren einen Teil der Vorräte"),
+        new("abenteuer.angegriffen", false, new[] { "wer" }, Keine, "Er wird dabei verletzt"),
+        new("abenteuer.kamel_tot", false, Keine, new[] { "zahl" }, "Kamele sterben, weil sie zu lange kein Wasser hatten"),
+        new("abenteuer.essen_zurueck", false, Keine, new[] { "zahl" }, "Sie können nicht mehr alles tragen und lassen Essen zurück, zahl sind die Rationen"),
+        new("abenteuer.wartet_am_brunnen", false, Keine, Keine, "Sie kommen vom Brunnen nicht mehr weg und warten dort auf Hirten"),
+        new("abenteuer.hirten", false, Keine, Keine, "Hirten kommen zum Brunnen und nehmen sie mit, das Abenteuer ist vorbei"),
+        new("abenteuer.auf_kamel", false, new[] { "wen" }, Keine, "Ein Kamel trägt einen, der nicht mehr gehen kann"),
     };
     private static readonly Dictionary<string, Art> _nach = Alle.ToDictionary(a => a.Kennung, StringComparer.Ordinal);
     public static Art? Finde(string kennung) => _nach.GetValueOrDefault(kennung);

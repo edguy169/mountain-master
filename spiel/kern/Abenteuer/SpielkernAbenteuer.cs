@@ -56,9 +56,11 @@ public sealed partial class Spielkern
     /// <param name="saat">Für das Wetter, ohne Angabe wird sie ausgewürfelt.</param>
     public Abenteuer.Abenteuer BeginneAbenteuer(string ziel, DateOnly los, IReadOnlyList<Mitglied> leute, int? leiter = null, IReadOnlyList<int>? nachschub = null, int? kamele = null, double? rationen = null, bool funk = true, long? saat = null)
     {
-        var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add };
+        var karte = Abenteuerkarte(ziel); _abenteuerSaat = saat ?? Wuerfel.RandInt(1, int.MaxValue); var stand = Abenteuerbuch.Von(ziel); var t = new Abenteuer.Abenteuer(karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, los.Year), los, stand.Begangen == 0, Wuerfel, Beziehungen) { Bezahlt = Einsaetze.Add };
         t.Beginne(leute, leiter ?? leute.MaxBy(l => l.Koerper.Koennen(Faehigkeit.Fuehrung))!.Nummer, nachschub ?? Kern.Abenteuer.Abenteuer.Bestellbar(karte, los.Year).Select(o => o.Nr).ToArray(), kamele, rationen, funk); Abenteuer = t; return t;
     }
+    /// <summary>Wer von außen kommt (P151). An den Polen kommt selten jemand, sobald es dort Flüge gibt (S8.1, Frage 18).</summary>
+    public Rettungsdienst AbenteuerRettung(Abenteuerkarte karte, int jahr) { var d = Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), jahr); return d.Stufe == Rettungsstufe.Niemand && Abenteuerregeln.Gefahr.RettungAb(karte.Ziel) is { } ab && jahr >= ab ? d with { Stufe = Rettungsstufe.Selten } : d; }
     private string Wetterzone(string ziel) => new Wetter(Daten!["wetter"], 1).ZoneAmBerg(ziel) ?? throw new InvalidDataException("Wetterzone " + ziel);
 
     /// <summary>Ein Tag, danach wird gespeichert.</summary>
@@ -82,7 +84,7 @@ public sealed partial class Spielkern
         try
         {
             _abenteuerbuch = Kern.Abenteuer.Abenteuerbuch.Laden(o["buch"] as JsonObject, Abenteuerregeln); if (o["lauf"] is not JsonObject l) return; _abenteuerSaat = o["saat"]!.GetValue<long>(); string ziel = l["ziel"]!.GetValue<string>(); var karte = Abenteuerkarte(ziel); int jahr = DateOnly.FromDayNumber(l["beginn"]!.GetValue<int>()).Year;
-            Abenteuer = Kern.Abenteuer.Abenteuer.Laden(l, karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), Notfallregeln.Dienst(Notfallregeln.Region(karte.Nr), jahr), wuerfel, m => { var x = Entscheiden.Bergtour.LadeMitglied(m, AbenteuerGeher, Eigenschaften, null, Abenteuerumfeld.Markt); int nr = x.Nummer; x.Vertraut = zu => Beziehungen.Vertrauen(nr, zu); x.Mag = zu => Beziehungen.Sympathie(nr, zu); return x; }, Beziehungen); Abenteuer.Bezahlt = Einsaetze.Add;
+            Abenteuer = Kern.Abenteuer.Abenteuer.Laden(l, karte, Abenteuerumfeld, new(new Wetter(Daten!["wetter"], _abenteuerSaat), Wetterzone(ziel)), AbenteuerRettung(karte, jahr), wuerfel, m => { var x = Entscheiden.Bergtour.LadeMitglied(m, AbenteuerGeher, Eigenschaften, null, Abenteuerumfeld.Markt); int nr = x.Nummer; x.Vertraut = zu => Beziehungen.Vertrauen(nr, zu); x.Mag = zu => Beziehungen.Sympathie(nr, zu); return x; }, Beziehungen); Abenteuer.Bezahlt = Einsaetze.Add;
         }
         catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or InvalidDataException or ArgumentException or KeyNotFoundException or IndexOutOfRangeException or System.Text.Json.JsonException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
     }

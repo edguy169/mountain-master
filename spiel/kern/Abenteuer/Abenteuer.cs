@@ -65,7 +65,7 @@ public sealed partial class Abenteuer
     /// <summary>Zelte, Schlafsäcke, Seile und Funk.</summary>
     public double GepaeckKg(Abenteuergruppe g) { int n = g.Lebende.Count(); return n * (U.Lager.SchlafplatzKg + _schlafsackKg) + (_seil ? (n + 1) / 2 * _seilKg : 0) + (g.Funk ? U.FunkKg(Beginn.Year) : 0); }
     /// <summary>Was die Leute selbst schleppen, ohne das, was die Kamele tragen.</summary>
-    public double LastKg(Abenteuergruppe g) => Math.Max(0, GepaeckKg(g) + g.Rationen * U.Lager.RationKg + g.Wasser - g.Kamele * U.R.KamelKg);
+    public double LastKg(Abenteuergruppe g) => Math.Max(0, GepaeckKg(g) + g.Rationen * U.Lager.RationKg + g.Wasser - (g.Kamele - AufKamelen(g)) * U.R.KamelKg);
     /// <summary>Anteil der vollen Last, die alle zusammen tragen können. 1 heißt voll beladen.</summary>
     public double Anteil(Abenteuergruppe g, Abschnitt a, double hoehe, double? kg = null) { double kann = 0; foreach (var m in Geher(g)) kann += KannTragen(m, a, hoehe); return kann <= 0 ? 0 : (kg ?? LastKg(g)) / kann; }
     /// <summary>ANNAHME: Geht nicht alles auf einmal mit, holen sie den Rest nach und gehen das Stück mehrmals.</summary>
@@ -74,7 +74,7 @@ public sealed partial class Abenteuer
     /// <summary>So lange braucht die Gruppe für einen Kilometer, der Langsamste bestimmt das Tempo.</summary>
     private double StundenJeKm(Abenteuergruppe g, Abschnitt a, double hoehe, int richtung, double anteil, Mitglied[]? nur = null)
     {
-        double t = 0; foreach (var m in nur ?? Geher(g)) t = Math.Max(t, StundenJeKm(m, a, hoehe, richtung)); var (n, last) = Gaenge(anteil); return t * (n * U.Bw.LastZeit(last) + n - 1) * (g.Mitgenommen.Count > 0 ? 2 : 1);       // mit einem, der getragen oder gestützt wird, dauert es doppelt so lang (P184, P322)
+        double t = 0; foreach (var m in nur ?? Geher(g)) t = Math.Max(t, StundenJeKm(m, a, hoehe, richtung)); var (n, last) = Gaenge(anteil); return t * (n * U.Bw.LastZeit(last) + n - 1) * (g.Mitgenommen.Count > AufKamelen(g) ? 2 : 1);       // mit einem, der getragen oder gestützt wird, dauert es doppelt so lang (P184, P322)
     }
 
     /// <summary>Eine Stunde hier für den Körper. Im Schnee wechseln sie sich beim Spuren ab.</summary>
@@ -112,7 +112,7 @@ public sealed partial class Abenteuer
         while ((nach - km) * r > 1e-6)
         {
             var a = Karte.AbschnittBei(r > 0 ? km : Math.Max(0, km - 1e-6)); double ende = r > 0 ? Math.Min(nach, Math.Min(a.Bis, km + 100)) : Math.Max(nach, Math.Max(a.Von, km - 100)); if (Math.Abs(ende - km) < 1e-6) ende = r > 0 ? Math.Min(nach, km + 1) : Math.Max(nach, km - 1);
-            double hoehe = Karte.Hoehe((km + ende) / 2), an = Anteil(g, a, hoehe, kg); var nur = tage >= krank ? gesund : null; if (gesund is not null && nur is null) ende = km + r * Math.Min(Math.Abs(ende - km), Math.Max(1, (krank - tage) * 8 / Math.Max(.01, StundenJeKm(g, a, hoehe, r, an)))); double h = Math.Abs(ende - km) * StundenJeKm(g, a, hoehe, r, an, nur), t = h / StundenAmTag(g, a, hoehe, an, nur) / (1 - Math.Max(1.0 / U.R.PauseAlle, U.Sturmanteil(Wetter.Zone, Heute.AddDays((int)Math.Min(3000, tage)).Month))); tage += t; kg = Math.Max(GepaeckKg(g), kg - t * jeTag); km = ende;
+            double hoehe = Karte.Hoehe((km + ende) / 2), an = Anteil(g, a, hoehe, kg); var nur = tage >= krank ? gesund : null; if (gesund is not null && nur is null) ende = km + r * Math.Min(Math.Abs(ende - km), Math.Max(1, (krank - tage) * 8 / Math.Max(.01, StundenJeKm(g, a, hoehe, r, an)))); double h = Math.Abs(ende - km) * StundenJeKm(g, a, hoehe, r, an, nur), t = h / StundenAmTag(g, a, hoehe, an, nur) / (1 - Math.Max(1.0 / U.R.PauseAlle, _boden[a.Nr].Boden == Untergrund.Dschungel ? 0 : U.Sturmanteil(Wetter.Zone, Heute.AddDays((int)Math.Min(3000, tage)).Month))); tage += t; kg = Math.Max(GepaeckKg(g), kg - t * jeTag); km = ende;
         }
         return tage;
     }
@@ -152,7 +152,7 @@ public sealed partial class Abenteuer
         double Platz(double anteil) { double m = double.MaxValue; bool eis = Karte.Abschnitte.Any(a => a.Bis > Math.Min(g.Km, nach) && a.Von < Math.Max(g.Km, nach) && _boden[a.Nr].Eis); foreach (var a in Karte.Abschnitte) if (a.Bis > Math.Min(g.Km, nach) && a.Von < Math.Max(g.Km, nach) && _boden[a.Nr].Eis == eis) { double kann = 0; foreach (var l in Geher(g)) kann += KannTragen(l, a, Karte.Hoehe((a.Von + a.Bis) / 2)); m = Math.Min(m, kann); } return Math.Max(0, (m * anteil + g.Kamele * U.R.KamelKg - GepaeckKg(g) - g.Wasser) / U.Lager.RationKg); }
         double will = 0; foreach (double r in new[] { res, res / 2, .05 }) { g.Rationen = Math.Min(will == 0 ? n * 7 : will, n * 200); will = Brauche(r); if (will <= Platz(1)) break; } g.Rationen = Math.Min(will, Math.Max(Platz(U.Bw.LastHoechstens), n * 3));
     }
-    private void FuelleWasser(Abenteuergruppe g) { g.Wasser = 0; double t = TageBis(g, NaechsterBrunnen(g)); g.Wasser = g.Lebende.Count() * U.R.WasserKg * Math.Ceiling(Math.Max(t * (1 + Reserve(g)), t + U.R.ReserveTage)); }
+    private void FuelleWasser(Abenteuergruppe g) { g.KameleOhne = 0; g.Wasser = 0; double t = TageBis(g, NaechsterBrunnen(g)); g.Wasser = g.Lebende.Count() * U.R.WasserKg * Math.Ceiling(Math.Max(t * (1 + Reserve(g)), t + U.R.ReserveTage)); }
     /// <summary>So viele Kamele braucht es, damit die Leute nichts tragen (P344). Gerechnet wird mit der längsten Etappe.</summary>
     private int KameleFuer(Abenteuergruppe g)
     {

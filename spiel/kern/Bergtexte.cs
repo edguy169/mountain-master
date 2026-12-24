@@ -13,7 +13,13 @@ namespace MountainMaster.Kern;
 public sealed record Berglage(
     string? Person = null, string? Gelaende = null, IReadOnlyCollection<string>? Wetter = null, string? Zeit = null, IReadOnlyCollection<string>? Eigenschaften = null,
     bool? Allein = null, int? Jahr = null, double? Hoehe = null, string? Richtung = null, bool SchneeLiegt = false, string? Schnee = null, string? Teil = null,
-    IReadOnlyCollection<string>? Zustaende = null, string? Unterkunft = null, string? Ursache = null, string? Stelle = null, string? Hilfe = null);
+    IReadOnlyCollection<string>? Zustaende = null, string? Unterkunft = null, string? Ursache = null, string? Stelle = null, string? Hilfe = null)
+{
+    /// <summary>Nur auf Abenteuern: eis, packeis, wueste, dschungel oder land.</summary>
+    public string? Gegend { get; init; }
+    /// <summary>Nur auf Abenteuern: welches Tier oder welche Leute, das Wort aus daten/abenteuer.json.</summary>
+    public string? Wer { get; init; }
+}
 
 /// <summary>Eine Fassung eines Ereignisses: ihr Schlüssel (Kennung und Nummer) und wann sie passt.</summary>
 public sealed class Bergfassung
@@ -52,7 +58,7 @@ public sealed class Bergfassung
                 "gelaende" => Eins(werte, l.Gelaende), "wetter" => Mehrere(werte, l.Wetter), "zeit" => Eins(werte, l.Zeit), "eigenschaft" => Mehrere(werte, l.Eigenschaften),
                 "leute" => l.Allein is bool a && werte[0] == (a ? "allein" : "gruppe"), "richtung" => Eins(werte, l.Richtung), "boden" => l.SchneeLiegt,
                 "schnee" => Eins(werte, l.Schnee), "teil" => Eins(werte, l.Teil), "zustand" => Mehrere(werte, l.Zustaende), "unterkunft" => Eins(werte, l.Unterkunft),
-                "ursache" => Eins(werte, l.Ursache), "stelle" => Eins(werte, l.Stelle), "hilfe" => Eins(werte, l.Hilfe),
+                "ursache" => Eins(werte, l.Ursache), "stelle" => Eins(werte, l.Stelle), "hilfe" => Eins(werte, l.Hilfe), "gegend" => Eins(werte, l.Gegend), "wer" => Eins(werte, l.Wer),
                 _ => false,
             };
             if (!ja) return false;
@@ -82,6 +88,10 @@ public sealed class Bergtexte
         "person", "spricht", "gelaende", "boden", "wetter", "zeit", "eigenschaft", "leute", "richtung", "schnee", "hoehe_ab", "jahr_ab", "jahr_bis", "teil", "zustand", "unterkunft", "ursache", "stelle", "hilfe",
     };
 
+    /// <summary>Dazu kommen diese in abenteuer.en.json (S8.1b).</summary>
+    public static readonly IReadOnlySet<string> NurAufAbenteuern = new HashSet<string>(StringComparer.Ordinal) { "gegend", "wer" };
+    public const string VorsilbeAbenteuer = "abenteuer.";
+
     private readonly Dictionary<string, Bergfassung[]> _fassungen = new(StringComparer.Ordinal);
     private readonly Dictionary<string, string> _en = new(StringComparer.Ordinal), _de = new(StringComparer.Ordinal);
 
@@ -97,6 +107,9 @@ public sealed class Bergtexte
         return l;
     }
 
+    /// <summary>Der englische Satz einer Fassung, egal welche Sprache eingestellt ist.</summary>
+    public string Englisch(string fassung) => _en[fassung];
+
     /// <summary>
     /// Der englische und der deutsche Satz zu einem Schlüssel. Bei einer Kennung ohne Nummer ist es die erste Fassung, die in jeder Lage stimmt,
     /// sonst die erste. Der deutsche ist null, solange es ihn nicht gibt.
@@ -108,11 +121,12 @@ public sealed class Bergtexte
         return _en.TryGetValue(schluessel, out en!);
     }
 
-    internal static Bergtexte Lade(string ordner, LadeBericht b)
+    /// <param name="name">berg oder abenteuer.</param>
+    internal static Bergtexte Lade(string ordner, LadeBericht b, string name = "berg")
     {
         var t = new Bergtexte();
-        const string enDatei = "texte/berg.en.json", deDatei = "texte/berg.de.json";
-        if (Lies(Path.Combine(ordner, "berg.en.json"), enDatei, b, true) is JsonDocument en)
+        string enDatei = $"texte/{name}.en.json", deDatei = $"texte/{name}.de.json"; bool berg = name == "berg";
+        if (Lies(Path.Combine(ordner, name + ".en.json"), enDatei, b, berg) is JsonDocument en)
             using (en)
                 foreach (var ereignis in en.RootElement.EnumerateObject())
                 {
@@ -121,12 +135,12 @@ public sealed class Bergtexte
                     foreach (var p in ereignis.Value.EnumerateObject())
                     {
                         string k = ereignis.Name + "_" + p.Name;
-                        if (Fassung(k, p.Value, out string text) is Bergfassung f) { liste.Add(f); t._en[k] = text; }
+                        if (Fassung(k, p.Value, !berg, out string text) is Bergfassung f) { liste.Add(f); t._en[k] = text; }
                         else b.Hinweis(enDatei, "texte.kein_text", ("schluessel", k));
                     }
                     if (liste.Count > 0) t._fassungen[ereignis.Name] = liste.ToArray();
                 }
-        if (File.Exists(Path.Combine(ordner, "berg.de.json")) && Lies(Path.Combine(ordner, "berg.de.json"), deDatei, b, false) is JsonDocument de)
+        if (File.Exists(Path.Combine(ordner, name + ".de.json")) && Lies(Path.Combine(ordner, name + ".de.json"), deDatei, b, false) is JsonDocument de)
             using (de)
                 foreach (var ereignis in de.RootElement.EnumerateObject())
                 {
@@ -147,7 +161,7 @@ public sealed class Bergtexte
     }
 
     /// <summary>Liest eine Fassung. null heißt, sie hat keinen Text oder eine Bedingung, die das Spiel nicht kennt.</summary>
-    private static Bergfassung? Fassung(string schluessel, JsonElement e, out string text)
+    private static Bergfassung? Fassung(string schluessel, JsonElement e, bool abenteuer, out string text)
     {
         text = "";
         if (e.ValueKind == JsonValueKind.String) { text = e.GetString()!; return text.Length == 0 ? null : new Bergfassung(schluessel, null, false, Array.Empty<(string, string[])>(), int.MinValue, int.MaxValue, int.MinValue); }
@@ -158,7 +172,7 @@ public sealed class Bergtexte
         {
             var v = p.Value;
             if (p.Name == "text") { if (v.ValueKind != JsonValueKind.String) return null; text = v.GetString()!; continue; }
-            if (!Bedingungen.Contains(p.Name)) return null;
+            if (!Bedingungen.Contains(p.Name) && !(abenteuer && NurAufAbenteuern.Contains(p.Name))) return null;
             switch (p.Name)
             {
                 case "person": if (v.ValueKind != JsonValueKind.String) return null; person = v.GetString(); break;

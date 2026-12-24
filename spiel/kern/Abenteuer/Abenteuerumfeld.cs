@@ -46,8 +46,12 @@ public sealed class Tageswetter
     public required bool Dunkel { get; init; }
     private Wetterschritt Tags => Schritte[1];
     /// <summary>Sturmtage sitzt man aus (Auftrag S8.1). Es zählt, was tagsüber ist, wie beim Anmarsch (P171), oder Wind ab der Stufe Sturm.</summary>
-    public bool Sturm => Phase == Phase.Sturm || Tags.Wind >= Windstufe.Sturm;
-    public bool SchlechteSicht => Dunkel || Tags.SchlechteSicht;
+    public bool Sturm => !NurRegen && (Phase == Phase.Sturm || Tags.Wind >= Windstufe.Sturm);
+    /// <summary>Im Dschungel ist Sturm nur Regen, unter den Bäumen geht man weiter (Frage 13).</summary>
+    public bool NurRegen { get; init; }
+    /// <summary>Der Wind, der am Zelt ankommt.</summary>
+    public Windstufe WindAmZelt => (Windstufe)Math.Min(NurRegen ? (int)Windstufe.Kraeftig : 99, Math.Max((int)Schritte[1].Wind, (int)Schritte[2].Wind));
+    public bool SchlechteSicht => Dunkel || (NurRegen ? Tags.Nebel : Tags.SchlechteSicht);
     public double GradMax => Tags.Grad;
     public Bergwetter Grob => Sturm ? Bergwetter.Sturm : Tags.RegenMm + Tags.SchneeCm > 0 ? Tags.Wind >= Windstufe.Kraeftig ? Bergwetter.WindSchnee : Bergwetter.Schnee : Tags.Nebel ? Bergwetter.Nebel : Tags.Wind >= Windstufe.Kraeftig ? Bergwetter.Wind : Bergwetter.Gut;
 }
@@ -55,11 +59,11 @@ public sealed class Tageswetter
 /// <summary>Schlägt das Wetter der Welt nach und merkt sich die letzten Tage.</summary>
 public sealed class Abenteuerwetter
 {
-    public Wetter W { get; } public string Zone { get; } private readonly Dictionary<(int, int), Tageswetter> _da = new(); private static readonly double[] Uhr = { 4, 12, 20 };
+    public Wetter W { get; } public string Zone { get; } private readonly Dictionary<(int, int, bool), Tageswetter> _da = new(); private static readonly double[] Uhr = { 4, 12, 20 };
     public Abenteuerwetter(Wetter w, string zone) { W = w; Zone = zone; }
-    public Tageswetter Am(DateOnly tag, double hoehe)
+    public Tageswetter Am(DateOnly tag, double hoehe, bool dschungel = false)
     {
-        int h = (int)Math.Round(hoehe / 100); if (_da.TryGetValue((tag.DayNumber, h), out var t)) return t; if (_da.Count > 32) _da.Clear(); var s = W.Tag(Zone, h * 100, tag);
-        return _da[(tag.DayNumber, h)] = new() { Tag = tag, Hoehe = h * 100, Schritte = s, Luft = s.Select((x, i) => Umgebung.Von(W, x, Zone, h * 100, tag, Uhr[i])).ToArray(), Phase = W.PhaseAn(Zone, tag, 1).Art, Dunkel = W.Dunkel(Zone, tag, 12) };
+        int h = (int)Math.Round(hoehe / 100); if (_da.TryGetValue((tag.DayNumber, h, dschungel), out var t)) return t; if (_da.Count > 32) _da.Clear(); var s = W.Tag(Zone, h * 100, tag);
+        return _da[(tag.DayNumber, h, dschungel)] = new() { NurRegen = dschungel, Tag = tag, Hoehe = h * 100, Schritte = s, Luft = s.Select((x, i) => Umgebung.Von(W, x, Zone, h * 100, tag, Uhr[i])).ToArray(), Phase = W.PhaseAn(Zone, tag, 1).Art, Dunkel = W.Dunkel(Zone, tag, 12) };
     }
 }

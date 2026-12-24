@@ -16,7 +16,7 @@ public static class Bewegungstexte
     };
     private static readonly string[] Seile = { "bewegung.ohne_seil", "bewegung.gleichzeitig", "bewegung.gesichert" };
     private static readonly string[] Ausgaenge = { "bewegung.geschafft", "bewegung.fehlversuch", "bewegung.sturz", "bewegung.unfall", "bewegung.nicht_moeglich" };
-    private static readonly string[] Unfaelle = { "gefahr.sturz", "gefahr.steinschlag", "gefahr.eisschlag", "gefahr.lawine", "gefahr.spalte", "gefahr.blitz" };
+    private static readonly string[] Unfaelle = { "gefahr.sturz", "gefahr.steinschlag", "gefahr.eisschlag", "gefahr.lawine", "gefahr.spalte", "gefahr.blitz", "gefahr.wasser", "gefahr.angriff" };
     private static readonly string[] Wege = { "gefahr.weg_mehrere", "gefahr.weg_partner", "gefahr.weg_selbst", "gefahr.weg_ausgang", "gefahr.weg_klettern" };
 
     public static string Schluessel(Hindernis h) => Gruende[(int)h];

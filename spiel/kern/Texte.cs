@@ -34,6 +34,9 @@ public sealed class Texte
 
     /// <summary>Die Texte der Ereignisse am Berg aus berg.en.json, je Kennung mehrere Fassungen (S5.2).</summary>
     public Bergtexte Berg { get; private set; } = new();
+    /// <summary>Die Texte der Abenteuer ohne Klettern aus abenteuer.en.json (S8.1b), gebaut wie die am Berg.</summary>
+    public Bergtexte Abenteuer { get; private set; } = new();
+    private bool Viele(string schluessel, [System.Diagnostics.CodeAnalysis.NotNullWhen(true)] out string? en, out string? de) { en = de = null; return schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) ? Berg.Satz(schluessel, out en, out de) : schluessel.StartsWith(Bergtexte.VorsilbeAbenteuer, StringComparison.Ordinal) && Abenteuer.Satz(schluessel, out en, out de); }
 
     /// <summary>Schlüssel, nach denen gefragt wurde, die es auf Englisch nicht gibt. Im Spiel erscheint dann [schlüssel], die Tests schlagen an.</summary>
     public IReadOnlyList<string> Fehlende => _fehlend;
@@ -41,7 +44,7 @@ public sealed class Texte
     public IReadOnlyCollection<string> Schluessel => _en.Keys;
 
     /// <summary>Gibt es den Schlüssel auf Englisch? Zählt auch die Ereignisse am Berg, mit und ohne Nummer der Fassung.</summary>
-    public bool Gibt(string schluessel) => _en.ContainsKey(schluessel) || Berg.Gibt(schluessel);
+    public bool Gibt(string schluessel) => _en.ContainsKey(schluessel) || Berg.Gibt(schluessel) || Abenteuer.Gibt(schluessel);
 
     public static IReadOnlyDictionary<string, string> Werte(params (string Name, object Wert)[] werte) =>
         werte.ToDictionary(w => w.Name, w => Convert.ToString(w.Wert, CultureInfo.InvariantCulture) ?? "");
@@ -69,7 +72,7 @@ public sealed class Texte
                 t._de.Remove(schluessel);
             }
         }
-        t.Berg = Bergtexte.Lade(ordner, bericht);
+        t.Berg = Bergtexte.Lade(ordner, bericht); t.Abenteuer = Bergtexte.Lade(ordner, bericht, "abenteuer");
         return t;
     }
 
@@ -148,7 +151,7 @@ public sealed class Texte
     public string Hole(string schluessel, IReadOnlyDictionary<string, string> werte)
     {
         string? deutsch = null;
-        if (!_en.TryGetValue(schluessel, out var englisch) && !(schluessel.StartsWith(Bergtexte.Vorsilbe, StringComparison.Ordinal) && Berg.Satz(schluessel, out englisch, out deutsch)))
+        if (!_en.TryGetValue(schluessel, out var englisch) && !Viele(schluessel, out englisch, out deutsch))
         {
             if (!_fehlend.Contains(schluessel)) _fehlend.Add(schluessel);
             return "[" + schluessel + "]";
@@ -164,7 +167,7 @@ public sealed class Texte
     {
         if (Sprache == Grundsprache) return true;
         if (_en.ContainsKey(schluessel)) return !_de.ContainsKey(schluessel);
-        return !Berg.Satz(schluessel, out _, out string? deutsch) || deutsch is null;
+        return !Viele(schluessel, out _, out string? deutsch) || deutsch is null;
     }
 
     /// <summary>Ein Text auf Englisch oder in der eingestellten Sprache.</summary>

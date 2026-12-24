@@ -65,6 +65,8 @@ public sealed partial class Koerperregeln
     {
         var l = new List<(Zustandsart, Stufe)>(4);
         if (ursache == Bewegung.Unfallursache.Blitz) { l.Add((Zustandsart.Blitz, stufe)); return l; }
+        // ANNAHME: Ein Fluss wirft einen gegen Steine wie ein Sturz, Bisse und Hiebe sind offene Wunden (S8.1b)
+        if (ursache == Bewegung.Unfallursache.Angriff) { while (!Gibt(Zustandsart.OffeneWunde, stufe) && stufe > Stufe.Leicht) stufe--; l.Add((Zustandsart.OffeneWunde, stufe)); return l; } if (ursache == Bewegung.Unfallursache.Wasser) ursache = Bewegung.Unfallursache.Sturz;
         var (von, bis) = _anzahl[(int)stufe - 1];
         int anzahl = (int)r.RandInt(von, bis);
         Span<double> g = stackalloc double[Arten];
@@ -120,7 +122,7 @@ public sealed partial class Koerperregeln
     public void Verunglueckt(Koerper k, Bewegung.Unfall x, Zufall r, List<Koerpermeldung>? m = null, bool helm = false, bool helmAngeschlagen = false)
     {
         if (k.Tot || x.Folge == Bewegung.Unfallfolge.Heil) return;
-        if (x.Folge == Bewegung.Unfallfolge.Tot) { Stirbt(k, (Todesursache)((int)x.Ursache + 1), m); return; }
+        if (x.Folge == Bewegung.Unfallfolge.Tot) { Stirbt(k, x.Ursache switch { Bewegung.Unfallursache.Wasser => Todesursache.Ertrunken, Bewegung.Unfallursache.Angriff => Todesursache.Angriff, _ => (Todesursache)((int)x.Ursache + 1) }, m); return; }
         foreach (var (art, s) in ZieheVerletzungen(x.Ursache, x.Stufe is int fest ? (Stufe)fest : ZieheStufe(x.Folge, r), r, helm, helmAngeschlagen))
         {
             if (art == Zustandsart.Unterkuehlung) k.Unterkuehlung = Math.Max(k.Unterkuehlung, _unterkuehltAb[(int)s - 1]);

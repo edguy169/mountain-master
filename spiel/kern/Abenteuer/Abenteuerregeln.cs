@@ -31,6 +31,8 @@ public sealed class Abenteuerregeln
     /// <summary>ANNAHME: So viele Tage Vorrat nehmen sie mindestens mehr mit als nötig.</summary>
     public double ReserveTage { get; }
     public double LosUm { get; } public double HeissLosUm { get; } public double HeissAb { get; } public int MedizinJePerson { get; } public int KlimaJahre { get; }
+    /// <summary>Die elf Gefahren ohne Zahlen im Konzept (S8.1b).</summary>
+    public Gefahrregeln Gefahr { get; }
     /// <summary>Wörter, die nur am Berg stimmen.</summary>
     public System.Text.RegularExpressions.Regex Bergwort { get; }
     private readonly Dictionary<string, Bodenart> _boden = new(StringComparer.Ordinal); private readonly Dictionary<string, Abenteuerangabe> _alle = new(StringComparer.Ordinal); private readonly Dictionary<string, string?> _gefahren = new(StringComparer.Ordinal); private readonly HashSet<string> _gestrichen;
@@ -49,7 +51,7 @@ public sealed class Abenteuerregeln
         foreach (var b in d.GetProperty("boden").EnumerateObject()) if (b.Value.ValueKind == JsonValueKind.Object) _boden[b.Name] = new(Enum.Parse<Untergrund>(b.Value.GetProperty("boden").GetString()!), b.Value.TryGetProperty("schnee", out var s) ? Enum.Parse<Schneestufe>(s.GetString()!) : Schneestufe.Keiner, b.Value.TryGetProperty("eis", out var e) && e.GetBoolean());
         foreach (var g in d.GetProperty("gefahren").EnumerateObject()) if (g.Name != "_") _gefahren[g.Name] = g.Value.ValueKind == JsonValueKind.Null ? null : g.Value.GetString();
         Bergwort = new(@"\b(" + string.Join("|", d.GetProperty("bergwoerter").EnumerateArray().Select(x => x.GetString())) + @")\b", System.Text.RegularExpressions.RegexOptions.IgnoreCase | System.Text.RegularExpressions.RegexOptions.Compiled);
-        _gestrichen = d.GetProperty("gestrichen").EnumerateArray().Select(x => x.GetString()!).ToHashSet(StringComparer.Ordinal);
+        Gefahr = new(d.GetProperty("gefahr_regeln")); _gestrichen = d.GetProperty("gestrichen").EnumerateArray().Select(x => x.GetString()!).ToHashSet(StringComparer.Ordinal);
         foreach (var x in d.GetProperty("abenteuer").GetProperty("liste").EnumerateArray())
         {
             string ziel = x.GetProperty("ziel").GetString()!; if (_gestrichen.Contains(ziel)) continue; var los = DateOnly.ParseExact("2001-" + x.GetProperty("los").GetString(), "yyyy-MM-dd", CultureInfo.InvariantCulture); int beg = G(x, "begangen_1963", 0); bool oft = beg >= 50; var v = x.GetProperty("vergleich");

@@ -6,7 +6,7 @@ namespace MountainMaster.Kern.Abenteuer;
 public enum Abenteuerstand : byte { Unterwegs, AmZiel, Aufgegeben, Gerettet, Tot }
 
 /// <summary>Was die Gruppe an einem Tag tut (P344).</summary>
-public enum Abenteuertat : byte { Weiter, Pause, Aussitzen, Umkehren, HilfeRufen, Allein, Mitnehmen, Warten, Zuruecklassen, ZumWasser }
+public enum Abenteuertat : byte { Weiter, Pause, Aussitzen, Umkehren, HilfeRufen, Allein, Mitnehmen, Warten, Zuruecklassen, ZumWasser, Hindurch, Umweg }
 
 /// <summary>Wie sie die Vorräte einteilen. Von selbst gibt es halbe Rationen, sobald sie sonst nicht reichen (P170).</summary>
 public enum Einteilung : byte { VonSelbst, Voll, Halb }
@@ -33,6 +33,8 @@ public sealed class Abenteuergruppe
     /// <summary>Wasser in kg, nur in der Wüste.</summary>
     public double Wasser { get; internal set; }
     public int Kamele { get; internal set; }
+    /// <summary>Tage, seit die Kamele zuletzt getrunken haben.</summary>
+    public int KameleOhne { get; internal set; }
     public int Medizin { get; internal set; }
     public bool Funk { get; internal set; }
     public Einteilung Einteilung { get; set; }
@@ -61,7 +63,7 @@ public sealed class Abenteuergruppe
     public double HeuteKm { get; internal set; }
     public double HeuteStunden { get; internal set; }
 
-    internal readonly Dictionary<int, Spaltenlage> InSpalte = new(); internal readonly Dictionary<int, int> Geredet = new(); internal readonly HashSet<int> Tote = new(); internal readonly Dictionary<string, int> Zuletzt = new(StringComparer.Ordinal); internal int Notfall, BeiIhm;
+    internal readonly Dictionary<int, Spaltenlage> InSpalte = new(); internal readonly Dictionary<int, int> Geredet = new(); internal readonly HashSet<int> Tote = new(); internal readonly Dictionary<string, int> Zuletzt = new(StringComparer.Ordinal); internal int Notfall, BeiIhm, WasserStufe; internal string? AmWasser; internal double RestUhr, RestStunden, UmwegStunden, VonKm;
     internal Bergwetter LetztesWetter; internal Lagenart Anlass = Lagenart.Planen; internal bool Morgens, NeuEntscheiden, WasserGemeldet, KnappGemeldet, HeissGemeldet, DoppeltGemeldet, KeineHilfeGemeldet; internal int Knapp, GefragtAm;
 
     public IEnumerable<Mitglied> Lebende { get { foreach (var l in Leute) if (l.Lebt) yield return l; } }
@@ -76,6 +78,10 @@ public sealed record Abenteuerwahl(Abenteuertat Tat, double Gefahr, double Tage)
 /// <summary>Der Spieler muss entscheiden, denn etwas hat sich geändert.</summary>
 /// <param name="Wer">Um wen es geht, 0 um alle.</param>
 /// <param name="Rat">Nummer in den Wahlen, was sein Kletterer von sich aus täte.</param>
-public sealed record Abenteuerfrage(int Gruppe, Lagenart Anlass, int Wer, IReadOnlyList<Abenteuerwahl> Wahlen, int Rat);
+public sealed record Abenteuerfrage(int Gruppe, Lagenart Anlass, int Wer, IReadOnlyList<Abenteuerwahl> Wahlen, int Rat)
+{
+    /// <summary>Kennung des Ereignisses, um das es geht, etwa abenteuer.fluss, sonst null.</summary>
+    public string? Worum { get; init; }
+}
 /// <summary>Ein Tag einer Gruppe, für Karte und Tagebuch.</summary>
 public sealed record Abenteuertag(DateOnly Tag, int Gruppe, Abenteuertat Tat, double VonKm, double BisKm, double Stunden);
