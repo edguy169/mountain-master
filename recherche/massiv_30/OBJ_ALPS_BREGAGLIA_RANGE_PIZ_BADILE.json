@@ -61,68 +61,91 @@
    "grad_original": "PD+, Stellen III+",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Rifugio Gianetti",
-     "lat": 46.28389,
-     "lon": 9.59194,
+     "lat": 46.2885,
+     "lon": 9.5937,
      "z": 2534,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Fuß des Südsporns",
-     "lat": 46.29194,
-     "lon": 9.58889,
+     "name": "Band auf den Südwestsporn",
+     "lat": 46.2925,
+     "lon": 9.587,
      "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Quergang und Kamin am Südsporn",
-     "lat": 46.293,
-     "lon": 9.5885,
-     "z": 3050,
+     "name": "Kamin zurück auf den Grat",
+     "lat": 46.2938,
+     "lon": 9.5868,
+     "z": 3040,
      "genau": "geschätzt"
     },
     {
-     "name": "Südrinne",
-     "lat": 46.29389,
-     "lon": 9.58806,
-     "z": 3150,
+     "name": "Quergang in die Südostwand",
+     "lat": 46.2943,
+     "lon": 9.5872,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Mulde unter dem Gipfel",
+     "lat": 46.2947,
+     "lon": 9.5869,
+     "z": 3220,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Blockfelder vom Rifugio Gianetti",
+     "name": "Steig vom Rifugio Gianetti nach Norden zum Südwestsporn",
      "von_z": 2534,
      "bis_z": 2900,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Grasbänder und Schritt um den Block am Südsporn",
+     "name": "Über ein Band von links auf den Sporn",
      "von_z": 2900,
-     "bis_z": 3000,
+     "bis_z": 2960,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Kurz auf dem Kamm, dann in die Ostflanke",
+     "von_z": 2960,
+     "bis_z": 3010,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -133,69 +156,103 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Quergang und senkrechter Kamin III+",
-     "von_z": 3000,
+     "name": "Kamin zurück auf den Grat",
+     "von_z": 3010,
      "bis_z": 3060,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Südrinne mit Platten und loser Schutt",
+     "name": "Dem Grat 40 m folgen",
      "von_z": 3060,
-     "bis_z": 3200,
-     "baustein": "Leichter Fels",
+     "bis_z": 3085,
+     "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf",
+     "laenge_m": 40
     },
     {
-     "name": "Kamine und Schlussrampe zum Gipfel",
-     "von_z": 3200,
-     "bis_z": 3308,
-     "baustein": "Kamin",
+     "name": "Teils absteigender Quergang in die Südostwand (Steinmänner)",
+     "von_z": 3085,
+     "bis_z": 3090,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Erst rechts, dann links der großen Schlucht",
+     "von_z": 3090,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Links einer breiten Mulde zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3308,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf",
     "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm",
     "https://www.montagna.tv/190575/pizzo-badile/",
     "https://en.wikipedia.org/wiki/Piz_Badile"
    ],
    "gesucht": [
-    "Pizzo Badile Spigolo Nord descrizione tiri; via Molteni parete sud-est 1935; via normale parete sud; prima salita 1867 Coolidge",
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest"
+    "Piz Badile spigolo sud via normale relazione tiri rifugio Gianetti",
+    "Piz Badile South Ridge normal route description chimney descending traverse southeast face",
+    "Piz Badile Normalweg Südwestsporn Gianetti Kamin Steinmänner Tourenbericht"
    ],
-   "offen": "27. Juli 1867."
+   "offen": "27. Juli 1867. Viele Varianten. Höhen außer Hütte und Gipfel geschätzt."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_LEICHTESTER_WEG",
@@ -210,68 +267,91 @@
    "grad_original": "PD+",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Rifugio Gianetti",
-     "lat": 46.28389,
-     "lon": 9.59194,
+     "lat": 46.2885,
+     "lon": 9.5937,
      "z": 2534,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Fuß des Südsporns",
-     "lat": 46.29194,
-     "lon": 9.58889,
+     "name": "Band auf den Südwestsporn",
+     "lat": 46.2925,
+     "lon": 9.587,
      "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Quergang und Kamin am Südsporn",
-     "lat": 46.293,
-     "lon": 9.5885,
-     "z": 3050,
+     "name": "Kamin zurück auf den Grat",
+     "lat": 46.2938,
+     "lon": 9.5868,
+     "z": 3040,
      "genau": "geschätzt"
     },
     {
-     "name": "Südrinne",
-     "lat": 46.29389,
-     "lon": 9.58806,
-     "z": 3150,
+     "name": "Quergang in die Südostwand",
+     "lat": 46.2943,
+     "lon": 9.5872,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Mulde unter dem Gipfel",
+     "lat": 46.2947,
+     "lon": 9.5869,
+     "z": 3220,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Blockfelder vom Rifugio Gianetti",
+     "name": "Steig vom Rifugio Gianetti nach Norden zum Südwestsporn",
      "von_z": 2534,
      "bis_z": 2900,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Grasbänder und Schritt um den Block am Südsporn",
+     "name": "Über ein Band von links auf den Sporn",
      "von_z": 2900,
-     "bis_z": 3000,
+     "bis_z": 2960,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Kurz auf dem Kamm, dann in die Ostflanke",
+     "von_z": 2960,
+     "bis_z": 3010,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -282,66 +362,100 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Quergang und senkrechter Kamin III+",
-     "von_z": 3000,
+     "name": "Kamin zurück auf den Grat",
+     "von_z": 3010,
      "bis_z": 3060,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Südrinne mit Platten und loser Schutt",
+     "name": "Dem Grat 40 m folgen",
      "von_z": 3060,
-     "bis_z": 3200,
-     "baustein": "Leichter Fels",
+     "bis_z": 3085,
+     "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf",
+     "laenge_m": 40
     },
     {
-     "name": "Kamine und Schlussrampe zum Gipfel",
-     "von_z": 3200,
-     "bis_z": 3308,
-     "baustein": "Kamin",
+     "name": "Teils absteigender Quergang in die Südostwand (Steinmänner)",
+     "von_z": 3085,
+     "bis_z": 3090,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Erst rechts, dann links der großen Schlucht",
+     "von_z": 3090,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Links einer breiten Mulde zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3308,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf",
     "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm",
     "https://en.wikipedia.org/wiki/Piz_Badile"
    ],
    "gesucht": [
-    "Pizzo Badile Spigolo Nord descrizione tiri; via Molteni parete sud-est 1935; via normale parete sud; prima salita 1867 Coolidge",
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest"
+    "Piz Badile spigolo sud via normale relazione tiri rifugio Gianetti",
+    "Piz Badile South Ridge normal route description chimney descending traverse southeast face",
+    "Piz Badile Normalweg Südwestsporn Gianetti Kamin Steinmänner Tourenbericht"
    ],
    "offen": "Gleiche Linie wie der Südgrat.",
    "gleich_wie": "ROUTE_PIZ_BADILE_SOUTH_RIDGE_NORMAL_ROUTE"
@@ -359,68 +473,91 @@
    "grad_original": "PD+, mit Abseilstellen",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
    "wegpunkte": [
     {
      "name": "Rifugio Gianetti",
-     "lat": 46.28389,
-     "lon": 9.59194,
+     "lat": 46.2885,
+     "lon": 9.5937,
      "z": 2534,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Fuß des Südsporns",
-     "lat": 46.29194,
-     "lon": 9.58889,
+     "name": "Band auf den Südwestsporn",
+     "lat": 46.2925,
+     "lon": 9.587,
      "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Quergang und Kamin am Südsporn",
-     "lat": 46.293,
-     "lon": 9.5885,
-     "z": 3050,
+     "name": "Kamin zurück auf den Grat",
+     "lat": 46.2938,
+     "lon": 9.5868,
+     "z": 3040,
      "genau": "geschätzt"
     },
     {
-     "name": "Südrinne",
-     "lat": 46.29389,
-     "lon": 9.58806,
-     "z": 3150,
+     "name": "Quergang in die Südostwand",
+     "lat": 46.2943,
+     "lon": 9.5872,
+     "z": 3090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Mulde unter dem Gipfel",
+     "lat": 46.2947,
+     "lon": 9.5869,
+     "z": 3220,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Blockfelder vom Rifugio Gianetti",
+     "name": "Steig vom Rifugio Gianetti nach Norden zum Südwestsporn",
      "von_z": 2534,
      "bis_z": 2900,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Grasbänder und Schritt um den Block am Südsporn",
+     "name": "Über ein Band von links auf den Sporn",
      "von_z": 2900,
-     "bis_z": 3000,
+     "bis_z": 2960,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Kurz auf dem Kamm, dann in die Ostflanke",
+     "von_z": 2960,
+     "bis_z": 3010,
      "baustein": "Leichter Fels",
      "fels": 2,
      "eis": 0,
@@ -431,66 +568,100 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Quergang und senkrechter Kamin III+",
-     "von_z": 3000,
+     "name": "Kamin zurück auf den Grat",
+     "von_z": 3010,
      "bis_z": 3060,
      "baustein": "Kamin",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     },
     {
-     "name": "Südrinne mit Platten und loser Schutt",
+     "name": "Dem Grat 40 m folgen",
      "von_z": 3060,
-     "bis_z": 3200,
-     "baustein": "Leichter Fels",
+     "bis_z": 3085,
+     "baustein": "Felsgrat",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 45,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
-     "fest": "brüchig",
+     "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf",
+     "laenge_m": 40
     },
     {
-     "name": "Kamine und Schlussrampe zum Gipfel",
-     "von_z": 3200,
-     "bis_z": 3308,
-     "baustein": "Kamin",
+     "name": "Teils absteigender Quergang in die Südostwand (Steinmänner)",
+     "von_z": 3085,
+     "bis_z": 3090,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Erst rechts, dann links der großen Schlucht",
+     "von_z": 3090,
+     "bis_z": 3220,
+     "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm"
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
+    },
+    {
+     "name": "Links einer breiten Mulde zum Gipfel",
+     "von_z": 3220,
+     "bis_z": 3308,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.alpenverein-muenchen-oberland.de/uploads/images/ItxRFoTShAakO1UPoVZVcA/piz-badile.pdf",
     "https://www.gambeinspalla.org/gruppi_montuosi/alpinismo/altre_zone/pizzo_badile_3308_m_-_via_normale.htm",
     "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
    ],
    "gesucht": [
-    "Pizzo Badile Spigolo Nord descrizione tiri; via Molteni parete sud-est 1935; via normale parete sud; prima salita 1867 Coolidge",
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest"
+    "Piz Badile spigolo sud via normale relazione tiri rifugio Gianetti",
+    "Piz Badile South Ridge normal route description chimney descending traverse southeast face",
+    "Piz Badile Normalweg Südwestsporn Gianetti Kamin Steinmänner Tourenbericht"
    ],
    "offen": "In Aufstiegsrichtung gespeichert. Heute wird an mehreren Stellen abgeseilt.",
    "gleich_wie": "ROUTE_PIZ_BADILE_SOUTH_RIDGE_NORMAL_ROUTE"
@@ -515,69 +686,108 @@
    "wegpunkte": [
     {
      "name": "Capanna Sasc Furä",
-     "lat": 46.309,
-     "lon": 9.592,
+     "lat": 46.313,
+     "lon": 9.59,
      "z": 1904,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
-     "name": "Einstieg der Nordkante",
-     "lat": 46.30028,
-     "lon": 9.58722,
+     "name": "Sattel am Gratfuß",
+     "lat": 46.3012,
+     "lon": 9.5882,
      "z": 2590,
+     "genau": "belegt"
+    },
+    {
+     "name": "Placca Risch",
+     "lat": 46.2992,
+     "lon": 9.5876,
+     "z": 2810,
      "genau": "geschätzt"
     },
     {
-     "name": "Untere Kante",
-     "lat": 46.29722,
-     "lon": 9.5875,
-     "z": 2900,
+     "name": "Rinne auf der Westseite",
+     "lat": 46.2976,
+     "lon": 9.587,
+     "z": 2970,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausgesetzte Kante in der Mitte",
-     "lat": 46.2958,
-     "lon": 9.58775,
-     "z": 3100,
+     "name": "Steile Wand unter der Kante",
+     "lat": 46.2968,
+     "lon": 9.5868,
+     "z": 3060,
      "genau": "geschätzt"
     },
     {
-     "name": "Umgehung des Vorgipfels",
-     "lat": 46.2952,
-     "lon": 9.5879,
-     "z": 3230,
+     "name": "Westturm",
+     "lat": 46.2954,
+     "lon": 9.5864,
+     "z": 3260,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg von der Sasc Furä zum Anseilplatz",
+     "name": "Zustieg von der Sasc Furä zum Sattel am Gratfuß",
      "von_z": 1904,
      "bis_z": 2590,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
      "steil_grad": 30,
-     "griffe": 1,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/"
+     "quelle": "https://www.gulliver.it/?p=163359"
     },
     {
-     "name": "Untere Kante III bis IV",
+     "name": "Erster Aufschwung auf der Ostseite, Platte mit Haken (III und IV)",
      "von_z": 2590,
-     "bis_z": 2900,
+     "bis_z": 2650,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Etwa vier Längen auf der Schneide bis zur Placca Risch",
+     "von_z": 2650,
+     "bis_z": 2780,
      "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Placca Risch queren und den Aufschwung rechts umgehen (IV+)",
+     "von_z": 2780,
+     "bis_z": 2840,
+     "baustein": "Platte",
      "fels": 4,
      "eis": 0,
      "steil_grad": 55,
@@ -587,33 +797,65 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/"
+     "quelle": "https://www.gulliver.it/?p=163359"
     },
     {
-     "name": "Scharfe Kante mit Stellen V",
-     "von_z": 2900,
-     "bis_z": 3100,
+     "name": "Schneide bis zur abgelösten Platte",
+     "von_z": 2840,
+     "bis_z": 2950,
      "baustein": "Felsgrat",
-     "fels": 5,
+     "fels": 3,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
+     "steil_grad": 45,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/"
+     "quelle": "https://www.gulliver.it/?p=163359"
     },
     {
-     "name": "Platte 6- am Steilaufschwung",
-     "von_z": 3100,
-     "bis_z": 3140,
-     "baustein": "Platte",
+     "name": "Hinter dem großen Block in eine Rinne der Westseite",
+     "von_z": 2950,
+     "bis_z": 3000,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Kleine Kamine der Westseite in der Felssturzzone",
+     "von_z": 3000,
+     "bis_z": 3050,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Kurze steile Wand zurück an die Kante (6- oder A0, Haken)",
+     "von_z": 3050,
+     "bis_z": 3075,
+     "baustein": "Steile Wand",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 4,
+     "steil_grad": 75,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
@@ -622,10 +864,26 @@
      "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/"
     },
     {
-     "name": "Aufschwung und Umgehung des Vorgipfels",
-     "von_z": 3140,
-     "bis_z": 3230,
-     "baustein": "Quergang",
+     "name": "Schneide am hellen Fels vorbei",
+     "von_z": 3075,
+     "bis_z": 3150,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Glatte Platte mit Rissen und zwei Haken, dann gebrochene Verschneidung",
+     "von_z": 3150,
+     "bis_z": 3235,
+     "baustein": "Platte",
      "fels": 4,
      "eis": 0,
      "steil_grad": 55,
@@ -635,12 +893,12 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/"
+     "quelle": "https://www.gulliver.it/?p=163359"
     },
     {
-     "name": "Gipfelkamm",
-     "von_z": 3230,
-     "bis_z": 3308,
+     "name": "Flacher werdende Schneide",
+     "von_z": 3235,
+     "bis_z": 3260,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
@@ -651,20 +909,55 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/"
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Am Westturm in die Nordostseite und auf einem Band herum",
+     "von_z": 3260,
+     "bis_z": 3265,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=163359"
+    },
+    {
+     "name": "Etwa 100 m Geröll und Blöcke zum Gipfel",
+     "von_z": 3265,
+     "bis_z": 3308,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/",
+     "laenge_m": 100
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=163359",
     "https://www.bergsteigen.com/touren/klettern/piz-badile-nordkante/",
+    "https://www.alpenverein.de/243-11",
     "https://en.wikipedia.org/wiki/Piz_Badile"
    ],
    "gesucht": [
-    "Pizzo Badile Spigolo Nord descrizione tiri; via Molteni parete sud-est 1935; via normale parete sud; prima salita 1867 Coolidge",
-    "Piz Badile Pilastro a goccia prima salita 1968 nord-ovest Wassertropfen Pfeiler Erstbegehung",
-    "Piz Badile Nordwestwand Wassertropfen Pfeiler 1968 Erstbegehung Route"
+    "Piz Badile Nordkante Seillängen Topo Beschreibung Risschlüssel Vorgipfel",
+    "Piz Badile North Ridge pitch description slabs chimney notch summit trip report",
+    "Pizzo Badile spigolo nord relazione tiri traversata camino placca"
    ],
-   "offen": "4. August 1923."
+   "offen": "4. August 1923. 20 bis 25 Seillängen, rund 1100 bis 1200 m Kletterlänge. Höhen außer Hütte, Sattel und Gipfel geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTHEAST_FACE_CASSIN_ROUTE",
@@ -679,7 +972,7 @@
    "grad_original": "VI+ oder VI A0",
    "grad_uiaa": 6,
    "wert_fels": 6,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": true,
@@ -729,87 +1022,295 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über das Band zum Einstieg",
+     "name": "Zustieg über die ersten Längen der Nordkante und kurz hinab auf das Band",
      "von_z": 1904,
      "bis_z": 2560,
      "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
+     "quelle": "https://www.bergsteigen.com/touren/klettern/piz-badile-cassin/"
     },
     {
-     "name": "Rébuffat-Verschneidung V+",
+     "name": "IV+ Schrofen und Verschneidungskamin",
      "von_z": 2560,
-     "bis_z": 2660,
-     "baustein": "Verschneidung",
-     "fels": 6,
+     "bis_z": 2596,
+     "baustein": "Kamin",
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 3,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
-    },
-    {
-     "name": "Rampenriss und Platten",
-     "von_z": 2660,
-     "bis_z": 2850,
-     "baustein": "Riss",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
+     "steil_grad": 60,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
     },
     {
-     "name": "Senkrechte Verschneidung VI+ über dem Mittelband",
-     "von_z": 2850,
-     "bis_z": 2950,
+     "name": "Rébuffat-Verschneidung und Rissplatte V",
+     "von_z": 2596,
+     "bis_z": 2633,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Schräge Risserampe IV",
+     "von_z": 2633,
+     "bis_z": 2669,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Querung mit kleinem Dach VI",
+     "von_z": 2669,
+     "bis_z": 2706,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Schuppen, kleine Verschneidungen und Platte V+",
+     "von_z": 2706,
+     "bis_z": 2742,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Grasige Platten und Kante IV+",
+     "von_z": 2742,
+     "bis_z": 2779,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Gegliederte Platten IV+",
+     "von_z": 2779,
+     "bis_z": 2815,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Rissverschneidung VI+, Schlüssel",
+     "von_z": 2815,
+     "bis_z": 2852,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
-     "griffe": 4,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
     },
     {
-     "name": "Kamine und Rinnen",
-     "von_z": 2950,
-     "bis_z": 3180,
-     "baustein": "Kamin",
+     "name": "Verschneidung mit Schuppen V+",
+     "von_z": 2852,
+     "bis_z": 2888,
+     "baustein": "Verschneidung",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 75,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
     },
     {
-     "name": "Nordkante zum Gipfel",
+     "name": "Verschneidung, Dach und Schuppe VI",
+     "von_z": 2888,
+     "bis_z": 2925,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Platte und grasiger Querriss IV+",
+     "von_z": 2925,
+     "bis_z": 2961,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Runde Kante und Rinne IV+",
+     "von_z": 2961,
+     "bis_z": 2998,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Enger Kaminwinkel VI",
+     "von_z": 2998,
+     "bis_z": 3034,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Kamin und Mäuerchen V+",
+     "von_z": 3034,
+     "bis_z": 3071,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Rissiger Kamin V",
+     "von_z": 3071,
+     "bis_z": 3107,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Platte und Verschneidung IV",
+     "von_z": 3107,
+     "bis_z": 3144,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Verschneidungskamin zum Nordgrat IV",
+     "von_z": 3144,
+     "bis_z": 3180,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/"
+    },
+    {
+     "name": "Etwa 200 m auf dem Nordgrat zum Gipfel",
      "von_z": 3180,
      "bis_z": 3308,
      "baustein": "Felsgrat",
@@ -822,21 +1323,23 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/",
+     "laenge_m": 200
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/",
+    "https://www.gulliver.it/itinerari/badile-pizzo-via-cassin/2012/08/18/130150/",
     "https://www.bergsteigen.com/touren/klettern/piz-badile-cassin/",
+    "https://www.vielunghe.com/pizzo-badile-parete-nord-est-via-cassin/",
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Pizzo Badile Spigolo Nord descrizione tiri; via Molteni parete sud-est 1935; via normale parete sud; prima salita 1867 Coolidge",
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Piz Badile via Cassin parete nord-est relazione tiro per tiro diedro nevaio centrale camini",
+    "Piz Badile Cassin Route pitch by pitch Rebuffat corner snowfield chimneys topo",
+    "Piz Badile Cassin Nordostwand Seillängen Schneefeld Kamine Ausstieg Beschreibung"
    ],
-   "offen": "Juli 1937, drei Tage. Molteni und Valsecchi starben beim Abstieg."
+   "offen": "Juli 1937, drei Tage. Molteni und Valsecchi starben beim Abstieg. Vom Sattel geht es kurz runter auf das Band. Höhen der Seillängen geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_SOUTHEAST_FACE_MOLTENI_ROUTE",
@@ -851,7 +1354,7 @@
    "grad_original": "V+",
    "grad_uiaa": 5,
    "wert_fels": 5,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": true,
@@ -894,73 +1397,193 @@
    ],
    "abschnitte": [
     {
-     "name": "Vom Rifugio Gianetti zum Wandfuß",
+     "name": "Vom Rifugio Gianetti über Platten und Schneefeld zum Wandfuß",
      "von_z": 2534,
      "bis_z": 2900,
      "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 1,
-     "steil_grad": 30,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/badile-molteni1.pdf"
-    },
-    {
-     "name": "Kleine Verschneidung und Stufenrampe",
-     "von_z": 2900,
-     "bis_z": 3000,
-     "baustein": "Verschneidung",
-     "fels": 5,
      "eis": 0,
-     "steil_grad": 65,
-     "griffe": 3,
+     "steil_grad": 30,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/badile-molteni1.pdf"
+     "quelle": "https://www.gulliver.it/?p=203558"
     },
     {
-     "name": "Platten am Felsknopf",
-     "von_z": 3000,
-     "bis_z": 3100,
+     "name": "Gestufter Riss nach rechts III",
+     "von_z": 2900,
+     "bis_z": 2921,
+     "baustein": "Riss",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 35
+    },
+    {
+     "name": "Platten zur Verschneidung IV+",
+     "von_z": 2921,
+     "bis_z": 2949,
      "baustein": "Platte",
      "fels": 4,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 3,
+     "steil_grad": 60,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/badile-molteni1.pdf"
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 45
     },
     {
-     "name": "Quergang nach links V+",
-     "von_z": 3100,
-     "bis_z": 3140,
+     "name": "Verschneidung, dann links IV+",
+     "von_z": 2949,
+     "bis_z": 2967,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 30
+    },
+    {
+     "name": "Drei Plattenlängen III und IV",
+     "von_z": 2967,
+     "bis_z": 3028,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 100
+    },
+    {
+     "name": "Erste rissige Verschneidung IV+",
+     "von_z": 3028,
+     "bis_z": 3050,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 35
+    },
+    {
+     "name": "Zweite rissige Verschneidung IV+",
+     "von_z": 3050,
+     "bis_z": 3071,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 35
+    },
+    {
+     "name": "Quergang V und heikler Ausstieg",
+     "von_z": 3071,
+     "bis_z": 3092,
      "baustein": "Quergang",
      "fels": 5,
      "eis": 0,
      "steil_grad": 70,
-     "griffe": 4,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/badile-molteni1.pdf"
+     "quelle": "https://www.gulliver.it/?p=203558"
     },
     {
-     "name": "Sporn zum Biwak und Gipfel",
-     "von_z": 3140,
-     "bis_z": 3308,
+     "name": "Verschneidung und kleiner Überhang IV+",
+     "von_z": 3092,
+     "bis_z": 3117,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 40
+    },
+    {
+     "name": "Über den abgelösten Block in die Scharte",
+     "von_z": 3117,
+     "bis_z": 3138,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558"
+    },
+    {
+     "name": "Platten an der Pfeilerkante IV",
+     "von_z": 3138,
+     "bis_z": 3166,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 45
+    },
+    {
+     "name": "Weiter an der Pfeilerkante",
+     "von_z": 3166,
+     "bis_z": 3193,
      "baustein": "Felsgrat",
      "fels": 4,
      "eis": 0,
@@ -971,21 +1594,73 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/badile-molteni1.pdf"
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 45
+    },
+    {
+     "name": "Um einen kleinen Pfeiler rechts herum III",
+     "von_z": 3193,
+     "bis_z": 3221,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 45
+    },
+    {
+     "name": "15 m leicht zum Ende der Route",
+     "von_z": 3221,
+     "bis_z": 3230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558",
+     "laenge_m": 15
+    },
+    {
+     "name": "Grat III bis IV+ zum gelben Biwak und Gipfel",
+     "von_z": 3230,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=203558"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=203558",
     "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/badile-molteni1.pdf",
     "https://www.summitpost.org/south-est-wall-molteni-route/301137",
     "https://www.montagna.tv/190575/pizzo-badile/"
    ],
    "gesucht": [
-    "Pizzo Badile Spigolo Nord descrizione tiri; via Molteni parete sud-est 1935; via normale parete sud; prima salita 1867 Coolidge",
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Piz Badile via Molteni Valsecchi parete sud-est relazione lunghezze diedro placche",
+    "Molteni route Piz Badile southeast face pitches traverse ridge description",
+    "Piz Badile Molteni 1935 Südostwand Route Seillängen Beschreibung"
    ],
-   "offen": "16. und 17. August 1935."
+   "offen": "16. und 17. August 1935. Höhen der Seillängen geschätzt."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_BRAMANI_NORDWEST",
@@ -1114,11 +1789,9 @@
     "https://services.thebmc.co.uk/major-new-route-on-piz-badile"
    ],
    "gesucht": [
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest",
-    "Ringo Star Badile parete nord-ovest prima salita anno apritori",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Piz Badile Nordwestwand Bramani Castiglioni 1937 via relazione parete"
    ],
-   "offen": "1937, kurz nach der Cassin. Grad geschätzt, erste Route der Nordwestwand."
+   "offen": "1937, kurz nach der Cassin. Grad geschätzt, erste Route der Nordwestwand. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_CORTI_BATTAGLIA",
@@ -1270,11 +1943,9 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile via Corti Battaglia 1953 parete est relazione diedri tiri"
    ],
-   "offen": "17. und 18. August 1953, erste Route durch die Ostwand. Battaglia starb durch Blitz. Topos widersprechen sich, Linie angenähert. Üblich ist auch der Zustieg vom Rifugio Gianetti."
+   "offen": "17. und 18. August 1953, erste Route durch die Ostwand. Battaglia starb durch Blitz. Topos widersprechen sich, Linie angenähert. Üblich ist auch der Zustieg vom Rifugio Gianetti. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTHWEST_FACE_PFEILER_DES_WASSERTROPFENS",
@@ -1402,13 +2073,11 @@
     "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
    ],
    "gesucht": [
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest",
-    "Piz Badile Pilastro a goccia prima salita 1968 nord-ovest Wassertropfen Pfeiler Erstbegehung",
-    "Piz Badile Nordwestwand Wassertropfen Pfeiler 1968 Erstbegehung Route",
-    "Badile Via Chiara Pilastro a goccia 1976 Miotti Merizzi difficoltà relazione"
+    "Piz Badile Pilastro a goccia Nordwestwand Wassertropfenpfeiler Route Seillängen",
+    "Piz Badile Pilar of the Water Drop route description pitches northwest face Gotta d'acqua",
+    "Badile pilastro a goccia parete nord-ovest 1968 relazione tiri"
    ],
-   "offen": "Jahr unsicher. In unserer Liste steht 1968, dafür fand sich keine Quelle. Via Chiara am selben Pfeiler ist von 1976. Grad nach SummitPost."
+   "offen": "Jahr unsicher. In unserer Liste steht 1968, dafür fand sich keine Quelle. Via Chiara am selben Pfeiler ist von 1976. Grad nach SummitPost. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_ENE_SPUR_VIA_DEL_FRATELLO",
@@ -1560,11 +2229,11 @@
     "https://www.summitpost.org/pizzo-badile-north-side-routes/541107/c-151179"
    ],
    "gesucht": [
+    "Badile Via del Fratello 1970 parete est nord-est relazione tiri Gogna",
     "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione",
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione"
+    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
    ],
-   "offen": "14. bis 19. März 1970, zugleich erste Winterbegehung. Einzelne Abschnitte geschätzt."
+   "offen": "14. bis 19. März 1970, zugleich erste Winterbegehung. Einzelne Abschnitte geschätzt. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTHWEST_FACE_DE_ANGELIFRIGERIOREDAELLI",
@@ -1872,11 +2541,11 @@
     "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/"
    ],
    "gesucht": [
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione",
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione"
+    "Piz Badile Hiroshima via parete est 2 relazione placche tiri 7a",
+    "Hiroshima Piz Badile Libera 1993 Nordostwand Plattenroute Seillängen",
+    "Hiroshima route Piz Badile slab pitches Libera description"
    ],
-   "offen": "Jahr 1995 nach Planetmountain und Montblanclines, eine Liste nennt 1993."
+   "offen": "Jahr 1995 nach Planetmountain und Montblanclines, eine Liste nennt 1993. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_AMORE_DI_VETRO",
@@ -1891,7 +2560,7 @@
    "grad_original": "M5 R, 800 m",
    "grad_uiaa": 5,
    "wert_fels": 5,
-   "wert_eis": 5,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "rinne",
    "vor_1963": false,
@@ -1941,97 +2610,131 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über die Schulter der Nordkante",
+     "name": "Zustieg zur Schulter der Nordkante",
      "von_z": 1904,
      "bis_z": 2560,
      "baustein": "Weg und Geröll",
      "fels": 1,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 1,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/amore-di-vetro-eine-erstbegehung-am-pizzo-badile-2/"
-    },
-    {
-     "name": "Dünner Eisstreifen",
-     "von_z": 2560,
-     "bis_z": 2850,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 2,
-     "eis": 5,
-     "steil_grad": 75,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/amore-di-vetro-eine-erstbegehung-am-pizzo-badile-2/"
-    },
-    {
-     "name": "Gemischte Längen M5",
-     "von_z": 2850,
-     "bis_z": 3050,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 4,
-     "steil_grad": 75,
-     "griffe": 4,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/amore-di-vetro-eine-erstbegehung-am-pizzo-badile-2/"
-    },
-    {
-     "name": "Obere Eisspur",
-     "von_z": 3050,
-     "bis_z": 3180,
-     "baustein": "Rinne",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/it/notizie/alpinismo/amore-di-vetro-nuova-via-di-ghiaccio-e-misto-sul-pizzo-badile-per-marcel-schenk-e-simon-gietl.html"
-    },
-    {
-     "name": "Nordkante im Winter",
-     "von_z": 3180,
-     "bis_z": 3308,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 2,
-     "steil_grad": 50,
+     "eis": 0,
+     "steil_grad": 30,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/amore-di-vetro-eine-erstbegehung-am-pizzo-badile-2/"
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/amore-di-vetro/"
+    },
+    {
+     "name": "Dünnes Eis am Beginn",
+     "von_z": 2560,
+     "bis_z": 2700,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/amore-di-vetro-new-mixed-climb-on-pizzo-badile-by-marcel-schenk-and-simon-gietl.html"
+    },
+    {
+     "name": "Schwere Längen über vereiste Platten M5, kreuzt Cassin und Linea Bianca",
+     "von_z": 2700,
+     "bis_z": 2830,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/amore-di-vetro-new-mixed-climb-on-pizzo-badile-by-marcel-schenk-and-simon-gietl.html"
+    },
+    {
+     "name": "Schneefeld in der Wandmitte",
+     "von_z": 2830,
+     "bis_z": 2900,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/amore-di-vetro/"
+    },
+    {
+     "name": "Steiler Eisstreifen über dem Schneefeld",
+     "von_z": 2900,
+     "bis_z": 3060,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/amore-di-vetro/"
+    },
+    {
+     "name": "Oberer Teil rechts der Memento Mori, Längen bis 100 m gleichzeitig",
+     "von_z": 3060,
+     "bis_z": 3200,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/amore-di-vetro-new-mixed-climb-on-pizzo-badile-by-marcel-schenk-and-simon-gietl.html"
+    },
+    {
+     "name": "Zum winterlichen Gipfel",
+     "von_z": 3200,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergsteigen.com/news/expeditionen/amore-di-vetro/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/amore-di-vetro-new-mixed-climb-on-pizzo-badile-by-marcel-schenk-and-simon-gietl.html",
+    "https://www.bergsteigen.com/news/expeditionen/amore-di-vetro/",
     "https://govertical.ch/stories/amore-di-vetro-eine-erstbegehung-am-pizzo-badile-2/",
     "https://www.planetmountain.com/it/notizie/alpinismo/amore-di-vetro-nuova-via-di-ghiaccio-e-misto-sul-pizzo-badile-per-marcel-schenk-e-simon-gietl.html"
    ],
    "gesucht": [
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione",
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione"
+    "Piz Badile Amore di Vetro 2016 couloir ice mixed line northeast face pitches",
+    "Amore di Vetro Piz Badile Schenk Gietl Erstbegehung Eis Seillängen Schneefeld",
+    "Amore di Vetro Pizzo Badile nuova via misto Schenk Gietl 2016 tiri"
    ],
-   "offen": "16. November 2016, Wintergelände. Höhen geschätzt."
+   "offen": "16. November 2016, 800 m, M5 R. Geht nur bei Eis. Höhen geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_PANORAMICA",
@@ -2310,164 +3013,204 @@
    "grad_original": "VI+ A1, frei 7b",
    "grad_uiaa": 8,
    "wert_fels": 8,
-   "wert_eis": 1,
+   "wert_eis": 2,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Capanna Sasc Furä",
-     "lat": 46.309,
-     "lon": 9.592,
+     "lat": 46.313,
+     "lon": 9.59,
      "z": 1904,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Fuß der Ostnordostwand im Cengalo-Couloir",
-     "lat": 46.2968,
-     "lon": 9.591,
+     "lat": 46.2958,
+     "lon": 9.5895,
      "z": 2730,
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Wandteil Ostnordost",
-     "lat": 46.2962,
-     "lon": 9.5901,
-     "z": 2900,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Oberer Wandteil Ostnordost",
+     "name": "Ende des Fingerrisses",
      "lat": 46.2956,
-     "lon": 9.5892,
-     "z": 3090,
+     "lon": 9.5888,
+     "z": 2890,
      "genau": "geschätzt"
     },
     {
-     "name": "Ende der Wand unter dem Grat",
-     "lat": 46.2952,
-     "lon": 9.5888,
-     "z": 3190,
+     "name": "Fuß der großen Verschneidung",
+     "lat": 46.2955,
+     "lon": 9.5884,
+     "z": 2985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Wand",
+     "lat": 46.2953,
+     "lon": 9.5878,
+     "z": 3150,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zum Couloir",
+     "name": "Zustieg durch das Cengalo-Couloir",
      "von_z": 1904,
      "bis_z": 2730,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 35,
+     "eis": 2,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/"
+     "quelle": "https://www.gulliver.it/?p=409007"
     },
     {
-     "name": "Fingerriss",
+     "name": "Fünf Längen an einem fast durchgehenden Fingerriss",
      "von_z": 2730,
-     "bis_z": 2920,
+     "bis_z": 2885,
      "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
-     "griffe": 3,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/"
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 170
     },
     {
-     "name": "Schwere Platten zum roten Dach",
-     "von_z": 2920,
-     "bis_z": 3020,
+     "name": "Nach rechts auf Platten zum roten Dach",
+     "von_z": 2885,
+     "bis_z": 2945,
      "baustein": "Platte",
-     "fels": 6,
+     "fels": 7,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 4,
-     "haken": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/"
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 65
     },
     {
-     "name": "Schlüsselverschneidung 7b",
-     "von_z": 3020,
-     "bis_z": 3130,
-     "baustein": "Verschneidung",
-     "fels": 8,
+     "name": "Quergang links unter dem Dach, ungesichert",
+     "von_z": 2945,
+     "bis_z": 2972,
+     "baustein": "Quergang",
+     "fels": 7,
      "eis": 0,
-     "steil_grad": 85,
-     "griffe": 5,
+     "steil_grad": 80,
+     "griffe": 2,
      "haken": 2,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/"
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 30
     },
     {
-     "name": "Kleiner Überhang",
-     "von_z": 3130,
-     "bis_z": 3190,
-     "baustein": "Dach und Überhang",
-     "fels": 7,
+     "name": "100 m Verschneidung, Schlüssel 7b",
+     "von_z": 2972,
+     "bis_z": 3063,
+     "baustein": "Verschneidung",
+     "fels": 8,
      "eis": 0,
-     "steil_grad": 90,
-     "griffe": 3,
+     "steil_grad": 85,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/"
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 100
     },
     {
-     "name": "Brüchiger Grat zum Gipfel",
-     "von_z": 3190,
+     "name": "Kleiner Überhang nach links",
+     "von_z": 3063,
+     "bis_z": 3095,
+     "baustein": "Dach und Überhang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 35
+    },
+    {
+     "name": "Zwei leichte, lose Längen zum Grat",
+     "von_z": 3095,
+     "bis_z": 3150,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 60
+    },
+    {
+     "name": "Rund 250 m Grat zum Gipfel",
+     "von_z": 3150,
      "bis_z": 3308,
      "baustein": "Felsgrat",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 40,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/"
+     "quelle": "https://www.gulliver.it/?p=409007",
+     "laenge_m": 250
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=409007",
     "https://www.gulliver.it/itinerari/badile-pizzo-diretta-del-popolo/",
     "https://www.montblanclines.com/products/piz-badile-north-face",
     "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
    ],
    "gesucht": [
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione",
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Diretta del Popolo relazione tiri diedro strapiombo parete est",
+    "Diretta del Popolo Badile Fazzini 1987 fessura tetto rosso diedro 100 m",
+    "Piz Badile Diretta del Popolo free ascent Libera pitches ENE face"
    ],
-   "offen": "1987. Frei geklettert von Rossano Libera."
+   "offen": "1987. Frei geklettert von Rossano Libera. Höhen geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_VIA_BELICAKOLLER",
@@ -2619,11 +3362,11 @@
     "https://www.planetmountain.com/en/news/events/igor-koller-awarded-prestigious-paul-preuss-prize-2026.html"
    ],
    "gesucht": [
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione",
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile via Belica Koller 1975 parete est relazione fessure tiri",
+    "Piz Badile Koller Belica 1975 east face route description pitches crack",
+    "Piz Badile Ostwand Koller Belica Weg Seillängen Risse"
    ],
-   "offen": "1. und 2. August 1975. Einzelne Abschnitte geschätzt."
+   "offen": "1. und 2. August 1975. Einzelne Abschnitte geschätzt. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_ENGLISH_ROUTE",
@@ -2775,11 +3518,11 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione",
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Via degli Inglesi Badile relazione tiri diedro finale Isherwood Kosterlitz lunghezze",
+    "Piz Badile English Route 1968 Isherwood Kosterlitz pitches corner description",
+    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione"
    ],
-   "offen": "8. und 9. Juli 1968."
+   "offen": "8. und 9. Juli 1968. Keine Quelle nennt die Seillängen, Verlauf bleibt grob. Belegt ist nur ein durchgehendes Riss- und Verschneidungssystem."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_VIA_NARDELLA",
@@ -2801,140 +3544,206 @@
    "wegpunkte": [
     {
      "name": "Capanna Sasc Furä",
-     "lat": 46.309,
-     "lon": 9.592,
+     "lat": 46.313,
+     "lon": 9.59,
      "z": 1904,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Fuß der Ostnordostwand im Cengalo-Couloir",
-     "lat": 46.2968,
-     "lon": 9.591,
+     "lat": 46.2958,
+     "lon": 9.5895,
      "z": 2730,
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Wandteil Ostnordost",
-     "lat": 46.2962,
-     "lon": 9.5901,
+     "name": "Beginn des steilen Mittelteils",
+     "lat": 46.2956,
+     "lon": 9.5887,
      "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Wandteil Ostnordost",
-     "lat": 46.2956,
-     "lon": 9.5892,
-     "z": 3090,
+     "name": "Großes Dach",
+     "lat": 46.2954,
+     "lon": 9.5882,
+     "z": 3040,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg auf den Ostgrat",
-     "lat": 46.295,
-     "lon": 9.5885,
-     "z": 3220,
+     "name": "Ende der Schwierigkeiten",
+     "lat": 46.2953,
+     "lon": 9.5878,
+     "z": 3130,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zum Couloir",
+     "name": "Von Süden über den Colle del Cengalo und durch das Couloir",
      "von_z": 1904,
      "bis_z": 2730,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/"
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
     },
     {
-     "name": "Sockel wie Hiroshima",
+     "name": "Erste Länge der Hiroshima 6a",
      "von_z": 2730,
-     "bis_z": 2860,
+     "bis_z": 2765,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 4,
-     "haken": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/"
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
     },
     {
-     "name": "Verschneidungssystem mit Dach",
-     "von_z": 2860,
-     "bis_z": 3060,
-     "baustein": "Dach und Überhang",
+     "name": "Zweite Länge der Hiroshima 6c+",
+     "von_z": 2765,
+     "bis_z": 2800,
+     "baustein": "Platte",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 95,
-     "griffe": 4,
-     "haken": 2,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/"
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
     },
     {
-     "name": "Obere Verschneidungen",
-     "von_z": 3060,
-     "bis_z": 3220,
-     "baustein": "Verschneidung",
-     "fels": 6,
+     "name": "Leichterer erster Teil",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Leichter Fels",
+     "fels": 5,
      "eis": 0,
-     "steil_grad": 80,
-     "griffe": 4,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/"
-    },
-    {
-     "name": "Grat zum Gipfel",
-     "von_z": 3220,
-     "bis_z": 3308,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 60,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/"
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
+    },
+    {
+     "name": "Senkrechte bis leicht überhängende Längen",
+     "von_z": 2900,
+     "bis_z": 3030,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 90,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
+    },
+    {
+     "name": "Größtes Dach, Stand nach 35 m",
+     "von_z": 3030,
+     "bis_z": 3065,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 100,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/",
+     "laenge_m": 35
+    },
+    {
+     "name": "Leicht überhängende glatte Platte, früher Hakenleiter",
+     "von_z": 3065,
+     "bis_z": 3095,
+     "baustein": "Platte",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
+    },
+    {
+     "name": "Ausgesetzte Variante bis zum Ende der Schwierigkeiten",
+     "von_z": 3095,
+     "bis_z": 3130,
+     "baustein": "Quergang",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
+    },
+    {
+     "name": "Letzte fünf Längen zum Gipfel",
+     "von_z": 3130,
+     "bis_z": 3308,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.lacrux.com/klettern/erste-freie-begehung-der-route-free-nardella-am-piz-badile-durch-marcel-schenk-und-david-hefti/",
     "https://govertical.ch/stories/free-nardella-die-schwierigste-freikletterroute-am-pizzo-badile-2/",
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione",
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione"
+    "Via Nardella Badile 1973 Chiappa Martinelli Scarabelli pilastro est-nord-est tiri artificiale",
+    "Pizzo Badile Nardella pillar free climbing Schenk Hefti topo pitches 7b+",
+    "Piz Badile Free Nardella Seillängen Dach Überhang govertical Nordostpfeiler"
    ],
-   "offen": "9. bis 13. September 1973. Abschnitte teilweise geschätzt."
+   "offen": "9. bis 13. September 1973, damals technisch (A3). 2019 frei bis 7b+, rund 900 m. Höhen geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_MEMENTO_MORI",
@@ -2949,148 +3758,150 @@
    "grad_original": "VI+ A3",
    "grad_uiaa": 8,
    "wert_fels": 8,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "rinne",
    "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Capanna Sasc Furä",
-     "lat": 46.309,
-     "lon": 9.592,
+     "lat": 46.313,
+     "lon": 9.59,
      "z": 1904,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Band unter der Nordostwand",
-     "lat": 46.29861,
-     "lon": 9.58944,
+     "lat": 46.2978,
+     "lon": 9.5885,
      "z": 2560,
      "genau": "geschätzt"
     },
     {
-     "name": "Mittelband der Nordostwand",
-     "lat": 46.29694,
-     "lon": 9.58889,
-     "z": 2850,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Zentrale Mulde",
-     "lat": 46.2959,
+     "name": "Große Dächer",
+     "lat": 46.297,
      "lon": 9.5886,
-     "z": 3050,
+     "z": 2720,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg auf die Nordkante",
-     "lat": 46.2954,
-     "lon": 9.58785,
-     "z": 3180,
+     "name": "Große Rinne in der Wandmitte",
+     "lat": 46.2962,
+     "lon": 9.5882,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kessel unter dem höchsten Punkt",
+     "lat": 46.2955,
+     "lon": 9.5874,
+     "z": 3150,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über das Band",
+     "name": "Zustieg über die Nordkante auf das Band",
      "von_z": 1904,
      "bis_z": 2560,
      "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montagna.tv/190575/pizzo-badile/"
+     "quelle": "https://www.montagna.tv/?p=42126"
     },
     {
-     "name": "Große Dächer am Fuß, technisch",
+     "name": "Riesige Überhänge und Dächer, lange technisch (A3)",
      "von_z": 2560,
-     "bis_z": 2720,
+     "bis_z": 2740,
      "baustein": "Dach und Überhang",
      "fels": 8,
      "eis": 0,
-     "steil_grad": 95,
-     "griffe": 5,
+     "steil_grad": 100,
+     "griffe": 2,
      "haken": 2,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pizzo-badile-first-solo-of-memento-mori-by-rossano-libera.html"
     },
     {
-     "name": "Zentrale große Rinne",
-     "von_z": 2720,
-     "bis_z": 3050,
+     "name": "Steile Wand über den Dächern",
+     "von_z": 2740,
+     "bis_z": 2840,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/pizzo-badile-first-solo-of-memento-mori-by-rossano-libera.html"
+    },
+    {
+     "name": "Entlang der großen Rinne in der Wandmitte",
+     "von_z": 2840,
+     "bis_z": 3120,
      "baustein": "Rinne",
      "fels": 6,
-     "eis": 1,
+     "eis": 0,
      "steil_grad": 70,
-     "griffe": 4,
-     "haken": 1,
-     "fest": "normal",
+     "griffe": 2,
+     "haken": 2,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
+     "quelle": "https://www.montagna.tv/?p=42126"
     },
     {
-     "name": "Oberer Teil der Rinne",
-     "von_z": 3050,
-     "bis_z": 3180,
+     "name": "Gipfelkessel mit Steinschlag, direkt zum Gipfel",
+     "von_z": 3120,
+     "bis_z": 3308,
      "baustein": "Kamin",
      "fels": 5,
-     "eis": 1,
-     "steil_grad": 70,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
-    },
-    {
-     "name": "Nordkante zum Gipfel",
-     "von_z": 3180,
-     "bis_z": 3308,
-     "baustein": "Felsgrat",
-     "fels": 4,
      "eis": 0,
-     "steil_grad": 45,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
-     "fest": "normal",
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/piz-badile-north-face"
+     "quelle": "https://www.montagna.tv/?p=42126"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.montagna.tv/?p=42126",
+    "https://www.planetmountain.com/en/news/alpinism/pizzo-badile-first-solo-of-memento-mori-by-rossano-libera.html",
     "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html",
     "https://www.montagna.tv/190575/pizzo-badile/",
     "https://thebmc.co.uk/first-solo-of-legendary-route-on-northeast-face-of-piz-badile"
    ],
    "gesucht": [
-    "Pizzo Badile via degli Inglesi relazione tiri 7b; Memento Mori Rybicka grande colatoio; via Belica Koller 1975 relazione",
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Memento Mori via parete nord-est 1980 relazione tetto camino",
+    "Memento Mori Piz Badile Route Dächer Riss Seillängen Libera Solo",
+    "Memento Mori Pizzo Badile direttissima prima salita 1980 cecoslovacchi parete nord-est"
    ],
-   "offen": "24. bis 26. August 1980."
+   "offen": "24. bis 26. August 1980. Direkte Linie durch die große Rinne bis zum Gipfel, sehr brüchig. Seillängen nennt keine Quelle. Höhen geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_FAVOLA_RIBELLE",
@@ -3241,11 +4052,11 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Favola Ribelle Pizzo Badile 1988 via nuova parete nord-est apritori",
+    "Badile Moscacieca via Favola Ribelle relazione tiri parete nord-est",
+    "Favola ribelle Badile Vitali Brambati 1988 placche VII relazione"
    ],
-   "offen": "23. Juli 1988, rund 700 m."
+   "offen": "23. Juli 1988, rund 700 m. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_MOSCACIECA",
@@ -3396,11 +4207,11 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Moscacieca Pizzo Badile 1986 via parete nord-est apritori tiri",
+    "Badile Moscacieca via Favola Ribelle relazione tiri parete nord-est",
+    "Moscacieca variante Linea Bianca Badile Vitali Carnati placca"
    ],
-   "offen": "3. August 1986, rund 400 m."
+   "offen": "3. August 1986, rund 400 m. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_LA_STORIA_LUNGA",
@@ -3548,7 +4359,7 @@
    "grad_original": "VII+, 6b",
    "grad_uiaa": 7,
    "wert_fels": 7,
-   "wert_eis": 1,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": false,
@@ -3591,97 +4402,114 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über das Band",
+     "name": "Zustieg über Sattel und eine Abseilstelle auf das Band",
      "von_z": 1904,
      "bis_z": 2560,
      "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/piz-badile-north-face"
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=5706"
     },
     {
-     "name": "Gut gesicherte Platten",
+     "name": "Erste Länge 6b+, Schlüssel",
      "von_z": 2560,
+     "bis_z": 2600,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=5706"
+    },
+    {
+     "name": "Mittlere Längen, Platten 5c mit wenig Haken",
+     "von_z": 2600,
      "bis_z": 2830,
      "baustein": "Platte",
      "fels": 6,
      "eis": 0,
      "steil_grad": 65,
-     "griffe": 4,
-     "haken": 4,
+     "griffe": 2,
+     "haken": 3,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/piz-badile-north-face"
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=5706"
     },
     {
-     "name": "Schlüssellängen 6b",
+     "name": "Dach 6b",
      "von_z": 2830,
-     "bis_z": 2950,
-     "baustein": "Verschneidung",
+     "bis_z": 2860,
+     "baustein": "Dach und Überhang",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 75,
-     "griffe": 4,
-     "haken": 1,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/piz-badile-north-face"
-    },
-    {
-     "name": "Leichtere Platten 5c",
-     "von_z": 2950,
-     "bis_z": 3080,
-     "baustein": "Platte",
-     "fels": 6,
-     "eis": 0,
-     "steil_grad": 60,
-     "griffe": 4,
+     "steil_grad": 95,
+     "griffe": 2,
      "haken": 4,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/piz-badile-north-face"
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=5706"
+    },
+    {
+     "name": "Obere Verschneidungen und Kamine 3 bis 5a zum Grat",
+     "von_z": 2860,
+     "bis_z": 3080,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=5706"
     },
     {
      "name": "Nordkante zum Gipfel",
      "von_z": 3080,
      "bis_z": 3308,
      "baustein": "Felsgrat",
-     "fels": 5,
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 55,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/piz-badile-north-face"
+     "quelle": "https://www.ukclimbing.com/articles/page.php?id=5706"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.ukclimbing.com/articles/page.php?id=5706",
     "https://www.montblanclines.com/products/piz-badile-north-face",
     "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
    ],
    "gesucht": [
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Piz Badile Panoramica Bianchi Frei 2003; La Storia Lunga Jakubec 2002; Dixan Crippa Spreafico relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Another Day in Paradise via relazione tiri placche parete nord-est 1991",
+    "Another Day in Paradise Badile Route Müller Zgraggen Seillängen Verschneidung",
+    "Another Day in Paradise Piz Badile Nordostwand Seillängen Topo 6b Platten"
    ],
-   "offen": "19. Juli 1991. Höhen geschätzt."
+   "offen": "19. Juli 1991. 15 Seillängen, rund 600 m bis zum Grat. Höhen geschätzt."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_PETER_PAN",
@@ -3809,11 +4637,11 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Peter Pan Pizzo Badile 1986 via parete nord-est vena bianca tiri",
+    "Badile Peter Pan Neverland vie parete nord-est paolo-sonja relazione tiri",
+    "paolo-sonja Badile Peter Pan relazione lunghezze placche diedro bianco"
    ],
-   "offen": "2. August 1986, rund 530 m."
+   "offen": "2. August 1986, rund 530 m. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "ROUTE_PIZ_BADILE_NORTH_FACE_DIXAN",
@@ -4109,57 +4937,96 @@
    "frei_bis_1962": null,
    "grad_original": "V bis VI",
    "grad_uiaa": 6,
-   "wert_fels": 6,
-   "wert_eis": 1,
+   "wert_fels": 7,
+   "wert_eis": 0,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": false,
    "wegpunkte": [
     {
      "name": "Capanna Sasc Furä",
-     "lat": 46.309,
-     "lon": 9.592,
+     "lat": 46.313,
+     "lon": 9.59,
      "z": 1904,
-     "genau": "geschätzt"
+     "genau": "belegt"
     },
     {
      "name": "Band unter der Nordostwand",
-     "lat": 46.29861,
-     "lon": 9.58944,
+     "lat": 46.2978,
+     "lon": 9.5885,
      "z": 2560,
      "genau": "geschätzt"
     },
     {
-     "name": "Weißer Streifen",
+     "name": "Abzweig von der Cassin",
      "lat": 46.297,
-     "lon": 9.5886,
-     "z": 2850,
+     "lon": 9.5884,
+     "z": 2720,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg auf die Nordkante",
-     "lat": 46.2954,
-     "lon": 9.58785,
-     "z": 3180,
+     "name": "Steilere Risse",
+     "lat": 46.2964,
+     "lon": 9.5882,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordkante am Ende der Linea Bianca",
+     "lat": 46.296,
+     "lon": 9.5872,
+     "z": 3100,
      "genau": "geschätzt"
     },
     {
      "name": "Gipfel Piz Badile",
-     "lat": 46.29478,
-     "lon": 9.58767,
+     "lat": 46.29503,
+     "lon": 9.58669,
      "z": 3308,
-     "genau": "geschätzt"
+     "genau": "belegt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über das Band",
+     "name": "Zustieg über die Nordkante auf das Band",
      "von_z": 1904,
      "bis_z": 2560,
      "baustein": "Weg und Geröll",
      "fels": 2,
-     "eis": 1,
-     "steil_grad": 40,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=272247"
+    },
+    {
+     "name": "Zwei Verschneidungen III+",
+     "von_z": 2560,
+     "bis_z": 2620,
+     "baustein": "Verschneidung",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=272247"
+    },
+    {
+     "name": "Zwei bis drei Längen wie die Cassin",
+     "von_z": 2620,
+     "bis_z": 2720,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -4169,31 +5036,80 @@
      "quelle": "https://www.climberland.net/lineabianca/lineabianca_it.htm"
     },
     {
-     "name": "Gemeinsame erste Längen mit der Cassin",
-     "von_z": 2560,
-     "bis_z": 2720,
-     "baustein": "Verschneidung",
+     "name": "Schräg links über Platten links des weißen Streifens, wenig Sicherung",
+     "von_z": 2720,
+     "bis_z": 2830,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=272247"
+    },
+    {
+     "name": "Leichtere ungesicherte Zone",
+     "von_z": 2830,
+     "bis_z": 2900,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=272247"
+    },
+    {
+     "name": "Steilere, schwer abzusichernde Risse bis 6b",
+     "von_z": 2900,
+     "bis_z": 3040,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/?p=272247"
+    },
+    {
+     "name": "50 m durchgehender Riss mit einer Stelle VI",
+     "von_z": 3040,
+     "bis_z": 3085,
+     "baustein": "Riss",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 70,
-     "griffe": 3,
+     "steil_grad": 75,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.climberland.net/lineabianca/lineabianca_it.htm"
+     "quelle": "https://www.climberland.net/lineabianca/lineabianca_it.htm",
+     "laenge_m": 50
     },
     {
-     "name": "Platten am weißen Streifen",
-     "von_z": 2720,
-     "bis_z": 3180,
-     "baustein": "Platte",
+     "name": "Querung VI und Band zum Grat, oft nass",
+     "von_z": 3085,
+     "bis_z": 3100,
+     "baustein": "Quergang",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 60,
-     "griffe": 4,
-     "haken": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 2,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -4201,8 +5117,8 @@
      "quelle": "https://www.climberland.net/lineabianca/lineabianca_it.htm"
     },
     {
-     "name": "Nordkante zum Gipfel",
-     "von_z": 3180,
+     "name": "Acht bis zehn Längen auf der Nordkante zum Gipfel",
+     "von_z": 3100,
      "bis_z": 3308,
      "baustein": "Felsgrat",
      "fels": 4,
@@ -4214,21 +5130,20 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.climberland.net/lineabianca/lineabianca_it.htm"
+     "quelle": "https://mono.gulliver.it/?p=272247"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://mono.gulliver.it/?p=272247",
     "https://www.climberland.net/lineabianca/lineabianca_it.htm",
     "https://www.montblanclines.com/products/piz-badile-north-face",
     "http://www.angeloelli.it/montagne/file/Pizzo%20Badile%20-%203308%20m.%20-%20(Gruppo%20Masino-Bregaglia-Disgrazia).html"
    ],
    "gesucht": [
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Linea Bianca 1978 via relazione placche striscia bianca tiri"
    ],
-   "offen": "22. Juli 1978."
+   "offen": "22. Juli 1978. Rund 900 m, 19 Seillängen bis zum Grat. Höhen geschätzt."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_VIA_DEI_FIORI",
@@ -4379,11 +5294,9 @@
     "https://www.planetmountain.com/en/news/events/igor-koller-awarded-prestigious-paul-preuss-prize-2026.html"
    ],
    "gesucht": [
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Badile Pfeiler des Wassertropfens nordwest 1968; De Angeli Frigerio Redaelli 1974; Via del Fratello 1970; Hiroshima 1995; Amore di Vetro 2016",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Diritto d'Autore Via dei Fiori parete nord-est relazione tiri"
    ],
-   "offen": "26. August 1978 nach einer polnischen Liste. Abschnitte geschätzt."
+   "offen": "26. August 1978 nach einer polnischen Liste. Abschnitte geschätzt. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_NEVERLAND",
@@ -4511,11 +5424,9 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "paolo-sonja Badile Neverland via relazione lunghezze"
    ],
-   "offen": "16. August 1986, rund 420 m."
+   "offen": "16. August 1986, rund 420 m. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_DIRITTO_D_AUTORE",
@@ -4643,11 +5554,9 @@
     "https://www.montblanclines.com/products/piz-badile-north-face"
    ],
    "gesucht": [
-    "Piz Badile Via dei Fiori Koller 1978 Linea Bianca; Felice Battaglia via Corti 1953; Neverland Diritto d'autore relazione",
-    "Piz Badile Dixan 1989 Crippa Spreafico; Tumiturbi 2004; Estasi Maspes Salini 1991; Panoramica Bianchi Frei 2003; La Storia Lunga 2002",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Diritto d'Autore Via dei Fiori parete nord-est relazione tiri"
    ],
-   "offen": "11. Juli 1987, rund 500 m."
+   "offen": "11. Juli 1987, rund 500 m. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_RINGO_STAR",
@@ -4662,7 +5571,7 @@
    "grad_original": "TD+, VI+",
    "grad_uiaa": 6,
    "wert_fels": 6,
-   "wert_eis": 1,
+   "wert_eis": 2,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": false,
@@ -4712,72 +5621,262 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg über den Gletscher",
+     "name": "Über den Trubinascagletscher unter den großen Diedro",
      "von_z": 1904,
      "bis_z": 2500,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
+     "eis": 2,
      "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "stein",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=3&id=49"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/"
     },
     {
-     "name": "Stufige Platten und Spornkante",
+     "name": "Rissige Verschneidung bis unter ein schräges Dach IV",
      "von_z": 2500,
-     "bis_z": 2750,
-     "baustein": "Platte",
-     "fels": 5,
+     "bis_z": 2540,
+     "baustein": "Verschneidung",
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 60,
-     "griffe": 3,
+     "steil_grad": 70,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://www.on-ice.it/onice/onice_view_itinerario.php?type=3&id=49"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 40
     },
     {
-     "name": "Steile Wandmitte",
-     "von_z": 2750,
-     "bis_z": 3050,
-     "baustein": "Steile Wand",
-     "fels": 6,
+     "name": "Links am Dach entlang, dann Quergang IV+",
+     "von_z": 2540,
+     "bis_z": 2570,
+     "baustein": "Quergang",
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 80,
-     "griffe": 4,
-     "haken": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/it/itinerari/ringo-star-pizzo-badile.html"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 30
     },
     {
-     "name": "Großer Schlussdiedro",
-     "von_z": 3050,
-     "bis_z": 3240,
+     "name": "Rissverschneidungen V",
+     "von_z": 2570,
+     "bis_z": 2621,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 50
+    },
+    {
+     "name": "Senkrechte Risse V",
+     "von_z": 2621,
+     "bis_z": 2671,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 50
+    },
+    {
+     "name": "Schuppe und Hakenverschneidung V",
+     "von_z": 2671,
+     "bis_z": 2732,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 60
+    },
+    {
+     "name": "Rechts haltend III",
+     "von_z": 2732,
+     "bis_z": 2802,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 70
+    },
+    {
+     "name": "Schräg rechts zu einem Riss III",
+     "von_z": 2802,
+     "bis_z": 2873,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 70
+    },
+    {
+     "name": "Riss zum Band und Quergang V",
+     "von_z": 2873,
+     "bis_z": 2933,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 60
+    },
+    {
+     "name": "Kleine Risse zum weißen Streifen IV+",
+     "von_z": 2933,
+     "bis_z": 2963,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 30
+    },
+    {
+     "name": "Quergänge, Risse und Platte V",
+     "von_z": 2963,
+     "bis_z": 3019,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 55
+    },
+    {
+     "name": "Platte zu zwei Bändern VI-",
+     "von_z": 3019,
+     "bis_z": 3079,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 3,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 60
+    },
+    {
+     "name": "Quergang zum Schlussdiedro IV",
+     "von_z": 3079,
+     "bis_z": 3119,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 40
+    },
+    {
+     "name": "Der Magnifico-Verschneidung folgen V+",
+     "von_z": 3119,
+     "bis_z": 3170,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 50
+    },
+    {
+     "name": "Verschneidung, Dach und zweite Verschneidung zur Nordkante VI",
+     "von_z": 3170,
+     "bis_z": 3230,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
      "steil_grad": 85,
-     "griffe": 4,
+     "griffe": 2,
      "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/it/itinerari/ringo-star-pizzo-badile.html"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
+     "laenge_m": 60
     },
     {
-     "name": "Grat zum Gipfel",
-     "von_z": 3240,
+     "name": "Nordgrat zum Gipfel",
+     "von_z": 3230,
      "bis_z": 3308,
      "baustein": "Felsgrat",
      "fels": 4,
@@ -4789,21 +5888,20 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.planetmountain.com/it/itinerari/ringo-star-pizzo-badile.html"
+     "quelle": "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/itinerari/badile-pizzo-ringo-star/2019/08/17/166140/",
     "https://www.planetmountain.com/it/notizie/alpinismo/ringo-star-pizzo-badile-capolavoro-tarcisio-fazzini.html",
     "https://www.planetmountain.com/it/itinerari/ringo-star-pizzo-badile.html",
     "http://www.on-ice.it/onice/onice_view_itinerario.php?type=3&id=49"
    ],
    "gesucht": [
-    "Ringo Star Badile parete nord-ovest prima salita anno apritori",
-    "Badile parete nord-ovest Pfeiler des Wassertropfens 1968 Erstbegeher; via Bramani Castiglioni 1937; Ringo Star; diedro nord-ovest",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Ringo Starr parete nord-ovest relazione diedro tiri"
    ],
-   "offen": "16. und 22. August 1985."
+   "offen": "16. und 22. August 1985. Oft nass, wenig Haken. 14 Seillängen bis zur Nordkante. Höhen geschätzt."
   },
   {
    "id": "MM_NEU_PIZ_BADILE_JUMAR_ISCARIOTA",
@@ -4931,11 +6029,9 @@
     "https://thebmc.co.uk/first-solo-of-legendary-route-on-northeast-face-of-piz-badile"
    ],
    "gesucht": [
-    "Badile Via Chiara Pilastro a goccia 1976 Miotti Merizzi difficoltà relazione",
-    "Ringo Star Badile parete nord-ovest prima salita anno apritori",
-    "Pizzo Badile via del Fratello Rusconi 1970 relazione tiri; via De Angeli Frigerio Redaelli 1974; Hiroshima Libera 1995 descrizione"
+    "Badile Jumar Iscariota parete nord-ovest pilastro relazione tiri A2"
    ],
-   "offen": "1986. Zweite Begehung erst viele Jahre später."
+   "offen": "1986. Zweite Begehung erst viele Jahre später. Keine Quelle nennt die Seillängen, Verlauf bleibt grob."
   }
  ],
  "bemerkung_orte": "Hütten und Gipfelbiwak. Höhen nach Quellen.",
