@@ -61,7 +61,7 @@
    "grad_original": "ZS-, III",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -74,6 +74,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Punkt 2812 unter dem Piz Umur",
+     "lat": 46.3915,
+     "lon": 9.884,
+     "z": 2812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Tschiervagletscher oberhalb der Spalten",
+     "lat": 46.3875,
+     "lon": 9.881,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Einstieg Eselsgrat",
      "lat": 46.386,
      "lon": 9.877,
@@ -81,7 +95,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Grosser Felsaufschwung",
+     "name": "Flache Gratschneide über dem Felsaufschwung",
      "lat": 46.383,
      "lon": 9.877,
      "z": 3400,
@@ -111,14 +125,30 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher zum Einstieg",
+     "name": "Moräne, Vadret da Tschierva bei etwa 2650, an P. 2812 vorbei zum Fuss des Umur Nordwestgrats",
      "von_z": 2583,
+     "bis_z": 2812,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Oberer Tschiervagletscher, bei etwa 3100 im weiten Bogen oberhalb der Spalten nach Westen",
+     "von_z": 2812,
      "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -127,15 +157,15 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Felsaufschwung und Kamin",
+     "name": "Grosser Felsaufschwung an der Kante oder links davon in der Ostflanke, II bis III",
      "von_z": 3250,
      "bis_z": 3400,
      "baustein": "Felsgrat",
      "fels": 3,
-     "eis": 1,
-     "steil_grad": 60,
+     "eis": 0,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 4,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -143,18 +173,18 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Firngrat zur Schulter",
+     "name": "Durch einen offenen Kamin westseitig hinab zum Ende des Grats, weiter zur Schulter",
      "von_z": 3400,
      "bis_z": 3598,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
@@ -175,13 +205,13 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Sattel und ausgesetzter Fels zum Hauptgipfel",
+     "name": "Kurz in den Sattel (bei Eis heikel), dann leicht, aber ausgesetzt zum Hauptgipfel",
      "von_z": 3917,
      "bis_z": 3937,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 50,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -193,16 +223,17 @@
    ],
    "stufe": "A",
    "quellen": [
-    "https://www.summitpost.org/piz-roseg/150740",
     "https://www.bergwelten.com/t/b/44177",
+    "https://www.summitpost.org/piz-roseg/150740",
+    "https://www.gulliver.it/?p=235247",
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
    ],
    "gesucht": [
-    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
-    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
-    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+    "Piz Roseg Eselsgrat Tourenbericht Schneekuppe Abseilen Seillängen Fuorcla",
+    "Pizzo Roseg Eselsgrat cresta nord-ovest relazione spalla nevosa cima passaggi III",
+    "Piz Roseg Eselsgrat northwest ridge climbing report rock step chimney shoulder Schneekuppe"
    ],
-   "offen": "1876 laut SummitPost. Die Liste führt 1865 und Nordostgrat, 1865 ist die erste Besteigung des Berges. Seit dem Bergsturz 2024 nicht begehbar."
+   "offen": "1876 laut SummitPost. Die Liste führt 1865 und Nordostgrat, 1865 ist die erste Besteigung des Berges. Seit dem Bergsturz 2024 laut SummitPost nicht begehbar. Schon früher wurde der Weg am Felsgrat nach Steinschlag neu gelegt. Abstieg über vier Abseilstellen zum Gletscher."
   },
   {
    "id": "MM_NEU_PIZ_ROSEG_LEICHTESTER_WEG",
@@ -217,7 +248,7 @@
    "grad_original": "ZS-",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -230,6 +261,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Punkt 2812 unter dem Piz Umur",
+     "lat": 46.3915,
+     "lon": 9.884,
+     "z": 2812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Tschiervagletscher oberhalb der Spalten",
+     "lat": 46.3875,
+     "lon": 9.881,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Einstieg Eselsgrat",
      "lat": 46.386,
      "lon": 9.877,
@@ -237,7 +282,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Grosser Felsaufschwung",
+     "name": "Flache Gratschneide über dem Felsaufschwung",
      "lat": 46.383,
      "lon": 9.877,
      "z": 3400,
@@ -267,14 +312,30 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher zum Einstieg",
+     "name": "Moräne, Vadret da Tschierva bei etwa 2650, an P. 2812 vorbei zum Fuss des Umur Nordwestgrats",
      "von_z": 2583,
+     "bis_z": 2812,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Oberer Tschiervagletscher, bei etwa 3100 im weiten Bogen oberhalb der Spalten nach Westen",
+     "von_z": 2812,
      "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -283,15 +344,15 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Felsaufschwung und Kamin",
+     "name": "Grosser Felsaufschwung an der Kante oder links davon in der Ostflanke, II bis III",
      "von_z": 3250,
      "bis_z": 3400,
      "baustein": "Felsgrat",
      "fels": 3,
-     "eis": 1,
-     "steil_grad": 60,
+     "eis": 0,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 4,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -299,18 +360,18 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Firngrat zur Schulter",
+     "name": "Durch einen offenen Kamin westseitig hinab zum Ende des Grats, weiter zur Schulter",
      "von_z": 3400,
      "bis_z": 3598,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
@@ -331,13 +392,13 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Sattel und ausgesetzter Fels zum Hauptgipfel",
+     "name": "Kurz in den Sattel (bei Eis heikel), dann leicht, aber ausgesetzt zum Hauptgipfel",
      "von_z": 3917,
      "bis_z": 3937,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 50,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -350,12 +411,13 @@
    "stufe": "A",
    "quellen": [
     "https://www.bergwelten.com/t/b/44177",
+    "https://www.summitpost.org/piz-roseg/150740",
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
    ],
    "gesucht": [
-    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
-    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
-    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+    "Piz Roseg Eselsgrat Tourenbericht Schneekuppe Abseilen Seillängen Fuorcla",
+    "Pizzo Roseg Eselsgrat cresta nord-ovest relazione spalla nevosa cima passaggi III",
+    "Piz Roseg Eselsgrat northwest ridge climbing report rock step chimney shoulder Schneekuppe"
    ],
    "offen": "Gleiche Linie wie der Eselsgrat. Stand vor dem Bergsturz 2024.",
    "gleich_wie": "ROUTE_PIZ_ROSEG_ESELSGRAT_NORTHEAST_RIDGE"
@@ -373,7 +435,7 @@
    "grad_original": "ZS-",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -386,6 +448,20 @@
      "genau": "geschätzt"
     },
     {
+     "name": "Punkt 2812 unter dem Piz Umur",
+     "lat": 46.3915,
+     "lon": 9.884,
+     "z": 2812,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Tschiervagletscher oberhalb der Spalten",
+     "lat": 46.3875,
+     "lon": 9.881,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
      "name": "Einstieg Eselsgrat",
      "lat": 46.386,
      "lon": 9.877,
@@ -393,7 +469,7 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Grosser Felsaufschwung",
+     "name": "Flache Gratschneide über dem Felsaufschwung",
      "lat": 46.383,
      "lon": 9.877,
      "z": 3400,
@@ -423,14 +499,30 @@
    ],
    "abschnitte": [
     {
-     "name": "Moräne und Gletscher zum Einstieg",
+     "name": "Moräne, Vadret da Tschierva bei etwa 2650, an P. 2812 vorbei zum Fuss des Umur Nordwestgrats",
      "von_z": 2583,
+     "bis_z": 2812,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.bergwelten.com/t/b/44177"
+    },
+    {
+     "name": "Oberer Tschiervagletscher, bei etwa 3100 im weiten Bogen oberhalb der Spalten nach Westen",
+     "von_z": 2812,
      "bis_z": 3250,
      "baustein": "Flacher Gletscher",
-     "fels": 1,
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
-     "griffe": 1,
+     "steil_grad": 25,
+     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
@@ -439,15 +531,15 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Felsaufschwung und Kamin",
+     "name": "Grosser Felsaufschwung an der Kante oder links davon in der Ostflanke, II bis III",
      "von_z": 3250,
      "bis_z": 3400,
      "baustein": "Felsgrat",
      "fels": 3,
-     "eis": 1,
-     "steil_grad": 60,
+     "eis": 0,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 4,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
@@ -455,18 +547,18 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Firngrat zur Schulter",
+     "name": "Durch einen offenen Kamin westseitig hinab zum Ende des Grats, weiter zur Schulter",
      "von_z": 3400,
      "bis_z": 3598,
-     "baustein": "Firngrat",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
@@ -487,13 +579,13 @@
      "quelle": "https://www.bergwelten.com/t/b/44177"
     },
     {
-     "name": "Sattel und ausgesetzter Fels zum Hauptgipfel",
+     "name": "Kurz in den Sattel (bei Eis heikel), dann leicht, aber ausgesetzt zum Hauptgipfel",
      "von_z": 3917,
      "bis_z": 3937,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 50,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
@@ -509,9 +601,9 @@
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
    ],
    "gesucht": [
-    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
-    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
-    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+    "Piz Roseg Eselsgrat Tourenbericht Schneekuppe Abseilen Seillängen Fuorcla",
+    "Pizzo Roseg Eselsgrat cresta nord-ovest relazione spalla nevosa cima passaggi III",
+    "Piz Roseg Eselsgrat northwest ridge climbing report rock step chimney shoulder Schneekuppe"
    ],
    "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert. Unten vier Abseilstellen neben dem Grat.",
    "gleich_wie": "ROUTE_PIZ_ROSEG_ESELSGRAT_NORTHEAST_RIDGE"
@@ -560,6 +652,13 @@
      "lat": 46.3752,
      "lon": 9.8855,
      "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel neben der Schneekuppe",
+     "lat": 46.3747,
+     "lon": 9.8815,
+     "z": 3880,
      "genau": "geschätzt"
     },
     {
@@ -620,34 +719,51 @@
      "quelle": "https://de.wikipedia.org/wiki/Piz_Roseg"
     },
     {
-     "name": "Gipfelwand",
+     "name": "Obere Wand in den Sattel neben der Schneekuppe",
      "von_z": 3700,
-     "bis_z": 3937,
+     "bis_z": 3880,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 55,
+     "steil_grad": 52,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": "eis",
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Piz_Roseg"
+     "quelle": "https://summitpost.org/mountain/150740"
+    },
+    {
+     "name": "Grat vom Sattel zum Hauptgipfel",
+     "von_z": 3880,
+     "bis_z": 3937,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/piz-roseg/150740"
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://en.wikipedia.org/wiki/Piz_Roseg",
     "https://de.wikipedia.org/wiki/Piz_Roseg",
-    "https://www.gipfelbuch.ch/routen/5002-piz-roseg-3937m-no-wand"
+    "https://www.gipfelbuch.ch/routen/5002-piz-roseg-3937m-no-wand",
+    "https://summitpost.org/mountain/150740"
    ],
    "gesucht": [
-    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
-    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
-    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+    "Piz Roseg Nordostwand Klucker Eiswand 1890 Tourenbericht Neigung Ausstieg Schneekuppe",
+    "Roseg parete nord-est Klucker Neruda relazione ghiaccio pendenza seraccata",
+    "Roseg (Pizzo) Neruda Kluker itinerario gulliver parete nord-est seracco terminale"
    ],
-   "offen": "16. Juli 1890, Wikipedia deutsch nennt den 16. Juni. 700 Meter. Die Liste führt Nordwand 1930, das ist nicht belegt."
+   "offen": "16. Juli 1890, Wikipedia deutsch nennt den 16. Juni. 700 Meter. Die Liste führt Nordwand 1930, das ist nicht belegt. Belegt sind nur das Serakband in halber Höhe und der Ausstieg in den Sattel neben der Schneekuppe. Keine Quelle nennt den Verlauf dazwischen."
   },
   {
    "id": "MM_NEU_PIZ_ROSEG_DIEMBERGER",
@@ -659,10 +775,10 @@
    "erstbegeher": "Kurt Diemberger und Karl Schönthaler",
    "rang_bis_1962": 4,
    "frei_bis_1962": null,
-   "grad_original": "SS, bis TD+ mit Eis 90 Grad",
-   "grad_uiaa": 5,
-   "wert_fels": 5,
-   "wert_eis": 6,
+   "grad_original": "D, III, Eis bis 55 Grad",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "wand",
    "vor_1963": true,
@@ -675,24 +791,38 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg unter dem Gipfel",
+     "name": "Bergschrund",
      "lat": 46.3765,
      "lon": 9.887,
-     "z": 3300,
+     "z": 3250,
      "genau": "geschätzt"
     },
     {
-     "name": "Unterer Serak",
-     "lat": 46.3755,
-     "lon": 9.8855,
-     "z": 3550,
+     "name": "Umgehung im Schnee links",
+     "lat": 46.376,
+     "lon": 9.886,
+     "z": 3450,
      "genau": "geschätzt"
     },
     {
-     "name": "Oberer Serak",
-     "lat": 46.3745,
-     "lon": 9.884,
+     "name": "Zweiter Felsriegel",
+     "lat": 46.3756,
+     "lon": 9.8852,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleine Felsinsel",
+     "lat": 46.3756,
+     "lon": 9.8835,
      "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneekuppe",
+     "lat": 46.3755,
+     "lon": 9.88,
+     "z": 3917,
      "genau": "geschätzt"
     },
     {
@@ -705,82 +835,117 @@
    ],
    "abschnitte": [
     {
-     "name": "Zustieg zum Wandfuss",
+     "name": "Zustieg von der Tschiervahütte über den Gletscher zum Bergschrund",
      "von_z": 2583,
-     "bis_z": 3300,
+     "bis_z": 3250,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+     "quelle": "https://www.gulliver.it/?p=454769"
     },
     {
-     "name": "Untere Wand mit Felsstellen IV+",
-     "von_z": 3300,
-     "bis_z": 3550,
+     "name": "Bergschrund links vom dreieckigen Serak, gerade hinauf, ersten Felsriegel links im Schnee umgehen",
+     "von_z": 3250,
+     "bis_z": 3450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "eis",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=454769"
+    },
+    {
+     "name": "Zweiter Felsriegel gerade oder leicht links, über Bänder nach links, III",
+     "von_z": 3450,
+     "bis_z": 3600,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 5,
-     "eis": 4,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 2,
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+     "quelle": "https://www.gulliver.it/?p=454769"
     },
     {
-     "name": "Steilstufe unter dem Serak",
-     "von_z": 3550,
+     "name": "Schneehang leicht rechts, an einer kleinen Felsinsel vorbei",
+     "von_z": 3600,
      "bis_z": 3750,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 0,
-     "eis": 6,
-     "steil_grad": 80,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
-    },
-    {
-     "name": "Gipfeleis",
-     "von_z": 3750,
-     "bis_z": 3937,
      "baustein": "Eiswand",
      "fels": 0,
-     "eis": 5,
-     "steil_grad": 65,
+     "eis": 4,
+     "steil_grad": 52,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "serac",
+     "gefahr": "eis",
      "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
+     "quelle": "https://www.gulliver.it/?p=454769"
+    },
+    {
+     "name": "Gleichmässiger Hang, kleine Felsen rechts liegen lassen, zur Schneekuppe",
+     "von_z": 3750,
+     "bis_z": 3917,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "eis",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=454769"
+    },
+    {
+     "name": "Sattel und Grat zum Hauptgipfel",
+     "von_z": 3917,
+     "bis_z": 3937,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/mountain/150740"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.gulliver.it/?p=454769",
+    "https://summitpost.org/mountain/150740",
+    "https://govertical-mountainguides.ch/en/touren-kurse/piz-roseg-3937m-nordostwand/",
     "https://www.summitpost.org/piz-roseg/150740",
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/",
     "http://on-ice.it/onice/onice_view_report.php?type=4&id=776"
    ],
    "gesucht": [
-    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
-    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
-    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+    "Piz Roseg Diemberger Nordwand 1958 Eisnase Eiswulst Erstbegehung Schneekuppe Route",
+    "Piz Roseg Via Diemberger Schönthaler relazione tiri seracco parete nord-est",
+    "Piz Roseg northeast face Diemberger route report pitches serac rock band mixed"
    ],
-   "offen": "1958. Die heute meist begangene Linie. Gradangaben aus einer Begehung mit Variante."
+   "offen": "1958. Die heute meist begangene Linie. Die gulliver Beschreibung endet auf der Schneekuppe, SummitPost führt die Route bis zum Hauptgipfel. Höhen der Zwischenpunkte geschätzt. Frühere Angabe TD+ mit Eis 90 Grad stammte aus einer Begehung mit Variante."
   },
   {
    "id": "ROUTE_PIZ_ROSEG_WEST_RIDGE",
@@ -947,14 +1112,21 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Rampe in Wandmitte",
+     "name": "Verengung am oberen Ende des Kegels",
+     "lat": 46.3698,
+     "lon": 9.8826,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneefeld unter der Felswand",
      "lat": 46.371,
      "lon": 9.882,
      "z": 3500,
      "genau": "geschätzt"
     },
     {
-     "name": "Sattel zum Roseg Pitschen",
+     "name": "Sattel zwischen Piz Roseg und Piccolo Roseg",
      "lat": 46.3725,
      "lon": 9.884,
      "z": 3820,
@@ -970,76 +1142,92 @@
    ],
    "abschnitte": [
     {
-     "name": "Über den Scerscengletscher zum Kegel",
+     "name": "Über den Scerscengletscher zum Lawinenkegel",
      "von_z": 2813,
      "bis_z": 3250,
      "baustein": "Flacher Gletscher",
      "fels": 0,
-     "eis": 1,
-     "steil_grad": 30,
+     "eis": 2,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/roseg-piz-canalone-marinelli/"
+     "quelle": "https://www.gulliver.it/?p=480978"
     },
     {
-     "name": "Enger Couloirteil, 45 bis 50 Grad",
+     "name": "Kegel bis zur Verengung",
      "von_z": 3250,
-     "bis_z": 3400,
+     "bis_z": 3350,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=480978"
+    },
+    {
+     "name": "Enge Rinne zwischen Felsen auf ein steiles Schneefeld unter der Felswand",
+     "von_z": 3350,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=480978"
+    },
+    {
+     "name": "Rinne links vom Ausstieg, ein bis zwei kurze fast senkrechte Stufen, dann breite Rinne nach rechts",
+     "von_z": 3500,
+     "bis_z": 3700,
      "baustein": "Rinne",
      "fels": 2,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir"
+     "quelle": "https://www.gulliver.it/?p=480978"
     },
     {
-     "name": "Versteckte Rampe, 50 Grad",
-     "von_z": 3400,
-     "bis_z": 3550,
+     "name": "Steilere Rinne (55°) zum Sattel zwischen Piz Roseg und Piccolo Roseg",
+     "von_z": 3700,
+     "bis_z": 3820,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir"
+     "quelle": "https://www.gulliver.it/?p=480978"
     },
     {
-     "name": "Breiteres oberes Couloir",
-     "von_z": 3550,
-     "bis_z": 3820,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir"
-    },
-    {
-     "name": "Gipfelfels II bis III",
+     "name": "Felsgrat II bis III zum Gipfel",
      "von_z": 3820,
      "bis_z": 3937,
-     "baustein": "Leichter Fels",
+     "baustein": "Felsgrat",
      "fels": 3,
-     "eis": 2,
+     "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
@@ -1047,21 +1235,21 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.gulliver.it/itinerari/roseg-piz-canalone-marinelli/"
+     "quelle": "https://www.gulliver.it/?p=480978"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=480978",
     "https://www.gulliver.it/itinerari/roseg-piz-canalone-marinelli/",
     "https://www.gipfelbuch.ch/routen/25567-piz-roseg3937m-marinelli-couloir",
     "https://www.sac-cas.ch/de/huetten-und-touren/sac-tourenportal/piz-roseg-1528/hochtouren/"
    ],
    "gesucht": [
-    "Piz Roseg Nordostwand Eselsgrat Westgrat Südwand Routen Erstbegehung",
-    "Piz Roseg parete nord est via De Angeli Mozzanica, Bouvard Gabarrou, Alippi Bertone prima salita; Marinelli couloir Roseg",
-    "Piz Scerscen Eisnase Route Erstbegehung; Südwand; Nordwestwand Klucker; Via Noppa 2017"
+    "Pizzo Roseg Canalone Marinelli parete sud-est relazione 55 gradi Piccolo Roseg",
+    "Piz Roseg Marinelli couloir south face ski descent rampa 50 degrees report"
    ],
-   "offen": "Jahr unbekannt. Wegen Steinschlag gefürchtet."
+   "offen": "Jahr unbekannt. Wegen Steinschlag gefürchtet. Höhen am Weg geschätzt."
   },
   {
    "id": "MM_NEU_PIZ_ROSEG_ENE_GRAT",
