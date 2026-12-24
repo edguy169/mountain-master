@@ -130,8 +130,9 @@ public sealed class Berggruppe
     /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
     internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
-    /// <summary>Sie sind nicht mehr auf dem Weg, den sie angesagt haben. Wer sie sucht, kennt dann nur die Richtung (P179).</summary>
-    internal bool AbVomPlan;
+    /// <summary>Gehen sie anders als angesagt, etwa außen herum, stehen hier die Felder des angesagten Wegs, denn dort sucht man sie (P179). Sonst null.</summary>
+    internal int[]? Angesagt;
+    internal IEnumerable<int> Linie => Auf.Stellen.Concat(ReferenceEquals(Ab, Auf) ? Enumerable.Empty<Stelle>() : Ab.Stellen).SelectMany(s => s.Glieder).Select(x => x.Feld);
 
     // ---- Fürs Erzählen (S4.4b) ----
     /// <summary>Siehe <see cref="Bergtour.Gedacht"/>.</summary>

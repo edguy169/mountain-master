@@ -100,14 +100,14 @@ public sealed partial class Bergtour
 
     /// <summary>
     /// Was man über die Vermissten weiß und auf wie vielen Feldern sie dann sein können (P179), wie in <see cref="Wegsuche.WoSuchen"/>. Hat sie jemand heute noch gesehen, sucht man genau dort. Sonst kennt man ihren Plan und die letzte Meldung.
-    /// Sind sie vom angesagten Weg abgewichen, etwa außen herum, bleibt nur die Richtung, und mit jedem Tag wird der Umkreis größer. ANNAHME: Heute heißt in den letzten 24 Stunden. Gar nichts weiß man nie, denn im Spiel geht niemand los, ohne zu sagen, wohin.
+    /// Sind sie vom angesagten Weg abgewichen oder haben sie sich verirrt, bleibt nur die Richtung, und mit jedem Tag wird der Umkreis größer. ANNAHME: Ein kleiner Umweg zählt nicht, solange man sie vom angesagten Weg aus rufen hört. Heute heißt in den letzten 24 Stunden. Gar nichts weiß man nie, denn im Spiel geht niemand los, ohne zu sagen, wohin.
     /// </summary>
     private (string Bekannt, double Felder) WoSuchen(Berggruppe g, DateTime wann)
     {
         if (g.GesehenFeld >= 0 && (wann - g.GesehenUm).TotalHours <= 24) return ("gesehen_heute", 1);
-        if (!g.AbVomPlan && !g.Verirrt)
+        var linie = (g.Angesagt ?? g.Linie).ToList(); if (!g.Verirrt && (g.Angesagt is null || linie.Any(f => Meter(f, g.Feld) <= Rettung!.Regeln.RufweiteM)))
         {
-            var linie = g.Auf.Stellen.Concat(ReferenceEquals(g.Ab, g.Auf) ? Enumerable.Empty<Stelle>() : g.Ab.Stellen).SelectMany(s => s.Glieder).Select(x => x.Feld).ToList(); return ("plan_bekannt", linie.Count - Math.Max(0, linie.IndexOf(g.GesehenFeld)));
+            return ("plan_bekannt", linie.Count - Math.Max(0, linie.IndexOf(g.GesehenFeld)));
         }
         int von = g.GesehenFeld >= 0 ? g.GesehenFeld : Verlauf.Ausgangspunkt, n = 0; double r = _welt.Regeln.SucheUmkreisMJeTag * Math.Max(1, wann.Date.Subtract(g.GesehenUm.Date).TotalDays); for (int f = 0; f < _g.N; f++) if (Meter(von, f) <= r) n++; return ("nur_richtung", n);
     }
