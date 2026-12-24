@@ -1,0 +1,1606 @@
+{
+ "ziel": "OBJ_HIMALAYA_GARHWAL_HIMALAYA_BHAGIRATHI_III",
+ "name": "Bhagirathi III",
+ "hoehe": 6454,
+ "lat": 30.88194,
+ "lon": 79.13361,
+ "gestein": [
+  {
+   "was": "Westwand und Pfeiler",
+   "gestein": "Granit",
+   "fest": "fest",
+   "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+  },
+  {
+   "was": "Gipfelaufbau",
+   "gestein": "Schiefer",
+   "fest": "brüchig",
+   "quelle": "https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Bhagirathi III",
+   "lat": 30.87108,
+   "lon": 79.13258,
+   "z": 6454,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+  },
+  {
+   "art": "lager",
+   "name": "Nandanvan",
+   "lat": 30.87163,
+   "lon": 79.10174,
+   "z": 4430,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": "Basislager",
+   "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE",
+   "name": "Südgrat (Kirkus und Warren 1933)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": "Colin Kirkus, Charles Warren, 18. Juni 1933",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; fester schwerer Fels, oben ein loser Turm",
+   "grad_uiaa": "Fels V (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 30.85525,
+     "lon": 79.12285,
+     "z": 4970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südgrat",
+     "lat": 30.86247,
+     "lon": 79.13452,
+     "z": 5585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel südlich unter dem Gipfel",
+     "lat": 30.86663,
+     "lon": 79.13758,
+     "z": 6075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 30.86802,
+     "lon": 79.13508,
+     "z": 6245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4430,
+     "bis_z": 4970,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Felsgrat unten mit festem Fels",
+     "von_z": 4970,
+     "bis_z": 5585,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 5585,
+     "bis_z": 6075,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Gratturm, Platten und hohe Stufe",
+     "von_z": 6075,
+     "bis_z": 6245,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Loser Turm und Wechtengrat zum Gipfel",
+     "von_z": 6245,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III",
+    "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+   ],
+   "offen": "Im alten Stand Westgrat genannt, die Quellen nennen Südgrat oder Südostgrat. Vier Hochlager. Spätere Begeher fanden den Weg unsicher. Höhen und Verlauf am Gelände geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933",
+    "Abruf https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_III_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": "Colin Kirkus, Charles Warren, 18. Juni 1933",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; fester schwerer Fels, oben ein loser Turm",
+   "grad_uiaa": "Fels V (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 30.85525,
+     "lon": 79.12285,
+     "z": 4970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südgrat",
+     "lat": 30.86247,
+     "lon": 79.13452,
+     "z": 5585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel südlich unter dem Gipfel",
+     "lat": 30.86663,
+     "lon": 79.13758,
+     "z": 6075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 30.86802,
+     "lon": 79.13508,
+     "z": 6245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4430,
+     "bis_z": 4970,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Felsgrat unten mit festem Fels",
+     "von_z": 4970,
+     "bis_z": 5585,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 5585,
+     "bis_z": 6075,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Gratturm, Platten und hohe Stufe",
+     "von_z": 6075,
+     "bis_z": 6245,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Loser Turm und Wechtengrat zum Gipfel",
+     "von_z": 6245,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III",
+    "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+   ],
+   "offen": "Technisch wohl der leichteste Weg, aber lang und oben brüchig.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933",
+    "Abruf https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_III_ABSTIEG",
+   "name": "Üblicher Abstieg: Südgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1933,
+   "erstbegeher": "Colin Kirkus, Charles Warren, 18. Juni 1933",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "kein Grad; fester schwerer Fels, oben ein loser Turm",
+   "grad_uiaa": "Fels V (geschätzt)",
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südgrats",
+     "lat": 30.85525,
+     "lon": 79.12285,
+     "z": 4970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Südgrat",
+     "lat": 30.86247,
+     "lon": 79.13452,
+     "z": 5585,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel südlich unter dem Gipfel",
+     "lat": 30.86663,
+     "lon": 79.13758,
+     "z": 6075,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostgrat",
+     "lat": 30.86802,
+     "lon": 79.13508,
+     "z": 6245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4430,
+     "bis_z": 4970,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Felsgrat unten mit festem Fels",
+     "von_z": 4970,
+     "bis_z": 5585,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Grat zum Sattel",
+     "von_z": 5585,
+     "bis_z": 6075,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Gratturm, Platten und hohe Stufe",
+     "von_z": 6075,
+     "bis_z": 6245,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    },
+    {
+     "name": "Loser Turm und Wechtengrat zum Gipfel",
+     "von_z": 6245,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III",
+    "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+   ],
+   "offen": "Die Slowenen stiegen so ab, die Schotten 1982 über den Nordgrat zum Sattel. Wegpunkte in Aufstiegsrichtung.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://www.himalayanclub.org/hj/6/10/gangotri-and-leo-pargial-1933",
+    "Abruf https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BHAGIRATHI_III_WEST_RIDGE_KIRKUS_WARREN_ROUTE"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_III_SCOTTISH_ROUTE_SOUTHWEST_PILLAR",
+   "name": "Südwestpfeiler, Schottenroute (1982)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "erstbegeher": "Bob Barton, Allen Fyffe, 8. Oktober 1982",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI, A2, 1300 m, TD+",
+   "grad_uiaa": "Fels VI, A2",
+   "wert_fels": 7,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestpfeilers",
+     "lat": 30.86525,
+     "lon": 79.12063,
+     "z": 5125,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pendelbank",
+     "lat": 30.86775,
+     "lon": 79.12897,
+     "z": 5625,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter dem Gipfelschiefer",
+     "lat": 30.87025,
+     "lon": 79.13008,
+     "z": 6130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Moräne und Schutt",
+     "von_z": 4430,
+     "bis_z": 5125,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/"
+    },
+    {
+     "name": "Unterer Granitpfeiler",
+     "von_z": 5125,
+     "bis_z": 5625,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/"
+    },
+    {
+     "name": "Steiler oberer Pfeiler, viel technisch",
+     "von_z": 5625,
+     "bis_z": 6130,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/"
+    },
+    {
+     "name": "Schieferband und Wechte zum Gipfel",
+     "von_z": 6130,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/",
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html",
+    "https://explorersweb.com/a-free-climbing-attempt-on-a-6000er-in-india/"
+   ],
+   "offen": "Haute Klassiker der Gegend. A2 als 7 im steilsten Abschnitt. Höhen am Gelände geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://himalayanclub.org/hj/40/15/bhagirathi-iii-southwest-pillar1/",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_III_IMPOSSIBLE_STAR_SPANISH_WEST_FACE",
+   "name": "Estrella Impossible, Westpfeiler (Katalanen 1984)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1984,
+   "erstbegeher": "Joan Carles Aldeguer, Sergi Martínez, Josep Lluís Moreno, Juan Tomàs, 1984",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VI+, A3, 1300 m (6a/A3+)",
+   "grad_uiaa": "Fels VI+, A3",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand links",
+     "lat": 30.87413,
+     "lon": 79.12313,
+     "z": 5095,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pfeiler Mitte links",
+     "lat": 30.87163,
+     "lon": 79.12813,
+     "z": 5705,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schieferband links",
+     "lat": 30.87191,
+     "lon": 79.13063,
+     "z": 6175,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5095,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "von_z": 5095,
+     "bis_z": 5705,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+    },
+    {
+     "name": "Senkrechter Teil, A3",
+     "von_z": 5705,
+     "bis_z": 6175,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 3,
+     "steil_grad": 88,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+    },
+    {
+     "name": "Gefährliches Mixed im Schieferband",
+     "von_z": 6175,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html",
+    "https://summitx.info/en/articles/64805087",
+    "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+   ],
+   "offen": "A3 als 8 eingetragen. Verlauf geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html",
+    "Abruf https://summitx.info/en/articles/64805087"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_III_KARO_JEGLI_CENTER_WEST_FACE",
+   "name": "Westwand Mitte (Karo und Jeglič 1990)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "Silvo Karo, Janez Jeglič, 7. September 1990",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "VIII, A4, Eis 85 Grad, 1300 m",
+   "grad_uiaa": "Fels VIII, A4, Eis 85 Grad",
+   "wert_fels": 8,
+   "wert_eis": 6,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Westwand Mitte",
+     "lat": 30.87108,
+     "lon": 79.12147,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Überhang",
+     "lat": 30.87108,
+     "lon": 79.12647,
+     "z": 5610,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Überhang",
+     "lat": 30.87136,
+     "lon": 79.12952,
+     "z": 5990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiefer unter dem Gipfel Mitte",
+     "lat": 30.87108,
+     "lon": 79.13091,
+     "z": 6275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5130,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 5130,
+     "bis_z": 5610,
+     "baustein": "Verschneidung",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+    },
+    {
+     "name": "Überhängende Zone",
+     "von_z": 5610,
+     "bis_z": 5990,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 5,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+    },
+    {
+     "name": "Obere Wand",
+     "von_z": 5990,
+     "bis_z": 6275,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 6,
+     "steil_grad": 85,
+     "griffe": 4,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+    },
+    {
+     "name": "Gipfelschiefer",
+     "von_z": 6275,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/",
+    "https://summitx.info/en/articles/64805087",
+    "https://www.kamra.si/en/digitalne-zbirke/bhagirathi-iii-2/"
+   ],
+   "offen": "Alpinstil, sechs Tage. Höhen am Gelände geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://www.himalayanclub.org/hj/47/12/bhagirathi-hi-west-face/",
+    "Abruf https://summitx.info/en/articles/64805087"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_III_CZECH_EXPRESS",
+   "name": "Czech Express, Mittelpfeiler (1993)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1993,
+   "erstbegeher": "Tschechische Seilschaft, 1993",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "TD sup, 1300 m",
+   "grad_uiaa": "Fels VII, A2 (geschätzt)",
+   "wert_fels": 7,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Mittelpfeilers",
+     "lat": 30.8683,
+     "lon": 79.12063,
+     "z": 5070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelpfeiler Mitte",
+     "lat": 30.86969,
+     "lon": 79.1273,
+     "z": 5690,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittelpfeiler oben",
+     "lat": 30.86997,
+     "lon": 79.13119,
+     "z": 6195,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5070,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64805087"
+    },
+    {
+     "name": "Unterer Mittelpfeiler",
+     "von_z": 5070,
+     "bis_z": 5690,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64805087"
+    },
+    {
+     "name": "Oberer Mittelpfeiler",
+     "von_z": 5690,
+     "bis_z": 6195,
+     "baustein": "Steile Wand",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 6195,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "https://summitx.info/en/articles/64805087"
+   ],
+   "offen": "Belegt sind Name, Jahr, Lage auf dem Mittelpfeiler und Gesamtgrad. Namen der Begeher nicht gefunden.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "Abruf https://summitx.info/en/articles/64805087"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_BHAGIRATHI_III_STAIRWAY_TO_HEAVEN",
+   "name": "Stairway to Heaven, direkter Südwestpfeiler (2004)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2004,
+   "erstbegeher": "Walter Hölzler, Jörg Pflugmacher, 2004, ohne die letzten Längen",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "bis 5.12 (7b bis 7c), 1300 m",
+   "grad_uiaa": "Fels IX",
+   "wert_fels": 9,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Pfeilers direkt",
+     "lat": 30.866,
+     "lon": 79.12063,
+     "z": 5120,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante unten",
+     "lat": 30.8682,
+     "lon": 79.12897,
+     "z": 5630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kante oben",
+     "lat": 30.8704,
+     "lon": 79.1303,
+     "z": 6150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Route",
+     "lat": 30.8707,
+     "lon": 79.1318,
+     "z": 6330,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5120,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-free-climbing-attempt-on-a-6000er-in-india/"
+    },
+    {
+     "name": "Pfeilerkante unten",
+     "von_z": 5120,
+     "bis_z": 5630,
+     "baustein": "Riss",
+     "fels": 8,
+     "eis": 2,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-free-climbing-attempt-on-a-6000er-in-india/"
+    },
+    {
+     "name": "Pfeilerkante, schwerste Längen",
+     "von_z": 5630,
+     "bis_z": 6150,
+     "baustein": "Steile Wand",
+     "fels": 9,
+     "eis": 2,
+     "steil_grad": 90,
+     "griffe": 4,
+     "haken": 1,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/a-free-climbing-attempt-on-a-6000er-in-india/"
+    },
+    {
+     "name": "Oberste gekletterte Längen",
+     "von_z": 6150,
+     "bis_z": 6330,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/bhagirathi-iii/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/a-free-climbing-attempt-on-a-6000er-in-india/",
+    "https://explorersweb.com/bhagirathi-iii/",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "offen": "Die Deutschen ließen die letzten Längen offen, die Spanier querten später in die Schottenroute. Ende und Höhe geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://summitx.info/en/articles/64805087",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_III_RUSSEN_1998",
+   "name": "Westwand Mitte, russische Route (1998)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1998,
+   "erstbegeher": "Igor Potankin, Andrej Lukin, Juri Koschelenko und Gefährte, 14. Oktober 1998",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "6B (russisch), 1500 m Höhe, Wand im Mittel 83 Grad",
+   "grad_uiaa": "Fels VIII, A3 (geschätzt)",
+   "wert_fels": 8,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einstieg Russenroute",
+     "lat": 30.872,
+     "lon": 79.12147,
+     "z": 5130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Der Bauch",
+     "lat": 30.872,
+     "lon": 79.127,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schwarzer Turm",
+     "lat": 30.8717,
+     "lon": 79.1298,
+     "z": 6030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5130,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64805087"
+    },
+    {
+     "name": "Eishänge und Risse",
+     "von_z": 5130,
+     "bis_z": 5650,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64805087"
+    },
+    {
+     "name": "Überhänge in Wandmitte",
+     "von_z": 5650,
+     "bis_z": 6030,
+     "baustein": "Dach und Überhang",
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 95,
+     "griffe": 4,
+     "haken": 3,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64805087"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6030,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 6,
+     "eis": 5,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitx.info/en/articles/64805087"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://summitx.info/en/articles/64805087",
+    "https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "offen": "Quelle ist eine automatisch übersetzte Seite. Fünf Biwaks auf Plattformen, 16 Tage. Verlauf geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://summitx.info/en/articles/64805087",
+    "Abruf https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_III_SLOWENEN_SW",
+   "name": "Südwestwand, slowenische Mixedroute (2009)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2009,
+   "erstbegeher": "Rok Blagus, Luka Lindič, Marko Prezelj, 2009",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ED, 6b, M5, WI5, 1300 m",
+   "grad_uiaa": "Fels VII+, M5, WI5",
+   "wert_fels": 7,
+   "wert_eis": 7,
+   "mixed": "M5",
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südwestwand",
+     "lat": 30.8668,
+     "lon": 79.12063,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisrinne Südwest",
+     "lat": 30.8685,
+     "lon": 79.128,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Rinne",
+     "lat": 30.87,
+     "lon": 79.131,
+     "z": 6190,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5100,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india"
+    },
+    {
+     "name": "Eisrinnen",
+     "von_z": 5100,
+     "bis_z": 5650,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 6,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india"
+    },
+    {
+     "name": "Steiles Mixed",
+     "von_z": 5650,
+     "bis_z": 6190,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 7,
+     "eis": 7,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india"
+    },
+    {
+     "name": "Gipfelbereich",
+     "von_z": 6190,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "https://globalsummitguide.com/mountains-bhagirathi-iii-india/"
+   ],
+   "offen": "Zwischen Schottenpfeiler und Mittelpfeiler, ein Biwak. Jahr nach einer Übersichtsseite.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://services.thebmc.co.uk/hard-slovenian-mixed-routes-in-india",
+    "Abruf https://www.planetmountain.com/en/news/alpinism/bhagirathi-iii-two-ascents-in-the-indian-himalaya.html"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": false
+  },
+  {
+   "id": "MM_NEU_BHAGIRATHI_III_SUEDWESTGRAT_2024",
+   "name": "Südwestgrat (Schweizer 2024)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 2024,
+   "erstbegeher": "Stefan Siegrist, Jonas Schild, Hugo und Kaspar Grossniklaus, 2024",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "UIAA IV bis V, brüchig",
+   "grad_uiaa": "Fels V",
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nandanvan",
+     "lat": 30.87163,
+     "lon": 79.10174,
+     "z": 4430,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Südwestgrats",
+     "lat": 30.859,
+     "lon": 79.122,
+     "z": 5050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat Mitte",
+     "lat": 30.864,
+     "lon": 79.13,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat oben",
+     "lat": 30.86802,
+     "lon": 79.13508,
+     "z": 6245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Bhagirathi III",
+     "lat": 30.87108,
+     "lon": 79.13258,
+     "z": 6454,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg über Schutt",
+     "von_z": 4430,
+     "bis_z": 5050,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=100031"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5050,
+     "bis_z": 5700,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=100031"
+    },
+    {
+     "name": "Oberer Grat mit schwersten Stellen",
+     "von_z": 5700,
+     "bis_z": 6245,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=100031"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 6245,
+     "bis_z": 6454,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/?p=100031"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/?p=100031",
+    "https://explorersweb.com/a-free-climbing-attempt-on-a-6000er-in-india/"
+   ],
+   "offen": "Abgeseilt wurde über die Aufstiegslinie. Jahr aus einer anderen Meldung, die Seite nennt es nicht. Verlauf geschätzt.",
+   "gesucht": [
+    "Bhagirathi III 1933 Kirkus Warren first ascent route",
+    "Abruf https://explorersweb.com/?p=100031",
+    "Abruf https://en.wikipedia.org/wiki/Bhagirathi_Parbat_III"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  }
+ ]
+}
