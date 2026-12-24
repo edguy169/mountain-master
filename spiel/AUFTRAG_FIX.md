@@ -48,3 +48,14 @@ Kein Fehler oder später: K16 und K30 (Entscheidung in `spiel/AUFTRAG_RED.md`), 
 ## Abnahme
 
 FIX-2 und FIX-3 sind am 24.12.2026 angenommen. Der leichte Schlaf (K23) wirkt ab dem Notfall (S4.4). Das Gepäck mit Zustand, Kaufjahr und letztem Einsatztag kommt mit S4a in den Spielstand. FIX-1 ist am 24.12.2026 angenommen, die acht Annahmen im Bericht gelten als Startwerte.
+
+## FIX-4 Prüfungen für unbemerkte Fehler (24.12.2026)
+
+RED-C hat 60 Stellen im Code absichtlich verdreht, 27 davon bemerkte keine Prüfung. Die Liste mit Stelle und Verdrehung steht in `spiel/BERICHT_RED_C.md`, Punkt 9, alle Zeilen mit **nein**. Das Spiel rechnet dort richtig, soweit bekannt, es würde nur niemand merken, wenn später jemand etwas kaputtmacht.
+
+- Je Zeile eine Prüfung, die gegen das Konzept rechnet und nicht gegen den heutigen Code. Stimmt der Code dabei nicht mit dem Konzept überein, ist das ein Fund, dann den Code berichtigen und im Bericht nennen.
+- Jede neue Prüfung einmal beweisen: Stelle verdrehen, Prüfung wird rot, Stelle zurücksetzen, Prüfung wird grün. Die Zeilennummern haben sich durch FIX-1 bis FIX-3 verschoben. Was seither schon geprüft wird, nur nachweisen.
+- Dazu aus den Vermutungen im Bericht: Fehlt in einem neuen Spielstand ein ganzer Teil, etwa Welt oder Lager, gibt es eine klare Meldung. Alte Stände laden weiter wie bisher.
+- Nur `spiel/kern.tests/` und wo nötig die betroffene Stelle im Kern. Nicht anfassen: `kern/Entscheiden/`, `kern/Leiten/` (S4a), `kern/Seiten/` (S6).
+- Rote Prüfungen zu Zahlen von Yosemite gehören zu Schritt 4d, die Pflichtliste mit `expedition` zu S4a. Beide nicht anfassen.
+- Jede Prüfung kurz, nur die eigenen laufen lassen, ein Gesamtlauf am Ende. Bericht `spiel/BERICHT_FIX4.md`, Zeile in `STAND.md`.
