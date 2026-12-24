@@ -1,0 +1,3452 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_MOUNT_HICKS",
+ "name": "Mount Hicks",
+ "hoehe": 3216,
+ "lat": -43.5888,
+ "lon": 170.1288,
+ "gestein": [
+  {
+   "was": "Gipfelaufbau Nordwestseite",
+   "gestein": "nicht benannt, loser Fels nach Felssturz",
+   "fest": "lose",
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Mount Hicks",
+   "lat": -43.5888,
+   "lon": 170.1288,
+   "z": 3216,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Mount_Hicks_(New_Zealand)"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_HICKS_WEST_RIDGE_DIVIDE",
+   "name": "West Ridge Divide",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1951,
+   "erstbegeher": "Harry Ayres, Oscar Coberger",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Harper Saddle",
+     "lat": -43.589,
+     "lon": 170.1225,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firn links der Divide",
+     "lat": -43.58915,
+     "lon": 170.1243,
+     "z": 2760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder am Rand der Südwand",
+     "lat": -43.58925,
+     "lon": 170.126,
+     "z": 2980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wo die Divide flach wird",
+     "lat": -43.58895,
+     "lon": 170.1276,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firn links der Divide",
+     "von_z": 2620,
+     "bis_z": 2760,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/west-ridge-divide-route"
+    },
+    {
+     "name": "Bänder und Stufen über der Südwand",
+     "von_z": 2760,
+     "bis_z": 2980,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/west-ridge-divide-route"
+    },
+    {
+     "name": "Grat",
+     "von_z": 2980,
+     "bis_z": 3160,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/west-ridge-divide-route"
+    },
+    {
+     "name": "40 m Wand zum Gipfel",
+     "von_z": 3160,
+     "bis_z": 3216,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/west-ridge-divide-route"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/west-ridge-divide-route",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Februar 1951.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (Divide Route)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (West Ridge Divide)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HICKS_HICKSDAMPIER_RIDGE",
+   "name": "Hicks-Dampier Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1938,
+   "erstbegeher": "Syd Brookes, Jack Cox, Marjorie Edgar-Jones",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Hicks und Dampier",
+     "lat": -43.5865,
+     "lon": 170.135,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erster Turm auf dem Verbindungsgrat",
+     "lat": -43.5872,
+     "lon": 170.133,
+     "z": 3130,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zweiter Turm auf dem Verbindungsgrat",
+     "lat": -43.588,
+     "lon": 170.1308,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat mit erstem Turm",
+     "von_z": 3080,
+     "bis_z": 3130,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Zweiter Turm, umgangen",
+     "von_z": 3130,
+     "bis_z": 3160,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    },
+    {
+     "name": "Firngrat zum Gipfel",
+     "von_z": 3160,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1938. Hier als Anstieg vom Sattel zum Hicks eingetragen.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Hicks-Dampier Traverse)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Hicks-Dampier Ridge)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HICKS_BARCHAMWATERHOUSE",
+   "name": "Barcham-Waterhouse",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1955,
+   "erstbegeher": "P. Barcham, B. Waterhouse",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Hang unter dem Green Saddle",
+     "lat": -43.5895,
+     "lon": 170.14,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vor dem Green Saddle",
+     "lat": -43.5885,
+     "lon": 170.139,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Über den Eisabbrüchen",
+     "lat": -43.587,
+     "lon": 170.138,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des West Ridge am Dampier",
+     "lat": -43.586,
+     "lon": 170.137,
+     "z": 3220,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Richtung Green Saddle",
+     "von_z": 2850,
+     "bis_z": 3000,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-hicks-south-face"
+    },
+    {
+     "name": "Quergang nach links über die Eisabbrüche",
+     "von_z": 3000,
+     "bis_z": 3100,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-hicks-south-face"
+    },
+    {
+     "name": "Hinauf auf den Westgrat",
+     "von_z": 3100,
+     "bis_z": 3220,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.montblanclines.com/products/mount-hicks-south-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.montblanclines.com/products/mount-hicks-south-face",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1969_files/AJ%201969%2070-81%20von%20Tunzelmann%20NZ.pdf"
+   ],
+   "offen": "Januar 1955. Die Route liegt nach den Quellen am Mount Dampier und endet auf dessen Westgrat, die alte Liste führt sie beim Hicks.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Barcham Waterhouse route Mt Hicks Mt Dampier Green Saddle first ascent",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-dampier-rakiroa (Barcham Waterhouse)"
+   ],
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_CURTAIN_ROUTE",
+   "name": "Curtain Route (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Harper Saddle",
+     "lat": -43.589,
+     "lon": 170.1225,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke im Westgrat",
+     "lat": -43.5886,
+     "lon": 170.1232,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Couloirs",
+     "lat": -43.5884,
+     "lon": 170.1254,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Couloirs",
+     "lat": -43.5885,
+     "lon": 170.128,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zur Lücke",
+     "von_z": 2620,
+     "bis_z": 2800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Dem Grat folgen",
+     "von_z": 2800,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Großes Couloir unter der Curtain Ecke",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Letzte Meter zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen. Wird öfter als Abstieg genutzt, Steinschlag vom weggebrochenen Grat.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (Curtain Route)",
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_NORTH_WEST_RIDGE",
+   "name": "North West Ridge (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "erstbegeher": "Alec Graham, Henry Newton, R. S. Low",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Fuß des North West Ridge",
+     "lat": -43.584,
+     "lon": 170.123,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer North West Ridge",
+     "lat": -43.586,
+     "lon": 170.125,
+     "z": 2850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abbruchstelle am North West Ridge",
+     "lat": -43.5875,
+     "lon": 170.127,
+     "z": 3080,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 2600,
+     "bis_z": 2850,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Oberer Grat, heute weggebrochen",
+     "von_z": 2850,
+     "bis_z": 3080,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 3080,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks",
+    "https://en.wikipedia.org/wiki/Mount_Hicks_(New_Zealand)"
+   ],
+   "offen": "Februar 1906. Der obere Teil ist Ende der 1940er weggebrochen, heute loser Fels. Linie geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (North West Ridge)"
+   ],
+   "jahr_genau": "belegt",
+   "fest": "lose"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_NORTH_RIB",
+   "name": "North Rib (Biscuit Tin)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 4, 15",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Harper Saddle",
+     "lat": -43.589,
+     "lon": 170.1225,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer La Perouse Firn",
+     "lat": -43.587,
+     "lon": 170.1225,
+     "z": 2700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fels rechts der North Rib",
+     "lat": -43.587,
+     "lon": 170.1255,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flacher Grat über der Schlüsselstelle",
+     "lat": -43.5876,
+     "lon": 170.1272,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Auf den oberen La Perouse Firn",
+     "von_z": 2620,
+     "bis_z": 2700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Fels rechts der Rippe",
+     "von_z": 2700,
+     "bis_z": 2900,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 62,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Rippe mit Schlüsselstelle",
+     "von_z": 2900,
+     "bis_z": 3100,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 2,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "250 m flacher Grat ins Curtain Couloir",
+     "von_z": 3100,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+   ],
+   "offen": "Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (North Rib)"
+   ]
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_RED_WALL",
+   "name": "Red Wall",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Red Wall",
+     "lat": -43.5878,
+     "lon": 170.126,
+     "z": 2900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Red Wall, Wandmitte",
+     "lat": -43.5882,
+     "lon": 170.127,
+     "z": 3040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Red Wall",
+     "lat": -43.5885,
+     "lon": 170.128,
+     "z": 3160,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Seillängen im roten Fels",
+     "von_z": 2900,
+     "bis_z": 3040,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Obere Seillängen",
+     "von_z": 3040,
+     "bis_z": 3160,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 58,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Zum Gipfel",
+     "von_z": 3160,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+   ],
+   "offen": "Acht Seillängen links vom Curtain Couloir. Jahr und Erstbegeher fehlen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (Red Wall)"
+   ]
+  },
+  {
+   "id": "ROUTE_MOUNT_HICKS_DINGLEBUTTON",
+   "name": "Dingle-Button",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1979,
+   "erstbegeher": "Ray Button, Graeme Dingle",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dingle-Button, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1242,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dingle-Button, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12573,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dingle-Button, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12727,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Juni 1979. Zweite Rinne rechts vom Harper Saddle, endet meist schon an der Divide Route. Die alte Liste nennt 1972.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mt Hicks South Face Dingle-Button Right Buttress Logan's Run first ascent climbnz",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Dingle-Button)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Dingle-Button)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HICKS_RIGHT_BUTTRESS",
+   "name": "Right Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Graeme Dingle, Noel Sissons",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Right Buttress, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1312,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Right Buttress, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.1304,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Right Buttress, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.1296,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Dezember 1972. Unten über das Eisfeld rechts, dann Pfeilerkante, oben Eisfelder und Eisabbrüche.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mt Hicks South Face Dingle-Button Right Buttress Logan's Run first ascent climbnz",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Right Buttress)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Right Buttress)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MOUNT_HICKS_LOGAN_S_RUN",
+   "name": "Logan's Run",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1983,
+   "erstbegeher": "Kim Logan, Pete Sinclair",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 6+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Logan's Run, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1305,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Logan's Run, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12993,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Logan's Run, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12937,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Dezember 1983. Obere der zwei Rinnen links am Right Buttress, oben über dessen Kante.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mt Hicks South Face Dingle-Button Right Buttress Logan's Run first ascent climbnz",
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Logan's Run)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Logan's Run)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_LEFT_BUTTRESS",
+   "name": "Left Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1970,
+   "erstbegeher": "Graeme Dingle, Murray Jones",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Left Buttress, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1293,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Left Buttress, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12913,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Left Buttress, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12897,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Dezember 1970, erste Durchsteigung der Südwand.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Left Buttress)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Left Buttress)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_LEFT_BUTTRESS_DIRECT_START",
+   "name": "Left Buttress Direct Start",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "erstbegeher": "Nick Cradock, N. Kagan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 6, 18",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Left Buttress Direct Start, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.129,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Left Buttress Direct Start, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12893,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Left Buttress Direct Start, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12887,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 2,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Februar 1978. Breite Risse rechts der Pfeilerkante.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_TALES_OF_CHOSS",
+   "name": "Tales of Choss",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1984,
+   "erstbegeher": "A. MacFarlane, R. Parkyn",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 4+, 13",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Tales of Choss, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.125,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tales of Choss, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12627,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Tales of Choss, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12753,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Februar 1984. Rippe rechts der Dingle-Button Rinne.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_DEARDISSIMA",
+   "name": "Deardissima",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "erstbegeher": "M. Beare, P. Deavoll",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch III, 4",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Deardissima, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1253,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deardissima, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12647,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Deardissima, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12763,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Juni 1999. Rinne direkt rechts der Dingle-Button.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_DANCE_COMMANDER",
+   "name": "Dance Commander",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2014,
+   "erstbegeher": "G. McKinnon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4+",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dance Commander, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1256,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dance Commander, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12667,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dance Commander, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12773,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 2014. Über Dingle-Button und das große Band.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_KING_HIT",
+   "name": "King Hit",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1995,
+   "erstbegeher": "H. Barnard, D. Vass",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 6, 5+",
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "King Hit, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1262,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Hit, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12707,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "King Hit, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12793,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Quergang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 66,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 3,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Juni 1995. Schwachstelle links von Highway to Hell.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_HIGHWAY_TO_HELL",
+   "name": "Highway to Hell",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1996,
+   "erstbegeher": "H. Grierson, J. Pope",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5+, 6",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Highway to Hell, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1266,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Highway to Hell, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12733,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Highway to Hell, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12807,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Dezember 1996. Dreizehn Seillängen.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_HEAVENS_DOOR",
+   "name": "Heaven's Door",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1983,
+   "erstbegeher": "R. Braddock, Kim Logan",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5+, 6",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Heaven's Door, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.127,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heaven's Door, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.1276,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Heaven's Door, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.1282,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 5,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1983. Eisfluss rechts vom großen Band.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Heaven's Door)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Heaven's Door)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_CURVER_DIRECT",
+   "name": "The Curver, Original Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1986,
+   "erstbegeher": "L. Clay, R. Kirk",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5+, 6-",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Curver, Original Direct, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1274,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Curver, Original Direct, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12787,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Curver, Original Direct, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12833,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "August 1986. Steinschlagrinne, dann steile Seillängen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (The Curver, Original Direct)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (The Curver, Original Direct)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_CURVER_NEO",
+   "name": "The Curver, Neo Classic",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1979,
+   "erstbegeher": "Nick Cradock, T. Sorenson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 6, 6-",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Curver, Neo Classic, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1278,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Curver, Neo Classic, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12813,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Curver, Neo Classic, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12847,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 5,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "August 1979 vor dem Felssturz, neue Fassung 2013 durch K. Brown und S. Fortune.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (The Curver, Neo Classic)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (The Curver, Neo Classic)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_ONE_FOR_PAVLE",
+   "name": "One for Pavle",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2004,
+   "erstbegeher": "P. Kozjek, G. Kresal, S. Slejko",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "One for Pavle, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1281,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One for Pavle, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12833,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "One for Pavle, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12857,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "März 2004.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_GUNBARRELS",
+   "name": "Gunbarrels",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1975,
+   "erstbegeher": "Bill Denz, P. Herron, M. Judge",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 7, 6, WI5",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Gunbarrels, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1284,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gunbarrels, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12853,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gunbarrels, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12867,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Rinne",
+     "fels": 4,
+     "eis": 5,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Juni 1975, unten mit künstlicher Hilfe. Eisrinnen in zwei Läufen.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Gunbarrels)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Gunbarrels)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_YANKEE_KIWI_COULOIR",
+   "name": "Yankee-Kiwi Couloir",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": "Nick Cradock, T. Sorenson",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 6, 6+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Yankee-Kiwi Couloir, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1287,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yankee-Kiwi Couloir, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12873,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Yankee-Kiwi Couloir, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12877,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 76,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "August 1979. Steile Rinne links vom Left Buttress.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_DESOLATION_ROW",
+   "name": "Desolation Row",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1981,
+   "erstbegeher": "Bill Denz, N. Perry",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch VI, 5+, 6",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Desolation Row, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1296,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Desolation Row, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12933,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Desolation Row, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12907,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Januar 1981. Schräg nach links zum oberen Left Buttress.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_GENERATION_Y",
+   "name": "Generation Y",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2011,
+   "erstbegeher": "M. Thom, J. Vinton-Boot",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 6, WI4, M5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Generation Y, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1299,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Generation Y, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12953,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Generation Y, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12917,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 74,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 72,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Oktober 2011. Direkter Einstieg zu den Central Gullies.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_CENTRAL_GULLIES",
+   "name": "Central Gullies",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1972,
+   "erstbegeher": "Bill Denz, P. Gough, E. Kummer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch V, 5, 6-",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Central Gullies, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1302,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central Gullies, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.12973,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Central Gullies, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12927,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 66,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "November 1972. Zwischen den beiden Pfeilern, oben durch die Eisabbrüche.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face (Central Gullies)",
+    "Seite geöffnet: https://www.montblanclines.com/products/mount-hicks-south-face (Central Gullies)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_TINGLER",
+   "name": "The Tingler",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1987,
+   "erstbegeher": "D. Fearnley, J. McCallum",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 6+",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "The Tingler, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1308,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Tingler, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.13013,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Tingler, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12947,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Dach und Überhang",
+     "fels": 5,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "Oktober 1987. Untere der zwei Rinnen links am Right Buttress.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_ICE_TREK",
+   "name": "Ice Trek",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2002,
+   "erstbegeher": "M. Beare, P. Deavoll",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 5",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Ice Trek, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.1316,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ice Trek, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.13067,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ice Trek, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12973,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 68,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 66,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "August 2002. Verbindet die Eisstücke rechts vom Right Buttress.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_RIGHT_ICEFIELDS",
+   "name": "Right Icefields",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1972,
+   "erstbegeher": "M. Browne, K. Woodford",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch IV, 4+, 5",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Right Icefields, Wandfuß",
+     "lat": -43.5918,
+     "lon": 170.132,
+     "z": 2540,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Right Icefields, Wandmitte",
+     "lat": -43.5908,
+     "lon": 170.13093,
+     "z": 2765,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Right Icefields, oberer Teil",
+     "lat": -43.5898,
+     "lon": 170.12987,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 2540,
+     "bis_z": 2765,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 2765,
+     "bis_z": 2990,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 66,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    },
+    {
+     "name": "Oberer Teil",
+     "von_z": 2990,
+     "bis_z": 3216,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 62,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks/south-face",
+    "https://www.montblanclines.com/products/mount-hicks-south-face"
+   ],
+   "offen": "November 1972. Zwei harte Seillängen, dann Eisschild, rund 350 m.",
+   "vor_1963": false,
+   "gesucht": [],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Curtain Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Harper Saddle",
+     "lat": -43.589,
+     "lon": 170.1225,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke im Westgrat",
+     "lat": -43.5886,
+     "lon": 170.1232,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Couloirs",
+     "lat": -43.5884,
+     "lon": 170.1254,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Couloirs",
+     "lat": -43.5885,
+     "lon": 170.128,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zur Lücke",
+     "von_z": 2620,
+     "bis_z": 2800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Dem Grat folgen",
+     "von_z": 2800,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Großes Couloir unter der Curtain Ecke",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Letzte Meter zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+   ],
+   "offen": "Nach climbnz der Normalweg.",
+   "vor_1963": false,
+   "gesucht": [
+    "Mount Hicks first ascent West Ridge Barcham Waterhouse Hicks-Dampier ridge route"
+   ],
+   "gleich_wie": "MM_NEU_MOUNT_HICKS_CURTAIN_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_HICKS_ABSTIEG",
+   "name": "Abstieg über die Curtain Route mit fünf Abseilstellen",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Harper Saddle",
+     "lat": -43.589,
+     "lon": 170.1225,
+     "z": 2620,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lücke im Westgrat",
+     "lat": -43.5886,
+     "lon": 170.1232,
+     "z": 2800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des großen Couloirs",
+     "lat": -43.5884,
+     "lon": 170.1254,
+     "z": 2950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende des Couloirs",
+     "lat": -43.5885,
+     "lon": 170.128,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Hicks",
+     "lat": -43.5888,
+     "lon": 170.1288,
+     "z": 3216,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnhang zur Lücke",
+     "von_z": 2620,
+     "bis_z": 2800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Dem Grat folgen",
+     "von_z": 2800,
+     "bis_z": 2950,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    },
+    {
+     "name": "Großes Couloir unter der Curtain Ecke",
+     "von_z": 2950,
+     "bis_z": 3150,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks",
+     "abseilen": true,
+     "hoehe_m": 200
+    },
+    {
+     "name": "Letzte Meter zum Gipfel",
+     "von_z": 3150,
+     "bis_z": 3216,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks"
+   ],
+   "offen": "Fünf Abseilstellen mit Bohrhaken und ein Quergang, nicht über die Curtain selbst abseilen. Höhe der Abseilstrecke geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/mt-hicks (Abstieg Curtain Route)"
+   ]
+  }
+ ]
+}
