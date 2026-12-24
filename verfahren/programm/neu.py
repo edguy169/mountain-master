@@ -25,7 +25,7 @@ def anlegen(st,land=None,zu={}):
     if not land:land='alaska' if hoehen[0]=='alaska' else 'sierra' if hoehen[0]=='usa' else 'alpen' if fein and hoehen[0]!='spanien' else 'grob'
     L=laden.LS['landschaften'][land];k0=dict(nr=int(nr[0]),name=s['name'],ordner='massiv_%02d_%s'%(int(nr[0]),slug(s['name'])),stueck=str(st),art=s.get('art','Massiv'),welle=int(s.get('welle',1)),recherche=[int(n) for n in nr],landschaft=land,grenzen=None,epsg=(32600 if la>=0 else 32700)+int((lo+180)//6)+1)
     K=dict(k0,hoehen=hoehen,rgi=rgi(la,lo) if land!='wueste' else None,halbkugel='N' if la>=0 else 'S')
-    if la<-20 or abs(la)<20:K['bild_monate']=[1,2,3] if la<-35 else [5,6,7,8] if la<=0 else [12,1,2]
+    if la<-20 or abs(la)<20:K['bild_monate']=[1,2,3] if la<-25 else [5,6,7,8] if la<=0 else [12,1,2]
     if abs(la)<5:K['bild_monate']=list(range(1,13))      # am Äquator gibt es keine sichere trockene Zeit, die klarsten Aufnahmen des ganzen Jahres
     if land in('alpen','sierra','grob','dolomit') and 20<=la:K['bild_monate']=[7,8,9]
     for n in nachbar.nummern(dict(stueck=st)):      # Netz des fertigen Nachbarn
