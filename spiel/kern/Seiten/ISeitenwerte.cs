@@ -72,14 +72,12 @@ public interface ISeitenwerte
     string TourStarten();
     /// <summary>Expedition oder Am Berg, je nachdem, wo die eigene Gruppe gerade ist.</summary>
     string TourSeite { get; }
-    /// <summary>Nein an einer Wand, da gibt es kein Lager.</summary>
-    bool HatExpedition { get; }
     void EigenesProfil();
 
     JsonObject Expedition();
-    void JetztErledigen(int nr, int knopf);
+    string JetztErledigen(int nr, int knopf);
     string Vorspulen(string wie);
-    void MorgenOeffnen(int gruppe);
+    bool MorgenOeffnen(int gruppe);
     JsonObject Morgen();
     void MorgenPerson(string id);
     void MorgenAufgabe(string id);

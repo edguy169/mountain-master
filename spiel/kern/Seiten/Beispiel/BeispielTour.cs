@@ -53,7 +53,7 @@ public sealed partial class Beispielwerte
 
     private JsonObject Tour => _touren["touren"]![_t.Tour]!.AsObject();
     private JsonObject? Szene => _t.Szene.Length == 0 ? null : Tour["szenen"]![_t.Szene]!.AsObject();
-    private bool Expeditionstour => Tour["berg"] is not null;
+    private bool Expeditionstour => Tour["aufgaben"] is not null;
     private int Tourjahr => Tour["jahr"]!.GetValue<int>();
     private static string S(JsonNode? n) => n?.GetValue<string>() ?? "";
     private static int I(JsonNode? n) => n?.GetValue<int>() ?? 0;
@@ -78,11 +78,8 @@ public sealed partial class Beispielwerte
     public string TourStarten()
     {
         _t = new Tourstand { Laeuft = true, Tour = _z.Gebiet == 2 ? "everest" : "wand" };
-        if (Expeditionstour)
-        {
-            _t.Gruppen = Tour["gruppen"].Deserialize<List<GruppeStand>>(Vorgabedatei.Optionen)!;
-            _t.Jetzt = Enumerable.Range(0, Tour["jetzt"]!.AsArray().Count).ToList();
-        }
+        _t.Gruppen = Tour["gruppen"].Deserialize<List<GruppeStand>>(Vorgabedatei.Optionen)!;
+        if (Expeditionstour) _t.Jetzt = Enumerable.Range(0, Tour["jetzt"]!.AsArray().Count).ToList();
         TourNeuPacken();
         return GeheZu(S(Tour["startSzene"]));
     }
@@ -123,7 +120,7 @@ public sealed partial class Beispielwerte
         var zustand = Szene is null ? Zustand(Tour["zustaende"]![ich]!) : null;
         var seiten = new List<(string Id, string Name)>();
         if (_t.Szene.Length > 0) seiten.Add((Seitennamen.AmBerg, "seite.alle_nav_berg"));
-        if (Expeditionstour) seiten.Add((Seitennamen.Expedition, "seite.alle_nav_expedition"));
+        seiten.Add((Seitennamen.Expedition, "seite.alle_nav_expedition"));
         seiten.Add((Seitennamen.Planung, "seite.alle_nav_planung"));
         o["leiste"] = new JsonObject
         {
@@ -139,14 +136,13 @@ public sealed partial class Beispielwerte
         };
     }
 
-    public bool HatExpedition => Expeditionstour;
     public void EigenesProfil() => _t.ProfilVon = Tourleute[0];
 
     // ---- Expedition -------------------------------------------------------------------------------------------------------------
 
     private static readonly Dictionary<string, string> Wetterworte = new() { ["ruhig"] = "seite.bsp_w_ruhig", ["windig"] = "seite.bsp_w_windig", ["sturm"] = "seite.bsp_w_sturm" };
 
-    private JsonArray Wetter(int tage) { var w = Tour["wetter"]!.AsArray(); return w[(_t.Tage + tage) % w.Count]!.AsArray(); }
+    private JsonArray Wetter(int tage) { var w = Tour["wetter"]!.AsArray(); return w[(Heute.DayNumber - Datum(Tour["datum"]).DayNumber + tage) % w.Count]!.AsArray(); }
     private JsonObject Lager(string id) => Tour["berg"]!["lager"]!.AsArray().Select(l => l!.AsObject()).First(l => S(l["id"]) == id);
     private GruppeStand EigeneGruppe => _t.Gruppen.First(g => g.Leute.Contains(Tourleute[0]));
     private JsonObject Aufgabe(string id) => Tour["aufgaben"]!.AsArray().Select(a => a!.AsObject()).First(a => S(a["id"]) == id);
@@ -155,10 +151,14 @@ public sealed partial class Beispielwerte
     {
         var berg = Tour["berg"]!.AsObject();
         var weg = berg["weg"]!.AsArray();
-        int bis = I(berg["begangenBis"]);
+        // Ist die eigene Gruppe am Berg, steht sie auf dem Weg und nicht im Lager
+        var ich = Szene is null ? null : EigeneGruppe;
+        int bis = Math.Max(I(berg["begangenBis"]), I(Szene?["weg"]));
+        var hier = weg[I(Szene?["weg"])]!;
         var o = new JsonObject
         {
-            ["jetzt"] = Liste(_t.Jetzt.Select(nr =>
+            ["kann_vorspulen"] = ich is null,
+            ["jetzt"] = ich is not null ? Liste(new[] { new JsonObject { ["nr"] = AmBergNr, ["titel"] = NS(Szene!["titel"]), ["knoepfe"] = new JsonArray(T("seite.alle_nav_berg")) } }) : Liste(_t.Jetzt.Select(nr =>
             {
                 var j = Tour["jetzt"]![nr]!;
                 return new JsonObject { ["nr"] = nr, ["titel"] = NS(j["titel"]), ["knoepfe"] = Liste(j["knoepfe"]!.AsArray().Select(k => (JsonNode?)JsonValue.Create(NS(k!["name"])))) };
@@ -172,22 +172,23 @@ public sealed partial class Beispielwerte
                 ["lager"] = Liste(berg["lager"]!.AsArray().Select(l =>
                 {
                     bool steht = l!["steht"]?.GetValue<bool>() ?? false;
-                    var da = _t.Gruppen.Where(g => g.Ort == S(l["id"])).SelectMany(g => g.Leute);
+                    var da = _t.Gruppen.Where(g => g != ich && g.Ort == S(l["id"])).SelectMany(g => g.Leute);
                     return new JsonObject
                     {
                         ["name"] = NS(l["name"]), ["hoehe"] = Fmt.Meter(I(l["hoehe"])), ["x"] = I(l["x"]), ["y"] = I(l["y"]), ["dx"] = I(l["dx"]), ["dy"] = I(l["dy"]), ["steht"] = steht,
-                        ["vorrat"] = steht ? T("seite.bsp_essen_fuer", ("zahl", Math.Max(0, I(l["tage"]) - _t.Tage))) : "",
+                        ["vorrat"] = steht && l["tage"] is not null ? EssenFuer(Math.Max(0, I(l["tage"]) - _t.Tage)) : "",
                         ["leute"] = Liste(da.Select(Kopf)),
                     };
                 })),
+                ["hier"] = ich is null ? new JsonObject() : new JsonObject { ["name"] = NS(Szene!["ort"]), ["hoehe"] = Fmt.Meter(I(Szene["hoehe"])), ["x"] = I(hier[0]), ["y"] = I(hier[1]), ["leute"] = Liste(ich.Leute.Select(Kopf)) },
                 ["gipfel"] = new JsonObject { ["name"] = NS(berg["gipfel"]!["name"]), ["hoehe"] = Fmt.Meter(I(berg["gipfel"]!["hoehe"])), ["x"] = I(berg["gipfel"]!["x"]), ["y"] = I(berg["gipfel"]!["y"]), ["dx"] = I(berg["gipfel"]!["dx"]), ["dy"] = I(berg["gipfel"]!["dy"]) },
             },
             ["gruppen"] = Liste(_t.Gruppen.Select((g, i) => new JsonObject
             {
                 ["nr"] = i,
-                ["ort"] = NS(Lager(g.Ort)["name"]),
-                ["leute"] = Liste(g.Leute.Select(p => { var z = Zustand(Tour["zustaende"]![p]!); z["name"] = Mensch(p).Vorname; z["gesicht"] = Kopf(p); return z; })),
-                ["morgen"] = NS(Aufgabe(g.Aufgabe)["name"]),
+                ["ort"] = g == ich ? NS(Szene!["ort"]) : NS(Lager(g.Ort)["name"]),
+                ["leute"] = Liste(g.Leute.Select((p, nr) => MitZustand(p, nr, g == ich))),
+                ["morgen"] = g == ich ? "" : NS(Aufgabe(g.Aufgabe)["name"]),
             })),
             ["wetterquelle"] = T("seite.bsp_vom_funk"),
             ["wetter"] = Liste(Enumerable.Range(1, 5).Select(n =>
@@ -211,11 +212,25 @@ public sealed partial class Beispielwerte
         ["wert"] = t.AsArray().Count > 2 ? Fmt.VonBis(Datum(t[1]), Datum(t[2])) : Fmt.TagMonat(Datum(t[1])),
     }));
 
-    public void JetztErledigen(int nr, int knopf)
+    private string EssenFuer(int tage) => T(tage == 1 ? "seite.bsp_essen_fuer_einen" : "seite.bsp_essen_fuer", ("zahl", tage));
+
+    private const int AmBergNr = -1;   // unter Was jetzt steht dann die Szene am Berg
+
+    private JsonObject MitZustand(string person, int nr, bool amBerg)
     {
-        if (!_t.Jetzt.Contains(nr) || Tour["jetzt"]![nr]!["knoepfe"]!.AsArray().ElementAtOrDefault(knopf) is not { } k) return;
+        var z = Zustand(amBerg && Szene!["zustand"] is JsonArray l && nr < l.Count ? l[nr]! : Tour["zustaende"]![person]!);
+        z["name"] = Mensch(person).Vorname;
+        z["gesicht"] = Kopf(person);
+        return z;
+    }
+
+    public string JetztErledigen(int nr, int knopf)
+    {
+        if (_t.Szene.Length > 0) return Seitennamen.AmBerg;
+        if (!_t.Jetzt.Contains(nr) || Tour["jetzt"]![nr]!["knoepfe"]!.AsArray().ElementAtOrDefault(knopf) is not { } k) return Seitennamen.Expedition;
         _t.Jetzt.Remove(nr);
         foreach (var g in _t.Gruppen.Where(g => g.Ort == S(k["gruppe"]))) g.Aufgabe = S(k["aufgabe"]);
+        return Seitennamen.Expedition;
     }
 
     public string Vorspulen(string wie)
@@ -234,13 +249,16 @@ public sealed partial class Beispielwerte
 
     // ---- Wer macht morgen was ---------------------------------------------------------------------------------------------------
 
-    public void MorgenOeffnen(int gruppe)
+    /// <summary>Nein, wenn die Seilschaft gerade am Berg ist. Dann entscheidet die Szene.</summary>
+    public bool MorgenOeffnen(int gruppe)
     {
         _t.MorgenGruppe = Math.Clamp(gruppe, 0, _t.Gruppen.Count - 1);
         var g = _t.Gruppen[_t.MorgenGruppe];
+        if (!Expeditionstour || _t.Szene.Length > 0 && g == EigeneGruppe) return false;
         _t.MorgenLeute = g.Leute.ToList();
         _t.MorgenAufgabe = g.Aufgabe;
         _t.MorgenRuhig = g.Ruhig;
+        return true;
     }
 
     public JsonObject Morgen()
@@ -376,7 +394,7 @@ public sealed partial class Beispielwerte
         var s = Szene ?? Tour["szenen"]!.AsObject().First().Value!.AsObject();
         var linie = Tour["linie"]!.AsArray();
         int bis = Math.Min(I(s["bis"]), linie.Count - 1);
-        var leute = Seilschaft();
+        var leute = EigeneGruppe.Leute;
         var o = new JsonObject
         {
             ["bild"] = S(Tour["bild"]),
@@ -391,15 +409,13 @@ public sealed partial class Beispielwerte
             ["text"] = NS(s["text"]),
             ["zitat"] = s["zitat"] is null ? new JsonObject() : new JsonObject { ["text"] = NS(s["zitat"]), ["gesicht"] = Kopf(S(s["zitatVon"])) },
             ["wahl"] = Liste(s["wahl"]!.AsArray().Select((w, i) => new JsonObject { ["nr"] = i, ["name"] = NS(w!["name"]), ["zeit"] = w["grund"] is null ? Zeit(w) : NS(w["grund"]), ["warnung"] = NS(w["warnung"]), ["geht"] = w["nach"] is not null })),
-            ["leute"] = Liste(leute.Select((p, i) => { var z = Zustand(s["zustand"] is JsonArray l ? l[i]! : Tour["zustaende"]![p]!); z["name"] = Mensch(p).Vorname; z["gesicht"] = Kopf(p); return z; })),
+            ["leute"] = Liste(leute.Select((p, i) => MitZustand(p, i, true))),
             ["essen"] = T(I(s["essen"]) == 1 ? "seite.bsp_ein_tag" : "seite.bsp_tage", ("zahl", I(s["essen"]))),
             ["heute"] = Liste(s["heute"]!.AsArray().Select(h => new JsonObject { ["uhr"] = Fmt.Uhr(I(h![0])), ["text"] = NS(h[1]) })),
         };
         Rahmen(o, Seitennamen.AmBerg);
         return o;
     }
-
-    private List<string> Seilschaft() => Expeditionstour ? EigeneGruppe.Leute : Tourleute;
 
     public string Waehle(int nr)
     {

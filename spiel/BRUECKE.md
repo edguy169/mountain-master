@@ -167,7 +167,7 @@ Der Kern liefert
 |---|---|---|
 | `texte` | Alle Texte dieser Seite in der gewählten Sprache. Lücken wie {nr} füllt die Oberfläche aus den Daten der Nachricht, Text steht nie in der Oberfläche | `sprache` (text, Kürzel der Sprache, en oder de), `texte` (objekt, Schlüssel und Text, die der Seite und die allgemeinen) |
 | `zeige` | Die Oberfläche soll diese Seite zeigen (der Kern entscheidet, die Oberfläche folgt) | `seite` (text, Name der Seite), `ueber` (wahrheit, ja, wenn sie über der Seite darunter liegt, wie das Menü) |
-| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `jetzt` (liste, höchstens drei Dinge, je nr, titel und knoepfe (Texte)), `berg` (objekt, titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), gipfel), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, grad, wort und achtung), `vorraete` (liste, je name, wert und art), `plan` (liste, die nächsten Termine, je name und wert) |
+| `werte` | Das Lager und die ganze Expedition auf einen Blick | `leiste` (objekt, datum, uhr (leer im Lager), ort, wetter, zeichen (klar, wolken, schnee), zustand (text und art), seiten (Menü links, je id, name und an), name und gesicht der eigenen Figur), `kann_vorspulen` (wahrheit, nein, solange die eigene Seilschaft am Berg ist), `jetzt` (liste, höchstens drei Dinge, je nr, titel und knoepfe (Texte)), `berg` (objekt, titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel), `gruppen` (liste, Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen (leer, solange sie am Berg ist)), `wetterquelle` (text, woher die Vorhersage kommt), `wetter` (liste, fünf Tage, je tag, zeichen, grad, wort und achtung), `vorraete` (liste, je name, wert und art), `plan` (liste, die nächsten Termine, je name und wert) |
 
 Die Seite schickt als Auswahl
 
@@ -177,7 +177,7 @@ Die Seite schickt als Auswahl
 | `menue` | Das Zeichen oben rechts (Antwort zeige mit dem Menü) | keine |
 | `seite` | Ein Punkt im Menü links (Antwort zeige) | `id` (text, id der Seite) |
 | `ich` | Das eigene Bild unten links (Antwort zeige mit dem Profil) | keine |
-| `jetzt` | Ein Knopf unter Was jetzt (Antwort werte) | `nr` (zahl, nr des Dings), `knopf` (zahl, Nummer des Knopfs) |
+| `jetzt` | Ein Knopf unter Was jetzt (Antwort zeige) | `nr` (zahl, nr des Dings), `knopf` (zahl, Nummer des Knopfs) |
 | `vorspulen` | Zeit vergehen lassen (Antwort zeige) | `wie` (text, tag, woche oder ereignis) |
 | `aendern` | Change bei einer Seilschaft (Antwort zeige) | `gruppe` (zahl, nr der Seilschaft) |
 | `vorraete` | Alle Vorräte (Antwort zeige) | keine |

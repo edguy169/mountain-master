@@ -77,6 +77,44 @@ public static class SeitenTests
     }
 
     [Pruefung]
+    public static void Speichern_und_Laden_mitten_auf_Tour_ergibt_dieselbe_Seite()
+    {
+        foreach (int gebiet in new[] { 0, 2 })
+        {
+            string ordner = NeuerOrdner();
+            try
+            {
+                string seite, vorher;
+                using (var s = new Spieler(ordner, 7))
+                {
+                    s.Sende("start", "neue_tour");
+                    for (int i = 0; i < gebiet; i++) s.Sende("ziel", "zeile_aendern", new JsonObject { ["zeile"] = "gebiet", ["richtung"] = 1 });
+                    s.Sende("ziel", "weiter");
+                    s.Sende("team", "weiter");
+                    seite = s.Sende("packliste", "los")["seite"]!.GetValue<string>();
+                    Ist.Gleich(gebiet == 2 ? "expedition" : "berg", seite, "erste Seite der Tour");
+                    if (gebiet == 2)
+                    {
+                        s.Sende("expedition", "aendern", new JsonObject { ["gruppe"] = 1 });
+                        s.Sende("morgen", "person", new JsonObject { ["id"] = "werner" });
+                        s.Sende("morgen", "aufgabe", new JsonObject { ["id"] = "zu_lager1" });
+                        s.Sende("morgen", "fertig");
+                        Ist.Gleich(3, s.Werte("expedition")["gruppen"]!.AsArray().Count, "Toni geht allein, also drei Seilschaften");
+                    }
+                    else s.Sende("berg", "wahl", new JsonObject { ["nr"] = 0 });
+                    vorher = s.Werte(seite).ToJsonString();
+                    s.Sende(seite, "menue");
+                    Ist.Wahr(s.Sende("menue", "speichern")["gespeichert"]!.GetValue<bool>(), "gespeichert");
+                }
+                using var n = new Spieler(ordner, 99);
+                Ist.Gleich(seite, n.Sende("start", "laden")["seite"]!.GetValue<string>(), "Laden zeigt die Seite von eben");
+                Ist.Gleich(vorher, n.Werte(seite).ToJsonString(), "mit denselben Werten");
+            }
+            finally { Ort.Aufraeumen(ordner); }
+        }
+    }
+
+    [Pruefung]
     public static void Speichern_und_Laden_ergibt_dieselbe_Seite_mit_denselben_Werten()
     {
         string ordner = NeuerOrdner();

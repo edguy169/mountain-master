@@ -13,8 +13,25 @@
    "punkte": 50,
    "woher": "selbst",
    "farbe": "blau",
-   "f": [5, 4, 5, 4, 4, 3, 2, 3, 3, 2],
-   "eigenschaften": ["STUBBORN", "CALM_UNDER_PRESSURE", "AMBITIOUS", "ADVENTUROUS", "FAST_RECOVERY"],
+   "f": [
+    5,
+    4,
+    5,
+    4,
+    4,
+    3,
+    2,
+    3,
+    3,
+    2
+   ],
+   "eigenschaften": [
+    "STUBBORN",
+    "CALM_UNDER_PRESSURE",
+    "AMBITIOUS",
+    "ADVENTUROUS",
+    "FAST_RECOVERY"
+   ],
    "aussehen": {
     "typ": 0,
     "gesicht": 0,
@@ -34,8 +51,24 @@
    "punkte": 50,
    "woher": "selbst",
    "farbe": "rost",
-   "f": [5, 6, 6, 5, 6, 5, 4, 5, 5, 4],
-   "eigenschaften": ["PATIENT", "LOYAL", "RESPONSIBLE", "COLD_RESISTANT"],
+   "f": [
+    5,
+    6,
+    6,
+    5,
+    6,
+    5,
+    4,
+    5,
+    5,
+    4
+   ],
+   "eigenschaften": [
+    "PATIENT",
+    "LOYAL",
+    "RESPONSIBLE",
+    "COLD_RESISTANT"
+   ],
    "aussehen": {
     "typ": 0,
     "gesicht": 8,
@@ -58,8 +91,24 @@
    "punkte": 50,
    "woher": "selbst",
    "farbe": "ocker",
-   "f": [5, 5, 6, 4, 6, 4, 4, 4, 5, 3],
-   "eigenschaften": ["OPTIMISTIC", "SOCIABLE", "CONFIDENT", "STRONG_STOMACH"],
+   "f": [
+    5,
+    5,
+    6,
+    4,
+    6,
+    4,
+    4,
+    4,
+    5,
+    3
+   ],
+   "eigenschaften": [
+    "OPTIMISTIC",
+    "SOCIABLE",
+    "CONFIDENT",
+    "STRONG_STOMACH"
+   ],
    "aussehen": {
     "typ": 0,
     "gesicht": 3,
@@ -81,8 +130,23 @@
    "punkte": 50,
    "woher": "selbst",
    "farbe": "moos",
-   "f": [4, 4, 5, 4, 3, 4, 6, 5, 3, 3],
-   "eigenschaften": ["CAUTIOUS", "RESPONSIBLE", "SELF_SACRIFICING"],
+   "f": [
+    4,
+    4,
+    5,
+    4,
+    3,
+    4,
+    6,
+    5,
+    3,
+    3
+   ],
+   "eigenschaften": [
+    "CAUTIOUS",
+    "RESPONSIBLE",
+    "SELF_SACRIFICING"
+   ],
    "aussehen": {
     "typ": 0,
     "gesicht": 11,
@@ -104,8 +168,24 @@
    "punkte": 50,
    "woher": "selbst",
    "farbe": "rost",
-   "f": [7, 3, 5, 6, 2, 5, 4, 5, 6, 4],
-   "eigenschaften": ["FEARLESS", "COMPETITIVE", "INDEPENDENT", "DEEP_RESERVES"],
+   "f": [
+    7,
+    3,
+    5,
+    6,
+    2,
+    5,
+    4,
+    5,
+    6,
+    4
+   ],
+   "eigenschaften": [
+    "FEARLESS",
+    "COMPETITIVE",
+    "INDEPENDENT",
+    "DEEP_RESERVES"
+   ],
    "aussehen": {
     "typ": 0,
     "gesicht": 4,
@@ -126,8 +206,23 @@
    "punkte": 50,
    "woher": "selbst",
    "farbe": "moos",
-   "f": [7, 3, 5, 6, 2, 4, 3, 4, 5, 3],
-   "eigenschaften": ["EASYGOING", "STUBBORN", "LOYAL"],
+   "f": [
+    7,
+    3,
+    5,
+    6,
+    2,
+    4,
+    3,
+    4,
+    5,
+    3
+   ],
+   "eigenschaften": [
+    "EASYGOING",
+    "STUBBORN",
+    "LOYAL"
+   ],
    "aussehen": {
     "typ": 0,
     "gesicht": 14,
@@ -141,9 +236,286 @@
  "touren": {
   "wand": {
    "jahr": 1963,
-   "leute": ["jack", "ray"],
+   "leute": [
+    "jack",
+    "ray"
+   ],
    "bild": "nose_tour.jpg",
-   "linie": [ [450, 1401], [449, 1390], [448, 1380], [445, 1366], [454, 1363], [452, 1352], [449, 1338], [448, 1327], [446, 1316], [445, 1305], [452, 1301], [450, 1290], [448, 1279], [447, 1268], [446, 1259], [444, 1249], [450, 1242], [449, 1233], [447, 1223], [446, 1213], [445, 1204], [444, 1195], [443, 1186], [448, 1179], [447, 1170], [446, 1161], [445, 1152], [444, 1142], [442, 1133], [446, 1124], [445, 1115], [443, 1106], [442, 1096], [440, 1087], [443, 1078], [442, 1069], [440, 1061], [439, 1052], [442, 1043], [441, 1034], [440, 1026], [443, 1018], [441, 1009], [440, 1001], [443, 992], [441, 984], [440, 976], [438, 967], [441, 959], [439, 951], [438, 943], [441, 936], [440, 928], [438, 920], [441, 913], [440, 905], [438, 897], [437, 890], [440, 883], [439, 875], [437, 868], [436, 860], [431, 853], [430, 846], [429, 839], [428, 832], [427, 825], [427, 818], [422, 810], [421, 804], [420, 797], [419, 790], [419, 783], [418, 776], [414, 769], [413, 762], [413, 755], [412, 749], [411, 742], [411, 735], [407, 728], [406, 722], [406, 715], [405, 708], [401, 701], [400, 694], [398, 687], [397, 680], [394, 673], [392, 666], [391, 660], [388, 653], [387, 646], [387, 639], [386, 633], [384, 627], [383, 620], [383, 614], [381, 608], [380, 601], [380, 595], [378, 589], [378, 583], [378, 577], [378, 571], [376, 564], [376, 558], [376, 552], [375, 546], [374, 540], [374, 534], [374, 528], [373, 522], [373, 516], [371, 510], [371, 504], [370, 498], [368, 491], [366, 485], [366, 479], [364, 473], [362, 467], [360, 461], [360, 455], [358, 449], [355, 443], [352, 437], [353, 431], [350, 425], [352, 425], [355, 425], [357, 425], [360, 425], [362, 425], [364, 425], [366, 425], [368, 425], [370, 425], [371, 425], [373, 425], [374, 425], [375, 425], [377, 425], [378, 425], [380, 425], [381, 425], [383, 425], [384, 425], [385, 425], [387, 425], [388, 425], [390, 425], [391, 425], [393, 425], [395, 425], [397, 425], [399, 431], [401, 431], [403, 431], [405, 431], [407, 431], [410, 431], [413, 431], [415, 431], [417, 431], [419, 431], [420, 431], [423, 431], [425, 431], [428, 431], [431, 431], [434, 431], [435, 431], [437, 431], [439, 430], [442, 430], [446, 430], [451, 430], [458, 430], [467, 430], [473, 430], [477, 430], [482, 430], [481, 424], [481, 418], [481, 412], [481, 406], [481, 400], [481, 394], [481, 389], [481, 383], [480, 377], [480, 371], [480, 365], [480, 359], [484, 353], [484, 347], [484, 341], [483, 335], [483, 329], [483, 323], [483, 317], [483, 311], [483, 306], [482, 300], [482, 294], [482, 288], [479, 282], [475, 275], [469, 269], [468, 263], [459, 258], [451, 252], [444, 246], [439, 240], [438, 234], [436, 227], [434, 221], [432, 215], [430, 208], [428, 208], [426, 202], [424, 196], [422, 190], [420, 184], [418, 183], [416, 177], [414, 171], [411, 171], [408, 165], [406, 159], [404, 153], [402, 147], [400, 147], [398, 141], [396, 135], [394, 135], [392, 129], [391, 123], [389, 117], [387, 110], [386, 104], [384, 98], [383, 92], [381, 86], [380, 80], [379, 74], [377, 68], [376, 62], [374, 56], [373, 50], [372, 44], [370, 38], [369, 33], [369, 27], [369, 21], [368, 15], [368, 9], [368, 3], [368, -3], [368, -9], [368, -14], [368, -20], [369, -26], [368, -32], [369, -37], [369, -43], [368, -48], [369, -53], [368, -59], [368, -63], [367, -68], [367, -68] ],
+   "linie": [
+    [450, 1401],
+    [449, 1390],
+    [448, 1380],
+    [445, 1366],
+    [454, 1363],
+    [452, 1352],
+    [449, 1338],
+    [448, 1327],
+    [446, 1316],
+    [445, 1305],
+    [452, 1301],
+    [450, 1290],
+    [448, 1279],
+    [447, 1268],
+    [446, 1259],
+    [444, 1249],
+    [450, 1242],
+    [449, 1233],
+    [447, 1223],
+    [446, 1213],
+    [445, 1204],
+    [444, 1195],
+    [443, 1186],
+    [448, 1179],
+    [447, 1170],
+    [446, 1161],
+    [445, 1152],
+    [444, 1142],
+    [442, 1133],
+    [446, 1124],
+    [445, 1115],
+    [443, 1106],
+    [442, 1096],
+    [440, 1087],
+    [443, 1078],
+    [442, 1069],
+    [440, 1061],
+    [439, 1052],
+    [442, 1043],
+    [441, 1034],
+    [440, 1026],
+    [443, 1018],
+    [441, 1009],
+    [440, 1001],
+    [443, 992],
+    [441, 984],
+    [440, 976],
+    [438, 967],
+    [441, 959],
+    [439, 951],
+    [438, 943],
+    [441, 936],
+    [440, 928],
+    [438, 920],
+    [441, 913],
+    [440, 905],
+    [438, 897],
+    [437, 890],
+    [440, 883],
+    [439, 875],
+    [437, 868],
+    [436, 860],
+    [431, 853],
+    [430, 846],
+    [429, 839],
+    [428, 832],
+    [427, 825],
+    [427, 818],
+    [422, 810],
+    [421, 804],
+    [420, 797],
+    [419, 790],
+    [419, 783],
+    [418, 776],
+    [414, 769],
+    [413, 762],
+    [413, 755],
+    [412, 749],
+    [411, 742],
+    [411, 735],
+    [407, 728],
+    [406, 722],
+    [406, 715],
+    [405, 708],
+    [401, 701],
+    [400, 694],
+    [398, 687],
+    [397, 680],
+    [394, 673],
+    [392, 666],
+    [391, 660],
+    [388, 653],
+    [387, 646],
+    [387, 639],
+    [386, 633],
+    [384, 627],
+    [383, 620],
+    [383, 614],
+    [381, 608],
+    [380, 601],
+    [380, 595],
+    [378, 589],
+    [378, 583],
+    [378, 577],
+    [378, 571],
+    [376, 564],
+    [376, 558],
+    [376, 552],
+    [375, 546],
+    [374, 540],
+    [374, 534],
+    [374, 528],
+    [373, 522],
+    [373, 516],
+    [371, 510],
+    [371, 504],
+    [370, 498],
+    [368, 491],
+    [366, 485],
+    [366, 479],
+    [364, 473],
+    [362, 467],
+    [360, 461],
+    [360, 455],
+    [358, 449],
+    [355, 443],
+    [352, 437],
+    [353, 431],
+    [350, 425],
+    [352, 425],
+    [355, 425],
+    [357, 425],
+    [360, 425],
+    [362, 425],
+    [364, 425],
+    [366, 425],
+    [368, 425],
+    [370, 425],
+    [371, 425],
+    [373, 425],
+    [374, 425],
+    [375, 425],
+    [377, 425],
+    [378, 425],
+    [380, 425],
+    [381, 425],
+    [383, 425],
+    [384, 425],
+    [385, 425],
+    [387, 425],
+    [388, 425],
+    [390, 425],
+    [391, 425],
+    [393, 425],
+    [395, 425],
+    [397, 425],
+    [399, 431],
+    [401, 431],
+    [403, 431],
+    [405, 431],
+    [407, 431],
+    [410, 431],
+    [413, 431],
+    [415, 431],
+    [417, 431],
+    [419, 431],
+    [420, 431],
+    [423, 431],
+    [425, 431],
+    [428, 431],
+    [431, 431],
+    [434, 431],
+    [435, 431],
+    [437, 431],
+    [439, 430],
+    [442, 430],
+    [446, 430],
+    [451, 430],
+    [458, 430],
+    [467, 430],
+    [473, 430],
+    [477, 430],
+    [482, 430],
+    [481, 424],
+    [481, 418],
+    [481, 412],
+    [481, 406],
+    [481, 400],
+    [481, 394],
+    [481, 389],
+    [481, 383],
+    [480, 377],
+    [480, 371],
+    [480, 365],
+    [480, 359],
+    [484, 353],
+    [484, 347],
+    [484, 341],
+    [483, 335],
+    [483, 329],
+    [483, 323],
+    [483, 317],
+    [483, 311],
+    [483, 306],
+    [482, 300],
+    [482, 294],
+    [482, 288],
+    [479, 282],
+    [475, 275],
+    [469, 269],
+    [468, 263],
+    [459, 258],
+    [451, 252],
+    [444, 246],
+    [439, 240],
+    [438, 234],
+    [436, 227],
+    [434, 221],
+    [432, 215],
+    [430, 208],
+    [428, 208],
+    [426, 202],
+    [424, 196],
+    [422, 190],
+    [420, 184],
+    [418, 183],
+    [416, 177],
+    [414, 171],
+    [411, 171],
+    [408, 165],
+    [406, 159],
+    [404, 153],
+    [402, 147],
+    [400, 147],
+    [398, 141],
+    [396, 135],
+    [394, 135],
+    [392, 129],
+    [391, 123],
+    [389, 117],
+    [387, 110],
+    [386, 104],
+    [384, 98],
+    [383, 92],
+    [381, 86],
+    [380, 80],
+    [379, 74],
+    [377, 68],
+    [376, 62],
+    [374, 56],
+    [373, 50],
+    [372, 44],
+    [370, 38],
+    [369, 33],
+    [369, 27],
+    [369, 21],
+    [368, 15],
+    [368, 9],
+    [368, 3],
+    [368, -3],
+    [368, -9],
+    [368, -14],
+    [368, -20],
+    [369, -26],
+    [368, -32],
+    [369, -37],
+    [369, -43],
+    [368, -48],
+    [369, -53],
+    [368, -59],
+    [368, -63],
+    [367, -68],
+    [367, -68]
+   ],
    "titel": "seite.bsp_titel_nose",
    "startSzene": "turm",
    "gegend": "El Capitan",
@@ -157,7 +529,23 @@
      "zeichen": "wolken",
      "wetter": "seite.bsp_wetter_wolken_kommen",
      "bis": 113,
-     "schilder": [ ["El Cap Tower", 398, 501], ["Camp IV", 506, 259], ["Dolt Tower", 430, 703] ],
+     "schilder": [
+      [
+       "El Cap Tower",
+       398,
+       501
+      ],
+      [
+       "Camp IV",
+       506,
+       259
+      ],
+      [
+       "Dolt Tower",
+       430,
+       703
+      ]
+     ],
      "titel": "El Cap Tower",
      "text": "seite.bsp_szene_turm",
      "zitatVon": "ray",
@@ -191,7 +579,21 @@
       }
      ],
      "essen": 4,
-     "heute": [ [6, "seite.bsp_tag_dolt_los"], [11, "seite.bsp_tag_haken"], [15, "seite.bsp_tag_kamin"] ]
+     "heute": [
+      [
+       6,
+       "seite.bsp_tag_dolt_los"
+      ],
+      [
+       11,
+       "seite.bsp_tag_haken"
+      ],
+      [
+       15,
+       "seite.bsp_tag_kamin"
+      ]
+     ],
+     "weg": 32
     },
     "morgen": {
      "datum": "1963-05-16",
@@ -202,7 +604,23 @@
      "zeichen": "klar",
      "wetter": "seite.bsp_wetter_klar",
      "bis": 113,
-     "schilder": [ ["El Cap Tower", 398, 501], ["Camp IV", 506, 259], ["Dolt Tower", 430, 703] ],
+     "schilder": [
+      [
+       "El Cap Tower",
+       398,
+       501
+      ],
+      [
+       "Camp IV",
+       506,
+       259
+      ],
+      [
+       "Dolt Tower",
+       430,
+       703
+      ]
+     ],
      "titel": "seite.bsp_titel_morgen",
      "text": "seite.bsp_szene_morgen",
      "wahl": [
@@ -228,7 +646,13 @@
       }
      ],
      "essen": 3,
-     "heute": [ [5, "seite.bsp_tag_kaffee"] ]
+     "heute": [
+      [
+       5,
+       "seite.bsp_tag_kaffee"
+      ]
+     ],
+     "weg": 32
     },
     "sturz": {
      "datum": "1963-05-15",
@@ -241,7 +665,18 @@
      "bis": 195,
      "nacht": true,
      "notfall": true,
-     "schilder": [ ["El Cap Tower", 398, 501], ["Camp IV", 506, 259] ],
+     "schilder": [
+      [
+       "El Cap Tower",
+       398,
+       501
+      ],
+      [
+       "Camp IV",
+       506,
+       259
+      ]
+     ],
      "titel": "seite.bsp_titel_sturz",
      "text": "seite.bsp_szene_sturz",
      "wahl": [
@@ -272,38 +707,90 @@
       }
      ],
      "essen": 4,
-     "heute": [ [15, "seite.bsp_tag_kamin"], [16, "seite.bsp_tag_weiter"], [19, "seite.bsp_tag_dunkel"] ]
+     "heute": [
+      [
+       15,
+       "seite.bsp_tag_kamin"
+      ],
+      [
+       16,
+       "seite.bsp_tag_weiter"
+      ],
+      [
+       19,
+       "seite.bsp_tag_dunkel"
+      ]
+     ],
+     "weg": 53
     }
    },
    "tagebuch": [
     [
      "1963-05-13",
-     [ [7, "seite.bsp_tag_camp4_los"], [17, "seite.bsp_tag_sickle"] ]
+     [
+      [
+       7,
+       "seite.bsp_tag_camp4_los"
+      ],
+      [
+       17,
+       "seite.bsp_tag_sickle"
+      ]
+     ]
     ],
     [
      "1963-05-14",
-     [ [6, "seite.bsp_tag_stoveleg"], [18, "seite.bsp_tag_dolt_an"] ]
+     [
+      [
+       6,
+       "seite.bsp_tag_stoveleg"
+      ],
+      [
+       18,
+       "seite.bsp_tag_dolt_an"
+      ]
+     ]
     ],
     [
      "1963-05-15",
-     [ [6, "seite.bsp_tag_dolt_los"], [11, "seite.bsp_tag_haken"], [15, "seite.bsp_tag_kamin"] ]
+     [
+      [
+       6,
+       "seite.bsp_tag_dolt_los"
+      ],
+      [
+       11,
+       "seite.bsp_tag_haken"
+      ],
+      [
+       15,
+       "seite.bsp_tag_kamin"
+      ]
+     ]
     ]
    ],
    "plan": [
     {
      "id": "wo",
      "name": "seite.bsp_plan_wo",
-     "werte": ["seite.bsp_titel_nose"]
+     "werte": [
+      "seite.bsp_titel_nose"
+     ]
     },
     {
      "id": "bis",
      "name": "seite.bsp_plan_bis",
-     "werte": ["seite.bsp_plan_nose_18", "seite.bsp_plan_nose_19"]
+     "werte": [
+      "seite.bsp_plan_nose_18",
+      "seite.bsp_plan_nose_19"
+     ]
     },
     {
      "id": "stil",
      "name": "seite.bsp_plan_stil",
-     "werte": ["seite.bsp_stil_bigwall"]
+     "werte": [
+      "seite.bsp_stil_bigwall"
+     ]
     },
     {
      "id": "wer",
@@ -312,44 +799,496 @@
     {
      "id": "naechte",
      "name": "seite.bsp_plan_naechte",
-     "werte": ["seite.bsp_plan_nose_naechte", "seite.bsp_plan_nose_naechte_schnell"]
+     "werte": [
+      "seite.bsp_plan_nose_naechte",
+      "seite.bsp_plan_nose_naechte_schnell"
+     ]
     },
     {
      "id": "ausruestung",
      "name": "seite.bsp_plan_ausruestung",
-     "werte": ["seite.bsp_plan_nose_ausruestung"]
+     "werte": [
+      "seite.bsp_plan_nose_ausruestung"
+     ]
     }
    ],
-   "termine": [ ["seite.bsp_termin_camp4", "1963-05-16"], ["seite.bsp_termin_camp6", "1963-05-17"], ["seite.bsp_termin_gipfel", "1963-05-18"] ],
-   "packen": [
-    [ ["seite.bsp_teil_seil", 3.5], ["seite.bsp_teil_helm", 0.4], ["seite.bsp_teil_schlafsack", 1.3], ["seite.bsp_teil_haengematte", 1], ["seite.bsp_teil_haken", 6], ["seite.bsp_teil_essen", 4] ],
-    [ ["seite.bsp_teil_seil", 3.5], ["seite.bsp_teil_schlafsack", 1.3], ["seite.bsp_teil_haengematte", 1], ["seite.bsp_teil_nachziehen", 2], ["seite.bsp_teil_essen", 4] ]
+   "termine": [
+    [
+     "seite.bsp_termin_camp4",
+     "1963-05-16"
+    ],
+    [
+     "seite.bsp_termin_camp6",
+     "1963-05-17"
+    ],
+    [
+     "seite.bsp_termin_gipfel",
+     "1963-05-18"
+    ]
    ],
-   "liegen": [ ["seite.bsp_teil_wasser", 4] ],
+   "packen": [
+    [
+     [
+      "seite.bsp_teil_seil",
+      3.5
+     ],
+     [
+      "seite.bsp_teil_helm",
+      0.4
+     ],
+     [
+      "seite.bsp_teil_schlafsack",
+      1.3
+     ],
+     [
+      "seite.bsp_teil_haengematte",
+      1
+     ],
+     [
+      "seite.bsp_teil_haken",
+      6
+     ],
+     [
+      "seite.bsp_teil_essen",
+      4
+     ]
+    ],
+    [
+     [
+      "seite.bsp_teil_seil",
+      3.5
+     ],
+     [
+      "seite.bsp_teil_schlafsack",
+      1.3
+     ],
+     [
+      "seite.bsp_teil_haengematte",
+      1
+     ],
+     [
+      "seite.bsp_teil_nachziehen",
+      2
+     ],
+     [
+      "seite.bsp_teil_essen",
+      4
+     ]
+    ]
+   ],
+   "liegen": [
+    [
+     "seite.bsp_teil_wasser",
+     4
+    ]
+   ],
    "liegenOrt": "El Cap Tower",
    "berichte": {
     "gipfel": {
      "zeit": "1963-05",
      "bild": "elcap_route.jpg",
-     "zeilen": [ ["ausgang", "seite.bsp_b_gipfel_beide", "ok"], ["dauer", "seite.bsp_b_dauer_gipfel", ""], ["gipfel", "El Capitan", ""], ["verletzungen", "seite.bsp_b_ray_knie", ""], ["erfrierungen", "seite.bsp_b_keine", ""], ["neu", "seite.bsp_b_neu_bigwall", ""] ]
+     "zeilen": [
+      [
+       "ausgang",
+       "seite.bsp_b_gipfel_beide",
+       "ok"
+      ],
+      [
+       "dauer",
+       "seite.bsp_b_dauer_gipfel",
+       ""
+      ],
+      [
+       "gipfel",
+       "El Capitan",
+       ""
+      ],
+      [
+       "verletzungen",
+       "seite.bsp_b_ray_knie",
+       ""
+      ],
+      [
+       "erfrierungen",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "neu",
+       "seite.bsp_b_neu_bigwall",
+       ""
+      ]
+     ]
     },
     "umkehr": {
      "zeit": "1963-05",
      "bild": "elcap_route.jpg",
-     "zeilen": [ ["ausgang", "seite.bsp_b_umkehr_turm", ""], ["dauer", "seite.bsp_b_dauer_umkehr", ""], ["gipfel", "seite.bsp_b_keine", ""], ["verletzungen", "seite.bsp_b_keine", ""], ["erfrierungen", "seite.bsp_b_keine", ""], ["neu", "seite.bsp_b_neu_hoch", ""] ]
+     "zeilen": [
+      [
+       "ausgang",
+       "seite.bsp_b_umkehr_turm",
+       ""
+      ],
+      [
+       "dauer",
+       "seite.bsp_b_dauer_umkehr",
+       ""
+      ],
+      [
+       "gipfel",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "verletzungen",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "erfrierungen",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "neu",
+       "seite.bsp_b_neu_hoch",
+       ""
+      ]
+     ]
     },
     "unfall": {
      "zeit": "1963-05",
      "bild": "elcap_route.jpg",
-     "zeilen": [ ["ausgang", "seite.bsp_b_unfall", "gefahr"], ["dauer", "seite.bsp_b_dauer_unfall", ""], ["gipfel", "seite.bsp_b_keine", ""], ["verletzungen", "seite.bsp_b_ray_bein", "achtung"], ["erfrierungen", "seite.bsp_b_keine", ""], ["neu", "seite.bsp_b_neu_nacht", ""] ]
+     "zeilen": [
+      [
+       "ausgang",
+       "seite.bsp_b_unfall",
+       "gefahr"
+      ],
+      [
+       "dauer",
+       "seite.bsp_b_dauer_unfall",
+       ""
+      ],
+      [
+       "gipfel",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "verletzungen",
+       "seite.bsp_b_ray_bein",
+       "achtung"
+      ],
+      [
+       "erfrierungen",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "neu",
+       "seite.bsp_b_neu_nacht",
+       ""
+      ]
+     ]
     }
-   }
+   },
+   "datum": "1963-05-15",
+   "berg": {
+    "bild": "nose_profil.svg",
+    "weg": [
+     [62, 336],
+     [140, 335],
+     [220, 331],
+     [290, 325],
+     [350, 314],
+     [353, 309],
+     [355, 305],
+     [356, 300],
+     [358, 295],
+     [360, 290],
+     [361, 285],
+     [363, 281],
+     [366, 276],
+     [368, 271],
+     [370, 266],
+     [372, 262],
+     [374, 257],
+     [376, 252],
+     [377, 247],
+     [379, 242],
+     [381, 238],
+     [383, 233],
+     [384, 228],
+     [386, 223],
+     [387, 219],
+     [389, 214],
+     [392, 209],
+     [395, 204],
+     [396, 199],
+     [397, 195],
+     [398, 190],
+     [398, 185],
+     [399, 180],
+     [399, 176],
+     [400, 171],
+     [400, 166],
+     [402, 161],
+     [402, 161],
+     [402, 161],
+     [402, 161],
+     [402, 161],
+     [402, 161],
+     [402, 161],
+     [402, 162],
+     [402, 162],
+     [402, 162],
+     [402, 162],
+     [402, 162],
+     [402, 162],
+     [402, 162],
+     [402, 160],
+     [402, 155],
+     [402, 150],
+     [402, 146],
+     [402, 141],
+     [402, 136],
+     [402, 131],
+     [402, 127],
+     [402, 122],
+     [402, 118],
+     [402, 113],
+     [402, 111],
+     [402, 106],
+     [402, 104],
+     [402, 99],
+     [402, 94],
+     [402, 89],
+     [402, 85],
+     [402, 80],
+     [402, 75],
+     [402, 70],
+     [403, 66],
+     [405, 62],
+     [405, 62]
+    ],
+    "begangenBis": 32,
+    "lager": [
+     {
+      "id": "tal",
+      "name": "Camp 4",
+      "hoehe": 1212,
+      "x": 62,
+      "y": 336,
+      "steht": true,
+      "dx": -40,
+      "dy": -62
+     },
+     {
+      "id": "camp4",
+      "name": "Camp IV",
+      "hoehe": 1895,
+      "x": 402,
+      "y": 136,
+      "dx": -128,
+      "dy": -22
+     },
+     {
+      "id": "camp6",
+      "name": "Camp VI",
+      "hoehe": 2065,
+      "x": 402,
+      "y": 85,
+      "dx": -128,
+      "dy": -22
+     }
+    ],
+    "gipfel": {
+     "name": "seite.bsp_ausstieg",
+     "hoehe": 2136,
+     "x": 405,
+     "y": 62,
+     "dx": -196,
+     "dy": -24
+    }
+   },
+   "gruppen": [
+    {
+     "ort": "tal",
+     "leute": [
+      "jack",
+      "ray"
+     ],
+     "aufgabe": ""
+    }
+   ],
+   "wetter": [
+    [
+     "wolken",
+     18,
+     "ruhig"
+    ],
+    [
+     "klar",
+     15,
+     "ruhig"
+    ],
+    [
+     "klar",
+     17,
+     "ruhig"
+    ],
+    [
+     "wolken",
+     16,
+     "windig"
+    ],
+    [
+     "klar",
+     18,
+     "ruhig"
+    ],
+    [
+     "klar",
+     19,
+     "ruhig"
+    ]
+   ],
+   "vorraete": [
+    [
+     "seite.bsp_vor_essen",
+     {
+      "bis": "1963-05-19"
+     },
+     "ok"
+    ],
+    [
+     "seite.bsp_teil_wasser",
+     {
+      "bis": "1963-05-18"
+     },
+     ""
+    ],
+    [
+     "seite.bsp_vor_seile",
+     "2",
+     ""
+    ],
+    [
+     "seite.bsp_vor_haken",
+     "45",
+     ""
+    ]
+   ],
+   "lagerVorraete": [
+    [
+     "seite.bsp_vor_bei_euch",
+     [
+      [
+       "seite.bsp_vor_essen",
+       {
+        "bis": "1963-05-19"
+       }
+      ],
+      [
+       "seite.bsp_teil_wasser",
+       {
+        "bis": "1963-05-18"
+       }
+      ],
+      [
+       "seite.bsp_vor_seile",
+       "2"
+      ],
+      [
+       "seite.bsp_vor_haken",
+       "45"
+      ],
+      [
+       "seite.bsp_vor_schlaf",
+       "2"
+      ]
+     ]
+    ],
+    [
+     "Camp 4",
+     [
+      [
+       "seite.bsp_vor_zelte_nur",
+       "seite.bsp_vor_2_plaetze"
+      ]
+     ]
+    ]
+   ]
   },
   "everest": {
    "jahr": 1964,
-   "leute": ["toni", "werner", "hans", "lisl"],
+   "leute": [
+    "toni",
+    "werner",
+    "hans",
+    "lisl"
+   ],
    "bild": "everest_tour.jpg",
-   "linie": [ [-66, 1093], [-24, 1051], [15, 1011], [51, 975], [85, 936], [116, 890], [146, 850], [173, 816], [199, 771], [224, 726], [249, 703], [272, 679], [294, 657], [314, 637], [334, 618], [353, 601], [369, 583], [379, 561], [389, 538], [398, 515], [406, 498], [415, 481], [422, 466], [430, 452], [436, 438], [443, 424], [449, 412], [455, 400], [461, 387], [466, 375], [474, 366], [482, 357], [489, 348], [497, 338], [503, 329], [510, 319], [516, 309], [523, 299], [529, 285], [534, 271], [540, 258], [538, 245], [533, 231], [528, 216], [524, 205], [519, 196], [513, 192], [502, 191], [492, 188], [481, 183], [470, 175], [460, 168], [449, 157], [438, 153], [427, 149], [416, 143], [416, 143] ],
+   "linie": [
+    [-66, 1093],
+    [-24, 1051],
+    [15, 1011],
+    [51, 975],
+    [85, 936],
+    [116, 890],
+    [146, 850],
+    [173, 816],
+    [199, 771],
+    [224, 726],
+    [249, 703],
+    [272, 679],
+    [294, 657],
+    [314, 637],
+    [334, 618],
+    [353, 601],
+    [369, 583],
+    [379, 561],
+    [389, 538],
+    [398, 515],
+    [406, 498],
+    [415, 481],
+    [422, 466],
+    [430, 452],
+    [436, 438],
+    [443, 424],
+    [449, 412],
+    [455, 400],
+    [461, 387],
+    [466, 375],
+    [474, 366],
+    [482, 357],
+    [489, 348],
+    [497, 338],
+    [503, 329],
+    [510, 319],
+    [516, 309],
+    [523, 299],
+    [529, 285],
+    [534, 271],
+    [540, 258],
+    [538, 245],
+    [533, 231],
+    [528, 216],
+    [524, 205],
+    [519, 196],
+    [513, 192],
+    [502, 191],
+    [492, 188],
+    [481, 183],
+    [470, 175],
+    [460, 168],
+    [449, 157],
+    [438, 153],
+    [427, 149],
+    [416, 143],
+    [416, 143]
+   ],
    "titel": "seite.bsp_titel_everest",
    "startSzene": "",
    "gegend": "Mount Everest",
@@ -357,7 +1296,92 @@
    "ende": "1964-05-28",
    "berg": {
     "bild": "everest_profil.svg",
-    "weg": [ [62, 336], [68, 336], [74, 335], [79, 335], [85, 335], [91, 335], [97, 331], [103, 326], [109, 322], [114, 318], [120, 314], [126, 309], [132, 300], [138, 291], [144, 286], [150, 284], [156, 283], [162, 281], [168, 280], [174, 278], [180, 277], [186, 275], [192, 274], [198, 273], [204, 272], [210, 271], [216, 268], [221, 265], [227, 262], [233, 260], [239, 258], [245, 257], [250, 255], [256, 254], [262, 253], [268, 252], [274, 251], [279, 250], [285, 248], [291, 247], [297, 246], [303, 244], [308, 242], [314, 240], [320, 238], [326, 237], [332, 237], [338, 235], [344, 233], [350, 231], [356, 229], [362, 227], [368, 224], [373, 221], [379, 218], [385, 214], [391, 208], [397, 201], [403, 194], [409, 186], [415, 179], [421, 172], [427, 165], [433, 157], [438, 148], [444, 140], [450, 133], [456, 129], [462, 125], [468, 124], [474, 122], [480, 120], [486, 117], [491, 111], [497, 104], [503, 97], [509, 89], [515, 80], [521, 71], [527, 65], [533, 61], [539, 57], [545, 52], [548, 48] ],
+    "weg": [
+     [62, 336],
+     [68, 336],
+     [74, 335],
+     [79, 335],
+     [85, 335],
+     [91, 335],
+     [97, 331],
+     [103, 326],
+     [109, 322],
+     [114, 318],
+     [120, 314],
+     [126, 309],
+     [132, 300],
+     [138, 291],
+     [144, 286],
+     [150, 284],
+     [156, 283],
+     [162, 281],
+     [168, 280],
+     [174, 278],
+     [180, 277],
+     [186, 275],
+     [192, 274],
+     [198, 273],
+     [204, 272],
+     [210, 271],
+     [216, 268],
+     [221, 265],
+     [227, 262],
+     [233, 260],
+     [239, 258],
+     [245, 257],
+     [250, 255],
+     [256, 254],
+     [262, 253],
+     [268, 252],
+     [274, 251],
+     [279, 250],
+     [285, 248],
+     [291, 247],
+     [297, 246],
+     [303, 244],
+     [308, 242],
+     [314, 240],
+     [320, 238],
+     [326, 237],
+     [332, 237],
+     [338, 235],
+     [344, 233],
+     [350, 231],
+     [356, 229],
+     [362, 227],
+     [368, 224],
+     [373, 221],
+     [379, 218],
+     [385, 214],
+     [391, 208],
+     [397, 201],
+     [403, 194],
+     [409, 186],
+     [415, 179],
+     [421, 172],
+     [427, 165],
+     [433, 157],
+     [438, 148],
+     [444, 140],
+     [450, 133],
+     [456, 129],
+     [462, 125],
+     [468, 124],
+     [474, 122],
+     [480, 120],
+     [486, 117],
+     [491, 111],
+     [497, 104],
+     [503, 97],
+     [509, 89],
+     [515, 80],
+     [521, 71],
+     [527, 65],
+     [533, 61],
+     [539, 57],
+     [545, 52],
+     [548, 48]
+    ],
     "begangenBis": 23,
     "lager": [
      {
@@ -422,12 +1446,18 @@
    "gruppen": [
     {
      "ort": "lager1",
-     "leute": ["hans", "lisl"],
+     "leute": [
+      "hans",
+      "lisl"
+     ],
      "aufgabe": "weg_lager2"
     },
     {
      "ort": "basis",
-     "leute": ["toni", "werner"],
+     "leute": [
+      "toni",
+      "werner"
+     ],
      "aufgabe": "ruhen"
     }
    ],
@@ -557,34 +1587,169 @@
      ]
     }
    ],
-   "wetter": [ ["klar", -2, "ruhig"], ["klar", -3, "ruhig"], ["klar", -2, "ruhig"], ["klar", -4, "windig"], ["wolken", -7, "windig"], ["schnee", -9, "sturm"], ["schnee", -8, "windig"], ["wolken", -5, "ruhig"], ["klar", -3, "ruhig"] ],
-   "vorraete": [ [ "seite.bsp_vor_essen", { "bis": "1964-05-29" }, "ok" ], ["seite.bsp_vor_zelte", "seite.bsp_vor_plaetze", ""], [ "seite.bsp_vor_fixseil", { "meter": 300 }, "" ], ["seite.bsp_vor_medizin", "seite.bsp_vor_dosen", ""] ],
+   "wetter": [
+    [
+     "klar",
+     -2,
+     "ruhig"
+    ],
+    [
+     "klar",
+     -3,
+     "ruhig"
+    ],
+    [
+     "klar",
+     -2,
+     "ruhig"
+    ],
+    [
+     "klar",
+     -4,
+     "windig"
+    ],
+    [
+     "wolken",
+     -7,
+     "windig"
+    ],
+    [
+     "schnee",
+     -9,
+     "sturm"
+    ],
+    [
+     "schnee",
+     -8,
+     "windig"
+    ],
+    [
+     "wolken",
+     -5,
+     "ruhig"
+    ],
+    [
+     "klar",
+     -3,
+     "ruhig"
+    ]
+   ],
+   "vorraete": [
+    [
+     "seite.bsp_vor_essen",
+     {
+      "bis": "1964-05-29"
+     },
+     "ok"
+    ],
+    [
+     "seite.bsp_vor_zelte",
+     "seite.bsp_vor_plaetze",
+     ""
+    ],
+    [
+     "seite.bsp_vor_fixseil",
+     {
+      "meter": 300
+     },
+     ""
+    ],
+    [
+     "seite.bsp_vor_medizin",
+     "seite.bsp_vor_dosen",
+     ""
+    ]
+   ],
    "lagerVorraete": [
     [
      "seite.bsp_lager_basis",
-     [ ["seite.bsp_vor_essen", "seite.bsp_vor_24_tage"], ["seite.bsp_vor_zelte_nur", "seite.bsp_vor_4_plaetze"], ["seite.bsp_vor_schlafsaecke", "2"], [ "seite.bsp_vor_fixseil", { "meter": 300 } ], ["seite.bsp_vor_medizin", "seite.bsp_vor_dosen"] ]
+     [
+      [
+       "seite.bsp_vor_essen",
+       "seite.bsp_vor_24_tage"
+      ],
+      [
+       "seite.bsp_vor_zelte_nur",
+       "seite.bsp_vor_4_plaetze"
+      ],
+      [
+       "seite.bsp_vor_schlafsaecke",
+       "2"
+      ],
+      [
+       "seite.bsp_vor_fixseil",
+       {
+        "meter": 300
+       }
+      ],
+      [
+       "seite.bsp_vor_medizin",
+       "seite.bsp_vor_dosen"
+      ]
+     ]
     ],
     [
      "seite.bsp_lager_1",
-     [ ["seite.bsp_vor_essen", "seite.bsp_vor_2_tage"], ["seite.bsp_vor_zelte_nur", "seite.bsp_vor_2_plaetze"], ["seite.bsp_vor_schlafsaecke", "2"] ]
+     [
+      [
+       "seite.bsp_vor_essen",
+       "seite.bsp_vor_2_tage"
+      ],
+      [
+       "seite.bsp_vor_zelte_nur",
+       "seite.bsp_vor_2_plaetze"
+      ],
+      [
+       "seite.bsp_vor_schlafsaecke",
+       "2"
+      ]
+     ]
     ]
    ],
-   "termine": [ ["seite.bsp_termin_lager2", "1964-05-08"], ["seite.bsp_termin_lager3", "1964-05-13"], ["seite.bsp_termin_gipfel", "1964-05-20", "1964-05-23"], ["seite.bsp_termin_abreise", "1964-05-28"] ],
+   "termine": [
+    [
+     "seite.bsp_termin_lager2",
+     "1964-05-08"
+    ],
+    [
+     "seite.bsp_termin_lager3",
+     "1964-05-13"
+    ],
+    [
+     "seite.bsp_termin_gipfel",
+     "1964-05-20",
+     "1964-05-23"
+    ],
+    [
+     "seite.bsp_termin_abreise",
+     "1964-05-28"
+    ]
+   ],
    "plan": [
     {
      "id": "wo",
      "name": "seite.bsp_plan_wo",
-     "werte": ["seite.bsp_titel_everest", "seite.bsp_plan_ev_lhotse"]
+     "werte": [
+      "seite.bsp_titel_everest",
+      "seite.bsp_plan_ev_lhotse"
+     ]
     },
     {
      "id": "bis",
      "name": "seite.bsp_plan_bis",
-     "werte": ["seite.bsp_plan_ev_28", "seite.bsp_plan_ev_4", "seite.bsp_plan_ev_21"]
+     "werte": [
+      "seite.bsp_plan_ev_28",
+      "seite.bsp_plan_ev_4",
+      "seite.bsp_plan_ev_21"
+     ]
     },
     {
      "id": "stil",
      "name": "seite.bsp_plan_stil",
-     "werte": ["seite.bsp_stil_selbst", "seite.bsp_stil_traeger"]
+     "werte": [
+      "seite.bsp_stil_selbst",
+      "seite.bsp_stil_traeger"
+     ]
     },
     {
      "id": "wer",
@@ -593,24 +1758,36 @@
     {
      "id": "naechte",
      "name": "seite.bsp_plan_naechte",
-     "werte": ["seite.bsp_plan_ev_naechte", "seite.bsp_plan_ev_naechte_drei"]
+     "werte": [
+      "seite.bsp_plan_ev_naechte",
+      "seite.bsp_plan_ev_naechte_drei"
+     ]
     },
     {
      "id": "anpassen",
      "name": "seite.bsp_plan_anpassen",
-     "werte": ["seite.bsp_plan_ev_zwei_runden", "seite.bsp_plan_ev_drei_runden"]
+     "werte": [
+      "seite.bsp_plan_ev_zwei_runden",
+      "seite.bsp_plan_ev_drei_runden"
+     ]
     },
     {
      "id": "ausruestung",
      "name": "seite.bsp_plan_ausruestung",
-     "werte": ["seite.bsp_plan_ev_ausruestung"]
+     "werte": [
+      "seite.bsp_plan_ev_ausruestung"
+     ]
     }
    ],
    "frage": {
     "wer": "werner",
     "titel": "seite.bsp_frage_werner",
     "gedanke": "seite.bsp_frage_gedanke",
-    "antworten": ["seite.bsp_frage_ja", "seite.bsp_frage_warten", "seite.bsp_frage_nein"]
+    "antworten": [
+     "seite.bsp_frage_ja",
+     "seite.bsp_frage_warten",
+     "seite.bsp_frage_nein"
+    ]
    },
    "szenen": {
     "eisbruch": {
@@ -621,7 +1798,23 @@
      "zeichen": "klar",
      "wetter": "seite.bsp_wetter_klar",
      "bis": 10,
-     "schilder": [ ["seite.bsp_lager_1", 386, 575], ["seite.bsp_lager_2", 486, 360], ["seite.bsp_lager_4", 537, 175] ],
+     "schilder": [
+      [
+       "seite.bsp_lager_1",
+       386,
+       575
+      ],
+      [
+       "seite.bsp_lager_2",
+       486,
+       360
+      ],
+      [
+       "seite.bsp_lager_4",
+       537,
+       175
+      ]
+     ],
      "titel": "seite.bsp_titel_eisbruch",
      "text": "seite.bsp_szene_eisbruch",
      "wahl": [
@@ -644,36 +1837,181 @@
       }
      ],
      "essen": 2,
-     "heute": [ [3, "seite.bsp_tag_ev_los"], [4, "seite.bsp_tag_ev_eis"] ]
+     "heute": [
+      [
+       3,
+       "seite.bsp_tag_ev_los"
+      ],
+      [
+       4,
+       "seite.bsp_tag_ev_eis"
+      ]
+     ],
+     "weg": 12
     }
    },
    "tagebuch": [
     [
      "1964-05-01",
-     [ [9, "seite.bsp_tag_ev_basis"] ]
+     [
+      [
+       9,
+       "seite.bsp_tag_ev_basis"
+      ]
+     ]
     ],
     [
      "1964-05-02",
-     [ [4, "seite.bsp_tag_ev_lager1"], [13, "seite.bsp_tag_ev_zelt"] ]
+     [
+      [
+       4,
+       "seite.bsp_tag_ev_lager1"
+      ],
+      [
+       13,
+       "seite.bsp_tag_ev_zelt"
+      ]
+     ]
     ],
     [
      "1964-05-03",
-     [ [8, "seite.bsp_tag_ev_werner"] ]
+     [
+      [
+       8,
+       "seite.bsp_tag_ev_werner"
+      ]
+     ]
     ]
    ],
    "packen": [
-    [ ["seite.bsp_teil_seil", 3.5], ["seite.bsp_teil_steigeisen", 0.9], ["seite.bsp_teil_pickel", 0.5], ["seite.bsp_teil_schlafsack", 1.9], ["seite.bsp_teil_essen_lager", 8] ],
-    [ ["seite.bsp_teil_steigeisen", 0.9], ["seite.bsp_teil_pickel", 0.5], ["seite.bsp_teil_schlafsack", 1.9], ["seite.bsp_teil_essen_lager", 6] ],
-    [ ["seite.bsp_teil_seil", 3.5], ["seite.bsp_teil_steigeisen", 0.9], ["seite.bsp_teil_pickel", 0.5], ["seite.bsp_teil_schlafsack", 1.9] ],
-    [ ["seite.bsp_teil_steigeisen", 0.9], ["seite.bsp_teil_pickel", 0.5], ["seite.bsp_teil_schlafsack", 1.9], ["seite.bsp_teil_firnanker", 2] ]
+    [
+     [
+      "seite.bsp_teil_seil",
+      3.5
+     ],
+     [
+      "seite.bsp_teil_steigeisen",
+      0.9
+     ],
+     [
+      "seite.bsp_teil_pickel",
+      0.5
+     ],
+     [
+      "seite.bsp_teil_schlafsack",
+      1.9
+     ],
+     [
+      "seite.bsp_teil_essen_lager",
+      8
+     ]
+    ],
+    [
+     [
+      "seite.bsp_teil_steigeisen",
+      0.9
+     ],
+     [
+      "seite.bsp_teil_pickel",
+      0.5
+     ],
+     [
+      "seite.bsp_teil_schlafsack",
+      1.9
+     ],
+     [
+      "seite.bsp_teil_essen_lager",
+      6
+     ]
+    ],
+    [
+     [
+      "seite.bsp_teil_seil",
+      3.5
+     ],
+     [
+      "seite.bsp_teil_steigeisen",
+      0.9
+     ],
+     [
+      "seite.bsp_teil_pickel",
+      0.5
+     ],
+     [
+      "seite.bsp_teil_schlafsack",
+      1.9
+     ]
+    ],
+    [
+     [
+      "seite.bsp_teil_steigeisen",
+      0.9
+     ],
+     [
+      "seite.bsp_teil_pickel",
+      0.5
+     ],
+     [
+      "seite.bsp_teil_schlafsack",
+      1.9
+     ],
+     [
+      "seite.bsp_teil_firnanker",
+      2
+     ]
+    ]
    ],
-   "liegen": [ ["seite.bsp_teil_zelt", 5], ["seite.bsp_teil_fixseil", 9], ["seite.bsp_teil_firnanker", 2] ],
+   "liegen": [
+    [
+     "seite.bsp_teil_zelt",
+     5
+    ],
+    [
+     "seite.bsp_teil_fixseil",
+     9
+    ],
+    [
+     "seite.bsp_teil_firnanker",
+     2
+    ]
+   ],
    "liegenOrt": "seite.bsp_lager_basis",
    "berichte": {
     "ende": {
      "zeit": "1964-05",
      "bild": "everest.jpg",
-     "zeilen": [ ["ausgang", "seite.bsp_b_ev_ausgang", ""], ["dauer", "seite.bsp_b_ev_dauer", ""], ["gipfel", "seite.bsp_b_keine", ""], ["verletzungen", "seite.bsp_b_keine", ""], ["erfrierungen", "seite.bsp_b_ev_lisl", "achtung"], ["neu", "seite.bsp_b_ev_neu", ""] ]
+     "zeilen": [
+      [
+       "ausgang",
+       "seite.bsp_b_ev_ausgang",
+       ""
+      ],
+      [
+       "dauer",
+       "seite.bsp_b_ev_dauer",
+       ""
+      ],
+      [
+       "gipfel",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "verletzungen",
+       "seite.bsp_b_keine",
+       ""
+      ],
+      [
+       "erfrierungen",
+       "seite.bsp_b_ev_lisl",
+       "achtung"
+      ],
+      [
+       "neu",
+       "seite.bsp_b_ev_neu",
+       ""
+      ]
+     ]
     }
    }
   }

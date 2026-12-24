@@ -63,6 +63,8 @@
       if (!l.steht) z['stroke-dasharray'] = '3,2.5';
       teile.push(svg('path', z));
     });
+    var hier = b.hier.name ? b.hier : null;
+    if (hier) teile.push(svg('circle', { cx: hier.x, cy: hier.y, r: 7, fill: '#E8AE5C', stroke: '#23221E', 'stroke-width': 2 }));
     function schild(o) {
       return h('div', '.lagerschild', { stil: px(o.x + o.dx, o.y + o.dy) }, [
         h('div', '', null, [h('strong', '', null, o.name), ' ' + o.hoehe]),
@@ -78,7 +80,8 @@
       h('div', '.zeichnungsflaeche', null, [
         h('img', '', { src: 'bild/' + b.bild, alt: '', draggable: 'false' }),
         flaeche(716, 372, teile),
-        b.lager.map(schild), schild(b.gipfel)
+        b.lager.map(schild), schild(b.gipfel),
+        hier ? h('div', '.lagerschild.hier', { stil: px(hier.x + 16, hier.y - 11) }, [h('div', '', null, [h('strong', '', null, hier.name), ' ' + hier.hoehe]), h('div', '.koepfe.darunter', null, hier.leute.map(function (g) { return B.gesicht(g, '.rundbild.g30'); }))]) : null
       ])
     ]));
   }
@@ -92,7 +95,7 @@
         h('div', '.knoepfe', null, j.knoepfe.map(function (k, n) { return tinte(k, s(e, 'jetzt', { nr: j.nr, knopf: n }), i === 0 && n === 0, 'jetzt' + j.nr + '_' + n); }))
       ]);
     }) : h('div', '.ding', null, h('h3', '', null, t('seite.expedition_nichts')));
-    return rahmen(e, d.leiste, [
+    return rahmen(e, d.leiste, !d.kann_vorspulen ? null : [
       h('button', '.spulen', { bei: vor('tag'), merk: 'tag' }, t('seite.expedition_tag')),
       h('button', '.spulen', { bei: vor('woche'), merk: 'woche' }, t('seite.expedition_woche')),
       h('button', '.spulen.haupt', { bei: vor('ereignis'), merk: 'ereignis' }, [t('seite.expedition_ereignis'), B.zeichen('vor', 18, 1.7)])
@@ -106,7 +109,7 @@
             return h('div', '.gruppe', null, [
               h('div', '.ort', null, g.ort),
               h('div', '.menschen', null, g.leute.map(mensch)),
-              h('div', '.morgen', null, [
+              !g.morgen ? null : h('div', '.morgen', null, [
                 h('span', '', null, [h('span', '.leise', null, t('seite.expedition_morgen')), h('strong', '', null, g.morgen)]),
                 B.klein(t('seite.expedition_aendern'), s(e, 'aendern', { gruppe: g.nr }), 'gruppe' + g.nr)
               ])

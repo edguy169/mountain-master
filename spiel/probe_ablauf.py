@@ -146,6 +146,7 @@ async def auf_tour(s,ok,wie,foto):
     await start(0);await s.klick(css=F,nach='berg');await seite('berg')
     await s.klick(css='.seil .weiter',nach='packliste');await seite('rucksaecke');await s.klick(css=F,nach='berg')
     await s.klick(css='.heute .weiter',nach='blatt');await seite('ganze_tour');await s.klick(css='.kreuz',nach='berg')
+    await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_wand');await s.klick(css='.vorrat .weiter >> nth=0',nach='blatt');await s.pruefe(f'{wie} vorraete an der Nose');await s.klick(css='.kreuz',nach='expedition');await s.klick(merk='jetzt-1_0',nach='berg')
     await s.klick(merk='navplanung',nach='planung');await s.pruefe(f'{wie} planung an der Nose');await s.klick(merk='zurueck',nach='berg')
     await s.klick(merk='wahl0',nach='berg');await seite('notfall');await s.klick(merk='wahl0',nach='bericht');await s.pruefe(f'{wie} bericht nach dem Notfall')
     await s.klick(css=F,nach='ziel');await s.klick(css=F,nach='team');await s.klick(css=F,nach='packliste');await s.klick(css=F,nach='berg');await s.klick(merk='wahl1',nach='berg');await s.pruefe(f'{wie} berg am Morgen');await s.klick(merk='wahl0',nach='bericht');await seite('bericht')
@@ -157,7 +158,7 @@ async def auf_tour(s,ok,wie,foto):
     await s.klick(merk='navplanung',nach='planung');await seite('planung');await s.klick(merk='bis',nach='frage');await s.pruefe(f'{wie} frage im Plan');await s.klick(css='.kreuz',nach='planung')
     await s.klick(merk='zurueck',nach='expedition');await s.klick(merk='tag',nach='berg');await s.pruefe(f'{wie} berg im Eisbruch');
     if foto:await s.foto(foto('berg_everest'))
-    await s.klick(merk='wahl0',nach='expedition');await s.pruefe(f'{wie} expedition, alle verteilt');await s.klick(merk='ereignis',nach='frage');await seite('frage');await s.klick(merk='antwort0',nach='expedition')
+    await s.klick(merk='navexpedition',nach='expedition');await seite('expedition_eisbruch');await s.klick(merk='navberg',nach='berg');await s.klick(merk='wahl0',nach='expedition');await s.pruefe(f'{wie} expedition, alle verteilt');await s.klick(merk='ereignis',nach='frage');await seite('frage');await s.klick(merk='antwort0',nach='expedition')
     await s.klick(merk='navplanung',nach='planung');await s.klick(merk='absagen',nach='frage');await s.pruefe(f'{wie} frage absagen');await s.klick(merk='antwort0',nach='bericht');await s.pruefe(f'{wie} bericht vom Everest');await s.klick(css=F,nach='ziel');await s.klick(css='.fuss .gross >> nth=1',nach='start')
 
 async def fotos_tour(neu,ok,ordner):

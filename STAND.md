@@ -23,7 +23,7 @@ Gearbeitet wird Schritt für Schritt. Nur der freigegebene Schritt ist dran. Den
 | S2 | Programmieren, Kletterer: Fähigkeiten, neuer Kletterer, Vorlagen, Aussehen. Auftrag `spiel/AUFTRAG_S2.md` | S2.1 bis S2.5 geprüft, Nachtrag S2.6 (große Wände, Bohrhaken) fertig und hochgeladen (24.12.2026), eine Frage in `spiel/BERICHT_S2.md`. Wartet auf die nächste Freigabe |
 | S3a | Programmieren, Bewegen und Gefahren: S3.1, S3.2, S3.5. Auftrag `spiel/AUFTRAG_S3.md` | Auftrag liegt bereit (24.12.2026), beginnt mit dem Prompt vom Auftraggeber |
 | S3b | Programmieren, Körper und Lager: S3.3, S3.4, S3.6. Auftrag `spiel/AUFTRAG_S3.md` | Auftrag liegt bereit (24.12.2026), beginnt mit dem Prompt vom Auftraggeber |
-| S6 | Programmieren, Oberfläche: alle Seiten mit Beispielwerten, danach die 3D-Ansicht. Auftrag `spiel/AUFTRAG_S6.md` | freigegeben 24.12.2026, eigener Chat. S6.3 erst nach S1.1 und Schritt 4c |
+| S6 | Programmieren, Oberfläche: alle Seiten mit Beispielwerten, danach die 3D-Ansicht. Auftrag `spiel/AUFTRAG_S6.md` | S6.0 Protokoll, S6.1 Seiten vor der Tour und S6.2 Seiten auf Tour fertig und hochgeladen (24.12.2026), Bericht mit drei Fragen in `spiel/BERICHT_S6.md`. S6.3 (3D-Ansicht) nicht angefangen, wartet auf Schritt 4c. Offen ist der Lauf unter Windows (`spiel/start.bat`), dort zeigt sich auch, ob ein Kopf in 0,5 s gezeichnet ist. Wartet auf die nächste Freigabe |
 | 6 | Danach immer ein Massiv auf einmal, erst alle Routen recherchieren, dann bauen. Fertig ist ein Massiv erst mit allen Routen | wartet auf Freigabe |
 
 Die Schritte 3 bis 5 sind die drei Gebiete für den Prototyp (P135).

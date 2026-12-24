@@ -14,7 +14,7 @@ public abstract class TourSeite : WerteSeite
         Auswahl("seite", "Ein Punkt im Menü links (Antwort zeige)", d => Text(d, "id") switch
         {
             Seitennamen.Planung => Seitennamen.Planung,
-            Seitennamen.Expedition when W.HatExpedition => Seitennamen.Expedition,
+            Seitennamen.Expedition => Seitennamen.Expedition,
             _ => W.TourSeite,
         }, new Angabe("id", Typ.Text, "id der Seite"));
         Auswahl("ich", "Das eigene Bild unten links (Antwort zeige mit dem Profil)", _ => { W.EigenesProfil(); return Seitennamen.Profil; });
@@ -24,17 +24,18 @@ public abstract class TourSeite : WerteSeite
 public sealed class ExpeditionSeite : TourSeite
 {
     public ExpeditionSeite(Spielkern kern) : base(kern, Seitennamen.Expedition, "Das Lager und die ganze Expedition auf einen Blick",
+        new Angabe("kann_vorspulen", Typ.Wahrheit, "nein, solange die eigene Seilschaft am Berg ist"),
         new Angabe("jetzt", Typ.Liste, "höchstens drei Dinge, je nr, titel und knoepfe (Texte)"),
-        new Angabe("berg", Typ.Objekt, "titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), gipfel"),
-        new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen"),
+        new Angabe("berg", Typ.Objekt, "titel, bild (Zeichnung in bild/, 716 mal 372), begangen und offen (Punkte des Wegs), lager (je name, hoehe, x, y, dx, dy, steht, vorrat, leute), hier (die eigene Seilschaft am Berg, sonst leer), gipfel"),
+        new Angabe("gruppen", Typ.Liste, "Seilschaften, je nr, ort, leute (name, text, art, gesicht) und morgen (leer, solange sie am Berg ist)"),
         new Angabe("wetterquelle", Typ.Text, "woher die Vorhersage kommt"),
         new Angabe("wetter", Typ.Liste, "fünf Tage, je tag, zeichen, grad, wort und achtung"),
         new Angabe("vorraete", Typ.Liste, "je name, wert und art"),
         new Angabe("plan", Typ.Liste, "die nächsten Termine, je name und wert"))
     {
-        Auswahl("jetzt", "Ein Knopf unter Was jetzt (Antwort werte)", d => { W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")); return null; }, new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
+        Auswahl("jetzt", "Ein Knopf unter Was jetzt (Antwort zeige)", d => W.JetztErledigen(Zahl(d, "nr"), Zahl(d, "knopf")), new Angabe("nr", Typ.Zahl, "nr des Dings"), new Angabe("knopf", Typ.Zahl, "Nummer des Knopfs"));
         Auswahl("vorspulen", "Zeit vergehen lassen (Antwort zeige)", d => W.Vorspulen(Text(d, "wie")), new Angabe("wie", Typ.Text, "tag, woche oder ereignis"));
-        Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => { W.MorgenOeffnen(Zahl(d, "gruppe")); return Seitennamen.Morgen; }, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
+        Auswahl("aendern", "Change bei einer Seilschaft (Antwort zeige)", d => W.MorgenOeffnen(Zahl(d, "gruppe")) ? Seitennamen.Morgen : Seitennamen.Expedition, new Angabe("gruppe", Typ.Zahl, "nr der Seilschaft"));
         Auswahl("vorraete", "Alle Vorräte (Antwort zeige)", _ => { W.BlattWaehlen("vorraete"); return Seitennamen.Blatt; });
         Auswahl("plan", "Change beim Plan (Antwort zeige)", _ => Seitennamen.Planung);
     }

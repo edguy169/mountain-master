@@ -255,10 +255,16 @@ button:focus-visible, input:focus-visible { outline: 2px solid var(--blau); outl
 .lagerschild .koepfe { position: absolute; right: 100%; top: 4px; margin-right: 10px; }
 .koepfe .gesicht { flex: none; }
 .lagerschild .koepfe.darunter { position: static; margin: 4px 0 0; }
+.lagerschild.hier { background: #E0D7C3; padding: 0 6px 4px; border-radius: 3px; }
 .team { flex: 1; padding: 16px 20px 10px; }
 .gruppen { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .gruppen.viele { overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rand) transparent; padding-right: 8px; }
 .gruppe { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; gap: 6px; padding: 6px 0; }
+.gruppe:only-child { flex: none; }
+.gruppen.viele .gruppe { gap: 0; padding: 4px 0; }
+.gruppen.viele .mensch { min-height: 38px; }
+.gruppen.viele .morgen { margin: 0; }
+.gruppen.viele .morgen .klein { height: 34px; }
 .gruppe + .gruppe { border-top: 1px solid var(--kastenrand); }
 .gruppe .ort { font-size: 15px; color: var(--leise); }
 .gruppe .morgen { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
