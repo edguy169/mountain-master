@@ -104,7 +104,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Südwestgrat vom Col de l'Évêque (`ROUTE_L_V_QUE_SOUTHWEST_RIDGE`)
 - [x] Zumsteinspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_ZUMSTEINSPITZE_MONTE_ROSA.json`
   - Normalweg von der Monte-Rosa-Hütte über den Grenzgletscher und Colle Gnifetti (`MM_NEU_ZUMSTEINSPITZE_MONTE_ROSA_HUETTE_GRENZGLETSCHER`)
-- [ ] Parrotspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
+- [x] Parrotspitze, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_PARROTSPITZE.json`
   - Nordostgrat vom Seserjoch (`MM_NEU_PARROTSPITZE_NORDOSTGRAT_SESERJOCH`)
 - [ ] Ludwigshöhe, `recherche/massiv_07/OBJ_ALPS_PENNINE_ALPS_VALAIS_ALPS_LUDWIGSHOHE.json`
   - Normalweg vom Lysjoch (von der Capanna Gnifetti) (`ROUTE_LUDWIGSHOHE_NORMAL_ROUTE_FROM_LYSJOCH`)

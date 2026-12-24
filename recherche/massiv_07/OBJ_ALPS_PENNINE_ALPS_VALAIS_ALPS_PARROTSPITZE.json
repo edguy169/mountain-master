@@ -207,8 +207,8 @@
    "wichtig": "B",
    "jahr": null,
    "erstbegeher": null,
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD (SummitPost)",
    "grad_uiaa": "II",
    "wert_fels": 0,
@@ -321,15 +321,18 @@
    "stufe": "C",
    "quellen": [
     "https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
-    "https://summitpost.org/punta-parrot-traverse/162274"
+    "https://summitpost.org/punta-parrot-traverse/162274",
+    "http://www.varasc.it/getpage.aspx?id=593"
    ],
-   "offen": "Nordostgrat vom Seserjoch (SummitPost: das Seserjoch, 4296 m, ist von der Hauptroute zur Signalkuppe leicht zu erreichen, dann dem Nordostgrat zum Gipfel folgen, keine Zeit genannt; Punta-Parrot-Route: im Abstieg dem luftigen, breiteren Nordostgrat zum Colle Sesia (4299 m) folgen, dann auf den Weg zur Punta Gnifetti und nach links zurück zum Colle del Lys, PD, auch in der Gegenrichtung möglich). Wer diese Linie zuerst gegangen ist, steht in keiner gelesenen Quelle, deshalb Jahr und Begeher leer. Die Lage des Seserjochs ist zwischen Signalkuppe und Parrotspitze geschätzt, die Neigungen ebenso.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen.",
+   "offen": "Nordostgrat vom Seserjoch (SummitPost: das Seserjoch, 4296 m, ist von der Hauptroute zur Signalkuppe leicht zu erreichen, dann dem Nordostgrat zum Gipfel folgen, keine Zeit genannt; Punta-Parrot-Route: im Abstieg dem luftigen, breiteren Nordostgrat zum Colle Sesia (4299 m) folgen, dann auf den Weg zur Punta Gnifetti und nach links zurück zum Colle del Lys, PD, auch in der Gegenrichtung möglich). Die Lage des Seserjochs ist zwischen Signalkuppe und Parrotspitze geschätzt, die Neigungen ebenso.\n Lagen der Zwischenpunkte und alle Zwischenhöhen, die keine Quelle nennt, sind geschätzt (entlang der Linie zwischen belegten Punkten), das Höhengitter liest am Grat zu niedrig und kann sie nicht bestätigen. Nachtrag 1963. vor_1963 true als kurzer, leichter Firngrat direkt am Seserjoch, das schon 1862 erreicht wurde und am viel begangenen Weg zur Margheritahütte (1893) liegt. Jahr und erste Begeher bleiben offen.",
    "gesucht": [
     "Parrotspitze 4436 Westgrat Seserjoch Erstbesteigung 1863 Route Schwierigkeit",
     "Abruf https://www.summitpost.org/mountain/rock/150775/parrotspitze.html",
-    "Abruf https://summitpost.org/punta-parrot-traverse/162274"
+    "Abruf https://summitpost.org/punta-parrot-traverse/162274",
+    "Parrotspitze Erstbesteigung 1863 Route Seserjoch Nordostgrat Ludwigshöhe Lisjoch 1822 Welden",
+    "Punta Parrot cresta nord-est Colle Sesia prima salita storia traversata 1800"
    ],
-   "vor_1963": null
+   "vor_1963": true
   },
   {
    "id": "MM_NEU_PARROTSPITZE_OSTGRAT_VIA_DEGLI_INGLESI",
