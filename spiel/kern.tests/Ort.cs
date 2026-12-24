@@ -8,7 +8,7 @@ public static class Ort
     public const string Yosemite = "massiv_09_yosemite";
     public const string Eiger = "massiv_06_eiger_moench_jungfrau";
     /// <summary>Liegt nur im Kartenprojekt.</summary>
-    public const string WadiRum = "massiv_128_wadi_rum", Fraenkische = "massiv_48_fraenkische_schweiz";
+    public const string WadiRum = "massiv_128_wadi_rum", Fraenkische = "massiv_48_fraenkische_schweiz", Everest = "massiv_01_everest";
 
     /// <summary>
     /// Der Hauptordner, unter dem diese Karte liegt: hier im Projekt oder im Kartenprojekt mountain-master-maps, wenn es daneben liegt oder MM_KARTEN dorthin zeigt. null, wenn sie fehlt.

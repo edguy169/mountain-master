@@ -164,6 +164,8 @@ public sealed partial class Expedition
     {
         if (t.M.Koerper.Obergrenze < Basislager.ObergrenzeAb + 10 || t.M.Koerper.Energie < 25) return 0; int r = 0; for (int i = 1; i <= t.Wo; i++) if (Lager[i].Steht && Lager[i].Hoehe <= Basislager.ErholungBis) r = i; return r;
     }
+    /// <summary>Das nächste Lager darunter, in dem es noch für zwei Tage reicht, auch wenn er dazukommt.</summary>
+    private int WoEssenIst(Expeditionsteilnehmer t) { for (int i = t.Wo - 1; i > 0; i--) if (Lager[i].Steht && Lager[i].Rationen >= 2 * (Da.Count(x => x.Wo == i) + Da.Count(x => x.Wo == t.Wo))) return i; return 0; }
     /// <summary>Mittel verletzt, ernsthaft krank, etwa eine Lungenentzündung, oder deutlich unterkühlt: Der gehört hinunter. Im Zelt hoch oben kühlt man über Wochen langsam aus, warm wird man erst im Basislager (P63).</summary>
     private static bool Schwer(Expeditionsteilnehmer t) => t.M.Koerper.Wie(Zustandsart.Unterkuehlung) >= Stufe.Mittel || t.M.Koerper.Leiden.Any(l => l.Stufe >= Stufe.Mittel && l.Art is not (Zustandsart.Hoehenkrankheit or Zustandsart.Panik or Zustandsart.Hunger or Zustandsart.Durst));
     /// <summary>Geht hier das Essen aus? Kommt morgen Sturm, muss es für zwei Tage reichen.</summary>
@@ -198,7 +200,7 @@ public sealed partial class Expedition
             if (Da.Where(t => Frei(t) && t.Wo == 0 && Angriff?.Leute.Contains(t.Nummer) != true && Fragbar(t)).MaxBy(t => t.Nummer == ArztNummer ? 99 : Heilkunst(t)) is { } arzt) Gib(arzt, Tagwerk.KrankeVersorgen, 0);
         // Wer müde ist, geht dorthin, wo er sich erholt. Bleibt es schlecht, wartet auch über dem großen Lager keiner
         bool schlecht = Berg.Wetter(Heute) != Phase.Gut && Berg.Vorhersage(Heute, 2, Chef.M.Koerper.Koennen(Faehigkeit.Risiko))[1] != Phase.Gut;
-        foreach (var t in Da) if (Frei(t) && t.Wo > 0 && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true && Berg.Wetter(Heute) != Phase.Sturm && !HaeltVorne(t, schlecht) && (t.Pause >= 2 || _pauseBis - TagNr >= 2 || t.Wo > Plan.Gross + 1 && schlecht || KnappHier(t.Wo) || t.M.Koerper.Energie < Math.Min(Basislager.AusruhenUnter, .7 * t.M.Koerper.Obergrenze) || t.M.Koerper.Obergrenze < Basislager.ObergrenzeAb) && (_pauseBis - TagNr >= 2 || KnappHier(t.Wo) ? 0 : Ausruhen(t)) is var wohin && wohin < t.Wo) Gib(t, Tagwerk.Hinunter, wohin, 9000 + wohin);
+        foreach (var t in Da) if (Frei(t) && t.Wo > 0 && Angriff?.Leute.Contains(t.Nummer) != true && Angriff?.Helfer.Contains(t.Nummer) != true && Berg.Wetter(Heute) != Phase.Sturm && !HaeltVorne(t, schlecht) && (t.Pause >= 2 || _pauseBis - TagNr >= 2 || t.Wo > Plan.Gross + 1 && schlecht || KnappHier(t.Wo) || t.M.Koerper.Energie < Math.Min(Basislager.AusruhenUnter, .7 * t.M.Koerper.Obergrenze) || t.M.Koerper.Obergrenze < Basislager.ObergrenzeAb) && (_pauseBis - TagNr > 3 ? 0 : Math.Min(Ausruhen(t), KnappHier(t.Wo) ? WoEssenIst(t) : t.Wo)) is var wohin && wohin < t.Wo) Gib(t, Tagwerk.Hinunter, wohin, 9000 + wohin);
         // Der Gipfelgang geht vor
         if (Angriff is { } an) GipfelAuftraege(an, r, ref gruppe);
         // Ruht das ganze Team, arbeiten nur die weiter, die gerade über dem großen Lager sind. Dort oben erholt sich keiner

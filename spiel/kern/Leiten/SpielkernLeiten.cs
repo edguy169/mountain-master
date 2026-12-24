@@ -41,9 +41,10 @@ public sealed partial class Spielkern
         // Wo ein Lager sicher ist und was oben unbekannt ist, sagt ihm seine eigene Karte
         Func<int, bool> sicher = _ => true, grau = _ => false;
         if (chef.Karte is { } k) { var bild = Linienplaner.Bild.Lies(k, Linien.Plankopf.Von(chef.Wer, Eigenschaften), tag); var schaetzt = linie.Felder.Distinct().ToDictionary(f => f, f => (bild.Gefahr[f], bild.Grau[f])); double ruhig = Linienplaner.Regeln.GefahrRuhigBis; sicher = f => schaetzt.TryGetValue(f, out var x) && !x.Item2 && x.Item1 <= ruhig; grau = f => schaetzt.TryGetValue(f, out var x) && x.Item2; }
-        var profil = karte.Profil(leute.Min(l => l.Wer[Faehigkeit.Ausdauer]), beginn, flaschen, sicher, grau); var gut = v.GuteZeit(wann, g.Z[linie.Ziel]); var (gt, gu) = Vorausschau.Zeit(gut); var hart = weg.Stellen.Where(s => s.Klettern).ToArray();
+        var gut = v.GuteZeit(wann, g.Z[linie.Ziel]); var (gt, gu) = Vorausschau.Zeit(gut); var hart = weg.Stellen.Where(s => s.Klettern).ToArray();
         var team = leute.Select(l => new Expeditionsmitglied(l.Jetzt(wann), l.Wer, hochtraeger.Contains(l.Nummer), hart.Length == 0 ? -9 : -hart.Min(s => Unterwegs.Rechnung.Summe(l.Geher, s, gt, gu, false).Summe), l.Ziel, l.Koerper.Obergrenze, Leiter: l.Nummer == leiter)).ToArray();
-        var plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, profil, beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition); if (plan is null) return null;
+        // Geplant wird für den Langsamsten. ANNAHME: Gibt es für ihn keinen Weg mit Schlafplätzen, etwa weil er durch einen Eisbruch den ganzen Tag brauchte, zählt der Nächstschnellere, und er selbst trägt nur, so weit er kommt
+        Expeditionsplan? plan = null; foreach (double langsam in leute.Select(l => (double)l.Wer[Faehigkeit.Ausdauer]).Distinct().Order()) if ((plan = Expeditionsplaner.Plane(chef.Jetzt(wann), team, karte.Profil(langsam, beginn, flaschen, sicher, grau, leute.Where(l => !hochtraeger.Contains(l.Nummer)).Min(l => (double)l.Wer[Faehigkeit.Ausdauer])), beginn.Year, flaschen, zufall: zufall, reserve: reserve, zahl: zahl, mehrRunden: mehrRunden, nurDieExpedition: nurDieExpedition)) is not null) break; if (plan is null) return null;
         karte.Setze(plan.Lager.Select(l => karte.Stellen[l.Platz]).ToArray()); return new(plan, karte, linie);
     }
 

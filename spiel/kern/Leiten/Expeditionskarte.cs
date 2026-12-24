@@ -84,8 +84,9 @@ public sealed class Expeditionskarte : IExpeditionsberg
     /// Der Berg für den Planer: alle Stellen, an denen ein Zelt stehen könnte, mit den Zeiten dazwischen. Ob ein Platz sicher ist, schätzt der Leiter.
     /// </summary>
     /// <param name="ausdauer">Vom Langsamsten im Team.</param>
+    /// <param name="amGipfel">Vom Langsamsten, der zum Gipfel darf. Hochträger gehen nie mit hinauf.</param>
     /// <param name="sicher">Hält der Leiter dieses Feld für sicher genug zum Schlafen?</param>
-    public Bergprofil Profil(double ausdauer, DateOnly tag, bool flaschen, Func<int, bool> sicher, Func<int, bool> unbekannt)
+    public Bergprofil Profil(double ausdauer, DateOnly tag, bool flaschen, Func<int, bool> sicher, Func<int, bool> unbekannt, double? amGipfel = null)
     {
         int n = Hinauf.Stellen.Count; _auf = new double[n + 1]; var luft = new double[n + 1]; var frei = new double[n + 1]; var wann = _v.GuteZeit(tag.ToDateTime(new TimeOnly(9, 0)), _g.Z[Hinauf.Stellen[^1].FeldBis]);
         for (int i = n - 1; i >= 0; i--) { _auf[i] = _auf[i + 1] + Zeit(_wer, Hinauf.Stellen[i], wann, false, true, out _); double h = Zeit(_wer, Hinauf.Stellen[i], wann, false, false, out _); luft[i] = luft[i + 1] + (flaschen ? Zeit(_mitLuft, Hinauf.Stellen[i], wann, false, false, out _) : h); frei[i] = frei[i + 1] + Zeit(_wer, Hinunter.Stellen[n - 1 - i], wann, true, false, out _); }
@@ -97,7 +98,7 @@ public sealed class Expeditionskarte : IExpeditionsberg
         }
         Stellen = stelle.ToArray(); int von = stelle[^1]; bool grau = false; double schwer = 0; bool grat = false; for (int i = von; i < n; i++) { var s = Hinauf.Stellen[i]; schwer = Math.Max(schwer, s.Wert); grau |= unbekannt(s.FeldBis); grat |= _g.Grat[s.FeldBis] != 0; }
         int hart = 0; for (int i = 1; i < n; i++) if (Hinauf.Stellen[i].Wert > Hinauf.Stellen[hart].Wert) hart = i;
-        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * langsam, schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0);
+        return new Bergprofil(pl, (a, b) => (_auf[stelle[a]] - _auf[stelle[b]]) * langsam * 1.17, (a, b) => _auf[stelle[a]] - _auf[stelle[b]], a => (luft[stelle[a]] + frei[stelle[a]]) * (amGipfel is { } ag ? 400 / (150 + 50 * Math.Max(1, ag)) : langsam), schwer >= 3 || grau ? Gipfelgelaende.SteilOderUnbekannt : grat ? Gipfelgelaende.GratUndFirn : Gipfelgelaende.LeichterSchnee, _g.Fels[Hinauf.Stellen[hart].FeldVon] == 0);
     }
     /// <summary>Zu jedem Platz aus <see cref="Profil"/> die Stelle auf der Linie.</summary>
     public int[] Stellen { get; private set; } = Array.Empty<int>();

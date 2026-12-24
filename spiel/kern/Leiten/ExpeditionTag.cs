@@ -13,9 +13,10 @@ public sealed partial class Expedition
     private void Melde(string was, double uhr, int lager, int[]? wer = null, object[]? werte = null, int[]? dazu = null) => Ereignisse.Add(Bergereignis.Neu(was, Heute, uhr, lager <= Letztes ? Lager[lager].Feld : Lager[^1].Feld, wer, werte, dazu));
 
     /// <summary>Wie eine Etappe heute einem vorkommt, der sie gehen soll.</summary>
-    private Moeglichkeit Sicht(Etappenblick b, Person p, double energie) => new(Was.Weiter)
+    /// <param name="seile">Hängen dort schon Fixseile? Dann zählt nicht, ob er die Stelle selbst klettern könnte.</param>
+    private Moeglichkeit Sicht(Etappenblick b, Person p, double energie, bool seile = false) => new(Was.Weiter)
     {
-        Stunden = b.Stunden + b.StundenHinunter, Chance = b.Chance, Summe = b.Schwerste >= 3 ? p[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null, Wetter = Berg.Wetter(Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }, Rueckweg = energie,
+        Stunden = b.Stunden + b.StundenHinunter, Chance = b.Chance, Summe = b.Schwerste >= 3 && !seile ? p[b.Eis ? Faehigkeit.Eis : Faehigkeit.Fels] - b.Schwerste : null, Wetter = Berg.Wetter(Heute) switch { Phase.Gut => Bergwetter.Gut, Phase.Schlecht => Bergwetter.Schnee, _ => Bergwetter.Sturm }, Rueckweg = energie,
     };
 
     /// <summary>Eine Gruppe tut, was heute dran ist.</summary>
@@ -26,14 +27,14 @@ public sealed partial class Expedition
         {
             // Hochträger sagen Nein, wenn es ihnen zu gefährlich ist, und jeder andere geht nicht über seine Grenze
             var b = Berg.Etappe(bis - 1, Heute, false); var chef = Jetzt(Chef);
-            var ht = t.Where(x => x.Hochtraeger).ToArray();
+            var ht = t.Where(x => x.Hochtraeger).ToArray(); bool seile = a.Was != Tagwerk.WegVorbereiten;
             if (ht.Length > 0)
             {
-                var leute = ht.Select(Jetzt).ToArray(); var m = Sicht(b, leute[0], 2); var (antwort, _) = L.Weigern(leute, chef, m);
+                var leute = ht.Select(Jetzt).ToArray(); var m = Sicht(b, leute[0], 2, seile); var (antwort, _) = L.Weigern(leute, chef, m);
                 if (antwort == Traegerantwort.BleibenUnten) { Melde("berg.hochtraeger_weigern_sich", 7, a.Von); foreach (var x in ht) { t.Remove(x); x.Heute = Tagwerk.Ruhen; } }
                 else foreach (var (x, p) in ht.Zip(leute)) if (!L.TraegerGeht(L.TraegerRechnung(p, chef, m, antwort == Traegerantwort.DoppelterLohn ? Krise.MehrLohn : 0))) { Melde("berg.ein_hochtraeger_bleibt", 7, a.Von, new[] { x.Nummer }); t.Remove(x); x.Heute = Tagwerk.Ruhen; }
             }
-            foreach (var x in t.Where(x => !x.Hochtraeger && !x.M.Spieler).ToArray()) { var p = Jetzt(x); if (E.Mitgehen(p, Sicht(b, p, 2), E.Grenze(p, new Zielumstand(x.M.Ziel)), t.Select(Jetzt).ToArray(), new[] { chef }, chef, true) == Haltung.WeigertSich) { Melde("berg.auftrag_abgelehnt", 7, a.Von, new[] { x.Nummer, Leiter }); t.Remove(x); x.Heute = Tagwerk.Ruhen; } }
+            foreach (var x in t.Where(x => !x.Hochtraeger && !x.M.Spieler).ToArray()) { var p = Jetzt(x); if (E.Mitgehen(p, Sicht(b, p, 2, seile), E.Grenze(p, new Zielumstand(x.M.Ziel)), t.Select(Jetzt).ToArray(), new[] { chef }, chef, true) == Haltung.WeigertSich) { Melde("berg.auftrag_abgelehnt", 7, a.Von, new[] { x.Nummer, Leiter }); t.Remove(x); x.Heute = Tagwerk.Ruhen; } }
             if (t.Count == 0) return;
         }
         switch (a.Was)
