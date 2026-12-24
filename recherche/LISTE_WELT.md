@@ -255,7 +255,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [x] Daddomain (6380 m), 2, `recherche/massiv_105/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_DADDOMAIN.json`
 - [x] Longemain (6294 m), 2, `recherche/massiv_105/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_LONGEMAIN.json`
 - [x] Mount Grosvenor (6376 m), 1, `recherche/massiv_105/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_MOUNT_GROSVENOR.json`
-- [ ] Reddomain (6112 m), 1, `recherche/massiv_105/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_REDDOMAIN.json`
+- [x] Reddomain (6112 m), 1, `recherche/massiv_105/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_REDDOMAIN.json`
 - [ ] Lamo-she (6070 m), 1, `recherche/massiv_105/OBJ_EAST_ASIA_OCEANIA_CHINA_OUTSIDE_HIMALAYA_LAMO_SHE.json`
 
 ### Stück 136.1 Qionglai Mountains (6 Ziele, 11 Einträge)
