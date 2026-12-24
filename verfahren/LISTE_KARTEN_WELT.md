@@ -361,7 +361,7 @@ Erzeugt am 24.12.2026 aus `daten/karten.json`. 270 Karten in 17 Paketen. Es gelt
 | [ ] | 106.1 Nanda Devi und Kumaon | 8 | 1126 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 107.1 Garhwal Himalaya, Panchachuli II | 1 | 113 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 124.1 Central Tien Shan | 6 | 757 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
-| [ ] | 134.1 Rakaposhi-Haramosh Mountains, Rakaposhi | 5 | 1117 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
+| [x] | 134.1 Rakaposhi-Haramosh Mountains, Rakaposhi | 5 | 1117 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 134.2 Hispar Muztagh, Kunyang Chhish | 6 | 962 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [ ] | 135.1 Daxue Mountains | 7 | 723 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
 | [x] | 136.1 Qionglai Mountains | 6 | 352 | HMA 8 m (NASA-Schlüssel), sonst Copernicus 30 m |
