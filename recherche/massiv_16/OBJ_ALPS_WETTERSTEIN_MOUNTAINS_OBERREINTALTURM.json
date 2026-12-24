@@ -140,13 +140,11 @@
     "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15409"
    ],
-   "offen": "Höhen der Zwischenpunkte geschätzt",
+   "offen": "Nachgesucht, keine Beschreibung der Linie gefunden. Höhen der Zwischenpunkte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "Oberreintalturm Nordkante Schmid-Barth-Kamin Kletterroute Seillängen Beschreibung",
     "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -205,7 +203,7 @@
    ],
    "abschnitte": [
     {
-     "name": "Schrofige und steile erste Längen",
+     "name": "Längen 1 bis 4, schrofig beginnend, dann steil und griffig, Grade 3 bis 4",
      "von_z": 1700,
      "bis_z": 1800,
      "baustein": "Leichter Fels",
@@ -213,63 +211,50 @@
      "eis": 0,
      "steil_grad": 65,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108",
+     "laenge_m": 125
     },
     {
-     "name": "Kante und Piazstelle",
+     "name": "Piazstelle und Linksquerung zur Schlüsselstelle, 5 minus",
      "von_z": 1800,
-     "bis_z": 1860,
-     "baustein": "Verschneidung",
-     "fels": 5,
-     "eis": 0,
-     "steil_grad": 80,
-     "griffe": 3,
-     "haken": 0,
-     "fest": "normal",
-     "markant": false,
-     "gefahr": null,
-     "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
-    },
-    {
-     "name": "Linksquerung zum Fahrrad",
-     "von_z": 1860,
      "bis_z": 1880,
      "baustein": "Quergang",
      "fels": 5,
      "eis": 0,
      "steil_grad": 80,
-     "griffe": 3,
-     "haken": 0,
+     "griffe": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
+     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
+     "laenge_m": 55
     },
     {
-     "name": "Risskante zur Scharte",
+     "name": "Senkrechte Rissverschneidung 4 plus, dann zur Scharte",
      "von_z": 1880,
      "bis_z": 1940,
-     "baustein": "Riss",
-     "fels": 5,
+     "baustein": "Verschneidung",
+     "fels": 4,
      "eis": 0,
-     "steil_grad": 85,
-     "griffe": 3,
-     "haken": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
+     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
+     "laenge_m": 60
     },
     {
-     "name": "Ausgesetzter Grat und Gipfelschrofen",
+     "name": "Luftiger Grat mit einer Stelle 4, dann rund 150 m leichtes Gelände",
      "von_z": 1940,
      "bis_z": 2014,
      "baustein": "Felsgrat",
@@ -277,28 +262,28 @@
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
+     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
+     "laenge_m": 190
     }
    ],
    "stufe": "A",
    "quellen": [
     "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
+    "https://www.thecrag.com/de/klettern/germany/area/3947100108",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15570",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf",
     "https://www.bergsteigen.com/touren/klettern/fahrradlkantn-fahrradlkante/"
    ],
-   "offen": "Einstiegshöhe 1700 m nach bergsteigen.com. Punkte an der Wand geschätzt",
+   "offen": "Seillängen nach Alpenverein und Kletterdatenbank. Höhen der Stände geschätzt. Die Haken sind jünger als die Erstbegehung",
    "gesucht": [
+    "Fahrradlkante Oberreintalturm Seillängen Topo Piaz Fahrrad Tourenbericht",
     "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -404,13 +389,11 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf",
     "https://www.thecrag.com/de/klettern/germany/area/3947100108"
    ],
-   "offen": "Verlauf nicht beschrieben, Abschnitte geschätzt",
+   "offen": "Nachgesucht. Die Kletterdatenbank führt die Route ohne Seillängen. Abschnitte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "Oberreintalturm \"Alte Westwand\" Kletterei Seillängen Kamin Rampe Tourenbericht",
     "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -515,13 +498,13 @@
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15608",
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15607"
    ],
-   "offen": "Verlauf nicht beschrieben, Abschnitte geschätzt",
+   "offen": "Nachgesucht, keine Beschreibung der Linie gefunden. Abschnitte geschätzt. Keine Quelle nennt den Verlauf",
    "gesucht": [
+    "Oberreintalturm Ostwand Ertl Heckmair 1928 Route Verlauf",
     "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
     "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
     "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -629,11 +612,9 @@
    ],
    "offen": "Verlauf nicht beschrieben, Abschnitte geschätzt",
    "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "\"Heiße Nummer\" Oberreintalturm Westwand 1982 Kletterroute Seillängen",
+    "Heiße Nummer Oberreintalturm VIII- Erstbegehung Topo Oberreintal",
+    "\"Die heiße Nummer\" Oberreintalturm Westseite Kletterei Erlebnisbericht"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -685,67 +666,65 @@
    ],
    "abschnitte": [
     {
-     "name": "Längen 1 bis 3, 5+ bis 6",
+     "name": "Längen 1 bis 3, Grade 5 plus, 3 und 6",
      "von_z": 1780,
-     "bis_z": 1860,
+     "bis_z": 1897,
      "baustein": "Verschneidung",
      "fels": 6,
      "eis": 0,
-     "steil_grad": 80,
+     "steil_grad": 75,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15582"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108"
     },
     {
-     "name": "Längen 4 bis 6 im siebten Grad",
-     "von_z": 1860,
-     "bis_z": 1940,
+     "name": "Längen 4 bis 6, Grade 7 minus, 7 und 7 minus",
+     "von_z": 1897,
+     "bis_z": 1960,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 0,
-     "steil_grad": 90,
-     "griffe": 4,
-     "haken": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15582"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108"
     },
     {
-     "name": "Längen 7 und 8, 6 und 6+",
-     "von_z": 1940,
+     "name": "Längen 7 und 8, Grade 6 und 6 plus, dann zum Gipfel",
+     "von_z": 1960,
      "bis_z": 2014,
      "baustein": "Platte",
-     "fels": 7,
+     "fels": 6,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 75,
      "griffe": 3,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15582"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15582",
     "https://www.thecrag.com/de/klettern/germany/area/3947100108",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15582",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf"
    ],
-   "offen": "Höhen und Lage geschätzt",
+   "offen": "Grade je Seillänge nach der Kletterdatenbank, Längen nennt sie nicht. Geländeform und Höhen geschätzt",
    "gesucht": [
+    "Oberreintalturm Sommernachtstraum Westwand Seillängen Bericht",
     "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer"
    ],
    "vor_1963": false,
    "jahr_genau": "belegt"
@@ -761,7 +740,7 @@
    "frei_bis_1962": true,
    "grad_original": "6+, 310 m",
    "grad_uiaa": "VI+",
-   "wert_fels": 7,
+   "wert_fels": 6,
    "wert_eis": 0,
    "mixed": null,
    "linie_art": "wand",
@@ -774,17 +753,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Direkte Westwand (Brych)",
+     "name": "Stand nach der dritten Länge (Brych)",
      "lat": 47.40292,
-     "lon": 11.10397,
-     "z": 1857,
+     "lon": 11.10383,
+     "z": 1790,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand nach der sechsten Länge (Brych)",
+     "lat": 47.40289,
+     "lon": 11.10412,
+     "z": 1875,
      "genau": "geschätzt"
     },
     {
      "name": "Ausstieg Direkte Westwand (Brych)",
      "lat": 47.40287,
      "lon": 11.10439,
-     "z": 1960,
+     "z": 1980,
      "genau": "geschätzt"
     },
     {
@@ -797,67 +783,82 @@
    ],
    "abschnitte": [
     {
-     "name": "Längen 1 bis 3, 3 bis 5+",
+     "name": "Längen 1 bis 3, 5 plus, dann 3 und 4 minus",
      "von_z": 1700,
-     "bis_z": 1800,
+     "bis_z": 1790,
      "baustein": "Leichter Fels",
      "fels": 5,
      "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 0,
+     "haken": 1,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108",
+     "laenge_m": 105
     },
     {
-     "name": "Längen 4 bis 6 mit 6+",
-     "von_z": 1800,
-     "bis_z": 1900,
-     "baustein": "Riss",
-     "fels": 7,
+     "name": "Längen 4 bis 6, 6 plus und zweimal 6 minus",
+     "von_z": 1790,
+     "bis_z": 1875,
+     "baustein": "Steile Wand",
+     "fels": 6,
      "eis": 0,
      "steil_grad": 85,
-     "griffe": 4,
-     "haken": 0,
+     "griffe": 3,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108",
+     "laenge_m": 90
     },
     {
-     "name": "Längen 7 bis 9, 4+ bis 5",
-     "von_z": 1900,
-     "bis_z": 2014,
+     "name": "Längen 7 bis 9, 5, 5 und 4 plus",
+     "von_z": 1875,
+     "bis_z": 1980,
      "baustein": "Verschneidung",
      "fels": 5,
      "eis": 0,
      "steil_grad": 70,
-     "griffe": 3,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108",
+     "laenge_m": 125
+    },
+    {
+     "name": "Schrofen zum Gipfel",
+     "von_z": 1980,
+     "bis_z": 2014,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
      "haken": 0,
      "fest": "normal",
      "markant": false,
      "gefahr": null,
      "alle_tage": null,
-     "quelle": "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)"
+     "quelle": "https://www.thecrag.com/de/klettern/germany/area/3947100108"
     }
    ],
    "stufe": "B",
    "quellen": [
-    "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)",
     "https://www.thecrag.com/de/klettern/germany/area/3947100108",
+    "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)",
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf"
    ],
-   "offen": "Höhen und Lage geschätzt",
+   "offen": "Längen und Grade nach der Kletterdatenbank. Geländeform und Höhen geschätzt",
    "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Brych Direkte Westwand 1947 Seillängen Verschneidung Riss"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt"
@@ -964,13 +965,7 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf"
    ],
    "offen": "Höhen und Lage geschätzt",
-   "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -1076,13 +1071,7 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf"
    ],
    "offen": "Höhen und Lage geschätzt",
-   "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -1187,13 +1176,7 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf"
    ],
    "offen": "Zuordnung der Grade zu den Längen unsicher, Lage geschätzt",
-   "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -1298,13 +1281,7 @@
     "https://www.panico.de/media/wysiwyg/PDF/Leseproben/KF_Wetterstein_Nord_2021_Leseprobe.pdf"
    ],
    "offen": "Höhen und Lage geschätzt",
-   "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
-   ],
+   "gesucht": [],
    "vor_1963": false,
    "jahr_genau": "belegt"
   },
@@ -1406,15 +1383,14 @@
    "stufe": "B",
    "quellen": [
     "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=14894",
-    "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)"
+    "https://de.wikipedia.org/wiki/Oberreintal_(Bayern)",
+    "https://www.alpinwiki.at/portal/navigation/erst-besteiger/erstbesteigerdetail.php?erstbesteiger=15409"
    ],
    "offen": "Gleiche Linie wie die Nordkante. Die Alte Westwand ist ähnlich leicht",
    "gesucht": [
+    "Oberreintalturm Nordkante Schmid-Barth-Kamin Kletterroute Seillängen Beschreibung",
     "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer"
    ],
    "vor_1963": true,
    "jahr_genau": "belegt",
@@ -1444,17 +1420,24 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuß der Westschlucht",
-     "lat": 47.40242,
-     "lon": 11.10345,
-     "z": 1720,
+     "name": "Einstieg Fahrradlkante",
+     "lat": 47.40262,
+     "lon": 11.10355,
+     "z": 1700,
      "genau": "geschätzt"
     },
     {
-     "name": "Geröll über den Abseilstellen",
-     "lat": 47.40212,
-     "lon": 11.10415,
-     "z": 1930,
+     "name": "Felstrichter mit Blöcken",
+     "lat": 47.40246,
+     "lon": 11.10375,
+     "z": 1750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Erste Abseilstelle",
+     "lat": 47.40228,
+     "lon": 11.104,
+     "z": 1875,
      "genau": "geschätzt"
     },
     {
@@ -1469,11 +1452,11 @@
     {
      "name": "Steig von der Hütte zum Wandfuß",
      "von_z": 1530,
-     "bis_z": 1720,
+     "bis_z": 1700,
      "baustein": "Weg und Geröll",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -1483,13 +1466,13 @@
      "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
     },
     {
-     "name": "Abseilpiste in der Westschlucht",
-     "von_z": 1720,
-     "bis_z": 1930,
+     "name": "Letzte Abseilstelle, 50 m bis zum Einstieg",
+     "von_z": 1700,
+     "bis_z": 1750,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 85,
      "griffe": 0,
      "haken": 0,
      "fest": null,
@@ -1497,12 +1480,32 @@
      "gefahr": null,
      "alle_tage": null,
      "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
+     "laenge_m": 50,
      "abseilen": true,
-     "hoehe_m": 200
+     "hoehe_m": 50
     },
     {
-     "name": "Steiles Geröll zum Gipfel",
-     "von_z": 1930,
+     "name": "Fünf Abseilstellen zu 25 m am linken Rand der Rinne",
+     "von_z": 1750,
+     "bis_z": 1875,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
+     "laenge_m": 125,
+     "abseilen": true,
+     "hoehe_m": 125
+    },
+    {
+     "name": "Steile Steigspuren am Felsenfenster vorbei in die große Rinne",
+     "von_z": 1875,
      "bis_z": 2014,
      "baustein": "Weg und Geröll",
      "fels": 1,
@@ -1511,10 +1514,10 @@
      "griffe": 1,
      "haken": 0,
      "fest": "normal",
-     "markant": false,
+     "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.alpenverein-muenchen-oberland.de/uploads/images/eH1sFKGHyOMY1s4TL5g9Ww/fahrradlkante.pdf"
+     "quelle": "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14"
     }
    ],
    "stufe": "B",
@@ -1522,13 +1525,9 @@
     "https://www.alpenverein.de/artikel/klettertour-fahrradlkante-wetterstein_7975f650-4859-4c31-a68a-0e766daedc14",
     "https://www.alpenverein-muenchen-oberland.de/uploads/images/eH1sFKGHyOMY1s4TL5g9Ww/fahrradlkante.pdf"
    ],
-   "offen": "Von unten nach oben beschrieben. Abseillänge aus fünf Stellen zu 25 m, einer weiteren und 50 m geschätzt",
+   "offen": "Von unten nach oben beschrieben, abwärts gegangen. Höhen der Punkte aus den Abseillängen geschätzt",
    "gesucht": [
-    "Oberreintalturm Klettern Nordkante Fahrradlkante Alte Westwand Ostnordostwand Heckmair Heiße Nummer Sommernachtstraum Routen Erstbegehung",
-    "Oberreintalturm Westwand direkte Westwand Gonda Schmid-Gedächtnis Route Südostwand Erstbegehung Oberreintal Kletterführer",
-    "Oberreintalturm Direkte Westwand Brych Erstbegehung; Lischer Schneider Nordwand; Himbeertoni Gilgenrainer",
-    "Oberreintalturm Erstbesteigung 1908 Nordkante Erstbesteiger Oberreintal Erschließung Geschichte",
-    "Ertl Heckmair Führe Oberreintalturm Ostwand 1928 Kletterroute Beschreibung"
+    "Oberreintalturm Abstieg Westschlucht Abseilpiste Abseilstellen Beschreibung"
    ],
    "vor_1963": null,
    "verlauf": "gelaende"
