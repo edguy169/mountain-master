@@ -1,0 +1,1286 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_SIERRA_NEVADA_CATHEDRAL_PEAK",
+ "name": "Cathedral Peak",
+ "hoehe": 3326,
+ "lat": 37.84782,
+ "lon": -119.40551,
+ "gestein": [
+  {
+   "was": "Gipfelbau und Pfeiler",
+   "gestein": "Granit mit großen Feldspatkristallen",
+   "fest": "fest",
+   "quelle": "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Cathedral Peak",
+   "lat": 37.84782,
+   "lon": -119.40551,
+   "z": 3326,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
+   "bemerkung": "Höhe 3326 m laut Massivliste, der Führer von 1954 nennt 10933 ft (3332 m), Höhenraster 3322 m."
+  },
+  {
+   "art": "gipfel",
+   "name": "Spitze des Eichorn Pinnacle",
+   "lat": 37.84778,
+   "lon": -119.4058,
+   "z": 3295,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://media.library.caltech.edu/CaltechBOOK:2007.004/mstory/eichrn.htm",
+   "bemerkung": "Westliche Nebenspitze, Höhe geschätzt."
+  },
+  {
+   "art": "markant",
+   "name": "Sattel zwischen Cathedral Peak und Eichorn Pinnacle",
+   "lat": 37.84778,
+   "lon": -119.40566,
+   "z": 3272,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/north-face/156632"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Nordpfeilers",
+   "lat": 37.86267,
+   "lon": -119.39994,
+   "z": 2799,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/110900870/north-buttress",
+   "bemerkung": "Etwa 45 m neben dem John Muir Trail."
+  },
+  {
+   "art": "markant",
+   "name": "Tiefster Punkt des Südostpfeilers",
+   "lat": 37.84706,
+   "lon": -119.40454,
+   "z": 3149,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105835696/cathedral-peak"
+  },
+  {
+   "art": "ort",
+   "name": "Cathedral Lakes Ausgangspunkt",
+   "lat": 37.8734,
+   "lon": -119.383,
+   "z": 2620,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.mountainproject.com/area/105835696/cathedral-peak",
+   "bemerkung": "Parkplatz an der Tioga Road. Lage geschätzt."
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CATHEDRAL_PEAK_SOUTHEAST_BUTTRESS",
+   "name": "Southeast Buttress",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1943,
+   "erstbegeher": [
+    "Charles Wilts",
+    "Spencer Austin"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.6",
+   "grad_uiaa": "V+",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Tiefster Punkt des Südostpfeilers",
+     "lat": 37.84706,
+     "lon": -119.40454,
+     "z": 3149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über den ersten Platten",
+     "lat": 37.84719,
+     "lon": -119.4047,
+     "z": 3185,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Kamins",
+     "lat": 37.84737,
+     "lon": -119.40494,
+     "z": 3245,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Kamins",
+     "lat": 37.84755,
+     "lon": -119.40517,
+     "z": 3282,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz unter dem Gipfelblock",
+     "lat": 37.84771,
+     "lon": -119.40538,
+     "z": 3310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cathedral Peak",
+     "lat": 37.84782,
+     "lon": -119.40551,
+     "z": 3326,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten am tiefsten Punkt",
+     "von_z": 3149,
+     "bis_z": 3185,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Risse in den Platten",
+     "von_z": 3185,
+     "bis_z": 3215,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Steilerer Aufschwung zur Kaminrinne",
+     "von_z": 3215,
+     "bis_z": 3245,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Kamin",
+     "von_z": 3245,
+     "bis_z": 3282,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "von_z": 3282,
+     "bis_z": 3310,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Riss am Gipfelblock",
+     "von_z": 3310,
+     "bis_z": 3326,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105835705/southeast-buttress",
+    "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
+    "https://fastestknowntime.com/comment/12577",
+    "https://lamountaineers.org/NAC/browserf/climbs/cathedrl/beta.htm",
+    "https://www.mountainproject.com/area/105835696/cathedral-peak"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Fünf Seillängen mit etwa 210 m. Die Erstbegeher Wilts und Austin sind sicher, das Jahr nicht: Mountain Project und Fastest Known Time nennen 1943, lamountaineers 1945. Eine Aufteilung Seillänge für Seillänge gibt keine der Seiten.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_CATHEDRAL_PEAK_EAST_FACE",
+   "name": "East Face (Osthang und Westwand)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1869,
+   "erstbegeher": [
+    "John Muir"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 3, Gipfelblock Klasse 4",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Hang über dem Budd Lake",
+     "lat": 37.8442,
+     "lon": -119.3998,
+     "z": 3000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schuttfeld unter der flachen Scharte",
+     "lat": 37.8472,
+     "lon": -119.403,
+     "z": 3085,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Flache Scharte im Grat",
+     "lat": 37.849,
+     "lon": -119.4046,
+     "z": 3228,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bänder auf der Westseite",
+     "lat": 37.8486,
+     "lon": -119.4056,
+     "z": 3262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräges Band unter dem Gipfelblock",
+     "lat": 37.848,
+     "lon": -119.40565,
+     "z": 3305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cathedral Peak",
+     "lat": 37.84782,
+     "lon": -119.40551,
+     "z": 3326,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Pfad und Hang vom Budd Creek",
+     "von_z": 3000,
+     "bis_z": 3085,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Schutt und Blöcke zur Scharte",
+     "von_z": 3085,
+     "bis_z": 3228,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Abstieg auf die Westseite und Bänder",
+     "von_z": 3228,
+     "bis_z": 3262,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Gebrochener Fels nördlich des Grats",
+     "von_z": 3262,
+     "bis_z": 3305,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 48,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Breiter Schrägriss, Querung nach Osten und Aufstemmen zum Gipfel",
+     "von_z": 3305,
+     "bis_z": 3326,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Keine gelesene Seite kennt eine eigene Route durch die Ostwand. Eingetragen ist Route 1 des Führers von 1954 (Osthang, dann Westwand), auf der John Muir 1869 wahrscheinlich als Erster oben war. SummitPost schreibt ihm dagegen den Weg von der Westseite zu. Der Abstieg hinter der Scharte verliert etwas Höhe, das ist in den Abschnitten nicht abgebildet.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "ROUTE_CATHEDRAL_PEAK_NORTH_FACE",
+   "name": "North Face (Nordostseite)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1953,
+   "erstbegeher": [
+    "Frank Tarver",
+    "Gordon Petrequin"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "Klasse 5 (Führer 1954)",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Einstieg rechts vom tiefsten Punkt des Südostpfeilers",
+     "lat": 37.84778,
+     "lon": -119.40455,
+     "z": 3192,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat links über dem Einstieg",
+     "lat": 37.84773,
+     "lon": -119.40492,
+     "z": 3240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Grat",
+     "lat": 37.84778,
+     "lon": -119.40514,
+     "z": 3280,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat kurz unter dem Gipfel",
+     "lat": 37.84781,
+     "lon": -119.40533,
+     "z": 3310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cathedral Peak",
+     "lat": 37.84782,
+     "lon": -119.40551,
+     "z": 3326,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Wand vom Einstieg auf den Grat",
+     "von_z": 3192,
+     "bis_z": 3240,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 68,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Grat über dem Einstieg",
+     "von_z": 3240,
+     "bis_z": 3280,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 3280,
+     "bis_z": 3310,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    },
+    {
+     "name": "Gipfelfelsen",
+     "von_z": 3310,
+     "bis_z": 3326,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.yosemite.ca.us/library/climbers_guide/cathedral_range.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Zugeordnet ist Route 5 des Führers von 1954 (Nordostwand, Juli 1953). Er beschreibt nur Einstieg und Grat, Schwierigkeit nur als Klasse 5. Grad, Abschnitte und Höhen sind geschätzt.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face",
+    "Cathedral Peak northeast face 1953 Frank Tarver Gordon Petrequin first ascent Yosemite",
+    "Cathedral Peak north face climb Yosemite Tuolumne class 5 route history Secor"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CATHEDRAL_PEAK_EICHORN_NORTH_FACE",
+   "name": "Eichorn Pinnacle, North Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1931,
+   "erstbegeher": [
+    "Jules Eichorn",
+    "Glen Dawson"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.4",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Sattel zwischen Cathedral Peak und Eichorn Pinnacle",
+     "lat": 37.84778,
+     "lon": -119.40566,
+     "z": 3272,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Band in der Nordwand",
+     "lat": 37.84786,
+     "lon": -119.40576,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg aus dem Kamin",
+     "lat": 37.84782,
+     "lon": -119.40581,
+     "z": 3288,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Eichorn Pinnacle",
+     "lat": 37.84778,
+     "lon": -119.4058,
+     "z": 3295,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ausgesetztes Band in die Nordwand",
+     "von_z": 3272,
+     "bis_z": 3276,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post84053.html"
+    },
+    {
+     "name": "Risse mit großen Griffen, sehr luftig",
+     "von_z": 3276,
+     "bis_z": 3288,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post84053.html"
+    },
+    {
+     "name": "Leichter Kamin zur Spitze",
+     "von_z": 3288,
+     "bis_z": 3295,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 4,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.hikr.org/tour/post84053.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.hikr.org/tour/post84053.html",
+    "https://summitpost.org/north-face/156632",
+    "https://media.library.caltech.edu/CaltechBOOK:2007.004/mstory/eichrn.htm",
+    "https://www.mountainproject.com/area/105835696/cathedral-peak"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Höhe der Spitze und der Stellen geschätzt.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CATHEDRAL_PEAK_WEST_PILLAR",
+   "name": "Eichorn Pinnacle, West Pillar Direct",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1979,
+   "erstbegeher": [
+    "Alan Bartlett",
+    "Don Reid"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.10b (5.10-)",
+   "grad_uiaa": "VII",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": 37.84782,
+     "lon": -119.4075,
+     "z": 3178,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand über der breiten Spalte",
+     "lat": 37.84781,
+     "lon": -119.4071,
+     "z": 3218,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand unter der Schlüsselstelle",
+     "lat": 37.84781,
+     "lon": -119.4067,
+     "z": 3244,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Absatz hinter dem Pfeiler",
+     "lat": 37.84781,
+     "lon": -119.4062,
+     "z": 3275,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Spitze des Eichorn Pinnacle",
+     "lat": 37.84778,
+     "lon": -119.4058,
+     "z": 3295,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Breiter Riss mit Wulst",
+     "von_z": 3178,
+     "bis_z": 3218,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108255583/west-pillar-direct"
+    },
+    {
+     "name": "Handrisse am Pfeiler",
+     "von_z": 3218,
+     "bis_z": 3244,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 78,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108255583/west-pillar-direct"
+    },
+    {
+     "name": "Kurze Piazstelle und leichterer Fels zum Grat",
+     "von_z": 3244,
+     "bis_z": 3260,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108255583/west-pillar-direct"
+    },
+    {
+     "name": "Leichtes Gelände um den Pfeiler",
+     "von_z": 3260,
+     "bis_z": 3275,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108255583/west-pillar-direct"
+    },
+    {
+     "name": "Breiter Riss oder Rippe zur Spitze",
+     "von_z": 3275,
+     "bis_z": 3295,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/108255583/west-pillar-direct"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/108255583/west-pillar-direct",
+    "https://stephabegg.com/trip-reports/california/eichorn-wpillar/"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Fünf Seillängen mit zusammen etwa 210 m. Die Höhen sind verteilt.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CATHEDRAL_PEAK_GRAND_CENTRAL",
+   "name": "North Buttress, Grand Central",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Tom Rogers",
+    "Dave Mahler",
+    "Vlada Matena",
+    "Vic Madrid"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS 5.10a",
+   "grad_uiaa": "VII-",
+   "wert_fels": 7,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 37.86267,
+     "lon": -119.39994,
+     "z": 2799,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stand am Fuß der Verschneidung",
+     "lat": 37.8614,
+     "lon": -119.39994,
+     "z": 2910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bewaldetes Band",
+     "lat": 37.8609,
+     "lon": -119.39994,
+     "z": 2955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kopf des Fingerrisses",
+     "lat": 37.8605,
+     "lon": -119.39994,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höchster Punkt des Nordpfeilers",
+     "lat": 37.8596,
+     "lon": -119.39994,
+     "z": 3030,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Leichte Platte mit Doppelriss",
+     "von_z": 2799,
+     "bis_z": 2840,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427"
+    },
+    {
+     "name": "Platte mit Bohrhaken",
+     "von_z": 2840,
+     "bis_z": 2875,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 52,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427"
+    },
+    {
+     "name": "Lange flache Platte",
+     "von_z": 2875,
+     "bis_z": 2910,
+     "baustein": "Platte",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 4,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427"
+    },
+    {
+     "name": "Rechtsseitige Verschneidung zum Baumband",
+     "von_z": 2910,
+     "bis_z": 2955,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427"
+    },
+    {
+     "name": "Fingerriss über das Dach",
+     "von_z": 2955,
+     "bis_z": 2990,
+     "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427"
+    },
+    {
+     "name": "Kurze überhängende Ecke, dann leichtes Gelände",
+     "von_z": 2990,
+     "bis_z": 3030,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/grand-central-5-10a-6-pitches/1053427",
+    "https://www.mountainproject.com/route/111087618/grand-central",
+    "https://www.mountainproject.com/area/110900870/north-buttress"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Sechs Seillängen mit etwa 300 m Kletterlänge. Der Nordpfeiler ist ein eigener Fels nördlich des Hauptgipfels. Das Jahr der Erstbegehung nennt keine Seite, geteilt wurde die Route 2015.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": false,
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_CATHEDRAL_PEAK_LEICHTESTER_WEG",
+   "name": "Westseite von den Cathedral Lakes (John Muir Route)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS Klasse 4 (5.1)",
+   "grad_uiaa": "III",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Waldebene am Weg zu den Cathedral Lakes",
+     "lat": 37.8515,
+     "lon": -119.4135,
+     "z": 2904,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grashang mit Krummholz",
+     "lat": 37.8495,
+     "lon": -119.4115,
+     "z": 2948,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plattenhang unter der Westseite",
+     "lat": 37.8483,
+     "lon": -119.409,
+     "z": 3057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung zum Sattel",
+     "lat": 37.8481,
+     "lon": -119.4064,
+     "z": 3242,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kurze Rinne südlich des Gipfelblocks",
+     "lat": 37.84768,
+     "lon": -119.4056,
+     "z": 3308,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cathedral Peak",
+     "lat": 37.84782,
+     "lon": -119.40551,
+     "z": 3326,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flacher Wald und Wiesen",
+     "von_z": 2904,
+     "bis_z": 2948,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 12,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/158162"
+    },
+    {
+     "name": "Grashänge und Platten",
+     "von_z": 2948,
+     "bis_z": 3057,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/158162"
+    },
+    {
+     "name": "Geröll und Platten zum Sattel hin",
+     "von_z": 3057,
+     "bis_z": 3242,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/158162"
+    },
+    {
+     "name": "Gestufte Bänder unter dem Grat",
+     "von_z": 3242,
+     "bis_z": 3308,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/158162"
+    },
+    {
+     "name": "Querung an der Ostseite und Aufstieg auf den Gipfelblock",
+     "von_z": 3308,
+     "bis_z": 3326,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/west-face/158162"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/west-face/158162",
+    "https://www.mountainproject.com/route/109164198/john-muir-route-the-mountaineers-route",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher leichtester Weg. John Muir war 1869 als Erster oben, ob genau auf dieser Linie, ist strittig.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_CATHEDRAL_PEAK_ABSTIEG",
+   "name": "Abstieg über die Nordschulter zum Fuß des Südostpfeilers",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "YDS Klasse 3",
+   "grad_uiaa": "II",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Tiefster Punkt des Südostpfeilers",
+     "lat": 37.84706,
+     "lon": -119.40454,
+     "z": 3149,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schutt auf der Ostseite",
+     "lat": 37.8479,
+     "lon": -119.404,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte im Nordgrat",
+     "lat": 37.8487,
+     "lon": -119.4052,
+     "z": 3262,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel am Fuß des Eichorn Pinnacle",
+     "lat": 37.848,
+     "lon": -119.40566,
+     "z": 3290,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cathedral Peak",
+     "lat": 37.84782,
+     "lon": -119.40551,
+     "z": 3326,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gestufte Trittspur am Ostfuß",
+     "von_z": 3149,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Schuttrinne zur Scharte",
+     "von_z": 3200,
+     "bis_z": 3262,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 38,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Kletterpfad zum Sattel",
+     "von_z": 3262,
+     "bis_z": 3290,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "fest",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    },
+    {
+     "name": "Ausgesetzte Bänder zum Gipfel",
+     "von_z": 3290,
+     "bis_z": 3326,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 1,
+     "fest": "fest",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/105835705/southeast-buttress"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.mountainproject.com/route/105835705/southeast-buttress",
+    "https://www.summitpost.org/mountains/mountain_link.pl/mountain_id/392",
+    "https://www.hikr.org/tour/post84053.html"
+   ],
+   "offen": "Die Wegpunkte sind auf dem Höhenraster gesucht und geschätzt. Üblicher Rückweg nach dem Südostpfeiler. Wegpunkte stehen in Aufstiegsrichtung.",
+   "gesucht": [
+    "Cathedral Peak Tuolumne Southeast Buttress 5.6 first ascent pitches East Face North Face routes",
+    "Climber's Guide High Sierra 1954 Cathedral Range Cathedral Peak first ascent Muir east face north face yosemite.ca.us library",
+    "Cathedral Peak Tuolumne \"east face\" climb route 5th class first ascent Eichorn Pinnacle north face"
+   ],
+   "vor_1963": null,
+   "verlauf": "gelaende"
+  }
+ ],
+ "bemerkung_orte": "",
+ "bemerkung_fehlend": "Nicht eingetragen: die übrigen kurzen Routen am Nordpfeiler (Garden Party, Family Flake, Beer Gut und weitere), Panic Pillar, The Original Route an der Cathedral Wall, Eichorn East Face (25 m) und die Routen 2 und 3 des Führers von 1954, die nah am leichtesten Weg liegen."
+}
