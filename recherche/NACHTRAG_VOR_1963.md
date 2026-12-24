@@ -31,7 +31,7 @@ Stand 24.12.2026. Bei 104 Routen mit bekanntem Verlauf fehlt das Jahr, und auch 
   - Normalweg Nordostflanke von der Cabane du Vélan über den Col de la Gouille (`ROUTE_MONT_V_LAN_SOUTHWEST_RIDGE_NORMAL_ROUTE`)
 - [x] Dômes de Miage, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOMES_DE_MIAGE.json`
   - Vollständige Überschreitung der Dômes, Ostende von der Durier-Hütte zum Hauptdom (`ROUTE_DOMES_DE_MIAGE_COMPLETE_DOMES_DE_MIAGE_TRAVERSE_TO_REFUGE_DURIER`)
-- [ ] Dôme du Goûter, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER.json`
+- [x] Dôme du Goûter, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_DOME_DU_GOUTER.json`
   - Italienische Normalroute von der Gonella-Hütte über den Piton des Italiens (`MM_NEU_DOME_DU_GOUTER_ITALIENISCHE_NORMALROUTE`)
 - [ ] Grande Rocheuse, `recherche/massiv_05/OBJ_ALPS_MONT_BLANC_MASSIF_GRANDE_ROCHEUSE.json`
   - Jardin-Grat (Ostgrat) über die Aiguille du Jardin zur Grande Rocheuse (`ROUTE_GRANDE_ROCHEUSE_AIGUILLE_VERTEGRANDE_ROCHEUSE_TRAVERSE`)

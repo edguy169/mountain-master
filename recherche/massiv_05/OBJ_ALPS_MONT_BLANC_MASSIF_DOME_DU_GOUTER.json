@@ -634,11 +634,11 @@
    "name": "Italienische Normalroute von der Gonella-Hütte über den Piton des Italiens",
    "art": "ROUTE",
    "wichtig": "B",
-   "jahr": null,
-   "vor_1963": null,
-   "erstbegeher": "nicht belegt",
-   "rang_bis_1962": null,
-   "frei_bis_1962": null,
+   "jahr": 1890,
+   "vor_1963": true,
+   "erstbegeher": "Achille Ratti, Giovanni Bonin und Luigi Graselli mit Joseph Gadin und Alexis Proment am 1. August 1890, im Abstieg",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
    "grad_original": "PD/PD+ für die ganze Mont-Blanc-Route ab der Gonella-Hütte (outtrip), für den Dôme allein nicht genannt",
    "grad_uiaa": "Fels I, Eis 40 Grad, geschätzt",
    "wert_fels": 1,
@@ -755,15 +755,18 @@
     "https://summitpost.org/mountain/154611",
     "https://www.refuges.info/point/365/refuge-garde/refuge-Francesco-Gonella/en/geo:45.81924,6.83236",
     "https://en.wikipedia.com/wiki/Gonella_Hut",
-    "https://outtrip.fr/refuge-garde/refuge-gonella"
+    "https://outtrip.fr/refuge-garde/refuge-gonella",
+    "https://it.wikipedia.org/wiki/Via_normale_italiana_al_Monte_Bianco"
    ],
    "gesucht": [
     "Dôme du Goûter 4304 first ascent 1784 Goûter route Tête Rousse Aiguille du Goûter hut Dôme glacier",
     "Dôme du Goûter Bosses ridge Vallot Col du Dôme Mont Blanc normal route Goûter hut 3835 m heights Tête Rousse 3167",
     "refuges.info Refuge du Goûter 3835 coordonnées Lon Lat Tête Rousse refuge 3167 Grand Couloir",
-    "Rifugio Gonella 3071 m coordinate refuges.info Piton des Italiens 4002 Dôme du Goûter via normale italiana Glacier du Dôme"
+    "Rifugio Gonella 3071 m coordinate refuges.info Piton des Italiens 4002 Dôme du Goûter via normale italiana Glacier du Dôme",
+    "via italiana Monte Bianco Rifugio Gonella Ratti 1890 Piton des Italiens Col des Aiguilles Grises prima salita ghiacciaio del Dôme"
    ],
-   "offen": "Erstbegeher und Jahr stehen in den gelesenen Quellen nicht. Die Linie folgt SummitPost (Gletscherspur zum Col bei 3811 m zwischen Tour des Aiguilles Grises und Dôme, nach Südwesten auf den Grat, Piton des Italiens, Gipfel). Die Zwischenpunkte und die Lage des Col und des Piton sind aus dem Höhengitter geschätzt. SummitPost nennt 1200 Höhenmeter ab der Hütte, die Höhe des Piton schwankt zwischen 4002 und 4003 m."
+   "offen": "Die Linie folgt SummitPost (Gletscherspur zum Col bei 3811 m zwischen Tour des Aiguilles Grises und Dôme, nach Südwesten auf den Grat, Piton des Italiens, Gipfel). Die Zwischenpunkte und die Lage des Col und des Piton sind aus dem Höhengitter geschätzt. SummitPost nennt 1200 Höhenmeter ab der Hütte, die Höhe des Piton schwankt zwischen 4002 und 4003 m. Nachtrag 1963. Die Linie wurde am 1. August 1890 zuerst im Abstieg begangen.",
+   "jahr_genau": "belegt"
   }
  ]
 }
