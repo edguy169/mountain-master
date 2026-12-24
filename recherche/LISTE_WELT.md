@@ -783,7 +783,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 55.1 Vulkane der Nordinsel, Taranaki (1 Ziele, 0 Einträge)
 
-- [ ] Taranaki (2518 m), 0, `recherche/massiv_58/NEU_Vulkane der Nordinsel_Taranaki.json`
+- [x] Taranaki (2518 m), 0, `recherche/massiv_58/NEU_Vulkane der Nordinsel_Taranaki.json`
 
 ### Stück 54.1 Vulkane der Nordinsel, Ruapehu (1 Ziele, 0 Einträge)
 
