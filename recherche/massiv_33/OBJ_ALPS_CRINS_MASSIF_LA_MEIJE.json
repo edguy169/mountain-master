@@ -50,7 +50,7 @@
    "grad_original": "AD, 4a",
    "grad_uiaa": 4,
    "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -63,10 +63,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Arête du Promontoire",
+     "name": "Brèche du Crapaud",
+     "lat": 45.0022,
+     "lon": 6.3075,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pyramide Duhamel",
      "lat": 45.0043,
      "lon": 6.3095,
-     "z": 3400,
+     "z": 3460,
      "genau": "geschätzt"
     },
     {
@@ -93,82 +100,214 @@
    ],
    "abschnitte": [
     {
-     "name": "Fels des Promontoire Sporns",
+     "name": "Vom Refuge zur Brèche du Crapaud mit dem Pas du Crapaud (3b)",
      "von_z": 3092,
-     "bis_z": 3400,
+     "bis_z": 3150,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
-    },
-    {
-     "name": "Wand zum Glacier Carré",
-     "von_z": 3400,
-     "bis_z": 3650,
-     "baustein": "Verschneidung",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
-    },
-    {
-     "name": "Glacier Carré",
-     "von_z": 3650,
-     "bis_z": 3800,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     },
     {
-     "name": "Gipfelaufschwung mit Cheval Rouge",
-     "von_z": 3800,
-     "bis_z": 3984,
-     "baustein": "Platte",
-     "fels": 4,
-     "eis": 1,
-     "steil_grad": 65,
+     "name": "Stufen am Promontoire Grat (2, einzelne 3)",
+     "von_z": 3150,
+     "bis_z": 3280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Platten (2 bis 3) zum Couloir Duhamel",
+     "von_z": 3280,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Couloir Duhamel: zwei Kamine (3), linke Seite, rund 80 m",
+     "von_z": 3380,
+     "bis_z": 3460,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
+     "laenge_m": 80
+    },
+    {
+     "name": "Muraille Castelnau: Dalle Castelnau und Vire aux Encoches (3)",
+     "von_z": 3460,
+     "bis_z": 3510,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dos d'Âne (3) oder Wand von 7 m (3+)",
+     "von_z": 3510,
+     "bis_z": 3540,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dalle des Autrichiens (4) und Kamin (3+)",
+     "von_z": 3540,
+     "bis_z": 3590,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Pas du Chat (3) und Band zum Glacier Carré",
+     "von_z": 3590,
+     "bis_z": 3650,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Glacier Carré, 30 bis 35 Grad, zur Scharte",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Westplatten zum Cheval Rouge (3c bis 4+)",
+     "von_z": 3800,
+     "bis_z": 3920,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Cheval Rouge, dann Chapeau du Capucin (3+)",
+     "von_z": 3920,
+     "bis_z": 3960,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3960,
+     "bis_z": 3984,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
+    "https://www.gulliver.it/?p=154326",
+    "https://alpinist.com/?p=47764",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
     "https://en.wikipedia.org/wiki/Meije",
     "https://montblanclines.com/product-page/la-meije-face-sud"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije Grand Pic voie normale Promontoire topo Pas du Crapaud Glacier Carré Cheval Rouge longueurs",
+    "La Meije Promontoire ridge Grand Pic route description Duhamel Castelnau slab Cheval Rouge",
+    "Meije Überschreitung Normalweg Promontoire Grand Pic Beschreibung Schwierigkeit Tourenbericht"
    ],
-   "offen": "16. August 1877."
+   "offen": "16. August 1877. Höhen der Zwischenstücke geschätzt. Am 7. August 2018 hat ein Felssturz Teile verändert."
   },
   {
    "id": "MM_NEU_LA_MEIJE_LEICHTESTER_WEG",
@@ -183,7 +322,7 @@
    "grad_original": "AD, 4a",
    "grad_uiaa": 4,
    "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -196,10 +335,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Arête du Promontoire",
+     "name": "Brèche du Crapaud",
+     "lat": 45.0022,
+     "lon": 6.3075,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pyramide Duhamel",
      "lat": 45.0043,
      "lon": 6.3095,
-     "z": 3400,
+     "z": 3460,
      "genau": "geschätzt"
     },
     {
@@ -226,68 +372,197 @@
    ],
    "abschnitte": [
     {
-     "name": "Fels des Promontoire Sporns",
+     "name": "Vom Refuge zur Brèche du Crapaud mit dem Pas du Crapaud (3b)",
      "von_z": 3092,
-     "bis_z": 3400,
+     "bis_z": 3150,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
-    },
-    {
-     "name": "Wand zum Glacier Carré",
-     "von_z": 3400,
-     "bis_z": 3650,
-     "baustein": "Verschneidung",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
-    },
-    {
-     "name": "Glacier Carré",
-     "von_z": 3650,
-     "bis_z": 3800,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     },
     {
-     "name": "Gipfelaufschwung mit Cheval Rouge",
-     "von_z": 3800,
-     "bis_z": 3984,
-     "baustein": "Platte",
-     "fels": 4,
-     "eis": 1,
-     "steil_grad": 65,
+     "name": "Stufen am Promontoire Grat (2, einzelne 3)",
+     "von_z": 3150,
+     "bis_z": 3280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Platten (2 bis 3) zum Couloir Duhamel",
+     "von_z": 3280,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Couloir Duhamel: zwei Kamine (3), linke Seite, rund 80 m",
+     "von_z": 3380,
+     "bis_z": 3460,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
+     "laenge_m": 80
+    },
+    {
+     "name": "Muraille Castelnau: Dalle Castelnau und Vire aux Encoches (3)",
+     "von_z": 3460,
+     "bis_z": 3510,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dos d'Âne (3) oder Wand von 7 m (3+)",
+     "von_z": 3510,
+     "bis_z": 3540,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dalle des Autrichiens (4) und Kamin (3+)",
+     "von_z": 3540,
+     "bis_z": 3590,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Pas du Chat (3) und Band zum Glacier Carré",
+     "von_z": 3590,
+     "bis_z": 3650,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Glacier Carré, 30 bis 35 Grad, zur Scharte",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Westplatten zum Cheval Rouge (3c bis 4+)",
+     "von_z": 3800,
+     "bis_z": 3920,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Cheval Rouge, dann Chapeau du Capucin (3+)",
+     "von_z": 3920,
+     "bis_z": 3960,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3960,
+     "bis_z": 3984,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     }
    ],
    "stufe": "A",
@@ -317,7 +592,7 @@
    "grad_original": "AD, 4a",
    "grad_uiaa": 4,
    "wert_fels": 4,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -330,10 +605,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Arête du Promontoire",
+     "name": "Brèche du Crapaud",
+     "lat": 45.0022,
+     "lon": 6.3075,
+     "z": 3150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Pyramide Duhamel",
      "lat": 45.0043,
      "lon": 6.3095,
-     "z": 3400,
+     "z": 3460,
      "genau": "geschätzt"
     },
     {
@@ -360,68 +642,197 @@
    ],
    "abschnitte": [
     {
-     "name": "Fels des Promontoire Sporns",
+     "name": "Vom Refuge zur Brèche du Crapaud mit dem Pas du Crapaud (3b)",
      "von_z": 3092,
-     "bis_z": 3400,
+     "bis_z": 3150,
      "baustein": "Leichter Fels",
      "fels": 3,
      "eis": 0,
-     "steil_grad": 55,
-     "griffe": 3,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
-    },
-    {
-     "name": "Wand zum Glacier Carré",
-     "von_z": 3400,
-     "bis_z": 3650,
-     "baustein": "Verschneidung",
-     "fels": 4,
-     "eis": 0,
-     "steil_grad": 65,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
-    },
-    {
-     "name": "Glacier Carré",
-     "von_z": 3650,
-     "bis_z": 3800,
-     "baustein": "Firnhang",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     },
     {
-     "name": "Gipfelaufschwung mit Cheval Rouge",
-     "von_z": 3800,
-     "bis_z": 3984,
-     "baustein": "Platte",
-     "fels": 4,
-     "eis": 1,
-     "steil_grad": 65,
+     "name": "Stufen am Promontoire Grat (2, einzelne 3)",
+     "von_z": 3150,
+     "bis_z": 3280,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Platten (2 bis 3) zum Couloir Duhamel",
+     "von_z": 3280,
+     "bis_z": 3380,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Couloir Duhamel: zwei Kamine (3), linke Seite, rund 80 m",
+     "von_z": 3380,
+     "bis_z": 3460,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
+     "laenge_m": 80
+    },
+    {
+     "name": "Muraille Castelnau: Dalle Castelnau und Vire aux Encoches (3)",
+     "von_z": 3460,
+     "bis_z": 3510,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dos d'Âne (3) oder Wand von 7 m (3+)",
+     "von_z": 3510,
+     "bis_z": 3540,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dalle des Autrichiens (4) und Kamin (3+)",
+     "von_z": 3540,
+     "bis_z": 3590,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Pas du Chat (3) und Band zum Glacier Carré",
+     "von_z": 3590,
+     "bis_z": 3650,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Glacier Carré, 30 bis 35 Grad, zur Scharte",
+     "von_z": 3650,
+     "bis_z": 3800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 33,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Westplatten zum Cheval Rouge (3c bis 4+)",
+     "von_z": 3800,
+     "bis_z": 3920,
+     "baustein": "Platte",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Cheval Rouge, dann Chapeau du Capucin (3+)",
+     "von_z": 3920,
+     "bis_z": 3960,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3960,
+     "bis_z": 3984,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     }
    ],
    "stufe": "A",
@@ -451,7 +862,7 @@
    "grad_original": "D-, 4a",
    "grad_uiaa": 4,
    "wert_fels": 4,
-   "wert_eis": 2,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -461,6 +872,13 @@
      "lat": 45.0095,
      "lon": 6.336,
      "z": 3440,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft unter dem Doigt de Dieu",
+     "lat": 45.008,
+     "lon": 6.3195,
+     "z": 3800,
      "genau": "geschätzt"
     },
     {
@@ -487,65 +905,149 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher und Fels zum Doigt de Dieu",
+     "name": "Vom Refuge de l'Aigle über den Tabuchet Gletscher zur Randkluft",
      "von_z": 3440,
-     "bis_z": 3974,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
+     "bis_z": 3800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
      "eis": 2,
-     "steil_grad": 50,
-     "griffe": 2,
-     "haken": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://en.wikipedia.org/wiki/Meije"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     },
     {
-     "name": "Zahngrat mit Abseilstellen",
-     "von_z": 3974,
-     "bis_z": 3890,
-     "baustein": "Felsgrat",
-     "fels": 4,
-     "eis": 2,
-     "steil_grad": 60,
-     "griffe": 3,
-     "haken": 2,
+     "name": "Randkluft und Ostflanke des Doigt de Dieu",
+     "von_z": 3800,
+     "bis_z": 3940,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     },
     {
-     "name": "Aufschwung zum Grand Pic",
+     "name": "Grat auf den Doigt de Dieu (2+)",
+     "von_z": 3940,
+     "bis_z": 3974,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Hinunter in die Scharte, abseilen oder Schneehang (rund 45 m)",
+     "von_z": 3974,
+     "bis_z": 3940,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
+     "abseilen": true
+    },
+    {
+     "name": "Über die Zähne, nach dem dritten 15 m nach Norden hinunter (3+)",
+     "von_z": 3940,
+     "bis_z": 3925,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Dent Zsigmondy auf der Nordseite: Kabel, vereiste Rinne von 70 Grad, langer Quergang",
+     "von_z": 3925,
+     "bis_z": 3890,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
+    },
+    {
+     "name": "Erste Wandstelle über der Brèche Zsigmondy, der schwerste Teil zum Grand Pic",
      "von_z": 3890,
-     "bis_z": 3984,
+     "bis_z": 3920,
      "baustein": "Steile Wand",
      "fels": 4,
      "eis": 2,
-     "steil_grad": 70,
+     "steil_grad": 75,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf"
+    },
+    {
+     "name": "Nordostflanke zum Grand Pic",
+     "von_z": 3920,
+     "bis_z": 3984,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
+    "https://www.gulliver.it/?p=154326",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf",
     "https://montblanclines.com/product-page/la-meije-face-sud",
     "https://www.montblanclines.com/products/la-meije-face-nord"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "traversée des arêtes de la Meije est ouest topo Doigt de Dieu brèche Zsigmondy description",
+    "Meije traverse report Zsigmondy gap rappels teeth Doigt de Dieu trip",
+    "Meije traversata delle creste Dente Zsigmondy doppie relazione"
    ],
-   "offen": "Juli 1885. Der Grat geht zwischen Doigt de Dieu und Grand Pic runter. Richtung wie in der Liste."
+   "offen": "Juli 1885. Der Grat geht zwischen Doigt de Dieu und Grand Pic runter. Richtung wie in der Liste, die Quellen beschreiben die Gegenrichtung. Höhen der Zwischenstücke geschätzt."
   },
   {
    "id": "ROUTE_LA_MEIJE_WEST_RIDGE_AR_TE_DE_LA_BR_CHE",
@@ -559,7 +1061,7 @@
    "frei_bis_1962": true,
    "grad_original": "AD+",
    "grad_uiaa": 4,
-   "wert_fels": 4,
+   "wert_fels": 5,
    "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
@@ -580,10 +1082,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Westgrat Mitte",
-     "lat": 45.007,
-     "lon": 6.306,
-     "z": 3650,
+     "name": "Petit Doigt de l'Épaule",
+     "lat": 45.0068,
+     "lon": 6.304,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss des Grand Doigt",
+     "lat": 45.0071,
+     "lon": 6.308,
+     "z": 3700,
      "genau": "geschätzt"
     },
     {
@@ -596,65 +1105,115 @@
    ],
    "abschnitte": [
     {
-     "name": "Gletscher zur Brèche de la Meije",
+     "name": "Über den Gletscher in die Brèche de la Meije",
      "von_z": 3092,
      "bis_z": 3357,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 2,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf"
     },
     {
-     "name": "Langer Westgrat",
+     "name": "Hang auf der Seite von La Bérarde, dann ein Kamin auf den Grat",
      "von_z": 3357,
-     "bis_z": 3650,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 55,
+     "bis_z": 3450,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf"
     },
     {
-     "name": "Bänder und Wand unter dem Gipfel",
-     "von_z": 3650,
-     "bis_z": 3984,
+     "name": "Petit Doigt de l'Épaule: rund 100 m steile glatte Platten",
+     "von_z": 3450,
+     "bis_z": 3550,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf",
+     "laenge_m": 100
+    },
+    {
+     "name": "Wenige Meter unter der Schneide auf der Seite von La Grave zum Grand Doigt",
+     "von_z": 3550,
+     "bis_z": 3700,
      "baustein": "Quergang",
      "fels": 4,
      "eis": 2,
-     "steil_grad": 65,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf"
+    },
+    {
+     "name": "Pas du Chat, ein leichtes schmales Band",
+     "von_z": 3700,
+     "bis_z": 3800,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf"
+    },
+    {
+     "name": "Gebrochener Fels zum Grand Pic",
+     "von_z": 3800,
+     "bis_z": 3984,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
      "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1920_files/AJ%201920%20Vol%2033%20215-224%20Raeburn%20Meije.pdf",
     "https://montblanclines.com/product-page/la-meije-face-sud",
     "https://www.montblanclines.com/products/la-meije-face-nord"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije arête ouest arête de la Brèche topo 1885 description brèche de la Meije",
+    "Meije west ridge first ascent 1885 Verne Gaspard description Grand Doigt",
+    "Meije Westgrat Brèche de la Meije Erstbegehung 1885 Route Beschreibung"
    ],
-   "offen": "Juli 1885. Der heutige Zustand ist viel schwerer, die Bergführer warnen vor der Linie."
+   "offen": "Juli 1885. Der heutige Zustand ist viel schwerer, die Bergführer warnen vor der Linie. Höhen der Zwischenstücke geschätzt."
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_COULOIR_GRAVELOTTE",
@@ -668,79 +1227,82 @@
    "frei_bis_1962": true,
    "grad_original": "D, 5.5 E4",
    "grad_uiaa": 4,
-   "wert_fels": 2,
+   "wert_fels": 4,
    "wert_eis": 4,
    "mixed": true,
    "linie_art": "rinne",
    "vor_1963": true,
    "wegpunkte": [
     {
-     "name": "Einstieg Nordwand, Couloir Gravelotte",
-     "lat": 45.0112,
-     "lon": 6.31728,
-     "z": 3150,
+     "name": "Randkluft unter dem Couloir Gravelotte",
+     "lat": 45.0103,
+     "lon": 6.315,
+     "z": 3400,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Nordwand, Couloir Gravelotte",
-     "lat": 45.0095,
-     "lon": 6.31728,
-     "z": 3562,
+     "name": "Ende des Eises",
+     "lat": 45.0082,
+     "lon": 6.313,
+     "z": 3900,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg Nordwand, Couloir Gravelotte",
-     "lat": 45.0077,
-     "lon": 6.314780000000001,
-     "z": 3974,
+     "name": "Gipfel La Meije (Grand Pic)",
+     "lat": 45.00749,
+     "lon": 6.31228,
+     "z": 3984,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Eisrinne",
-     "von_z": 3150,
-     "bis_z": 3562,
+     "name": "Eis im Couloir ab der Randkluft, rund 500 m bis 58 Grad",
+     "von_z": 3400,
+     "bis_z": 3900,
      "baustein": "Rinne",
      "fels": 0,
      "eis": 4,
-     "steil_grad": 50,
+     "steil_grad": 55,
      "griffe": 0,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.summitpost.org/la-meije/150368",
+     "laenge_m": 500
     },
     {
-     "name": "Ausstiegsrinne zum Grat",
-     "von_z": 3562,
-     "bis_z": 3974,
-     "baustein": "Eiswand",
-     "fels": 2,
-     "eis": 4,
-     "steil_grad": 55,
+     "name": "Rund 80 m Fels zum Grand Pic",
+     "von_z": 3900,
+     "bis_z": 3984,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.summitpost.org/la-meije/150368",
+     "laenge_m": 80
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://www.summitpost.org/la-meije/150368",
     "https://www.montblanclines.com/products/la-meije-face-nord",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face nord couloir Gravelotte topo description",
+    "Meije couloir Gravelotte récit rimaye goulotte brèche pente 55° arêtes sortie",
+    "Meije Gravelotte couloir ice climb first ascent 1898 report"
    ],
-   "offen": "September 1898."
+   "offen": "September 1898. 580 m ab der Randkluft. Die Quelle beschreibt den Verlauf nur grob."
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_DIRECT_WINTER_LINE",
@@ -840,79 +1402,82 @@
    "frei_bis_1962": null,
    "grad_original": "D-",
    "grad_uiaa": 4,
-   "wert_fels": 3,
+   "wert_fels": 0,
    "wert_eis": 3,
    "mixed": true,
    "linie_art": "wand",
    "vor_1963": false,
    "wegpunkte": [
     {
-     "name": "Einstieg Nordwand der Meije Orientale, Voie Biju-Duval",
-     "lat": 45.0112,
-     "lon": 6.32428,
-     "z": 3150,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Wandmitte Nordwand der Meije Orientale, Voie Biju-Duval",
+     "name": "Refuge de l'Aigle",
      "lat": 45.0095,
-     "lon": 6.32428,
-     "z": 3520,
+     "lon": 6.336,
+     "z": 3440,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg Nordwand der Meije Orientale, Voie Biju-Duval",
+     "name": "Randkluft unter der Nordwand",
+     "lat": 45.009,
+     "lon": 6.3195,
+     "z": 3640,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Meije Orientale",
      "lat": 45.0077,
-     "lon": 6.318280000000001,
+     "lon": 6.31828,
      "z": 3891,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Unterer Eishang",
-     "von_z": 3150,
-     "bis_z": 3520,
+     "name": "Vom Refuge de l'Aigle auf dem Normalweg, vor der Scharte rechts hinauf, weit rechts an der Randkluft vorbei",
+     "von_z": 3440,
+     "bis_z": 3640,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/routes/276125/fr/la-meije-pic-oriental-meije-orientale-voie-biju-duval-face-n-directe-"
+    },
+    {
+     "name": "Eiswand von 40 bis 50 Grad, rund 250 m bis zum Gipfel",
+     "von_z": 3640,
+     "bis_z": 3891,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 47,
      "griffe": 0,
-     "haken": 3,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
-    },
-    {
-     "name": "Obere Wand",
-     "von_z": 3520,
-     "bis_z": 3891,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 3,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 3,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.summitpost.org/la-meije/150368",
+     "laenge_m": 250
     }
    ],
-   "stufe": "C",
+   "stufe": "A",
    "quellen": [
+    "https://www.camptocamp.org/routes/276125/fr/la-meije-pic-oriental-meije-orientale-voie-biju-duval-face-n-directe-",
+    "https://www.summitpost.org/la-meije/150368",
     "https://www.montblanclines.com/products/la-meije-face-nord",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije Orientale face nord voie Biju-Duval Sourice Traynard description",
+    "Meije Orientale north face 50 degrees first ascent 1971 route",
+    "Meije Orientale parete nord via Biju-Duval ghiaccio"
    ],
-   "offen": "Nur Name und Grad belegt. Lage an der Meije Orientale angenommen.",
+   "offen": "Juli 1971. Die Quellen nennen 180 m ab der Randkluft und 250 m Schwierigkeiten.",
    "endet_unter_gipfel": true
   },
   {
@@ -937,7 +1502,7 @@
      "name": "Einstieg Nordwand der Grate (Face N des Arêtes)",
      "lat": 45.0112,
      "lon": 6.31928,
-     "z": 3150,
+     "z": 3400,
      "genau": "geschätzt"
     },
     {
@@ -951,14 +1516,14 @@
      "name": "Ausstieg Nordwand der Grate (Face N des Arêtes)",
      "lat": 45.0077,
      "lon": 6.31578,
-     "z": 3900,
+     "z": 3951,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
      "name": "Firnflanke unter den Zähnen",
-     "von_z": 3150,
+     "von_z": 3400,
      "bis_z": 3525,
      "baustein": "Eiswand",
      "fels": 0,
@@ -975,7 +1540,7 @@
     {
      "name": "Felsriegel zum Grat",
      "von_z": 3525,
-     "bis_z": 3900,
+     "bis_z": 3951,
      "baustein": "Verschneidung",
      "fels": 4,
      "eis": 3,
@@ -992,14 +1557,15 @@
    "stufe": "C",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face nord des arêtes 1971 Biju-Duval Sourice couloir glace description",
+    "Meije ridge north face ice 70 degrees Biju-Duval Sourice 1971",
+    "Meije Nordwand Grand Pic Gratrouten 1971 Eisrinne Meije Nordgrat"
    ],
-   "offen": "Nur Name und Grad belegt. Juli 1971.",
+   "offen": "Juli 1971. 550 m ab der Randkluft, Ausstieg am dritten Zahn des Grats (3951 m), Eis bis 70 Grad. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -1079,14 +1645,15 @@
    "stufe": "C",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije éperon NNE Grand Pic 1971 face nord description",
+    "Meije north face NNE spur Grand Pic 1971 new route",
+    "Meije sperone nord-nord-est Grand Pic 1971 via parete nord"
    ],
-   "offen": "Nur Name und Grad belegt. September 1971."
+   "offen": "Nur Name und Grad belegt. September 1971. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_SALSA_POUR_TROIS_ETOILES",
@@ -1110,7 +1677,7 @@
      "name": "Einstieg Nordwand, Salsa pour Trois Étoiles",
      "lat": 45.0112,
      "lon": 6.31078,
-     "z": 3150,
+     "z": 3384,
      "genau": "geschätzt"
     },
     {
@@ -1131,7 +1698,7 @@
    "abschnitte": [
     {
      "name": "Eis und Mixed unten",
-     "von_z": 3150,
+     "von_z": 3384,
      "bis_z": 3567,
      "baustein": "Steiles und dünnes Eis",
      "fels": 4,
@@ -1166,14 +1733,16 @@
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
-    "https://www.benjaminvedrines.com/copie-de-portrait"
+    "https://www.benjaminvedrines.com/copie-de-portrait",
+    "https://www.camptocamp.org/waypoints/104163/fr/refuge-du-promontoire"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije \"Salsa pour trois étoiles\" face nord ouverture longueurs",
+    "Meije north face Salsa pour trois étoiles 1985 WI4 M6 topo",
+    "Meije Salsa pour trois étoiles goulotte mixte rampe récit ascension"
    ],
-   "offen": "September 1985. 600 bis 700 m."
+   "offen": "September 1985. 600 bis 700 m. Keine Quelle nennt den Verlauf.",
+   "laenge_m": 600
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_ETE_BLIZZARD",
@@ -1187,24 +1756,31 @@
    "frei_bis_1962": null,
    "grad_original": "TD+, M6+",
    "grad_uiaa": 6,
-   "wert_fels": 6,
-   "wert_eis": 5,
+   "wert_fels": 8,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "wand",
    "vor_1963": false,
    "wegpunkte": [
     {
-     "name": "Einstieg Nordwand, Été Blizzard",
-     "lat": 45.0112,
-     "lon": 6.30978,
-     "z": 3150,
+     "name": "Randkluft am Fuss der Nordwand",
+     "lat": 45.0105,
+     "lon": 6.3098,
+     "z": 3300,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Nordwand, Été Blizzard",
+     "name": "Abzweig vom Z",
      "lat": 45.0095,
      "lon": 6.30978,
-     "z": 3567,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Nordsporns",
+     "lat": 45.0085,
+     "lon": 6.3105,
+     "z": 3750,
      "genau": "geschätzt"
     },
     {
@@ -1217,49 +1793,67 @@
    ],
    "abschnitte": [
     {
-     "name": "Mixedrinnen",
-     "von_z": 3150,
-     "bis_z": 3567,
+     "name": "Erste Längen gemeinsam mit dem Z, linker Teil der Nordwand",
+     "von_z": 3300,
+     "bis_z": 3500,
      "baustein": "Rinne",
      "fels": 4,
-     "eis": 5,
-     "steil_grad": 70,
+     "eis": 4,
+     "steil_grad": 55,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.petzl.com/INT/en/Sport/News/2014-9-3/Mathieu-Maynadier-and-Max-Bonniot-link-up-Meije--Bonne-Pierre--and-Ailefroide-"
     },
     {
-     "name": "Mixedwand",
-     "von_z": 3567,
-     "bis_z": 3984,
+     "name": "Sieben anhaltende Längen Mixed (bis M6+), Schlüssel eine ausgesetzte Rampe ohne Eis",
+     "von_z": 3500,
+     "bis_z": 3750,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 6,
-     "eis": 5,
-     "steil_grad": 80,
+     "fels": 8,
+     "eis": 4,
+     "steil_grad": 70,
      "griffe": 2,
-     "haken": 2,
-     "fest": "normal",
+     "haken": 1,
+     "fest": "brüchig",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.petzl.com/INT/en/Sport/News/2014-9-3/Mathieu-Maynadier-and-Max-Bonniot-link-up-Meije--Bonne-Pierre--and-Ailefroide-"
+    },
+    {
+     "name": "Nordsporn zum Gipfelgrat",
+     "von_z": 3750,
+     "bis_z": 3984,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.planetmountain.com/en/news/alpinism/piolet-dor-2015-and-the-big-list-of-58-climbs.html"
     }
    ],
-   "stufe": "C",
+   "stufe": "B",
    "quellen": [
+    "https://www.planetmountain.com/en/news/alpinism/piolet-dor-2015-and-the-big-list-of-58-climbs.html",
+    "https://www.petzl.com/INT/en/Sport/News/2014-9-3/Mathieu-Maynadier-and-Max-Bonniot-link-up-Meije--Bonne-Pierre--and-Ailefroide-",
     "https://www.montblanclines.com/products/la-meije-face-nord",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije \"Été Blizzard\" face nord 2014 ouverture récit longueurs",
+    "Meije north face Été Blizzard new mixed route August 2014",
+    "Meije Parete nord Été Blizzard Bonniot Maynadier sperone nord misto"
    ],
-   "offen": "Nur Name und Grad belegt. August 2014."
+   "offen": "August 2014. Die Quellen nennen den Ausstieg auf den Grat, nicht den Gipfel selbst. Höhen der Zwischenstücke geschätzt."
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_VOIE_AUDOUBERT",
@@ -1338,14 +1932,15 @@
    "stufe": "C",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face nord voie Audoubert 1979 description",
+    "Meije north face Audoubert route TD 1979",
+    "Meije Audoubert voie face nord récit 1979 ouverture Jean-Marie Audoubert"
    ],
-   "offen": "Nur Name und Grad belegt. Verläuft neben der direkten Nordwand."
+   "offen": "Nur Name und Grad belegt. Verläuft neben der direkten Nordwand. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_DIRECTISSIME_DES_POTES",
@@ -1510,14 +2105,15 @@
    "stufe": "C",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije voie Pinuche face nord-ouest 1994 description",
+    "Meije nord-ouest voie Pinuche escalade mixte",
+    "Meije Pinuche voie nouvelle 1994 Grand Pic récit"
    ],
-   "offen": "Nur Name und Grad belegt."
+   "offen": "Nur Name und Grad belegt. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "ROUTE_LA_MEIJE_NORTH_FACE_PILIER_NW_DU_GRAND_DOIGT",
@@ -1596,14 +2192,15 @@
    "stufe": "C",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije Grand Doigt pilier nord-ouest 1970 voie description",
+    "Grand Doigt Meije northwest pillar 1970 first ascent rock",
+    "Meije Grand Doigt Nordwestpfeiler 1970 Erstbegehung Kletterroute"
    ],
-   "offen": "Nur Name und Grad belegt. August 1970. Endet auf dem Grand Doigt.",
+   "offen": "Nur Name und Grad belegt. August 1970. Endet auf dem Grand Doigt. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
@@ -1686,11 +2283,11 @@
     "https://en.wikipedia.org/wiki/Meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face sud voie Dibona Mayer 1912 topo description",
+    "Meije south face Dibona Mayer Rizzi 1912 route Brèche",
+    "Meije Südwand Dibona Mayer 1912 Route Kamine Beschreibung Erstbegehung"
    ],
-   "offen": "28. Juli 1912."
+   "offen": "28. Juli 1912. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "ROUTE_LA_MEIJE_SOUTH_FACE_DIRECT_ALLAIN_LEININGER",
@@ -1704,24 +2301,38 @@
    "frei_bis_1962": true,
    "grad_original": "TD, 5c",
    "grad_uiaa": 6,
-   "wert_fels": 6,
-   "wert_eis": 0,
+   "wert_fels": 7,
+   "wert_eis": 3,
    "mixed": false,
    "linie_art": "wand",
    "vor_1963": true,
    "wegpunkte": [
     {
-     "name": "Einstieg Direkte Südwand, Allain und Leininger",
-     "lat": 45.0035,
-     "lon": 6.311780000000001,
-     "z": 3150,
+     "name": "Refuge du Promontoire",
+     "lat": 45.0015,
+     "lon": 6.3065,
+     "z": 3092,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Direkte Südwand, Allain und Leininger",
+     "name": "Einstieg am Sockel",
+     "lat": 45.0035,
+     "lon": 6.3118,
+     "z": 3100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cheminée verte",
      "lat": 45.0052,
-     "lon": 6.311780000000001,
-     "z": 3567,
+     "lon": 6.3118,
+     "z": 3480,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwakbänder am Glacier Carré",
+     "lat": 45.0062,
+     "lon": 6.3118,
+     "z": 3650,
      "genau": "geschätzt"
     },
     {
@@ -1734,50 +2345,149 @@
    ],
    "abschnitte": [
     {
-     "name": "Unterer Wandteil",
-     "von_z": 3150,
-     "bis_z": 3567,
-     "baustein": "Verschneidung",
-     "fels": 5,
+     "name": "Vom Refuge über Band, Fixseil und Abseilstelle auf den Étançons Gletscher",
+     "von_z": 3092,
+     "bis_z": 3100,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
      "eis": 0,
-     "steil_grad": 70,
+     "steil_grad": 20,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/meije-voie-pierre-allain/"
+     "quelle": "https://www.gulliver.it/?p=342956"
     },
     {
-     "name": "Obere Südwand",
-     "von_z": 3567,
-     "bis_z": 3984,
+     "name": "Sockel links vom Wasserfall, drei Längen bis 5b zum Fauteuil",
+     "von_z": 3100,
+     "bis_z": 3200,
      "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/meije-la-grand-pic-diretta-allain/2021/08/17/261506/"
+    },
+    {
+     "name": "Langer leichter, brüchiger Teil zum Kamm",
+     "von_z": 3200,
+     "bis_z": 3320,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=342956"
+    },
+    {
+     "name": "Risse auf dem Sporn (5 bis 5+)",
+     "von_z": 3320,
+     "bis_z": 3480,
+     "baustein": "Riss",
      "fels": 6,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 2,
-     "haken": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/meije-voie-pierre-allain/"
+     "quelle": "https://www.gulliver.it/?p=342956"
+    },
+    {
+     "name": "Cheminée verte, oft vereist (6 oder A0)",
+     "von_z": 3480,
+     "bis_z": 3530,
+     "baustein": "Kamin",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=342956"
+    },
+    {
+     "name": "Zwei sehr anspruchsvolle Längen zu den Biwakbändern am Glacier Carré",
+     "von_z": 3530,
+     "bis_z": 3650,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=342956"
+    },
+    {
+     "name": "Fünf Längen bis zum Rateau de chèvre",
+     "von_z": 3650,
+     "bis_z": 3750,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=342956"
+    },
+    {
+     "name": "12 bis 14 Längen (III bis IV) zum Gipfel",
+     "von_z": 3750,
+     "bis_z": 3984,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=342956"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=342956",
+    "https://www.gulliver.it/itinerari/meije-la-grand-pic-diretta-allain/2021/08/17/261506/",
+    "https://www.altituderando.com/La-Meije-Grand-Pic-3983m-et",
     "https://verticalpirate-escalade.com/topos-escalade/france/ecrins/meije-voie-pierre-allain/",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
     "https://montblanclines.com/product-page/la-meije-face-sud"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face sud directe Allain Leininger topo longueurs description",
+    "Meije Directe Allain south face climbing report pitches",
+    "Meije Südwand Allain Direkte Seillängen Tourenbericht Glacier Carré"
    ],
-   "offen": "21. August 1935. 800 m."
+   "offen": "21. August 1935. 800 m. Höhen der Zwischenstücke geschätzt."
   },
   {
    "id": "ROUTE_LA_MEIJE_SOUTH_FACE_CENTRAL_PIC",
@@ -1798,72 +2508,210 @@
    "vor_1963": true,
    "wegpunkte": [
     {
-     "name": "Einstieg Südwand des Doigt de Dieu (Pic Central)",
-     "lat": 45.0035,
-     "lon": 6.31728,
-     "z": 3150,
+     "name": "Einstieg Südwand des Doigt de Dieu",
+     "lat": 45.0042,
+     "lon": 6.3173,
+     "z": 3270,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Südwand des Doigt de Dieu (Pic Central)",
+     "name": "Schneeband",
      "lat": 45.0052,
      "lon": 6.31728,
-     "z": 3562,
+     "z": 3550,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg Südwand des Doigt de Dieu (Pic Central)",
-     "lat": 45.0064,
-     "lon": 6.314780000000001,
+     "name": "Fuss des Pfeilers zur Scharte",
+     "lat": 45.006,
+     "lon": 6.3162,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Doigt de Dieu",
+     "lat": 45.0076,
+     "lon": 6.317,
      "z": 3974,
      "genau": "geschätzt"
     }
    ],
    "abschnitte": [
     {
-     "name": "Untere Wand",
-     "von_z": 3150,
-     "bis_z": 3562,
-     "baustein": "Platte",
-     "fels": 6,
+     "name": "Platten und langer Quergang nach links in flacheres Gelände (IV bis V)",
+     "von_z": 3270,
+     "bis_z": 3360,
+     "baustein": "Quergang",
+     "fels": 5,
      "eis": 0,
-     "steil_grad": 75,
+     "steil_grad": 60,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale"
     },
     {
-     "name": "Obere Wand",
-     "von_z": 3562,
-     "bis_z": 3974,
+     "name": "Grosser Riss mit fliessendem Wasser, 120 m (Stellen V+)",
+     "von_z": 3360,
+     "bis_z": 3480,
      "baustein": "Riss",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale",
+     "laenge_m": 120
+    },
+    {
+     "name": "Kamin bis zum Schneeband",
+     "von_z": 3480,
+     "bis_z": 3550,
+     "baustein": "Kamin",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale"
+    },
+    {
+     "name": "Sporn hinauf und Quergang nach links",
+     "von_z": 3550,
+     "bis_z": 3620,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale"
+    },
+    {
+     "name": "Vom grossen Band nach rechts über eine brüchige rote Platte zur Flanke eines Pfeilers",
+     "von_z": 3620,
+     "bis_z": 3690,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/la_meije-4006/south_face_integrale_doigt_de_dieu-589393"
+    },
+    {
+     "name": "Pfeiler, luftige Ecke und Querungen auf losem Band",
+     "von_z": 3690,
+     "bis_z": 3780,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "sehr brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/la_meije-4006/south_face_integrale_doigt_de_dieu-589393"
+    },
+    {
+     "name": "Kleiner Pfeiler, abklettern und langer leicht steigender Quergang",
+     "von_z": 3780,
+     "bis_z": 3840,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/la_meije-4006/south_face_integrale_doigt_de_dieu-589393"
+    },
+    {
+     "name": "Rechte Seite des Pfeilers unter der Scharte, luftig",
+     "von_z": 3840,
+     "bis_z": 3920,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ukclimbing.com/logbook/crags/la_meije-4006/south_face_integrale_doigt_de_dieu-589393"
+    },
+    {
+     "name": "Ausstieg Chaud: zwei Längen Quergang nach links (6a), brüchig",
+     "von_z": 3920,
+     "bis_z": 3950,
+     "baustein": "Quergang",
      "fels": 7,
      "eis": 0,
      "steil_grad": 80,
      "griffe": 2,
-     "haken": 2,
+     "haken": 1,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale"
+    },
+    {
+     "name": "Kamin zum Grat, Schlussriss von 3 m (6a)",
+     "von_z": 3950,
+     "bis_z": 3974,
+     "baustein": "Riss",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://montblanclines.com/product-page/la-meije-face-sud"
+     "quelle": "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale"
     }
    ],
-   "stufe": "B",
+   "stufe": "A",
    "quellen": [
+    "https://mono.gulliver.it/itinerari/meije-la-doigt-de-dieu-face-s-integrale",
+    "https://www.ukclimbing.com/logbook/crags/la_meije-4006/south_face_integrale_doigt_de_dieu-589393",
     "https://montblanclines.com/product-page/la-meije-face-sud",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije Doigt de Dieu face sud Chapoutot Mercadié Gallat Santimone voie description",
+    "Meije Doigt de Dieu south face integrale climbing report ledge pillar 6a",
+    "Meije Doigt de Dieu parete sud integrale relazione Gallat Santimone camino"
    ],
-   "offen": "Endet auf dem Pic Central, 10 m unter dem Grand Pic."
+   "offen": "1951 unterer Teil (Gallat und Santimone), ganz erst am 22. August 1968. Etwa 700 m. Höhen der Zwischenstücke geschätzt."
   },
   {
    "id": "ROUTE_LA_MEIJE_SOUTH_FACE_SAUVE_QUI_PLEUT",
@@ -2552,14 +3400,13 @@
    "stufe": "B",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face nord couloir en Z voie topo rampes description 1933"
    ],
-   "offen": "August 1933."
+   "offen": "August 1933. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_LA_MEIJE_NORDWAND_HISTORISCH",
@@ -2583,7 +3430,7 @@
      "name": "Einstieg Nordwand, Voie Historique",
      "lat": 45.0112,
      "lon": 6.31048,
-     "z": 3150,
+     "z": 3230,
      "genau": "geschätzt"
     },
     {
@@ -2604,7 +3451,7 @@
    "abschnitte": [
     {
      "name": "Eisrinnen unten",
-     "von_z": 3150,
+     "von_z": 3230,
      "bis_z": 3567,
      "baustein": "Rinne",
      "fels": 3,
@@ -2638,14 +3485,14 @@
    "stufe": "C",
    "quellen": [
     "https://www.montblanclines.com/products/la-meije-face-nord",
-    "https://www.camptocamp.org/waypoints/133422/fr/la-meije"
+    "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
+    "https://www.summitpost.org/la-meije/150368",
+    "https://www.camptocamp.org/waypoints/104163/fr/refuge-du-promontoire"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face nord Robino Tobey 1947 voie historique description"
    ],
-   "offen": "Nur Name und Grad belegt. August 1947."
+   "offen": "August 1947. 750 bis 800 m. Keine Quelle nennt den Verlauf."
   },
   {
    "id": "MM_NEU_LA_MEIJE_NORDWAND_DIRETTE",
@@ -2660,23 +3507,30 @@
    "grad_original": "TD+, 6a, WI4, M6",
    "grad_uiaa": 7,
    "wert_fels": 7,
-   "wert_eis": 6,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "wand",
    "vor_1963": true,
    "wegpunkte": [
     {
-     "name": "Einstieg Direkte Nordwand",
-     "lat": 45.0112,
-     "lon": 6.31148,
-     "z": 3150,
+     "name": "Randkluft unter der direkten Nordwand",
+     "lat": 45.0108,
+     "lon": 6.3115,
+     "z": 3300,
      "genau": "geschätzt"
     },
     {
-     "name": "Wandmitte Direkte Nordwand",
-     "lat": 45.0095,
+     "name": "Beginn des Z",
+     "lat": 45.0098,
+     "lon": 6.3108,
+     "z": 3450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak de la Vigie",
+     "lat": 45.0093,
      "lon": 6.31148,
-     "z": 3567,
+     "z": 3600,
      "genau": "geschätzt"
     },
     {
@@ -2689,50 +3543,169 @@
    ],
    "abschnitte": [
     {
-     "name": "Direkter Eisteil",
-     "von_z": 3150,
-     "bis_z": 3567,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 5,
-     "eis": 6,
-     "steil_grad": 80,
-     "griffe": 2,
-     "haken": 2,
+     "name": "Eishang über der Randkluft (40 m)",
+     "von_z": 3300,
+     "bis_z": 3330,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe"
     },
     {
-     "name": "Direkte Gipfelfelsen",
-     "von_z": 3567,
-     "bis_z": 3984,
+     "name": "Leichtes Mixed, dann Schnee (120 m)",
+     "von_z": 3330,
+     "bis_z": 3420,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe",
+     "laenge_m": 120
+    },
+    {
+     "name": "Verschneidung mit Mixed (M4, 40 m)",
+     "von_z": 3420,
+     "bis_z": 3450,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe",
+     "laenge_m": 40
+    },
+    {
+     "name": "Vom Beginn des Z absteigend hinüber zur direkten Linie",
+     "von_z": 3450,
+     "bis_z": 3470,
+     "baustein": "Quergang",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe"
+    },
+    {
+     "name": "Mittelteil bis zum Biwak de la Vigie",
+     "von_z": 3470,
+     "bis_z": 3600,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 7,
+     "eis": 4,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe"
+    },
+    {
+     "name": "Obere Wand bis zur 17. Länge",
+     "von_z": 3600,
+     "bis_z": 3850,
      "baustein": "Steile Wand",
      "fels": 7,
      "eis": 3,
-     "steil_grad": 80,
+     "steil_grad": 75,
      "griffe": 2,
-     "haken": 2,
+     "haken": 1,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.montblanclines.com/products/la-meije-face-nord"
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe"
+    },
+    {
+     "name": "Leichtes Mixed nach links und Rampe unter einer steilen Wand (40 m)",
+     "von_z": 3850,
+     "bis_z": 3880,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe",
+     "laenge_m": 40
+    },
+    {
+     "name": "20 m M6: 3 m nach rechts in eine Rinne oder Verschneidung",
+     "von_z": 3880,
+     "bis_z": 3900,
+     "baustein": "Verschneidung",
+     "fels": 7,
+     "eis": 3,
+     "steil_grad": 85,
+     "griffe": 2,
+     "haken": 1,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe",
+     "laenge_m": 20
+    },
+    {
+     "name": "Ausstieg zum Grand Pic",
+     "von_z": 3900,
+     "bis_z": 3984,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe"
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.camptocamp.org/outings/1972498/fr/la-meije-grand-pic-face-n-directe",
+    "https://www.summitpost.org/la-meije/150368",
+    "https://www.mon-sejour-en-montagne.com/experience/la-meije-elle-partage-sa-beaute-et-permet-de-deceler-celle-qui-est-en-nous/",
     "https://www.montblanclines.com/products/la-meije-face-nord",
     "https://www.camptocamp.org/waypoints/133422/fr/la-meije",
     "https://www.benjaminvedrines.com/copie-de-portrait"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije directe face nord Ginel Renaud 1962 Grand Pic description goulotte",
+    "Meije Grand Pic Face N Directe longueurs rimaye bivouac de la Vigie dièdre Renaud Ginel"
    ],
-   "offen": "September 1962."
+   "offen": "September 1962. Laut camptocamp 680 m. Nur einzelne Längen sind bekannt. Höhen der Zwischenstücke geschätzt.",
+   "laenge_m": 680
   },
   {
    "id": "MM_NEU_LA_MEIJE_COULOIR_DES_CORRIDORS",
@@ -2901,11 +3874,9 @@
     "https://www.refugedupromontoire.com/en-direct/archives-en-direct-juin-juillet-2016/"
    ],
    "gesucht": [
-    "La Meije face nord voies Salsa pour trois étoiles Été Blizzard Directissime des potes Pinuche cotation hauteur première",
-    "Meije face sud voies Sauve qui pleut Nous partirons dans l'ivresse Voie des Marseillais Reine de la nuit L'Horreur du bide Mitchka cotation",
-    "Meije traversée des arêtes voie normale Promontoire cotation; couloir Gravelotte; arête de la Brèche; Dibona Mayer face sud 1912; Allain Leininger 1935"
+    "Meije face sud bastion central voie 1969 description"
    ],
-   "offen": "Nur Name und Grad belegt. Juli 1969.",
+   "offen": "Nur Name und Grad belegt. Juli 1969. Keine Quelle nennt den Verlauf.",
    "endet_unter_gipfel": true
   },
   {
