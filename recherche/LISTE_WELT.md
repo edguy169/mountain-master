@@ -963,7 +963,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 - [ ] Mount Emin (4798 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_EMIN.json`
 - [ ] Mount Gessi (4715 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_GESSI.json`
 - [ ] Mount Luigi di Savoia (4627 m), 2, `recherche/massiv_191/OBJ_AFRICA_EAST_AFRICA_MOUNT_LUIGI_DI_SAVOIA.json`
-- [ ] Alexandra Peak (5091 m), 1, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_ALEXANDRA_PEAK.json`
+- [x] Alexandra Peak (5091 m), 1, `recherche/massiv_191/OBJ_EAST_AFRICA_RWENZORI_ALEXANDRA_PEAK.json`
 
 ### Stück 289.1 Meru Massif (1 Ziele, 2 Einträge)
 

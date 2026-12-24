@@ -1,0 +1,696 @@
+{
+ "ziel": "OBJ_EAST_AFRICA_RWENZORI_ALEXANDRA_PEAK",
+ "name": "Alexandra Peak",
+ "hoehe": 5091,
+ "lat": 0.38471,
+ "lon": 29.86998,
+ "gestein": [
+  {
+   "was": "Gipfelstock",
+   "gestein": "Gneis, Amphibolit und metamorpher Schiefer",
+   "fest": "mittel",
+   "quelle": "https://cambridge.org/core/journals/journal-of-glaciology/article/british-ruwenzori-expedition-1952-glaciological-observationspreliminary-report/EDD2625B1A1CC1D46E6733D7A097052D"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Alexandra Peak",
+   "lat": 0.38471,
+   "lon": 29.86998,
+   "z": 5091,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+  },
+  {
+   "art": "huette",
+   "name": "Elena-Hütte",
+   "lat": 0.3748,
+   "lon": 29.8825,
+   "z": 4541,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.rwenzoritrekkingexpeditions.com/mount-emin-mount-gessi-mount-speke-mount-stanley-mount-baker-mount-luigi/"
+  },
+  {
+   "art": "ort",
+   "name": "Cooking-Pot-Unterstand",
+   "lat": 0.3846,
+   "lon": 29.888,
+   "z": 3840,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE",
+   "name": "Südostgrat (Weg der Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier",
+    "Joseph Brocherel"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.5, Grade II",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Elena-Hütte",
+     "lat": 0.3748,
+     "lon": 29.8825,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ecksystem am Gratfuß",
+     "lat": 0.3831,
+     "lon": 29.8718,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Gipfelaufbau",
+     "lat": 0.384,
+     "lon": 29.8707,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alexandra Peak",
+     "lat": 0.38471,
+     "lon": 29.86998,
+     "z": 5091,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Eis zum Plateau",
+     "von_z": 4541,
+     "bis_z": 4876,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Plateau zum Gratfuß",
+     "von_z": 4876,
+     "bis_z": 4930,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Platten und kurze Verschneidungen am runden Grat",
+     "von_z": 4930,
+     "bis_z": 5030,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": "gut",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Gipfelaufschwung durch Kamin und Rinne",
+     "von_z": 5030,
+     "bis_z": 5091,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/alexandra-peak-south-east-ridge/212965",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "summitpost Seite zum Südostgrat der Alexandra aus der Suche nach Margherita Routen",
+    "Seite geöffnet https://summitpost.org/alexandra-peak-south-east-ridge/212965 (Südostgrat)",
+    "Seite geöffnet https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm (18. Juni 1906)"
+   ],
+   "offen": "1906 war der Grat ein Schneeaufstieg, heute ist er nach dem Eisschwund eine Felskletterei. Der erste Gipfel an diesem Tag, etwa 7 Uhr 30.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_ALEXANDRA_PEAK_OSTGLETSCHER_1943",
+   "name": "Ostgletscher vom Bujuku-Tal (Polen 1943)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1943,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Jevry de Golcz",
+    "Michal Makowski",
+    "Jevry Skolomowski"
+   ],
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Eisbruch mit rund 8 m senkrechtem Eis",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cooking-Pot-Unterstand",
+     "lat": 0.3846,
+     "lon": 29.888,
+     "z": 3840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter der Schneemulde",
+     "lat": 0.384,
+     "lon": 29.8838,
+     "z": 4115,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Irene-Seen",
+     "lat": 0.3832,
+     "lon": 29.8808,
+     "z": 4389,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbruch des Ostgletschers",
+     "lat": 0.3822,
+     "lon": 29.8772,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.3815,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alexandra Peak",
+     "lat": 0.38471,
+     "lon": 29.86998,
+     "z": 5091,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Felsen am Daumen und vereiste Platten",
+     "von_z": 3840,
+     "bis_z": 4389,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": "klein",
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Unterer Ostgletscher",
+     "von_z": 4389,
+     "bis_z": 4650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Langes Serakfeld mit senkrechter Eisstufe",
+     "von_z": 4650,
+     "bis_z": 4876,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf"
+    },
+    {
+     "name": "Plateau und Gipfelaufschwung",
+     "von_z": 4876,
+     "bis_z": 5091,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "Ruwenzori Margherita Alexandra new route rock face first ascent American Alpine Journal Stanley east face",
+    "Seite geöffnet https://www.alpinejournal.org.uk/Contents/Contents_1944_files/AJ54%201944%20275-282%20Bere%20Ruwenzori.pdf (Ostseite 12. Juni 1943)",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf (Juni 1943)"
+   ],
+   "offen": "Die Gruppe wollte zur Margherita und erreichte am 12. Juni 1943 gegen 16 Uhr die Alexandra. Lage der Wegpunkte und Schwierigkeiten geschätzt, Lagerhöhen aus dem Bericht.",
+   "vor_1963": true
+  },
+  {
+   "id": "MM_NEU_ALEXANDRA_PEAK_WESTWAND",
+   "name": "Westwand (Ghiglione)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [
+    "Piero Ghiglione"
+   ],
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "unbekannt",
+   "grad_uiaa": "IV",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Westwand",
+     "lat": 0.3847,
+     "lon": 29.8668,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte",
+     "lat": 0.3847,
+     "lon": 29.8686,
+     "z": 4850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alexandra Peak",
+     "lat": 0.38471,
+     "lon": 29.86998,
+     "z": 5091,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil im Eis",
+     "von_z": 4600,
+     "bis_z": 4850,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016302"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 4850,
+     "bis_z": 5091,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196016302"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196016302"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196016302 (Meldung)",
+    "Ghiglione 1956 Ruwenzori west face first ascent Frachey Margherita Alexandra parete ovest"
+   ],
+   "offen": "Nur der Name ist belegt. Das American Alpine Journal 1960 meldet die Erstbegehung zu seinem 77. Geburtstag, Jahr und Verlauf fehlen. Das Alpine Journal 1956 nennt für den 25. März 1956 die Westwand der Margherita, es kann dieselbe Tour sein. Linie geschätzt.",
+   "vor_1963": null
+  },
+  {
+   "id": "MM_NEU_ALEXANDRA_PEAK_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier",
+    "Joseph Brocherel"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.5, Grade II",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Elena-Hütte",
+     "lat": 0.3748,
+     "lon": 29.8825,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ecksystem am Gratfuß",
+     "lat": 0.3831,
+     "lon": 29.8718,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Gipfelaufbau",
+     "lat": 0.384,
+     "lon": 29.8707,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alexandra Peak",
+     "lat": 0.38471,
+     "lon": 29.86998,
+     "z": 5091,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Eis zum Plateau",
+     "von_z": 4541,
+     "bis_z": 4876,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Plateau zum Gratfuß",
+     "von_z": 4876,
+     "bis_z": 4930,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Platten und kurze Verschneidungen am runden Grat",
+     "von_z": 4930,
+     "bis_z": 5030,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": "gut",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Gipfelaufschwung durch Kamin und Rinne",
+     "von_z": 5030,
+     "bis_z": 5091,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/alexandra-peak-south-east-ridge/212965",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "summitpost Seite zum Südostgrat der Alexandra aus der Suche nach Margherita Routen",
+    "Seite geöffnet https://summitpost.org/alexandra-peak-south-east-ridge/212965 (Südostgrat)",
+    "Seite geöffnet https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm (18. Juni 1906)"
+   ],
+   "offen": "Gleiche Linie wie der Südostgrat.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_ALEXANDRA_PEAK_ABSTIEG",
+   "name": "Üblicher Abstieg (Südostgrat mit Abseilen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1906,
+   "jahr_genau": "belegt",
+   "erstbegeher": [
+    "Luigi Amedeo von Savoyen",
+    "Joseph Petigax",
+    "César Ollier",
+    "Joseph Brocherel"
+   ],
+   "rang_bis_1962": 1,
+   "frei_bis_1962": true,
+   "grad_original": "YDS 5.5, Grade II",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Elena-Hütte",
+     "lat": 0.3748,
+     "lon": 29.8825,
+     "z": 4541,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Stanley-Plateau",
+     "lat": 0.381,
+     "lon": 29.874,
+     "z": 4876,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ecksystem am Gratfuß",
+     "lat": 0.3831,
+     "lon": 29.8718,
+     "z": 4930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Scharte vor dem Gipfelaufbau",
+     "lat": 0.384,
+     "lon": 29.8707,
+     "z": 5030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Alexandra Peak",
+     "lat": 0.38471,
+     "lon": 29.86998,
+     "z": 5091,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Platten und Eis zum Plateau",
+     "von_z": 4541,
+     "bis_z": 4876,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Plateau zum Gratfuß",
+     "von_z": 4876,
+     "bis_z": 4930,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 10,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Platten und kurze Verschneidungen am runden Grat",
+     "von_z": 4930,
+     "bis_z": 5030,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 42,
+     "griffe": "gut",
+     "haken": 2,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    },
+    {
+     "name": "Gipfelaufschwung durch Kamin und Rinne",
+     "von_z": 5030,
+     "bis_z": 5091,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": "klein",
+     "haken": 2,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/alexandra-peak-south-east-ridge/212965"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://summitpost.org/alexandra-peak-south-east-ridge/212965",
+    "https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1952_files/AJ58 1952 483-495 Bere Ruwenzori.pdf"
+   ],
+   "gesucht": [
+    "summitpost Seite zum Südostgrat der Alexandra aus der Suche nach Margherita Routen",
+    "Seite geöffnet https://summitpost.org/alexandra-peak-south-east-ridge/212965 (Südostgrat)",
+    "Seite geöffnet https://www.rwenzoriabruzzi.com/English/The-1906-Scientific-Climbing-2.htm (18. Juni 1906)"
+   ],
+   "offen": "Gleiche Linie abwärts, mit einigen kurzen Abseilstellen.",
+   "vor_1963": true,
+   "gleich_wie": "ROUTE_ALEXANDRA_PEAK_ABRUZZI_FIRST_ASCENT_NORMAL_ROUTE"
+  }
+ ]
+}
