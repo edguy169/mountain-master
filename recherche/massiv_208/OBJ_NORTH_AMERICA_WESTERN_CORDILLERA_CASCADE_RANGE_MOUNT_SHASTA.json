@@ -1,0 +1,3107 @@
+{
+ "ziel": "OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_SHASTA",
+ "name": "Mount Shasta",
+ "hoehe": 4322,
+ "lat": 41.4092,
+ "lon": -122.19489,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Shasta Alpine Hut (Horse Camp)",
+   "lat": 41.3723,
+   "lon": -122.2299,
+   "z": 2404,
+   "genau": "belegt",
+   "baujahr": 1923,
+   "lager": null,
+   "quelle": "https://www.summitpost.org/shastina/151251"
+  },
+  {
+   "art": "lager",
+   "name": "Lake Helen",
+   "lat": 41.3886,
+   "lon": -122.2101,
+   "z": 3177,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://shastaavalanche.org/node/5416"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_SHASTA_AVALANCHE_GULCH",
+   "name": "Avalanche Gulch (John-Muir-Weg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1854,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "E. D. Pearce"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (SummitPost), III (Mountain Project), Schneeanstieg",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bunny Flat",
+     "lat": 41.3534,
+     "lon": -122.2342,
+     "z": 2111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Horse Camp",
+     "lat": 41.3723,
+     "lon": -122.2299,
+     "z": 2404,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lake Helen",
+     "lat": 41.3886,
+     "lon": -122.2101,
+     "z": 3177,
+     "genau": "belegt"
+    },
+    {
+     "name": "Red Banks",
+     "lat": 41.3985,
+     "lon": -122.1985,
+     "z": 3910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misery Hill",
+     "lat": 41.40546,
+     "lon": -122.19776,
+     "z": 4202,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.196,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Horse Camp",
+     "von_z": 2111,
+     "bis_z": 2404,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Unterer Kessel zum Lake Helen",
+     "von_z": 2404,
+     "bis_z": 3177,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Steiler Kessel zu den Red Banks",
+     "von_z": 3177,
+     "bis_z": 3910,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Durch die Red Banks und Misery Hill",
+     "von_z": 3910,
+     "bis_z": 4202,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4202,
+     "bis_z": 4230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mazamas.org/activity/785/",
+    "https://volcanoes.usgs.gov/observatories/cvo/Historical/first_ascent_shasta_1854.shtml",
+    "https://shastaavalanche.org/node/5416",
+    "https://www.summitpost.org/mount-shasta/150188",
+    "https://en.wikipedia.org/wiki/Mount_Shasta"
+   ],
+   "gesucht": [
+    "Mount Shasta climbing routes first ascents Casaval Ridge Sargents Ridge Hotlum-Bolam first ascent year",
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mount Shasta 1854 Pearce first ascent which route Avalanche Gulch OR Clear Creek history",
+    "Seite geöffnet https://mazamas.org/activity/785/ (Avalanche Gulch 1854)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Shasta (Avalanche Gulch)",
+    "Seite geöffnet https://shastaavalanche.org/node/5416 (Avalanche Gulch)"
+   ],
+   "offen": "Erste belegte Besteigung am 14.8.1854 durch Captain E. D. Pearce und sieben (nach anderer Stelle acht) weitere. Dass sie durch die Avalanche Gulch ging, schreibt die Bergsteigergruppe Mazamas, andere Quellen sagen nur wahrscheinlich. Steilheit der Rinne und Lage der Zwischenpunkte geschätzt. Die Jahreszahl in der Spielliste stimmt."
+  },
+  {
+   "id": "ROUTE_MOUNT_SHASTA_CLEAR_CREEK_ROUTE",
+   "name": "Clear Creek Route",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (SummitPost), Klasse 2",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Clear Creek Trailhead",
+     "lat": 41.3652,
+     "lon": -122.126,
+     "z": 1996,
+     "genau": "belegt"
+    },
+    {
+     "name": "Clear Creek Meadows",
+     "lat": 41.3882,
+     "lon": -122.1601,
+     "z": 2567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager über den Meadows",
+     "lat": 41.3919,
+     "lon": -122.1722,
+     "z": 2999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat bei 11500 Fuß",
+     "lat": 41.3988,
+     "lon": -122.1834,
+     "z": 3529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mushroom Rock",
+     "lat": 41.4041,
+     "lon": -122.18806,
+     "z": 3930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.1938,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1996,
+     "bis_z": 2567,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Steile Wiesen zum Hochlager",
+     "von_z": 2567,
+     "bis_z": 2999,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Breiter Rücken",
+     "von_z": 2999,
+     "bis_z": 3529,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Schotter zum Mushroom Rock",
+     "von_z": 3529,
+     "bis_z": 3930,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Blockfeld zum Plateau",
+     "von_z": 3930,
+     "bis_z": 4230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/clear-creek-route/157378",
+    "https://mountaineers.org/activities/routes-places/mount-shasta-clear-creek",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mount Shasta 1854 Pearce first ascent which route Avalanche Gulch OR Clear Creek history",
+    "Mount Shasta Clear Creek route description first ascent Mushroom Rock",
+    "Seite geöffnet https://www.summitpost.org/clear-creek-route/157378 (Clear Creek)",
+    "Seite geöffnet https://shastaavalanche.org/node/5416 (Clear Creek)"
+   ],
+   "offen": "Erstbegeher und Jahr stehen nirgends, die 1854 aus der Spielliste ist für diesen Weg nicht belegt (1854 gehört zur Avalanche Gulch). Lage der Zwischenpunkte nach den Höhenangaben auf der Karte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_SHASTA_CASAVAL_RIDGE",
+   "name": "Casaval Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Bob Rears",
+    "Jack Davidson"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, Klasse 4",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bunny Flat",
+     "lat": 41.3534,
+     "lon": -122.2342,
+     "z": 2111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Horse Camp",
+     "lat": 41.3723,
+     "lon": -122.2299,
+     "z": 2404,
+     "genau": "belegt"
+    },
+    {
+     "name": "Gratbeginn Casaval bei 9800 Fuß",
+     "lat": 41.385,
+     "lon": -122.2178,
+     "z": 2990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felstürme am Casaval",
+     "lat": 41.393,
+     "lon": -122.2118,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Catwalk",
+     "lat": 41.4003,
+     "lon": -122.204,
+     "z": 3900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über dem Whitney-Gletscher",
+     "lat": 41.4025,
+     "lon": -122.2,
+     "z": 4056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misery Hill",
+     "lat": 41.40546,
+     "lon": -122.19776,
+     "z": 4202,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.196,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Horse Camp",
+     "von_z": 2111,
+     "bis_z": 2404,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Steiler Sporn auf den Grat",
+     "von_z": 2404,
+     "bis_z": 2990,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Grat unter den Felstürmen",
+     "von_z": 2990,
+     "bis_z": 3420,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Steilstufen und Hourglass",
+     "von_z": 3420,
+     "bis_z": 3900,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Catwalk",
+     "von_z": 3900,
+     "bis_z": 4056,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Flanke zum Misery Hill",
+     "von_z": 4056,
+     "bis_z": 4202,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4202,
+     "bis_z": 4230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.mountainproject.com/route/106606150/casaval-ridge"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.mountainproject.com/route/106606150/casaval-ridge",
+    "https://www.summitpost.org/route/155538/casaval-ridge.html",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "Mount Shasta climbing routes first ascents Casaval Ridge Sargents Ridge Hotlum-Bolam first ascent year",
+    "Mount Shasta Casaval Ridge first ascent 19 history climbers",
+    "Mountain Project Mt. Shasta Casaval Ridge Sargents Ridge West Face Bolam Glacier FA",
+    "Seite geöffnet https://www.mountainproject.com/route/106606150/casaval-ridge (Casaval Ridge)",
+    "Seite geöffnet https://www.summitpost.org/route/155538/casaval-ridge.html (Casaval Ridge)"
+   ],
+   "offen": "Erstbegehung 1963 nach Mountain Project, die 1860 aus der Spielliste ist falsch. Zwei Steilstufen mit etwa 45 bis 55 Grad nach SummitPost. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_SHASTA_HOTLUMBOLAM_RIDGE",
+   "name": "Hotlum-Bolam Ridge",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II (SummitPost), IV (Mountain Project), AI1-2, Klasse 2-3",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Northgate Trailhead",
+     "lat": 41.4683,
+     "lon": -122.1738,
+     "z": 2116,
+     "genau": "belegt"
+    },
+    {
+     "name": "Flache Stelle über North Gate",
+     "lat": 41.4459,
+     "lon": -122.1943,
+     "z": 2626,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager zwischen den Moränen",
+     "lat": 41.4367,
+     "lon": -122.1942,
+     "z": 2894,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Marine Camp",
+     "lat": 41.4282,
+     "lon": -122.1934,
+     "z": 3243,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "The Step",
+     "lat": 41.4155,
+     "lon": -122.1952,
+     "z": 3960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sharktooth",
+     "lat": 41.412,
+     "lon": -122.196,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 2116,
+     "bis_z": 2626,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-bolam-ridge/155586"
+    },
+    {
+     "name": "Moränen",
+     "von_z": 2626,
+     "bis_z": 2894,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-bolam-ridge/155586"
+    },
+    {
+     "name": "Geröll und Firn zum Marine Camp",
+     "von_z": 2894,
+     "bis_z": 3243,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-bolam-ridge/155586"
+    },
+    {
+     "name": "Erste Firnrinne über dem Hotlum-Gletscher",
+     "von_z": 3243,
+     "bis_z": 3960,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-bolam-ridge/155586"
+    },
+    {
+     "name": "Zweites Firnfeld und Rabbit Ears",
+     "von_z": 3960,
+     "bis_z": 4180,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-bolam-ridge/155586"
+    },
+    {
+     "name": "Am Sharktooth vorbei zum Gipfelfels",
+     "von_z": 4180,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-bolam-ridge/155586"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/hotlum-bolam-ridge/155586",
+    "https://www.mountainproject.com/route/107128776/hotlum-bolam-ridge",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "Mount Shasta climbing routes first ascents Casaval Ridge Sargents Ridge Hotlum-Bolam first ascent year",
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mount Shasta Sargents Ridge Green Butte Ridge first ascent year Hotlum-Bolam first ascent",
+    "Seite geöffnet https://summitpost.org/hotlum-bolam-ridge/155586 (Hotlum-Bolam Ridge)",
+    "Seite geöffnet https://shastaavalanche.org/node/5416 (Hotlum/Bolam Ridge)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden (Mountain Project: unbekannt), die 1860 aus der Spielliste ist nicht belegt. Lage der Zwischenpunkte nach Höhenangaben und Wegspur geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Clear Creek)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (SummitPost), Klasse 2",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Clear Creek Trailhead",
+     "lat": 41.3652,
+     "lon": -122.126,
+     "z": 1996,
+     "genau": "belegt"
+    },
+    {
+     "name": "Clear Creek Meadows",
+     "lat": 41.3882,
+     "lon": -122.1601,
+     "z": 2567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochlager über den Meadows",
+     "lat": 41.3919,
+     "lon": -122.1722,
+     "z": 2999,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat bei 11500 Fuß",
+     "lat": 41.3988,
+     "lon": -122.1834,
+     "z": 3529,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mushroom Rock",
+     "lat": 41.4041,
+     "lon": -122.18806,
+     "z": 3930,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.1938,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1996,
+     "bis_z": 2567,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Steile Wiesen zum Hochlager",
+     "von_z": 2567,
+     "bis_z": 2999,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Breiter Rücken",
+     "von_z": 2999,
+     "bis_z": 3529,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Schotter zum Mushroom Rock",
+     "von_z": 3529,
+     "bis_z": 3930,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Blockfeld zum Plateau",
+     "von_z": 3930,
+     "bis_z": 4230,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/clear-creek-route/157378"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/clear-creek-route/157378",
+    "https://mountaineers.org/activities/routes-places/mount-shasta-clear-creek",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mount Shasta 1854 Pearce first ascent which route Avalanche Gulch OR Clear Creek history",
+    "Mount Shasta Clear Creek route description first ascent Mushroom Rock",
+    "Seite geöffnet https://www.summitpost.org/clear-creek-route/157378 (Clear Creek)",
+    "Seite geöffnet https://shastaavalanche.org/node/5416 (Clear Creek)"
+   ],
+   "offen": "Technisch am leichtesten ist nach SummitPost und dem Lawinendienst der Clear-Creek-Weg. Wikipedia nennt die Avalanche Gulch.",
+   "gleich_wie": "ROUTE_MOUNT_SHASTA_CLEAR_CREEK_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_ABSTIEG",
+   "name": "Üblicher Abstieg (Avalanche Gulch)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1854,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": [
+    "E. D. Pearce"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (SummitPost), III (Mountain Project), Schneeanstieg",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bunny Flat",
+     "lat": 41.3534,
+     "lon": -122.2342,
+     "z": 2111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Horse Camp",
+     "lat": 41.3723,
+     "lon": -122.2299,
+     "z": 2404,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lake Helen",
+     "lat": 41.3886,
+     "lon": -122.2101,
+     "z": 3177,
+     "genau": "belegt"
+    },
+    {
+     "name": "Red Banks",
+     "lat": 41.3985,
+     "lon": -122.1985,
+     "z": 3910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misery Hill",
+     "lat": 41.40546,
+     "lon": -122.19776,
+     "z": 4202,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.196,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Horse Camp",
+     "von_z": 2111,
+     "bis_z": 2404,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Unterer Kessel zum Lake Helen",
+     "von_z": 2404,
+     "bis_z": 3177,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Steiler Kessel zu den Red Banks",
+     "von_z": 3177,
+     "bis_z": 3910,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Durch die Red Banks und Misery Hill",
+     "von_z": 3910,
+     "bis_z": 4202,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4202,
+     "bis_z": 4230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mazamas.org/activity/785/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mazamas.org/activity/785/",
+    "https://volcanoes.usgs.gov/observatories/cvo/Historical/first_ascent_shasta_1854.shtml",
+    "https://shastaavalanche.org/node/5416",
+    "https://www.summitpost.org/mount-shasta/150188",
+    "https://en.wikipedia.org/wiki/Mount_Shasta"
+   ],
+   "gesucht": [
+    "Mount Shasta climbing routes first ascents Casaval Ridge Sargents Ridge Hotlum-Bolam first ascent year",
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mount Shasta 1854 Pearce first ascent which route Avalanche Gulch OR Clear Creek history",
+    "Seite geöffnet https://mazamas.org/activity/785/ (Avalanche Gulch 1854)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Shasta (Avalanche Gulch)",
+    "Seite geöffnet https://shastaavalanche.org/node/5416 (Avalanche Gulch)"
+   ],
+   "offen": "Die meisten steigen durch die Avalanche Gulch ab, auch nach dem Casaval Ridge (SummitPost).",
+   "gleich_wie": "ROUTE_MOUNT_SHASTA_AVALANCHE_GULCH"
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_HOTLUM_GLACIER",
+   "name": "Hotlum-Gletscher (linke Eisrinne)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1963,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": [
+    "Allen Steck",
+    "Bob Tripp"
+   ],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, AI1-2, Klasse 4-5",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Brewer Creek Trailhead",
+     "lat": 41.4351,
+     "lon": -122.133,
+     "z": 2220,
+     "genau": "belegt"
+    },
+    {
+     "name": "See bei 10100 Fuß",
+     "lat": 41.42,
+     "lon": -122.1765,
+     "z": 3078,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südliche Moräne am Hotlum",
+     "lat": 41.4165,
+     "lon": -122.1815,
+     "z": 3380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund des Hotlum",
+     "lat": 41.414,
+     "lon": -122.187,
+     "z": 3760,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der linken Eisrinne",
+     "lat": 41.4112,
+     "lon": -122.1915,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg und Moräne",
+     "von_z": 2220,
+     "bis_z": 3078,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-glacier/161508"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 3078,
+     "bis_z": 3380,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-glacier/161508"
+    },
+    {
+     "name": "Eisbrüche",
+     "von_z": 3380,
+     "bis_z": 3760,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-glacier/161508"
+    },
+    {
+     "name": "Linke Eisrinne",
+     "von_z": 3760,
+     "bis_z": 4100,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-glacier/161508"
+    },
+    {
+     "name": "Schutt zum Gipfel",
+     "von_z": 4100,
+     "bis_z": 4322,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/hotlum-glacier/161508"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/hotlum-glacier/161508",
+    "https://mountainproject.com/route/112001385/hotlum-glacier-route"
+   ],
+   "gesucht": [
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mount Shasta first ascent Whitney Glacier Hotlum Glacier Bolam Glacier Wintun Ridge history first climbed",
+    "Seite geöffnet https://summitpost.org/hotlum-glacier/161508 (Hotlum Glacier)",
+    "Seite geöffnet https://mountainproject.com/route/112001385/hotlum-glacier-route (Hotlum Glacier Route)"
+   ],
+   "offen": "Varianten: rechte Eisrinne und eine selten gekletterte Felswand bis 5.8. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_WHITNEY_GLACIER",
+   "name": "Whitney-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III, bis 40 Grad",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Northgate Trailhead",
+     "lat": 41.4683,
+     "lon": -122.1738,
+     "z": 2116,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager zwischen den Moränen",
+     "lat": 41.4367,
+     "lon": -122.1942,
+     "z": 2894,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Whitney-Gletschers",
+     "lat": 41.4245,
+     "lon": -122.2175,
+     "z": 3147,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer kleiner Eisbruch",
+     "lat": 41.419,
+     "lon": -122.211,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Eisbruch",
+     "lat": 41.416,
+     "lon": -122.206,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau nördlich Misery Hill",
+     "lat": 41.4065,
+     "lon": -122.1975,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Lager",
+     "von_z": 2116,
+     "bis_z": 2894,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-glacier/206047"
+    },
+    {
+     "name": "Querung unterm Bolam-Gletscher",
+     "von_z": 2894,
+     "bis_z": 3147,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-glacier/206047"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 3147,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-glacier/206047"
+    },
+    {
+     "name": "Eisbrüche",
+     "von_z": 3400,
+     "bis_z": 3720,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-glacier/206047"
+    },
+    {
+     "name": "Steilhang zum Plateau",
+     "von_z": 3720,
+     "bis_z": 4200,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-glacier/206047"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4200,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-glacier/206047"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/whitney-glacier/206047",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "Mount Shasta first ascent Whitney Glacier Hotlum Glacier Bolam Glacier Wintun Ridge history first climbed",
+    "Mount Shasta Whitney Glacier route SummitPost \"first ascent\" Mount Shasta glacier climbed 1930s",
+    "Mountain Project Mount Shasta Green Butte Ridge FA; Whitney Glacier FA 1938; Bolam Glacier first ascent",
+    "Seite geöffnet https://summitpost.org/whitney-glacier/206047 (Whitney Glacier)",
+    "Seite geöffnet https://www.siskiyous.edu/library/shasta/documents/AB_Ch12.pdf (Whitney Glacier)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Der früheste gefundene Hinweis ist ein Nachtabstieg von R. Peet 1923 (Zeitungsnotiz in der Shasta-Bibliothek). Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_BOLAM_GLACIER",
+   "name": "Bolam-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III (SummitPost), Firnanstieg",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Northgate Trailhead",
+     "lat": 41.4683,
+     "lon": -122.1738,
+     "z": 2116,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager zwischen den Moränen",
+     "lat": 41.4367,
+     "lon": -122.1942,
+     "z": 2894,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Bolam-Gletschers",
+     "lat": 41.427,
+     "lon": -122.206,
+     "z": 3174,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bergschrund des Bolam",
+     "lat": 41.4175,
+     "lon": -122.2,
+     "z": 3720,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Am Sharktooth",
+     "lat": 41.4122,
+     "lon": -122.1975,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Lager",
+     "von_z": 2116,
+     "bis_z": 2894,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bolam-glacier-gully/732129"
+    },
+    {
+     "name": "Moränen",
+     "von_z": 2894,
+     "bis_z": 3174,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bolam-glacier-gully/732129"
+    },
+    {
+     "name": "Gleichmäßiger Gletscher",
+     "von_z": 3174,
+     "bis_z": 3720,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bolam-glacier-gully/732129"
+    },
+    {
+     "name": "Über dem Bergschrund",
+     "von_z": 3720,
+     "bis_z": 4150,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bolam-glacier-gully/732129"
+    },
+    {
+     "name": "Rinnen zum Nordgipfel und Gipfelfels",
+     "von_z": 4150,
+     "bis_z": 4322,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/bolam-glacier-gully/732129"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/bolam-glacier-gully/732129",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "Mount Shasta Bolam Glacier route SummitPost first ascent",
+    "Mountain Project Mount Shasta Green Butte Ridge FA; Whitney Glacier FA 1938; Bolam Glacier first ascent",
+    "Seite geöffnet https://www.summitpost.org/bolam-glacier-gully/732129 (Bolam Glacier Gully)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Neigung Mitte 30 bis Mitte 40 Grad nach SummitPost, Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_WHITNEY_BOLAM_RIDGE",
+   "name": "Whitney-Bolam Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (SummitPost), Klasse 2",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 1,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Northgate Trailhead",
+     "lat": 41.4683,
+     "lon": -122.1738,
+     "z": 2116,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager zwischen den Moränen",
+     "lat": 41.4367,
+     "lon": -122.1942,
+     "z": 2894,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratbeginn Whitney-Bolam",
+     "lat": 41.424,
+     "lon": -122.2075,
+     "z": 3170,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmaler Grat unterm Plateau",
+     "lat": 41.4165,
+     "lon": -122.2025,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Ost- und Westgipfel",
+     "lat": 41.4105,
+     "lon": -122.1975,
+     "z": 4180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Lager",
+     "von_z": 2116,
+     "bis_z": 2894,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-bolam-ridge/834869"
+    },
+    {
+     "name": "Schutt zum Gratfuß",
+     "von_z": 2894,
+     "bis_z": 3170,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-bolam-ridge/834869"
+    },
+    {
+     "name": "Gratrücken",
+     "von_z": 3170,
+     "bis_z": 3650,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-bolam-ridge/834869"
+    },
+    {
+     "name": "Schmaler Grat",
+     "von_z": 3650,
+     "bis_z": 4180,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-bolam-ridge/834869"
+    },
+    {
+     "name": "Plateau und Gipfelfels",
+     "von_z": 4180,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/whitney-bolam-ridge/834869"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/whitney-bolam-ridge/834869",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "Mount Shasta Bolam Glacier route SummitPost first ascent",
+    "Mount Shasta first ascent Whitney Glacier Hotlum Glacier Bolam Glacier Wintun Ridge history first climbed",
+    "Seite geöffnet https://summitpost.org/whitney-bolam-ridge/834869 (Whitney-Bolam Ridge)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Vor allem als Abstieg benutzt. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_SARGENTS_RIDGE",
+   "name": "Sargents Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III, Klasse 3-4",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Old Ski Bowl Trailhead",
+     "lat": 41.362,
+     "lon": -122.2013,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratgabel bei 10300 Fuß",
+     "lat": 41.3815,
+     "lon": -122.1945,
+     "z": 3139,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Shastarama Point",
+     "lat": 41.38477,
+     "lon": -122.19381,
+     "z": 3394,
+     "genau": "belegt"
+    },
+    {
+     "name": "Zusammenfluss Sargents und Green Butte",
+     "lat": 41.393,
+     "lon": -122.1945,
+     "z": 3597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Passage unterm Thumb Rock",
+     "lat": 41.3983,
+     "lon": -122.1978,
+     "z": 3880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Red Banks",
+     "lat": 41.3985,
+     "lon": -122.1985,
+     "z": 3910,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misery Hill",
+     "lat": 41.40546,
+     "lon": -122.19776,
+     "z": 4202,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.196,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Hang aus der Ski Bowl",
+     "von_z": 2395,
+     "bis_z": 3139,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Grat nach Shastarama",
+     "von_z": 3139,
+     "bis_z": 3394,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Grat zum Zusammenfluss",
+     "von_z": 3394,
+     "bis_z": 3597,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Unter den Wänden zum Thumb Rock",
+     "von_z": 3597,
+     "bis_z": 3880,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Zu den Red Banks",
+     "von_z": 3880,
+     "bis_z": 3910,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Misery Hill",
+     "von_z": 3910,
+     "bis_z": 4202,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4202,
+     "bis_z": 4230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/sargents-ridge/167138"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/sargents-ridge/167138",
+    "https://www.summitpost.org/mount-shasta/150188",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "Mount Shasta climbing routes first ascents Casaval Ridge Sargents Ridge Hotlum-Bolam first ascent year",
+    "Mount Shasta Sargents Ridge Green Butte Ridge first ascent year Hotlum-Bolam first ascent",
+    "Seite geöffnet https://summitpost.org/sargents-ridge/167138 (Sargents Ridge)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Lage der Zwischenpunkte nach SummitPost-Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_GREEN_BUTTE_RIDGE",
+   "name": "Green Butte Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II bis III, Klasse 3, 35-55 Grad",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Bunny Flat",
+     "lat": 41.3534,
+     "lon": -122.2342,
+     "z": 2111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Green Butte",
+     "lat": 41.37069,
+     "lon": -122.20655,
+     "z": 2802,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager bei 10200 Fuß",
+     "lat": 41.38,
+     "lon": -122.1985,
+     "z": 3109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zusammenfluss Sargents und Green Butte",
+     "lat": 41.393,
+     "lon": -122.1945,
+     "z": 3597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Thumb Rock",
+     "lat": 41.3981,
+     "lon": -122.19741,
+     "z": 3938,
+     "genau": "belegt"
+    },
+    {
+     "name": "Misery Hill",
+     "lat": 41.40546,
+     "lon": -122.19776,
+     "z": 4202,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.196,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Broadway",
+     "von_z": 2111,
+     "bis_z": 2802,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    },
+    {
+     "name": "Breiter Rücken",
+     "von_z": 2802,
+     "bis_z": 3109,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    },
+    {
+     "name": "Steiler werdender Grat",
+     "von_z": 3109,
+     "bis_z": 3597,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    },
+    {
+     "name": "Schmaler Grat zum Thumb",
+     "von_z": 3597,
+     "bis_z": 3938,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    },
+    {
+     "name": "Über die Red Banks zum Misery Hill",
+     "von_z": 3938,
+     "bis_z": 4202,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4202,
+     "bis_z": 4230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/route/157170/green-butte-ridge.html"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/route/157170/green-butte-ridge.html",
+    "https://shastaavalanche.org/node/3986",
+    "https://shastaavalanche.org/node/5416"
+   ],
+   "gesucht": [
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mountain Project Mount Shasta Green Butte Ridge FA; Whitney Glacier FA 1938; Bolam Glacier first ascent",
+    "Mount Shasta Sargents Ridge Green Butte Ridge first ascent year Hotlum-Bolam first ascent",
+    "Seite geöffnet https://www.summitpost.org/route/157170/green-butte-ridge.html (Green Butte Ridge)",
+    "Seite geöffnet https://shastaavalanche.org/node/3986 (Green Butte Ridge)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Winterweg. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_WEST_FACE_GULLY",
+   "name": "West Face Gully",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II (SummitPost), III (Mountain Project), 30-45 Grad",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bunny Flat",
+     "lat": 41.3534,
+     "lon": -122.2342,
+     "z": 2111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Horse Camp",
+     "lat": 41.3723,
+     "lon": -122.2299,
+     "z": 2404,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hidden Valley",
+     "lat": 41.3878,
+     "lon": -122.2333,
+     "z": 2806,
+     "genau": "belegt"
+    },
+    {
+     "name": "Fuß der Steilrinne",
+     "lat": 41.394,
+     "lon": -122.2185,
+     "z": 3048,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fang Rock",
+     "lat": 41.399,
+     "lon": -122.2085,
+     "z": 3810,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel über dem Whitney-Gletscher",
+     "lat": 41.4025,
+     "lon": -122.2,
+     "z": 4056,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Misery Hill",
+     "lat": 41.40546,
+     "lon": -122.19776,
+     "z": 4202,
+     "genau": "belegt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.196,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Horse Camp",
+     "von_z": 2111,
+     "bis_z": 2404,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Weg nach Hidden Valley",
+     "von_z": 2404,
+     "bis_z": 2806,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Hang zur Steilrinne",
+     "von_z": 2806,
+     "bis_z": 3048,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Westwandrinne",
+     "von_z": 3048,
+     "bis_z": 3810,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Ausstieg zum Sattel",
+     "von_z": 3810,
+     "bis_z": 4056,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 38,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Flanke zum Misery Hill",
+     "von_z": 4056,
+     "bis_z": 4202,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Gipfelplateau",
+     "von_z": 4202,
+     "bis_z": 4230,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://mountainproject.com/route/111814629/west-face-gully"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://mountainproject.com/route/111814629/west-face-gully",
+    "https://www.summitpost.org/mount-shasta/150188"
+   ],
+   "gesucht": [
+    "SummitPost Mount Shasta routes Avalanche Gulch Clear Creek Green Butte Hotlum Glacier West Face",
+    "Mountain Project Mt. Shasta Casaval Ridge Sargents Ridge West Face Bolam Glacier FA",
+    "Seite geöffnet https://mountainproject.com/route/111814629/west-face-gully (West Face Gully)"
+   ],
+   "offen": "Erstbegeher unbekannt (Mountain Project). Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_CASCADE_GULCH",
+   "name": "Cascade Gulch über den Shastina-Sattel",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II, Schneeanstieg mit steiler Schlussstelle",
+   "grad_uiaa": "2",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Bunny Flat",
+     "lat": 41.3534,
+     "lon": -122.2342,
+     "z": 2111,
+     "genau": "belegt"
+    },
+    {
+     "name": "Horse Camp",
+     "lat": 41.3723,
+     "lon": -122.2299,
+     "z": 2404,
+     "genau": "belegt"
+    },
+    {
+     "name": "Hidden Valley",
+     "lat": 41.3878,
+     "lon": -122.2333,
+     "z": 2806,
+     "genau": "belegt"
+    },
+    {
+     "name": "Sattel zwischen Shasta und Shastina",
+     "lat": 41.4116,
+     "lon": -122.2165,
+     "z": 3624,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westrücken über dem Whitney-Bergschrund",
+     "lat": 41.407,
+     "lon": -122.206,
+     "z": 3950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Plateau nördlich Misery Hill",
+     "lat": 41.4065,
+     "lon": -122.1975,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Weg zum Horse Camp",
+     "von_z": 2111,
+     "bis_z": 2404,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cascade-gulch/159272"
+    },
+    {
+     "name": "Weg nach Hidden Valley",
+     "von_z": 2404,
+     "bis_z": 2806,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cascade-gulch/159272"
+    },
+    {
+     "name": "Kurze Steilstufe und Kar zum Sattel",
+     "von_z": 2806,
+     "bis_z": 3624,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cascade-gulch/159272"
+    },
+    {
+     "name": "Westflanke",
+     "von_z": 3624,
+     "bis_z": 3950,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cascade-gulch/159272"
+    },
+    {
+     "name": "Steilstück über dem Bergschrund",
+     "von_z": 3950,
+     "bis_z": 4200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 52,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cascade-gulch/159272"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4200,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/cascade-gulch/159272"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/cascade-gulch/159272",
+    "https://www.summitpost.org/mount-shasta/150188"
+   ],
+   "gesucht": [
+    "Mount Shasta Cascade Gulch route Shastina saddle Hidden Valley description",
+    "Mountain Project Mt. Shasta Casaval Ridge Sargents Ridge West Face Bolam Glacier FA",
+    "Seite geöffnet https://summitpost.org/cascade-gulch/159272 (Cascade Gulch)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Schlüsselstelle etwa 60 m mit 50 bis 55 Grad nach SummitPost. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_WINTUN_GLACIER",
+   "name": "Wintun-Gletscher",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "III (SummitPost)",
+   "grad_uiaa": "2",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "gletscher",
+   "wegpunkte": [
+    {
+     "name": "Cold Creek am Ende der Forststraße",
+     "lat": 41.3971,
+     "lon": -122.1507,
+     "z": 2498,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Wintun-Gletschers",
+     "lat": 41.4004,
+     "lon": -122.1625,
+     "z": 2799,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisbrüche am Wintun",
+     "lat": 41.404,
+     "lon": -122.175,
+     "z": 3350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn des Firnhangs am Wintun",
+     "lat": 41.406,
+     "lon": -122.184,
+     "z": 3597,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldanstieg",
+     "von_z": 2498,
+     "bis_z": 2799,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-glacier/858875"
+    },
+    {
+     "name": "Unterer Gletscher",
+     "von_z": 2799,
+     "bis_z": 3350,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-glacier/858875"
+    },
+    {
+     "name": "Drei Eisbrüche",
+     "von_z": 3350,
+     "bis_z": 3597,
+     "baustein": "Gletscherbruch",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-glacier/858875"
+    },
+    {
+     "name": "Firnhang zum Gipfel",
+     "von_z": 3597,
+     "bis_z": 4322,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-glacier/858875"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/wintun-glacier/858875",
+    "https://www.siskiyous.edu/library/shasta/documents/AB_Ch12.pdf",
+    "https://www.summitpost.org/mount-shasta/150188"
+   ],
+   "gesucht": [
+    "Mount Shasta Wintun Glacier Wintun Ridge route first ascent",
+    "Mount Shasta first ascent Whitney Glacier Hotlum Glacier Bolam Glacier Wintun Ridge history first climbed",
+    "Seite geöffnet https://summitpost.org/wintun-glacier/858875 (Wintun Glacier)",
+    "Seite geöffnet https://www.siskiyous.edu/library/shasta/documents/AB_Ch12.pdf (Wintun-Gletscher 1936)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Die früheste gefundene Begehung ist 1936: Gruppe um Oliver Kehrlein mit zwei Mitgliedern des Appalachian Mountain Club (Artikel von Norman Clyde). Ob es wirklich die erste war, ist nicht gesichert. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_WINTUN_RIDGE",
+   "name": "Wintun Ridge",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "I (SummitPost)",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Clear Creek Trailhead",
+     "lat": 41.3652,
+     "lon": -122.126,
+     "z": 1996,
+     "genau": "belegt"
+    },
+    {
+     "name": "Clear Creek Meadows",
+     "lat": 41.3882,
+     "lon": -122.1601,
+     "z": 2567,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe bei 10800 Fuß",
+     "lat": 41.3975,
+     "lon": -122.175,
+     "z": 3292,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felsstufe bei 12000 Fuß",
+     "lat": 41.4025,
+     "lon": -122.1825,
+     "z": 3658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau",
+     "lat": 41.4075,
+     "lon": -122.1938,
+     "z": 4230,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 1996,
+     "bis_z": 2567,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-ridge/160128"
+    },
+    {
+     "name": "Rücken zur ersten Felsstufe",
+     "von_z": 2567,
+     "bis_z": 3292,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-ridge/160128"
+    },
+    {
+     "name": "Steiler Gratrücken",
+     "von_z": 3292,
+     "bis_z": 3658,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-ridge/160128"
+    },
+    {
+     "name": "Am Rand des Wintun-Gletschers",
+     "von_z": 3658,
+     "bis_z": 4230,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-ridge/160128"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4230,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/wintun-ridge/160128"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://summitpost.org/wintun-ridge/160128",
+    "https://shastaavalanche.org/node/5416",
+    "https://www.summitpost.org/mount-shasta/150188"
+   ],
+   "gesucht": [
+    "Mount Shasta Wintun Glacier Wintun Ridge route first ascent",
+    "Mount Shasta first ascent Whitney Glacier Hotlum Glacier Bolam Glacier Wintun Ridge history first climbed",
+    "Seite geöffnet https://summitpost.org/wintun-ridge/160128 (Wintun Ridge)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Variante der Clear-Creek-Route. Lage der Zwischenpunkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_SHASTA_HOTLUM_WINTUN_RIDGE",
+   "name": "Hotlum-Wintun Ridge",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": [],
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "II (SummitPost), Firnanstieg",
+   "grad_uiaa": "1",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Brewer Creek Trailhead",
+     "lat": 41.4351,
+     "lon": -122.133,
+     "z": 2220,
+     "genau": "belegt"
+    },
+    {
+     "name": "Lager bei 9600 Fuß am Hotlum-Wintun",
+     "lat": 41.417,
+     "lon": -122.168,
+     "z": 2926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnfeld zwischen den Gletschern",
+     "lat": 41.4137,
+     "lon": -122.176,
+     "z": 3360,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Querung über dem Wintun-Gletscher",
+     "lat": 41.41,
+     "lon": -122.185,
+     "z": 3780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Breite Rinne unterm Gipfelfels",
+     "lat": 41.409,
+     "lon": -122.1915,
+     "z": 4100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Shasta",
+     "lat": 41.4092,
+     "lon": -122.19489,
+     "z": 4322,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Waldweg",
+     "von_z": 2220,
+     "bis_z": 2926,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hotlum-wintun-ridge/165904"
+    },
+    {
+     "name": "Unteres Firnfeld",
+     "von_z": 2926,
+     "bis_z": 3360,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hotlum-wintun-ridge/165904"
+    },
+    {
+     "name": "Langer Firnrücken",
+     "von_z": 3360,
+     "bis_z": 3780,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hotlum-wintun-ridge/165904"
+    },
+    {
+     "name": "Breite Gipfelrinne",
+     "von_z": 3780,
+     "bis_z": 4100,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hotlum-wintun-ridge/165904"
+    },
+    {
+     "name": "Gipfelfels",
+     "von_z": 4100,
+     "bis_z": 4322,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": null,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/hotlum-wintun-ridge/165904"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/hotlum-wintun-ridge/165904",
+    "https://shastaavalanche.org/node/5416",
+    "https://www.summitpost.org/mount-shasta/150188"
+   ],
+   "gesucht": [
+    "Mount Shasta Wintun Glacier Wintun Ridge route first ascent",
+    "Mount Shasta Sargents Ridge Green Butte Ridge first ascent year Hotlum-Bolam first ascent",
+    "Seite geöffnet https://www.summitpost.org/hotlum-wintun-ridge/165904 (Hotlum-Wintun Ridge)"
+   ],
+   "offen": "Erstbegeher und Jahr nicht gefunden. Üblicher Abstieg vom Hotlum-Gletscher. Lage der Zwischenpunkte geschätzt."
+  }
+ ]
+}

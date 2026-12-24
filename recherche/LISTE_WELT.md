@@ -1290,7 +1290,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 260.1 California Cascades (1 Ziele, 4 Einträge)
 
-- [ ] Mount Shasta (4322 m), 4, `recherche/massiv_208/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_SHASTA.json`
+- [x] Mount Shasta (4322 m), 4, `recherche/massiv_208/OBJ_NORTH_AMERICA_WESTERN_CORDILLERA_CASCADE_RANGE_MOUNT_SHASTA.json`
 
 ### Stück 273.1 Olympic Mountains (1 Ziele, 3 Einträge)
 
