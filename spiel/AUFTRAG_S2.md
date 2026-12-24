@@ -63,3 +63,20 @@ Antworten auf die sieben Fragen im Bericht. Die Regeln stehen im Konzept v445 (P
 | 7 Vorlieben | Im Prototyp nur würfeln |
 
 Prüfen: Für jede Route in Yosemite und am Eiger ein Team würfeln. Nie mehr als ein Elite, der Schwerpunkt passt, bei zu leichten und zu schweren Routen gilt die Regel oben. Fehlt einer Route die schwerste Stelle, als Liste in den Bericht. Dateien außerhalb von `spiel/kern/Kletterer/` nur lesen, ausgenommen `daten/herkunft.json` und die gemeinsamen Dateien.
+
+## Nachtrag S2.6, 24.12.2026: Große Wände und Bohrhaken
+
+S2.5 ist geprüft. Antworten auf die vier Fragen im Bericht:
+
+| Frage | Antwort |
+|---|---|
+| 1 Haken beim Würfeln | Wie vorgeschlagen. Haken in Rissen zählen, an reinen Bohrhakenstellen gilt der Felswert der Stelle |
+| 2 Ab wann zählt die Höhe | Ab 7.000 m, so lassen |
+| 3 Gemischte Routen | So lassen |
+| 4 Spieler stellt selbst auf Elite | Seine Wahl gilt für alle, so lassen |
+
+**Neu, große Wände.** Die schwerste Stelle allein reicht nicht. Bei der Salathé Wall mit Haken kommen sonst Amateure und in der Eiger-Nordwand gute Amateure. Bis S4.1 genau rechnet, gilt als Übergang: Zähl die Höhenmeter aller Abschnitte zusammen, deren Fels oder Eis mindestens 4 ist. Ab 300 m sind die Leute mindestens guter Amateur, ab 600 m mindestens sehr gut (ab 600 m spricht das Konzept von großen Wänden). Die Obergrenze aus P334 bleibt. Im Code als Übergang markieren, an derselben Stelle wie `Teamwahl.Gewachsen`.
+
+**Südkorea in `verfahren/spiel/namen.py`.** Den Abbruch im Probelauf beheben. Südkoreaner wohnen nach dem Konzept nur in Seoul und Daegu. Das ist die einzige erlaubte Änderung an den Vorlagen, die Probe muss danach gleich bleiben.
+
+Prüfen: Tabelle aus S2.5 neu, dazu einzeln die Nose, Salathé Wall, Snake Dike, Heckmair-Route, Japaner-Direttissima, Westflanke und Mittellegigrat.
