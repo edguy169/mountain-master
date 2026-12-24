@@ -23,6 +23,7 @@ Begonnen 24.12.2026, 22:19. Laufend ergänzt.
 | 193.1 | Pfälzer Felsenland | 339 | 26 | Beide Prüfungen ja. Umrisse gerechnet, Routenlinien geschätzt. Der Teufelstisch sieht wie ein runder Klotz aus, nicht wie ein Tisch. |
 | 195.1 | Stolby bei Krasnojarsk | 242 | 14 | Beide Prüfungen ja. Beide Felsen nachgebaut, keine feinen Höhen frei erreichbar. |
 | 163.1 | Tasman Peninsula | 140 | 8 | Beide Prüfungen ja. Nadel nachgebaut, 11 m dick, Turmseite der Routen geschätzt, Candlestick fehlt. |
+| 176.1 | Mount Arapiles | 1.044 | 12 | Beide Prüfungen ja. Sieben Wände nachgebaut. The Bard lag 330 m daneben, berichtigt. Watchtower, Pinnacle Face und Kachoong geschätzt. |
 
 ## Hängt
 
