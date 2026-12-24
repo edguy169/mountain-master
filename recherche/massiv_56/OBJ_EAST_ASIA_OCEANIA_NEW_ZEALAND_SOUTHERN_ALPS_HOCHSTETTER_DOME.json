@@ -1,0 +1,661 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_NEW_ZEALAND_SOUTHERN_ALPS_HOCHSTETTER_DOME",
+ "name": "Hochstetter Dome",
+ "hoehe": 2827,
+ "lat": -43.5022,
+ "lon": 170.349,
+ "gestein": [
+  {
+   "was": "Südwandpfeiler",
+   "gestein": "nicht benannt",
+   "fest": "normal",
+   "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Tasman Saddle Hut",
+   "lat": -43.512,
+   "lon": 170.3505,
+   "z": 2300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://alpineguides.co.nz/hochstetter-dome"
+  },
+  {
+   "art": "gipfel",
+   "name": "Hochstetter Dome",
+   "lat": -43.5022,
+   "lon": 170.349,
+   "z": 2827,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://en.wikipedia.org/wiki/Hochstetter_Dome"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_HOCHSTETTER_DOME_STANDARD_TRAVERSE",
+   "name": "Standard Traverse (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1883,
+   "erstbegeher": "Robert von Lendenfeld, Anna von Lendenfeld, Harry Dew",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 2",
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unterhalb der Tasman Saddle Hut",
+     "lat": -43.5115,
+     "lon": 170.35,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang zum Südostgrat",
+     "lat": -43.508,
+     "lon": 170.3518,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Südostgrat",
+     "lat": -43.5048,
+     "lon": 170.3515,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochstetter Dome",
+     "lat": -43.5022,
+     "lon": 170.349,
+     "z": 2827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnfeld mit Spalten",
+     "von_z": 2380,
+     "bis_z": 2500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Hang zum Grat",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 2650,
+     "bis_z": 2827,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome",
+    "https://en.wikipedia.org/wiki/Hochstetter_Dome",
+    "https://alpineguides.co.nz/hochstetter-dome"
+   ],
+   "offen": "27. März 1883. Die Überschreitung nutzt Südost und Nordwestgrat, eingetragen ist der Aufstieg über den Südostgrat.",
+   "vor_1963": true,
+   "gesucht": [
+    "Hochstetter Dome climbnz routes South Face North Face first ascent 1883 traverse",
+    "Hochstetter Dome traverse route Tasman Saddle Kelman Hut ascent description North Face",
+    "Hochstetter Dome South Face buttress ice gully climb traverse Whymper Glacier"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_HOCHSTETTER_DOME_SOUTH_FACE",
+   "name": "South Face (Hochstetter Buttress)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch II, 3+",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß des Hochstetter Buttress",
+     "lat": -43.506,
+     "lon": 170.3478,
+     "z": 2520,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hochstetter Buttress, Mitte",
+     "lat": -43.5047,
+     "lon": 170.3481,
+     "z": 2630,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg des Pfeilers",
+     "lat": -43.5035,
+     "lon": 170.3485,
+     "z": 2740,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochstetter Dome",
+     "lat": -43.5022,
+     "lon": 170.349,
+     "z": 2827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Kleiner Pfeiler unten",
+     "von_z": 2520,
+     "bis_z": 2630,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Pfeiler oben",
+     "von_z": 2630,
+     "bis_z": 2740,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Firn zum Gipfel",
+     "von_z": 2740,
+     "bis_z": 2827,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome",
+    "https://en.wikipedia.org/wiki/Hochstetter_Dome"
+   ],
+   "offen": "Erstbegeher unbekannt. Das Jahr 1930 der alten Liste ist in keiner gelesenen Quelle belegt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Hochstetter Dome climbnz routes South Face North Face first ascent 1883 traverse",
+    "Hochstetter Dome South Face buttress ice gully climb traverse Whymper Glacier",
+    "Guy McKinnon solo North Face Hochstetter Dome 2006 new route South Face"
+   ]
+  },
+  {
+   "id": "ROUTE_HOCHSTETTER_DOME_NORTH_FACE",
+   "name": "North Face",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 2006,
+   "erstbegeher": "Guy McKinnon",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Neuseeländisch 4",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Whymper Gletscher unter der Nordwand",
+     "lat": -43.4915,
+     "lon": 170.3525,
+     "z": 1500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zur Schulter",
+     "lat": -43.4945,
+     "lon": 170.3505,
+     "z": 2050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter in der Nordwand",
+     "lat": -43.497,
+     "lon": 170.3475,
+     "z": 2350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zentrales Firnfeld",
+     "lat": -43.4995,
+     "lon": 170.3483,
+     "z": 2600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochstetter Dome",
+     "lat": -43.5022,
+     "lon": 170.349,
+     "z": 2827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Nach rechts über Platten in eine Rinne",
+     "von_z": 1500,
+     "bis_z": 2050,
+     "baustein": "Platte",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Rinne zur Schulter",
+     "von_z": 2050,
+     "bis_z": 2350,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Nach links auf das zentrale Firnfeld",
+     "von_z": 2350,
+     "bis_z": 2600,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Rinne und Gipfelwand",
+     "von_z": 2600,
+     "bis_z": 2827,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome",
+    "https://en.wikipedia.org/wiki/Hochstetter_Dome"
+   ],
+   "offen": "2006 allein, mit einem Biwak. 1400 m. Gefahr durch Eisabbrüche.",
+   "vor_1963": false,
+   "gesucht": [
+    "Hochstetter Dome climbnz routes South Face North Face first ascent 1883 traverse",
+    "Hochstetter Dome traverse route Tasman Saddle Kelman Hut ascent description North Face",
+    "Guy McKinnon solo North Face Hochstetter Dome 2006 new route South Face"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_HOCHSTETTER_DOME_SOUTH_FACE_GULLY",
+   "name": "Eisrinne neben dem Hochstetter Buttress",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Eisrinne",
+     "lat": -43.506,
+     "lon": 170.3468,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "In der Eisrinne",
+     "lat": -43.5043,
+     "lon": 170.3476,
+     "z": 2660,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochstetter Dome",
+     "lat": -43.5022,
+     "lon": 170.349,
+     "z": 2827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisrinne",
+     "von_z": 2500,
+     "bis_z": 2660,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    },
+    {
+     "name": "Firn zum Gipfel",
+     "von_z": 2660,
+     "bis_z": 2827,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+   ],
+   "offen": "Nur als Begehung erwähnt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_HOCHSTETTER_DOME_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Südostgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1883,
+   "erstbegeher": "Robert von Lendenfeld, Anna von Lendenfeld, Harry Dew",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Unterhalb der Tasman Saddle Hut",
+     "lat": -43.5115,
+     "lon": 170.35,
+     "z": 2380,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Firnhang zum Südostgrat",
+     "lat": -43.508,
+     "lon": 170.3518,
+     "z": 2500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Südostgrat",
+     "lat": -43.5048,
+     "lon": 170.3515,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochstetter Dome",
+     "lat": -43.5022,
+     "lon": 170.349,
+     "z": 2827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Firnfeld mit Spalten",
+     "von_z": 2380,
+     "bis_z": 2500,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/hochstetter-dome"
+    },
+    {
+     "name": "Hang zum Grat",
+     "von_z": 2500,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/hochstetter-dome"
+    },
+    {
+     "name": "Südostgrat",
+     "von_z": 2650,
+     "bis_z": 2827,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/hochstetter-dome"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/hochstetter-dome"
+   ],
+   "offen": "Geführter Normalweg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Hochstetter Dome traverse route Tasman Saddle Kelman Hut ascent description North Face"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_HOCHSTETTER_DOME_STANDARD_TRAVERSE"
+  },
+  {
+   "id": "MM_NEU_HOCHSTETTER_DOME_ABSTIEG",
+   "name": "Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 0,
+   "wert_eis": 2,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Westschulter über dem Tasman Gletscher",
+     "lat": -43.505,
+     "lon": 170.343,
+     "z": 2450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Auf dem Nordwestgrat",
+     "lat": -43.5033,
+     "lon": 170.346,
+     "z": 2650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Hochstetter Dome",
+     "lat": -43.5022,
+     "lon": 170.349,
+     "z": 2827,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Nordwestgrat",
+     "von_z": 2450,
+     "bis_z": 2650,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 32,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/hochstetter-dome"
+    },
+    {
+     "name": "Oberer Nordwestgrat",
+     "von_z": 2650,
+     "bis_z": 2827,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://alpineguides.co.nz/hochstetter-dome"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://alpineguides.co.nz/hochstetter-dome",
+    "https://climbnz.org.nz/nz/si/aoraki-tai-poutini/main-divide/hochstetter-dome"
+   ],
+   "offen": "Abstieg der Überschreitung, Spalten beachten. Linie geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Hochstetter Dome South Face buttress ice gully climb traverse Whymper Glacier"
+   ]
+  }
+ ]
+}
