@@ -59,7 +59,15 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Pangboche",
+    "hoehe_m": 3985,
+    "herkunft": "abgeleitet",
+    "quelle": "https://honeyguideapps.com/lower-pangboche.d340589e29d7.everest-region",
+    "hinweis": "höchstes ganzjährig bewohntes Dorf; Tage nach P192"
+   }
   },
   {
    "massiv": 1,
@@ -84,7 +92,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Zhaxizom (Chödzom)",
+    "hoehe_m": 4100,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 1,
@@ -144,7 +158,14 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Tashigaon",
+    "hoehe_m": 2070,
+    "herkunft": "abgeleitet",
+    "quelle": "https://socialtreknepal.com/trip/lukla-to-makalu-base-camp-trek/"
+   }
   },
   {
    "massiv": 1,
@@ -199,7 +220,14 @@
      "ziel": "Lukla",
      "gehtage": 4
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Pangboche",
+    "hoehe_m": 3985,
+    "herkunft": "abgeleitet",
+    "quelle": "https://honeyguideapps.com/lower-pangboche.d340589e29d7.everest-region"
+   }
   },
   {
    "massiv": 2,
@@ -254,7 +282,13 @@
      "ziel": "Lukla",
      "gehtage": 6
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Phortse",
+    "hoehe_m": 3840,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 2,
@@ -291,7 +325,13 @@
      "beleg": "belegt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Kyetrak",
+    "hoehe_m": 4900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 3,
@@ -340,7 +380,15 @@
      "beleg": "Konzept P74"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 7,
+    "name": "Askole",
+    "hoehe_m": 3040,
+    "herkunft": "belegt",
+    "quelle": "https://en.wikipedia.org/wiki/Askole",
+    "hinweis": "Tage nach P192"
+   }
   },
   {
    "massiv": 3,
@@ -389,7 +437,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 8,
+    "name": "Askole",
+    "hoehe_m": 3040,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/Askole"
+   }
   },
   {
    "massiv": 3,
@@ -414,7 +469,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Yilik",
+    "hoehe_m": 3500,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 4,
@@ -463,7 +524,14 @@
      "beleg": "Straße belegt, Tage geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Askole",
+    "hoehe_m": 3040,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/Askole"
+   }
   },
   {
    "massiv": 10,
@@ -500,7 +568,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 0,
+    "name": "El Chaltén",
+    "hoehe_m": 400,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json",
+    "hinweis": "vor 1985 nur eine Estancia am Río de las Vueltas, 2 Tage"
+   }
   },
   {
    "massiv": 11,
@@ -555,7 +631,14 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Chomrong",
+    "hoehe_m": 2170,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikivoyage.org/wiki/Annapurna_Sanctuary"
+   }
   },
   {
    "massiv": 11,
@@ -604,7 +687,13 @@
      "beleg": "belegt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Choya",
+    "hoehe_m": 2530,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 11,
@@ -665,7 +754,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Ngawal",
+    "hoehe_m": 3660,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 12,
@@ -708,7 +803,14 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Boghara",
+    "hoehe_m": 2085,
+    "herkunft": "abgeleitet",
+    "quelle": "https://project-himalaya.com/info-dhaulagiri-circuit.html"
+   }
   },
   {
    "massiv": 12,
@@ -745,7 +847,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Gurja Khani",
+    "hoehe_m": 2600,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 13,
@@ -782,7 +890,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Tato",
+    "hoehe_m": 2300,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/1953_German%E2%80%93Austrian_Nanga_Parbat_expedition",
+    "hinweis": "Tage nach P192"
+   }
   },
   {
    "massiv": 13,
@@ -807,7 +923,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Ser",
+    "hoehe_m": 2900,
+    "herkunft": "geschätzt",
+    "hinweis": "Tage nach P192"
+   }
   },
   {
    "massiv": 13,
@@ -844,7 +967,15 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Tarshing",
+    "hoehe_m": 2900,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json",
+    "hinweis": "Tage nach P192"
+   }
   },
   {
    "massiv": 14,
@@ -869,7 +1000,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Kantishna",
+    "hoehe_m": 500,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 14,
@@ -900,7 +1037,14 @@
      "ziel": "Landung auf dem Gletscher",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 10,
+    "name": "Petersville",
+    "hoehe_m": 200,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 14,
@@ -931,7 +1075,14 @@
      "ziel": "Landung auf dem Gletscher",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 8,
+    "name": "Petersville",
+    "hoehe_m": 200,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 15,
@@ -968,7 +1119,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Cerro Castillo",
+    "hoehe_m": 200,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 74,
@@ -993,7 +1151,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Werchni Baksan",
+    "hoehe_m": 1500,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 88,
@@ -1018,7 +1182,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Musho",
+    "hoehe_m": 3050,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 89,
@@ -1043,7 +1213,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Naro Moru",
+    "hoehe_m": 2000,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 94,
@@ -1080,7 +1257,14 @@
      "beleg": "belegt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 8,
+    "name": "Lata",
+    "hoehe_m": 2300,
+    "herkunft": "belegt",
+    "quelle": "https://www.harishkapadia.com/?p=8655"
+   }
   },
   {
    "massiv": 94,
@@ -1117,7 +1301,14 @@
      "beleg": "belegt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 6,
+    "name": "Lata",
+    "hoehe_m": 2300,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 94,
@@ -1154,7 +1345,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Niti",
+    "hoehe_m": 3600,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 94,
@@ -1191,7 +1388,15 @@
      "beleg": "Straße belegt, Tage geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Gangotri",
+    "hoehe_m": 3050,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json",
+    "hinweis": "nur im Sommer bewohnt"
+   }
   },
   {
    "massiv": 94,
@@ -1228,7 +1433,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Sutol",
+    "hoehe_m": 2200,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 95,
@@ -1271,7 +1482,14 @@
      "ziel": "Taplejung",
      "gehtage": 10
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 5,
+    "name": "Yamphudin",
+    "hoehe_m": 2000,
+    "herkunft": "abgeleitet",
+    "quelle": "https://www.mountainiq.com/?p=1482"
+   }
   },
   {
    "massiv": 95,
@@ -1319,7 +1537,14 @@
      "ziel": "Ghunsa",
      "gehtage": 3
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Ghunsa",
+    "hoehe_m": 3595,
+    "herkunft": "belegt",
+    "quelle": "https://himalayanquests.com/?p=5350"
+   }
   },
   {
    "massiv": 95,
@@ -1367,7 +1592,14 @@
      "ziel": "Ghunsa",
      "gehtage": 2
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Ghunsa",
+    "hoehe_m": 3595,
+    "herkunft": "abgeleitet",
+    "quelle": "https://himalayanquests.com/?p=5350"
+   }
   },
   {
    "massiv": 95,
@@ -1392,7 +1624,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Lachen",
+    "hoehe_m": 2700,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 96,
@@ -1417,7 +1656,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Pogyos",
+    "hoehe_m": 3900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 97,
@@ -1442,7 +1687,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Pinaya",
+    "hoehe_m": 3900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 98,
@@ -1467,7 +1718,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Puente del Inca",
+    "hoehe_m": 2720,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 99,
@@ -1498,7 +1756,13 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 10,
+    "name": "Engiltschek",
+    "hoehe_m": 2500,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 101,
@@ -1558,7 +1822,14 @@
      "ziel": "Hubschrauber bis ins Basislager",
      "gehtage": 0
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Samagaon",
+    "hoehe_m": 3530,
+    "herkunft": "abgeleitet",
+    "quelle": "https://en.wikipedia.org/wiki/Samagaun"
+   }
   },
   {
    "massiv": 101,
@@ -1595,7 +1866,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Barpak",
+    "hoehe_m": 1900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 102,
@@ -1620,7 +1897,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "San Sebastián de Rábago",
+    "hoehe_m": 2000,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 104,
@@ -1657,7 +1941,13 @@
      "beleg": "Straße belegt, Tage geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Minapin",
+    "hoehe_m": 2000,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 104,
@@ -1682,7 +1972,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Dassu im Haramosh-Tal",
+    "hoehe_m": 2800,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 105,
@@ -1719,7 +2015,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Yulongxi",
+    "hoehe_m": 3700,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 106,
@@ -1744,7 +2046,14 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 2,
+    "name": "Rilong",
+    "hoehe_m": 3200,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 107,
@@ -1811,7 +2120,13 @@
      "ziel": "Hubschrauber ins Tal",
      "gehtage": 1
     }
-   ]
+   ],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Langtang",
+    "hoehe_m": 3430,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 108,
@@ -1848,7 +2163,14 @@
      "beleg": "Straße belegt, Tage geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 4,
+    "name": "Passu",
+    "hoehe_m": 2450,
+    "herkunft": "abgeleitet",
+    "quelle": "daten/anmarsch.json"
+   }
   },
   {
    "massiv": 109,
@@ -1873,7 +2195,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 3,
+    "name": "Jagatsukh",
+    "hoehe_m": 1900,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 112,
@@ -1910,7 +2238,13 @@
      "beleg": "geschätzt"
     }
    ],
-   "flug": []
+   "flug": [],
+   "erstes_dorf": {
+    "gehtage": 1,
+    "name": "Tangol",
+    "hoehe_m": 3300,
+    "herkunft": "geschätzt"
+   }
   },
   {
    "massiv": 121,
