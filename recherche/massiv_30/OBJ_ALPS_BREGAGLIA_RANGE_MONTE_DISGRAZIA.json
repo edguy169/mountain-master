@@ -49,7 +49,7 @@
    "frei_bis_1962": true,
    "grad_original": "PD+, II",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
@@ -66,7 +66,7 @@
      "name": "Ghiacciaio di Preda Rossa",
      "lat": 46.2655,
      "lon": 9.738,
-     "z": 3000,
+     "z": 3050,
      "genau": "geschätzt"
     },
     {
@@ -74,6 +74,20 @@
      "lat": 46.273,
      "lon": 9.739,
      "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Felshöcker im Grat",
+     "lat": 46.27089,
+     "lon": 9.74459,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavallo di Bronzo",
+     "lat": 46.26948,
+     "lon": 9.74836,
+     "z": 3655,
      "genau": "geschätzt"
     },
     {
@@ -86,9 +100,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Moränen über der Hütte",
+     "name": "Moränenkamm mit Farbzeichen nach Osten zum Gletscher",
      "von_z": 2559,
-     "bis_z": 3000,
+     "bis_z": 3050,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -99,51 +113,150 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
     },
     {
-     "name": "Gletscher zur Sella di Pioda",
-     "von_z": 3000,
-     "bis_z": 3387,
+     "name": "Preda-Rossa-Gletscher an der Westseite, Spalten links umgehen",
+     "von_z": 3050,
+     "bis_z": 3300,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
     },
     {
-     "name": "Nordwestgrat, Schnee und leichte Felsstufen",
+     "name": "Zur Sella di Pioda",
+     "von_z": 3300,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Rinne rechts vom Sattel auf den Grat, erste Felsen rechts umgehen",
      "von_z": 3387,
-     "bis_z": 3678,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "bis_z": 3440,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Steiler Firnhang um 40°",
+     "von_z": 3440,
+     "bis_z": 3520,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Felsstufen bis II über zwei Felshöcker",
+     "von_z": 3520,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Flacherer, ausgesetzter Firngrat zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3655,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Turm Cavallo di Bronzo, 5 m, II bis III",
+     "von_z": 3655,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499",
+     "laenge_m": 5
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=154993",
+    "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499",
     "https://www.summitpost.org/monte-disgrazia/152527",
     "https://de.wikipedia.org/wiki/Monte_Disgrazia",
     "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia normal route WNW ridge Sella di Pioda description Cavallo di Bronzo fore-summit",
+    "Monte Disgrazia via normale Preda Rossa Rifugio Ponti Sella di Pioda cresta nord-ovest cavallo di bronzo relazione",
+    "Monte Disgrazia Normalweg Pioda-Grat Sella di Pioda Bronzepferd Tourenbericht Ponti Hütte"
    ],
    "offen": "24. August 1862 (andere Quellen 23. August)."
   },
@@ -159,7 +272,7 @@
    "frei_bis_1962": true,
    "grad_original": "PD+",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 2,
    "mixed": false,
    "linie_art": "grat",
@@ -176,7 +289,7 @@
      "name": "Ghiacciaio di Preda Rossa",
      "lat": 46.2655,
      "lon": 9.738,
-     "z": 3000,
+     "z": 3050,
      "genau": "geschätzt"
     },
     {
@@ -184,6 +297,20 @@
      "lat": 46.273,
      "lon": 9.739,
      "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Felshöcker im Grat",
+     "lat": 46.27089,
+     "lon": 9.74459,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavallo di Bronzo",
+     "lat": 46.26948,
+     "lon": 9.74836,
+     "z": 3655,
      "genau": "geschätzt"
     },
     {
@@ -196,9 +323,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Moränen über der Hütte",
+     "name": "Moränenkamm mit Farbzeichen nach Osten zum Gletscher",
      "von_z": 2559,
-     "bis_z": 3000,
+     "bis_z": 3050,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -209,50 +336,149 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
     },
     {
-     "name": "Gletscher zur Sella di Pioda",
-     "von_z": 3000,
-     "bis_z": 3387,
+     "name": "Preda-Rossa-Gletscher an der Westseite, Spalten links umgehen",
+     "von_z": 3050,
+     "bis_z": 3300,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
     },
     {
-     "name": "Nordwestgrat, Schnee und leichte Felsstufen",
+     "name": "Zur Sella di Pioda",
+     "von_z": 3300,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Rinne rechts vom Sattel auf den Grat, erste Felsen rechts umgehen",
      "von_z": 3387,
-     "bis_z": 3678,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "bis_z": 3440,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Steiler Firnhang um 40°",
+     "von_z": 3440,
+     "bis_z": 3520,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Felsstufen bis II über zwei Felshöcker",
+     "von_z": 3520,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Flacherer, ausgesetzter Firngrat zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3655,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Turm Cavallo di Bronzo, 5 m, II bis III",
+     "von_z": 3655,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499",
+     "laenge_m": 5
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=154993",
+    "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499",
     "https://www.summitpost.org/monte-disgrazia/152527",
     "https://de.wikipedia.org/wiki/Monte_Disgrazia"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia normal route WNW ridge Sella di Pioda description Cavallo di Bronzo fore-summit",
+    "Monte Disgrazia via normale Preda Rossa Rifugio Ponti Sella di Pioda cresta nord-ovest cavallo di bronzo relazione",
+    "Monte Disgrazia Normalweg Pioda-Grat Sella di Pioda Bronzepferd Tourenbericht Ponti Hütte"
    ],
    "offen": "Gleiche Linie wie der Nordwestgrat.",
    "gleich_wie": "ROUTE_MONTE_DISGRAZIA_NORTHWEST_RIDGE_NORMAL_ROUTE"
@@ -269,7 +495,7 @@
    "frei_bis_1962": true,
    "grad_original": "PD+",
    "grad_uiaa": 2,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 2,
    "mixed": false,
    "linie_art": "grat",
@@ -286,7 +512,7 @@
      "name": "Ghiacciaio di Preda Rossa",
      "lat": 46.2655,
      "lon": 9.738,
-     "z": 3000,
+     "z": 3050,
      "genau": "geschätzt"
     },
     {
@@ -294,6 +520,20 @@
      "lat": 46.273,
      "lon": 9.739,
      "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Zwei Felshöcker im Grat",
+     "lat": 46.27089,
+     "lon": 9.74459,
+     "z": 3560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavallo di Bronzo",
+     "lat": 46.26948,
+     "lon": 9.74836,
+     "z": 3655,
      "genau": "geschätzt"
     },
     {
@@ -306,9 +546,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Moränen über der Hütte",
+     "name": "Moränenkamm mit Farbzeichen nach Osten zum Gletscher",
      "von_z": 2559,
-     "bis_z": 3000,
+     "bis_z": 3050,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -319,50 +559,149 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
     },
     {
-     "name": "Gletscher zur Sella di Pioda",
-     "von_z": 3000,
-     "bis_z": 3387,
+     "name": "Preda-Rossa-Gletscher an der Westseite, Spalten links umgehen",
+     "von_z": 3050,
+     "bis_z": 3300,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 35,
+     "steil_grad": 30,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
     },
     {
-     "name": "Nordwestgrat, Schnee und leichte Felsstufen",
+     "name": "Zur Sella di Pioda",
+     "von_z": 3300,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Rinne rechts vom Sattel auf den Grat, erste Felsen rechts umgehen",
      "von_z": 3387,
-     "bis_z": 3678,
-     "baustein": "Felsgrat",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "bis_z": 3440,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 45,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://www.summitpost.org/monte-disgrazia/152527"
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Steiler Firnhang um 40°",
+     "von_z": 3440,
+     "bis_z": 3520,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Felsstufen bis II über zwei Felshöcker",
+     "von_z": 3520,
+     "bis_z": 3600,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Flacherer, ausgesetzter Firngrat zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3655,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Turm Cavallo di Bronzo, 5 m, II bis III",
+     "von_z": 3655,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499",
+     "laenge_m": 5
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=154993",
+    "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499",
     "https://www.summitpost.org/monte-disgrazia/152527",
     "https://de.wikipedia.org/wiki/Monte_Disgrazia"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia normal route WNW ridge Sella di Pioda description Cavallo di Bronzo fore-summit",
+    "Monte Disgrazia via normale Preda Rossa Rifugio Ponti Sella di Pioda cresta nord-ovest cavallo di bronzo relazione",
+    "Monte Disgrazia Normalweg Pioda-Grat Sella di Pioda Bronzepferd Tourenbericht Ponti Hütte"
    ],
    "offen": "Gleiche Linie, in Aufstiegsrichtung gespeichert.",
    "gleich_wie": "ROUTE_MONTE_DISGRAZIA_NORTHWEST_RIDGE_NORMAL_ROUTE"
@@ -380,7 +719,7 @@
    "grad_original": "AD+, III, 45°",
    "grad_uiaa": 3,
    "wert_fels": 3,
-   "wert_eis": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "grat",
    "vor_1963": true,
@@ -393,17 +732,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Colle unter der Punta Kennedy",
-     "lat": 46.274,
-     "lon": 9.755,
-     "z": 3200,
+     "name": "Übergang auf den Grat",
+     "lat": 46.27423,
+     "lon": 9.75503,
+     "z": 3300,
      "genau": "geschätzt"
     },
     {
-     "name": "Schneerampe der Corda Molla",
-     "lat": 46.2715,
-     "lon": 9.752,
-     "z": 3450,
+     "name": "Beginn der scharfen Firnschneide",
+     "lat": 46.27265,
+     "lon": 9.7532,
+     "z": 3420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Schlussfelsens",
+     "lat": 46.27075,
+     "lon": 9.751,
+     "z": 3550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Bivacco Rauzi",
+     "lat": 46.26961,
+     "lon": 9.74968,
+     "z": 3650,
      "genau": "geschätzt"
     },
     {
@@ -416,9 +769,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Vom Biwak zum Grat",
+     "name": "Flacher Gletscherhang links der Felsen, Bergschrund an der leichtesten Stelle",
      "von_z": 3151,
-     "bis_z": 3200,
+     "bis_z": 3250,
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
@@ -429,50 +782,99 @@
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+     "quelle": "https://summitpost.org/corda-molla-north-ridge/162602"
     },
     {
-     "name": "Felsiger Gratteil mit Auf und Ab",
-     "von_z": 3200,
-     "bis_z": 3450,
-     "baustein": "Felsgrat",
-     "fels": 3,
-     "eis": 1,
-     "steil_grad": 55,
-     "griffe": 2,
-     "haken": 2,
+     "name": "Steiler auf den Grat",
+     "von_z": 3250,
+     "bis_z": 3300,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+     "quelle": "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
     },
     {
-     "name": "Schneerampe und Ausstieg",
-     "von_z": 3450,
-     "bis_z": 3678,
-     "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 3,
-     "steil_grad": 45,
+     "name": "Felsstufen II und III im Wechsel mit Firn und Eis",
+     "von_z": 3300,
+     "bis_z": 3420,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
+     "quelle": "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
+    },
+    {
+     "name": "Scharfe Firnschneiden, bis 40 bis 45°",
+     "von_z": 3420,
+     "bis_z": 3550,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
+    },
+    {
+     "name": "Am Fuß des Schlussfelsens nach links, II und III",
+     "von_z": 3550,
+     "bis_z": 3650,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
+    },
+    {
+     "name": "Vom Biwak Rauzi leicht zum Gipfel",
+     "von_z": 3650,
+     "bis_z": 3678,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
     }
    ],
    "stufe": "A",
    "quellen": [
-    "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf",
-    "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/"
+    "https://www.redclimber.it/relazione/alpinismo-alta-quota/corda-molla/",
+    "https://summitpost.org/corda-molla-north-ridge/162602",
+    "https://scuolaalpinismoaltabrianza.wordpress.com/wp-content/uploads/2008/11/disgrazia-corda-molla1.pdf"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Disgrazia Corda Molla relazione bivacco Oggioni cresta nord-nord-est lunghezze rampa nevosa torrione",
+    "Corda Molla Monte Disgrazia north-east ridge route description Oggioni bivouac scimitar",
+    "Monte Disgrazia Corda Molla Grat Überschreitung Tourenbericht Oggioni Biwak Firnschneide Felsaufschwung"
    ],
    "offen": "August 1914. Teile der Nordnordostseite wurden schon 1882 begangen."
   },
@@ -488,7 +890,7 @@
    "frei_bis_1962": true,
    "grad_original": "AD bis D",
    "grad_uiaa": 3,
-   "wert_fels": 2,
+   "wert_fels": 3,
    "wert_eis": 3,
    "mixed": true,
    "linie_art": "wand",
@@ -509,10 +911,159 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg auf den Westnordwestgrat",
+     "name": "Ausstieg auf den Nordwestgrat",
      "lat": 46.2703,
      "lon": 9.7465,
-     "z": 3550,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavallo di Bronzo",
+     "lat": 46.26926,
+     "lon": 9.74896,
+     "z": 3655,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Monte Disgrazia",
+     "lat": 46.26917,
+     "lon": 9.74917,
+     "z": 3678,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum rechten Teil der Nordwand",
+     "von_z": 3050,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf"
+    },
+    {
+     "name": "Eisgrat ganz rechts in der Wand zum Nordwestgrat",
+     "von_z": 3200,
+     "bis_z": 3600,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "eis",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf"
+    },
+    {
+     "name": "Felshöcker und ausgesetzter Firngrat",
+     "von_z": 3600,
+     "bis_z": 3655,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=154993"
+    },
+    {
+     "name": "Turm Cavallo di Bronzo",
+     "von_z": 3655,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf",
+    "https://www.gulliver.it/?p=154993",
+    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/",
+    "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
+   ],
+   "gesucht": [
+    "Monte Disgrazia parete nord via degli Inglesi Ling Raeburn relazione",
+    "Monte Disgrazia north face Ling Raeburn 1910 ice arete description climb"
+   ],
+   "offen": "8. August 1910. Linie laut Alpine Journal: Eisgrat rechts in der Wand. Längen und Neigung nennt keine Quelle, Grad und Höhen geschätzt."
+  },
+  {
+   "id": "MM_NEU_MONTE_DISGRAZIA_NORDWAND_SCHENATTI",
+   "name": "Nordwand, Via Schenatti",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1934,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Giacomo Schenatti mit Antonio Lucchetti Albertini",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Vedretta del Disgrazia",
+     "lat": 46.275,
+     "lon": 9.744,
+     "z": 3050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Felsinseln",
+     "lat": 46.2718,
+     "lon": 9.748,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Felsinseln",
+     "lat": 46.2703,
+     "lon": 9.7486,
+     "z": 3450,
      "genau": "geschätzt"
     },
     {
@@ -531,168 +1082,58 @@
      "baustein": "Flacher Gletscher",
      "fels": 0,
      "eis": 1,
-     "steil_grad": 30,
+     "steil_grad": 25,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "spalten",
      "alle_tage": null,
-     "quelle": "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf"
     },
     {
-     "name": "Schneebahn rechts in der Wand",
+     "name": "Felsinseln rechts der Wandmitte",
      "von_z": 3200,
-     "bis_z": 3550,
+     "bis_z": 3450,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf"
+    },
+    {
+     "name": "Schnee und Eis zum Gipfel",
+     "von_z": 3450,
+     "bis_z": 3678,
      "baustein": "Eiswand",
      "fels": 0,
      "eis": 3,
-     "steil_grad": 50,
+     "steil_grad": 55,
      "griffe": 0,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "lawine",
+     "gefahr": "eis",
      "alle_tage": null,
-     "quelle": "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
-    },
-    {
-     "name": "Westnordwestgrat",
-     "von_z": 3550,
-     "bis_z": 3678,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
-    }
-   ],
-   "stufe": "B",
-   "quellen": [
-    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/",
-    "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
-   ],
-   "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
-   ],
-   "offen": "8. August 1910. Grad geschätzt, Höhen geschätzt."
-  },
-  {
-   "id": "MM_NEU_MONTE_DISGRAZIA_NORDWAND_SCHENATTI",
-   "name": "Nordwand, Via Schenatti",
-   "art": "ROUTE",
-   "wichtig": "B",
-   "jahr": 1934,
-   "jahr_genau": "belegt",
-   "erstbegeher": "Giacomo Schenatti mit Antonio Lucchetti Albertini",
-   "rang_bis_1962": 4,
-   "frei_bis_1962": true,
-   "grad_original": "D+",
-   "grad_uiaa": 4,
-   "wert_fels": 3,
-   "wert_eis": 5,
-   "mixed": true,
-   "linie_art": "wand",
-   "vor_1963": true,
-   "wegpunkte": [
-    {
-     "name": "Vedretta del Disgrazia",
-     "lat": 46.275,
-     "lon": 9.744,
-     "z": 3050,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Einstieg in Wandmitte",
-     "lat": 46.2718,
-     "lon": 9.748,
-     "z": 3200,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Eiswand unter dem Grat",
-     "lat": 46.2703,
-     "lon": 9.7486,
-     "z": 3500,
-     "genau": "geschätzt"
-    },
-    {
-     "name": "Gipfel Monte Disgrazia",
-     "lat": 46.26917,
-     "lon": 9.74917,
-     "z": 3678,
-     "genau": "geschätzt"
-    }
-   ],
-   "abschnitte": [
-    {
-     "name": "Gletscher zum Bergschrund",
-     "von_z": 3050,
-     "bis_z": 3200,
-     "baustein": "Randkluft",
-     "fels": 0,
-     "eis": 3,
-     "steil_grad": 45,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "spalten",
-     "alle_tage": null,
-     "quelle": "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
-    },
-    {
-     "name": "Steile Eiswand in Wandmitte",
-     "von_z": 3200,
-     "bis_z": 3500,
-     "baustein": "Steiles und dünnes Eis",
-     "fels": 0,
-     "eis": 5,
-     "steil_grad": 60,
-     "griffe": 0,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "serac",
-     "alle_tage": null,
-     "quelle": "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
-    },
-    {
-     "name": "Ausstieg zum Gipfelgrat",
-     "von_z": 3500,
-     "bis_z": 3678,
-     "baustein": "Fels mit Schnee und Eis",
-     "fels": 3,
-     "eis": 4,
-     "steil_grad": 60,
-     "griffe": 2,
-     "haken": 0,
-     "fest": "normal",
-     "markant": true,
-     "gefahr": "stein",
-     "alle_tage": null,
-     "quelle": "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf"
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf"
     }
    ],
    "stufe": "C",
    "quellen": [
     "https://www.cai.it/wp-content/uploads/2012/12/Montagne_360_agosto.pdf",
-    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
+    "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/",
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1971_files/AJ%201971%20104-110%20Howell%20Alps.pdf"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia parete nord via Schenatti 1934 ghiaccio crepaccio terminale relazione"
    ],
-   "offen": "Nur Jahr, Name und Lage in Wandmitte belegt. Seilpartner und Grad nicht sicher."
+   "offen": "1934. Die Quelle nennt nur: rechts der Wandmitte, über Felsinseln, dann Schnee und Eis. Seilpartner und Grad nicht sicher, Höhen geschätzt."
   },
   {
    "id": "MM_NEU_MONTE_DISGRAZIA_SUEDWESTGRAT_BARONI",
@@ -706,8 +1147,8 @@
    "frei_bis_1962": true,
    "grad_original": "PD, III",
    "grad_uiaa": 3,
-   "wert_fels": 3,
-   "wert_eis": 0,
+   "wert_fels": 2,
+   "wert_eis": 1,
    "mixed": false,
    "linie_art": "grat",
    "vor_1963": true,
@@ -720,10 +1161,10 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg am Südwestpfeiler",
+     "name": "Fuß der Cresta Baroni",
      "lat": 46.264,
      "lon": 9.743,
-     "z": 3100,
+     "z": 3200,
      "genau": "geschätzt"
     },
     {
@@ -731,6 +1172,13 @@
      "lat": 46.2665,
      "lon": 9.7465,
      "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Einmündung in den Normalweg",
+     "lat": 46.2689,
+     "lon": 9.7489,
+     "z": 3660,
      "genau": "geschätzt"
     },
     {
@@ -743,9 +1191,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Aus der Preda Rossa zum Einstieg",
+     "name": "Weg zur großen Moräne",
      "von_z": 2559,
-     "bis_z": 3100,
+     "bis_z": 2900,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -756,52 +1204,83 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+     "quelle": "https://www.gulliver.it/?p=434565"
     },
     {
-     "name": "Unterer Felsrücken",
-     "von_z": 3100,
-     "bis_z": 3400,
-     "baustein": "Leichter Fels",
+     "name": "Preda-Rossa-Gletscher zum Gratfuß rechts vom Canalone Schenatti",
+     "von_z": 2900,
+     "bis_z": 3200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=434565"
+    },
+    {
+     "name": "Unterer Grat II+, schwerster Teil",
+     "von_z": 3200,
+     "bis_z": 3350,
+     "baustein": "Felsgrat",
      "fels": 2,
      "eis": 0,
-     "steil_grad": 40,
+     "steil_grad": 50,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+     "quelle": "https://www.gulliver.it/?p=434565"
     },
     {
-     "name": "Oberer Grat",
-     "von_z": 3400,
-     "bis_z": 3678,
+     "name": "Durchgehende Kletterei II auf recht gutem Fels",
+     "von_z": 3350,
+     "bis_z": 3660,
      "baustein": "Felsgrat",
-     "fels": 3,
+     "fels": 2,
      "eis": 0,
      "steil_grad": 45,
      "griffe": 2,
-     "haken": 2,
+     "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
+     "quelle": "https://www.gulliver.it/?p=434565"
+    },
+    {
+     "name": "Auf dem Normalweg die letzten Meter",
+     "von_z": 3660,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=434565"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=434565",
     "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3",
     "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia cresta sud-ovest via Baroni relazione Preda Rossa tratti III"
    ],
-   "offen": "Höhen der Zwischenpunkte teils geschätzt."
+   "offen": "Gulliver nennt II bis II+ und PD. Höhen der Gratpunkte geschätzt."
   },
   {
    "id": "MM_NEU_MONTE_DISGRAZIA_CANALONE_SCHENATTI",
@@ -815,8 +1294,8 @@
    "frei_bis_1962": true,
    "grad_original": "AD-, II, 50°",
    "grad_uiaa": 3,
-   "wert_fels": 2,
-   "wert_eis": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
    "mixed": true,
    "linie_art": "rinne",
    "vor_1963": null,
@@ -829,17 +1308,31 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Einstieg der Rinne",
-     "lat": 46.267,
-     "lon": 9.741,
-     "z": 3000,
+     "name": "Ghiacciaio di Preda Rossa",
+     "lat": 46.2655,
+     "lon": 9.738,
+     "z": 3050,
      "genau": "geschätzt"
     },
     {
-     "name": "Ausstieg auf den Grat",
+     "name": "Sella di Pioda",
+     "lat": 46.273,
+     "lon": 9.739,
+     "z": 3387,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg der Rinne",
      "lat": 46.27,
      "lon": 9.7455,
-     "z": 3500,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Cavallo di Bronzo",
+     "lat": 46.26948,
+     "lon": 9.74836,
+     "z": 3655,
      "genau": "geschätzt"
     },
     {
@@ -852,9 +1345,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Aus der Preda Rossa zur Rinne",
+     "name": "Normalweg über die Moräne zum Gletscher",
      "von_z": 2559,
-     "bis_z": 3000,
+     "bis_z": 3050,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -865,15 +1358,47 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+     "quelle": "https://www.gulliver.it/?p=741899"
     },
     {
-     "name": "Rinne",
-     "von_z": 3000,
-     "bis_z": 3500,
+     "name": "Gletscher zur Sella di Pioda",
+     "von_z": 3050,
+     "bis_z": 3387,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=741899"
+    },
+    {
+     "name": "Vom Sattel nach rechts, enger Einstieg der Rinne",
+     "von_z": 3387,
+     "bis_z": 3430,
+     "baustein": "Quergang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "absturz",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=741899"
+    },
+    {
+     "name": "Rund 250 m flache, sehr ausgesetzte Rinne bis 50°, oben leicht nach links",
+     "von_z": 3430,
+     "bis_z": 3600,
      "baustein": "Rinne",
      "fels": 0,
-     "eis": 3,
+     "eis": 2,
      "steil_grad": 50,
      "griffe": 0,
      "haken": 0,
@@ -881,36 +1406,68 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+     "quelle": "https://www.gulliver.it/?p=741899",
+     "laenge_m": 250
     },
     {
-     "name": "Ausgesetzter Gipfelgrat",
-     "von_z": 3500,
-     "bis_z": 3678,
+     "name": "Rechts dem Grat entlang zum Vorgipfel",
+     "von_z": 3600,
+     "bis_z": 3655,
      "baustein": "Firngrat",
-     "fels": 2,
-     "eis": 2,
-     "steil_grad": 40,
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=741899"
+    },
+    {
+     "name": "Turm Cavallo di Bronzo",
+     "von_z": 3655,
+     "bis_z": 3660,
+     "baustein": "Steile Wand",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
-     "gefahr": "wechte",
+     "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300"
+     "quelle": "https://summitpost.org/disgr-zia-west-north-west-ridge-or-cresta-di-pioda/888499"
+    },
+    {
+     "name": "Schlussgrat zum Gipfel",
+     "von_z": 3660,
+     "bis_z": 3678,
+     "baustein": "Felsgrat",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=741899"
     }
    ],
    "stufe": "A",
    "quellen": [
+    "https://www.gulliver.it/?p=741899",
     "http://on-ice.it/onice/onice_view_report.php?type=4&id=4300",
     "http://www.on-ice.it/onice/onice_view_report.php?id=1568&type=3"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia canalone Schenatti versante sud-ovest salita relazione cresta finale"
    ],
-   "offen": "Jahr und Erstbegeher unbekannt."
+   "offen": "Jahr und Erstbegeher unbekannt. Quelle: 250 m, bis 50°, AD. Höhen geschätzt."
   },
   {
    "id": "MM_NEU_MONTE_DISGRAZIA_SUEDWAND_DIRETTA",
@@ -924,8 +1481,8 @@
    "frei_bis_1962": true,
    "grad_original": "D+ bis TD-, 85°",
    "grad_uiaa": 5,
-   "wert_fels": 4,
-   "wert_eis": 6,
+   "wert_fels": 3,
+   "wert_eis": 4,
    "mixed": true,
    "linie_art": "wand",
    "vor_1963": true,
@@ -938,17 +1495,17 @@
      "genau": "geschätzt"
     },
     {
-     "name": "Fuss der Südwand",
+     "name": "Einstieg der Rinne",
      "lat": 46.265,
      "lon": 9.7485,
-     "z": 3180,
+     "z": 2900,
      "genau": "geschätzt"
     },
     {
-     "name": "Unter dem Gipfelüberhang",
+     "name": "Felspfeiler in der Rinne",
      "lat": 46.2685,
      "lon": 9.749,
-     "z": 3600,
+     "z": 3500,
      "genau": "geschätzt"
     },
     {
@@ -961,9 +1518,9 @@
    ],
    "abschnitte": [
     {
-     "name": "Aus der Preda Rossa zur Wand",
+     "name": "Moräne mit Steinmännern bis zu ihrem Ende",
      "von_z": 2559,
-     "bis_z": 3180,
+     "bis_z": 2800,
      "baustein": "Weg und Geröll",
      "fels": 1,
      "eis": 0,
@@ -974,15 +1531,112 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/"
+     "quelle": "https://www.gulliver.it/?p=824356"
     },
     {
-     "name": "Eisrinnen in der Wand",
-     "von_z": 3180,
-     "bis_z": 3600,
+     "name": "Rechts am Fuß des Canalone Schenatti und der Cresta Baroni vorbei zur Rinne",
+     "von_z": 2800,
+     "bis_z": 2900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356"
+    },
+    {
+     "name": "Rinne, erste 10 m rund 75°",
+     "von_z": 2900,
+     "bis_z": 2910,
      "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "eis",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356",
+     "laenge_m": 10
+    },
+    {
+     "name": "Flachere Rinne",
+     "von_z": 2910,
+     "bis_z": 3200,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356"
+    },
+    {
+     "name": "Mittlerer Aufschwung wieder rund 75°",
+     "von_z": 3200,
+     "bis_z": 3280,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "eis",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356"
+    },
+    {
+     "name": "Flacher zu einem Felspfeiler",
+     "von_z": 3280,
+     "bis_z": 3500,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356"
+    },
+    {
+     "name": "Scharf nach links durch eine Goulotte",
+     "von_z": 3500,
+     "bis_z": 3565,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 65,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356"
+    },
+    {
+     "name": "Schöne Verschneidung III, 30 m",
+     "von_z": 3565,
+     "bis_z": 3590,
+     "baustein": "Verschneidung",
      "fels": 3,
-     "eis": 6,
+     "eis": 0,
      "steil_grad": 75,
      "griffe": 2,
      "haken": 0,
@@ -990,36 +1644,54 @@
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/"
+     "quelle": "https://www.gulliver.it/?p=824356",
+     "laenge_m": 30
     },
     {
-     "name": "Direkter Ausstieg unter dem Überhang",
-     "von_z": 3600,
-     "bis_z": 3678,
+     "name": "Athletischer Ansatz, dann Schnee und Eis, 40 m",
+     "von_z": 3590,
+     "bis_z": 3620,
      "baustein": "Fels mit Schnee und Eis",
-     "fels": 4,
-     "eis": 5,
-     "steil_grad": 85,
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 65,
      "griffe": 2,
      "haken": 0,
      "fest": "normal",
      "markant": true,
      "gefahr": "stein",
      "alle_tage": null,
-     "quelle": "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/"
+     "quelle": "https://www.gulliver.it/?p=824356",
+     "laenge_m": 40
+    },
+    {
+     "name": "70 m Schnee zwischen Blöcken und Felsen zum Gipfel",
+     "von_z": 3620,
+     "bis_z": 3678,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/?p=824356",
+     "laenge_m": 70
     }
    ],
    "stufe": "B",
    "quellen": [
+    "https://www.gulliver.it/?p=824356",
     "https://sassoincastrato.wordpress.com/tag/monte-disgrazia/",
     "https://www.up-climbing.com/ghiaccio-misto/news-ghiaccio-misto/monte-disgrazia-2/"
    ],
    "gesucht": [
-    "Monte Disgrazia corda molla cresta nord-ovest via normale parete nord direttissima prima salita 1862",
-    "Monte Disgrazia parete nord via degli inglesi 1910 Ling Raeburn; parete sud; cresta sud-est prima salita",
-    "Disgrazia cresta sud-ovest Baroni 1878; canalone sud-ovest 1897; Pratt Barlow 1882 cresta nord; Schenatti 1934 parete nord difficoltà"
+    "Monte Disgrazia parete sud diretta Klucker goulotte relazione tiri"
    ],
-   "offen": "Die Quelle vermutet nur, dass dies die Linie von Klucker ist. Grad nach heutigen Eisverhältnissen."
+   "offen": "1897. Gulliver beschreibt die Diretta Sud als Klucker-Route und nennt D-, das Feld behält den bisherigen Grad nach heutigen Eisverhältnissen. Höhen der Abschnitte geschätzt."
   }
  ],
  "bemerkung_orte": "Lage geschätzt.",
