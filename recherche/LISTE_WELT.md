@@ -1069,7 +1069,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 262.1 Gurans Himal, Saipal (1 Ziele, 2 Einträge)
 
-- [ ] Saipal (7031 m), 2, `recherche/massiv_209/OBJ_HIMALAYA_GURANS_HIMAL_SAIPAL.json`
+- [x] Saipal (7031 m), 2, `recherche/massiv_209/OBJ_HIMALAYA_GURANS_HIMAL_SAIPAL.json`
 
 ### Stück 261.1 Gurans Himal, Api (1 Ziele, 2 Einträge)
 

@@ -1,0 +1,1313 @@
+{
+ "ziel": "OBJ_HIMALAYA_GURANS_HIMAL_SAIPAL",
+ "name": "Saipal",
+ "hoehe": 7031,
+ "lat": 29.88917,
+ "lon": 81.49444,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "lager",
+   "name": "Basislager 1963 Süd",
+   "lat": 29.89853,
+   "lon": 81.41162,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_SAIPAL_SOUTH_RIDGE",
+   "name": "Südgrat (Japaner 1963, Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1963,
+   "erstbegeher": "Katsutoshi Hirabayashi, Pasang Phutar (Doshisha-Expedition)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Süd",
+     "lat": 29.82417,
+     "lon": 81.4796,
+     "z": 4200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4750 m)",
+     "lat": 29.82417,
+     "lon": 81.4796,
+     "z": 4750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über der Eiswand",
+     "lat": 29.86754,
+     "lon": 81.49063,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 hinter dem Felsgrat",
+     "lat": 29.8721,
+     "lon": 81.49191,
+     "z": 6070,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4",
+     "lat": 29.87626,
+     "lon": 81.49341,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen zum Wandfuß",
+     "von_z": 4200,
+     "bis_z": 4750,
+     "baustein": "Weg und Geröll",
+     "fels": 2,
+     "eis": 1,
+     "steil_grad": 28,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963"
+    },
+    {
+     "name": "Große Eiswand",
+     "von_z": 4750,
+     "bis_z": 5800,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963"
+    },
+    {
+     "name": "Schwerer Felsgrat",
+     "von_z": 5800,
+     "bis_z": 6070,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963"
+    },
+    {
+     "name": "Firn zum letzten Lager",
+     "von_z": 6070,
+     "bis_z": 6450,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963"
+    },
+    {
+     "name": "Gipfelgrat Süd",
+     "von_z": 6450,
+     "bis_z": 7031,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 42,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963",
+    "https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/",
+    "https://de.wikipedia.org/wiki/Saipal"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/SAIP63301/1963 South Ridge camps 1963",
+    "Seite geöffnet https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/ Saipal south ridge ice wall",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Saipal Südgrat Erstbesteigung",
+    "Saipal 7031 first ascent 1963 Doshisha south ridge camps; 1954 Austrian attempt; later routes west ridge north face expeditions Himalayan Journal"
+   ],
+   "offen": "Lager und Höhen aus der Himalayan Database: Eiswand rund 1200 m bei 45 Grad zwischen Lager 1 und 2, dann schwerer Felsgrat. Gipfel 21.10.1963. Lage der Punkte aus dem Höhenraster geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_SAIPAL_NORTH_FACE_RIDGE_ROUTE",
+   "name": "Nordwand und Nordostgrat (Schweizer Versuch 1988)",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": 1988,
+   "erstbegeher": "Expedition Denis Bertholet (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Moräne Nord-Saipal-Gletscher",
+     "lat": 29.96011,
+     "lon": 81.48001,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 am Wandfuß",
+     "lat": 29.94629,
+     "lon": 81.48282,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhe 5200 m in der Nordwand",
+     "lat": 29.91042,
+     "lon": 81.49012,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordostgrat",
+     "lat": 29.90299,
+     "lon": 81.49163,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Nordflanke",
+     "lat": 29.89634,
+     "lon": 81.49298,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuß",
+     "von_z": 4400,
+     "bis_z": 4700,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988"
+    },
+    {
+     "name": "Untere Nordwand",
+     "von_z": 4700,
+     "bis_z": 5200,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988"
+    },
+    {
+     "name": "Zum Sattel",
+     "von_z": 5200,
+     "bis_z": 5600,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988"
+    },
+    {
+     "name": "Nordostgrat über der Wand",
+     "von_z": 5600,
+     "bis_z": 6200,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988"
+    },
+    {
+     "name": "Gipfelaufbau Nord",
+     "von_z": 6200,
+     "bis_z": 7031,
+     "baustein": "Firngrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/peak/SAIP",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988",
+    "https://de.wikipedia.org/wiki/Saipal"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/SAIP Expeditionsliste, kein Eintrag 1980",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/SAIP88301/1988 N Face to 5200 m",
+    "Seite geöffnet https://de.wikipedia.org/wiki/Saipal keine Nordroute",
+    "Saipal 7031 first ascent 1963 Doshisha south ridge camps; 1954 Austrian attempt; later routes west ridge north face expeditions Himalayan Journal",
+    "Saipal west ridge southwest face 1985 Spanish expedition; Saipal north face 1990 new route; French 2013 northeast ridge attempt"
+   ],
+   "offen": "Die alte Liste nennt eine Nordroute 1980. Die Expeditionsliste kennt 1980 nichts. Belegt ist nur ein Versuch 1988 durch die Nordwand bis etwa 5200 m zum Nordostgrat. Darüber geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SAIPAL_WESTGRAT",
+   "name": "Westgrat (Spanier 1985)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1985,
+   "erstbegeher": "Expedition Joaquim Prunés, neun am Gipfel",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Saipal-Gletscher",
+     "lat": 29.88723,
+     "lon": 81.41209,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4950 m)",
+     "lat": 29.88723,
+     "lon": 81.41209,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 über dem Westsattel",
+     "lat": 29.89035,
+     "lon": 81.42406,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 auf der Westschulter",
+     "lat": 29.89106,
+     "lon": 81.47683,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unter der Gipfelstufe",
+     "lat": 29.88778,
+     "lon": 81.4896,
+     "z": 6800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscheranstieg West",
+     "von_z": 4150,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Felswand und Couloir zum Westsattel",
+     "von_z": 4950,
+     "bis_z": 5800,
+     "baustein": "Rinne",
+     "fels": 5,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 2,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Westgrat mit Messerschneide",
+     "von_z": 5800,
+     "bis_z": 6500,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Leichteres Gelände",
+     "von_z": 6500,
+     "bis_z": 6800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Gipfelstufe 200 m",
+     "von_z": 6800,
+     "bis_z": 7031,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985",
+    "https://himalayan-database.climbing-history.org/peak/SAIP"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985 W Ridge camps 4950 5800 6500",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/SAIP W Ridge 1985",
+    "Saipal west ridge southwest face 1985 Spanish expedition; Saipal north face 1990 new route; French 2013 northeast ridge attempt"
+   ],
+   "offen": "Lager, 300 m Felswand, 55 Grad Couloir, 400 m Grat mit 45 Grad und 200 m Schneide belegt. Erster Gipfel 22.10.1985. Lage geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SAIPAL_SUEDWESTWAND",
+   "name": "Südwestwand (Bros und Anglés 1985)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1985,
+   "erstbegeher": "Antonio Bros Busquet, Jordi Anglés Soler",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager Südwest",
+     "lat": 29.84785,
+     "lon": 81.42638,
+     "z": 4150,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 vor der Südwestwand",
+     "lat": 29.87617,
+     "lon": 81.47303,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 6000 m",
+     "lat": 29.88283,
+     "lon": 81.48399,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Biwak 6450 m",
+     "lat": 29.88484,
+     "lon": 81.4873,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Höhle beim Vorgipfel",
+     "lat": 29.88747,
+     "lon": 81.49164,
+     "z": 6950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Anmarsch zur Wand",
+     "von_z": 4150,
+     "bis_z": 4950,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 4950,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Tiefschnee bei 55 Grad",
+     "von_z": 6000,
+     "bis_z": 6450,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Blankeis bei 6700 m",
+     "von_z": 6450,
+     "bis_z": 6950,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    },
+    {
+     "name": "Vom Vorgipfel zum Gipfel",
+     "von_z": 6950,
+     "bis_z": 7031,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985",
+    "https://himalayan-database.climbing-history.org/peak/SAIP"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/SAIP85301/1985 SW Face up W Ridge down",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/SAIP18301/2018 SW Face 2018",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/SAIP SW Face 1985 2018"
+   ],
+   "offen": "Aufstieg über die Südwestwand mit drei Biwaks, Abstieg über den Westgrat. 45 bis 55 Grad, 50 m Blankeis bei 6700 m. Daten in der Quelle schwanken (22. oder 24.10.).",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SAIPAL_NORDOSTGRAT",
+   "name": "Nordostgrat über Rani Himal (1990)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1990,
+   "erstbegeher": "Schweizer (Gaston Zoller, 26.10.) und Österreicher (Franz Kröll, 28.10.)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord",
+     "lat": 29.93007,
+     "lon": 81.54674,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4800 m)",
+     "lat": 29.93007,
+     "lon": 81.54674,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Westgletscher",
+     "lat": 29.90761,
+     "lon": 81.52648,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Rani Himal",
+     "lat": 29.90647,
+     "lon": 81.52429,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Nordgrat",
+     "lat": 29.90592,
+     "lon": 81.51924,
+     "z": 6240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel",
+     "lat": 29.89053,
+     "lon": 81.49759,
+     "z": 6920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum ersten Lager",
+     "von_z": 4250,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Westlicher Gletscher",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Zum Fuß des Rani Himal",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Nordwestflanke Rani Himal",
+     "von_z": 5800,
+     "bis_z": 6240,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Langer Gratübergang",
+     "von_z": 6240,
+     "bis_z": 6920,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Gratstück zum Hauptgipfel",
+     "von_z": 6920,
+     "bis_z": 7031,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201131302",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP90301/1990",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP10301/2010"
+   ],
+   "gesucht": [
+    "Northeast Ridge to Saipal East Humla 1990 (Suchtreffer publications.americanalpineclub.org 12201131302)",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/expedition/SAIP10301/2010 North Ridge camps 2010",
+    "NE Ridge 1990 summit (Suchtreffer https://himalayan-database.climbing-history.org/expedition/SAIP90301/1990)",
+    "Saipal west ridge southwest face 1985 Spanish expedition; Saipal north face 1990 new route; French 2013 northeast ridge attempt"
+   ],
+   "offen": "Gilt als wohl leichteste Linie, kaum objektive Gefahr. Lagerhöhen von der französischen Begehung 2010 (bis Nordostgipfel 6925 m). Letztes Gratstück zum Hauptgipfel geschätzt.",
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_SAIPAL_JONAS_1954",
+   "name": "Westgrat über den Firnkopf (Österreicher 1954, Versuch)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "Expedition Rudolf Jonas (Versuch)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Saipal-Gletscher",
+     "lat": 29.89853,
+     "lon": 81.41162,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager am Firnkopf-Gletscher",
+     "lat": 29.89853,
+     "lon": 81.41162,
+     "z": 5000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westsattel unter dem Firnkopf",
+     "lat": 29.89659,
+     "lon": 81.42049,
+     "z": 5450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westgrat unten",
+     "lat": 29.89398,
+     "lon": 81.42516,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt 6300 m",
+     "lat": 29.89064,
+     "lon": 81.47469,
+     "z": 6300,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4300,
+     "bis_z": 5000,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/SAIP"
+    },
+    {
+     "name": "Firnflanke Firnkopf",
+     "von_z": 5000,
+     "bis_z": 5450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/SAIP"
+    },
+    {
+     "name": "Erster Gratteil",
+     "von_z": 5450,
+     "bis_z": 5900,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 2,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/SAIP"
+    },
+    {
+     "name": "Grat bis zur Umkehr",
+     "von_z": 5900,
+     "bis_z": 6300,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://himalayan-database.climbing-history.org/peak/SAIP"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/",
+    "https://himalayan-database.climbing-history.org/peak/SAIP"
+   ],
+   "gesucht": [
+    "Seite geöffnet https://explorersweb.com/gurans-himal-stories-from-the-far-western-himalaya/ 1954 Jonas Firnkopf west ridge 6300",
+    "Seite geöffnet https://himalayan-database.climbing-history.org/peak/SAIP SAIP54101 1954",
+    "Saipal 7031 first ascent 1963 Doshisha south ridge camps; 1954 Austrian attempt; later routes west ridge north face expeditions Himalayan Journal"
+   ],
+   "offen": "Erreichte 6300 m am 29.5.1954. Abbruch nach dem Tod von Karl Reiß durch Lungenentzündung. Linie geschätzt.",
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_SAIPAL_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordostgrat über Rani Himal (1990))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "Schweizer (Gaston Zoller, 26.10.) und Österreicher (Franz Kröll, 28.10.)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord",
+     "lat": 29.93007,
+     "lon": 81.54674,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4800 m)",
+     "lat": 29.93007,
+     "lon": 81.54674,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Westgletscher",
+     "lat": 29.90761,
+     "lon": 81.52648,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Rani Himal",
+     "lat": 29.90647,
+     "lon": 81.52429,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Nordgrat",
+     "lat": 29.90592,
+     "lon": 81.51924,
+     "z": 6240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel",
+     "lat": 29.89053,
+     "lon": 81.49759,
+     "z": 6920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum ersten Lager",
+     "von_z": 4250,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Westlicher Gletscher",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Zum Fuß des Rani Himal",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Nordwestflanke Rani Himal",
+     "von_z": 5800,
+     "bis_z": 6240,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Langer Gratübergang",
+     "von_z": 6240,
+     "bis_z": 6920,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Gratstück zum Hauptgipfel",
+     "von_z": 6920,
+     "bis_z": 7031,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201131302",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP90301/1990",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP10301/2010"
+   ],
+   "gesucht": [],
+   "offen": "Der Nordostgrat wird als wahrscheinlich leichteste Linie beschrieben.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_SAIPAL_NORDOSTGRAT"
+  },
+  {
+   "id": "MM_NEU_SAIPAL_ABSTIEG",
+   "name": "Üblicher Abstieg (Nordostgrat über Rani Himal (1990))",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1990,
+   "erstbegeher": "Schweizer (Gaston Zoller, 26.10.) und Österreicher (Franz Kröll, 28.10.)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager Nord",
+     "lat": 29.93007,
+     "lon": 81.54674,
+     "z": 4250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 (4800 m)",
+     "lat": 29.93007,
+     "lon": 81.54674,
+     "z": 4800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 2 im Westgletscher",
+     "lat": 29.90761,
+     "lon": 81.52648,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 3 am Rani Himal",
+     "lat": 29.90647,
+     "lon": 81.52429,
+     "z": 5800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 4 auf dem Nordgrat",
+     "lat": 29.90592,
+     "lon": 81.51924,
+     "z": 6240,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordostgipfel",
+     "lat": 29.89053,
+     "lon": 81.49759,
+     "z": 6920,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Saipal",
+     "lat": 29.88917,
+     "lon": 81.49444,
+     "z": 7031,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zum ersten Lager",
+     "von_z": 4250,
+     "bis_z": 4800,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Westlicher Gletscher",
+     "von_z": 4800,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Zum Fuß des Rani Himal",
+     "von_z": 5600,
+     "bis_z": 5800,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Nordwestflanke Rani Himal",
+     "von_z": 5800,
+     "bis_z": 6240,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Langer Gratübergang",
+     "von_z": 6240,
+     "bis_z": 6920,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    },
+    {
+     "name": "Gratstück zum Hauptgipfel",
+     "von_z": 6920,
+     "bis_z": 7031,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12201131302"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12201131302",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP90301/1990",
+    "https://himalayan-database.climbing-history.org/expedition/SAIP10301/2010"
+   ],
+   "gesucht": [],
+   "offen": "Abstieg auf derselben Linie angenommen.",
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "MM_NEU_SAIPAL_NORDOSTGRAT"
+  }
+ ]
+}
