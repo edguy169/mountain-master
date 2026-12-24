@@ -1,0 +1,1109 @@
+{
+ "ziel": "NEU_Hida-Gebirge_Byōbu-iwa am Hotaka",
+ "name": "Byōbu-iwa am Hotaka",
+ "hoehe": 2565,
+ "lat": 36.2995,
+ "lon": 137.6785,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Byōbu Kopf",
+   "lat": 36.2995,
+   "lon": 137.6785,
+   "z": 2565,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://ja.wikipedia.org/wiki/穂高岳"
+  },
+  {
+   "art": "lager",
+   "name": "Terrasse T4",
+   "lat": 36.30205,
+   "lon": 137.6832,
+   "z": 2040,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+  }
+ ],
+ "routen": [
+  {
+   "id": "MM_NEU_BYOBU_UNRYO",
+   "name": "Unryo Route an der Ostwand (東壁雲稜ルート)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "IV級 5.9 A1",
+   "grad_uiaa": "VI",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Unryo Mündung der Rinne eins",
+     "lat": 36.304,
+     "lon": 137.6925,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Fuß des T4 Sporns",
+     "lat": 36.30265,
+     "lon": 137.68485,
+     "z": 1840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Terrasse T4",
+     "lat": 36.30205,
+     "lon": 137.6832,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Terrasse am Fächerfels",
+     "lat": 36.3016,
+     "lon": 137.6822,
+     "z": 2180,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unryo Ende der Route",
+     "lat": 36.30115,
+     "lon": 137.6813,
+     "z": 2290,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg in der Rinne eins",
+     "von_z": 1770,
+     "bis_z": 1840,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://niigataclimbingclub.com/2019/09/17/%E5%89%8D%E7%A9%82%E9%AB%98%E5%B2%B3%E5%B1%8F%E9%A2%A8%E5%B2%A9%E6%9D%B1%E5%A3%81%E9%9B%B2%E7%A8%9C%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%88%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%EF%BC%89/"
+    },
+    {
+     "name": "T4 Sporn in vier Längen",
+     "von_z": 1840,
+     "bis_z": 2040,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://niigataclimbingclub.com/2019/09/17/%E5%89%8D%E7%A9%82%E9%AB%98%E5%B2%B3%E5%B1%8F%E9%A2%A8%E5%B2%A9%E6%9D%B1%E5%A3%81%E9%9B%B2%E7%A8%9C%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%88%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%EF%BC%89/"
+    },
+    {
+     "name": "Zwei Längen zum Fächerfels",
+     "von_z": 2040,
+     "bis_z": 2180,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://niigataclimbingclub.com/2019/09/17/%E5%89%8D%E7%A9%82%E9%AB%98%E5%B2%B3%E5%B1%8F%E9%A2%A8%E5%B2%A9%E6%9D%B1%E5%A3%81%E9%9B%B2%E7%A8%9C%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%88%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%EF%BC%89/"
+    },
+    {
+     "name": "Künstliche Länge, Dach und Platten",
+     "von_z": 2180,
+     "bis_z": 2290,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://niigataclimbingclub.com/2019/09/17/%E5%89%8D%E7%A9%82%E9%AB%98%E5%B2%B3%E5%B1%8F%E9%A2%A8%E5%B2%A9%E6%9D%B1%E5%A3%81%E9%9B%B2%E7%A8%9C%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%88%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%EF%BC%89/"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://kyokarakimiwa.com/byobu-unryo-1/",
+    "https://niigataclimbingclub.com/2019/09/17/%E5%89%8D%E7%A9%82%E9%AB%98%E5%B2%B3%E5%B1%8F%E9%A2%A8%E5%B2%A9%E6%9D%B1%E5%A3%81%E9%9B%B2%E7%A8%9C%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%88%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%EF%BC%89/",
+    "https://www.yamareco.com/modules/yamareco/detail-1534410.html"
+   ],
+   "offen": "Die berühmteste Route der Wand, rund 400 m Wandhöhe. Eine Länge wird technisch geklettert, sonst bis etwa 5.9. Die letzte Länge durch die nasse Rinne lassen viele weg. Alte Haken, Schäden durch Erdbeben. Erstbegeher und Jahr nicht belegt, eine Seite sagt nur vor über 70 Jahren. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://kyokarakimiwa.com/byobu-unryo-1/ (雲稜ルート)",
+    "Seite geöffnet https://niigataclimbingclub.com/2019/09/17/%E5%89%8D%E7%A9%82%E9%AB%98%E5%B2%B3%E5%B1%8F%E9%A2%A8%E5%B2%A9%E6%9D%B1%E5%A3%81%E9%9B%B2%E7%A8%9C%E3%83%AB%E3%83%BC%E3%83%88%EF%BC%88%E5%8C%97%E3%82%A2%E3%83%AB%E3%83%97%E3%82%B9%EF%BC%89/ (雲稜ルート)",
+    "屏風岩雲稜ルート T4尾根 扇岩テラス 東壁ルンゼ 屏風の頭 記録"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_TORYO",
+   "name": "Ostkante (屏風岩東稜)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "künstlich mit Trittleitern",
+   "grad_uiaa": "V",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Toryo Fuß des T4 Sporns",
+     "lat": 36.30265,
+     "lon": 137.68485,
+     "z": 1840,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toryo Terrasse T4",
+     "lat": 36.30205,
+     "lon": 137.6832,
+     "z": 2040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toryo Terrasse T2",
+     "lat": 36.3019,
+     "lon": 137.6829,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Toryo Wandausstieg",
+     "lat": 36.3009,
+     "lon": 137.6808,
+     "z": 2340,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "T4 Sporn",
+     "von_z": 1840,
+     "bis_z": 2040,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tatu500.livedoor.blog/archives/1479549.html"
+    },
+    {
+     "name": "Zur oberen Terrasse",
+     "von_z": 2040,
+     "bis_z": 2090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://tatu500.livedoor.blog/archives/1479549.html"
+    },
+    {
+     "name": "Ostkante mit Trittleitern",
+     "von_z": 2090,
+     "bis_z": 2340,
+     "baustein": "Steile Wand",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 1,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tatu500.livedoor.blog/archives/1479549.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://tatu500.livedoor.blog/archives/1479549.html"
+   ],
+   "offen": "Vom T4 über die Terrasse T2. Der gelesene Bericht brach nach drei Längen ab. Oberer Teil, Grad und Punkte geschätzt, Jahr nicht gefunden.",
+   "gesucht": [
+    "穂高 屏風 東稜ルート アブミ 雲稜 クライミング ブログ T4 ピッチ 終了点",
+    "屏風岩 東壁 雲稜ルート 東稜 登攀記録 ピッチ 開拓"
+   ],
+   "vor_1963": true,
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_CHUO_KANTE",
+   "name": "Mittelkante der Vorderwand (正面壁中央カンテ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1947,
+   "erstbegeher": [
+    "石岡繁雄",
+    "岩稜会"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Mitte Mündung der Rinne eins",
+     "lat": 36.304,
+     "lon": 137.6925,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Einstieg Mittelwand",
+     "lat": 36.3052,
+     "lon": 137.6843,
+     "z": 1835,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Mittelkante",
+     "lat": 36.304,
+     "lon": 137.6815,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte Ausstieg Mittelwand",
+     "lat": 36.3025,
+     "lon": 137.6797,
+     "z": 2330,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1770,
+     "bis_z": 1835,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Untere Mittelkante",
+     "von_z": 1835,
+     "bis_z": 2090,
+     "baustein": "Platte",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Obere Mittelkante",
+     "von_z": 2090,
+     "bis_z": 2330,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "1947 erstmals durch die Bergsteigergruppe 岩稜会 unter 石岡繁雄. Ob die Vorderwand heute noch begangen wird, ist fraglich, eine Seite nennt nur die Ostwand. Verlauf und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (屏風岩 中央カンテ)",
+    "Seite geöffnet https://kyokarakimiwa.com/byobu-unryo-1/ (屏風岩 中央壁)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_RUNZE_EINS",
+   "name": "Rinne eins (屏風岩1ルンゼ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "小川登喜男"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rinne eins Mündung der Rinne eins",
+     "lat": 36.304,
+     "lon": 137.6925,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne eins Einstieg",
+     "lat": 36.3022,
+     "lon": 137.6843,
+     "z": 1860,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne eins Mitte",
+     "lat": 36.3006,
+     "lon": 137.682,
+     "z": 2090,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne eins Oben",
+     "lat": 36.2992,
+     "lon": 137.68,
+     "z": 2390,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2995,
+     "lon": 137.6785,
+     "z": 2565,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 1770,
+     "bis_z": 1860,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Untere Rinne",
+     "von_z": 1860,
+     "bis_z": 2090,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 2090,
+     "bis_z": 2390,
+     "baustein": "Rinne",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Ausstieg zum Kopf",
+     "von_z": 2390,
+     "bis_z": 2565,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "1931 erstmals durch 小川登喜男. Heute Zustieg zum T4 Sporn. Verlauf und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (屏風岩1ルンゼ)",
+    "Seite geöffnet https://kyokarakimiwa.com/byobu-unryo-1/ (1ルンゼ)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_RUNZE_ZWEI",
+   "name": "Rinne zwei (屏風岩2ルンゼ)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1931,
+   "erstbegeher": [
+    "小川登喜男"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Eis etwa IV bis V im Winter",
+   "grad_uiaa": "III",
+   "wert_fels": 2,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Rinne zwei Mündung der Rinne eins",
+     "lat": 36.304,
+     "lon": 137.6925,
+     "z": 1770,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zwei Einstieg",
+     "lat": 36.3037,
+     "lon": 137.6847,
+     "z": 1845,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zwei Aussichtsplatz",
+     "lat": 36.3031,
+     "lon": 137.6826,
+     "z": 2000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne zwei Ende der Eiskletterei",
+     "lat": 36.3027,
+     "lon": 137.6813,
+     "z": 2120,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg von der Hütte",
+     "von_z": 1770,
+     "bis_z": 1845,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/1686603"
+    },
+    {
+     "name": "Vier Längen Eis und Schnee auf Platten",
+     "von_z": 1845,
+     "bis_z": 2000,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/1686603"
+    },
+    {
+     "name": "Eissäulen",
+     "von_z": 2000,
+     "bis_z": 2120,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 80,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://yamap.com/activities/1686603"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm",
+    "https://yamap.com/activities/1686603"
+   ],
+   "offen": "1931 erstmals durch 小川登喜男. Im Winter eine Eisroute, oft mit Schneerutschen. Ein Bericht beschreibt vier Längen zum Aussichtsplatz, dann Eissäulen und Abseilen. Punkte geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://yamap.com/activities/1686603 (屏風岩2ルンゼ 冬季)",
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (屏風岩2ルンゼ)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_HOKUHEKI",
+   "name": "Nordwand (屏風岩北壁)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1944,
+   "erstbegeher": [
+    "伊藤洋平"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": false,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Nord Einstieg Nordwand",
+     "lat": 36.3085,
+     "lon": 137.6867,
+     "z": 1885,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nord Nordwand Mitte",
+     "lat": 36.3055,
+     "lon": 137.6822,
+     "z": 1950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2995,
+     "lon": 137.6785,
+     "z": 2565,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Untere Nordwand",
+     "von_z": 1885,
+     "bis_z": 1950,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Obere Nordwand",
+     "von_z": 1950,
+     "bis_z": 2565,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1944 erstmals durch 伊藤洋平. Nur Name und Jahr belegt, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (屏風岩北壁)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_WASEDA",
+   "name": "Waseda Sporn (早稲田尾根)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1947,
+   "erstbegeher": [
+    "早稲田大学"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "IV",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Waseda Einstieg Waseda Sporn",
+     "lat": 36.306,
+     "lon": 137.683,
+     "z": 1780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Waseda Sporn Mitte",
+     "lat": 36.3025,
+     "lon": 137.6795,
+     "z": 2310,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2995,
+     "lon": 137.6785,
+     "z": 2565,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Sporn",
+     "von_z": 1780,
+     "bis_z": 2310,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Oberer Sporn",
+     "von_z": 2310,
+     "bis_z": 2565,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1947 von Studenten der Universität Waseda im Belagerungsstil begangen. Lage, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (早稲田尾根)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_KEIO",
+   "name": "Keio Grat (慶応稜)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1922,
+   "erstbegeher": [
+    "佐藤久一郎"
+   ],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "keine Angabe",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Keio Fuß des Keio Grats",
+     "lat": 36.2978,
+     "lon": 137.684,
+     "z": 1960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Keio Keio Grat Mitte",
+     "lat": 36.2988,
+     "lon": 137.6812,
+     "z": 2250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2995,
+     "lon": 137.6785,
+     "z": 2565,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Grat",
+     "von_z": 1960,
+     "bis_z": 2250,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    },
+    {
+     "name": "Oberer Grat",
+     "von_z": 2250,
+     "bis_z": 2565,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.ne.jp/asahi/gamera/climb/histry.htm"
+   ],
+   "offen": "1922 erstmals durch 佐藤久一郎, eine der frühen Begehungen am Byōbu. Lage, Linie und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://www.ne.jp/asahi/gamera/climb/histry.htm (慶応稜)"
+   ],
+   "vor_1963": true,
+   "jahr_genau": "belegt",
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_LEICHTESTER_WEG",
+   "name": "Leichtester Weg von Karasawa",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergpfad, Grad nicht angegeben",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Leicht Hang über Karasawa",
+     "lat": 36.2945,
+     "lon": 137.669,
+     "z": 2305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Sattel Byobu",
+     "lat": 36.2935,
+     "lon": 137.6735,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Leicht Byobu Ohr",
+     "lat": 36.298,
+     "lon": 137.6775,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2995,
+     "lon": 137.6785,
+     "z": 2565,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung vom Kessel Karasawa",
+     "von_z": 2305,
+     "bis_z": 2395,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+    },
+    {
+     "name": "Rücken zum Vorgipfel",
+     "von_z": 2395,
+     "bis_z": 2470,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 2470,
+     "bis_z": 2565,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://kyokarakimiwa.com/byobu-unryo-1/",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "Eine Seite sagt nur, dass man vom Kopf über Karasawa zurückgeht. Verlauf, Punkte und Grad geschätzt.",
+   "gesucht": [
+    "Seite geöffnet https://kyokarakimiwa.com/byobu-unryo-1/ (屏風の頭から涸沢)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende"
+  },
+  {
+   "id": "MM_NEU_BYOBU_ABSTIEG",
+   "name": "Abstieg nach Karasawa",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": [],
+   "rang_bis_1962": 6,
+   "frei_bis_1962": true,
+   "grad_original": "Bergpfad, Grad nicht angegeben",
+   "grad_uiaa": "I",
+   "wert_fels": 1,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Abstieg Hang über Karasawa",
+     "lat": 36.2945,
+     "lon": 137.669,
+     "z": 2305,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Sattel Byobu",
+     "lat": 36.2935,
+     "lon": 137.6735,
+     "z": 2395,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abstieg Byobu Ohr",
+     "lat": 36.298,
+     "lon": 137.6775,
+     "z": 2470,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.2995,
+     "lon": 137.6785,
+     "z": 2565,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Querung vom Kessel Karasawa",
+     "von_z": 2305,
+     "bis_z": 2395,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+    },
+    {
+     "name": "Rücken zum Vorgipfel",
+     "von_z": 2395,
+     "bis_z": 2470,
+     "baustein": "Weg und Geröll",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+    },
+    {
+     "name": "Zum höchsten Punkt",
+     "von_z": 2470,
+     "bis_z": 2565,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 30,
+     "griffe": 1,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://kyokarakimiwa.com/byobu-unryo-1/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://kyokarakimiwa.com/byobu-unryo-1/",
+    "https://ja.wikipedia.org/wiki/穂高岳"
+   ],
+   "offen": "Wegpunkte in Aufstiegsrichtung. Verlauf geschätzt. Aus der Wand wird meist abgeseilt.",
+   "gesucht": [
+    "Seite geöffnet https://kyokarakimiwa.com/byobu-unryo-1/ (屏風の頭から涸沢)"
+   ],
+   "vor_1963": true,
+   "verlauf": "gelaende",
+   "gleich_wie": "MM_NEU_BYOBU_LEICHTESTER_WEG"
+  }
+ ],
+ "bemerkung_fehlend": "Weitere neuere Linien an der Ostwand nicht einzeln belegt. Gestein nicht belegt."
+}

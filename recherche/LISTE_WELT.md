@@ -443,7 +443,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 ### Stück 40.1 Hida-Gebirge, Hotaka-dake (4 Ziele, 4 Einträge)
 
 - [ ] Kita-Hotaka-dake mit Takidani (3106 m), 0, `recherche/massiv_49/NEU_Hida-Gebirge_Kita-Hotaka-dake mit Takidani.json`
-- [ ] Byōbu-iwa am Hotaka (2565 m), 0, `recherche/massiv_49/NEU_Hida-Gebirge_Byōbu-iwa am Hotaka.json`
+- [x] Byōbu-iwa am Hotaka (2565 m), 0, `recherche/massiv_49/NEU_Hida-Gebirge_Byōbu-iwa am Hotaka.json`
 - [ ] Hotaka-dake (3190 m), 2, `recherche/massiv_49/OBJ_EAST_ASIA_OCEANIA_JAPAN_HOTAKA_DAKE.json`
 - [x] Mount Yari (3180 m), 2, `recherche/massiv_49/OBJ_EAST_ASIA_OCEANIA_JAPAN_MOUNT_YARI.json`
 
