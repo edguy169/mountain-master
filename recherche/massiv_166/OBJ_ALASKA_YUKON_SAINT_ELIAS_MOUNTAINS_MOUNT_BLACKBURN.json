@@ -1,0 +1,1677 @@
+{
+ "ziel": "OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BLACKBURN",
+ "name": "Mount Blackburn",
+ "hoehe": 4996,
+ "lat": 61.73167,
+ "lon": -143.43306,
+ "gestein": [],
+ "orte": [],
+ "routen": [
+  {
+   "id": "ROUTE_MOUNT_BLACKBURN_NORTHWEST_RIDGE_KENNICOTT_GLACIER_ROUTE",
+   "name": "Nordwestgrat vom Nabesna-Gletscher (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Bruce Gilbert, Dick Wahlstrom, Hans Gmoser, Adolf Bitterlich, Leon Blumer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade II, AI3",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf einem Seitengletscher des Nabesna (etwa 7.000 Fuß)",
+     "lat": 61.79,
+     "lon": -143.39,
+     "z": 2144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspass (etwa 7.500 Fuß)",
+     "lat": 61.777,
+     "lon": -143.41,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordwestgrat (etwa 10.500 Fuß)",
+     "lat": 61.768,
+     "lon": -143.472,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisturm im Grat",
+     "lat": 61.7592,
+     "lon": -143.46,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau (etwa 14.000 Fuß)",
+     "lat": 61.7552,
+     "lon": -143.457,
+     "z": 4274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mit Ski zum Felspass",
+     "von_z": 2144,
+     "bis_z": 2303,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Unter der Nordwand durch bis zum Sattel",
+     "von_z": 2303,
+     "bis_z": 3276,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Grat bis zum etwa 18 m hohen Eisturm",
+     "von_z": 3276,
+     "bis_z": 4082,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Eisturm durch einen Kamin im Eis, dann steile Hänge",
+     "von_z": 4082,
+     "bis_z": 4274,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Langer Schlussanstieg",
+     "von_z": 4274,
+     "bis_z": 4996,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195923700",
+    "https://en.wikipedia.org/wiki/Mount_Blackburn",
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Mount Blackburn first ascent 1958 northwest ridge Gmoser Blumer Wahlstrom Nabesna Glacier",
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195923700 (Nordwestgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Blackburn (Nordwestgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Nordwestgrat)"
+   ],
+   "offen": "Gipfel am 30. Mai 1958. Der Name in der Spielliste nennt den Kennicott-Gletscher, der Weg kommt aber von Norden vom Nabesna-Gletscher. 1935 und Ronald Wright in der Spielliste sind falsch. Lage der Punkte geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_BLACKBURN_EAST_RIDGE",
+   "name": "Ostgrat über Rime Peak",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1982,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Craig Gaskill, Michael Ruckhaus, Glenn Ruckhaus, David Johns",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Nabesna-Gletscher unter dem Rime Peak",
+     "lat": 61.77,
+     "lon": -143.29,
+     "z": 2678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rime Peak",
+     "lat": 61.74667,
+     "lon": -143.30643,
+     "z": 3866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Senke im Ostgrat",
+     "lat": 61.7446,
+     "lon": -143.3148,
+     "z": 3634,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Ostgrat",
+     "lat": 61.7316,
+     "lon": -143.3468,
+     "z": 4473,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Kennedy Peak)",
+     "lat": 61.72514,
+     "lon": -143.38875,
+     "z": 4964,
+     "genau": "belegt"
+    },
+    {
+     "name": "Senke zwischen den Gipfeln",
+     "lat": 61.7276,
+     "lon": -143.4241,
+     "z": 4818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steiler Aufstieg auf den Rime Peak",
+     "von_z": 2678,
+     "bis_z": 3866,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf"
+    },
+    {
+     "name": "Runter in die Senke",
+     "von_z": 3866,
+     "bis_z": 3634,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf"
+    },
+    {
+     "name": "Messerscharfer Grat mit Wechten",
+     "von_z": 3634,
+     "bis_z": 4473,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 4473,
+     "bis_z": 4964,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf"
+    },
+    {
+     "name": "Runter zwischen die Gipfel",
+     "von_z": 4964,
+     "bis_z": 4818,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf"
+    },
+    {
+     "name": "Hinauf zum Hauptgipfel",
+     "von_z": 4818,
+     "bis_z": 4996,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf",
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "\"Blackburn\" AAJ 1983 east ridge ascent Wrangell 1982 four Americans Rime Peak",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "Seite geöffnet https://mail.alpinejournal.org.uk/Contents/Contents_1983_files/AJ%201983%20207%20Carter%20N%20America.pdf (Ostgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Ostgrat)"
+   ],
+   "offen": "Jahr 1982 nach der Jahresübersicht. Schon 1958 wurde der Grat bis etwa 14.000 Fuß erkundet und verworfen. Zwischen den Punkten geht es mehrmals runter. Verlauf der Punkte und Schwierigkeit geschätzt."
+  },
+  {
+   "id": "ROUTE_MOUNT_BLACKBURN_NORTH_FACE_NABESNA_SIDE",
+   "name": "Nordwand von der Nabesna-Seite",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1996,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordwand",
+     "lat": 61.755,
+     "lon": -143.4,
+     "z": 3045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordwand",
+     "lat": 61.743,
+     "lon": -143.415,
+     "z": 4057,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ausstieg oben in der Nordwand",
+     "lat": 61.738,
+     "lon": -143.425,
+     "z": 4444,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 3045,
+     "bis_z": 4057,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 4057,
+     "bis_z": 4444,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4444,
+     "bis_z": 4996,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Mount Blackburn north face solo climb 1996 first ascent north face Nabesna",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "\"Blackburn\" 1993 south rib first ascent Canadian Alpine Journal OR AAJ 1994 Wrangell Sassara Staeheli new route northeast face",
+    "Mount Blackburn first ascent 1958 northwest ridge Gmoser Blumer Wahlstrom Nabesna Glacier",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Nordwand)"
+   ],
+   "offen": "Nur der Name ist belegt. SummitPost erwähnt, dass 1996 ein einzelner Bergsteiger die Nordwand geklettert haben soll, ohne Namen. Verlauf und Schwierigkeit ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_OSTFLANKE_1912",
+   "name": "Ostflanke zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1912,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Dora Keen, George Handy",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kennicott-Gletscher unter der Ostflanke",
+     "lat": 61.665,
+     "lon": -143.3,
+     "z": 2385,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schneehöhlen in der Ostflanke (etwa 3.780 m)",
+     "lat": 61.71,
+     "lon": -143.36,
+     "z": 3704,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Ostflanke",
+     "lat": 61.72,
+     "lon": -143.375,
+     "z": 4403,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Kennedy Peak)",
+     "lat": 61.72514,
+     "lon": -143.38875,
+     "z": 4964,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zerrissene Flanke mit Eisbrüchen",
+     "von_z": 2385,
+     "bis_z": 3704,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Blackburn"
+    },
+    {
+     "name": "Steile Hänge",
+     "von_z": 3704,
+     "bis_z": 4403,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Blackburn"
+    },
+    {
+     "name": "Zum Ostgipfel",
+     "von_z": 4403,
+     "bis_z": 4964,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://en.wikipedia.org/wiki/Mount_Blackburn"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://en.wikipedia.org/wiki/Mount_Blackburn",
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "Mount Blackburn first ascent 1958 northwest ridge Gmoser Blumer Wahlstrom Nabesna Glacier",
+    "AAJ Mount Blackburn southeast ridge first ascent 1974 Alaskans Kennedy Peak",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Blackburn (Ostflanke)",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Ostflanke)"
+   ],
+   "offen": "Endet auf dem Ostgipfel, damals für den höchsten Punkt gehalten. Gilt heute wegen Gletscherschwund als nicht mehr machbar. Verlauf der Punkte geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_SUEDOSTGRAT",
+   "name": "Südostgrat über den Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "Gerry Roach",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 2,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Ansatz des Südostgrats (etwa 9.000 Fuß)",
+     "lat": 61.675,
+     "lon": -143.36,
+     "z": 3035,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Südostgrat",
+     "lat": 61.696,
+     "lon": -143.3768,
+     "z": 4284,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Aufschwung im Südostgrat",
+     "lat": 61.708,
+     "lon": -143.3888,
+     "z": 4658,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Kennedy Peak)",
+     "lat": 61.72514,
+     "lon": -143.38875,
+     "z": 4964,
+     "genau": "belegt"
+    },
+    {
+     "name": "Senke zwischen den Gipfeln",
+     "lat": 61.7276,
+     "lon": -143.4241,
+     "z": 4818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Grat",
+     "von_z": 3035,
+     "bis_z": 4284,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Aufschwung",
+     "von_z": 4284,
+     "bis_z": 4658,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Zum Ostgipfel",
+     "von_z": 4658,
+     "bis_z": 4964,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Runter zwischen die Gipfel",
+     "von_z": 4964,
+     "bis_z": 4818,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Hinauf zum Hauptgipfel",
+     "von_z": 4818,
+     "bis_z": 4996,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Gerry Roach 1977 East Blackburn Southeast Ridge American Alpine Journal Kennedy Peak",
+    "Gerry Roach Blackburn 1977 traverse East Peak southeast ridge Kuskulana AAJ 1978 climbs and expeditions",
+    "\"Mount Blackburn\" 1977 first traverse East Peak Gerry Roach Barbara Roach southeast ridge",
+    "AAJ Mount Blackburn southeast ridge first ascent 1974 Alaskans Kennedy Peak",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Südostgrat)",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/mountaineering-club-of-alaska-8/ (Südostgrat)"
+   ],
+   "offen": "Gruppe aus fünf Amerikanern unter Gerry Roach, zweite Besteigung des Ostgipfels und erste Überschreitung. Zwischen den Gipfeln geht es ein Stück runter. Die Tabelle bei SummitPost nennt schon 1974 eine Begehung dieses Grats durch fünf Leute aus Alaska, das widerspricht sich. Verlauf der Punkte geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_NORDOSTWAND",
+   "name": "Neuer Weg durch die Nordostwand",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "jahr_genau": false,
+   "vor_1963": false,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordostwand",
+     "lat": 61.745,
+     "lon": -143.36,
+     "z": 3043,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte der Nordostwand",
+     "lat": 61.737,
+     "lon": -143.37,
+     "z": 3775,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ostgipfel (Kennedy Peak)",
+     "lat": 61.72514,
+     "lon": -143.38875,
+     "z": 4964,
+     "genau": "belegt"
+    },
+    {
+     "name": "Senke zwischen den Gipfeln",
+     "lat": 61.7276,
+     "lon": -143.4241,
+     "z": 4818,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 3043,
+     "bis_z": 3775,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 3775,
+     "bis_z": 4964,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    },
+    {
+     "name": "Runter zwischen die Gipfel",
+     "von_z": 4964,
+     "bis_z": 4818,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 25,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    },
+    {
+     "name": "Hinauf zum Hauptgipfel",
+     "von_z": 4818,
+     "bis_z": 4996,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+   ],
+   "gesucht": [
+    "\"Blackburn\" 1993 south rib first ascent Canadian Alpine Journal OR AAJ 1994 Wrangell Sassara Staeheli new route northeast face",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/ (Nordostwand)"
+   ],
+   "offen": "Nur der Name ist belegt. Der Bericht erschien 1994 und nennt keine Namen; ob der Hauptgipfel erreicht wurde, steht nicht da. Jahr aus dem Erscheinungsjahr abgeleitet. Verlauf ganz geschätzt, mit Stück runter zwischen den Gipfeln."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_SUEDWESTFLANKE",
+   "name": "Südwestflanke",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "jahr_genau": false,
+   "vor_1963": false,
+   "erstbegeher": "Dave Custer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Kuskulana-Gletscher im Südwesten",
+     "lat": 61.695,
+     "lon": -143.49,
+     "z": 2691,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unteres Drittel der Südwestflanke",
+     "lat": 61.71,
+     "lon": -143.47,
+     "z": 3867,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberkante der Südwestflanke",
+     "lat": 61.72,
+     "lon": -143.455,
+     "z": 4455,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Steile Rinnen und Hänge",
+     "von_z": 2691,
+     "bis_z": 3867,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    },
+    {
+     "name": "Flanke",
+     "von_z": 3867,
+     "bis_z": 4455,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 4455,
+     "bis_z": 4996,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/"
+   ],
+   "gesucht": [
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "\"Blackburn\" 1993 south rib first ascent Canadian Alpine Journal OR AAJ 1994 Wrangell Sassara Staeheli new route northeast face",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/north-america-united-states-alaska-wrangell-saint-elias-climbs/ (Südwestflanke)"
+   ],
+   "offen": "Nur der Name ist belegt: Besteigung der Südwestflanke durch Dave Custer, Bericht erschienen 1994. Jahr aus dem Erscheinungsjahr abgeleitet. Verlauf ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_SUEDRIPPE",
+   "name": "Südrippe",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1993,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Gletscher unter der Südrippe",
+     "lat": 61.695,
+     "lon": -143.42,
+     "z": 2939,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Südrippe",
+     "lat": 61.705,
+     "lon": -143.415,
+     "z": 3447,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Ende der Südrippe",
+     "lat": 61.72,
+     "lon": -143.425,
+     "z": 4479,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zur Rippe",
+     "von_z": 2939,
+     "bis_z": 3447,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Rippe aus Fels und Eis",
+     "von_z": 3447,
+     "bis_z": 4479,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "steinschlag",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Gipfelgrat",
+     "von_z": 4479,
+     "bis_z": 4996,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "\"Blackburn\" 1993 south rib first ascent Canadian Alpine Journal OR AAJ 1994 Wrangell Sassara Staeheli new route northeast face",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Südrippe)"
+   ],
+   "offen": "Nur der Name ist belegt: vier Amerikaner, 1993. Verlauf ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_SUEDSEITE_1978",
+   "name": "Von Süden (1978)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Oberer Kuskulana-Gletscher unter der Südwand",
+     "lat": 61.7,
+     "lon": -143.44,
+     "z": 3287,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Steilstufe der Südseite",
+     "lat": 61.715,
+     "lon": -143.445,
+     "z": 4109,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Eisfälle der Südseite",
+     "von_z": 3287,
+     "bis_z": 4109,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Gipfelflanke",
+     "von_z": 4109,
+     "bis_z": 4996,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "AAJ 1979 Mount Blackburn south side ascent 1978 new route",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Südseite 1978)"
+   ],
+   "offen": "Nur der Name ist belegt: drei Amerikaner, 1978. Verlauf ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_NORDGRAT_VON_WESTEN",
+   "name": "Nordgrat von Westen",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1999,
+   "jahr_genau": "belegt",
+   "vor_1963": false,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Erster Arm des Kuskulana-Gletschers",
+     "lat": 61.76,
+     "lon": -143.5,
+     "z": 2355,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hang zum Nordgrat",
+     "lat": 61.755,
+     "lon": -143.475,
+     "z": 3570,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat",
+     "lat": 61.7532,
+     "lon": -143.454,
+     "z": 4363,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Flanke von Westen",
+     "von_z": 2355,
+     "bis_z": 3570,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Zum Grat",
+     "von_z": 3570,
+     "bis_z": 4363,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    },
+    {
+     "name": "Nordgrat",
+     "von_z": 4363,
+     "bis_z": 4996,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/mount-blackburn/260686"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Mount Blackburn 1999 new route north ridge from west first arm AAJ 2001",
+    "AAJ 2001 Mount Blackburn new route north ridge First Arm Kuskulana 1999 Alaskans",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Nordgrat von Westen)"
+   ],
+   "offen": "Nur der Name ist belegt: drei Leute aus Alaska, 1999. Verlauf ganz geschätzt."
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_VERSUCH_NORDOSTGRAT",
+   "name": "Japanischer Versuch am Nordostgrat",
+   "art": "ATTEMPT",
+   "wichtig": "C",
+   "jahr": null,
+   "jahr_genau": null,
+   "vor_1963": null,
+   "erstbegeher": "",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "ohne Grad",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Lager am Nabesna-Gletscher unter dem Rime Peak",
+     "lat": 61.77,
+     "lon": -143.29,
+     "z": 2678,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rime Peak",
+     "lat": 61.74667,
+     "lon": -143.30643,
+     "z": 3866,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Ostgrat",
+     "lat": 61.7316,
+     "lon": -143.3468,
+     "z": 4473,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Aufstieg zum Grat",
+     "von_z": 2678,
+     "bis_z": 3866,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/accidents/alaska-wrangell-range/"
+    },
+    {
+     "name": "Grat bis etwa 14.000 Fuß",
+     "von_z": 3866,
+     "bis_z": 4473,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/accidents/alaska-wrangell-range/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/accidents/alaska-wrangell-range/"
+   ],
+   "gesucht": [
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "\"Blackburn\" AAJ 1983 east ridge ascent Wrangell 1982 four Americans Rime Peak",
+    "\"Blackburn\" 1993 south rib first ascent Canadian Alpine Journal OR AAJ 1994 Wrangell Sassara Staeheli new route northeast face",
+    "Seite geöffnet https://americanalpineclub.org/publications/accidents/alaska-wrangell-range/ (Versuch Nordostgrat)"
+   ],
+   "offen": "Sechs Studenten aus Tokio kamen am 26. Mai und 2. Juni bis etwa 14.000 Fuß und wichen dann auf die Atna Peaks aus. Der Bericht erschien 1968, das Jahr selbst steht nicht im Text. Verlauf geschätzt.",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Nordwestgrat)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Bruce Gilbert, Dick Wahlstrom, Hans Gmoser, Adolf Bitterlich, Leon Blumer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade II, AI3",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf einem Seitengletscher des Nabesna (etwa 7.000 Fuß)",
+     "lat": 61.79,
+     "lon": -143.39,
+     "z": 2144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspass (etwa 7.500 Fuß)",
+     "lat": 61.777,
+     "lon": -143.41,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordwestgrat (etwa 10.500 Fuß)",
+     "lat": 61.768,
+     "lon": -143.472,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisturm im Grat",
+     "lat": 61.7592,
+     "lon": -143.46,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau (etwa 14.000 Fuß)",
+     "lat": 61.7552,
+     "lon": -143.457,
+     "z": 4274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mit Ski zum Felspass",
+     "von_z": 2144,
+     "bis_z": 2303,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Unter der Nordwand durch bis zum Sattel",
+     "von_z": 2303,
+     "bis_z": 3276,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Grat bis zum etwa 18 m hohen Eisturm",
+     "von_z": 3276,
+     "bis_z": 4082,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Eisturm durch einen Kamin im Eis, dann steile Hänge",
+     "von_z": 4082,
+     "bis_z": 4274,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Langer Schlussanstieg",
+     "von_z": 4274,
+     "bis_z": 4996,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195923700",
+    "https://en.wikipedia.org/wiki/Mount_Blackburn",
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Mount Blackburn first ascent 1958 northwest ridge Gmoser Blumer Wahlstrom Nabesna Glacier",
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195923700 (Nordwestgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Blackburn (Nordwestgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Nordwestgrat)"
+   ],
+   "offen": "Wikipedia nennt den Nordgrat, auch Nordwestgrat genannt, als leichtesten Weg.",
+   "gleich_wie": "ROUTE_MOUNT_BLACKBURN_NORTHWEST_RIDGE_KENNICOTT_GLACIER_ROUTE"
+  },
+  {
+   "id": "MM_NEU_MOUNT_BLACKBURN_ABSTIEG",
+   "name": "Abstieg über den Nordwestgrat",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "vor_1963": true,
+   "erstbegeher": "Bruce Gilbert, Dick Wahlstrom, Hans Gmoser, Adolf Bitterlich, Leon Blumer",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Alaska Grade II, AI3",
+   "grad_uiaa": "",
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Landeplatz auf einem Seitengletscher des Nabesna (etwa 7.000 Fuß)",
+     "lat": 61.79,
+     "lon": -143.39,
+     "z": 2144,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Felspass (etwa 7.500 Fuß)",
+     "lat": 61.777,
+     "lon": -143.41,
+     "z": 2303,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordwestgrat (etwa 10.500 Fuß)",
+     "lat": 61.768,
+     "lon": -143.472,
+     "z": 3276,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Eisturm im Grat",
+     "lat": 61.7592,
+     "lon": -143.46,
+     "z": 4082,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Plateau (etwa 14.000 Fuß)",
+     "lat": 61.7552,
+     "lon": -143.457,
+     "z": 4274,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Mount Blackburn",
+     "lat": 61.73167,
+     "lon": -143.43306,
+     "z": 4996,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Mit Ski zum Felspass",
+     "von_z": 2144,
+     "bis_z": 2303,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Unter der Nordwand durch bis zum Sattel",
+     "von_z": 2303,
+     "bis_z": 3276,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Grat bis zum etwa 18 m hohen Eisturm",
+     "von_z": 3276,
+     "bis_z": 4082,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Eisturm durch einen Kamin im Eis, dann steile Hänge",
+     "von_z": 4082,
+     "bis_z": 4274,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    },
+    {
+     "name": "Langer Schlussanstieg",
+     "von_z": 4274,
+     "bis_z": 4996,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wetter",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12195923700"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12195923700",
+    "https://en.wikipedia.org/wiki/Mount_Blackburn",
+    "https://www.summitpost.org/mount-blackburn/260686"
+   ],
+   "gesucht": [
+    "Mount Blackburn first ascent 1958 northwest ridge Gmoser Blumer Wahlstrom Nabesna Glacier",
+    "Mount Blackburn Alaska climbing routes new route American Alpine Journal Kennicott north ridge southeast face",
+    "Mt. Blackburn AAJ first ascent southwest ridge OR south face OR Kuskulana 1990s 2000s new route Alaska Wrangell",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12195923700 (Nordwestgrat)",
+    "Seite geöffnet https://en.wikipedia.org/wiki/Mount_Blackburn (Nordwestgrat)",
+    "Seite geöffnet https://www.summitpost.org/mount-blackburn/260686 (Nordwestgrat)"
+   ],
+   "offen": "Üblicher Abstieg ist der Normalweg zurück zum Nabesna-Gletscher; die Erstbesteiger seilten sich am Eisturm ab.",
+   "gleich_wie": "ROUTE_MOUNT_BLACKBURN_NORTHWEST_RIDGE_KENNICOTT_GLACIER_ROUTE"
+  }
+ ]
+}

@@ -1286,7 +1286,7 @@ Es gelten derselbe Auftrag und dieselben Regeln wie für Welle 1 (`recherche/AUF
 
 ### Stück 203.1 Saint Elias Mountains, Mount Blackburn (1 Ziele, 3 Einträge)
 
-- [ ] Mount Blackburn (4996 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BLACKBURN.json`
+- [x] Mount Blackburn (4996 m), 3, `recherche/massiv_166/OBJ_ALASKA_YUKON_SAINT_ELIAS_MOUNTAINS_MOUNT_BLACKBURN.json`
 
 ### Stück 260.1 California Cascades (1 Ziele, 4 Einträge)
 
