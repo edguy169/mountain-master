@@ -304,7 +304,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 180.1 Cornwall, Felsen, Land’s End ohne Lage, Bosigran ohne Lage
 - [x] 195.1 Stolby bei Krasnojarsk, Felsen
 - [ ] 194.1 Shawangunks, Felsen, The Trapps ohne Lage
-- [ ] 196.1 Suesca, Felsen, Rocas de Suesca ohne Lage
+- [x] 196.1 Suesca, Felsen, Rocas de Suesca ohne Lage
 - [ ] 43.2 Ogawayama, Yaneiwa, Felsen
 - [x] 170.1 Mount Piddington, Felsen, Gipfel weit weg: Mount Piddington climbing area 2,8 km
 - [x] 176.1 Arapiles und Grampians, Mount Arapiles, Felsen

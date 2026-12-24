@@ -1,0 +1,509 @@
+{
+ "nr": 156,
+ "name": "Ogawayama, Yaneiwa",
+ "ordner": "massiv_156_ogawayama_yaneiwa",
+ "stueck": "43.2",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32654,
+ "halbkugel": "N",
+ "scan_quellen": [
+  "japan_1m",
+  "japan",
+  "copernicus"
+ ],
+ "hoehen_name": "DEM1A, Geospatial Information Authority of Japan (1 m)",
+ "hinweise_hoehen": [
+  "DEM1A, Geospatial Information Authority of Japan (1 m), frei mit Nennung GSI",
+  "Höhen der GSI (5 bis 10 m), frei mit Nennung",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 302,
+ "baumgrenze": 3200,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.68,
+  0.62,
+  0.54
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Ogawayama|Yaneiwa",
+   "name": "Yaneiwa",
+   "lat": 35.915067,
+   "lon": 138.635939,
+   "z": 1893
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "yaneiwa",
+   "name": "Yaneiwa",
+   "nullpunkt": [
+    286873,
+    3977023
+   ],
+   "umkreis_m": 79,
+   "recherche": "NEU_Ogawayama_Yaneiwa",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 8.4,
+   "hoehe_m": 22,
+   "tiefe": 243,
+   "absatz_m": 20,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -41.5,
+     8.5
+    ],
+    [
+     -44.5,
+     6.2
+    ],
+    [
+     -48.4,
+     5.2
+    ],
+    [
+     -52.0,
+     3.5
+    ],
+    [
+     -53.5,
+     -0.2
+    ],
+    [
+     -52.9,
+     -4.2
+    ],
+    [
+     -53.1,
+     -8.2
+    ],
+    [
+     -54.8,
+     -11.8
+    ],
+    [
+     -57.1,
+     -15.1
+    ],
+    [
+     -60.5,
+     -17.3
+    ],
+    [
+     -63.2,
+     -20.3
+    ],
+    [
+     -64.4,
+     -23.3
+    ],
+    [
+     -61.5,
+     -26.1
+    ],
+    [
+     -58.9,
+     -29.2
+    ],
+    [
+     -57.4,
+     -32.9
+    ],
+    [
+     -57.3,
+     -36.8
+    ],
+    [
+     -60.1,
+     -39.7
+    ],
+    [
+     -63.8,
+     -41.2
+    ],
+    [
+     -66.3,
+     -44.2
+    ],
+    [
+     -63.0,
+     -45.2
+    ],
+    [
+     -59.1,
+     -44.4
+    ],
+    [
+     -56.6,
+     -47.3
+    ],
+    [
+     -56.8,
+     -51.3
+    ],
+    [
+     -58.1,
+     -55.0
+    ],
+    [
+     -61.3,
+     -57.5
+    ],
+    [
+     -61.7,
+     -61.3
+    ],
+    [
+     -60.4,
+     -65.1
+    ],
+    [
+     -59.7,
+     -69.1
+    ],
+    [
+     -58.9,
+     -73.0
+    ],
+    [
+     -58.0,
+     -77.0
+    ],
+    [
+     -58.8,
+     -80.9
+    ],
+    [
+     -60.1,
+     -82.5
+    ]
+   ],
+   "oben": [
+    [
+     4.2,
+     89.4
+    ],
+    [
+     55.7,
+     101.6
+    ],
+    [
+     56.7,
+     72.1
+    ],
+    [
+     56.6,
+     35.8
+    ],
+    [
+     73.7,
+     35.5
+    ],
+    [
+     95.6,
+     17.4
+    ],
+    [
+     103.7,
+     -31.4
+    ],
+    [
+     103.0,
+     -82.9
+    ],
+    [
+     105.0,
+     -140.1
+    ],
+    [
+     99.1,
+     -187.4
+    ],
+    [
+     90.9,
+     -162.2
+    ],
+    [
+     69.9,
+     -141.0
+    ],
+    [
+     76.6,
+     -89.9
+    ],
+    [
+     84.0,
+     -30.0
+    ],
+    [
+     76.3,
+     5.2
+    ],
+    [
+     65.8,
+     -29.9
+    ],
+    [
+     48.5,
+     -46.6
+    ],
+    [
+     43.9,
+     -20.6
+    ],
+    [
+     29.6,
+     3.8
+    ],
+    [
+     10.8,
+     26.5
+    ],
+    [
+     10.8,
+     -8.7
+    ],
+    [
+     22.2,
+     -70.7
+    ],
+    [
+     7.1,
+     -119.3
+    ],
+    [
+     -6.1,
+     -164.0
+    ],
+    [
+     -22.9,
+     -162.7
+    ],
+    [
+     -46.0,
+     -114.5
+    ],
+    [
+     -88.7,
+     -97.9
+    ],
+    [
+     -87.4,
+     -74.0
+    ],
+    [
+     -64.3,
+     -87.6
+    ],
+    [
+     -60.7,
+     -83.2
+    ],
+    [
+     -60.7,
+     -83.1
+    ],
+    [
+     -60.7,
+     -83.1
+    ]
+   ],
+   "umriss": "gerechnet",
+   "streifen": [
+    {
+     "name": "MM_NEU_YANEIWA_KANAGAWA",
+     "bei": [
+      -44.7,
+      6.2
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_LEMON",
+     "bei": [
+      -52.4,
+      2.6
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_JMCC",
+     "bei": [
+      -53.0,
+      -6.0
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_TSUKIGATA",
+     "bei": [
+      -56.3,
+      -14.0
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_PLASMA",
+     "bei": [
+      -62.8,
+      -19.8
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_AMASHOKU",
+     "bei": [
+      -63.3,
+      -41.1
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_NAMAKI",
+     "bei": [
+      -62.1,
+      -45.0
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_KUMO",
+     "bei": [
+      -57.2,
+      -52.4
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_JETSTREAM",
+     "bei": [
+      -61.5,
+      -61.8
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_SELECTION",
+     "bei": [
+      -59.4,
+      -70.3
+     ]
+    },
+    {
+     "name": "MM_NEU_YANEIWA_LEICHTESTER_WEG",
+     "bei": [
+      -58.4,
+      -78.9
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_YANEIWA_SELECTION": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -59.4,
+     -70.3
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_KANAGAWA": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -44.7,
+     6.2
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_LEMON": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -52.4,
+     2.6
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_KUMO": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -57.2,
+     -52.4
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_JETSTREAM": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -61.5,
+     -61.8
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_AMASHOKU": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -63.3,
+     -41.1
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_NAMAKI": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -62.1,
+     -45.0
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_JMCC": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -53.0,
+     -6.0
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_TSUKIGATA": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -56.3,
+     -14.0
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_PLASMA": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -62.8,
+     -19.8
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_LEICHTESTER_WEG": {
+   "wand": "yaneiwa",
+   "bei": [
+    [
+     -58.4,
+     -78.9
+    ]
+   ]
+  },
+  "MM_NEU_YANEIWA_ABSTIEG": "folgt:MM_NEU_YANEIWA_LEICHTESTER_WEG"
+ },
+ "offen_punkte": [
+  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt."
+ ]
+}

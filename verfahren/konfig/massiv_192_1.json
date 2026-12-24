@@ -1,0 +1,435 @@
+{
+ "nr": 158,
+ "name": "Peilstein",
+ "ordner": "massiv_158_peilstein",
+ "stueck": "192.1",
+ "art": "Klettergarten",
+ "welle": 3,
+ "landschaft": "klettergarten",
+ "epsg": 32633,
+ "halbkugel": "N",
+ "scan_quellen": [
+  "oesterreich",
+  "copernicus"
+ ],
+ "hoehen_name": "ALS-DTM, Bundesamt für Eich- und Vermessungswesen (1 m)",
+ "hinweise_hoehen": [
+  "ALS-DTM, Bundesamt für Eich- und Vermessungswesen (1 m), CC BY 4.0, Nennung BEV",
+  "Copernicus DEM GLO-30 (30 m), frei auch für Verkauf, Nennung ESA und Copernicus"
+ ],
+ "hauptwind_grad": 259,
+ "baumgrenze": 1950,
+ "gestein": {
+  "standard": "Sandstein",
+  "fest": 0
+ },
+ "felsfarbe": [
+  0.68,
+  0.62,
+  0.54
+ ],
+ "gipfel": [
+  {
+   "id": "NEU|Peilstein|Peilstein",
+   "name": "Peilstein",
+   "lat": 48.01489,
+   "lon": 16.050003,
+   "z": 703
+  }
+ ],
+ "wege_zwischen": [],
+ "felsen": [
+  {
+   "kurz": "peilstein",
+   "name": "Peilstein",
+   "nullpunkt": [
+    578444,
+    5318503
+   ],
+   "umkreis_m": 66,
+   "recherche": "NEU_Peilstein_Peilstein",
+   "netz_m": 1,
+   "feld_min_m": 10.2,
+   "breite_m": 11.0,
+   "hoehe_m": 22,
+   "tiefe": 114,
+   "absatz_m": 13,
+   "glatt": 5,
+   "mind_hoehe": 8,
+   "flanke": 2,
+   "fuss": [
+    [
+     -262.5,
+     -102.4
+    ],
+    [
+     -266.8,
+     -104.9
+    ],
+    [
+     -270.4,
+     -108.5
+    ],
+    [
+     -272.8,
+     -112.9
+    ],
+    [
+     -273.8,
+     -117.8
+    ],
+    [
+     -275.4,
+     -122.6
+    ],
+    [
+     -278.9,
+     -126.2
+    ],
+    [
+     -280.4,
+     -130.9
+    ],
+    [
+     -282.2,
+     -135.4
+    ],
+    [
+     -286.2,
+     -138.6
+    ],
+    [
+     -290.1,
+     -141.8
+    ],
+    [
+     -294.6,
+     -144.1
+    ],
+    [
+     -299.0,
+     -146.5
+    ],
+    [
+     -303.9,
+     -148.0
+    ],
+    [
+     -307.5,
+     -151.4
+    ],
+    [
+     -310.4,
+     -155.5
+    ],
+    [
+     -311.8,
+     -160.4
+    ],
+    [
+     -313.9,
+     -164.7
+    ],
+    [
+     -318.1,
+     -167.6
+    ],
+    [
+     -322.3,
+     -170.3
+    ],
+    [
+     -326.7,
+     -172.9
+    ],
+    [
+     -330.3,
+     -176.4
+    ],
+    [
+     -333.2,
+     -180.6
+    ],
+    [
+     -335.3,
+     -185.1
+    ],
+    [
+     -335.0,
+     -190.1
+    ],
+    [
+     -332.4,
+     -194.4
+    ],
+    [
+     -330.1,
+     -196.3
+    ]
+   ],
+   "oben": [
+    [
+     -177.6,
+     -42.4
+    ],
+    [
+     -205.5,
+     -115.1
+    ],
+    [
+     -233.7,
+     -123.2
+    ],
+    [
+     -251.0,
+     -131.9
+    ],
+    [
+     -251.4,
+     -132.5
+    ],
+    [
+     -260.6,
+     -143.1
+    ],
+    [
+     -264.0,
+     -144.8
+    ],
+    [
+     -264.0,
+     -144.8
+    ],
+    [
+     -264.6,
+     -145.7
+    ],
+    [
+     -272.8,
+     -155.3
+    ],
+    [
+     -278.4,
+     -159.5
+    ],
+    [
+     -280.4,
+     -161.1
+    ],
+    [
+     -283.9,
+     -163.8
+    ],
+    [
+     -283.9,
+     -163.9
+    ],
+    [
+     -287.4,
+     -168.2
+    ],
+    [
+     -293.4,
+     -174.3
+    ],
+    [
+     -293.5,
+     -174.3
+    ],
+    [
+     -293.5,
+     -174.3
+    ],
+    [
+     -293.5,
+     -174.3
+    ],
+    [
+     -293.5,
+     -174.3
+    ],
+    [
+     -293.5,
+     -174.6
+    ],
+    [
+     -294.0,
+     -180.9
+    ],
+    [
+     -294.1,
+     -181.2
+    ],
+    [
+     -294.1,
+     -181.3
+    ],
+    [
+     -293.6,
+     -193.8
+    ],
+    [
+     -295.0,
+     -201.5
+    ],
+    [
+     -295.0,
+     -201.5
+    ]
+   ],
+   "umriss": "gerechnet",
+   "streifen": [
+    {
+     "name": "MM_NEU_PEILSTEIN_ALPENKLUBSTEIG",
+     "bei": [
+      -266.0,
+      -104.4
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_TERZETTKAMIN",
+     "bei": [
+      -272.9,
+      -113.4
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_VEGETARIERKANTE",
+     "bei": [
+      -276.8,
+      -124.0
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_BG_KAMIN",
+     "bei": [
+      -281.8,
+      -134.2
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_HUGO_FABIAN_RISS",
+     "bei": [
+      -290.2,
+      -141.9
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_D_ALTEN_MOSER",
+     "bei": [
+      -300.5,
+      -147.0
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_PAM_PAM_PFEILER",
+     "bei": [
+      -309.3,
+      -153.9
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_LEICHTESTER_WEG",
+     "bei": [
+      -313.8,
+      -164.5
+     ]
+    },
+    {
+     "name": "MM_NEU_PEILSTEIN_JAHNPFEILER",
+     "bei": [
+      -323.3,
+      -170.9
+     ]
+    }
+   ]
+  }
+ ],
+ "linien": {
+  "MM_NEU_PEILSTEIN_ALPENKLUBSTEIG": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -266.0,
+     -104.4
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_TERZETTKAMIN": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -272.9,
+     -113.4
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_VEGETARIERKANTE": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -276.8,
+     -124.0
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_BG_KAMIN": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -281.8,
+     -134.2
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_HUGO_FABIAN_RISS": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -290.2,
+     -141.9
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_D_ALTEN_MOSER": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -300.5,
+     -147.0
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_JAHNPFEILER": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -323.3,
+     -170.9
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_PAM_PAM_PFEILER": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -309.3,
+     -153.9
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_LEICHTESTER_WEG": {
+   "wand": "peilstein",
+   "bei": [
+    [
+     -313.8,
+     -164.5
+    ]
+   ]
+  },
+  "MM_NEU_PEILSTEIN_ABSTIEG": "folgt:MM_NEU_PEILSTEIN_LEICHTESTER_WEG"
+ },
+ "offen_punkte": [
+  "Die Umrisse der Felsen sind aus den Höhen gerechnet. Die Routen liegen in der Reihenfolge der Recherche in der Wand, ihre genaue Linie ist geschätzt."
+ ]
+}

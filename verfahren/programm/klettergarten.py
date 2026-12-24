@@ -515,7 +515,10 @@ def routen(s):
     for w in s.W:
       g=w['g'];neu={}
       for k in range(int(w['lab0'].max())+1):      # die Felder haben inzwischen andere Nummern
-          l=w['lab'][g&(w['lab0']==k)];neu[k]=int(np.bincount(l[l>=0]).argmax())+w['off']
+          l=w['lab'][g&(w['lab0']==k)];l=l[l>=0]
+          if not len(l):      # das ganze Feld ist beim Glätten verschwunden, dann gilt das nächste
+              v_,u_=[int(q.mean()) for q in np.nonzero(w['lab0']==k)] if (w['lab0']==k).any() else (0,0);V_,U_=np.nonzero(w['lab']>=0);l=w['lab'][V_,U_][[int(np.argmin((V_-v_)**2+(U_-u_)**2))]]
+          neu[k]=int(np.bincount(l).argmax())+w['off']
       st.update({x['name']:[neu[x['von']+j] for j in range(x['zahl'])] for x in w['streifen'] if x['name']})
     # der Rand zum Band gegenüber (Alter Weg am Krottenseer Turm): Übertritt vom Massiv auf den Turm
     for u in W.get('uebertritt',[]):
