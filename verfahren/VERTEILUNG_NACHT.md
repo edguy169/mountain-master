@@ -162,7 +162,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 - [ ] 156.1 Eastern Arthur Range, 113 km²
 - [ ] 159.1 Tasmanien, Cradle Mountain, 113 km²
 - [ ] 160.1 Tasmanien, Frenchmans Cap, 113 km²
-- [ ] 217.1 Lord Howe Island, 113 km²
+- [x] 217.1 Lord Howe Island, 113 km²
 - [x] 216.1 Sudirman Range, 148 km², Gipfel weit weg: Puncak Jaya 2,7 km
 - [ ] 286.1 Jayawijaya Mountains, Puncak Mandala, 113 km²
 - [ ] 287.1 Jayawijaya Mountains, Puncak Trikora, 113 km²

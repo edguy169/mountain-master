@@ -1,0 +1,762 @@
+{
+ "nr": 177,
+ "name": "Lord Howe Island",
+ "ordner": "massiv_177_lord_howe_island",
+ "stueck": "217.1",
+ "art": "Massiv",
+ "welle": 4,
+ "recherche": [
+  177
+ ],
+ "landschaft": "grob",
+ "grenzen": null,
+ "epsg": 32757,
+ "hoehen": [
+  "copernicus"
+ ],
+ "rgi": null,
+ "halbkugel": "S",
+ "bild_monate": [
+  12,
+  1,
+  2
+ ],
+ "baumgrenze": 0,
+ "schneegrenze": 9999,
+ "hauptwind_grad": 249,
+ "res": 5,
+ "bild_res": 10,
+ "schattenseite": "Süd",
+ "grenze_ring": {
+  "kern_m": 900,
+  "schliessen_m": 900,
+  "weit_m": 900
+ },
+ "gestein": {
+  "standard": "Basalt",
+  "fest": 1,
+  "flaechen": []
+ },
+ "gipfel": [
+  {
+   "name": "Ball's Pyramid",
+   "lat": -31.753958,
+   "lon": 159.250686,
+   "z": 562,
+   "id": "OBJ_EAST_ASIA_OCEANIA_LORD_HOWE_ISLAND_BALLS_PYRAMID",
+   "suche_m": 150,
+   "lage": "Mitte der Insel auf dem Satellitenbild, die Höhendaten zeigen dort nur Meer"
+  }
+ ],
+ "waende": [],
+ "leichteste_frei": {},
+ "gipfel_heben": false,
+ "hinweise_hoehen": [
+  "Copernicus DEM GLO-30, © DLR e.V. 2010-2014 und © Airbus Defence and Space GmbH 2014-2018, bereitgestellt durch die ESA im Copernicus-Programm"
+ ],
+ "zu_pruefen": [],
+ "gras_bis": 250,
+ "offen_punkte": [
+  "Gestein Basalt nach der Recherche. Bewuchs nur an Bändern, Wiese bis 250 m geschätzt.",
+  "Ball's Pyramid fehlt in den freien Höhendaten ganz. Der Umriss stammt vom Satellitenbild, die Form aus den Höhen der Recherche (562 m, Westgrat, Südostgrat) und ist geschätzt."
+ ],
+ "tuerme": [
+  {
+   "name": "Ball's Pyramid",
+   "lat": -31.753958,
+   "lon": 159.250686,
+   "z": 562,
+   "profil": [
+    [
+     2.2,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       65.0,
+       430
+      ],
+      [
+       112.7,
+       285
+      ],
+      [
+       156.1,
+       150
+      ],
+      [
+       195.1,
+       45
+      ],
+      [
+       216.8,
+       null
+      ]
+     ]
+    ],
+    [
+     56.9,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       68.6,
+       430
+      ],
+      [
+       119.0,
+       285
+      ],
+      [
+       164.8,
+       150
+      ],
+      [
+       205.9,
+       45
+      ],
+      [
+       228.8,
+       null
+      ]
+     ]
+    ],
+    [
+     91.7,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       85.0,
+       430
+      ],
+      [
+       147.4,
+       285
+      ],
+      [
+       204.1,
+       150
+      ],
+      [
+       255.1,
+       45
+      ],
+      [
+       283.5,
+       null
+      ]
+     ]
+    ],
+    [
+     108.4,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       102.8,
+       430
+      ],
+      [
+       178.1,
+       285
+      ],
+      [
+       246.7,
+       150
+      ],
+      [
+       308.3,
+       45
+      ],
+      [
+       342.6,
+       null
+      ]
+     ]
+    ],
+    [
+     118.5,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       130.9,
+       430
+      ],
+      [
+       226.9,
+       285
+      ],
+      [
+       314.1,
+       150
+      ],
+      [
+       392.7,
+       45
+      ],
+      [
+       436.3,
+       null
+      ]
+     ]
+    ],
+    [
+     131.2,
+     [
+      [
+       37.2,
+       515
+      ],
+      [
+       87.7,
+       470
+      ],
+      [
+       159.5,
+       410
+      ],
+      [
+       228.5,
+       330
+      ],
+      [
+       318.9,
+       195
+      ],
+      [
+       393.3,
+       100
+      ],
+      [
+       489.0,
+       25
+      ],
+      [
+       531.5,
+       null
+      ]
+     ]
+    ],
+    [
+     140.0,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       120.7,
+       430
+      ],
+      [
+       209.2,
+       285
+      ],
+      [
+       289.6,
+       150
+      ],
+      [
+       362.0,
+       45
+      ],
+      [
+       402.3,
+       null
+      ]
+     ]
+    ],
+    [
+     156.0,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       73.9,
+       430
+      ],
+      [
+       128.0,
+       285
+      ],
+      [
+       177.3,
+       150
+      ],
+      [
+       221.6,
+       45
+      ],
+      [
+       246.2,
+       null
+      ]
+     ]
+    ],
+    [
+     180.0,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       40.0,
+       430
+      ],
+      [
+       69.3,
+       285
+      ],
+      [
+       96.0,
+       150
+      ],
+      [
+       120.0,
+       45
+      ],
+      [
+       133.3,
+       null
+      ]
+     ]
+    ],
+    [
+     233.7,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       46.5,
+       430
+      ],
+      [
+       80.6,
+       285
+      ],
+      [
+       111.6,
+       150
+      ],
+      [
+       139.5,
+       45
+      ],
+      [
+       155.0,
+       null
+      ]
+     ]
+    ],
+    [
+     262.3,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       93.3,
+       430
+      ],
+      [
+       161.8,
+       285
+      ],
+      [
+       224.0,
+       150
+      ],
+      [
+       280.0,
+       45
+      ],
+      [
+       311.1,
+       null
+      ]
+     ]
+    ],
+    [
+     280.4,
+     [
+      [
+       37.4,
+       520
+      ],
+      [
+       85.4,
+       455
+      ],
+      [
+       160.1,
+       410
+      ],
+      [
+       224.2,
+       330
+      ],
+      [
+       315.0,
+       215
+      ],
+      [
+       427.1,
+       80
+      ],
+      [
+       507.1,
+       20
+      ],
+      [
+       533.8,
+       null
+      ]
+     ]
+    ],
+    [
+     294.0,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       123.1,
+       430
+      ],
+      [
+       213.4,
+       285
+      ],
+      [
+       295.5,
+       150
+      ],
+      [
+       369.3,
+       45
+      ],
+      [
+       410.4,
+       null
+      ]
+     ]
+    ],
+    [
+     313.8,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       86.6,
+       430
+      ],
+      [
+       150.2,
+       285
+      ],
+      [
+       207.9,
+       150
+      ],
+      [
+       259.9,
+       45
+      ],
+      [
+       288.8,
+       null
+      ]
+     ]
+    ],
+    [
+     337.1,
+     [
+      [
+       12,
+       545
+      ],
+      [
+       70.6,
+       430
+      ],
+      [
+       122.3,
+       285
+      ],
+      [
+       169.4,
+       150
+      ],
+      [
+       211.7,
+       45
+      ],
+      [
+       235.3,
+       null
+      ]
+     ]
+    ]
+   ]
+  }
+ ],
+ "turm_muster": 0.5,
+ "orte_korrektur": {
+  "Höchster Punkt": {
+   "lat": -31.753958,
+   "lon": 159.250686,
+   "z": 562
+  },
+  "Lagerplatz in den Felsen am Meer": {
+   "lat": -31.756848,
+   "lon": 159.254569,
+   "z": 6
+  }
+ },
+ "wegpunkte_neu": {
+  "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE": {
+   "punkte": [
+    [
+     "Landeplatz im Südosten",
+     -31.756848,
+     159.254569,
+     6
+    ],
+    [
+     "Höhle über dem Meer",
+     -31.756194,
+     159.253691,
+     100
+    ],
+    [
+     "Winklestein-Nadel",
+     -31.75521,
+     159.252368,
+     330
+    ],
+    [
+     "Oberer Südostgrat",
+     -31.754486,
+     159.251395,
+     470
+    ],
+    [
+     "Höchster Punkt",
+     -31.753958,
+     159.250686,
+     562
+    ]
+   ],
+   "enden": [
+    100,
+    330,
+    470
+   ]
+  },
+  "ATTEMPT_BALLS_PYRAMID_1964_015": {
+   "punkte": [
+    [
+     "Landeplatz im Südosten",
+     -31.756848,
+     159.254569,
+     6
+    ],
+    [
+     "Höhle über dem Meer",
+     -31.756194,
+     159.253691,
+     100
+    ],
+    [
+     "Winklestein-Nadel",
+     -31.75521,
+     159.252368,
+     330
+    ]
+   ],
+   "enden": [
+    100
+   ]
+  },
+  "MM_NEU_BALLS_PYRAMID_WESTGRAT": {
+   "punkte": [
+    [
+     "Landeplatz im Westen",
+     -31.753157,
+     159.245528,
+     7
+    ],
+    [
+     "Grotte mit Basislager",
+     -31.753282,
+     159.246333,
+     75
+    ],
+    [
+     "Rote Höhle",
+     -31.753461,
+     159.247483,
+     201
+    ],
+    [
+     "Scharte mit dem Grabstein-Zacken",
+     -31.753577,
+     159.248232,
+     290
+    ],
+    [
+     "Fuß der Pelorus-Nadel",
+     -31.753756,
+     159.249383,
+     421
+    ],
+    [
+     "Bewachsenes Band auf der Nordseite",
+     -31.753584,
+     159.249244,
+     400
+    ],
+    [
+     "Fuß des Gipfelturms",
+     -31.753861,
+     159.250062,
+     481
+    ],
+    [
+     "Höchster Punkt",
+     -31.753958,
+     159.250686,
+     562
+    ]
+   ],
+   "enden": [
+    75,
+    201,
+    290,
+    421,
+    400,
+    481
+   ]
+  },
+  "MM_NEU_BALLS_PYRAMID_SUEDWAND_VERSUCH_1971": {
+   "punkte": [
+    [
+     "Fuß der Südwand",
+     -31.755169,
+     159.250639,
+     7
+    ],
+    [
+     "Untere Südwand",
+     -31.75483,
+     159.250652,
+     150
+    ],
+    [
+     "Umkehrpunkt",
+     -31.754536,
+     159.250664,
+     302
+    ]
+   ],
+   "enden": [
+    150
+   ]
+  },
+  "MM_NEU_BALLS_PYRAMID_UEBERSCHREITUNG": {
+   "punkte": [
+    [
+     "Landeplatz im Südosten",
+     -31.756848,
+     159.254569,
+     6
+    ],
+    [
+     "Höhle über dem Meer",
+     -31.756194,
+     159.253691,
+     100
+    ],
+    [
+     "Winklestein-Nadel",
+     -31.75521,
+     159.252368,
+     330
+    ],
+    [
+     "Oberer Südostgrat",
+     -31.754486,
+     159.251395,
+     470
+    ],
+    [
+     "Höchster Punkt",
+     -31.753958,
+     159.250686,
+     562
+    ],
+    [
+     "Unten am Turm",
+     -31.753861,
+     159.250062,
+     481
+    ],
+    [
+     "Nordband im Abstieg",
+     -31.753584,
+     159.249244,
+     400
+    ],
+    [
+     "Grabstein-Scharte im Abstieg",
+     -31.753577,
+     159.248232,
+     290
+    ],
+    [
+     "Westufer",
+     -31.753157,
+     159.245528,
+     7
+    ]
+   ],
+   "enden": [
+    100,
+    330,
+    470,
+    562,
+    481,
+    400,
+    290
+   ]
+  }
+ },
+ "wegpunkte_grund": "nach Satellitenbild und den Höhen der Recherche",
+ "folgt_route": {
+  "MM_NEU_BALLS_PYRAMID_LEICHTESTER_WEG": "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE",
+  "MM_NEU_BALLS_PYRAMID_ABSTIEG": "ROUTE_BALLS_PYRAMID_SOUTH_RIDGE_FIRST_ASCENT_ROUTE"
+ },
+ "leichteste_frei_grund": {},
+ "leichteste_frei_netz": {}
+}
