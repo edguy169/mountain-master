@@ -1,0 +1,1809 @@
+{
+ "ziel": "OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO",
+ "name": "Gran Paradiso",
+ "hoehe": 4061,
+ "lat": 45.53333,
+ "lon": 7.26667,
+ "gestein": [
+  {
+   "was": "Gneis, Firnflanken und Gletscher",
+   "gestein": "Gneis",
+   "fest": "normal",
+   "quelle": "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520"
+  }
+ ],
+ "orte": [
+  {
+   "art": "huette",
+   "name": "Rifugio Vittorio Emanuele II",
+   "lat": 45.514,
+   "lon": 7.233,
+   "z": 2732,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+  },
+  {
+   "art": "huette",
+   "name": "Rifugio Chabod",
+   "lat": 45.535,
+   "lon": 7.23,
+   "z": 2750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+  },
+  {
+   "art": "biwak",
+   "name": "Bivacco Carlo Pol",
+   "lat": 45.545,
+   "lon": 7.29,
+   "z": 3173,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://gulliver.it/itinerario/3702"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_GRAN_PARADISO_NORMAL_VITTORIO_EMANUELE_II",
+   "name": "Normalweg von der Vittorio Emanuele Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. J. Cowell und W. Dundas mit Michel Payot und Jean Tairraz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Vittorio Emanuele II",
+     "lat": 45.514,
+     "lon": 7.233,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränen über der Hütte",
+     "lat": 45.52,
+     "lon": 7.245,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiena dell'Asino",
+     "lat": 45.527,
+     "lon": 7.26,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Blockwerk",
+     "von_z": 2732,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+    },
+    {
+     "name": "Gletscher zum Eselsrücken",
+     "von_z": 3200,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    },
+    {
+     "name": "Gipfelhang und Grat",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel",
+    "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "4. September 1860."
+  },
+  {
+   "id": "MM_NEU_GRAN_PARADISO_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Vittorio Emanuele)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. J. Cowell und W. Dundas mit Michel Payot und Jean Tairraz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Vittorio Emanuele II",
+     "lat": 45.514,
+     "lon": 7.233,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränen über der Hütte",
+     "lat": 45.52,
+     "lon": 7.245,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiena dell'Asino",
+     "lat": 45.527,
+     "lon": 7.26,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Blockwerk",
+     "von_z": 2732,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+    },
+    {
+     "name": "Gletscher zum Eselsrücken",
+     "von_z": 3200,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    },
+    {
+     "name": "Gipfelhang und Grat",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel",
+    "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "Wie der Normalweg.",
+   "gleich_wie": "ROUTE_GRAN_PARADISO_NORMAL_VITTORIO_EMANUELE_II"
+  },
+  {
+   "id": "MM_NEU_GRAN_PARADISO_ABSTIEG",
+   "name": "Abstieg zur Vittorio Emanuele Hütte",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1860,
+   "jahr_genau": "belegt",
+   "erstbegeher": "J. J. Cowell und W. Dundas mit Michel Payot und Jean Tairraz",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Vittorio Emanuele II",
+     "lat": 45.514,
+     "lon": 7.233,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Moränen über der Hütte",
+     "lat": 45.52,
+     "lon": 7.245,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiena dell'Asino",
+     "lat": 45.527,
+     "lon": 7.26,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen und Blockwerk",
+     "von_z": 2732,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 25,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+    },
+    {
+     "name": "Gletscher zum Eselsrücken",
+     "von_z": 3200,
+     "bis_z": 3750,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    },
+    {
+     "name": "Gipfelhang und Grat",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel",
+    "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "In Aufstiegsrichtung gespeichert.",
+   "gleich_wie": "ROUTE_GRAN_PARADISO_NORMAL_VITTORIO_EMANUELE_II"
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_NORMAL_CHABOD_LAVECIAU",
+   "name": "Weg von der Chabod Hütte über den Laveciau",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "jahr_genau": "wahrscheinlich",
+   "erstbegeher": "unbekannt",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "PD",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "gletscher",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ghiacciaio di Laveciau",
+     "lat": 45.532,
+     "lon": 7.25,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schiena dell'Asino",
+     "lat": 45.527,
+     "lon": 7.26,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg zum Gletscher",
+     "von_z": 2750,
+     "bis_z": 3400,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    },
+    {
+     "name": "Spaltiger Laveciau",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+    },
+    {
+     "name": "Gipfelhang und Grat",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 40,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.altituderando.com/Grand-Paradis-4061m-par-le-refuge-Victor-Emmanuel",
+    "https://www.gulliver.it/itinerari/gran-paradisovia-normale-del-rifugio-vittorio-emanuele-ii/"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "Jahr unbekannt."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_NNE_RIDGE_INTEGRAL",
+   "name": "Nordnordostgrat vom Frassy Punkt",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1876,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Émile Javelle mit Joseph Mooser und François Fournier",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "PD+ bis AD",
+   "grad_uiaa": 3,
+   "wert_fels": 3,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Carlo Pol",
+     "lat": 45.545,
+     "lon": 7.29,
+     "z": 3173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Colle del Piccolo Paradiso",
+     "lat": 45.545,
+     "lon": 7.267,
+     "z": 3650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Piccolo Paradiso",
+     "lat": 45.54,
+     "lon": 7.2665,
+     "z": 3926,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Grat",
+     "von_z": 3173,
+     "bis_z": 3650,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520"
+    },
+    {
+     "name": "Grat zum Piccolo Paradiso",
+     "von_z": 3650,
+     "bis_z": 3926,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 2,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    },
+    {
+     "name": "Langer Firngrat",
+     "von_z": 3926,
+     "bis_z": 4061,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 2,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
+    "https://www.camptocamp.org/waypoints/37527/fr/grand-paradis"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "29. Juli 1876. Der Grat geht zwischendurch leicht runter."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_NW_FACE_CRETIER_BON_CHABOD_1930",
+   "name": "Nordwestwand, linke Rippe (Crétier, Bon, Chabod)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1930,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Amilcare Crétier, Luigi Bon und Renato Chabod",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D+",
+   "grad_uiaa": 4,
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Linke Rippe",
+     "lat": 45.534,
+     "lon": 7.258,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Linke Rippe",
+     "lat": 45.5338,
+     "lon": 7.262,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuss",
+     "von_z": 2750,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Mixedrippe",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Ausstieg zum Nordgrat",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.summitpost.org/gran-paradiso-north-west-wall/160124",
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
+    "https://www.gulliver.it/?p=311975"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "11. Juni oder 11. Juli 1930, Quellen uneinig."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_NW_FACE_BERTOLONE_CAPPA_GIORDA_1958",
+   "name": "Nordwestwand, reine Eislinie (Bertolone, Cappa, Giorda)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1958,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Corrado Bertolone, Franco Cappa und Gino Giorda",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D, 45 bis 55 Grad",
+   "grad_uiaa": 2,
+   "wert_fels": 0,
+   "wert_eis": 4,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Eislinie",
+     "lat": 45.534,
+     "lon": 7.2592,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Eislinie",
+     "lat": 45.5338,
+     "lon": 7.2626,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuss",
+     "von_z": 2750,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Unterer Eishang",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Am Sérac vorbei",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/gran-paradiso-north-west-wall/160124",
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
+    "https://www.ukclimbing.com/articles/in_focus/the_finest_routes_in_the_alps_gran_paradiso-7911"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "6. Juli 1958. Etwa 500 m Eis."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_NW_FACE_WESTERN_SPUR_ADAMI_CERESA_1935",
+   "name": "Nordwestwand, Westsporn (Adami und Ceresa)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1935,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Adami und Ceresa",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D (geschätzt)",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Westsporn",
+     "lat": 45.534,
+     "lon": 7.2616,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Westsporn",
+     "lat": 45.5338,
+     "lon": 7.2638,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuss",
+     "von_z": 2750,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Sporn unten",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Sporn oben",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
+    "https://tecadigitale.cai.it/periodici/PDF/CAI-Torino_Alpinismo/CAI-Torino_Alpinismo_1937_Anno-009_Num-004.pdf"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "15. Juli 1935, E. Adami und P. Ceresa. Grad geschätzt."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_NW_FACE_SUPERDIRECT_MANERA_ROSSETTI_1978",
+   "name": "Nordwestwand, Superdirekte durch die Séracs",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1978,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Ugo Manera und P. Rossetti",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "MD+",
+   "grad_uiaa": 5,
+   "wert_fels": 0,
+   "wert_eis": 6,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Superdirekte",
+     "lat": 45.534,
+     "lon": 7.2602,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Superdirekte",
+     "lat": 45.5338,
+     "lon": 7.2631,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuss",
+     "von_z": 2750,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Erste Eisstufe",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 75,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Sérac Wände",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 6,
+     "steil_grad": 80,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
+    "https://www.gulliver.it/?p=752413"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "25. Juni 1978."
+  },
+  {
+   "id": "MM_NEU_GRAN_PARADISO_DIEMBERGER_DIRETTA",
+   "name": "Nordwestwand, Diemberger Direktroute",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1961,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Kurt Diemberger und Kurt de Hesselle",
+   "rang_bis_1962": 5,
+   "frei_bis_1962": true,
+   "grad_original": "MD-",
+   "grad_uiaa": 4,
+   "wert_fels": 0,
+   "wert_eis": 5,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Diemberger",
+     "lat": 45.534,
+     "lon": 7.2597,
+     "z": 3400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Diemberger",
+     "lat": 45.5338,
+     "lon": 7.262849999999999,
+     "z": 3750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Wandfuss",
+     "von_z": 2750,
+     "bis_z": 3400,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Direkter Eishang",
+     "von_z": 3400,
+     "bis_z": 3750,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-north-west-wall/160124"
+    },
+    {
+     "name": "Sérac Ausstieg",
+     "von_z": 3750,
+     "bis_z": 4061,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 0,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "Nur Name und Grad belegt. Juli 1961."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_WNW_RIDGE_1884",
+   "name": "Grosse Westnordwestrippe (Quote 3882)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1884,
+   "jahr_genau": "belegt",
+   "erstbegeher": "E. Abbate und G. Zoppi mit G. Gadin und G. Melica",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-",
+   "grad_uiaa": 4,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "grat",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Chabod",
+     "lat": 45.535,
+     "lon": 7.23,
+     "z": 2750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuss der Westnordwestrippe",
+     "lat": 45.53,
+     "lon": 7.248,
+     "z": 3200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Quote 3882",
+     "lat": 45.5315,
+     "lon": 7.261,
+     "z": 3882,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zustieg",
+     "von_z": 2750,
+     "bis_z": 3200,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 1,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    },
+    {
+     "name": "Lange Felsrippe",
+     "von_z": 3200,
+     "bis_z": 3882,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 2,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520"
+    },
+    {
+     "name": "Grat zum Gipfel",
+     "von_z": 3882,
+     "bis_z": 4061,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.summitpost.org/gran-paradiso-i-4-061m-i-all-northern-routes/686077",
+    "https://www.gulliver.it/itinerari/gran-paradiso-parete-nord-ovest-sperone-quota-3882/2024/08/22/309576/"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "22. August 1884."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_WSW_CANNE_D_ORGANO_1967",
+   "name": "Westsüdwestwand, Canne d'Organo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1967,
+   "jahr_genau": "belegt",
+   "erstbegeher": "G. Bertotti und A. Tardito",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D+ (geschätzt)",
+   "grad_uiaa": 5,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": false,
+   "linie_art": "wand",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Rifugio Vittorio Emanuele II",
+     "lat": 45.514,
+     "lon": 7.233,
+     "z": 2732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherplateau",
+     "lat": 45.525,
+     "lon": 7.252,
+     "z": 3500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Orgelpfeifen Mitte",
+     "lat": 45.53,
+     "lon": 7.2635,
+     "z": 3800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscherzustieg",
+     "von_z": 2732,
+     "bis_z": 3500,
+     "baustein": "Flacher Gletscher",
+     "fels": 1,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_089_009_1968.pdf"
+    },
+    {
+     "name": "Orgelpfeifen unten",
+     "von_z": 3500,
+     "bis_z": 3800,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_089_009_1968.pdf"
+    },
+    {
+     "name": "Ausstiegsrisse",
+     "von_z": 3800,
+     "bis_z": 4061,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_089_009_1968.pdf"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.summitpost.org/gran-paradiso/150350",
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_089_009_1968.pdf"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "Nur der Name ist belegt."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_EAST_FACE_FRASSY_JEANTET_1869",
+   "name": "Ostwand, Frassy und Jeantet",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1869,
+   "jahr_genau": "belegt",
+   "erstbegeher": "Pierre Joseph Frassy und Élisée Jeantet",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "D- (AD+)",
+   "grad_uiaa": 2,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Carlo Pol",
+     "lat": 45.545,
+     "lon": 7.29,
+     "z": 3173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Frassy",
+     "lat": 45.532,
+     "lon": 7.274,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Frassy",
+     "lat": 45.5325,
+     "lon": 7.2705,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ghiacciaio della Tribolazione",
+     "von_z": 3173,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Unterer Osthang",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Oberer Osthang mit Wechte",
+     "von_z": 3850,
+     "bis_z": 4061,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.camptocamp.org/waypoints/37527/fr/grand-paradis",
+    "https://gulliver.it/itinerario/3702"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "15. September 1869."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_EAST_FACE_MILLS_ZURBRIGGEN_TRUFFER_1889",
+   "name": "Ostwand, rechte Route (Mills, Zurbriggen, Truffer)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1889,
+   "jahr_genau": "belegt",
+   "erstbegeher": "F. C. Mills mit Clemenz Zurbriggen und Josef Truffer",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": true,
+   "grad_original": "D-",
+   "grad_uiaa": 3,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": true,
+   "linie_art": "wand",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Carlo Pol",
+     "lat": 45.545,
+     "lon": 7.29,
+     "z": 3173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Mills",
+     "lat": 45.5295,
+     "lon": 7.274,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Mills",
+     "lat": 45.53,
+     "lon": 7.2705,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ghiacciaio della Tribolazione",
+     "von_z": 3173,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Grosser Firnhang",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Eiskante oben",
+     "von_z": 3850,
+     "bis_z": 4061,
+     "baustein": "Eiswand",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.camptocamp.org/waypoints/37527/fr/grand-paradis"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "9. August 1889."
+  },
+  {
+   "id": "ROUTE_GRAN_PARADISO_EAST_FACE_TRUC_TRUC_SARTORI_1976",
+   "name": "Ostwand, Sporn Truc, Truc und Sartori",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1976,
+   "jahr_genau": "belegt",
+   "erstbegeher": "G. Truc, S. Truc und G. B. Sartori",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "D",
+   "grad_uiaa": 4,
+   "wert_fels": 5,
+   "wert_eis": 2,
+   "mixed": true,
+   "linie_art": "pfeiler",
+   "vor_1963": false,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Carlo Pol",
+     "lat": 45.545,
+     "lon": 7.29,
+     "z": 3173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Truc Sporn",
+     "lat": 45.528,
+     "lon": 7.274,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Truc Sporn",
+     "lat": 45.5285,
+     "lon": 7.2705,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ghiacciaio della Tribolazione",
+     "von_z": 3173,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Sporn unten",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 1,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Grosser Gendarm",
+     "von_z": 3850,
+     "bis_z": 4061,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 1,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://tecadigitale.cai.it/periodici/PDF/Rivista%20mensile/CAI_Rivista%20mensile%20del%20CAI_099_001-2_1978.pdf",
+    "https://it.wikipedia.org/wiki/Massiccio_del_Gran_Paradiso"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "Nur Name und Grad belegt. Etwa 300 m Kletterei."
+  },
+  {
+   "id": "MM_NEU_GRAN_PARADISO_OSTRINNE",
+   "name": "Ostrinne (Coolidge und Almer)",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1888,
+   "jahr_genau": "belegt",
+   "erstbegeher": "W. A. B. Coolidge und George Yeld mit Christian und Rudolf Almer",
+   "rang_bis_1962": 2,
+   "frei_bis_1962": true,
+   "grad_original": "F+ bis PD-",
+   "grad_uiaa": 2,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": true,
+   "linie_art": "rinne",
+   "vor_1963": true,
+   "wegpunkte": [
+    {
+     "name": "Bivacco Carlo Pol",
+     "lat": 45.545,
+     "lon": 7.29,
+     "z": 3173,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Randkluft Ostrinne",
+     "lat": 45.534499999999994,
+     "lon": 7.274,
+     "z": 3600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandmitte Ostrinne",
+     "lat": 45.535,
+     "lon": 7.2705,
+     "z": 3850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Gran Paradiso",
+     "lat": 45.53333,
+     "lon": 7.26667,
+     "z": 4061,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ghiacciaio della Tribolazione",
+     "von_z": 3173,
+     "bis_z": 3600,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Untere Rinne",
+     "von_z": 3600,
+     "bis_z": 3850,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    },
+    {
+     "name": "Obere Rinne",
+     "von_z": 3850,
+     "bis_z": 4061,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 48,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://gulliver.it/itinerario/3702"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.summitpost.org/the-main-routes-of-gran-paradiso-i-4-061m-i-only/1057520",
+    "https://www.camptocamp.org/waypoints/37527/fr/grand-paradis"
+   ],
+   "gesucht": [
+    "Gran Paradiso northern routes summitpost NW face Bertolone Cappa Giorda 1958 Cretier 1930 superdirect Manera 1978 WNW ridge 1884",
+    "Gran Paradiso parete est prima salita 1869 Frassy Jeantet; 1889 Mills Zurbriggen; spigolo Truc Sartori 1976; Canne d'organo 1967 Bertotti Tardito; cresta NNE",
+    "Gran Paradiso via normale Vittorio Emanuele PD, via Chabod Laveciau, parete nord ovest scivolo difficoltà dislivello"
+   ],
+   "offen": "12. August 1888 im Abstieg, 6. September 1888 erstmals im Aufstieg."
+  }
+ ],
+ "bemerkung_orte": "Lage geschätzt.",
+ "bemerkung_fehlend": "Neuere Varianten der Nordwestwand (1969, 1974, 1978 Camanni) nicht einzeln aufgenommen."
+}

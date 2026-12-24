@@ -168,7 +168,7 @@ Erzeugt am 21.12.2026 aus `daten/karten.json`, `daten/routen.json` und `daten/ma
 
 ## Stück 30.1 Grajische Alpen (1 Ziele, 12 Einträge)
 
-- [ ] Gran Paradiso (4061 m), 12, `recherche/massiv_35/OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO.json`
+- [x] Gran Paradiso (4061 m), 12, `recherche/massiv_35/OBJ_ALPS_GRAIAN_ALPS_GRAN_PARADISO.json`
 
 ## Stück 32.1 Grigna und Resegone (3 Ziele, 0 Einträge)
 
