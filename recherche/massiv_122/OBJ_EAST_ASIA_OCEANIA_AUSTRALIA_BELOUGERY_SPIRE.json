@@ -1,0 +1,546 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_BELOUGERY_SPIRE",
+ "name": "Belougery Spire",
+ "hoehe": 1057,
+ "lat": -31.33081,
+ "lon": 148.99967,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "Trachyt",
+   "fest": "brüchig",
+   "quelle": "https://www.commonclimber.com/tiptoe.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Belougery Spire",
+   "lat": -31.33081,
+   "lon": 148.99967,
+   "z": 1057,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_BELOUGERY_SPIRE_WEST_RIDGE_NORMAL_ROUTE",
+   "name": "Tourist Traverse (Weg der Erstbesteiger)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Eric Dark, Osmar White",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Australisch 6, 130 m, 4 Seillängen",
+   "grad_uiaa": "III-",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Großes Westwandband (Halfway Ledge)",
+     "lat": -31.3306,
+     "lon": 148.9986,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmales Querungsband",
+     "lat": -31.3303,
+     "lon": 148.999,
+     "z": 985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin rechts",
+     "lat": -31.3306,
+     "lon": 148.9993,
+     "z": 1020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Belougery Spire",
+     "lat": -31.33081,
+     "lon": 148.99967,
+     "z": 1057,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Halfway Ledge zum Querungsband",
+     "von_z": 940,
+     "bis_z": 985,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/route/12103735"
+    },
+    {
+     "name": "Langer Quergang am Band, rund 90 m, sehr luftig",
+     "von_z": 985,
+     "bis_z": 1000,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/route/12103735"
+    },
+    {
+     "name": "Kamin und leichtes Gelände zum Gipfel",
+     "von_z": 1000,
+     "bis_z": 1057,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/area/948464757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles/route/12103735",
+    "http://sydneyclimbing.com/Belougery+Spire.html"
+   ],
+   "offen": "Die alte Liste nennt West Ridge und 1912. Die Quellen nennen als ursprünglichen Weg die Querung an der oberen Westwand von 1932. Höhen und Punkte geschätzt. Eine Seite nennt 130 m, eine andere 90 m.",
+   "vor_1963": true,
+   "gesucht": [
+    "Warrumbungles Crater Bluff East Face, Belougery Spire West Face climbing routes first ascent thesarvo",
+    "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/warrumbungles (Weg der Erstbesteiger)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_BELOUGERY_SPIRE_VERTIGO",
+   "name": "Vertigo",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 10, rund 100 m, 4 Seillängen",
+   "grad_uiaa": "IV-",
+   "wert_fels": 4,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Dunkle Wand Mitte Westwand, zwischen Pfeiler und Abseil Gully",
+     "lat": -31.3309,
+     "lon": 148.9989,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Markantes Band nach Seillänge 1",
+     "lat": -31.3309,
+     "lon": 148.9991,
+     "z": 975,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Platte",
+     "lat": -31.3308,
+     "lon": 148.9994,
+     "z": 1015,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Belougery Spire",
+     "lat": -31.33081,
+     "lon": 148.99967,
+     "z": 1057,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, 15 m zum Band",
+     "von_z": 960,
+     "bis_z": 975,
+     "baustein": "Verschneidung",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Belougery+Spire.html"
+    },
+    {
+     "name": "Seillängen 2 bis 4, steile freie Wand und Platte",
+     "von_z": 975,
+     "bis_z": 1045,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Belougery+Spire.html"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1045,
+     "bis_z": 1057,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Belougery+Spire.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "http://sydneyclimbing.com/Belougery+Spire.html",
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents"
+   ],
+   "offen": "Jahr und Erstbegeher nicht gefunden, ob vor 1963 begangen ist offen. Lage und Höhen geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932"
+   ]
+  },
+  {
+   "id": "MM_NEU_BELOUGERY_SPIRE_CAUCASUS_CORNER",
+   "name": "Caucasus Corner",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 17, 330 m",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Nordseite",
+     "lat": -31.3294,
+     "lon": 148.9994,
+     "z": 800,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Verschneidungen",
+     "lat": -31.33,
+     "lon": 148.9995,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Verschneidungen",
+     "lat": -31.3304,
+     "lon": 148.9996,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Belougery Spire",
+     "lat": -31.33081,
+     "lon": 148.99967,
+     "z": 1057,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 800,
+     "bis_z": 900,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 900,
+     "bis_z": 990,
+     "baustein": "Kamin",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 990,
+     "bis_z": 1057,
+     "baustein": "Leichter Fels",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles/ascents"
+   ],
+   "offen": "Belegt sind Nordseite, Länge und Grad. Verlauf geschätzt.",
+   "vor_1963": false,
+   "gesucht": []
+  },
+  {
+   "id": "MM_NEU_BELOUGERY_SPIRE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Tourist Traverse)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1932,
+   "erstbegeher": "Eric Dark, Osmar White",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Großes Westwandband (Halfway Ledge)",
+     "lat": -31.3306,
+     "lon": 148.9986,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schmales Querungsband",
+     "lat": -31.3303,
+     "lon": 148.999,
+     "z": 985,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kamin rechts",
+     "lat": -31.3306,
+     "lon": 148.9993,
+     "z": 1020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Belougery Spire",
+     "lat": -31.33081,
+     "lon": 148.99967,
+     "z": 1057,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Vom Halfway Ledge zum Querungsband",
+     "von_z": 940,
+     "bis_z": 985,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/route/12103735"
+    },
+    {
+     "name": "Langer Quergang am Band, rund 90 m, sehr luftig",
+     "von_z": 985,
+     "bis_z": 1000,
+     "baustein": "Quergang",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 35,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/route/12103735"
+    },
+    {
+     "name": "Kamin und leichtes Gelände zum Gipfel",
+     "von_z": 1000,
+     "bis_z": 1057,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles/area/948464757"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles/route/12103735",
+    "http://sydneyclimbing.com/Belougery+Spire.html"
+   ],
+   "offen": "Siehe Weg der Erstbesteiger.",
+   "vor_1963": true,
+   "gesucht": [
+    "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_BELOUGERY_SPIRE_WEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_BELOUGERY_SPIRE_ABSTIEG",
+   "name": "Abstieg über die Westseite",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Halfway Ledge bei der Abseil Gully",
+     "lat": -31.331,
+     "lon": 148.9985,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseil Gully Mitte",
+     "lat": -31.331,
+     "lon": 148.9991,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Abseil Gully oben",
+     "lat": -31.3309,
+     "lon": 148.9995,
+     "z": 1030,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Belougery Spire",
+     "lat": -31.33081,
+     "lon": 148.99967,
+     "z": 1057,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Abseilen in der Rinne neben Vertigo",
+     "von_z": 940,
+     "bis_z": 1030,
+     "baustein": "Rinne",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Belougery+Spire.html",
+     "abseilen": true
+    },
+    {
+     "name": "Vom Gipfel zur Rinne",
+     "von_z": 1030,
+     "bis_z": 1057,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Belougery+Spire.html"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "http://sydneyclimbing.com/Belougery+Spire.html"
+   ],
+   "offen": "Nur der Name Abseil Gully ist belegt, dass sie der übliche Abstieg ist, ist eine Annahme. Verlauf geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932"
+   ]
+  }
+ ]
+}

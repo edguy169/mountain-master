@@ -1,0 +1,1173 @@
+{
+ "ziel": "OBJ_EAST_ASIA_OCEANIA_AUSTRALIA_CRATER_BLUFF",
+ "name": "Crater Bluff",
+ "hoehe": 1090,
+ "lat": -31.33753,
+ "lon": 148.99582,
+ "gestein": [
+  {
+   "was": "Gipfelwände",
+   "gestein": "Trachyt",
+   "fest": "brüchig",
+   "quelle": "https://www.commonclimber.com/tiptoe.html"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Crater Bluff",
+   "lat": -31.33753,
+   "lon": 148.99582,
+   "z": 1090,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_CRATER_BLUFF_NORTHWEST_RIDGE_NORMAL_ROUTE",
+   "name": "Tourist Route (Normalweg)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Eric Dark, Dot Butler, Marie Byles",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": "Australisch 9, 63 m, 4 Seillängen",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rampen am Nordende der Westwand",
+     "lat": -31.3371,
+     "lon": 148.9948,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandgürtel",
+     "lat": -31.3372,
+     "lon": 148.9953,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne darüber",
+     "lat": -31.3373,
+     "lon": 148.9956,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampen und Schrofen zum unteren Wandgürtel",
+     "von_z": 940,
+     "bis_z": 990,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Crater+Bluff.html"
+    },
+    {
+     "name": "Kletterstellen durch den unteren Gürtel, rund 63 m",
+     "von_z": 990,
+     "bis_z": 1040,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Rinne und Green Glacier zum Gipfel",
+     "von_z": 1040,
+     "bis_z": 1090,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Crater+Bluff.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351",
+    "http://sydneyclimbing.com/Crater+Bluff.html"
+   ],
+   "offen": "Die alte Liste nennt den Weg Northwest Ridge, die Quellen nennen als Normalweg die Tourist Route. thecrag führt sie bei der Ostwand, ein Wanderbericht startet über Rampen am Nordende der Westwand, die Linie ist deshalb geschätzt. Für 1936 nennt eine zweite Stelle Dark und John English.",
+   "vor_1963": true,
+   "gesucht": [
+    "Warrumbungles Crater Bluff East Face, Belougery Spire West Face climbing routes first ascent thesarvo",
+    "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932",
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Tourist Route)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_CRATER_BLUFF_EAST_FACE",
+   "name": "East Face",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Fuß der Ostwand",
+     "lat": -31.3376,
+     "lon": 148.9971,
+     "z": 890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Untere Wand",
+     "lat": -31.3376,
+     "lon": 148.9966,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": -31.3376,
+     "lon": 148.9963,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Wandteil",
+     "von_z": 890,
+     "bis_z": 970,
+     "baustein": "Riss",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Oberer Wandteil",
+     "von_z": 970,
+     "bis_z": 1040,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Ausstieg zum Gipfel",
+     "von_z": 1040,
+     "bis_z": 1090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Zu dieser Route aus der alten Liste (dort 1952) nennt keine gelesene Quelle Verlauf, Grad oder Erstbegeher. Linie nur nach der Wandseite geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Warrumbungles Crater Bluff East Face, Belougery Spire West Face climbing routes first ascent thesarvo",
+    "Crater Bluff Tourist Route description; Belougery Spire original route West Face Vertigo Dark White 1932",
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (East Face)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/warrumbungles (East Face)"
+   ]
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB_DIRECT",
+   "name": "Cornerstone Rib Direct",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1962,
+   "erstbegeher": "Bryden Allen, Ted Batty",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 14, 190 m, 8 Seillängen",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Nordwestecke, Einstieg am Rib",
+     "lat": -31.3368,
+     "lon": 148.995,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende Seillänge 3",
+     "lat": -31.337,
+     "lon": 148.9953,
+     "z": 960,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kleines Horn, Schlüsselstelle",
+     "lat": -31.3372,
+     "lon": 148.9955,
+     "z": 1020,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Bänder",
+     "lat": -31.3374,
+     "lon": 148.9957,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillängen 1 bis 3, untere Wand",
+     "von_z": 900,
+     "bis_z": 960,
+     "baustein": "Steile Wand",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Seillängen 4 und 5 um das kleine Horn an der Kante",
+     "von_z": 960,
+     "bis_z": 1035,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Obere Seillängen am Rib mit Bändern",
+     "von_z": 1035,
+     "bis_z": 1090,
+     "baustein": "Felsgrat",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Lage auf der Karte und Höhen geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Cornerstone Rib Direct)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_CORNERSTONE_RIB",
+   "name": "Cornerstone Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Kevin Westren, Trevor Westren",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 8, 220 m",
+   "grad_uiaa": "III",
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg Nordseite",
+     "lat": -31.3367,
+     "lon": 148.9951,
+     "z": 880,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rib von der Nordseite",
+     "lat": -31.337,
+     "lon": 148.9956,
+     "z": 980,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Rib",
+     "lat": -31.3373,
+     "lon": 148.9957,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil von der Nordseite",
+     "von_z": 880,
+     "bis_z": 980,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 60,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Rib",
+     "von_z": 980,
+     "bis_z": 1045,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 65,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1045,
+     "bis_z": 1090,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles",
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Ursprüngliche Linie der Brüder Westren, Jahr nicht genannt, vor der Direktvariante von 1962. Verlauf geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Cornerstone Rib)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/warrumbungles (Cornerstone Rib)"
+   ]
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_VINTAGE_RIB",
+   "name": "Vintage Rib",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1954,
+   "erstbegeher": "Russ Kippax, Bill Peascod",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 15, 160 m",
+   "grad_uiaa": "V",
+   "wert_fels": 5,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Einstieg am Rib, Lage geschätzt",
+     "lat": -31.338,
+     "lon": 148.995,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mitte",
+     "lat": -31.3378,
+     "lon": 148.9953,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Teil",
+     "lat": -31.3377,
+     "lon": 148.9955,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Unterer Teil",
+     "von_z": 930,
+     "bis_z": 990,
+     "baustein": "Verschneidung",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles"
+    },
+    {
+     "name": "Mittlerer Teil",
+     "von_z": 990,
+     "bis_z": 1045,
+     "baustein": "Steile Wand",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1045,
+     "bis_z": 1090,
+     "baustein": "Leichter Fels",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 55,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/en/climbing/australia/warrumbungles"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles",
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Jahr, Grad, Länge und Erstbegeher belegt, die Lage an der Wand ist nicht beschrieben. Linie geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Vintage Rib)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/warrumbungles (Vintage Rib)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_LIEBEN",
+   "name": "Lieben",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1962,
+   "erstbegeher": "Bryden Allen, Ted Batty",
+   "rang_bis_1962": 4,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 17, 260 m, 6 Seillängen",
+   "grad_uiaa": "VI-",
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Weißer Wasserstreifen in der Mitte der Westwand",
+     "lat": -31.3376,
+     "lon": 148.9945,
+     "z": 890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Ende der Einstiegsrinne",
+     "lat": -31.3376,
+     "lon": 148.9947,
+     "z": 930,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Verschneidung links",
+     "lat": -31.3377,
+     "lon": 148.995,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräger Riss",
+     "lat": -31.3376,
+     "lon": 148.9953,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Seillänge 1, Rinne oder Wand links davon",
+     "von_z": 890,
+     "bis_z": 930,
+     "baustein": "Rinne",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 40,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Seillängen 2 und 3, gerade hoch und Quergang nach links zur Verschneidung",
+     "von_z": 930,
+     "bis_z": 990,
+     "baustein": "Quergang",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Seillänge 4, Schlüsselstelle an Rippe oder steiler Verschneidung",
+     "von_z": 990,
+     "bis_z": 1025,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Seillänge 5, Riss leicht nach rechts",
+     "von_z": 1025,
+     "bis_z": 1060,
+     "baustein": "Riss",
+     "fels": 5,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Seillänge 6, leichter Grat zum Gipfel",
+     "von_z": 1060,
+     "bis_z": 1090,
+     "baustein": "Felsgrat",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "A",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351",
+    "https://www.thecrag.com/en/climbing/australia/warrumbungles"
+   ],
+   "offen": "Lage auf der Karte und Höhen geschätzt.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Lieben)",
+    "Seite geöffnet: https://www.thecrag.com/en/climbing/australia/warrumbungles (Lieben)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_CRUCIFIXION",
+   "name": "The Crucifixion",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 1966,
+   "erstbegeher": "John Ewbank, John Worral",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 6,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Rinne oberhalb von Lieben",
+     "lat": -31.3372,
+     "lon": 148.9944,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schräge Linien zum Wulst",
+     "lat": -31.3373,
+     "lon": 148.9949,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "30 m Wand",
+     "lat": -31.3374,
+     "lon": 148.9954,
+     "z": 1050,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schräge Linien zu einem schweren Wulst",
+     "von_z": 940,
+     "bis_z": 1000,
+     "baustein": "Quergang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 82,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Wulst und 30 m Wand",
+     "von_z": 1000,
+     "bis_z": 1050,
+     "baustein": "Dach und Überhang",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 95,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Kamin zum Gipfel",
+     "von_z": 1050,
+     "bis_z": 1090,
+     "baustein": "Kamin",
+     "fels": 4,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Die gelesene Seite zeigt den Namen bei diesem Eintrag nicht, die Zuordnung ist nur wahrscheinlich. Linie geschätzt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (The Crucifixion)"
+   ],
+   "jahr_genau": "wahrscheinlich"
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_VERDUN",
+   "name": "Verdun",
+   "art": "ROUTE",
+   "wichtig": "C",
+   "jahr": 2010,
+   "erstbegeher": "Neil Monteith, Mike Law",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "Australisch 24, 260 m, 7 Seillängen",
+   "grad_uiaa": "VIII",
+   "wert_fels": 8,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Schwarze Platten rechts an der Ostwand",
+     "lat": -31.3373,
+     "lon": 148.9971,
+     "z": 890,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Wand",
+     "lat": -31.3374,
+     "lon": 148.9967,
+     "z": 970,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": -31.3374,
+     "lon": 148.9962,
+     "z": 1045,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Schwarze Platten",
+     "von_z": 890,
+     "bis_z": 970,
+     "baustein": "Platte",
+     "fels": 7,
+     "eis": 0,
+     "steil_grad": 80,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Große Wand mit schlechtem Fels in Seillänge 4",
+     "von_z": 970,
+     "bis_z": 1045,
+     "baustein": "Steile Wand",
+     "fels": 8,
+     "eis": 0,
+     "steil_grad": 92,
+     "griffe": 4,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 1045,
+     "bis_z": 1090,
+     "baustein": "Verschneidung",
+     "fels": 6,
+     "eis": 0,
+     "steil_grad": 75,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Erste freie Begehung 2010. Ob die Linie schon früher technisch begangen wurde, ist nicht bekannt.",
+   "vor_1963": false,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Verdun)"
+   ],
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_LEICHTESTER_WEG",
+   "name": "Leichtester Weg (Tourist Route)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1936,
+   "erstbegeher": "Eric Dark, Dot Butler, Marie Byles",
+   "rang_bis_1962": 3,
+   "frei_bis_1962": true,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Rampen am Nordende der Westwand",
+     "lat": -31.3371,
+     "lon": 148.9948,
+     "z": 940,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandgürtel",
+     "lat": -31.3372,
+     "lon": 148.9953,
+     "z": 990,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Rinne darüber",
+     "lat": -31.3373,
+     "lon": 148.9956,
+     "z": 1040,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Rampen und Schrofen zum unteren Wandgürtel",
+     "von_z": 940,
+     "bis_z": 990,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Crater+Bluff.html"
+    },
+    {
+     "name": "Kletterstellen durch den unteren Gürtel, rund 63 m",
+     "von_z": 990,
+     "bis_z": 1040,
+     "baustein": "Kamin",
+     "fels": 3,
+     "eis": 0,
+     "steil_grad": 70,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Rinne und Green Glacier zum Gipfel",
+     "von_z": 1040,
+     "bis_z": 1090,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "http://sydneyclimbing.com/Crater+Bluff.html"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351",
+    "http://sydneyclimbing.com/Crater+Bluff.html"
+   ],
+   "offen": "Siehe Normalweg.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (leichtester Weg)"
+   ],
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_CRATER_BLUFF_NORTHWEST_RIDGE_NORMAL_ROUTE"
+  },
+  {
+   "id": "MM_NEU_CRATER_BLUFF_ABSTIEG",
+   "name": "Abstieg durch den Green Glacier",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": null,
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 0,
+   "mixed": null,
+   "linie_art": "rinne",
+   "wegpunkte": [
+    {
+     "name": "Wandfuß West",
+     "lat": -31.3376,
+     "lon": 148.9944,
+     "z": 900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Große Terrasse, Ende Abseilen 4",
+     "lat": -31.3376,
+     "lon": 148.9949,
+     "z": 955,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Terrasse unter dem Wasserfall",
+     "lat": -31.3375,
+     "lon": 148.9952,
+     "z": 1000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schlucht Green Glacier",
+     "lat": -31.3375,
+     "lon": 148.9956,
+     "z": 1060,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel Crater Bluff",
+     "lat": -31.33753,
+     "lon": 148.99582,
+     "z": 1090,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Zu Fuß von der großen Terrasse zum Wandfuß",
+     "von_z": 900,
+     "bis_z": 955,
+     "baustein": "Leichter Fels",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 45,
+     "griffe": 1,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    },
+    {
+     "name": "Abseilstellen 3 und 4",
+     "von_z": 955,
+     "bis_z": 1000,
+     "baustein": "Steile Wand",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 85,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351",
+     "abseilen": true
+    },
+    {
+     "name": "Abseilen am Wasserfall, 30 m",
+     "von_z": 1000,
+     "bis_z": 1030,
+     "baustein": "Kamin",
+     "fels": 0,
+     "eis": 0,
+     "steil_grad": 88,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351",
+     "abseilen": true
+    },
+    {
+     "name": "Schlucht vom Gipfel mit erster Abseilstelle",
+     "von_z": 1030,
+     "bis_z": 1090,
+     "baustein": "Rinne",
+     "fels": 2,
+     "eis": 0,
+     "steil_grad": 50,
+     "griffe": 2,
+     "haken": 0,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351"
+   ],
+   "offen": "Reihenfolge und Abseilstellen aus thecrag, Höhen und Lage geschätzt. Wegpunkte in Aufstiegsreihenfolge.",
+   "vor_1963": true,
+   "gesucht": [
+    "Seite geöffnet: https://www.thecrag.com/climbing/australia/warrumbungles/area/11773351 (Abstieg)"
+   ],
+   "verlauf": "gelaende"
+  }
+ ]
+}
