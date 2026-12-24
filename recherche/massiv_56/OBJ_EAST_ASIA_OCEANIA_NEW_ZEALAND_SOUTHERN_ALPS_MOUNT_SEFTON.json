@@ -16,9 +16,9 @@
   {
    "art": "biwak",
    "name": "Sefton Biwak",
-   "lat": -43.6765,
-   "lon": 170.064,
-   "z": 1650,
+   "lat": -43.685,
+   "lon": 170.0765,
+   "z": 1660,
    "genau": "geschätzt",
    "baujahr": null,
    "lager": null,
@@ -66,16 +66,16 @@
    "wegpunkte": [
     {
      "name": "Sefton Biwak",
-     "lat": -43.6765,
-     "lon": 170.064,
-     "z": 1650,
+     "lat": -43.685,
+     "lon": 170.0765,
+     "z": 1660,
      "genau": "geschätzt"
     },
     {
      "name": "Unter dem Footstool Grat",
-     "lat": -43.675,
-     "lon": 170.055,
-     "z": 2300,
+     "lat": -43.6775,
+     "lon": 170.06,
+     "z": 2150,
      "genau": "geschätzt"
     },
     {
@@ -110,8 +110,8 @@
    "abschnitte": [
     {
      "name": "Hänge unter dem Footstool Grat",
-     "von_z": 1650,
-     "bis_z": 2300,
+     "von_z": 1660,
+     "bis_z": 2150,
      "baustein": "Firnhang",
      "fels": 0,
      "eis": 3,
@@ -126,7 +126,7 @@
     },
     {
      "name": "Zum Tuckett Col",
-     "von_z": 2300,
+     "von_z": 2150,
      "bis_z": 2500,
      "baustein": "Fels mit Schnee und Eis",
      "fels": 2,
