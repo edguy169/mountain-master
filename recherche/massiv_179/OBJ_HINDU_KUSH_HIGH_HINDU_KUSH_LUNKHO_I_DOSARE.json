@@ -1,0 +1,929 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LUNKHO_I_DOSARE",
+ "name": "Lunkho-i-Dosare",
+ "hoehe": 6901,
+ "lat": 36.77556,
+ "lon": 72.395,
+ "gestein": [
+  {
+   "was": "Südseite",
+   "gestein": "nicht bestimmt, überwiegend steil und schlecht",
+   "fest": "brüchig",
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Lunkho-i-Dosare",
+   "lat": 36.77556,
+   "lon": 72.395,
+   "z": 6901,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.77556,
+   "lon": 72.395,
+   "z": 6901,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Khandud-Tal auf der Moräne",
+   "lat": 36.84389,
+   "lon": 72.35694,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher unter der Nordwand",
+   "lat": 36.81,
+   "lon": 72.37611,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß unter dem Sattel",
+   "lat": 36.79056,
+   "lon": 72.41861,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Dosare und Hawar",
+   "lat": 36.78083,
+   "lon": 72.42056,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Dosare-Ostgipfel",
+   "lat": 36.77722,
+   "lon": 72.40333,
+   "z": 6780,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Yamit-Tal",
+   "lat": 36.84194,
+   "lon": 72.32083,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Yamit-Gletscher",
+   "lat": 36.81389,
+   "lon": 72.36056,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwestflanke",
+   "lat": 36.79,
+   "lon": 72.375,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Nordwestgrat bei 6350 m",
+   "lat": 36.78361,
+   "lon": 72.38306,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Gratschulter bei 6600 m",
+   "lat": 36.77889,
+   "lon": 72.38833,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Chhutidum-Gletscher",
+   "lat": 36.72,
+   "lon": 72.38694,
+   "z": 4300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem Westgipfel bei 4600 m",
+   "lat": 36.73583,
+   "lon": 72.38806,
+   "z": 4700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  },
+  {
+   "art": "markant",
+   "name": "Becken südwestlich unter dem Gipfel",
+   "lat": 36.765,
+   "lon": 72.385,
+   "z": 5730,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt an der Südwestflanke",
+   "lat": 36.77111,
+   "lon": 72.38917,
+   "z": 6100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_LUNKHO_I_DOSARE_FIRST_ASCENT_FROM_NORTH",
+   "name": "Von Norden über den Sattel und den Ostgipfel (Erstbesteigung 1968)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Grimmlinger, Gerhard Haberl, Edi Koblmüller (Österreich), M. Draslar, M. Stupnik (Jugoslawien)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Khandud-Tal auf der Moräne",
+     "lat": 36.84389,
+     "lon": 72.35694,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": 36.81,
+     "lon": 72.37611,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sattel",
+     "lat": 36.79056,
+     "lon": 72.41861,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dosare und Hawar",
+     "lat": 36.78083,
+     "lon": 72.42056,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dosare-Ostgipfel",
+     "lat": 36.77722,
+     "lon": 72.40333,
+     "z": 6780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.77556,
+     "lon": 72.395,
+     "z": 6901,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher des Khandud-Tals",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Gletscherbecken unter der Nordwand",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Nordwandflanke zum Sattel",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 6500,
+     "bis_z": 6780,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+    },
+    {
+     "name": "Verbindungsgrat zum höheren Westgipfel",
+     "von_z": 6780,
+     "bis_z": 6901,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968",
+    "https://publications.americanalpineclub.org/articles/12196946003",
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+   ],
+   "offen": "Belegt sind Tal, Sattel (rund 6.500 m) und Überschreitung beider Gipfel. Alles dazwischen und die Werte geschätzt.",
+   "gesucht": [
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968 (Aufstieg über den Sattel)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196946003 (beide Gipfel)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Besteigungsliste)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_LUNKHO_I_DOSARE_SECOND_ASCENT_FROM_YAMIT",
+   "name": "Aus dem Yamit-Tal von Nordwesten (zweite Besteigung 1968)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "Klausnicer, Wojciech Olech, Palczewski, Strupczewski (Polen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": null,
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Yamit-Tal",
+     "lat": 36.84194,
+     "lon": 72.32083,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Yamit-Gletscher",
+     "lat": 36.81389,
+     "lon": 72.36056,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestflanke",
+     "lat": 36.79,
+     "lon": 72.375,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordwestgrat bei 6350 m",
+     "lat": 36.78361,
+     "lon": 72.38306,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gratschulter bei 6600 m",
+     "lat": 36.77889,
+     "lon": 72.38833,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.77556,
+     "lon": 72.395,
+     "z": 6901,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher des Yamit-Tals",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    },
+    {
+     "name": "Anstieg zum Wandfuß",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    },
+    {
+     "name": "Flanke zum Nordwestgrat",
+     "von_z": 5700,
+     "bis_z": 6350,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    },
+    {
+     "name": "Nordwestgrat",
+     "von_z": 6350,
+     "bis_z": 6901,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/",
+    "https://www.himalayanclub.org/hj/28/19/expeditions-and-notes-28/"
+   ],
+   "offen": "Belegt ist nur der Anmarsch durch das Yamit-Tal. Linie ganz geschätzt.",
+   "gesucht": [
+    "Lunkho 1968 polska wyprawa Klausnicer Olech Palczewski Strupczewski dolina Yamit droga na Lunkho-e-Dosare",
+    "Lunkho Hindukusz polska wyprawa wejście Lunkho-e-Dosare droga 1968 1977",
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Wojciech Olech 1968 V Polska Wyprawa w Hindukusz Lunkho 20 sierpnia zachodni wierzchołek",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (zweite Besteigung)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_LUNKHO_I_DOSARE_1967_GERMAN_ATTEMPT_FROM_SOUTH",
+   "name": "Von Süden aus Chitral (deutscher Versuch 1967)",
+   "art": "ATTEMPT",
+   "wichtig": "B",
+   "jahr": null,
+   "erstbegeher": "Deutsche Expedition unter P. Greghs",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Chhutidum-Gletscher",
+     "lat": 36.72,
+     "lon": 72.38694,
+     "z": 4300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Westgipfel bei 4600 m",
+     "lat": 36.73583,
+     "lon": 72.38806,
+     "z": 4700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Becken südwestlich unter dem Gipfel",
+     "lat": 36.765,
+     "lon": 72.385,
+     "z": 5730,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt an der Südwestflanke",
+     "lat": 36.77111,
+     "lon": 72.38917,
+     "z": 6100,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Moränen am Chhutidum",
+     "von_z": 4300,
+     "bis_z": 4700,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 20,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Südgletscher mit Spalten",
+     "von_z": 4700,
+     "bis_z": 5730,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Brüchige Südwestflanke mit Steinschlagrinnen",
+     "von_z": 5730,
+     "bis_z": 6100,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": "brüchig",
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/",
+    "https://www.himalayanclub.org/hj/28/19/expeditions-and-notes-28/",
+    "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+   ],
+   "offen": "Belegt ist nur, dass eine deutsche Gruppe 1967 von Süden versuchte. Linie und Höhe des Umkehrpunkts geschätzt.",
+   "gesucht": [
+    "Lunkho 1967 Japanese expedition Lunkho-i-Hawar first ascent south Chitral glacier camps; German 1967 Lunkho-i-Dosare attempt",
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho Hindukusz polska wyprawa wejście Lunkho-e-Dosare droga 1968 1977",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Deutsche Hindukusch Expedition 1967 Chitral Lunkho Versuch Chhutidum Greghs",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Versuch 1967)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/ (Südseite)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true,
+   "jahr_versuch": 1967
+  },
+  {
+   "id": "MM_NEU_LUNKHO_I_DOSARE_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Von Norden über den Sattel und den Ostgipfel (Erstbesteigung 1968)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Grimmlinger, Gerhard Haberl, Edi Koblmüller (Österreich), M. Draslar, M. Stupnik (Jugoslawien)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Khandud-Tal auf der Moräne",
+     "lat": 36.84389,
+     "lon": 72.35694,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": 36.81,
+     "lon": 72.37611,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sattel",
+     "lat": 36.79056,
+     "lon": 72.41861,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dosare und Hawar",
+     "lat": 36.78083,
+     "lon": 72.42056,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dosare-Ostgipfel",
+     "lat": 36.77722,
+     "lon": 72.40333,
+     "z": 6780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.77556,
+     "lon": 72.395,
+     "z": 6901,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher des Khandud-Tals",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Gletscherbecken unter der Nordwand",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Nordwandflanke zum Sattel",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 6500,
+     "bis_z": 6780,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+    },
+    {
+     "name": "Verbindungsgrat zum höheren Westgipfel",
+     "von_z": 6780,
+     "bis_z": 6901,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968",
+    "https://publications.americanalpineclub.org/articles/12196946003",
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Tal, Sattel (rund 6.500 m) und Überschreitung beider Gipfel. Alles dazwischen und die Werte geschätzt.",
+   "gesucht": [
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968 (Aufstieg über den Sattel)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196946003 (beide Gipfel)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Besteigungsliste)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_LUNKHO_I_DOSARE_FIRST_ASCENT_FROM_NORTH"
+  },
+  {
+   "id": "MM_NEU_LUNKHO_I_DOSARE_ABSTIEG",
+   "name": "Üblicher Abstieg: Von Norden über den Sattel und den Ostgipfel (Erstbesteigung 1968)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1968,
+   "erstbegeher": "Grimmlinger, Gerhard Haberl, Edi Koblmüller (Österreich), M. Draslar, M. Stupnik (Jugoslawien)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "II (geschätzt)",
+   "wert_fels": 2,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Khandud-Tal auf der Moräne",
+     "lat": 36.84389,
+     "lon": 72.35694,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": 36.81,
+     "lon": 72.37611,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sattel",
+     "lat": 36.79056,
+     "lon": 72.41861,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dosare und Hawar",
+     "lat": 36.78083,
+     "lon": 72.42056,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Dosare-Ostgipfel",
+     "lat": 36.77722,
+     "lon": 72.40333,
+     "z": 6780,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.77556,
+     "lon": 72.395,
+     "z": 6901,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher des Khandud-Tals",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Gletscherbecken unter der Nordwand",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Nordwandflanke zum Sattel",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Grat zum Ostgipfel",
+     "von_z": 6500,
+     "bis_z": 6780,
+     "baustein": "Firngrat",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+    },
+    {
+     "name": "Verbindungsgrat zum höheren Westgipfel",
+     "von_z": 6780,
+     "bis_z": 6901,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196946003"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968",
+    "https://publications.americanalpineclub.org/articles/12196946003",
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Tal, Sattel (rund 6.500 m) und Überschreitung beider Gipfel. Alles dazwischen und die Werte geschätzt.",
+   "gesucht": [
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968 (Aufstieg über den Sattel)",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12196946003 (beide Gipfel)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Besteigungsliste)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_LUNKHO_I_DOSARE_FIRST_ASCENT_FROM_NORTH"
+  }
+ ]
+}

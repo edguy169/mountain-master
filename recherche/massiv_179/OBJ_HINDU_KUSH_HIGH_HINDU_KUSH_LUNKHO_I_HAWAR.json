@@ -1,0 +1,1145 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_LUNKHO_I_HAWAR",
+ "name": "Lunkho-i-Hawar",
+ "hoehe": 6895,
+ "lat": 36.7775,
+ "lon": 72.4378,
+ "gestein": [
+  {
+   "was": "Südwestgrat (noch unbegangen 1968)",
+   "gestein": "nicht bestimmt, scharfe Felsschneide",
+   "fest": "normal",
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  }
+ ],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Lunkho-i-Hawar",
+   "lat": 36.7775,
+   "lon": 72.4378,
+   "z": 6895,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.7775,
+   "lon": 72.4378,
+   "z": 6895,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager auf der Südseite (Chitral)",
+   "lat": 36.71861,
+   "lon": 72.43083,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscherkessel unter der Südwand",
+   "lat": 36.75,
+   "lon": 72.44722,
+   "z": 5200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  },
+  {
+   "art": "markant",
+   "name": "Beginn der Südostrippe",
+   "lat": 36.765,
+   "lon": 72.4525,
+   "z": 5900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  },
+  {
+   "art": "markant",
+   "name": "Südostrippe bei 6350 m",
+   "lat": 36.77083,
+   "lon": 72.44917,
+   "z": 6350,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+  },
+  {
+   "art": "markant",
+   "name": "Hawar-Ostgipfel",
+   "lat": 36.77417,
+   "lon": 72.44583,
+   "z": 6732,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Khandud-Tal auf der Moräne",
+   "lat": 36.84389,
+   "lon": 72.35694,
+   "z": 4400,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Gletscher unter der Nordwand",
+   "lat": 36.81,
+   "lon": 72.37611,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Wandfuß unter dem Sattel",
+   "lat": 36.79056,
+   "lon": 72.41861,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel zwischen Dosare und Hawar",
+   "lat": 36.78083,
+   "lon": 72.42056,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Westlicher Gratgipfel",
+   "lat": 36.77972,
+   "lon": 72.43056,
+   "z": 6636,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+  },
+  {
+   "art": "markant",
+   "name": "Westlicher Mittelgipfel",
+   "lat": 36.77806,
+   "lon": 72.43694,
+   "z": 6860,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager unter der Ishmurgh-Gletscherzunge",
+   "lat": 36.85083,
+   "lon": 72.48722,
+   "z": 4330,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "lager",
+   "name": "Vorgeschobenes Lager im Ishmurgh-Tal",
+   "lat": 36.825,
+   "lon": 72.48111,
+   "z": 4600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "lager",
+   "name": "Lager 1 im Nordkar hinter dem Eisbruch",
+   "lat": 36.80778,
+   "lon": 72.46361,
+   "z": 4950,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": 1,
+   "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+  },
+  {
+   "art": "scharte",
+   "name": "Sattel im Nordgrat mit Schneehöhle",
+   "lat": 36.80222,
+   "lon": 72.44417,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+  },
+  {
+   "art": "markant",
+   "name": "Nordgrat bei 6300 m",
+   "lat": 36.78778,
+   "lon": 72.4325,
+   "z": 6300,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+  },
+  {
+   "art": "markant",
+   "name": "Umkehrpunkt am westlichen Gratgipfel",
+   "lat": 36.77944,
+   "lon": 72.43083,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Ishmurgh-Gletscher",
+   "lat": 36.835,
+   "lon": 72.48194,
+   "z": 4560,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+  },
+  {
+   "art": "markant",
+   "name": "Oberes Gletscherbecken unter dem Ostgipfel",
+   "lat": 36.80167,
+   "lon": 72.46028,
+   "z": 5100,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.himalayanclub.org/hj/32/9/ishmurgh-valley-wakhan-corridor/"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Nordpfeilers",
+   "lat": 36.78472,
+   "lon": 72.44722,
+   "z": 5650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+  },
+  {
+   "art": "markant",
+   "name": "Nordpfeiler bei 6200 m",
+   "lat": 36.77778,
+   "lon": 72.44889,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+  },
+  {
+   "art": "markant",
+   "name": "Östlicher Gipfel (Lunkho-i Sharqi)",
+   "lat": 36.775,
+   "lon": 72.44639,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_MX_LUNKHO_I_HAWAR_MAIN_EASTERN_SUMMIT_FIRST_ASCENT_LINE_FROM_SOUTH",
+   "name": "Südostrippe über den Ostgipfel (Erstbesteigung 1967)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Japanische Universitätsgruppen unter M. Suzuki und S. Tanaka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Südseite (Chitral)",
+     "lat": 36.71861,
+     "lon": 72.43083,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Südwand",
+     "lat": 36.75,
+     "lon": 72.44722,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Südostrippe",
+     "lat": 36.765,
+     "lon": 72.4525,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostrippe bei 6350 m",
+     "lat": 36.77083,
+     "lon": 72.44917,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hawar-Ostgipfel",
+     "lat": 36.77417,
+     "lon": 72.44583,
+     "z": 6732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.7775,
+     "lon": 72.4378,
+     "z": 6895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südgletscher",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Aufstieg zum Fuß der Rippe",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Südostrippe",
+     "von_z": 5900,
+     "bis_z": 6732,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Gipfelgrat zum östlichen Mittelgipfel",
+     "von_z": 6732,
+     "bis_z": 6895,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/",
+    "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/",
+    "https://www.himalayanclub.org/hj/28/19/expeditions-and-notes-28/"
+   ],
+   "offen": "Belegt sind Südostrippe, Ostgipfel und Hauptgipfel. Wegpunkte und Werte geschätzt.",
+   "gesucht": [
+    "Lunkho 1967 Japanese expedition Lunkho-i-Hawar first ascent south Chitral glacier camps; German 1967 Lunkho-i-Dosare attempt",
+    "Japanese 1967 Lunkho first ascent AAJ 1968 university expedition Chitral climbers summit east peak",
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/ (Südostrippe)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Erstbesteigung 1967)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "ROUTE_MX_LUNKHO_I_HAWAR_WESTERN_CENTRAL_SUMMIT_ROUTE",
+   "name": "Vom Sattel zum westlichen Mittelgipfel (1968)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1968,
+   "erstbegeher": "Grimmlinger, Pressl, von der Hecken, Hintermayer (Österreich), Sazonov, Stane Belak (Jugoslawien)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Khandud-Tal auf der Moräne",
+     "lat": 36.84389,
+     "lon": 72.35694,
+     "z": 4400,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscher unter der Nordwand",
+     "lat": 36.81,
+     "lon": 72.37611,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Wandfuß unter dem Sattel",
+     "lat": 36.79056,
+     "lon": 72.41861,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel zwischen Dosare und Hawar",
+     "lat": 36.78083,
+     "lon": 72.42056,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Gratgipfel",
+     "lat": 36.77972,
+     "lon": 72.43056,
+     "z": 6636,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Westlicher Mittelgipfel",
+     "lat": 36.77806,
+     "lon": 72.43694,
+     "z": 6860,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher des Khandud-Tals",
+     "von_z": 4400,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Gletscherbecken unter der Nordwand",
+     "von_z": 5100,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Nordwandflanke zum Sattel",
+     "von_z": 5700,
+     "bis_z": 6500,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Gezackter Grat mit Türmen",
+     "von_z": 6500,
+     "bis_z": 6860,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/",
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968",
+    "https://publications.americanalpineclub.org/articles/12196946003"
+   ],
+   "offen": "Der westliche Mittelgipfel gilt als gleich hoch wie der Hauptgipfel. Wegpunkte geschätzt.",
+   "gesucht": [
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (westlicher Mittelgipfel)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968 (Anstieg 1968)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_LUNKHO_I_HAWAR_NORDGRAT_1968",
+   "name": "Nordgrat aus dem Ishmurgh-Tal (schottischer Versuch 1968)",
+   "art": "ATTEMPT",
+   "wichtig": "A",
+   "jahr": null,
+   "erstbegeher": "Ian G. Rowe, R. Alan North (Schottland)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager unter der Ishmurgh-Gletscherzunge",
+     "lat": 36.85083,
+     "lon": 72.48722,
+     "z": 4330,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Vorgeschobenes Lager im Ishmurgh-Tal",
+     "lat": 36.825,
+     "lon": 72.48111,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager 1 im Nordkar hinter dem Eisbruch",
+     "lat": 36.80778,
+     "lon": 72.46361,
+     "z": 4950,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel im Nordgrat mit Schneehöhle",
+     "lat": 36.80222,
+     "lon": 72.44417,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordgrat bei 6300 m",
+     "lat": 36.78778,
+     "lon": 72.4325,
+     "z": 6300,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Umkehrpunkt am westlichen Gratgipfel",
+     "lat": 36.77944,
+     "lon": 72.43083,
+     "z": 6600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum vorgeschobenen Lager",
+     "von_z": 4330,
+     "bis_z": 4600,
+     "baustein": "Weg und Geröll",
+     "fels": 1,
+     "eis": 0,
+     "steil_grad": 15,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+    },
+    {
+     "name": "Kleiner Eisbruch ins Nordkar",
+     "von_z": 4600,
+     "bis_z": 4950,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+    },
+    {
+     "name": "Steile Hänge zum Gratsattel, Steinschlag",
+     "von_z": 4950,
+     "bis_z": 5700,
+     "baustein": "Firnhang",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+    },
+    {
+     "name": "Nordgrat mit großen technischen Stellen",
+     "von_z": 5700,
+     "bis_z": 6300,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968"
+    },
+    {
+     "name": "Oberer Grat im schlechten Schnee",
+     "von_z": 6300,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968",
+    "https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/",
+    "https://www.himalayanclub.org/hj/31/39/alpine-exploration-of-the-wakhan-1/"
+   ],
+   "offen": "Erreicht wurde ein Gratgipfel westlich des höchsten Punkts, je nach Quelle 50 bis 200 m darunter. Wegpunkte geschätzt.",
+   "gesucht": [
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Lunkho e Dosare north face new route expedition after 1968 AAJ Wakhan 1970s",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/10/wakhan-corridor-and-lunkho-1968 (Nordgrat 1968)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/30/32/scottish-hindu-kush-expeditions-1965-70/ (Nordgrat 1968)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": null,
+   "endet_unter_gipfel": true,
+   "jahr_versuch": 1968
+  },
+  {
+   "id": "MM_NEU_LUNKHO_I_HAWAR_NORDPFEILER_1977",
+   "name": "Nordpfeiler zum Ostgipfel",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Ewa Panejko, Kosik, J. Zając (Polen)",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben, Eis",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 5,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Ishmurgh-Gletscher",
+     "lat": 36.835,
+     "lon": 72.48194,
+     "z": 4560,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberes Gletscherbecken unter dem Ostgipfel",
+     "lat": 36.80167,
+     "lon": 72.46028,
+     "z": 5100,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordpfeilers",
+     "lat": 36.78472,
+     "lon": 72.44722,
+     "z": 5650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordpfeiler bei 6200 m",
+     "lat": 36.77778,
+     "lon": 72.44889,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Östlicher Gipfel (Lunkho-i Sharqi)",
+     "lat": 36.775,
+     "lon": 72.44639,
+     "z": 6600,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Ishmurgh-Gletscher",
+     "von_z": 4560,
+     "bis_z": 5100,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Gletscher zum Pfeilerfuß",
+     "von_z": 5100,
+     "bis_z": 5650,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Eispfeiler unten",
+     "von_z": 5650,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 5,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    },
+    {
+     "name": "Eispfeiler oben",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush",
+    "https://www.himalayanclub.org/hj/32/9/ishmurgh-valley-wakhan-corridor/"
+   ],
+   "offen": "Endet am Ostgipfel. Die Quelle nennt nur Lunkho-i Sharqi, rund 6.600 m, Nordpfeiler, Eis. Dass damit dieser Ostgipfel gemeint ist, ist eine Zuordnung. Linie geschätzt.",
+   "gesucht": [
+    "\"Lunkho-i Sharqi\" north buttress 1977 Panejko Kosik Zając Hindu Kush",
+    "Lunkho Hindukusz polska wyprawa wejście Lunkho-e-Dosare droga 1968 1977",
+    "Seite geöffnet https://publications.americanalpineclub.org/articles/12197863402/Asia-Afghanistan-Northeast-Hindu-Kush (Nordpfeiler 1977)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/32/9/ishmurgh-valley-wakhan-corridor/ (offener Nordpfeiler)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "endet_unter_gipfel": true
+  },
+  {
+   "id": "MM_NEU_LUNKHO_I_HAWAR_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Südostrippe über den Ostgipfel (Erstbesteigung 1967)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Japanische Universitätsgruppen unter M. Suzuki und S. Tanaka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Südseite (Chitral)",
+     "lat": 36.71861,
+     "lon": 72.43083,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Südwand",
+     "lat": 36.75,
+     "lon": 72.44722,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Südostrippe",
+     "lat": 36.765,
+     "lon": 72.4525,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostrippe bei 6350 m",
+     "lat": 36.77083,
+     "lon": 72.44917,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hawar-Ostgipfel",
+     "lat": 36.77417,
+     "lon": 72.44583,
+     "z": 6732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.7775,
+     "lon": 72.4378,
+     "z": 6895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südgletscher",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Aufstieg zum Fuß der Rippe",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Südostrippe",
+     "von_z": 5900,
+     "bis_z": 6732,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Gipfelgrat zum östlichen Mittelgipfel",
+     "von_z": 6732,
+     "bis_z": 6895,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/",
+    "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/",
+    "https://www.himalayanclub.org/hj/28/19/expeditions-and-notes-28/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Südostrippe, Ostgipfel und Hauptgipfel. Wegpunkte und Werte geschätzt.",
+   "gesucht": [
+    "Lunkho 1967 Japanese expedition Lunkho-i-Hawar first ascent south Chitral glacier camps; German 1967 Lunkho-i-Dosare attempt",
+    "Japanese 1967 Lunkho first ascent AAJ 1968 university expedition Chitral climbers summit east peak",
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/ (Südostrippe)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Erstbesteigung 1967)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_LUNKHO_I_HAWAR_MAIN_EASTERN_SUMMIT_FIRST_ASCENT_LINE_FROM_SOUTH"
+  },
+  {
+   "id": "MM_NEU_LUNKHO_I_HAWAR_ABSTIEG",
+   "name": "Üblicher Abstieg: Südostrippe über den Ostgipfel (Erstbesteigung 1967)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1967,
+   "erstbegeher": "Japanische Universitätsgruppen unter M. Suzuki und S. Tanaka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht bewertet",
+   "grad_uiaa": "III (geschätzt)",
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager auf der Südseite (Chitral)",
+     "lat": 36.71861,
+     "lon": 72.43083,
+     "z": 4600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gletscherkessel unter der Südwand",
+     "lat": 36.75,
+     "lon": 72.44722,
+     "z": 5200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Beginn der Südostrippe",
+     "lat": 36.765,
+     "lon": 72.4525,
+     "z": 5900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südostrippe bei 6350 m",
+     "lat": 36.77083,
+     "lon": 72.44917,
+     "z": 6350,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Hawar-Ostgipfel",
+     "lat": 36.77417,
+     "lon": 72.44583,
+     "z": 6732,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.7775,
+     "lon": 72.4378,
+     "z": 6895,
+     "genau": "belegt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Südgletscher",
+     "von_z": 4600,
+     "bis_z": 5200,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 20,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Aufstieg zum Fuß der Rippe",
+     "von_z": 5200,
+     "bis_z": 5900,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Südostrippe",
+     "von_z": 5900,
+     "bis_z": 6732,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/"
+    },
+    {
+     "name": "Gipfelgrat zum östlichen Mittelgipfel",
+     "von_z": 6732,
+     "bis_z": 6895,
+     "baustein": "Firngrat",
+     "fels": 2,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/",
+    "https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/",
+    "https://www.himalayanclub.org/hj/28/19/expeditions-and-notes-28/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt sind Südostrippe, Ostgipfel und Hauptgipfel. Wegpunkte und Werte geschätzt.",
+   "gesucht": [
+    "Lunkho 1967 Japanese expedition Lunkho-i-Hawar first ascent south Chitral glacier camps; German 1967 Lunkho-i-Dosare attempt",
+    "Japanese 1967 Lunkho first ascent AAJ 1968 university expedition Chitral climbers summit east peak",
+    "Lunkho-e-Dosare Lunkho-e-Hawar first ascent route history Wikipedia coordinates",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/13/a-visit-to-the-ushnu-gol-ne-chitral-1968/ (Südostrippe)",
+    "Seite geöffnet https://www.himalayanclub.org/hj/29/26/the-lunkhos-2/ (Erstbesteigung 1967)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_MX_LUNKHO_I_HAWAR_MAIN_EASTERN_SUMMIT_FIRST_ASCENT_LINE_FROM_SOUTH"
+  }
+ ]
+}
