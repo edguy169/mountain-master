@@ -1,0 +1,1608 @@
+{
+ "ziel": "OBJ_HINDU_KUSH_HIGH_HINDU_KUSH_AKHER_CHIOH",
+ "name": "Akher Chioh",
+ "hoehe": 7020,
+ "lat": 36.67194,
+ "lon": 72.23056,
+ "gestein": [],
+ "orte": [
+  {
+   "art": "gipfel",
+   "name": "Akher Chioh",
+   "lat": 36.67194,
+   "lon": 72.23056,
+   "z": 7020,
+   "genau": "belegt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "gipfel",
+   "name": "Gipfel",
+   "lat": 36.67194,
+   "lon": 72.23056,
+   "z": 7020,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager am Kotgaz-Gletscher",
+   "lat": 36.60278,
+   "lon": 72.28389,
+   "z": 4055,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+  },
+  {
+   "art": "markant",
+   "name": "Kotgaz-Gletscher",
+   "lat": 36.64194,
+   "lon": 72.27167,
+   "z": 4900,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Grat vor dem Kotgaz Zom",
+   "lat": 36.66917,
+   "lon": 72.2575,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Letztes Lager unter dem Kotgaz Zom",
+   "lat": 36.67278,
+   "lon": 72.25111,
+   "z": 6600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf"
+  },
+  {
+   "art": "sattel",
+   "name": "Sattel westlich des Kotgaz Zom",
+   "lat": 36.67306,
+   "lon": 72.24194,
+   "z": 6450,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südflanke des Gipfels",
+   "lat": 36.67056,
+   "lon": 72.23389,
+   "z": 6750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Basislager im Urgend-e-Bala-Tal",
+   "lat": 36.73583,
+   "lon": 72.14861,
+   "z": 4650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+  },
+  {
+   "art": "markant",
+   "name": "Satha-i Kraków",
+   "lat": 36.70444,
+   "lon": 72.19667,
+   "z": 5270,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+  },
+  {
+   "art": "sattel",
+   "name": "Kotale Bardar",
+   "lat": 36.66389,
+   "lon": 72.21889,
+   "z": 6420,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordwestwand",
+   "lat": 36.68194,
+   "lon": 72.21389,
+   "z": 5500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Unterer Wandteil",
+   "lat": 36.67806,
+   "lon": 72.22111,
+   "z": 6000,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Obere Wand",
+   "lat": 36.675,
+   "lon": 72.22639,
+   "z": 6500,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Fuß der Nordostwand des Koh-e Tez",
+   "lat": 36.67889,
+   "lon": 72.20611,
+   "z": 5600,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Südwestgrat",
+   "lat": 36.66778,
+   "lon": 72.225,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Nordgrats",
+   "lat": 36.695,
+   "lon": 72.22889,
+   "z": 5250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Unterer Nordgrat",
+   "lat": 36.68806,
+   "lon": 72.23139,
+   "z": 5750,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Mittlerer Nordgrat",
+   "lat": 36.68028,
+   "lon": 72.23222,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Schulter im Nordgrat",
+   "lat": 36.67611,
+   "lon": 72.23167,
+   "z": 6650,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager im oberen Becken",
+   "lat": 36.69028,
+   "lon": 72.24583,
+   "z": 5700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+  },
+  {
+   "art": "markant",
+   "name": "Nordhang",
+   "lat": 36.68028,
+   "lon": 72.23306,
+   "z": 6200,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "lager",
+   "name": "Lager unter dem Gipfel",
+   "lat": 36.67556,
+   "lon": 72.23306,
+   "z": 6550,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Fuß des Westpfeilers",
+   "lat": 36.67694,
+   "lon": 72.21583,
+   "z": 5850,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Unterer Pfeiler",
+   "lat": 36.67361,
+   "lon": 72.22167,
+   "z": 6250,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  },
+  {
+   "art": "markant",
+   "name": "Oberer Pfeiler",
+   "lat": 36.6725,
+   "lon": 72.22639,
+   "z": 6700,
+   "genau": "geschätzt",
+   "baujahr": null,
+   "lager": null,
+   "quelle": null
+  }
+ ],
+ "routen": [
+  {
+   "id": "ROUTE_AKHER_CHIOH_FIRST_ASCENT_NORMAL_RIDGE_ROUTE",
+   "name": "Kotgaz-Gletscher und Kotgaz Zom 1966 (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Hanns Schell, Rainer Göschl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kotgaz-Gletscher",
+     "lat": 36.60278,
+     "lon": 72.28389,
+     "z": 4055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kotgaz-Gletscher",
+     "lat": 36.64194,
+     "lon": 72.27167,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem Kotgaz Zom",
+     "lat": 36.66917,
+     "lon": 72.2575,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager unter dem Kotgaz Zom",
+     "lat": 36.67278,
+     "lon": 72.25111,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel westlich des Kotgaz Zom",
+     "lat": 36.67306,
+     "lon": 72.24194,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke des Gipfels",
+     "lat": 36.67056,
+     "lon": 72.23389,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4055,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Eishang auf den Grat",
+     "von_z": 4900,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Eisgrat über den Kotgaz Zom",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6600,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf"
+    },
+    {
+     "name": "Querung in die Südflanke",
+     "von_z": 6450,
+     "bis_z": 6750,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    },
+    {
+     "name": "Steile Eishänge der Südflanke",
+     "von_z": 6750,
+     "bis_z": 7020,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196741302",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+   ],
+   "offen": "Belegt: Kotgaz-Gletscher, Eishang und Eisgrat über den Kotgaz Zom, westwärts am Grat, steile Eishänge der Südflanke, Gipfel 10.8.1966 Hanns Schell und Rainer Göschl. Lage der Punkte und Neigungen geschätzt. Vom Kotgaz Zom geht es kurz runter zum Sattel.",
+   "gesucht": [
+    "Akher Chioh 1966 Schell Göschl Kotgaz Zom first ascent ridge Akher Chagh 7020",
+    "Akher Chioh Erstbesteigung 1966 Übersichtsseite HJ 28/8 Chitral",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Routen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_NW_WAND_1972",
+   "name": "Nordwestwand 1972 (Polen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1972,
+   "erstbegeher": "Wojciech Kurtyka, Piotr Jasinski, Marek Kowalczyk, Jacek Rusiecki",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 4,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "wand",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-e-Bala-Tal",
+     "lat": 36.73583,
+     "lon": 72.14861,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Satha-i Kraków",
+     "lat": 36.70444,
+     "lon": 72.19667,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordwestwand",
+     "lat": 36.68194,
+     "lon": 72.21389,
+     "z": 5500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Wandteil",
+     "lat": 36.67806,
+     "lon": 72.22111,
+     "z": 6000,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Obere Wand",
+     "lat": 36.675,
+     "lon": 72.22639,
+     "z": 6500,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sathai",
+     "von_z": 4650,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Zustieg zur Wand",
+     "von_z": 5270,
+     "bis_z": 5500,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Untere Wand",
+     "von_z": 5500,
+     "bis_z": 6000,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/Voytek_Kurtyka"
+    },
+    {
+     "name": "Felsiger Mittelteil",
+     "von_z": 6000,
+     "bis_z": 6500,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/Voytek_Kurtyka"
+    },
+    {
+     "name": "Ausstiegswand",
+     "von_z": 6500,
+     "bis_z": 7020,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.wikipedia.com/wiki/Voytek_Kurtyka"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://www.wikipedia.com/wiki/Voytek_Kurtyka",
+    "https://publications.americanalpineclub.org/articles/12197863203"
+   ],
+   "offen": "Belegt: neue Route durch die Nordwestwand, rund 2000 m Wand (eine andere Quelle nennt Nordostwand, 1800 m), 3. bis 5.9.1972 Wojciech Kurtyka, Piotr Jasinski, Marek Kowalczyk, Jacek Rusiecki. Verlauf in der Wand und Grade geschätzt.",
+   "gesucht": [
+    "Akher Chioh 1972 Kurtyka Jasiński Rusiecki Kowalczyk północno-zachodnia ściana nowa droga Hindukusz",
+    "Akher Chogh 1972 Kurtyka NW face new route Wikipedia Voytek Kurtyka climb list",
+    "Akher Chioh 1972 Poles Jasinski Kowalczyk Rusiecki face first ascent Hindu Kush"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_SW_GRAT_1977",
+   "name": "Südwestgrat über den Kotale Bardar 1977",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Miloslav Neumann, Petrik",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 3,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-e-Bala-Tal",
+     "lat": 36.73583,
+     "lon": 72.14861,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Satha-i Kraków",
+     "lat": 36.70444,
+     "lon": 72.19667,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß der Nordostwand des Koh-e Tez",
+     "lat": 36.67889,
+     "lon": 72.20611,
+     "z": 5600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kotale Bardar",
+     "lat": 36.66389,
+     "lon": 72.21889,
+     "z": 6420,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südwestgrat",
+     "lat": 36.66778,
+     "lon": 72.225,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sathai",
+     "von_z": 4650,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Gletscherbecken",
+     "von_z": 5270,
+     "bis_z": 5600,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Nordostflanke des Tez zum Sattel",
+     "von_z": 5600,
+     "bis_z": 6420,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Unterer Südwestgrat",
+     "von_z": 6420,
+     "bis_z": 6650,
+     "baustein": "Felsgrat",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": false,
+     "fest": "normal",
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Oberer Südwestgrat",
+     "von_z": 6650,
+     "bis_z": 7020,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 3,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197863203"
+   ],
+   "offen": "Belegt: über die Nordostflanke des Koh-e Tez, den Kotale Bardar (6480 m) und den Südwestgrat, 5. und 6.7.1977 Neumann und Petrik. Lage und Grade geschätzt.",
+   "gesucht": [
+    "Akher Chioh 1977 Czech Drlik Kriššak Pelc Tatarka north ridge; Katowice west buttress Kulig Pawłowski Mikołajczyk Akher Chagh filar zachodni",
+    "Akher Chaq 1977 Kotale Bardar southwest ridge Neumann Petrik",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Routen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_NORDGRAT_1977",
+   "name": "Nordgrat 1977 (Tschechen)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1977,
+   "erstbegeher": "Drlik, Krissak, Pelc, Tatarka",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-e-Bala-Tal",
+     "lat": 36.73583,
+     "lon": 72.14861,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Nordgrats",
+     "lat": 36.695,
+     "lon": 72.22889,
+     "z": 5250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Nordgrat",
+     "lat": 36.68806,
+     "lon": 72.23139,
+     "z": 5750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Mittlerer Nordgrat",
+     "lat": 36.68028,
+     "lon": 72.23222,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Schulter im Nordgrat",
+     "lat": 36.67611,
+     "lon": 72.23167,
+     "z": 6650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Gratfuß",
+     "von_z": 4650,
+     "bis_z": 5250,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Unterer Grat",
+     "von_z": 5250,
+     "bis_z": 5750,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Mischgelände am Grat",
+     "von_z": 5750,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 3,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Felsstufe",
+     "von_z": 6250,
+     "bis_z": 6650,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": true,
+     "fest": "normal",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    },
+    {
+     "name": "Gipfelaufschwung",
+     "von_z": 6650,
+     "bis_z": 7020,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 2,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12197863203"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12197863203"
+   ],
+   "offen": "Belegt: neue und schwierige Mischroute über den Nordgrat, rund 1100 m, 6. und 7.7.1977 Drlik, Krissak, Pelc, Tatarka. Lage der Punkte und Einzelgrade geschätzt.",
+   "gesucht": [
+    "Akher Chioh 1977 Czech Drlik Kriššak Pelc Tatarka north ridge; Katowice west buttress Kulig Pawłowski Mikołajczyk Akher Chagh filar zachodni",
+    "Akher Chaq 1977 north ridge mixed route Drlik Krissak",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Routen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_NORDHANG_1977",
+   "name": "Nordhang 1977 (Posen)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": null,
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 3,
+   "mixed": null,
+   "linie_art": "flanke",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-e-Bala-Tal",
+     "lat": 36.73583,
+     "lon": 72.14861,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Satha-i Kraków",
+     "lat": 36.70444,
+     "lon": 72.19667,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager im oberen Becken",
+     "lat": 36.69028,
+     "lon": 72.24583,
+     "z": 5700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Nordhang",
+     "lat": 36.68028,
+     "lon": 72.23306,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Lager unter dem Gipfel",
+     "lat": 36.67556,
+     "lon": 72.23306,
+     "z": 6550,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sathai",
+     "von_z": 4650,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Gletscherstufe",
+     "von_z": 5270,
+     "bis_z": 5700,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 35,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Unterer Nordhang",
+     "von_z": 5700,
+     "bis_z": 6200,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Oberer Nordhang",
+     "von_z": 6200,
+     "bis_z": 6550,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "serac",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Gipfelhang",
+     "von_z": 6550,
+     "bis_z": 7020,
+     "baustein": "Firnhang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+   ],
+   "offen": "Belegt: Posener Gruppe über Satha-i Kraków und den Nordhang, 23. bis 28.7.1977, Lager auf 18700 und 20375 Fuß. Verlauf im Hang und Namen der Gipfelleute nicht übernommen, Punkte und Grade geschätzt.",
+   "gesucht": [
+    "Akher Chaq 1977 Poznan expedition Satha-i Krakow north slope July",
+    "Akher Chioh 1977 Czech Drlik Kriššak Pelc Tatarka north ridge; Katowice west buttress Kulig Pawłowski Mikołajczyk Akher Chagh filar zachodni",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Nordhang Poznan)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_WESTPFEILER_1977",
+   "name": "Westpfeiler 1977 (Kattowitz)",
+   "art": "ROUTE",
+   "wichtig": "B",
+   "jahr": 1977,
+   "erstbegeher": "Kulig, Ryszard Pawlowski, J. Mikolajczyk",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 5,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "pfeiler",
+   "wegpunkte": [
+    {
+     "name": "Basislager im Urgend-e-Bala-Tal",
+     "lat": 36.73583,
+     "lon": 72.14861,
+     "z": 4650,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Satha-i Kraków",
+     "lat": 36.70444,
+     "lon": 72.19667,
+     "z": 5270,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Fuß des Westpfeilers",
+     "lat": 36.67694,
+     "lon": 72.21583,
+     "z": 5850,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Unterer Pfeiler",
+     "lat": 36.67361,
+     "lon": 72.22167,
+     "z": 6250,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Oberer Pfeiler",
+     "lat": 36.6725,
+     "lon": 72.22639,
+     "z": 6700,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher zum Sathai",
+     "von_z": 4650,
+     "bis_z": 5270,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Zustieg durchs Westbecken",
+     "von_z": 5270,
+     "bis_z": 5850,
+     "baustein": "Gletscherbruch",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Pfeilerfuß",
+     "von_z": 5850,
+     "bis_z": 6250,
+     "baustein": "Fels mit Schnee und Eis",
+     "fels": 4,
+     "eis": 4,
+     "steil_grad": 55,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "stein",
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Steiler Pfeiler",
+     "von_z": 6250,
+     "bis_z": 6700,
+     "baustein": "Felsgrat",
+     "fels": 5,
+     "eis": 3,
+     "steil_grad": 60,
+     "griffe": 3,
+     "haken": true,
+     "fest": "brüchig",
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    },
+    {
+     "name": "Ausstieg",
+     "von_z": 6700,
+     "bis_z": 7020,
+     "baustein": "Steiles und dünnes Eis",
+     "fels": 3,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+    }
+   ],
+   "stufe": "C",
+   "quellen": [
+    "https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/"
+   ],
+   "offen": "Belegt: neue Route über den Westpfeiler, 3. bis 7.8.1977, Kulig, Pawlowski, Mikolajczyk. Verlauf und Grade nirgends beschrieben, geschätzt.",
+   "gesucht": [
+    "Akher Chaq 1977 Katowice west buttress Kulig Pawlowski Mikolajczyk",
+    "Akher Chioh 1977 Czech Drlik Kriššak Pelc Tatarka north ridge; Katowice west buttress Kulig Pawłowski Mikołajczyk Akher Chagh filar zachodni",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Westpfeiler)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_LEICHTESTER_WEG",
+   "name": "Leichtester Weg: Kotgaz-Gletscher und Kotgaz Zom 1966 (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Hanns Schell, Rainer Göschl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kotgaz-Gletscher",
+     "lat": 36.60278,
+     "lon": 72.28389,
+     "z": 4055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kotgaz-Gletscher",
+     "lat": 36.64194,
+     "lon": 72.27167,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem Kotgaz Zom",
+     "lat": 36.66917,
+     "lon": 72.2575,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager unter dem Kotgaz Zom",
+     "lat": 36.67278,
+     "lon": 72.25111,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel westlich des Kotgaz Zom",
+     "lat": 36.67306,
+     "lon": 72.24194,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke des Gipfels",
+     "lat": 36.67056,
+     "lon": 72.23389,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4055,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Eishang auf den Grat",
+     "von_z": 4900,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Eisgrat über den Kotgaz Zom",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6600,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf"
+    },
+    {
+     "name": "Querung in die Südflanke",
+     "von_z": 6450,
+     "bis_z": 6750,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    },
+    {
+     "name": "Steile Eishänge der Südflanke",
+     "von_z": 6750,
+     "bis_z": 7020,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196741302",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Kotgaz-Gletscher, Eishang und Eisgrat über den Kotgaz Zom, westwärts am Grat, steile Eishänge der Südflanke, Gipfel 10.8.1966 Hanns Schell und Rainer Göschl. Lage der Punkte und Neigungen geschätzt. Vom Kotgaz Zom geht es kurz runter zum Sattel.",
+   "gesucht": [
+    "Akher Chioh 1966 Schell Göschl Kotgaz Zom first ascent ridge Akher Chagh 7020",
+    "Akher Chioh Erstbesteigung 1966 Übersichtsseite HJ 28/8 Chitral",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Routen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_AKHER_CHIOH_FIRST_ASCENT_NORMAL_RIDGE_ROUTE"
+  },
+  {
+   "id": "MM_NEU_AKHER_CHIOH_ABSTIEG",
+   "name": "Üblicher Abstieg: Kotgaz-Gletscher und Kotgaz Zom 1966 (Erstbesteigung)",
+   "art": "ROUTE",
+   "wichtig": "A",
+   "jahr": 1966,
+   "erstbegeher": "Hanns Schell, Rainer Göschl",
+   "rang_bis_1962": null,
+   "frei_bis_1962": null,
+   "grad_original": "nicht angegeben",
+   "grad_uiaa": null,
+   "wert_fels": 1,
+   "wert_eis": 4,
+   "mixed": null,
+   "linie_art": "grat",
+   "wegpunkte": [
+    {
+     "name": "Basislager am Kotgaz-Gletscher",
+     "lat": 36.60278,
+     "lon": 72.28389,
+     "z": 4055,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Kotgaz-Gletscher",
+     "lat": 36.64194,
+     "lon": 72.27167,
+     "z": 4900,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Grat vor dem Kotgaz Zom",
+     "lat": 36.66917,
+     "lon": 72.2575,
+     "z": 6200,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Letztes Lager unter dem Kotgaz Zom",
+     "lat": 36.67278,
+     "lon": 72.25111,
+     "z": 6600,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Sattel westlich des Kotgaz Zom",
+     "lat": 36.67306,
+     "lon": 72.24194,
+     "z": 6450,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Südflanke des Gipfels",
+     "lat": 36.67056,
+     "lon": 72.23389,
+     "z": 6750,
+     "genau": "geschätzt"
+    },
+    {
+     "name": "Gipfel",
+     "lat": 36.67194,
+     "lon": 72.23056,
+     "z": 7020,
+     "genau": "geschätzt"
+    }
+   ],
+   "abschnitte": [
+    {
+     "name": "Gletscher",
+     "von_z": 4055,
+     "bis_z": 4900,
+     "baustein": "Flacher Gletscher",
+     "fels": 0,
+     "eis": 1,
+     "steil_grad": 15,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "spalten",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Eishang auf den Grat",
+     "von_z": 4900,
+     "bis_z": 6200,
+     "baustein": "Eiswand",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": "lawine",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Eisgrat über den Kotgaz Zom",
+     "von_z": 6200,
+     "bis_z": 6600,
+     "baustein": "Firngrat",
+     "fels": 0,
+     "eis": 3,
+     "steil_grad": 40,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": "wechte",
+     "alle_tage": null,
+     "quelle": "https://publications.americanalpineclub.org/articles/12196741302"
+    },
+    {
+     "name": "Abstieg in den Sattel",
+     "von_z": 6600,
+     "bis_z": 6450,
+     "baustein": "Firnhang",
+     "fels": 0,
+     "eis": 2,
+     "steil_grad": 30,
+     "griffe": 0,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf"
+    },
+    {
+     "name": "Querung in die Südflanke",
+     "von_z": 6450,
+     "bis_z": 6750,
+     "baustein": "Quergang",
+     "fels": 1,
+     "eis": 3,
+     "steil_grad": 45,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": false,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    },
+    {
+     "name": "Steile Eishänge der Südflanke",
+     "von_z": 6750,
+     "bis_z": 7020,
+     "baustein": "Eiswand",
+     "fels": 1,
+     "eis": 4,
+     "steil_grad": 50,
+     "griffe": 3,
+     "haken": 0,
+     "fest": null,
+     "markant": true,
+     "gefahr": null,
+     "alle_tage": null,
+     "quelle": "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+    }
+   ],
+   "stufe": "B",
+   "quellen": [
+    "https://publications.americanalpineclub.org/articles/12196741302",
+    "https://www.alpinejournal.org.uk/Contents/Contents_1967_files/AJ%201967%20122-132%20Expeditions.pdf",
+    "https://explorersweb.com/hanns-schell-unlocking-the-7000ers/"
+   ],
+   "offen": "Gleiche Linie wie die Route, auf die gleich_wie zeigt. Belegt: Kotgaz-Gletscher, Eishang und Eisgrat über den Kotgaz Zom, westwärts am Grat, steile Eishänge der Südflanke, Gipfel 10.8.1966 Hanns Schell und Rainer Göschl. Lage der Punkte und Neigungen geschätzt. Vom Kotgaz Zom geht es kurz runter zum Sattel.",
+   "gesucht": [
+    "Akher Chioh 1966 Schell Göschl Kotgaz Zom first ascent ridge Akher Chagh 7020",
+    "Akher Chioh Erstbesteigung 1966 Übersichtsseite HJ 28/8 Chitral",
+    "Seite geöffnet https://americanalpineclub.org/publications/aaj/asia-afghanistan-northeast-hindu-kush/ (Akher Chaq Routen)"
+   ],
+   "vor_1963": false,
+   "jahr_genau": "belegt",
+   "gleich_wie": "ROUTE_AKHER_CHIOH_FIRST_ASCENT_NORMAL_RIDGE_ROUTE"
+  }
+ ]
+}
