@@ -55,13 +55,13 @@ public sealed partial class Bergtour
         var o = new JsonObject
         {
             ["leute"] = new JsonArray(g.Leute.Select(l => (JsonNode?)Speichern(l)).ToArray()), ["art"] = (int)g.Art, ["auf"] = Speichern(g.Auf), ["ab"] = Speichern(g.Ab), ["weg"] = Array.FindIndex(wege, w => ReferenceEquals(w, g.Weg)), ["stelle"] = g.Stelle, ["jetzt"] = g.Jetzt, ["beginn"] = g.Beginn, ["technik"] = (int)g.Technik, ["stand"] = (int)g.Stand,
-            ["merker"] = Feld(new[] { g.Abwaerts, g.Umgekehrt, g.Zelt, g.Frei, g.Neuland, g.Nachziehen, g.Auftrag, g.NeuEntscheiden || offen is not null, g.UmkehrGefragt, g.Kletterten, g.KartenNeu, g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen, g.Gipfeltag, g.NurHin, g.NurHinunter }), ["zahlen"] = Feld(new[] { (int)(offen ?? g.Anlass), (int)g.LetztesWetter, g.LetzterKoerper, g.GefragtAn, g.TagFertig.DayNumber, g.Warten, g.Zusammengebrochen, g.OhneFortschritt - (offen is null ? 0 : 1), g.NachtFuer }), ["haken"] = g.Haken,
+            ["merker"] = Feld(new[] { g.Abwaerts, g.Umgekehrt, g.Zelt, g.Frei, g.Neuland, g.Nachziehen, g.Auftrag, g.NeuEntscheiden || offen is not null, g.UmkehrGefragt, g.Kletterten, g.KartenNeu, g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen, g.Gipfeltag, g.NurHin, g.NurHinunter, g.Funk }), ["zahlen"] = Feld(new[] { (int)(offen ?? g.Anlass), (int)g.LetztesWetter, g.LetzterKoerper, g.GefragtAn, g.TagFertig.DayNumber, g.Warten, g.Zusammengebrochen, g.OhneFortschritt - (offen is null ? 0 : 1), g.NachtFuer }), ["haken"] = g.Haken,
             ["dunkel_gefragt"] = g.DunkelGefragt, ["gut"] = g.Gut, ["nacht"] = Feld(g.NachtBringt), ["plan"] = new JsonArray(Speichern(g.PlanAuf!), Speichern(g.PlanAb!), Speichern(g.PlanZurueck!)),
             ["schlafplatz"] = new JsonArray(wege.Select(w => (JsonNode?)string.Concat(Enumerable.Range(0, w.Stellen.Count).Select(i => g.Schlafplatz.TryGetValue((w, i), out bool ja) ? ja ? '1' : '0' : '-'))).ToArray()),
             ["seile"] = new JsonArray(g.Seile.Select(s => (JsonNode?)new JsonObject { ["wer"] = Feld(s.Leute.Select(l => l.Nummer)), ["drueber"] = s.Drueber, ["fehl"] = s.Fehlversuche, ["oben"] = Feld(s.Leute.Where(l => s.Lauf.IstOben(l.Geher)).Select(l => l.Nummer)), ["verfehlt"] = s.Lauf.Verfehlt, ["versuche"] = s.Lauf.Versuche, ["fortschritt"] = s.Lauf.Fortschritt, ["ueber_boden"] = s.Lauf.UeberBoden }).ToArray()),
         };
         if (g.Fuehrer is { } f) o["fuehrer"] = f.Nummer; if (g.Umkehrzeit is { } u) o["umkehrzeit"] = u; if (g.ObenUm is { } ob) o["oben_um"] = ob; if (g.Hilflos is { } h) o["hilflos"] = h;
-        return o;
+        SpeichereNot(o, g); return o;
     }
 
     /// <summary>Stellt eine Tour wieder her. Körper, Karten und der Berg müssen schon geladen sein.</summary>
@@ -72,7 +72,7 @@ public sealed partial class Bergtour
         foreach (var x in o["gruppen"]!.AsArray())
         {
             var m = x!["merker"]!.AsArray().Select(y => y!.GetValue<bool>()).ToArray(); var z = Nummern(x["zahlen"]);
-            var g = new Berggruppe { Auf = t.LadeWeg(x["auf"]!, false), Ab = t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16] };
+            var g = new Berggruppe { Auf = t.LadeWeg(x["auf"]!, false), Ab = t.LadeWeg(x["ab"]!, true), Art = (Gruppenart)x["art"]!.GetValue<int>(), Beginn = x["beginn"]!.GetValue<DateTime>(), Zelt = m[2], Frei = m[3], Neuland = m[4], Nachziehen = m[5], Auftrag = m[6], Gipfeltag = m[14], NurHin = m.Length > 15 && m[15], NurHinunter = m.Length > 16 && m[16], Funk = m.Length > 17 && m[17] };
             g.Nr = t.Gruppen.Count; g.Leute.AddRange(x["leute"]!.AsArray().Select(y => t.LadeMitglied(y!.AsObject(), geher, alle))); Mitglied Wer(int nr) => g.Leute.First(l => l.Nummer == nr);
             var wege = new[] { g.Auf, g.Ab, g.Auf.Zurueck() }; g.Weg = wege[x["weg"]!.GetValue<int>()]; g.Stelle = x["stelle"]!.GetValue<int>(); g.Jetzt = x["jetzt"]!.GetValue<DateTime>(); g.Technik = (Technik)x["technik"]!.GetValue<int>(); g.Stand = (Gruppenstand)x["stand"]!.GetValue<int>();
             (g.Abwaerts, g.Umgekehrt, g.NeuEntscheiden, g.UmkehrGefragt, g.Kletterten, g.KartenNeu) = (m[0], m[1], m[7], m[8], m[9], m[10]); (g.Verirrt, g.VerirrtGemerkt, g.HalbeRationen) = (m[11], m[12], m[13]); g.Anlass = (Lagenart)z[0]; g.LetztesWetter = (Bergwetter)z[1]; (g.LetzterKoerper, g.GefragtAn, g.TagFertig, g.Warten, g.Zusammengebrochen, g.OhneFortschritt, g.NachtFuer) = (z[2], z[3], DateOnly.FromDayNumber(z[4]), z[5], z[6], z[7], z[8]);
@@ -83,7 +83,7 @@ public sealed partial class Bergtour
                 var s = new Seilschaft { Drueber = y!["drueber"]!.GetValue<bool>(), Fehlversuche = y["fehl"]!.GetValue<int>(), Lauf = new Stellenlauf { UeberBoden = y["ueber_boden"]!.GetValue<double>(), Verfehlt = y["verfehlt"]?.GetValue<bool>(), Versuche = y["versuche"]!.GetValue<int>(), Fortschritt = y["fortschritt"]!.GetValue<double>() } };
                 s.Leute.AddRange(Nummern(y["wer"]).Select(Wer)); foreach (int nr in Nummern(y["oben"])) s.Lauf.Oben.Add(Wer(nr).Geher); g.Seile.Add(s);
             }
-            if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); t.Gruppen.Add(g);
+            if (x["fuehrer"] is { } f) g.Fuehrer = Wer(f.GetValue<int>()); g.Umkehrzeit = x["umkehrzeit"]?.GetValue<DateTime>(); g.ObenUm = x["oben_um"]?.GetValue<DateTime>(); g.Hilflos = x["hilflos"]?.GetValue<int>(); LadeNot(x.AsObject(), g); t.Gruppen.Add(g);
         }
         return t;
     }

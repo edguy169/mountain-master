@@ -188,9 +188,9 @@ public sealed partial class Bergtour
 
     private void Entscheide(Berggruppe g, List<Mitglied> leute, Lagenart lage)
     {
-        if (++g.OhneFortschritt > 40) { g.Stand = Gruppenstand.SitztFest; return; }
+        if (++g.OhneFortschritt > 40) { if (Rettung is null) g.Stand = Gruppenstand.SitztFest; else BeginneNot(g, leute[0], Kern.Notfall.Notart.SitzenFest); return; }
         var b = Sammle(g, leute, lage);
-        if (b.Haengt is { } fest) { Hilfe(g, fest); return; }
+        if (b.Haengt is { } fest) { Hilfe(g, fest, Kern.Notfall.Notart.Haengt); return; }
         if (lage == Lagenart.Umkehrzeit) Abgesprochen(b);
         // Der Spieler wählt selbst, wenn er dabei ist und gefragt werden will. Im Sturm und bei Panik gilt für ihn dasselbe wie für alle
         int sp = leute.FindIndex(l => l.Spieler);
@@ -322,10 +322,10 @@ public sealed partial class Bergtour
     /// <summary>Diese Leute gehen ab jetzt für sich.</summary>
     private Berggruppe Spalte(Berggruppe g, IReadOnlyList<Mitglied> leute)
     {
-        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Zelt = g.Zelt && leute.Count >= g.Lebende.Count() / 2.0, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
+        var n = new Berggruppe { Auf = g.Auf, Ab = g.Ab, Art = g.Art, Auftrag = g.Auftrag, Leiter = g.Leiter, Beginn = g.Beginn, Funk = false, Zelt = g.Zelt && leute.Count >= g.Lebende.Count() / 2.0, Frei = g.Frei, Neuland = g.Neuland, Nachziehen = g.Nachziehen };
         n.Nr = Gruppen.Count; n.Leute.AddRange(leute); foreach (var l in leute) g.Leute.Remove(l); g.Seile.Clear(); if (g.Fuehrer is { } f && leute.Contains(f)) { n.Fuehrer = f; g.Fuehrer = null; }
         n.Weg = g.Weg; n.Stelle = g.Stelle; n.Abwaerts = g.Abwaerts; n.Umgekehrt = g.Umgekehrt; n.ObenUm = g.ObenUm; n.Jetzt = g.Jetzt; n.TagFertig = g.TagFertig; n.LetztesWetter = g.LetztesWetter; n.PlanAuf = g.PlanAuf; n.PlanAb = g.PlanAb; n.PlanZurueck = g.PlanZurueck; n.Gut = g.Gut; n.Verirrt = g.Verirrt; n.VerirrtGemerkt = g.VerirrtGemerkt;
-        n.LetzterKoerper = Koerperstand(n); g.LetzterKoerper = Koerperstand(g); Gruppen.Add(n); return n;
+        (n.GesehenFeld, n.GesehenUm, g.GesehenFeld, g.GesehenUm) = (g.Feld, g.Jetzt, g.Feld, g.Jetzt); n.LetzterKoerper = Koerperstand(n); g.LetzterKoerper = Koerperstand(g); Gruppen.Add(n); return n;
     }
 
     private void KehreUm(Berggruppe g)

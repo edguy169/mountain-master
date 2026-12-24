@@ -66,6 +66,7 @@ public sealed partial class Bergtour
         // Beim Gehen verfehlt man den Weg nur bei Nacht, Nebel oder Sturm (beim Klettern steckt das schon in der Stelle). Bis sie es merken, laufen sie umsonst. ANNAHME: Danach stehen sie wieder vor derselben Stelle
         if (!st.Klettern && (g.Verirrt || V.Lage(st.FeldVon, beginn).SchlechteSicht && _w.Random() < _u.VerfehltChance(leute.Select(l => l.Geher).ToArray(), V.Lage(st.FeldVon, beginn), g.Technik == Technik.Schnell ? Gangart.Schnell : Gangart.Normal)))
         { g.Verirrt = true; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf(); } return; }
+        if (Rettung?.Vorbei is not null) Findet(g, st);
         g.Stelle++; g.OhneFortschritt = 0; g.Warten = 0; foreach (var s in g.Seile) { s.Drueber = false; s.Lauf = new Stellenlauf { UeberBoden = st.Klettern && s.Lauf.UeberBoden < 1000 ? s.Lauf.UeberBoden + Math.Abs(st.Hoehenmeter) : 1000 }; s.Fehlversuche = 0; }
         if (st.Ort >= 0 && g.Stelle < g.Weg.Stellen.Count) { Melde(g, "berg.platz_erreicht", null, new object[] { st.Ort, Uhr(g) }); g.NeuEntscheiden = true; g.Anlass = g.Abwaerts ? Lagenart.Abstieg : Lagenart.NeueStelle; }
     }
@@ -179,7 +180,7 @@ public sealed partial class Bergtour
             if (raus = Versuch(Spaltenweg.Hinausklettern, i)) break;
             var zurueck = _bergung.WirfZurueck(u.HoeheM, _w); int vorher = Verletzt(m.Koerper); if (zurueck > Unfallfolge.Heil) _k.Verunglueckt(m.Koerper, new Unfall(Unfallursache.Spalte, zurueck, u.HoeheM, false), _w, Meldungen, m.Geher.Ausstattung.Hat(Bewegung.Teil.Helm)); if (zurueck > folge) folge = zurueck; Pruefe(g, m, vorher, null);
         }
-        if (raus) Melde(g, "berg.aus_der_spalte", new[] { m.Nummer }); else if (m.Lebt) Hilfe(g, m);
+        if (raus) Melde(g, "berg.aus_der_spalte", new[] { m.Nummer }); else if (m.Lebt) { Hilfe(g, m, Kern.Notfall.Notart.InDerSpalte); if (g.Not is { } n) n.TiefeM = u.HoeheM; }
     }
 
     // ---- Rasten, schlafen, Tage -------------------------------------------------------------------------------------------------------------------------------

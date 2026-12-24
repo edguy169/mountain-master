@@ -9,13 +9,15 @@ public enum Gruppenstand : byte
     Unterwegs,
     /// <summary>Wieder unten.</summary>
     Unten,
-    /// <summary>Einer kommt nicht mehr weiter, die anderen können ihn nicht hinunterbringen. Die Rettung kommt mit S4.4.</summary>
+    /// <summary>Einer kommt nicht mehr weiter, die anderen können ihn nicht hinunterbringen. So endet eine Tour nur ohne <see cref="Bergtour.Rettung"/>, im Spiel also nie.</summary>
     BrauchtHilfe,
     AlleTot,
     /// <summary>In diesem Gelände geht es für sie weder vor noch zurück.</summary>
     SitztFest,
     /// <summary>Am Ende der Etappe, dort schlafen sie heute (P98).</summary>
     AmZiel,
+    /// <summary>Von Rettern oder einem Hubschrauber geholt und in Sicherheit (S4.4).</summary>
+    Gerettet,
 }
 
 /// <summary>Leute an einem Seil und wie weit sie an der Stelle sind, an der die Gruppe gerade ist.</summary>
@@ -106,6 +108,18 @@ public sealed class Berggruppe
     internal bool Verirrt, VerirrtGemerkt, HalbeRationen;
     /// <summary>Wissen sie, dass sie sich verirrt haben?</summary>
     public bool WeissVerirrt => Verirrt && VerirrtGemerkt;
+
+    // ---- Notfall (S4.4), geführt wird das in kern/Notfall ----
+    /// <summary>Haben sie ein Handgerät dabei (P13)? Hören kann sie nur, wer auch eines oder eine Station hat.</summary>
+    public bool Funk { get; set; }
+    /// <summary>Einheiten Medizin, die sie dabeihaben (P326).</summary>
+    public int Medizin { get; set; }
+    /// <summary>Der Notfall, in dem sie gerade stecken, null wenn alles gut ist.</summary>
+    public Kern.Notfall.Notlage? Not { get; internal set; }
+    /// <summary>Sind sie überfällig, steht hier, wer sie sucht und wie weit das ist.</summary>
+    public Kern.Notfall.Suche? Suche { get; internal set; }
+    /// <summary>Wo und wann sie jemand außerhalb der Gruppe zuletzt gesehen oder gehört hat.</summary>
+    internal int GesehenFeld = -1; internal DateTime GesehenUm; internal int ToteBesprochen; internal readonly List<int> Geborgen = new();
 
     /// <summary>Hat das Wissen von jemandem zugenommen, muss neu geschätzt werden.</summary>
     internal bool KartenNeu;

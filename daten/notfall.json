@@ -1,0 +1,40 @@
+{
+ "stand": "S4c (S4.4), Konzept v449. Was P72, P151, P178, P192 und P308 an Zahlen nennen und noch in keiner anderen Datei stand",
+ "tragen": {
+  "_": "P72. Wie viele Helfer es braucht, steht in wenn_es_schiefgeht.json",
+  "gehen_zeit_mal": 2, "flach_zeit_mal": 2, "schnee_m_je_stunde": 300, "steil_m_je_stunde": 150,
+  "ueber_7000_zeit_mal": 2, "ueber_8000_m_je_stunde": 50, "stunden_am_tag": 10
+ },
+ "rettung": {
+  "_": "P151. Hubschrauberhöhe steht in werte_nach_jahr.json, die Stufen in rettung_regionen.json",
+  "bergrettung_stunden": [1, 3], "selten_tage": [1, 3], "trupp_leute": 6, "trupp_punkte": [40, 50], "leiter_punkte": [50, 65],
+  "bergrettung_am_seil_ab": 1970, "einsatz_m": 10000,
+  "jahre": [1963, 1970, 1980, 1990, 2000, 2010, 2020], "flug_m": [1000, 950, 850, 750, 650, 600, 550]
+ },
+ "annahmen": {
+  "_": "Nicht im Konzept, offen im Bericht S4c mit Vorschlag",
+  "schnell_stunden": [2, 6], "landen_bis_grad": 15, "schneehang_ab_grad": 25, "rufweite_m": 300, "helfer_energie_ab": 25,
+  "suchrunde_stunden": 4, "runden_am_tag": 2, "toter_hoechstens_m": 7000
+ },
+ "gegenden": {
+  "_": "Welche Zeile aus P151 für eine Karte gilt, nach Nummer in der Massivliste, sonst nach dem ersten Land. Was unter angenommen steht, nennt das Konzept nicht",
+  "nach_nummer": {
+   "2": "Tibet", "9": "Yosemite", "10": "Patagonien", "14": "Alaska", "15": "Patagonien", "85": "Patagonien", "100": "Mount Rainier", "124": "Norwegen", "125": "Kaukasus",
+   "165": "Pamir", "166": "Alaska", "170": "Arktis", "172": "Patagonien", "174": "Tibet", "187": "Patagonien", "194": "Arktis", "202": "Patagonien", "203": "Tien Shan", "216": "Alaska", "219": "Arktis",
+   "253": "Patagonien", "256": "Sahara", "261": "Patagonien", "270": "Sahara"
+  },
+  "nach_land": {
+   "Frankreich": "Alpen", "Italien": "Alpen", "Schweiz": "Alpen", "Österreich": "Alpen", "Deutschland": "Alpen", "Slowenien": "Alpen", "Slowakei": "Tatra", "Polen": "Tatra", "Großbritannien": "Großbritannien",
+   "Japan": "Japan", "Spanien": "Pyrenäen", "Norwegen": "Norwegen", "USA": "Rocky Mountains", "Kanada": "Rocky Mountains", "Neuseeland": "Neuseeland", "Nepal": "Nepal", "Pakistan": "Pakistan", "Indien": "Indien",
+   "Georgien": "Kaukasus", "Kirgisistan": "Tien Shan", "Kasachstan": "Tien Shan", "Tadschikistan": "Pamir", "Argentinien": "Anden", "Chile": "Anden", "Peru": "Anden", "Bolivien": "Anden", "Ecuador": "Anden", "Kolumbien": "Anden",
+   "Tansania": "Kilimandscharo", "Kenia": "Mount Kenya", "China": "Tibet", "Afghanistan": "Afghanistan", "Indonesien": "Neuguinea", "Grönland": "Arktis", "Arctic Ocean": "Arktis", "Antarktis": "Antarktis",
+   "Chad": "Sahara", "Algeria": "Sahara", "Niger": "Sahara"
+  },
+  "angenommen": {
+   "Schweden": "Norwegen", "Island": "Norwegen", "Tschechien": "Tatra", "Rumänien": "Tatra", "Bulgarien": "Pyrenäen", "Griechenland": "Pyrenäen", "Russland": "Kaukasus", "Krim (bis 1991 Sowjetunion)": "Kaukasus",
+   "Australien": "Neuseeland", "Mexiko": "Anden", "Costa Rica": "Anden", "Guatemala": "Anden", "Guyana": "Anden", "South America": "Anden", "Bhutan": "Tibet", "Mongolei": "Tibet",
+   "Südafrika": "Kilimandscharo", "Namibia": "Kilimandscharo", "Malawi": "Kilimandscharo", "Uganda": "Kilimandscharo", "Äthiopien": "Kilimandscharo", "Cameroon": "Kilimandscharo", "Rwanda": "Kilimandscharo", "Marokko": "Kilimandscharo",
+   "Jordanien": "Sahara", "Africa": "Sahara"
+  }
+ }
+}

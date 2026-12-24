@@ -1,0 +1,59 @@
+using System.Text.Json.Nodes;
+using MountainMaster.Kern.Entscheiden;
+using MountainMaster.Kern.Notfall;
+using MountainMaster.Kern.Welt;
+
+namespace MountainMaster.Kern;
+
+/// <summary>Was der Rechenkern zum Notfall hält (S4.4): Rettung nach Gegend und Jahr, Einsätze, Verschwundene.</summary>
+public sealed partial class Spielkern
+{
+    private Notfallregeln? _notfallregeln; private Datenbestand? _notfallAus;
+    public Notfallregeln Notfallregeln
+    {
+        get { var d = Daten ?? throw new InvalidOperationException("Der Kern ist noch nicht gestartet"); if (_notfallregeln is null || !ReferenceEquals(d, _notfallAus)) (_notfallregeln, _notfallAus) = (new Notfallregeln(n => d[n], Entscheidung, Leiterregeln.Krise), d); return _notfallregeln; }
+    }
+
+    /// <summary>Alle, die am Berg geblieben sind, in allen Gegenden.</summary>
+    public Verschollene Verschollene { get; private set; } = new();
+    /// <summary>Einsätze der Rettung, die noch niemand bezahlt hat. Wer abrechnet, leert die Liste (P151).</summary>
+    public List<Rettungseinsatz> Einsaetze { get; } = new();
+    /// <summary>Andere Teams am Berg, die helfen können. Füllt S4d, bis dahin leer.</summary>
+    public List<INotfallhelfer> AndereTeams { get; } = new();
+    /// <summary>Von welchem Land aus der Berg angegangen wird, wenn er auf einer Grenze steht, etwa China am Everest. Ohne Angabe gilt das erste der Karte.</summary>
+    public string? LandDerSeite { get; set; }
+
+    /// <summary>Wer hier und in diesem Jahr von außen kommt.</summary>
+    public Rettungsdienst Rettungsdienst => Notfallregeln.Dienst(Notfallregeln.Region(Notfallregeln.Kartennummer(Gelaende!.Ordner), LandDerSeite), Welt!.Jahr.Jahr);
+
+    private Notfalldienst Notdienst()
+    {
+        var n = new Notfalldienst(Notfallregeln, Rettungsdienst) { Bezahlt = Einsaetze.Add, Bleibt = t => Verschollene.Dazu(t), Vorbei = KommtVorbei, GehtageBisTelefon = Expedition?.Gehtage ?? 0 };
+        n.Andere.AddRange(AndereTeams); if (Expedition is not null) n.Andere.Add(new Lagerhelfer(() => Expedition, () => _expeditionskarte) { HatFunk = ExpeditionHatFunk }); return n;
+    }
+
+    private IReadOnlyList<ToterAmBerg> KommtVorbei(Berggruppe g, IReadOnlyList<int> felder)
+    {
+        if (Verschollene.Alle.Count == 0) return Array.Empty<ToterAmBerg>(); var tag = DateOnly.FromDateTime(g.Jetzt); double uhr = g.Jetzt.TimeOfDay.TotalHours; var v = Unterwegs.Rechnung.V; var schnee = v.Schnee(tag, uhr);
+        var l = Verschollene.Vorbei(Notfallregeln.Verschollen, Gelaende!, felder, g.Lebende.FirstOrDefault()?.Nummer ?? 0, tag, v.Um(felder[0], tag, uhr).SchlechteSicht, f => Welt!.Schnee.Stufe(schnee.Neuschnee(f)) != Schneestufe.Keiner); foreach (var t in l) Verschollene.Gefunden(Notfallregeln.Verschollen, t, tag, Wuerfel); return l;
+    }
+
+    private const string NotfallImStand = "notfall";
+    private void SpeichereNotfall(JsonObject stand)
+    {
+        var o = new JsonObject { ["tote"] = Verschollene.Speichern(), ["einsaetze"] = new JsonArray(Einsaetze.Select(e => (JsonNode?)new JsonArray(e.Tag.DayNumber, e.Region, (int)e.Stufe, e.Fluege, e.KostenM, e.Gerettet, e.RetterVerletzt, new JsonArray(e.Fuer.Select(x => (JsonNode?)x).ToArray()))).ToArray()), ["lager"] = SpeichereLagernot() };
+        if (ExpeditionHatFunk) o["funk"] = true; if (LandDerSeite is not null) o["seite"] = LandDerSeite; stand[NotfallImStand] = o;
+    }
+    /// <summary>Ältere Spielstände haben noch keinen Notfall.</summary>
+    private void LadeNotfall(JsonObject stand)
+    {
+        Verschollene = new(); Einsaetze.Clear(); LandDerSeite = null; ExpeditionHatFunk = false; _lagernot.Clear(); if (stand[NotfallImStand] is JsonObject o)
+            try
+            {
+                Verschollene = Verschollene.Laden(o["tote"] as JsonArray); LandDerSeite = o["seite"]?.GetValue<string>(); LadeLagernot(o["lager"] as JsonArray); ExpeditionHatFunk = o["funk"] is not null;
+                foreach (var x in o["einsaetze"]!.AsArray()) Einsaetze.Add(new(DateOnly.FromDayNumber(x![0]!.GetValue<int>()), x[1]!.GetValue<string>(), (Rettungsstufe)x[2]!.GetValue<int>(), x[3]!.GetValue<int>(), x[4]!.GetValue<double>(), x[7]!.AsArray().Select(y => y!.GetValue<int>()).ToArray(), x[5]!.GetValue<bool>(), x[6]!.GetValue<int>()));
+            }
+            catch (Exception e) when (e is NullReferenceException or InvalidOperationException or FormatException or ArgumentException or IndexOutOfRangeException) { throw new SpielstandException(e, "spielstand.kaputt", ("grund", e.Message)); }
+        if (Bergtour is { } t && t.Rettung is null) t.Rettung = Notdienst();
+    }
+}

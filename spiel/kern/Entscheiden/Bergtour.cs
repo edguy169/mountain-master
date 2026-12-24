@@ -7,7 +7,7 @@ namespace MountainMaster.Kern.Entscheiden;
 
 /// <summary>
 /// Eine Tour von unten nach oben und wieder hinunter, Schritt für Schritt (S4.1). Jeder in der Gruppe schätzt nach denselben Regeln, sie einigen sich, teilen sich oder kehren um (P170).
-/// Alles, was passiert, steht danach im <see cref="Tourverlauf"/> und in <see cref="Ereignisse"/>. Rettung von außen kommt mit S4.4: Wer liegen bleibt, für den endet die Tour hier mit <see cref="Gruppenstand.BrauchtHilfe"/>.
+/// Alles, was passiert, steht danach im <see cref="Tourverlauf"/> und in <see cref="Ereignisse"/>. Kommt jemand nicht mehr weiter, geht es mit <see cref="Rettung"/> in kern/Notfall weiter (S4.4).
 /// </summary>
 public sealed partial class Bergtour
 {
@@ -49,7 +49,7 @@ public sealed partial class Bergtour
     /// <summary>Eine Gruppe geht los. Vorher wird die ganze Strecke einmal durchgerechnet, danach nur noch nachgesehen.</summary>
     public void Beginne(Berggruppe g)
     {
-        g.Nr = Gruppen.Count; g.Weg = g.Auf; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(g.Beginn.Hour < 6 ? -2 : -1); Gruppen.Add(g);
+        g.Nr = Gruppen.Count; g.Weg = g.Auf; g.GesehenUm = g.Beginn; g.Jetzt = g.Beginn; if (g.NurHinunter) { g.Weg = g.Ab; g.Abwaerts = true; } g.TagFertig = DateOnly.FromDateTime(g.Beginn).AddDays(g.Beginn.Hour < 6 ? -2 : -1); Gruppen.Add(g);
         double hoch = 0; foreach (var s in g.Auf.Stellen) hoch = Math.Max(hoch, _g.Z[s.FeldBis]);
         var gut = V.GuteZeit(g.Beginn, hoch); Plane(g, gut); g.LetztesWetter = Vorausschau.Grob(V.Lage(g.Feld, g.Jetzt)); g.LetzterKoerper = Koerperstand(g); SetzeUmkehrzeit(g);
         foreach (var l in g.Leute) if (Verlauf.Teilnehmer.All(t => t.Kletterer != l.Nummer)) Verlauf.Teilnehmer.Add(new Tourteilnehmer(l.Nummer, ReferenceEquals(l, g.Fuehrer) && g.Auftrag ? Tourrolle.Leiter : Tourrolle.Teilnehmer));
@@ -84,13 +84,14 @@ public sealed partial class Bergtour
     /// <summary>Ein Schritt der Gruppe, deren Uhr am weitesten zurück ist. Falsch, wenn die Tour zu Ende ist oder auf den Spieler wartet.</summary>
     public bool Schritt()
     {
-        if (Frage is not null) return false;
+        if (Frage is not null || Notfrage is not null) return false;
         Berggruppe? g = null; foreach (var x in Gruppen) if (x.Stand == Gruppenstand.Unterwegs && (g is null || x.Jetzt < g.Jetzt)) g = x;
         if (g is null) return false;
         var tag = g.Jetzt.Date; Mach(g);
+        if (Fertig && Rettung is not null) KlaereTote();
         if (Fertig && Verlauf.Ende is null) { var t = Gruppen.Max(x => x.Jetzt); Verlauf.Ende = (DateOnly.FromDateTime(t), t.TimeOfDay.TotalHours); }
-        if (Speichert is not null && Frage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();
-        return Frage is null && !Fertig;
+        if (Speichert is not null && Frage is null && Notfrage is null && (Fertig || g.Jetzt.Date > tag && Gruppen.All(x => x.Stand != Gruppenstand.Unterwegs || x.Jetzt.Date > tag))) Speichert();
+        return Frage is null && Notfrage is null && !Fertig;
     }
 
     private void Mach(Berggruppe g)
@@ -98,6 +99,7 @@ public sealed partial class Bergtour
         var leute = g.Lebende.ToList();
         if (leute.Count == 0) { g.Stand = Gruppenstand.AlleTot; return; }
         if ((g.Jetzt - g.Beginn).TotalDays > HoechstensTage) { g.Stand = Gruppenstand.SitztFest; return; }
+        if (Rettung is not null && NotfallSchritt(g, leute)) return;
         if (g.Stelle >= g.Weg.Stellen.Count) { Angekommen(g, leute); return; }
         foreach (var l in leute) Gemuet.Wirkt(l.Koerper, l.Gemuet, g.Jetzt);
         // Wer gar keine Kraft mehr hat, sinkt zusammen, und alle bleiben bei ihm
@@ -149,7 +151,7 @@ public sealed partial class Bergtour
 
     private static IReadOnlyList<Mitglied> Erstes(Berggruppe g, List<Mitglied> leute) { foreach (var s in g.Seile) if (!s.Drueber && s.Leute.Any(l => l.Lebt)) return s.Leute.Where(l => l.Lebt).ToArray(); return leute.Count <= 3 ? leute : leute.Take(2).ToArray(); }
 
-    private void Hilfe(Berggruppe g, Mitglied wer) { Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); g.Hilflos = wer.Nummer; g.Stand = Gruppenstand.BrauchtHilfe; }
+    private void Hilfe(Berggruppe g, Mitglied wer, Kern.Notfall.Notart art = Kern.Notfall.Notart.Liegt) { if (Rettung is not null) { BeginneNot(g, wer, art); return; } Melde(g, "berg.braucht_hilfe", new[] { wer.Nummer }); g.Hilflos = wer.Nummer; g.Stand = Gruppenstand.BrauchtHilfe; }
 
     private void Flasche(Berggruppe g, Mitglied l) { l.Koerper.Flasche = true; Melde(g, "berg.flasche_an", new[] { l.Nummer }); }
 
