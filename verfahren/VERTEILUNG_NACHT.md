@@ -83,7 +83,7 @@ Vom Auftraggeber verlangt, weil das Limit sonst nicht für alle Karten reicht. T
 
 ## Liste B, Vulkane in der übrigen Welt
 
-- [ ] 76.1 North Cascades, Mount Baker, 506 km²
+- [x] 76.1 North Cascades, Mount Baker, 506 km²
 - [x] 125.1 Southern Washington Cascades, Mount Rainier, 113 km²
 - [x] 142.1 Oregon Cascades, Mount Hood, 113 km²
 - [x] 143.1 Oregon Cascades, Mount Jefferson, 113 km²
